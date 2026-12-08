@@ -7,7 +7,7 @@
 ## Perusahaan & platform (3)
 
 - [**ELOT / LotoBola**](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES · *(Perlu cek langsung)*
-  Pengakuan publik diskresioner, anonim secara default; permission-first: tanpa janji non-litigasi; Ley 30096 hanya melindungi pengujian terotorisasi.
+  Kontak keamanan layanan lotre dan digital; kanal pelaporan kerentanan; penanganan keamanan operasional.
 
 - [**Koana**](https://www.koana.fit/security) · `security@koana.fit` · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; janji non-litigasi iktikad baik.
@@ -20,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CNSD**](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) (`incidentes@cnsd.gob.pe`, ES) - Tanpa pengakuan dijanjikan; Ley 30096 hanya melindungi pengujian terotorisasi, RUU CIB-11 belum undang-undang.
+- [**CNSD**](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) (`incidentes@cnsd.gob.pe`, ES) - Kanal koordinasi Pusat Keamanan Digital Nasional; kontak pelaporan kerentanan; koordinasi keamanan operasional.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

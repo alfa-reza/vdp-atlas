@@ -36,13 +36,8 @@
 - [**IISc**](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Ack ≤5 hari kerja; pengakuan diskresioner; minta eksplisit; temuan tool otomatis ditolak.
 
-- [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Parsial · **Pengakuan:** Sertifikat, Hall of Fame · EN
+- [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Belum diketahui · **Pengakuan:** Sertifikat, Hall of Fame · EN
   VDP diterbitkan Agustus 2026 menawarkan Hall of Fame dan sertifikat untuk pengiriman yang valid.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Section 9 pledges not to initiate civil/criminal legal action and treats compliant research as authorized access, but states safe harbor is a statement of intent and does not constitute a legally binding waiver under the Indian IT Act 2000."
-
-  </details>
 
 - [**Layers Education**](https://layers.education/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · EN
   SaaS pendidikan; ruang lingkup *.layers.education dan *.layers.digital, aplikasi resmi dan API terdokumentasi. Scanning otomatis tanpa verifikasi manual dikecualikan. Tanpa batas peserta.

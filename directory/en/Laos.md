@@ -9,7 +9,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**LaoCERT / Department of Cybersecurity**](https://www.laocert.gov.la/) (`report@laocert.gov.la`, needs live check) - laocert.gov.la / dcs.gov.la; national CERT since 2012, incident contact to confirm live; 2015 cybercrime law criminalizes unauthorized access.
+- [**LaoCERT / Department of Cybersecurity**](https://www.laocert.gov.la/) (`report@laocert.gov.la`, needs live check) - National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

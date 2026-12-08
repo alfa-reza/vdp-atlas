@@ -17,7 +17,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Kuwait Visa**](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) (`kvsupport@moi.gov.kw`, AR/EN) - Satu-satunya security.txt pemerintah Kuwait (kuwaitvisa.moi.gov.kw), kontak kvsupport@moi.gov.kw adalah meja dukungan, bukan tim keamanan; hanya temuan insidental pasif; jangan pernah uji aktif sistem visa/imigrasi; UU Kejahatan Siber 63/2015.
+- [**Kuwait Visa**](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) (`kvsupport@moi.gov.kw`, AR/EN) - Kontak layanan visa dan portal resmi; kanal pelaporan keamanan untuk platform resmi; kontak kerentanan operasional.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -3,7 +3,7 @@
 [Back to Home (EN)](README.md) · [Versi Bahasa Indonesia](GUIDE-id.md) · [Do-Not-Test Warnings](directory/do-not-test.md)
 
 > [!CAUTION]
-> **Not legal advice or authorization to test.** Information in **Worldwide VDP** summarizes public pages and legislation for awareness only. Always read the **live official policy** and **applicable local laws** before testing any system.
+> **Not legal advice or authorization to test.** Information in **Worldwide VDP** summarizes public pages and legislation for awareness only. Always read the **live official policy** before testing any system.
 
 ## 30-Second Check: Can I Test This Target?
 
@@ -15,7 +15,7 @@ flowchart TD
     C -- Yes --> PASSIVE[Observe and report only: NO active scanning]
     C -- No --> D{Safe Harbor = Explicit?}
     D -- Yes --> E{Live check needed?}
-    E -- No --> GO[Read live policy + local law, then test strictly in-scope]
+    E -- No --> GO[Read live policy, then test strictly in-scope]
     E -- Yes --> CHECK[Open official page in browser first before testing]
     D -- "Partial / None / Unknown" --> PERM[Get written permission first or report passive findings only]
 ```
@@ -31,7 +31,7 @@ flowchart TD
 | Label | What it means | What you should do |
 |---|---|---|
 | **Explicit** | Official policy states non-prosecution or explicit good-faith testing authorization | Read live scope and rules carefully, then stay strictly in-scope |
-| **Partial** | Narrow or conditional wording (e.g., local dev instance only, or platform terms without legal waiver) | Test only within stated conditions; do not assume broad immunity |
+| **Partial** | Narrow or conditional wording (e.g., local dev instance only, or conditional platform terms) | Test only within stated conditions; do not assume broad permission |
 | **None** | No written safe harbor promise found | Report incidental passive findings only, or obtain written permission first |
 | **Unknown** | Not yet confirmed on a readable policy page | Treat as **None** until you read the live policy directly |
 

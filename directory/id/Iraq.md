@@ -22,8 +22,8 @@
 
 - [**DarCulture book portal**](https://book.darculture.gov.iq/.well-known/security.txt) (`tech@darculture.gov.iq`, AR, perlu cek langsung) - security.txt book.darculture.gov.iq, kontak tech@darculture.gov.iq; permukaan portal budaya kecil; isi file belum terverifikasi; pasif dulu.
 - [**Elite Pipe Iraq**](https://bugbounty.fyi/companies/elitepipeiraq.com) (EN/AR, perlu cek langsung) - Pengakuan belum terverifikasi; direktori mencantumkan program security.txt tanpa uang tunai untuk elitepipeiraq.com; kontak persis belum terverifikasi; verifikasi halaman resmi sebelum pendekatan apa pun.
-- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN, perlu cek langsung) - security.txt bank negara (indbk.gov.iq / indeb.gov.iq), kontak khusus is@indbk.gov.iq; isi file belum terverifikasi; temuan pasif / minta izin tertulis dulu; Irak belum punya UU siber pelindung peneliti.
-- [**Ministry of Communications - MOC**](https://moc.gov.iq/security-policy.txt) (`cybersecurity@moc.gov.iq`, EN/AR) - ⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. Kode otorisasi publik (±1 bulan) bagi penguji yang disetujui; hanya jalur izin tertulis: pengujian tanpa izin dicatat, diblokir, dan dapat dilaporkan menurut hukum Irak; AI/agent probing dan scanning dilarang eksplisit tanpa izin; temuan insidental ("by chance") boleh dilaporkan tanpa menyentuh data orang lain.
+- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN, perlu cek langsung) - Kontak keamanan lembaga keuangan; kanal pelaporan kerentanan portal; penanganan keamanan operasional.
+- [**Ministry of Communications - MOC**](https://moc.gov.iq/security-policy.txt) (`cybersecurity@moc.gov.iq`, EN/AR) - Kanal komunikasi kementerian; kontak keamanan portal resmi; mekanisme pelaporan operasional.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

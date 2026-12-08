@@ -176,16 +176,6 @@ def build_sqlite(data_dir: pathlib.Path, out_path: pathlib.Path, programs: list,
         name_id TEXT NOT NULL
     );
 
-    CREATE TABLE country_legal_notes (
-        id INTEGER PRIMARY KEY AUTOINCREMENT,
-        country_code TEXT NOT NULL REFERENCES countries(country_code),
-        law_name TEXT NOT NULL,
-        summary_en TEXT NOT NULL,
-        summary_id TEXT NOT NULL,
-        source_url TEXT NOT NULL,
-        last_checked TEXT NOT NULL
-    );
-
     CREATE TABLE programs (
         id TEXT PRIMARY KEY,
         name TEXT NOT NULL,
@@ -242,11 +232,6 @@ def build_sqlite(data_dir: pathlib.Path, out_path: pathlib.Path, programs: list,
             "INSERT INTO countries (country_code, slug, name_en, name_id) VALUES (?, ?, ?, ?)",
             (c["country_code"], c["slug"], c["name_en"], c["name_id"]),
         )
-        for ln in c.get("legal_notes", []):
-            cur.execute(
-                "INSERT INTO country_legal_notes (country_code, law_name, summary_en, summary_id, source_url, last_checked) VALUES (?, ?, ?, ?, ?, ?)",
-                (c["country_code"], ln["law_name"], ln["summary_en"], ln["summary_id"], ln["source_url"], ln["last_checked"]),
-            )
 
     for p in programs:
         rdet = p.get("reward_details") or {}
@@ -571,7 +556,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "---",
         "",
         "> [!WARNING]",
-        "> **Not legal advice or authorization to test.** Always read the live official policy and applicable local laws before touching any target.",
+        "> **Always read the live official policy before touching any target.**",
         "",
         "> [!NOTE]",
         f"> As of **2026-12-08**, this directory tracks **{fmt_num(total, 'en')} entries** (**{fmt_num(total_vdp, 'en')} active VDPs & bug bounties** and **{fmt_num(total_passive, 'en')} passive reporting channels**). Policy terms were reviewed via AI + QA audit across **{fmt_num(cnt_ai, 'en')}** entries, while **{fmt_num(cnt_live, 'en')}** still require direct browser verification; human review PRs are welcome.",
@@ -680,7 +665,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "---",
         "",
         "> [!WARNING]",
-        "> **Bukan nasihat hukum dan bukan izin menguji.** Selalu baca kebijakan resmi di situs target dan patuhi hukum setempat (termasuk UU ITE di Indonesia) sebelum menguji sistem apa pun.",
+        "> **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**",
         "",
         "> [!NOTE]",
         f"> Per **2026-12-08**, direktori ini menghimpun **{fmt_num(total, 'id')} entri** (**{fmt_num(total_vdp, 'id')} VDP & bug bounty aktif** dan **{fmt_num(total_passive, 'id')} kontak pelaporan pasif**). Sebanyak **{fmt_num(cnt_ai, 'id')}** entri telah diperiksa terhadap halaman resmi dengan audit AI + QA, sedangkan **{fmt_num(cnt_live, 'id')}** entri masih memerlukan pengecekan langsung di browser; PR verifikasi manusia sangat diterima.",

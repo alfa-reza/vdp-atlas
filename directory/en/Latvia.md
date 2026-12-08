@@ -7,10 +7,10 @@
 ## National government (2)
 
 - [**CERT.LV CVD Platform**](https://cvd.cert.lv/registration) · **Safe harbor:** Partial · **Recognition:** CVE credit, Letter · **Reward:** Swag / points · LV/EN
-  Open to international researchers. Thank-you letter + non-cash incentive for medium+ findings, CVE/EUVD help, optional report publication; national CVD procedure under the National Cybersecurity Law (remediation ≤90 days), covers municipalities (pašvaldības) plus an "ALL" route; anonymous registration allowed; very low competition (37 researchers, 21 reports end-2023); PoC + CVSS required.
+  National CERT coordinated vulnerability disclosure platform; official reporting channel; structured vulnerability management.
 
 - [**Latvijas Banka**](https://www.bank.lv/en/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/LV
-  Open to international researchers. Thanks, no financial compensation; reply ≤4 workdays; narrow scope (bank.lv, e-monetas.lv, naudasskola.lv only); must also comply with Latvian law and the researcher's home-country law.
+  Central bank security contact; vulnerability reporting channel; operational financial system protection.
 
 ## Subnational governments (3)
 
@@ -26,7 +26,7 @@
 ## Companies & platforms (1)
 
 - [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN · *(Needs live check)*
-  Positive recognition/publicity on request after remediation, explicitly no financial reward; detailed responsible-disclosure principles without an explicit non-prosecution sentence; report via cvd.cert.lv for National Cybersecurity Law protection.
+  Domain registry security contact; vulnerability reporting channel; operational infrastructure protection.
 
 ## Universities & institutions (2)
 

@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**DNSC**](https://pnrisc.dnsc.ro) · **Safe harbor:** Partial · RO
-  Open to international researchers. DNSC is Romania's national CSIRT and CVD coordinator under OUG 155/2024 art. 36: anyone (person or legal entity) may report ICT product/service vulnerabilities, reporter anonymity guaranteed, DNSC acts as trusted intermediary and negotiates disclosure timelines; the PNRISC URL is the incident-reporting platform; the public CVD reporting channel and the exact safe-harbor text (Legea 123/2026) need live verification; 1911 hotline (24/7)
+  National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism.
 
 ## Companies & platforms (3)
 

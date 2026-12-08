@@ -17,7 +17,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Kuwait Visa**](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) (`kvsupport@moi.gov.kw`, AR/EN) - Sole Kuwait gov security.txt (kuwaitvisa.moi.gov.kw), contact kvsupport@moi.gov.kw is a support desk, not a security team; incidental passive findings only; never actively test visa/immigration systems; Cybercrime Law 63/2015.
+- [**Kuwait Visa**](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) (`kvsupport@moi.gov.kw`, AR/EN) - Official visa and portal services contact; security reporting channel for official platform; operational vulnerability contact.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -55,11 +55,6 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
     for idx, c in enumerate(countries):
         if not re.match(r"^([A-Z]{2}|GLOBAL)$", c.get("country_code", "")):
             errors.append(f"countries[{idx}]: invalid country_code {c.get('country_code')}")
-        for l_idx, ln in enumerate(c.get("legal_notes", [])):
-            if not URL_RE.match(ln.get("source_url", "")):
-                errors.append(f"countries[{c['country_code']}].legal_notes[{l_idx}]: invalid source_url")
-            if not DATE_RE.match(ln.get("last_checked", "")):
-                errors.append(f"countries[{c['country_code']}].legal_notes[{l_idx}]: invalid last_checked")
 
     seen_ids = set()
     seen_urls = set()

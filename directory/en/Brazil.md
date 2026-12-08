@@ -34,7 +34,7 @@
   </details>
 
 - [**Lexxen**](https://www.lexxen.com/pt-br/security) · **Safe harbor:** Explicit · **Recognition:** Letter · PT/EN
-  Lexxen security policy offering explicit safe harbor referencing Brazilian Penal Code compliance.
+  Lexxen security policy offering explicit safe harbor.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "A Lexxen nao adotara medidas judiciais ou extrajudiciais contra quem, de boa-fe: seguir esta Politica... Consideraremos a pesquisa conduzida nesses termos como acesso autorizado para os fins da legislacao aplicavel, inclusive o art. 154-A do Codigo Penal."

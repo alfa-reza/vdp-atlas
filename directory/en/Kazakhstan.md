@@ -7,7 +7,7 @@
 ## Companies & platforms (2)
 
 - [**Freedom Bank Kazakhstan Vulnerability Reporting Policy**](https://bankffin.kz/en/vulnerability-reporting-policy) · **Safe harbor:** Explicit · EN/NO
-  In scope: *.bankffin.kz, *.freedombank.kz and Freedom SuperApp/Business apps (iOS/Android). Unauthenticated testing only; no DoS, social engineering, phishing or physical testing; no post-exploitation. PGP key offered. Safe harbor says the bank will not file a law-enforcement complaint or civil claim for fair testing that complies with the policy and Kazakh law. Foreign-researcher eligibility is not restricted in the text. No HoF, no payment, no SLA beyond "quick confirmation"
+  Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.
 
 - [**Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)**](https://tumar.one/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · **Reward:** Paid bounty (per program; platform quotes an average payout of USD 1,840 over the last 30 days) · EN/RU
   Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; "wall of fame" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed.

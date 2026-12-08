@@ -10,7 +10,7 @@
   Tantangan bug bounty berbayar berkala untuk tim universitas mitra terpilih. **Batasan:** khusus tim universitas mitra terpilih.
 
 - [**PKCERT Cyber Patriot VDP**](https://pkcert.gov.pk/cyber-patriot-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Ucapan terima kasih · EN
-  Terbuka untuk peneliti internasional. Certificate of Recognition berverifikasi QR + daftar kontributor publik (114 teremediasi, 115 kontribusi); kelayakan asing terbukti (kontributor Indonesia/Malaysia di daftar resmi); ⚠️ UU PECA; hanya pengujian non-destruktif, bukti minimal; mencakup situs pemerintah & pendidikan.
+  Inisiatif VDP CERT nasional; kanal pelaporan terstruktur; kerangka penanganan kerentanan operasional.
 
 ## Perusahaan & platform (4)
 

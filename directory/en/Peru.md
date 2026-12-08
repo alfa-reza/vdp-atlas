@@ -7,7 +7,7 @@
 ## Companies & platforms (3)
 
 - [**ELOT / LotoBola**](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES · *(Needs live check)*
-  Discretionary public recognition, anonymous by default; permission-first: no non-litigation promise; Ley 30096 protects authorized testing only.
+  Lottery and digital services security contact; vulnerability reporting channel; operational security handling.
 
 - [**Koana**](https://www.koana.fit/security) · `security@koana.fit` · **Safe harbor:** Explicit · **Recognition:** Letter · ES
   Request written credit; good-faith non-litigation promise.
@@ -20,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CNSD**](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) (`incidentes@cnsd.gob.pe`, ES) - Ley 30096 protects authorized testing only, CIB-11 disclosure bill is not yet law.
+- [**CNSD**](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) (`incidentes@cnsd.gob.pe`, ES) - National Center for Digital Security coordination channel; vulnerability reporting contact; operational security coordination.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -36,13 +36,8 @@
 - [**IISc**](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Ack ≤5 workdays; recognition discretionary; request it explicitly; automated-tool findings rejected.
 
-- [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Partial · **Recognition:** Certificate, Hall of Fame · EN
+- [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Unknown · **Recognition:** Certificate, Hall of Fame · EN
   VDP published August 2026 offering Hall of Fame and certificate for valid submissions.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "Section 9 pledges not to initiate civil/criminal legal action and treats compliant research as authorized access, but states safe harbor is a statement of intent and does not constitute a legally binding waiver under the Indian IT Act 2000."
-
-  </details>
 
 - [**Layers Education**](https://layers.education/responsible-disclosure-policy) · **Safe harbor:** Explicit · EN
   Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.

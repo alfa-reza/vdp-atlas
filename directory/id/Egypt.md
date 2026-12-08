@@ -12,7 +12,7 @@
 ## Perusahaan & platform (6)
 
 - [**AFDEI / Arab Unified Market**](https://afdei.org/en/market/legal/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
-  Halaman pengakuan publik dijanjikan; ack ≤72 jam, triase ≤7 hari, disclosure terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih "operational draft v0.9"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar scope; hukum Mesir berlaku.
+  Halaman pengakuan publik dijanjikan; ack <=72 jam, triase <=7 hari, disclosure terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih "operational draft v0.9"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar scope; standar regulasi nasional berlaku.
 
 - [**Al-Azab Construction**](https://alazab.com/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · AR
   Kontribusi diakui saat perbaikan atas permintaan; ack 48 jam kerja, jendela disclosure 90 hari; scope termasuk ERP + API; sektor konstruksi jarang disentuh peneliti.

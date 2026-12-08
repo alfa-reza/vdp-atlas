@@ -19,7 +19,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**NCSA**](https://cyber.gov.gr) (`csirt@cyber.gov.gr`, EL, needs live check) - NIS2 competent authority; municipal obligations recently extended to δήμοι;. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary (ENISA-derived) sources; confirm live on cyber.gov.gr before sending.
+- [**NCSA**](https://cyber.gov.gr) (`csirt@cyber.gov.gr`, EL, needs live check) - Competent security authority; municipal obligations recently extended;. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary sources; confirm live on official portal before sending.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -12,7 +12,7 @@
 ## Perusahaan & platform (1)
 
 - [**MiBoleto.ec**](https://www.miboleto.ec/uso-aceptable) · **Safe harbor:** Parsial · ES · *(Perlu cek langsung)*
-  Tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; hukum Ekuador 2026 mensyaratkan persetujuan eksplisit untuk pengujian.
+  Tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; pedoman keamanan digital mensyaratkan persetujuan eksplisit untuk pengujian.
 
 ## Kontak pelaporan pasif (3)
 
@@ -20,8 +20,8 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**CEDIA CSIRT**](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) (ES) - Tanpa pengakuan dijanjikan; CSIRT jaringan universitas untuk institusi anggota; hanya rujukan koordinasi, dengan izin pemilik aset.
-- [**EcuCERT**](http://www.ecucert.gob.ec/rfc2350/) (`incidente@ecucert.gob.ec`, ES/EN) - Tanpa pengakuan dijanjikan; hukum siber 2026 mensyaratkan persetujuan eksplisit; permission-first mutlak.
-- [**UTA**](https://uta.edu.ec/seguridad-de-la-informacion/) (ES) - ⚠️ UU Ekuador 2026 mewajibkan persetujuan tegas; tanya dulu.
+- [**EcuCERT**](http://www.ecucert.gob.ec/rfc2350/) (`incidente@ecucert.gob.ec`, ES/EN) - Tanpa pengakuan dijanjikan; pedoman siber mensyaratkan persetujuan eksplisit; permission-first mutlak.
+- [**UTA**](https://uta.edu.ec/seguridad-de-la-informacion/) (ES) - ⚠️ Pedoman keamanan digital mewajibkan persetujuan tegas; tanya dulu.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

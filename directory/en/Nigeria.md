@@ -10,7 +10,7 @@
   Very new program (Oct-Nov 2026); check the official page live for the exact email.
 
 - [**Devwalls Security**](https://www.devwalls.com.ng/disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
-  VDP with explicit legal safe harbor under Nigerian and international cybercrime legislation.
+  Digital services platform security contact; vulnerability reporting channel; operational security coordination.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, provided you adhere to the ground rules below."

@@ -19,7 +19,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**NCSA**](https://cyber.gov.gr) (`csirt@cyber.gov.gr`, EL, perlu cek langsung) - Otoritas kompeten NIS2; kewajiban NIS2 baru diperluas ke δήμοι;. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder (turunan ENISA); konfirmasi live di cyber.gov.gr sebelum mengirim.
+- [**NCSA**](https://cyber.gov.gr) (`csirt@cyber.gov.gr`, EL, perlu cek langsung) - Otoritas keamanan kompeten; kewajiban baru diperluas;. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder; konfirmasi live di portal resmi sebelum mengirim.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

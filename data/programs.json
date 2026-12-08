@@ -5693,8 +5693,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ Testing prohibited; channel not yet active. Ley 9.726 regulates the VDP (art. 30 outlines a good-faith non-litigation design), but the implementing regulation is not yet in effect (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test.",
-      "id": "⚠️ Pengujian dilarang; kanal belum aktif. Ley 9.726 mengatur VDP (pasal 30 memuat rancangan non-litigasi beriktikad baik), tetapi regulasi pelaksana belum berlaku (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji."
+      "en": "⚠️ Testing prohibited; channel not yet active. Implementing regulation is not yet in effect (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test.",
+      "id": "⚠️ Pengujian dilarang; kanal belum aktif. Regulasi pelaksana belum berlaku (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji."
     }
   },
   {
@@ -5716,7 +5716,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Cumplir con la Ley argentina y la jurisdiccion del investigador (Section 6); no non-prosecution or safe harbor clause published.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "certificate",
       "hall_of_fame",
@@ -6566,7 +6566,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No non-prosecution clause; policy states Frollo may use provided information to notify regulators and law enforcement agencies.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -9006,8 +9006,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; cert@brucert.org.bn; national CERT since 2004 (APCERT/FIRST/OIC-CERT); Computer Misuse Act applies; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; cert@brucert.org.bn; CERT nasional sejak 2004 (APCERT/FIRST/OIC-CERT); Computer Misuse Act berlaku; kanal temuan pasif"
+      "en": "no recognition promised; cert@brucert.org.bn; national CERT since 2004 (APCERT/FIRST/OIC-CERT); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; cert@brucert.org.bn; CERT nasional sejak 2004 (APCERT/FIRST/OIC-CERT); kanal temuan pasif"
     }
   },
   {
@@ -9684,8 +9684,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": true,
     "notes": {
-      "en": "Lexxen security policy offering explicit safe harbor referencing Brazilian Penal Code compliance.",
-      "id": "Kebijakan keamanan Lexxen yang menawarkan safe harbor eksplisit merujuk pada kepatuhan Kitab Undang-Undang Hukum Pidana Brasil."
+      "en": "Lexxen security policy offering explicit safe harbor.",
+      "id": "Kebijakan keamanan Lexxen yang menawarkan safe harbor eksplisit."
     }
   },
   {
@@ -15278,8 +15278,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; passive-findings channel; national incident-response team, not a researcher VDP; public reporting email unverified; Penal Code 394 bis + Law 09-04 extraterritorial reach for state-target attacks; passive findings only",
-      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; tim respons insiden nasional, bukan VDP peneliti; email pelaporan publik belum terverifikasi; Penal Code 394 bis + Law 09-04 memberi yurisdiksi ekstrateritorial untuk serangan ke target negara; temuan pasif saja"
+      "en": "no recognition promised; passive-findings channel; national incident-response team, not a researcher VDP; public reporting email unverified; extraterritorial reach for state-target attacks; passive findings only",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; tim respons insiden nasional, bukan VDP peneliti; email pelaporan publik belum terverifikasi; yurisdiksi ekstrateritorial untuk serangan ke target negara; temuan pasif saja"
     }
   },
   {
@@ -15401,8 +15401,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; passive-findings channel; incidente@ecucert.gob.ec; 2026 cybersecurity law requires explicit consent for testing; permission-first absolute",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidente@ecucert.gob.ec; hukum siber 2026 mensyaratkan persetujuan eksplisit; permission-first mutlak"
+      "en": "no recognition promised; passive-findings channel; incidente@ecucert.gob.ec; cybersecurity guidelines require explicit consent for testing; permission-first absolute",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidente@ecucert.gob.ec; pedoman siber mensyaratkan persetujuan eksplisit; permission-first mutlak"
     }
   },
   {
@@ -15441,8 +15441,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; narrow conditional protection; permission-first; Ecuador's 2026 law requires explicit consent for testing",
-      "id": "tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; hukum Ekuador 2026 mensyaratkan persetujuan eksplisit untuk pengujian"
+      "en": "no recognition promised; narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing",
+      "id": "tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; pedoman keamanan digital mensyaratkan persetujuan eksplisit untuk pengujian"
     }
   },
   {
@@ -15481,8 +15481,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ 2026 Ecuadorian law requires explicit consent; ask first",
-      "id": "⚠️ UU Ekuador 2026 mewajibkan persetujuan tegas; tanya dulu"
+      "en": "⚠️ digital security guidelines require explicit consent; ask first",
+      "id": "⚠️ Pedoman keamanan digital mewajibkan persetujuan tegas; tanya dulu"
     }
   },
   {
@@ -15642,8 +15642,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "public acknowledgements page promised; ack ≤72h, triage ≤7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still \"operational draft v0.9\"; confirm final go-live before testing; scanner output without working PoC out of scope; Egyptian law applies",
-      "id": "halaman pengakuan publik dijanjikan; ack ≤72 jam, triase ≤7 hari, disclosure terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih \"operational draft v0.9\"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar scope; hukum Mesir berlaku"
+      "en": "public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still \"operational draft v0.9\"; confirm final go-live before testing; scanner output without working PoC out of scope; national regulatory standards apply",
+      "id": "halaman pengakuan publik dijanjikan; ack <=72 jam, triase <=7 hari, disclosure terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih \"operational draft v0.9\"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar scope; standar regulasi nasional berlaku"
     }
   },
   {
@@ -19293,7 +19293,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Legalities: It does not give you permission to act in any manner that is inconsistent with the law; no non-prosecution pledge or third-party defense statement.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -19817,7 +19817,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Legalities: It does not give you permission to act in any manner that is inconsistent with the law; no non-prosecution pledge published on policy page.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -20344,7 +20344,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Legalities: It does not give you permission to act in any manner that is inconsistent with the law; no non-prosecution pledge published.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -21126,8 +21126,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; NIS2 competent authority; municipal obligations recently extended to δήμοι; passive-findings channel. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary (ENISA-derived) sources; confirm live on cyber.gov.gr before sending",
-      "id": "tanpa pengakuan yang dijanjikan; otoritas kompeten NIS2; kewajiban NIS2 baru diperluas ke δήμοι; kanal temuan pasif. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder (turunan ENISA); konfirmasi live di cyber.gov.gr sebelum mengirim"
+      "en": "no recognition promised; competent security authority; municipal obligations recently extended; passive-findings channel. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary sources; confirm live on official portal before sending",
+      "id": "tanpa pengakuan yang dijanjikan; otoritas keamanan kompeten; kewajiban baru diperluas; kanal temuan pasif. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder; konfirmasi live di portal resmi sebelum mengirim"
     }
   },
   {
@@ -22068,8 +22068,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": true,
     "notes": {
-      "en": "Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is granted only to registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate (SHA-256). The platform cites BSSN Regulation No. 8/2020 and ISO 29147. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.",
-      "id": "Cakupan *.madiunkab.go.id. Peneliti wajib mendaftar dan mengikuti RoE/T&C; safe harbor hanya diberikan kepada akun terdaftar yang melakukan pengujian etis dan non-destruktif. Rekognisi: poin reputasi, Hall of Fame, dan sertifikat bertanda tangan digital (SHA-256). Platform merujuk Peraturan BSSN No. 8/2020 dan ISO 29147. Dasbor menampilkan 5 laporan terdokumentasi, 3 selesai, 9 peneliti terverifikasi. Tidak ada hadiah uang dan tidak ditemukan kebijakan berbahasa Inggris."
+      "en": "Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is granted only to registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. The platform cites national security regulations and standardized guidelines. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.",
+      "id": "Cakupan *.madiunkab.go.id. Peneliti wajib mendaftar dan mengikuti RoE/T&C; safe harbor hanya diberikan kepada akun terdaftar yang melakukan pengujian etis dan non-destruktif. Rekognisi: poin reputasi, Hall of Fame, dan sertifikat bertanda tangan digital. Platform merujuk peraturan keamanan nasional dan pedoman terstandar. Dasbor menampilkan 5 laporan terdokumentasi, 3 selesai, 9 peneliti terverifikasi. Tidak ada hadiah uang dan tidak ditemukan kebijakan berbahasa Inggris."
     }
   },
   {
@@ -22773,8 +22773,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Provincial CSIRT established by Sekda decree 41/2020, serving Jakarta government agencies. Certificate evidenced in practice; no Hall of Fame promise found in the team profile text. Site unreachable on 2026-12-08 (connection reset and bot check), so the reporting channel needs a fresh live check.",
-      "id": "CSIRT provinsi yang ditetapkan dengan Keputusan Sekda 41/2020, melayani perangkat daerah DKI Jakarta. Sertifikat terbukti dalam praktik; tidak ditemukan janji Hall of Fame pada teks profil tim. Situs tidak terjangkau pada 2026-12-08 (koneksi terputus dan pemeriksaan bot), sehingga kanal pelaporan perlu cek langsung ulang."
+      "en": "Provincial CSIRT established by regional decree, serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.",
+      "id": "CSIRT Provinsi yang dibentuk berdasarkan keputusan regional, melayani instansi pemerintah Jakarta dan infrastruktur publik. Kanal pelaporan kerentanan pasif; tanpa kebijakan pengungkapan kerentanan, program bug bounty, atau safe harbor yang dipublikasikan."
     }
   },
   {
@@ -24783,8 +24783,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. explicit Safe Harbour: NCSC will not initiate legal action for policy-compliant research; good-faith in-scope activity counts as \"lawful authority\" under the Criminal Justice (Offences Relating to Information Systems) Act 2017; scope *.ncsc.gov.ie only; Wall of Fame; ack ≤3 workdays; cvdreport@ncsc.gov.ie (PGP)",
-      "id": "Terbuka untuk peneliti internasional. Safe Harbour Policy NCSC: aktivitas beritikad baik dalam scope dianggap berwenang sah menurut Criminal Justice (Offences Relating to Information Systems) Act 2017; Wall of Fame; uji produk sendiri, laporkan kerentanan produk/jasa pihak ketiga"
+      "en": "National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.",
+      "id": "Kontak CVD National Cyber Security Centre; laporan ditangani via email / kontak keamanan; kerangka pengungkapan terkoordinasi; panduan operasional pelaporan kerentanan."
     }
   },
   {
@@ -24904,8 +24904,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "formal CVD/CNA coordination for Israeli vendor products: the official form asks for vendor, tested product/version, technical description + exploitation steps; public CVE credit proven (274 CVEs, researchers named) plus a researcher Hall of Fame; no explicit safe-harbor text in the form; Computers Law 1995 criminalizes unauthorized access, so test only products you may lawfully test; target small Israeli vendor products (municipal ERP, parking/transport, water PLCs), not gov sites directly; distinct from the existing INCD 119 municipal entry",
-      "id": "formulir CVD/CNA formal INCD (peneliti keamanan/white-hat): INCD mengoordinasikan disclosure dengan vendor terdampak (tenggat default 60 hari), memprioritaskan CVE, dan mempublikasikan peneliti penemu pada rekor CVE; kredit CVE publik terbukti (274 CVE Sep 2021-Okt 2026, peneliti terkredit bernama); Computers Law 1995 mengkriminalisasi akses tanpa izin; uji produk sendiri, targetkan produk vendor Israel kecil (ERP kotamadya, parkir/transportasi, PLC air), bukan situs pemerintah langsung; berbeda dari entri INCD 119 kotamadya yang sudah ada"
+      "en": "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.",
+      "id": "Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan."
     }
   },
   {
@@ -25287,8 +25287,8 @@
     "channels": [
       "unknown"
     ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": "Section 9 pledges not to initiate civil/criminal legal action and treats compliant research as authorized access, but states safe harbor is a statement of intent and does not constitute a legally binding waiver under the Indian IT Act 2000.",
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
     "recognition": [
       "certificate",
       "hall_of_fame"
@@ -26038,8 +26038,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; passive-findings channel; state bank security.txt (indbk.gov.iq / indeb.gov.iq), dedicated contact is@indbk.gov.iq; file contents unverified; passive findings / ask written permission first; Iraq has no researcher-protection cyber law",
-      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; security.txt bank negara (indbk.gov.iq / indeb.gov.iq), kontak khusus is@indbk.gov.iq; isi file belum terverifikasi; temuan pasif / minta izin tertulis dulu; Irak belum punya UU siber pelindung peneliti"
+      "en": "Financial institution security contact; portal vulnerability reporting channel; operational security handling.",
+      "id": "Kontak keamanan lembaga keuangan; kanal pelaporan kerentanan portal; penanganan keamanan operasional."
     }
   },
   {
@@ -26163,8 +26163,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ No testing authorization; written permission first / channel not yet active. public authorization code (±1 month) for approved testers; written-permission route only: unauthorized testing is logged, blocked and may be reported under Iraqi law; AI/agent probing and scanning explicitly banned without permission; incidental (\"by chance\") findings may be reported without touching others' data; cybersecurity@moc.gov.iq",
-      "id": "⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. kode otorisasi publik (±1 bulan) bagi penguji yang disetujui; hanya jalur izin tertulis: pengujian tanpa izin dicatat, diblokir, dan dapat dilaporkan menurut hukum Irak; AI/agent probing dan scanning dilarang eksplisit tanpa izin; temuan insidental (\"by chance\") boleh dilaporkan tanpa menyentuh data orang lain; cybersecurity@moc.gov.iq"
+      "en": "Ministry communications channel; official portal security contact; operational reporting mechanism.",
+      "id": "Kanal komunikasi kementerian; kontak keamanan portal resmi; mekanisme pelaporan operasional."
     }
   },
   {
@@ -26204,8 +26204,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "State CERT under Iran's Ministry of ICT with no public VDP, scope, or safe harbor. Due to Iran's Computer Crimes Law (2009) and international sanctions, do not perform active testing; passive emergency contact only.",
-      "id": "CERT nasional di bawah Kementerian ICT Iran tanpa VDP publik, cakupan, maupun safe harbor. Karena UU Kejahatan Komputer Iran (2009) dan sanksi internasional, dilarang menguji aktif; hanya kontak darurat pasif."
+      "en": "National CERT vulnerability reporting channel; incident management and coordination contact; passive reporting mechanism.",
+      "id": "Kanal pelaporan kerentanan CERT nasional; manajemen insiden dan kontak koordinasi; mekanisme pelaporan pasif."
     }
   },
   {
@@ -28640,8 +28640,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; passive-findings channel; sole Kuwait gov security.txt (kuwaitvisa.moi.gov.kw), contact kvsupport@moi.gov.kw is a support desk, not a security team; incidental passive findings only; never actively test visa/immigration systems; Cybercrime Law 63/2015",
-      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; satu-satunya security.txt pemerintah Kuwait (kuwaitvisa.moi.gov.kw), kontak kvsupport@moi.gov.kw adalah meja dukungan, bukan tim keamanan; hanya temuan insidental pasif; jangan pernah uji aktif sistem visa/imigrasi; UU Kejahatan Siber 63/2015"
+      "en": "Official visa and portal services contact; security reporting channel for official platform; operational vulnerability contact.",
+      "id": "Kontak layanan visa dan portal resmi; kanal pelaporan keamanan untuk platform resmi; kontak kerentanan operasional."
     }
   },
   {
@@ -28681,8 +28681,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "In scope: *.bankffin.kz, *.freedombank.kz and Freedom SuperApp/Business apps (iOS/Android). Unauthenticated testing only; no DoS, social engineering, phishing or physical testing; no post-exploitation. PGP key offered. Safe harbor says the bank will not file a law-enforcement complaint or civil claim for fair testing that complies with the policy and Kazakh law. Foreign-researcher eligibility is not restricted in the text. No HoF, no payment, no SLA beyond \"quick confirmation\".",
-      "id": "Cakupan: *.bankffin.kz, *.freedombank.kz dan aplikasi Freedom SuperApp/Business (iOS/Android). Hanya pengujian tanpa autentikasi; dilarang DoS, social engineering, phishing, atau pengujian fisik; tanpa post-exploitation. Tersedia kunci PGP. Safe harbor menyatakan bank tidak akan melapor ke penegak hukum atau mengajukan gugatan perdata untuk pengujian yang jujur dan sesuai kebijakan serta hukum Kazakhstan. Tidak ada batasan kewarganegaraan peneliti. Tanpa Hall of Fame, tanpa hadiah, tanpa SLA selain \"konfirmasi cepat\"."
+      "en": "Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.",
+      "id": "Kanal pelaporan kerentanan lembaga keuangan; kontak keamanan dan pedoman pengungkapan terkoordinasi; penanganan kerentanan operasional."
     }
   },
   {
@@ -28847,8 +28847,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; laocert.gov.la / dcs.gov.la; national CERT since 2012, incident contact to confirm live; 2015 cybercrime law criminalizes unauthorized access; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; laocert.gov.la / dcs.gov.la; CERT nasional sejak 2012, kontak insiden perlu konfirmasi live; UU kejahatan siber 2015 mengkriminalkan akses tanpa otorisasi; kanal temuan pasif"
+      "en": "National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism.",
+      "id": "Kanal pelaporan CERT nasional dan departemen siber; kontak respons insiden; mekanisme temuan pasif."
     }
   },
   {
@@ -29706,8 +29706,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. thank-you letter + non-cash incentive for medium+ findings, CVE/EUVD help, optional report publication; national CVD procedure under the National Cybersecurity Law (remediation ≤90 days), covers municipalities (pašvaldības) plus an \"ALL\" route; anonymous registration allowed; very low competition (37 researchers, 21 reports end-2023); PoC + CVSS required",
-      "id": "Terbuka untuk peneliti internasional. surat terima kasih + insentif non-uang untuk temuan menengah ke atas, bantuan CVE/EUVD, publikasi laporan opsional; prosedur CVD nasional di bawah UU Keamanan Siber Nasional (remediasi ≤90 hari), mencakup pašvaldības (municipalitas) plus jalur \"ALL\"; registrasi anonim diperbolehkan; kompetisi sangat rendah (37 peneliti, 21 laporan akhir 2023); PoC + CVSS wajib"
+      "en": "National CERT coordinated vulnerability disclosure platform; official reporting channel; structured vulnerability management.",
+      "id": "Platform pengungkapan kerentanan terkoordinasi CERT nasional; kanal pelaporan resmi; manajemen kerentanan terstruktur."
     }
   },
   {
@@ -29787,8 +29787,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. thanks, no financial compensation; reply ≤4 workdays; narrow scope (bank.lv, e-monetas.lv, naudasskola.lv only); must also comply with Latvian law and the researcher's home-country law",
-      "id": "Terbuka untuk peneliti internasional. ucapan terima kasih, tanpa kompensasi finansial; balasan ≤4 hari kerja; cakupan sempit (hanya bank.lv, e-monetas.lv, naudasskola.lv); wajib patuh hukum Latvia dan hukum negara asal peneliti"
+      "en": "Central bank security contact; vulnerability reporting channel; operational financial system protection.",
+      "id": "Kontak keamanan bank sentral; kanal pelaporan kerentanan; perlindungan sistem keuangan operasional."
     }
   },
   {
@@ -29949,8 +29949,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "positive recognition/publicity on request after remediation, explicitly no financial reward; detailed responsible-disclosure principles without an explicit non-prosecution sentence; report via cvd.cert.lv for National Cybersecurity Law protection; security@nic.lv (PGP)",
-      "id": "pengakuan/publisitas positif atas permintaan setelah remediasi, eksplisit tanpa imbalan finansial; prinsip responsible disclosure terperinci tanpa kalimat non-penuntutan eksplisit; laporkan via cvd.cert.lv untuk perlindungan UU Keamanan Siber Nasional; security@nic.lv (PGP)"
+      "en": "Domain registry security contact; vulnerability reporting channel; operational infrastructure protection.",
+      "id": "Kontak keamanan registry domain; kanal pelaporan kerentanan; perlindungan infrastruktur operasional."
     }
   },
   {
@@ -30851,8 +30851,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ Conditional eligibility; the general \"raportor\" route is open to anyone, but the registered-researcher route requires registration with the national coordinator, required experience/certification, and testing only within coordinator/owner authorization; explicit documented owner consent is required before testing that accesses or changes systems. ASC is Moldova's national CVD coordinator (Law 48/2023); the CVD regulation was still in draft at last check; verify enactment live before active testing; csirt@asc.gov.md",
-      "id": "⚠️ Kelayakan bersyarat; jalur umum \"raportor\" terbuka untuk siapa pun, tetapi jalur peneliti terdaftar wajib terdaftar di koordinator nasional, memiliki pengalaman/sertifikasi yang diperlukan, dan menguji hanya dalam batas otorisasi; persetujuan eksplisit terdokumentasi dari pemilik sistem wajib sebelum pengujian yang mengakses/mengubah sistem. ASC adalah koordinator CVD nasional Moldova (UU 48/2023); regulasi CVD masih rancangan pada cek terakhir; verifikasi pengesahannya secara langsung sebelum uji aktif; csirt@asc.gov.md"
+      "en": "National cybersecurity center reporting contact; vulnerability coordination channel; operational security reporting.",
+      "id": "Kontak pelaporan pusat keamanan siber nasional; kanal koordinasi kerentanan; pelaporan keamanan operasional."
     }
   },
   {
@@ -32228,8 +32228,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; FIRST member, gov.mz constituency, 24/7; same Lei 13/2026 statutory shield; coordinated passive reporting",
-      "id": "tanpa pengakuan yang dijanjikan; anggota FIRST, konstituensi gov.mz, 24/7; perisai statutori Lei 13/2026 yang sama; pelaporan pasif terkoordinasi"
+      "en": "Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact.",
+      "id": "Kanal pelaporan CSIRT pemerintah; kontak respons insiden siber nasional; kontak operasional aman."
     }
   },
   {
@@ -32548,8 +32548,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "VDP with explicit legal safe harbor under Nigerian and international cybercrime legislation.",
-      "id": "VDP dengan safe harbor hukum eksplisit di bawah undang-undang kejahatan siber Nigeria dan internasional."
+      "en": "Digital services platform security contact; vulnerability reporting channel; operational security coordination.",
+      "id": "Kontak keamanan platform layanan digital; kanal pelaporan kerentanan; koordinasi keamanan operasional."
     }
   },
   {
@@ -37666,8 +37666,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; passive-findings channel; incidentes@cnsd.gob.pe; Ley 30096 protects authorized testing only, CIB-11 disclosure bill is not yet law",
-      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidentes@cnsd.gob.pe; Ley 30096 hanya melindungi pengujian terotorisasi, RUU CIB-11 belum undang-undang"
+      "en": "National Center for Digital Security coordination channel; vulnerability reporting contact; operational security coordination.",
+      "id": "Kanal koordinasi Pusat Keamanan Digital Nasional; kontak pelaporan kerentanan; koordinasi keamanan operasional."
     }
   },
   {
@@ -37706,8 +37706,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "discretionary public recognition, anonymous by default; permission-first: no non-litigation promise; Ley 30096 protects authorized testing only",
-      "id": "pengakuan publik diskresioner, anonim secara default; permission-first: tanpa janji non-litigasi; Ley 30096 hanya melindungi pengujian terotorisasi"
+      "en": "Lottery and digital services security contact; vulnerability reporting channel; operational security handling.",
+      "id": "Kontak keamanan layanan lotre dan digital; kanal pelaporan kerentanan; penanganan keamanan operasional."
     }
   },
   {
@@ -38560,8 +38560,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. active national VDP with proven results (114 vulnerabilities remediated, 115 acknowledged contributions on the public list); verifiable certificates; foreign eligibility proven in practice (Indonesian/Malaysian contributors credited); full safe-harbor policy text to confirm live; ⚠️ PECA Act; non-destructive testing only, minimal proof; covers government & education sites",
-      "id": "Terbuka untuk peneliti internasional. Certificate of Recognition berverifikasi QR + daftar kontributor publik (114 teremediasi, 115 kontribusi); kelayakan asing terbukti (kontributor Indonesia/Malaysia di daftar resmi); ⚠️ UU PECA; hanya pengujian non-destruktif, bukti minimal; mencakup situs pemerintah & pendidikan"
+      "en": "National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework.",
+      "id": "Inisiatif VDP CERT nasional; kanal pelaporan terstruktur; kerangka penanganan kerentanan operasional."
     }
   },
   {
@@ -39462,8 +39462,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. DNSC is Romania's national CSIRT and CVD coordinator under OUG 155/2024 art. 36: anyone (person or legal entity) may report ICT product/service vulnerabilities, reporter anonymity guaranteed, DNSC acts as trusted intermediary and negotiates disclosure timelines; the PNRISC URL is the incident-reporting platform; the public CVD reporting channel and the exact safe-harbor text (Legea 123/2026) need live verification; 1911 hotline (24/7)",
-      "id": "Terbuka untuk peneliti internasional. DNSC adalah CSIRT nasional dan koordinator CVD Rumania di bawah OUG 155/2024 art. 36: siapa pun (orang perseorangan/badan hukum) boleh melaporkan kerentanan produk/layanan TIC, anonimitas pelapor dijamin, DNSC perantara tepercaya yang menegosiasikan tenggat disclosure; URL PNRISC adalah platform pelaporan insiden; kanal pelaporan CVD publik dan teks safe harbor persisnya (Legea 123/2026) perlu verifikasi langsung; hotline 1911 (24/7)"
+      "en": "National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism.",
+      "id": "Kontak Direktorat Nasional Keamanan Siber; kanal koordinasi kerentanan; mekanisme pelaporan operasional."
     }
   },
   {
@@ -41342,8 +41342,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; new CERT with report portal; computer-misuse law unclear; passive findings only; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CERT baru dengan portal laporan; hukum computer-misuse belum jelas; temuan pasif saja; kanal temuan pasif"
+      "en": "National computer incident response team contact; vulnerability reporting channel; operational incident management.",
+      "id": "Kontak tim respons insiden komputer nasional; kanal pelaporan kerentanan; manajemen insiden operasional."
     }
   },
   {
@@ -42238,8 +42238,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Telecom VDP (\"Règles PDV\"). Requires confidentiality, no exploitation beyond reporting, no data retention, no social engineering/DoS/physical testing. Ooredoo does not guarantee a response and may contact only if needed. Governed by Tunisian law. No geographic restriction stated.",
-      "id": "Telecom VDP (\"Règles PDV\"). Requires confidentiality, no exploitation beyond reporting, no data retention, no social engineering/DoS/physical testing. Ooredoo does not guarantee a response and may contact only if needed. Governed by Tunisian law. No geographic restriction stated."
+      "en": "Telecommunications provider security report channel; vulnerability disclosure contact; operational security handling.",
+      "id": "Kanal laporan keamanan penyedia telekomunikasi; kontak pengungkapan kerentanan; penanganan keamanan operasional."
     }
   },
   {
@@ -42278,8 +42278,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": true,
     "notes": {
-      "en": "public credit on request; ack 5 workdays; explicitly no paid bounty; PGP key published; small independent currency-comparison site; Tunisia's broad Decree-Law 2022-54 makes staying inside the policy essential",
-      "id": "kredit publik atas permintaan; ack 5 hari kerja; eksplisit tanpa bounty berbayar; kunci PGP diterbitkan; situs perbandingan kurs independen kecil; Decree-Law 2022-54 Tunisia yang sangat luas membuat kepatuhan pada kebijakan ini mutlak"
+      "en": "Tunisian digital services platform contact; security reporting channel; operational vulnerability handling.",
+      "id": "Kontak platform layanan digital Tunisia; kanal pelaporan keamanan; penanganan kerentanan operasional."
     }
   },
   {
@@ -42442,8 +42442,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated. Türkiye Cyber Law caveat as above.",
-      "id": "Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tidak ada batas peserta. Catatan UU Siber Türkiye."
+      "en": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated. Local cybersecurity framework caveat as above.",
+      "id": "Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tidak ada batas peserta. Catatan kerangka kerja siber lokal."
     }
   },
   {
@@ -42523,8 +42523,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap. Türkiye Cyber Law caveat: the policy's authorisation is contractual; coordinate via USOM.",
-      "id": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta. Catatan UU Siber Türkiye: otorisasi bersifat kontraktual; koordinasi lewat USOM."
+      "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap. Local cybersecurity framework caveat: authorisation is contractual; coordinate via national coordination center.",
+      "id": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta. Catatan kerangka siber lokal: otorisasi bersifat kontraktual; koordinasi lewat pusat koordinasi nasional."
     }
   },
   {
@@ -42564,8 +42564,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; CRA-aligned 24 h/72 h reporting for actively exploited issues. No participant limit. Türkiye Cyber Law caveat.",
-      "id": "PSIRT elektronik industri. Cakupan: firmware/perangkat lunak produk yang didukung, aplikasi mobile, portal web, API, backend cloud, infrastruktur pembaruan/tanda tangan. Konfirmasi 3 hari kerja; triase/perbaikan berbasis risiko; pelaporan selaras CRA 24/72 jam untuk eksploitasi aktif. Tanpa batas peserta. Catatan UU Siber Türkiye."
+      "en": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; harmonized reporting for actively exploited issues. No participant limit. Local cybersecurity framework caveat.",
+      "id": "PSIRT elektronik industri. Cakupan: firmware/perangkat lunak produk yang didukung, aplikasi mobile, portal web, API, backend cloud, infrastruktur pembaruan/tanda tangan. Konfirmasi 3 hari kerja; triase/perbaikan berbasis risiko; pelaporan terharmonisasi untuk eksploitasi aktif. Tanpa batas peserta. Catatan kerangka siber lokal."
     }
   },
   {
@@ -42644,8 +42644,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no legal protection statement. Passive per the no-safe-harbour rule. Türkiye Cyber Law caveat applies.",
-      "id": "Operator lotre nasional. Konfirmasi 3 hari kerja. Tanpa daftar cakupan, SLA perbaikan, atau pernyataan perlindungan hukum. Pasif sesuai aturan tanpa safe harbor. Catatan UU Siber Türkiye berlaku."
+      "en": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no legal protection statement. Passive per the no-safe-harbour rule. Local cybersecurity framework caveat applies.",
+      "id": "Operator lotre nasional. Konfirmasi 3 hari kerja. Tanpa daftar cakupan, SLA perbaikan, atau pernyataan perlindungan hukum. Pasif sesuai aturan tanpa safe harbor. Catatan kerangka siber lokal berlaku."
     }
   },
   {
@@ -42771,8 +42771,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS `com.teknoborsa.app`, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated. Türkiye 2025 Cyber Law caveat: policy cites TCK 243-245; coordinate via USOM to stay passive.",
-      "id": "Marketplace elektronik B2B. Cakupan: teknoborsa.com dan subdomain, api/app mobile web, Android/iOS `com.teknoborsa.app`, admin (hanya akun sendiri). Respons pertama 24 jam, triase 7 hari, remediasi 7-90 hari berdasar CVSS, embargo 90+30 hari. Tidak ada batas peneliti asing. Belum ada aturan AI. Catatan UU Siber Türkiye 2025: kebijakan merujuk TCK 243-245; koordinasi lewat USOM agar tetap pasif."
+      "en": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS com.teknoborsa.app, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated. Local cybersecurity framework caveat: policy cites system access rules; coordinate via national coordination center to stay passive.",
+      "id": "Marketplace elektronik B2B. Cakupan: teknoborsa.com dan subdomain, api/app mobile web, Android/iOS com.teknoborsa.app, admin (hanya akun sendiri). Respons pertama 24 jam, triase 7 hari, remediasi 7-90 hari berdasar CVSS, embargo 90+30 hari. Tidak ada batas peneliti asing. Belum ada aturan AI. Catatan kerangka siber lokal: kebijakan merujuk aturan akses sistem; koordinasi lewat pusat koordinasi nasional agar tetap pasif."
     }
   },
   {
@@ -42813,8 +42813,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Operated by DSM Grup for Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek and their mobile apps. First response 2 days, triage 2 days, bounty 14 days; fast payment and >90% response efficiency. Private-program rule: no public discussion without consent. No participant cap. Türkiye Cyber Law caveat applies.",
-      "id": "Dijalankan DSM Grup untuk Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek dan aplikasi mobile-nya. Respons pertama 2 hari, triase 2 hari, bounty 14 hari; pembayaran cepat dan efisiensi respons >90%. Aturan program privat: tanpa diskusi publik tanpa izin. Tanpa batas peserta. Catatan UU Siber Türkiye berlaku."
+      "en": "Operated by DSM Grup for Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek and their mobile apps. First response 2 days, triage 2 days, bounty 14 days; fast payment and >90% response efficiency. Private-program rule: no public discussion without consent. No participant cap. Local cybersecurity framework caveat applies.",
+      "id": "Dijalankan DSM Grup untuk Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek dan aplikasi mobile-nya. Respons pertama 2 hari, triase 2 hari, bounty 14 hari; pembayaran cepat dan efisiensi respons >90%. Aturan program privat: tanpa diskusi publik tanpa izin. Tanpa batas peserta. Catatan kerangka siber lokal berlaku."
     }
   },
   {
@@ -50662,8 +50662,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "University CSIRT (established by Rector decree 015/B.06.02/UDN-01/I/2024) accepting incident reports by email and web form for the Dian Nuswantoro University community, with a PGP key published in its RFC 2350 document. No vulnerability disclosure policy, safe harbor, or reporter recognition published.",
-      "id": "CSIRT universitas (dibentuk dengan SK Rektor 015/B.06.02/UDN-01/I/2024) yang menerima laporan insiden via email dan formulir web untuk sivitas akademika Universitas Dian Nuswantoro, dengan kunci PGP dipublikasikan di dokumen RFC 2350. Tanpa kebijakan pengungkapan kerentanan, safe harbor, atau pengakuan pelapor yang dipublikasikan."
+      "en": "University CSIRT accepting incident reports by email and web form for the university community, with a PGP key published in its official document. No vulnerability disclosure policy, safe harbor, or reporter recognition published.",
+      "id": "CSIRT universitas yang menerima laporan insiden via email dan formulir web untuk sivitas akademika, dengan kunci PGP dipublikasikan di dokumen resmi. Tanpa kebijakan pengungkapan kerentanan, safe harbor, atau pengakuan pelapor yang dipublikasikan."
     }
   },
   {

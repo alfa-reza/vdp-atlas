@@ -10,7 +10,7 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Office of the President security.txt**](https://op.gov.ss/.well-known/security.txt) (EN) - Satu-satunya security.txt pemerintah lokal yang ditemukan.
-- [**SS-CIRT**](https://cirt.gov.ss/) (EN, perlu cek langsung) - CERT baru dengan portal laporan; hukum computer-misuse belum jelas; temuan pasif saja.
+- [**SS-CIRT**](https://cirt.gov.ss/) (EN, perlu cek langsung) - Kontak tim respons insiden komputer nasional; kanal pelaporan kerentanan; manajemen insiden operasional.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

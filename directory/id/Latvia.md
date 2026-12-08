@@ -7,10 +7,10 @@
 ## Pemerintah pusat (2)
 
 - [**CERT.LV CVD Platform**](https://cvd.cert.lv/registration) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE, Surat apresiasi · **Imbalan:** Suvenir / poin · LV/EN
-  Terbuka untuk peneliti internasional. Surat terima kasih + insentif non-uang untuk temuan menengah ke atas, bantuan CVE/EUVD, publikasi laporan opsional; prosedur CVD nasional di bawah UU Keamanan Siber Nasional (remediasi ≤90 hari), mencakup pašvaldības (municipalitas) plus jalur "ALL"; registrasi anonim diperbolehkan; kompetisi sangat rendah (37 peneliti, 21 laporan akhir 2023); PoC + CVSS wajib.
+  Platform pengungkapan kerentanan terkoordinasi CERT nasional; kanal pelaporan resmi; manajemen kerentanan terstruktur.
 
 - [**Latvijas Banka**](https://www.bank.lv/en/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/LV
-  Terbuka untuk peneliti internasional. Ucapan terima kasih, tanpa kompensasi finansial; balasan ≤4 hari kerja; cakupan sempit (hanya bank.lv, e-monetas.lv, naudasskola.lv); wajib patuh hukum Latvia dan hukum negara asal peneliti.
+  Kontak keamanan bank sentral; kanal pelaporan kerentanan; perlindungan sistem keuangan operasional.
 
 ## Pemerintah daerah (3)
 
@@ -26,7 +26,7 @@
 ## Perusahaan & platform (1)
 
 - [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
-  Pengakuan/publisitas positif atas permintaan setelah remediasi, eksplisit tanpa imbalan finansial; prinsip responsible disclosure terperinci tanpa kalimat non-penuntutan eksplisit; laporkan via cvd.cert.lv untuk perlindungan UU Keamanan Siber Nasional.
+  Kontak keamanan registry domain; kanal pelaporan kerentanan; perlindungan infrastruktur operasional.
 
 ## Universitas & institusi (2)
 

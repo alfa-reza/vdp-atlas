@@ -12,7 +12,7 @@
 ## Companies & platforms (6)
 
 - [**AFDEI / Arab Unified Market**](https://afdei.org/en/market/legal/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
-  Public acknowledgements page promised; ack ≤72h, triage ≤7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still "operational draft v0.9"; confirm final go-live before testing; scanner output without working PoC out of scope; Egyptian law applies.
+  Public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still "operational draft v0.9"; confirm final go-live before testing; scanner output without working PoC out of scope; national regulatory standards apply.
 
 - [**Al-Azab Construction**](https://alazab.com/security) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · AR
   Contribution acknowledged at fix time on request; ack 48 work hours, 90-day disclosure window; scope incl. ERP + APIs; construction sector rarely hunted.

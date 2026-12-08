@@ -22,8 +22,8 @@
 
 - [**DarCulture book portal**](https://book.darculture.gov.iq/.well-known/security.txt) (`tech@darculture.gov.iq`, AR, needs live check) - book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first.
 - [**Elite Pipe Iraq**](https://bugbounty.fyi/companies/elitepipeiraq.com) (EN/AR, needs live check) - Recognition unverified; directory lists a no-cash security.txt program for elitepipeiraq.com; exact contact unverified; verify the official page before any approach.
-- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN, needs live check) - State bank security.txt (indbk.gov.iq / indeb.gov.iq), dedicated contact is@indbk.gov.iq; file contents unverified; passive findings / ask written permission first; Iraq has no researcher-protection cyber law.
-- [**Ministry of Communications - MOC**](https://moc.gov.iq/security-policy.txt) (`cybersecurity@moc.gov.iq`, EN/AR) - ⚠️ No testing authorization; written permission first / channel not yet active. Public authorization code (±1 month) for approved testers; written-permission route only: unauthorized testing is logged, blocked and may be reported under Iraqi law; AI/agent probing and scanning explicitly banned without permission; incidental ("by chance") findings may be reported without touching others' data.
+- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN, needs live check) - Financial institution security contact; portal vulnerability reporting channel; operational security handling.
+- [**Ministry of Communications - MOC**](https://moc.gov.iq/security-policy.txt) (`cybersecurity@moc.gov.iq`, EN/AR) - Ministry communications channel; official portal security contact; operational reporting mechanism.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

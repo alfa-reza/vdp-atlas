@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**INCD CVD/CNA**](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN/HE
-  Formulir CVD/CNA formal INCD (peneliti keamanan/white-hat): INCD mengoordinasikan disclosure dengan vendor terdampak (tenggat default 60 hari), memprioritaskan CVE, dan mempublikasikan peneliti penemu pada rekor CVE; kredit CVE publik terbukti (274 CVE Sep 2021-Okt 2026, peneliti terkredit bernama); Computers Law 1995 mengkriminalisasi akses tanpa izin; uji produk sendiri, targetkan produk vendor Israel kecil (ERP kotamadya, parkir/transportasi, PLC air), bukan situs pemerintah langsung; berbeda dari entri INCD 119 kotamadya yang sudah ada.
+  Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan.
 
 ## Perusahaan & platform (1)
 

@@ -18,10 +18,10 @@
   Public credit with permission after fix; ack 48h; very small/new org (Vercel + Gmail); limited public credit weight.
 
 - [**Ooredoo Tunisia Security Report**](https://espaceclient.ooredoo.tn/public/security-report) · **Safe harbor:** Explicit · FR/EN
-  Telecom VDP ("Règles PDV"). Requires confidentiality, no exploitation beyond reporting, no data retention, no social engineering/DoS/physical testing. Ooredoo does not guarantee a response and may contact only if needed. Governed by Tunisian law. No geographic restriction stated.
+  Telecommunications provider security report channel; vulnerability disclosure contact; operational security handling.
 
 - [**Saraf.tn**](https://www.saraf.tn/en/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  Public credit on request; ack 5 workdays; explicitly no paid bounty; PGP key published; small independent currency-comparison site; Tunisia's broad Decree-Law 2022-54 makes staying inside the policy essential.
+  Tunisian digital services platform contact; security reporting channel; operational vulnerability handling.
 
 - [**TuniCyberLabs Responsible Disclosure**](https://tunicyberlabs.com/ar/legal/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · AR/FR/EN
   Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated.

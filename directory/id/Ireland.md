@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**NCSC CVD**](https://www.ncsc.gov.ie/NCSC_CVD/) · `cvdreport@ncsc.gov.ie` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
-  Terbuka untuk peneliti internasional. Safe Harbour Policy NCSC: aktivitas beritikad baik dalam scope dianggap berwenang sah menurut Criminal Justice (Offences Relating to Information Systems) Act 2017; Wall of Fame; uji produk sendiri, laporkan kerentanan produk/jasa pihak ketiga.
+  Kontak CVD National Cyber Security Centre; laporan ditangani via email / kontak keamanan; kerangka pengungkapan terkoordinasi; panduan operasional pelaporan kerentanan.
 
 ## Kontak pelaporan pasif (1)
 

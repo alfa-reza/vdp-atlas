@@ -3,7 +3,7 @@
 [Kembali ke Beranda (ID)](README-id.md) · [English Version](GUIDE.md) · [Direktori Indonesia](directory/id/Indonesia.md) · [Daftar Do-Not-Test](directory/do-not-test-id.md)
 
 > [!CAUTION]
-> **Bukan nasihat hukum dan bukan izin menguji.** Informasi di **Worldwide VDP** hanyalah ringkasan dari halaman publik. Selalu baca **kebijakan resmi terbaru** dan patuhi **hukum setempat** (seperti UU ITE di Indonesia) sebelum menguji sistem apa pun.
+> **Bukan nasihat hukum dan bukan izin menguji.** Informasi di **Worldwide VDP** hanyalah ringkasan dari halaman publik. Selalu baca **kebijakan resmi terbaru** sebelum menguji sistem apa pun.
 
 ## Cek Cepat 30 Detik: Bolehkah Target Ini Diuji?
 
@@ -27,11 +27,11 @@ flowchart TD
 
 ## Kamus Label Direktori
 
-### 1. Status Perlindungan Hukum (*Safe Harbor*)
+### 1. Status *Safe Harbor*
 | Label | Arti | Apa yang Sebaiknya Dilakukan? |
 |---|---|---|
 | **Eksplisit** | Kebijakan resmi menyatakan tidak menuntut hukum atau mengizinkan riset beriktikad baik sesuai aturan | Tetap baca ruang lingkup (*scope*) dan larangan di halaman resmi sebelum mulai |
-| **Parsial** | Izin terbatas/bersyarat (misalnya khusus lingkungan *dev* lokal, atau syarat platform tanpa jaminan bebas tuntutan) | Uji hanya di batas syarat yang tertulis; jangan berasumsi kebal hukum |
+| **Parsial** | Izin terbatas/bersyarat (misalnya khusus lingkungan *dev* lokal, atau syarat platform bersyarat) | Uji hanya di batas syarat yang tertulis; jangan berasumsi izin penuh |
 | **Tidak ada** | Tidak ditemukan jaminan tertulis bebas penuntutan hukum | **Jangan pindai aktif.** Kirim temuan pasif saja atau minta izin tertulis terlebih dulu |
 | **Belum diketahui** | Belum bisa dipastikan otomatis dari halaman kebijakan | Perlakukan sebagai **Tidak ada** sampai Anda membaca halaman resminya sendiri |
 

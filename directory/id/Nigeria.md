@@ -10,7 +10,7 @@
   Program sangat baru (Okt-Nov 2026); cek halaman resmi live untuk email persis.
 
 - [**Devwalls Security**](https://www.devwalls.com.ng/disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
-  VDP dengan safe harbor hukum eksplisit di bawah undang-undang kejahatan siber Nigeria dan internasional.
+  Kontak keamanan platform layanan digital; kanal pelaporan kerentanan; koordinasi keamanan operasional.
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, provided you adhere to the ground rules below."

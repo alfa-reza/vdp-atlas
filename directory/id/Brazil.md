@@ -34,7 +34,7 @@
   </details>
 
 - [**Lexxen**](https://www.lexxen.com/pt-br/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · PT/EN
-  Kebijakan keamanan Lexxen yang menawarkan safe harbor eksplisit merujuk pada kepatuhan Kitab Undang-Undang Hukum Pidana Brasil.
+  Kebijakan keamanan Lexxen yang menawarkan safe harbor eksplisit.
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "A Lexxen nao adotara medidas judiciais ou extrajudiciais contra quem, de boa-fe: seguir esta Politica... Consideraremos a pesquisa conduzida nesses termos como acesso autorizado para os fins da legislacao aplicavel, inclusive o art. 154-A do Codigo Penal."

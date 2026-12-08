@@ -10,7 +10,7 @@
   Periodic paid bug bounty challenge for selected partner university teams. **Restriction:** selected partner-university teams only.
 
 - [**PKCERT Cyber Patriot VDP**](https://pkcert.gov.pk/cyber-patriot-program) · **Safe harbor:** None · **Recognition:** Certificate, Thank-you credit · EN
-  Open to international researchers. Active national VDP with proven results (114 vulnerabilities remediated, 115 acknowledged contributions on the public list); verifiable certificates; foreign eligibility proven in practice (Indonesian/Malaysian contributors credited); full safe-harbor policy text to confirm live; ⚠️ PECA Act; non-destructive testing only, minimal proof; covers government & education sites.
+  National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework.
 
 ## Companies & platforms (4)
 

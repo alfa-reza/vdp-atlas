@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**NCSC CVD**](https://www.ncsc.gov.ie/NCSC_CVD/) · `cvdreport@ncsc.gov.ie` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
-  Open to international researchers. Explicit Safe Harbour: NCSC will not initiate legal action for policy-compliant research; good-faith in-scope activity counts as "lawful authority" under the Criminal Justice (Offences Relating to Information Systems) Act 2017; scope *.ncsc.gov.ie only; Wall of Fame; ack ≤3 workdays.
+  National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.
 
 ## Passive reporting channels (1)
 

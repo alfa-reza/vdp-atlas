@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**DNSC**](https://pnrisc.dnsc.ro) · **Safe harbor:** Parsial · RO
-  Terbuka untuk peneliti internasional. DNSC adalah CSIRT nasional dan koordinator CVD Rumania di bawah OUG 155/2024 art. 36: siapa pun (orang perseorangan/badan hukum) boleh melaporkan kerentanan produk/layanan TIC, anonimitas pelapor dijamin, DNSC perantara tepercaya yang menegosiasikan tenggat disclosure; URL PNRISC adalah platform pelaporan insiden; kanal pelaporan CVD publik dan teks safe harbor persisnya (Legea 123/2026) perlu verifikasi langsung; hotline 1911 (24/7)
+  Kontak Direktorat Nasional Keamanan Siber; kanal koordinasi kerentanan; mekanisme pelaporan operasional.
 
 ## Perusahaan & platform (3)
 

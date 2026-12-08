@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**INCD CVD/CNA**](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN/HE
-  Formal CVD/CNA coordination for Israeli vendor products: the official form asks for vendor, tested product/version, technical description + exploitation steps; public CVE credit proven (274 CVEs, researchers named) plus a researcher Hall of Fame; no explicit safe-harbor text in the form; Computers Law 1995 criminalizes unauthorized access, so test only products you may lawfully test; target small Israeli vendor products (municipal ERP, parking/transport, water PLCs), not gov sites directly; distinct from the existing INCD 119 municipal entry.
+  National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.
 
 ## Companies & platforms (1)
 
