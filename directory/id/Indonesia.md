@@ -2,14 +2,31 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**40 VDP & bounty aktif** · **42 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (19)](#pemerintah-daerah-19) · [Perusahaan & platform (17)](#perusahaan--platform-17) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (42)](#kontak-pelaporan-pasif-42)
+**71 VDP & bounty aktif** · **76 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (39)](#perusahaan--platform-39) · [Universitas & institusi (6)](#universitas--institusi-6) · [Kontak pelaporan pasif (76)](#kontak-pelaporan-pasif-76)
 
 ## Konteks Hukum
 
 > [!NOTE]
 > - **Indonesia:** Pasal 30 dan 46 UU ITE menghukum akses tidak sah secara sengaja terhadap sistem elektronik tanpa pengecualian undang-undang untuk riset iktikad baik, sehingga otorisasi tertulis dan safe harbor VDP institusional sangat penting. ([Sumber resmi](https://jdih.komdigi.go.id/produk_hukum/view/id/884/t/undang-undang-nomor-1-tahun-2024), dicek 2026-12-08)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (6)
+
+- [**BMKG-CSIRT Vulnerability Disclosure Program**](https://csirt.bmkg.go.id/page/vdp) · `csirt@bmkg.go.id` · **Safe harbor:** Parsial · **Pengakuan:** Sertifikat · ID
+  VDP aktif untuk *.bmkg.go.id dengan aturan dan jenis kerentanan yang dipublikasikan. Laporan hanya via form resmi; wajib form NDA. Sertifikat apresiasi, tanpa uang. Siklus bulanan: pengiriman tanggal 1-15, verifikasi 16-21, sertifikat mulai tanggal 22. **Batasan:** wajib mengisi form NDA sebelum melapor.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Dalam berpartisipasi pada BMKG Vulnerability Disclosure Program, peserta diwajibkan untuk mengikuti beberapa ketentuan berikut"
+  - **Formulir laporan:** https://link.bmkg.go.id/submit-vdp
+
+  </details>
+
+- [**BPK-CSIRT**](https://csirt.bpk.go.id/) · `csirt@bpk.go.id` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · ID
+  CSIRT BPK yang menerima laporan kerentanan publik via email, dengan Hall of Fame publik yang berterima kasih kepada peneliti keamanan. Tidak ditemukan cakupan VDP atau aturan pengujian yang dipublikasikan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://csirt.bpk.go.id/posts/daftar-pelapor-keamanan
+
+  </details>
 
 - [**BSSN VVIP**](https://vvip-program.bssn.go.id) · `vvip-program@bssn.go.id` · **Safe harbor:** Parsial · **Pengakuan:** Sertifikat, Papan peringkat · ID
   Voluntary Vulnerability Identification and Protection Program yang diselenggarakan resmi oleh BSSN untuk sistem elektronik lingkup publik. Registrasi gratis (nickname, email, password, tipe akun) dilanjutkan verifikasi identitas; tidak ada syarat KTP, NIK, atau kewarganegaraan pada halaman publik. Pengujian hanya pada target dalam cakupan yang disetujui setelah otorisasi. Sertifikat digital, pencatatan kontribusi, dan pengakuan Hacker Baik; laporan dikirim melalui platform setelah login. **Batasan:** wajib registrasi dan verifikasi identitas; pengujian hanya pada target program yang disetujui dengan ketentuan kerahasiaan.
@@ -22,7 +39,19 @@
 - [**Kemendikdasmen Bug Bounty**](https://amanbersama.kemendikdasmen.go.id/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · **Imbalan:** Berbayar (sesuai ketentuan tiap edisi) · ID
   Program bug bounty nasional tahunan untuk siswa dan pendidik aktif di DAPODIK atau PDDIKTI. **Batasan:** khusus siswa, guru, atau dosen aktif di DAPODIK/PDDIKTI.
 
-## Pemerintah daerah (19)
+- [**MK-CSIRT (Mahkamah Konstitusi)**](https://csirt.mkri.id/) · `csirt@mkri.id` · **Safe harbor:** Tidak ada · ID
+  CSIRT Mahkamah Konstitusi dengan formulir web Laporkan Kerentanan (nama pelapor, email, sistem terdampak, unggahan bukti, severity). Laporan ditangani secara profesional dan konfidensial; tidak ditemukan kebijakan VDP, cakupan, atau imbalan yang dipublikasikan.
+
+- [**OIKN-CSIRT VDP (Otorita Ibu Kota Nusantara)**](https://csirt.ikn.go.id/vdp) · `csirt@ikn.go.id` · **Safe harbor:** Parsial · **Pengakuan:** Sertifikat, Hall of Fame, Papan peringkat · ID/EN
+  VDP dengan rumusan tidak menggugat untuk pengujian yang patuh aturan dan ruang lingkup, tetapi pengujian saat ini terbatas pada mitra berperjanjian kerja sama; pengujian tanpa izin tidak mendapat perlindungan hukum dari program. Poin, Hall of Fame, dan sertifikat terverifikasi; tanpa uang. **Batasan:** pengujian hanya untuk pihak yang terikat perjanjian kerja sama dengan Otorita IKN; pendaftaran umum dibuka berkala.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "OIKN-CSIRT tidak melaporkan atau menggugat pengujian yang patuh aturan dan ruang lingkup."
+  - **Tautan Hall of Fame:** https://csirt.ikn.go.id/hall-of-fame
+
+  </details>
+
+## Pemerintah daerah (20)
 
 - [**BALIPROV-CSIRT**](https://csirt.baliprov.go.id/) · `csirt@baliprov.go.id` · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID
   Beranda mengundang laporan kerentanan dan insiden; laporan valid pertama mendapat sertifikat apresiasi ("Laporan yang dinyatakan valid dan belum pernah terlaporkan, akan mendapatkan sertifikat apresiasi"). Laporan melalui aduancsirt.baliprov.go.id atau csirt@baliprov.go.id. Formulir tiket dan akun publik meminta email, nama, dan telepon opsional; tidak ditemukan kolom KTP/NIK pada formulir publik (dicek 2026-12-08)
@@ -39,6 +68,9 @@
   - **Kutipan safe harbor:** "Penelitian keamanan yang dilakukan dengan itikad baik dan mematuhi seluruh ketentuan dalam kebijakan ini tidak akan kami anggap sebagai tindakan yang melanggar hukum, dan tidak akan kami laporkan kepada penegak hukum."
 
   </details>
+
+- [**BandungKota-CSIRT**](https://tiketing.csirt.bandung.go.id/) · `csirt@bandung.go.id` · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID
+  Formulir laporan kerentanan CSIRT kota untuk *.bandung.go.id dengan kolom CVSS dan unggahan bukti. Laporan valid dan tidak duplikat mendapat sertifikat apresiasi yang diterbitkan per triwulan. Tidak ada teks safe harbor yang dipublikasikan.
 
 - [**Cimahi-CSIRT**](https://cimahi-csirt.cimahikota.go.id/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID · *(Perlu cek langsung)*
   Sertifikat terbukti (2 Des 2026); RFC membatasi penanganan kerawanan untuk pemilik sistem; konfirmasi email dulu.
@@ -102,7 +134,15 @@
 - [**WonosoboKab-CSIRT**](https://diskominfo.wonosobokab.go.id/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID · *(Perlu cek langsung)*
   2 sertifikat (Nov 2026)
 
-## Perusahaan & platform (17)
+## Perusahaan & platform (39)
+
+- [**Asetku Vulnerability Disclosure**](https://www.asetku.co.id/vulnerabilityPolicy) · `security@asetku.co.id` · **Safe harbor:** Eksplisit · ID
+  VDP P2P lending dengan safe harbor eksplisit berbahasa Indonesia. Cakupan asetku.co.id, subdomain, dan aplikasi mobile. Tanpa bounty yang dinyatakan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Untuk penelitian beritikad baik yang dilakukan sesuai dengan kebijakan ini, kami tidak akan mengambil tindakan hukum ataupun melaporkan Anda kepada aparat penegak hukum."
+
+  </details>
 
 - [**AviClass Teacher**](https://teacher.aviclass.com/security) · `security@aviclass.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/ID
   Safe harbor eksplisit untuk riset beritikad baik. Konfirmasi dalam 3 hari kerja, penilaian awal dalam 10 hari kerja, pengungkapan terkoordinasi 90 hari. Tanpa imbalan uang; laporan valid diakui dengan izin pelapor.
@@ -112,11 +152,55 @@
 
   </details>
 
+- [**Bridestory Bug Bounty**](https://bounty.bridestory.com/rules) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (Poin Wall of Fame untuk Low; poin plus uang untuk Medium hingga Critical (berbasis CVSS, nominal tidak dipublikasikan). Dokumen KYC (NPWP, KTP, detail bank) wajib untuk pembayaran.) · ID/EN
+  Bug bounty marketplace pernikahan untuk pengguna terdaftar, dengan rumusan tanpa gugatan eksplisit untuk riset beritikad baik yang patuh. Laporan pemindai otomatis di luar cakupan. **Batasan:** hanya pengguna terdaftar Bridestory; dokumen KYC wajib untuk pembayaran.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Bridestory will not initiate a lawsuit or law enforcement investigation against the Security Researcher in response to the Bug Bounty Report"
+
+  </details>
+
+- [**CIMB Niaga VDP**](https://www.cimbniaga.co.id/id/personal/bantuan/vdp) · **Safe harbor:** Tidak ada · ID/EN
+  Portal VDP bank dengan formulir laporan; detail kontak opsional. Secara eksplisit bukan program bug bounty: tanpa imbalan finansial atau jaminan kompensasi. Tanpa komitmen safe harbor yang dipublikasikan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://vdp.cimbniaga.co.id/
+
+  </details>
+
 - [**CodeAtHome**](https://codeathome.id/vulnerability-disclosure-program) · **Safe harbor:** Eksplisit · **Pengakuan:** Sertifikat, Hall of Fame · ID/EN
   Sertifikat digital terverifikasi + HoF; respons pertama ≤2 hari kerja.
 
+- [**Computa Responsible Disclosure**](https://www.computa.co.id/legal/security-responsible-disclosure) · `management@computa.co.id` · **Safe harbor:** Tidak ada · ID
+  Halaman pengungkapan bertanggung jawab peritel TI di Yogyakarta yang mengundang laporan kerentanan website, kesalahan konfigurasi, dan penyalahgunaan identitas (email palsu, link phishing) melalui kanal resmi. Tanpa jaminan hadiah. Laporan dikirim ke email resmi yang dipublikasikan.
+
+- [**CTBC Bank Indonesia VDP**](https://vdp.ctbcbank.co.id/) · **Safe harbor:** Tidak ada · EN
+  Formulir laporan VDP bank; pengiriman anonim diterima. Laporan dibuat tanpa harapan imbalan. Tidak ditemukan rumusan safe harbor.
+
 - [**Dahono Cloud**](https://dhn.ai.id/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · ID/EN
   Eksplisit tanpa bayaran; Hall of Fame aktif (8 kredit); PoC manual diminta.
+
+- [**dama.id Security Disclosure**](https://dama.id/id/security/disclosure) · `hi@dama.id` · **Safe harbor:** Eksplisit · ID/EN
+  Kebijakan pengungkapan studio perangkat lunak dengan safe harbor eksplisit berbahasa Indonesia. Saat ini tanpa bug bounty berbayar. Tanpa pengungkapan publik sebelum perbaikan atau 120 hari.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Selama Anda memenuhi syarat di bawah, kami tidak akan menuntut Anda secara hukum atau melaporkan Anda ke aparat penegak hukum atas celah yang Anda laporkan dengan niat baik."
+
+  </details>
+
+- [**DANA Bug Bounty Program (YesWeHack)**](https://yeswehack.com/programs/dana-bug-bounty-program) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (Produk inti: Low $60-300, Medium $400-700, High $800-2.000, Critical $2.100-3.000; kasus khusus (pengambilalihan akun, ekstraksi data sensitif massal, bypass scraping/otomatisasi) hingga $5.000.) · EN
+  Bug bounty publik YesWeHack untuk aplikasi DANA dan m.dana.id. Pengungkapan tidak diperbolehkan. Nomor ponsel Indonesia yang dapat menerima SMS diperlukan untuk membuat akun aplikasi pengujian; pengguna asing dapat mendaftar dengan nomor internasional.
+
+- [**DFI Nusantara Vulnerability Disclosure**](https://dfinusantara.co.id/terms-of-use/) · `vulnerabilitydisclosures@dfinusantara.co.id` · **Safe harbor:** Tidak ada · EN/ID
+  Klausul pengungkapan kerentanan dalam syarat penggunaan grup ritel (Guardian, IKEA, HERO di Indonesia). Laporan via email dengan nama lengkap, kontak, dan lokasi; tanpa imbalan uang, pengakuan dimungkinkan. Pengujian atau eksploitasi kerentanan yang dicurigai dilarang.
+
+- [**Eximtech Responsible Disclosure**](https://eximtech.co.id/responsible-disclosure) · **Safe harbor:** Tidak ada · EN
+  Halaman pengungkapan bertanggung jawab trade-tech yang secara eksplisit menyatakan bukan program bug bounty atau janji safe harbor hukum, dan tidak menjanjikan pembayaran, imbalan, atau pengakuan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://eximtech.co.id/contact?source=security-disclosure
+
+  </details>
 
 - [**Flip**](https://vdp.flip.id) · **Safe harbor:** Eksplisit · ID/EN · *(Perlu cek langsung)*
   VDP tanpa bayaran dengan safe harbor eksplisit dan ketentuan kerahasiaan ketat (teks kebijakan dibaca dari salinan Feb 2026). Cek langsung 2026-12-08 menghasilkan 503 Service Temporarily Unavailable, sehingga ketersediaan saat ini perlu cek langsung ulang.
@@ -126,8 +210,44 @@
 
   </details>
 
+- [**GajiGesa Responsible Security Disclosure**](https://gajigesa.com/responsible-security-disclosure-program/) · `tech@gajigesa.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  Program pengungkapan SaaS HR dan payroll. Tanpa bounty atau imbalan uang; peneliti diakui publik di Hall of Fame. Laporan skrip atau pemindai otomatis di luar cakupan.
+
+- [**Halo AI Security Disclosure**](https://www.haloai.co.id/security) · `security@haloai.co.id` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Kebijakan pengungkapan SaaS AI dengan rumusan tanpa tuntutan hukum eksplisit. Tanpa bounty uang; peneliti diakui namanya dengan izin. Isu perilaku AI (akses data agen lintas tenant, efek samping tool call agen, pengungkapan prompt atau kunci) eksplisit dalam cakupan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue our own legal claims against you for security research that follows this policy."
+
+  </details>
+
+- [**Halodoc Bug Bounty**](https://www.halodoc.com/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (Imbalan terkait dampak keamanan dan tier aset (Tier-I aplikasi produksi dan *.halodoc.com; Tier-II staging dan blog); nominal ditampilkan dalam grafik imbalan, tidak dipublikasikan sebagai teks.) · EN
+  Bug bounty healthtech via Google Form, dengan Hall of Fame sejak 2018. Tanpa safe harbor: aturan mencadangkan tindakan hukum untuk ketidakpatuhan dan melarang pengungkapan publik maupun privat. Pemindaian otomatis wajib memakai user agent berisi /security_researcher.
+
+- [**Honest Vulnerability Disclosure Program**](https://www.honest.co.id/en/vulnerability-disclosure-policy) · `vulnerability-disclosure@honestbank.com` · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar (P1 Rp20.000.000; P2 Rp7.500.000; P3 Rp5.000.000; P4 Rp1.000.000; P5 Rp0 (penilaian internal CVSSv4). KYC wajib untuk pembayaran.) · EN/ID
+  VDP berbayar dengan safe harbor eksplisit dan tier hadiah terpublikasi. Cakupan: aset digital Honest (honest.co.id, aplikasi Android); komunitas.honest.co.id di luar cakupan. Minimal 30 hari sebelum pengungkapan publik. Pelapor asing dibayar via transfer luar negeri.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
+
+  </details>
+
 - [**ITB - Institut Teknologi Bandung**](https://csirt.itb.ac.id/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID · *(Perlu cek langsung)*
   Sertifikat formal bernomor terbukti (Bronze, Jun & Nov 2026); konfirmasi eligibilitas eksternal via email dulu.
+
+- [**JULO Bug Bounty**](https://www.julo.co.id/bugs) · `security@julo.co.id` · **Safe harbor:** Eksplisit · **Pengakuan:** Sertifikat · **Imbalan:** Berbayar (Imbalan uang berdasarkan severity dan dampak, diputuskan per kasus; Sertifikat Apresiasi untuk semua laporan valid.) · EN
+  Bug bounty dengan safe harbor eksplisit (akses terotorisasi menurut hukum Indonesia, tanpa tindakan perdata atau pidana untuk riset yang patuh). Cakupan produksi *.julo.co.id dan aplikasi mobile. Target respons pertama 2 hari kerja. Laporan via Redstorm bila terdaftar, selain itu security@julo.co.id. Hasil pemindai otomatis tidak memenuhi syarat.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "JULO will not initiate any civil legal actions, claims, or lawsuits against you."
+
+  </details>
+
+- [**Kredivo Bug Bounty**](https://kredivo.id/en/bug-bounty.html) · `security.bug@kredivo.com` · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (Critical Rp5.000.000; High Rp3.000.000; Medium Rp1.000.000; Low Rp500.000 (CVSS 3.1). Pembayaran memerlukan KTP/NPWP untuk WNI atau paspor untuk WNA.) · EN/ID
+  Bug bounty berbayar hanya via security.bug@kredivo.com. Tanpa pelepasan hukum safe harbor; pengungkapan publik hanya setelah perbaikan dan persetujuan. Alat AI boleh membantu riset, tetapi setiap laporan wajib diverifikasi manual secara pribadi di sistem langsung dengan bukti visual eksploitasi; laporan AI tanpa verifikasi ditutup sebagai Not Applicable.
+
+- [**MIFX Bug Bounty**](https://mifx.com/bounty) · `disclosure@mifx.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (Imbalan uang ditetapkan MIFX berdasarkan dampak, kemudahan eksploitasi, dan kualitas laporan; tanpa rentang terpublikasi.) · ID/EN
+  Bug bounty broker forex via disclosure@mifx.com, dengan pengakuan Hall of Fame. Tanpa rumusan safe harbor; publikasi tanpa izin dapat berujung tindakan hukum.
 
 - [**Modalku**](https://modalku.co.id/vdp) · `bugbounty@modalku.co.id` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · ID/EN
   VDP mengundang laporan via email ke bugbounty@modalku.co.id dengan aturan keterlibatan yang dipublikasikan; tanpa pelepasan hukum eksplisit. Hall of Fame mencantumkan pelapor 2024 dan 2026. Laporan pemindai otomatis tanpa validasi manual di luar cakupan.
@@ -137,11 +257,35 @@
 
   </details>
 
+- [**OpiniJob Security Disclosure**](https://opinijob.com/docs/security-disclosure) · `support@opinijob.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Sertifikat, Suvenir · ID/EN
+  Program pengungkapan platform kerja dengan safe harbor eksplisit berbahasa Indonesia. Pengakuan: Hall of Fame, sertifikat digital, merchandise resmi untuk temuan Medium hingga High, kemungkinan insentif tambahan untuk High atau Critical.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "OpiniJob berkomitmen untuk tidak menuntut secara hukum atau melaporkan aktivitas pengujian Anda kepada aparat penegak hukum."
+
+  </details>
+
+- [**Pintu Bug Bounty**](https://bugbounty.pintu.co.id/policy) · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar (Critical $500-1.000; High $300-500; Medium $100-300; Low $50-100; temuan luar biasa hingga $1.000. Pelapor Indonesia dibayar via bank domestik, lainnya USDT.) · EN
+  Bug bounty bursa kripto di platform sendiri dengan safe harbour eksplisit dan tabel hadiah terpublikasi. SLA respons pertama 2 hari kerja. Laporan pemindai otomatis di luar cakupan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Reporters who conduct activities in a manner that is consistent and compliant with the above policy will be considered authorized individuals or entities, Pintu will not initiate any legal action against them."
+
+  </details>
+
 - [**Poltek SCI**](https://csirt.polteksci.ac.id/leaderboard) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Hall of Fame, Papan peringkat · ID · *(Perlu cek langsung)*
   HoF (25 peneliti, 40 laporan valid); e-sertifikat QR ditandatangani Direktur.
 
 - [**PT Akulaku Finance Indonesia**](https://akulakufinance.co.id/kebijakan-pengungkapan-kerentanan) · **Safe harbor:** Eksplisit · ID/EN
   Fintech multifinance Indonesia. Ruang lingkup *.akulakufinance.co.id, *.akulakufinance.id, *.akucredit.com serta aplikasi Android/iOS. Konfirmasi 5 hari kerja; laporan PDF/DOC atau email terstruktur. Tanpa batas peserta.
+
+- [**Qoin VVDP**](https://www.qoinservice.id/vvdp) · `bug@qoinservice.id` · **Safe harbor:** Eksplisit · **Pengakuan:** Sertifikat · EN
+  Program pengungkapan kerentanan sukarela fintech dengan komitmen tanpa tindakan hukum eksplisit. Hanya pengakuan: sertifikat apresiasi, tanpa uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We commit not to take legal action against researchers who adhere to the guidelines of our VVDP."
+
+  </details>
 
 - [**Sawah Cyber**](https://sawahcyber.id/en/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · ID
   Safe harbor eksplisit: terotorisasi menurut hukum anti-peretasan yang berlaku, tanpa tindakan hukum untuk pelanggaran tidak sengaja beritikad baik. Minimal 30 hari sebelum pengungkapan publik. Bagian Hall of Fame ada dan saat ini kosong.
@@ -159,6 +303,14 @@
 
   </details>
 
+- [**TrueMoney Indonesia VDP**](https://www.truemoney.co.id/en/vdp-vulnerability-disclosure-program) · `itsecurityandgovernance@ascendcorp.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Suvenir · EN/ID
+  VDP grup Ascend Money yang berlaku untuk domain TrueMoney, dengan rumusan riset terotorisasi dan tanpa tindakan hukum eksplisit. Tanpa uang; swag eksklusif dan pengakuan Hall of Fame. Pengungkapan publik tidak diperbolehkan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "we will consider your research and report to be authorized and will work with you in order to understand and resolve the reported vulnerability on a timely basis. In this regard, your report will be maintained as confidential and no legal action will be taken against you in relation to your report."
+
+  </details>
+
 - [**UB - Universitas Brawijaya**](https://csirt.ub.ac.id/pengaduan-insiden/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID · *(Perlu cek langsung)*
   Sertifikat resmi bernomor + halaman validasi; respons 6 hari.
 
@@ -170,6 +322,17 @@
 
 - [**UNJ - Universitas Negeri Jakarta**](https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID · *(Perlu cek langsung)*
   SOP menyebut peneliti keamanan siber eksplisit; sertifikat ±4 hari.
+
+- [**UOB Indonesia VDP**](https://forms.uob.co.id/appforms/vdp-en.page) · **Safe harbor:** Tidak ada · EN/ID
+  Formulir laporan VDP bank. Laporan dibuat dengan itikad baik tanpa harapan insentif finansial atau imbalan lain; tidak ada komitmen safe harbor yang dipublikasikan. Pelapor menyerahkan seluruh hak penggunaan dan kepemilikan kerentanan yang dilaporkan kepada UOB.
+
+- [**Vidio Bug Bounty Program**](https://www.vidio.com/pages/vidio-bug-bounty-program) · `security@vidio.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (Imbalan uang berbasis dampak atas diskresi Vidio; hanya pelapor pertama; tanpa rentang terpublikasi.) · EN/ID
+  Bug bounty berbayar dengan rumusan tanpa tindakan hukum untuk peneliti yang patuh aturan dan Hall of Fame yang terisi. Laporan ke security@vidio.com dengan PoC gambar atau video. Pemindai otomatis dilarang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Vidio will not take legal action against security researchers who adhere to the Bug Bounty program's rules."
+
+  </details>
 
 - [**Xendit**](https://www.xendit.co/en/report-a-vulnerability/) · **Safe harbor:** Eksplisit · EN
   VDP yang dihosting langsung oleh Xendit mencakup endpoint API dan dashboard tertentu tanpa imbalan uang.
@@ -191,34 +354,88 @@
 
   </details>
 
-## Universitas & institusi (2)
+## Universitas & institusi (6)
+
+- [**Akademi Penerbang Indonesia Banyuwangi**](https://icpa-banyuwangi.ac.id/kebijakan-keamanan) · `tik@icpa-banyuwangi.ac.id` · **Safe harbor:** Eksplisit · ID
+  Kebijakan pelaporan kerentanan akademi penerbangan dengan safe harbor eksplisit, dirujuk dari security.txt RFC 9116. Cakupan icpa-banyuwangi.ac.id dan subdomain; laporan ke tim TIK via email. Tanpa pengakuan yang dinyatakan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Kami menghargai laporan yang disampaikan dengan itikad baik (responsible disclosure) dan tidak akan mengambil tindakan hukum terhadap pelapor yang mematuhi kebijakan ini."
+
+  </details>
 
 - [**AMIKOM Yogyakarta**](https://csirt.amikom.ac.id/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID
   Halaman tim CSIRT mengonfirmasi penerimaan laporan insiden di lingkungan universitas (Aduan Siber). Tidak ditemukan teks safe harbor atau email laporan publik di beranda; sertifikat terbukti Apr 2024 pada catatan sebelumnya.
 
+- [**CSIRT UNILA (Universitas Lampung)**](https://csirt.unila.ac.id/kebijakan) · `csirt@unila.ac.id` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · ID/EN
+  Pengungkapan kerentanan terkoordinasi dengan safe harbor eksplisit selaras Peraturan Rektor No. 4 Tahun 2026. Cakupan aplikasi web *.unila.ac.id, sistem akademik resmi, dan API publik. Konfirmasi laporan maksimal 2x24 jam; apresiasi saat tiket ditutup.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "kami tidak akan menempuh tindakan hukum atas aktivitas riset keamanan Anda, dan identitas Anda kami rahasiakan"
+  - **Formulir laporan:** https://csirt.unila.ac.id/lapor-kerentanan
+
+  </details>
+
+- [**CSIRT Universitas Darunnajah**](https://csirt.darunnajah.ac.id/) · `csirt@darunnajah.ac.id` · **Safe harbor:** Tidak ada · ID
+  CSIRT universitas dengan Vulnerability Disclosure Program berbasis email untuk sistem universitas (laporan ke csirt@darunnajah.ac.id atau incident@darunnajah.ac.id). SLA respons terpublikasi: kritis di bawah 2 jam. Tanpa teks safe harbor atau cakupan VDP yang dipublikasikan.
+
 - [**IIB Darmajaya / DCSC**](https://cysec.darmajaya.ac.id/lapor) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Hall of Fame · ID/EN
   Portal pengungkapan bertanggung jawab untuk layanan *.darmajaya.ac.id (LMS, SIAKAD). Laporan valid menerima e-sertifikat resmi ber-ID verifikasi dan pencatatan Hall of Fame. Laporan kritis internal direspons 1-6 jam; penelaahan reguler maksimal 1 hari kerja. Tidak ada teks pelepasan hukum safe harbor; wajib daftar akun untuk melapor. **Batasan:** wajib daftar akun pelapor.
 
-## Kontak pelaporan pasif (42)
+- [**STIKES Mutiara Mahakam Samarinda**](https://stikesmm.ac.id/vulnerability) · `security@stikesmm.ac.id` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · ID
+  Halaman pengungkapan bertanggung jawab sekolah tinggi kesehatan: penanganan rahasia, tanpa hukuman bagi pelapor yang bertanggung jawab, pencatatan Hall of Fame opsional dengan persetujuan, balasan maksimal 3 hari kerja. Cakupan stikesmm.ac.id dan subdomain.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Selama Anda tidak mengeksploitasi kerentanan untuk keuntungan pribadi, Anda tidak akan ditindak."
+
+  </details>
+
+## Kontak pelaporan pasif (76)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Aceh Tamiang (Diskominfo)**](https://sikepo-api.acehtamiangkab.go.id/.well-known/security.txt) (`diskominfo@acehtamiangkab.go.id`, ID, perlu cek langsung) - security.txt dihosting pada subdomain sikepo-api; temuan pasif saja.
+- [**Aceh-CSIRT**](https://csirt.acehprov.go.id/) (`csirt@acehprov.go.id`, ID) - Kanal pelaporan insiden CSIRT Pemerintah Aceh dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik.
+- [**Bantenprov-CSIRT**](https://csirt.bantenprov.go.id/) (`csirt@bantenprov.go.id`, ID) - Kanal pelaporan insiden CSIRT Provinsi Banten (portal helpdesk, email csirt@ dan abuse@). Kanal pasif; tidak ditemukan VDP publik.
 - [**BanyumasKab-CSIRT**](https://banyumaskab.go.id/.well-known/security.txt) (`csirt@banyumaskab.go.id`, ID, perlu cek langsung) - Tidak ada halaman program/CVD terpisah, tetapi security.txt resmi ada (Contact csirt@banyumaskab.go.id, kedaluwarsa 2027-12-31; verifikasi ulang isinya secara langsung). Sertifikat apresiasi berulang dengan nomor tiket (Agu & Nov 2026, mis. BMS-20261118-0001/0002) membuktikan penanganan aktif dan responsivitas yang konsisten. Minta izin sebelum pengujian aktif apa pun.
+- [**Banyuwangi-CSIRT**](https://csirt.banyuwangikab.go.id/) (`csirt@banyuwangikab.go.id`, ID) - Kanal pelaporan insiden CSIRT Kabupaten Banyuwangi (menu Aduan Siber, kontak bernama, panduan PGP). Kanal pasif; tidak ditemukan VDP publik.
 - [**Bappenas-CSIRT**](https://csirt.bappenas.go.id/) (ID) - Portal aktif, sinyal responsivitas kuat.
+- [**BNPB-CSIRT**](https://csirt.bnpb.go.id/lapor) (`csirt@bnpb.go.id`, ID) - Formulir laporan insiden CSIRT BNPB (jenis insiden termasuk XSS, SQLi, RCE) dengan unggahan NDA opsional. Kanal pasif; tidak ditemukan cakupan VDP atau imbalan publik.
+- [**BNPT-CSIRT**](https://csirt.bnpt.go.id/service) (`soc@bnpt.go.id`, ID) - Kontak CSIRT BNPT (soc@bnpt.go.id, telepon 174, sistem tiket). Kanal pasif; tidak ditemukan VDP publik.
+- [**BPKP-CSIRT**](https://csirt.bpkp.go.id/) (`csirt@bpkp.go.id`, ID) - Kanal pelaporan insiden CSIRT BPKP dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik.
 - [**BPODT-CSIRT**](https://bpodt.kemenpar.go.id/storage/2025/09/RFC2350-BPODT-CSIRT.pdf) (ID) - Layanan penanganan kerentanan tanpa klausul pemilik-sistem; tim kecil, ketua bernama + WhatsApp.
 - [**BRI**](https://bri.co.id/en/-tidak-diclick/-/asset_publisher/G3x3P8wG7JRn/content/keamanan-data-dan-dana-nasabah-jadi-prioritas-utama-bri-perkuat-benteng-digital) (ID, perlu cek langsung) - Sertifikat CISO terbukti (25 Mei 2026); tanpa halaman VDP publik; ⚠️ perbankan; pengujian pemegang akun saja. **Batasan:** pembatasan peserta lokal; lihat catatan.
 - [**Bukalapak**](https://bukalapak.github.io/bukabounty/) (`security@bukalapak.com`, ID) - Bounty disuspend; responsible disclosure ke security@bukalapak.com tetap diterima; ⚠️ pengujian pemegang akun saja. **Batasan:** pembatasan peserta lokal; lihat catatan.
+- [**CiamisKab-CSIRT**](https://csirt.ciamiskab.go.id/kontak) (`csirt@ciamiskab.go.id`, ID) - Kanal pelaporan insiden CSIRT Kabupaten Ciamis (email, hotline WhatsApp, portal laporan). Kanal pasif; tidak ditemukan VDP publik.
+- [**CSIRT I-Tech (STTI NIIT I-TECH)**](https://csirt.i-tech.ac.id/) (`csirt@i-tech.ac.id`, ID) - Kanal pelaporan insiden CSIRT sekolah tinggi. Kanal pasif.
+- [**CSIRT UAD (Universitas Ahmad Dahlan)**](https://csirt.uad.ac.id/) (`csirt@uad.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas dengan halaman kebijakan dan pengaduan; email bertanda tangan PGP. Kanal pasif; kebijakan hanya mencakup jenis insiden dan kerahasiaan data.
+- [**CSIRT UNDIP (Universitas Diponegoro)**](https://csirt.undip.ac.id/) (`cyber@live.undip.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas dengan kunci PGP terpublikasi. Kanal pasif; tanpa undangan pengujian.
+- [**CSIRT UNHAS (Universitas Hasanuddin)**](https://csirt.unhas.ac.id/) (`csirt@unhas.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas (email, telepon, portal helpdesk, kunci PGP). Kanal pasif; tanpa undangan pengujian.
+- [**CSIRT UNRAM (Universitas Mataram)**](https://csirt.unram.ac.id/) (`csirt@unram.ac.id`, ID) - CSIRT universitas yang secara eksplisit menerima laporan kerentanan dengan validasi, rekomendasi perbaikan, dan pengungkapan bertanggung jawab untuk sistem TI UNRAM. Tidak ditemukan teks safe harbor.
+- [**CSIRT UNTAR (Universitas Tarumanagara)**](https://csirt.untar.ac.id/) (`csirt@untar.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas (halaman laporan, RFC 2350, kunci PGP, helpdesk). Kanal pasif.
+- [**CSIRT UNY (Universitas Negeri Yogyakarta)**](https://csirt.uny.ac.id/) (ID) - Formulir pengaduan CSIRT universitas dengan halaman kredit Our Heroes (nama dan nomor surat apresiasi; laporan anonim diperbolehkan). Kebijakannya secara eksplisit tidak mengizinkan upaya penetrasi atau eksploitasi kerentanan, jadi ini kanal pelaporan pasif, bukan VDP. Formulir mewajibkan bukti identitas UNY (KTM atau kartu pegawai). **Batasan:** formulir pengaduan mewajibkan bukti identitas mahasiswa atau pegawai UNY.
+- [**CSIRT UTA'45 Jakarta (Universitas 17 Agustus 1945 Jakarta)**](https://www.uta45jakarta.ac.id/csirt-uta45-jakarta/) (`info@uta45jakarta.ac.id`, ID) - CSIRT universitas (RFC 2350 v1.2, 22 September 2025) yang menerima laporan insiden via email untuk sivitas akademika UTA'45 Jakarta. Laporan insiden wajib melampirkan foto atau scan kartu identitas beserta bukti; penanganan kerawanan terbatas untuk pemilik sistem, sehingga ini bukan target pengujian kerentanan eksternal. Tanpa safe harbor atau pengakuan pelapor yang dipublikasikan. **Batasan:** Laporan insiden wajib melampirkan foto atau scan kartu identitas; penanganan kerawanan terbatas untuk pemilik sistem..
+- [**CSIRT-UNM (Universitas Nusa Mandiri)**](https://csirt.nusamandiri.ac.id/) (`csirt@nusamandiri.ac.id`, ID) - CSIRT universitas dengan formulir web insiden (malware, phishing, kebocoran data, DDoS). Kanal pasif.
 - [**Gov-CSIRT**](https://www.bssn.go.id/gov-csirt-indonesia/) (ID) - Tanpa pengakuan dijanjikan; kanal eskalasi nasional.
+- [**IAINCURUP-CSIRT (IAIN Curup)**](https://tipd.iaincurup.ac.id/csirt/) (ID) - Kanal pelaporan insiden CSIRT institut (kontak WhatsApp, PDF RFC 2350). Penanganan kerawanan terbatas: laporan hanya ditindaklanjuti bila pelapor adalah pemilik sistem elektronik. Kanal pasif. **Batasan:** laporan kerawanan hanya ditindaklanjuti untuk pemilik sistem.
+- [**IKMI-CSIRT (STMIK IKMI Cirebon)**](https://acad-csirt.ikmi.ac.id/) (`ikmi.csirt@gmail.com`, ID) - Kanal pelaporan insiden CSIRT sekolah tinggi dengan formulir pengaduan. Kanal pasif.
 - [**ITS**](https://www.its.ac.id/dptsi/keamanan-siber/rfc2350-csirt-its/) (`csirt@its.ac.id`, ID) - Halaman RFC 2350 CSIRT ITS resmi (DPTSI ITS, v1.0 2 Mei 2024; PDF: https://www.its.ac.id/dptsi/wp-content/uploads/sites/8/2024/05/RFC2350_CSIRT_ITS.pdf): penanganan kerawanan untuk unit kerja ITS atas permintaan; pelaporan insiden mensyaratkan lampiran kartu identitas; tanpa safe harbor publik atau izin pengujian; temuan pasif saja. Sertifikat terbukti dalam praktik (2 Okt 2026); SOP berorientasi sivitas; tulis sebagai peneliti independen.
+- [**JabarProv-CSIRT**](https://csirt.jabarprov.go.id/) (`csirt@jabarprov.go.id`, ID) - Kanal pelaporan insiden CSIRT Provinsi Jawa Barat (form laporan via halaman Diskominfo, email csirt@ dan abuse@). Kanal pasif; tidak ditemukan VDP publik.
 - [**JatengProv-CSIRT**](https://csirt.jatengprov.go.id/wp-content/uploads/2022/02/rfc2350-JatengProv-CSIRT-Update.pdf) (`csirt@jatengprov.go.id`, ID) - RFC 2350 resmi v1.0 (17 Jan 2020) dibaca langsung di situs CSIRT. Kontak csirt@jatengprov.go.id dengan PGP tersedia. CSIRT pasif: penanganan kerawanan hanya bila pelapor adalah pemilik sistem elektronik; laporan insiden wajib foto/scan kartu identitas. **Batasan:** laporan insiden wajib melampirkan foto/scan kartu identitas; penanganan kerawanan hanya untuk pemilik sistem elektronik.
 - [**JogjaprovCSIRT, Yogyakarta**](https://csirt.jogjaprov.go.id) (ID) - Kontak coordinated disclosure.
+- [**KalselProv-CSIRT**](https://csirt.kalselprov.go.id/) (ID) - Kanal pelaporan insiden CSIRT Provinsi Kalimantan Selatan dengan kunci PGP terpublikasi; email kontak tersamar di HTML situs. Kanal pasif; tidak ditemukan VDP publik.
 - [**Kebumen (Diskominfo Kebumen)**](https://kebumenkab.go.id/.well-known/security.txt) (`kominfo@kebumenkab.go.id`, ID, perlu cek langsung) - Hanya security.txt; hanya temuan pasif.
+- [**Kemendag-CSIRT**](https://csirt.kemendag.go.id/) (`csirt@kemendag.go.id`, ID) - Kanal pelaporan insiden CSIRT Kementerian Perdagangan dengan menu Aduan Siber dan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik.
 - [**Kemendagri-CSIRT**](https://csirt.kemendagri.go.id/storage/uploads/KEMENDAGRI-RFC2350-Koreksi.pdf) (ID) - Layanan penanganan kerentanan; laporan insiden wajib foto/scan KTP. **Batasan:** wajib KTP / NIK.
+- [**Kemenkes CSIRT (Health CSIRT)**](https://csirt.kemkes.go.id/) (`csirt@kemkes.go.id`, ID) - Kanal pelaporan insiden CSIRT Kementerian Kesehatan (email csirt@kemkes.go.id, email sektor health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Kanal pasif; tidak ditemukan kebijakan VDP publik.
 - [**Kemenkeu-CSIRT (Kementerian Keuangan)**](https://csirt.kemenkeu.go.id/) (ID, perlu cek langsung) - Portal CSIRT resmi Kementerian Keuangan yang mempublikasikan berita ancaman dan panduan keamanan untuk unit kementerian. Akses langsung timeout pada 2026-12-08, sehingga kanal pelaporan dan detail kontak masih perlu cek langsung.
 - [**Kemenkop-CSIRT**](https://csirt.kop.go.id/) (`csirt@kop.go.id`, ID/EN) - Paling formal (security.txt RFC 9116 + PGP)
+- [**Kobar-CSIRT (Kotawaringin Barat)**](https://csirt.kotawaringinbaratkab.go.id/) (`sandi@kotawaringinbaratkab.go.id`, ID) - Kanal pelaporan insiden CSIRT Kabupaten Kotawaringin Barat. Laporan insiden wajib menyertakan foto/scan kartu identitas, bukti, kronologi, dan pernyataan dampak. Kanal pasif; tidak ditemukan VDP publik. **Batasan:** laporan insiden wajib menyertakan foto/scan kartu identitas.
 - [**KOMDIGI-CSIRT**](https://csirt.komdigi.go.id/page/layanan) (ID) - Halaman layanan mengonfirmasi hotline aduan insiden untuk masyarakat, instansi, dan industri. Tidak ada janji Hall of Fame atau sertifikat di situs CSIRT; konstituensi internal kementerian dengan penerimaan laporan insiden publik.
+- [**KPI-CSIRT**](https://csirt.kpi.go.id/) (`csirt@kpi.go.id`, ID) - Kanal pelaporan insiden CSIRT Komisi Penyiaran Indonesia dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik.
+- [**KPK-CSIRT**](https://csirt.kpk.go.id/) (`csirt@kpk.go.id`, ID) - Kanal pelaporan insiden CSIRT KPK (email, helpdesk, WhatsApp, form laporan; RFC 2350 terpublikasi). Kanal pasif; tidak ditemukan VDP publik.
+- [**KSB-CSIRT (Sumbawa Barat)**](https://csirt.sumbawabaratkab.go.id/) (`csirt@sumbawabaratkab.go.id`, ID) - Kanal pelaporan insiden CSIRT Kabupaten Sumbawa Barat dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik.
 - [**KSIG-CSIRT**](https://csirt.ptksi.id/wp-content/uploads/2024/09/RFC-2350-CSIRT-KSIG.pdf) (`csirt@ptksi.id`, ID) - Berorientasi konstituen; temuan pasif.
 - [**LPS**](https://lps.go.id/.well-known/security.txt) (ID/EN) - security.txt bertanda tangan PGP, mailbox pribadi.
 - [**Nganjuk-CSIRT**](https://csirt.nganjukkab.go.id/storage/uploads/RFC2350-Nganjuk.pdf) (`csirt@nganjukkab.go.id`, ID) - RFC 2350 resmi (v1.0, 10 Jan 2024): penanganan kerawanan hanya berlaku bila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik tidak ditangani; pelaporan insiden mewajibkan lampiran KTP. Sertifikat terbukti dalam praktik (23 Okt 2026). Konfirmasi eligibilitas/izin via email dulu; temuan pasif saja. **Batasan:** wajib KTP / NIK.
@@ -227,22 +444,30 @@
 - [**Padang JDIH**](https://jdih.padang.go.id/.well-known/security.txt) (`jdih@padang.go.id`, ID, perlu cek langsung) - security.txt beserta tautan Policy; hanya temuan pasif.
 - [**Pasuruan Kota**](https://pasuruankota.go.id/.well-known/security.txt) (`noc@pasuruankota.go.id`, ID, perlu cek langsung) - Hanya security.txt; hanya temuan pasif.
 - [**PN Banyuwangi**](https://pn-banyuwangi.go.id/.well-known/security.txt) (ID/EN, perlu cek langsung) - security.txt pengadilan tunggal yang mengarah ke halaman kebijakan yang belum terverifikasi.
+- [**PNJ-CSIRT (Politeknik Negeri Jakarta)**](https://csirt.pnj.ac.id/) (`csirt@pnj.ac.id`, ID) - Kanal pelaporan insiden CSIRT politeknik (email, portal tiket, kunci PGP; RFC 2350 terpublikasi). Konstituen adalah sivitas akademika PNJ; laporan eksternal diterima via email. Kanal pasif.
 - [**Polri CSIRT ticket portal**](https://ticket.divtik.polri.go.id/?lang=en_US) (ID/EN) - Portal tiket aduan TIK publik (Divtik Polri) yang juga menerima laporan celah keamanan pada situs/akun Polri dan phishing atas nama Polri; nomor tiket diterbitkan, tanpa kebijakan pengujian atau safe harbor; temuan pasif saja.
+- [**PRASMUL-CSIRT (Universitas Prasetiya Mulya)**](https://csirt.prasetiyamulya.ac.id/) (`csirt@prasetiyamulya.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas (halaman laporan dan RFC 2350). Kanal pasif.
 - [**PU-CSIRT (Kementerian Pekerjaan Umum)**](https://csirt.pu.go.id/) (ID, perlu cek langsung) - Portal CSIRT resmi Kementerian Pekerjaan Umum yang mempublikasikan imbauan dan artikel kesadaran keamanan. Akses langsung menghasilkan 403 pada 2026-12-08, sehingga kanal pelaporan dan detail kontak masih perlu cek langsung.
 - [**Samarinda (Diskominfo Samarinda)**](https://samarindakota.go.id/.well-known/security.txt) (`info@samarindakota.go.id`, ID, perlu cek langsung) - security.txt beserta tautan Policy; hanya temuan pasif.
 - [**Sampang (Diskominfo Sampang)**](https://sampangkab.go.id/.well-known/security.txt) (`csirt@sampangkab.go.id`, ID, perlu cek langsung) - security.txt beserta tautan Policy; hanya temuan pasif.
 - [**Sarolangun-CSIRT**](https://diskominfo.sarolangunkab.go.id/layanan?page=1) (`diskominfo@sarolangunkab.go.id`, ID) - Tidak ada halaman program, portal CSIRT, atau security.txt. Halaman Layanan resmi Diskominfo memuat layanan keamanan informasi dan kontak di atas; TTIS dikukuhkan BSSN 25 Agu 2025; sertifikat apresiasi No. 02 & 03/DISKOMINFO/2026 (12 Okt 2026) membuktikan laporan kerentanan ditangani dan diapresiasi. Minta izin dulu; cek berkala apakah portal CSIRT/security.txt diterbitkan.
+- [**SemarangKab-CSIRT**](https://csirt.semarangkab.go.id/) (`csirt.kominfo@semarangkab.go.id`, ID) - Portal tiket CSIRT Kabupaten Semarang untuk pelaporan insiden perangkat daerah dan desa. Kanal pasif; tidak ditemukan VDP publik.
 - [**Setneg-CSIRT**](https://www.setneg.go.id/baca/index/kemensetneg_dan_ksp_launching_bersama_setneg_csirt_dan_ksp_csirt_1) (`csirt@setneg.go.id`, ID) - Artikel resmi Kemensetneg mengonfirmasi Setneg-CSIRT (registrasi BSSN STR 012/CSIRT.01.01/BSSN/11/2020). Laporan insiden ke csirt@setneg.go.id; konstituensi internal Kemensetneg. **Batasan:** konstituensi internal Kemensetneg.
 - [**Surabaya security.txt**](https://surabaya.go.id/.well-known/security.txt) (ID/EN) - Eksplisit tanpa bounty/swag.
 - [**Surakarta CSIRT**](https://diskominfosp.surakarta.go.id/?p=9820) (`csirt@surakarta.go.id`, ID) - Tidak ada halaman CSIRT atau security.txt. Halaman resmi Diskominfo SP memuat layanan keamanan informasi (SK Standar Pelayanan No. 013/2023; kontak diskominfosp@surakarta.go.id), dan email CSIRT terbukti aktif dari sertifikat apresiasi (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), meski belum tercantum di halaman resmi. Minta izin dulu.
 - [**Telkom University**](https://telkomuniversity.ac.id/.well-known/security.txt) (ID, perlu cek langsung) - Apresiasi tampak diberikan dalam praktik.
 - [**Telkomsel-CSIRT**](https://www.telkomsel.com/csirt) (`csirt@telkomsel.com`, ID) - Temuan insidental saja.
 - [**TTIS BIG**](https://big.go.id/en/content/announcement/tim-tanggap-insiden-siber-ttis-badan-informasi-geospasial) (`csirt@big.go.id`, ID)
+- [**TTIS MIU Guard (UIN Maulana Malik Ibrahim Malang)**](https://ttis.uin-malang.ac.id/) (`info@uin-malang.ac.id`, ID) - Tim tanggap insiden universitas dengan RFC 2350 berbahasa Indonesia dan Inggris serta kunci PGP. Kanal pasif.
+- [**TTIS Politeknik Sahid**](https://ttis.polteksahid.ac.id/) (`ttis@poltksahid.ac.id`, ID) - Halaman kontak tim tanggap insiden politeknik (email sebagaimana dipublikasikan: ttis@poltksahid.ac.id). Kanal pasif.
 - [**UAJY**](https://ksi.uajy.ac.id/selamat-datang/) (`ksi@uajy.ac.id`, ID, perlu cek langsung) - Belum ada halaman program CSIRT publik terkonfirmasi. Kantor Sistem Informasi (KSI) adalah unit TI resmi dan terbukti menerima laporan bug (5 Okt 2026) yang dibalas sertifikat CSIRT UAJY (30 Sep, 6 & 26 Okt, 10 Nov 2026) plus suvenir. csirt.uajy.ac.id ter-resolve tetapi isinya belum terverifikasi; cek langsung; bila memuat halaman CSIRT resmi, entri ini kembali ke bagian VDP. Minta izin dulu.
 - [**UBP Karawang**](https://ubpkarawang.ac.id/tangkal-serangan-siber-ubp-karawang-bentuk-computer-security-incident-response-team/) (ID, perlu cek langsung) - Artikel resmi universitas (15 Feb 2023) mengumumkan CSIRT yang dibentuk bersama BSSN dan pelaporan insiden via csirt.ubpkarawang.ac.id, tetapi subdomain tersebut tidak ter-resolve pada 2026-12-08 (NXDOMAIN), sehingga kanal pelaporan langsung perlu diverifikasi ulang.
+- [**UDN-CSIRT (Universitas Dian Nuswantoro)**](https://csirt.dinus.ac.id/) (`csirt@dinus.id`, ID) - CSIRT universitas (dibentuk dengan SK Rektor 015/B.06.02/UDN-01/I/2024) yang menerima laporan insiden via email dan formulir web untuk sivitas akademika Universitas Dian Nuswantoro, dengan kunci PGP dipublikasikan di dokumen RFC 2350. Tanpa kebijakan pengungkapan kerentanan, safe harbor, atau pengakuan pelapor yang dipublikasikan.
 - [**UGM**](https://csirt.ugm.ac.id/layanan/) (ID) - Kanal sah (layanan kerawanan, PGP, WhatsApp helpdesk); berorientasi sivitas, pengakuan belum terbukti.
 - [**UII**](https://bsi.uii.ac.id/cybersecurity/) (`abuse@uii.ac.id`, ID) - CSIRT terdaftar BSSN; halaman laporan publik belum terkonfirmasi; izin dulu.
+- [**UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)**](https://tipd.uinsi.ac.id/computer-security-incident-response-team-csirt) (`csirt@uinsi.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas untuk seluruh unit kerja UINSI; laporan menyertakan scan identitas dan bukti. Kanal pasif. **Batasan:** Laporan insiden wajib melampirkan foto atau scan kartu identitas..
 - [**UMY**](https://csirt.umy.ac.id) (`csirt@umy.ac.id`, ID) - CSIRT universitas pasif. Pelaporan via email csirt@umy.ac.id, telepon +62 274 387656 ekstensi 164, atau chat WhatsApp. Tidak ditemukan kebijakan pengungkapan kerentanan, teks safe harbor, atau pengakuan pelapor di situs; layanan ditujukan untuk insiden pada konstituensi UMY. **Batasan:** layanan untuk konstituensi UMY.
+- [**UNIKU-CSIRT (Universitas Kuningan)**](https://csirt.uniku.ac.id/) (ID) - Kanal pelaporan insiden CSIRT universitas; laporan insiden wajib scan kartu identitas dan bukti. Kanal pasif. **Batasan:** laporan insiden wajib scan kartu identitas.
 - [**Universitas Indonesia CSIRT**](https://dtd.ui.ac.id/ui-csirt/) (ID) - Saluran pelaporan CSIRT untuk ekosistem digital Universitas Indonesia.
 - [**Universitas Teknokrat Indonesia**](http://csirt.teknokrat.ac.id/our-heroes/) (ID, perlu cek langsung) - Situs CSIRT tidak terjangkau pada 2026-12-08: sertifikat TLS kedaluwarsa di HTTPS dan halaman akun tersuspensi di HTTP, sehingga Hall of Fame Our Heroes dan kanal pelaporan tidak dapat diverifikasi ulang.
 - [**UNTAG Semarang**](https://untagsmg.ac.id/index.php/layanan-publik/akreditasi-ban-pt) (ID, perlu cek langsung) - Tidak ada halaman CSIRT, security.txt, atau email keamanan khusus di untagsmg.ac.id. Sertifikat apresiasi ditandatangani Rektor No. 16/17/18/BPDIT/X/2026 (29-30 Okt & 5 Nov 2026) membuktikan laporan kerentanan ditangani (koordinasi via WhatsApp dengan tim TI kampus); direktori ACAD CSIRT mencantumkan tim tanggap insidennya. Minta izin dulu; cek langsung portal/subdomain CSIRT yang belum terindeks.

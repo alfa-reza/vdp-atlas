@@ -136,8 +136,13 @@
 - [**GitLab**](https://hackerone.com/gitlab) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (avg $602 low / $1,385 medium / $10,589 high / $31,892 critical) · EN
   ~1h first response; managed by H1; includes GitLab products and services. All-remote company, HQ: United States.
 
-- [**Gojek (GoTo Group)**](https://hackerone.com/gojek) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (Tier 1: $100-$300 low, $300-$1,500 medium, $1,500-$3,000 high, $3,000-$5,000 critical; Tier 2: $50-$150, $150-$500, $500-$1,000, $1,000-$2,000) · EN
-  Policy last updated 2022; average submission-to-bounty is ~2 years 11 months (stale/slow) - expect long waits. Part of GoTo Group. HQ: Indonesia (Jakarta)
+- [**Gojek (GoTo Group)**](https://hackerone.com/gojek) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (Tier 1 assets: Low 00-300, Medium 00-1,500, High ,500-3,000, Critical ,000-5,000. Tier 2 assets: Low 0-150, Medium 50-500, High 00-1,000, Critical ,000-2,000.) · EN
+  Public HackerOne bug bounty with explicit safe harbor. Operates in Indonesia, Singapore, Vietnam, and Thailand; an Indonesian phone number is needed for transfers. Testing traffic must carry the X-HackerOne-Research header. No swag, no pre-configured test accounts.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Any activities in relation to your participation in this program conducted in a manner with full submission and compliance with this Policy Page will be considered authorized conduct and we will not initiate or suggest legal action against you."
+
+  </details>
 
 - [**Google (Bug Hunters / VRP)**](https://bughunters.google.com/) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame, Thank-you credit · **Reward:** Paid bounty (Google VRP; amounts by severity/product with bonus multipliers; Android and Chrome have dedicated reward schedules) · EN
   Google & Alphabet VRP covers most Google products; separate Android, Chrome, and open-source VRPs; patch-rewards for OSS. Very high competition (global leaderboard). HQ: United States. Payout via Bug Hunters portal.
@@ -357,8 +362,8 @@
 - [**Tiqets**](https://www.tiqets.com/en/responsible-disclosure/) · **Safe harbor:** Explicit · EN
   No Hall of Fame/recognition offered; weak public credit; publication needs ≥1 month notice + explicit consent to name Tiqets; don't place multiple unpaid orders.
 
-- [**Traveloka VDP**](https://www.traveloka.com/en-en/vulnerability-disclosure-program) · **Safe harbor:** Partial · EN
-  Policy last modified Dec 2023; applies to all Traveloka-owned digital assets, including public websites; confidential reporting. HQ: Indonesia (Jakarta)
+- [**Traveloka VDP**](https://www.traveloka.com/en-en/vulnerability-disclosure-program) · **Safe harbor:** None · **Reward:** Paid bounty (Monetary rewards for valid vulnerabilities via Bugcrowd; no ranges published on the policy page.) · EN
+  Travel platform VDP (policy last modified December 2023) accepting reports from all sources for any Traveloka digital asset, with monetary rewards via Bugcrowd. No safe harbor wording published.
 
 - [**Twin Health**](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Discretionary reward · EN
   Digital diabetes/health platform; scope *.twinhealth.com web, mobile and APIs; third-party platforms, social engineering and DoS excluded. No participant limit stated.

@@ -136,8 +136,13 @@
 - [**GitLab**](https://hackerone.com/gitlab) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (avg $602 low / $1,385 medium / $10,589 high / $31,892 critical) · EN
   Respons ~1 jam; dikelola H1; perusahaan remote, HQ AS.
 
-- [**Gojek (GoTo Group)**](https://hackerone.com/gojek) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (Tier 1: $100-$300 low, $300-$1,500 medium, $1,500-$3,000 high, $3,000-$5,000 critical; Tier 2: $50-$150, $150-$500, $500-$1,000, $1,000-$2,000) · EN
-  Kebijakan terakhir 2022; rata-rata 2 tahun 11 bulan sampai hadiah (lambat) - siap menunggu; bagian GoTo Group; HQ Indonesia (Jakarta)
+- [**Gojek (GoTo Group)**](https://hackerone.com/gojek) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (Aset Tier 1: Low 00-300, Medium 00-1.500, High .500-3.000, Critical .000-5.000. Aset Tier 2: Low 0-150, Medium 50-500, High 00-1.000, Critical .000-2.000.) · EN
+  Bug bounty publik HackerOne dengan safe harbor eksplisit. Beroperasi di Indonesia, Singapura, Vietnam, dan Thailand; nomor ponsel Indonesia diperlukan untuk transfer. Lalu lintas pengujian wajib memakai header X-HackerOne-Research. Tanpa swag, tanpa akun uji siap pakai.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Any activities in relation to your participation in this program conducted in a manner with full submission and compliance with this Policy Page will be considered authorized conduct and we will not initiate or suggest legal action against you."
+
+  </details>
 
 - [**Google (Bug Hunters / VRP)**](https://bughunters.google.com/) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (Google VRP; amounts by severity/product with bonus multipliers; Android and Chrome have dedicated reward schedules) · EN
   VRP Google & Alphabet mencakup sebagian besar produk Google; ada VRP terpisah untuk Android, Chrome, dan open source; hadiah patch untuk OSS. Kompetisi sangat tinggi (leaderboard global). Kantor pusat: Amerika Serikat. Pembayaran via portal Bug Hunters.
@@ -357,8 +362,8 @@
 - [**Tiqets**](https://www.tiqets.com/en/responsible-disclosure/) · **Safe harbor:** Eksplisit · EN
   Tanpa Hall of Fame/pengakuan ditawarkan; kredit publik terbatas; publikasi butuh pemberitahuan ≥1 bulan + persetujuan eksplisit menyebut Tiqets; jangan membuat banyak pesanan tak berbayar.
 
-- [**Traveloka VDP**](https://www.traveloka.com/en-en/vulnerability-disclosure-program) · **Safe harbor:** Parsial · EN
-  Kebijakan Des 2023; berlaku untuk semua aset digital Traveloka; pelaporan rahasia; HQ Indonesia (Jakarta)
+- [**Traveloka VDP**](https://www.traveloka.com/en-en/vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (Imbalan uang untuk kerentanan valid via Bugcrowd; tanpa rentang terpublikasi di halaman kebijakan.) · EN
+  VDP platform travel (kebijakan terakhir diubah Desember 2023) yang menerima laporan dari semua sumber untuk aset digital Traveloka mana pun, dengan imbalan uang via Bugcrowd. Tanpa rumusan safe harbor yang dipublikasikan.
 
 - [**Twin Health**](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Imbalan opsional · EN
   Platform kesehatan diabetes digital; ruang lingkup web, mobile dan API *.twinhealth.com; platform pihak ketiga, social engineering dan DoS dikecualikan. Tanpa batas peserta.

@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-1197-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-703-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-351-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-1262-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-734-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-366-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Not legal advice or authorization to test.** Always read the live official policy and applicable local laws before touching any target.
 
 > [!NOTE]
-> As of **2026-12-08**, this directory tracks **1,197 entries** (**703 active VDPs & bug bounties** and **494 passive reporting channels**). Policy terms were reviewed via AI + QA audit across **861** entries, while **320** still require direct browser verification; human review PRs are welcome.
+> As of **2026-12-08**, this directory tracks **1,262 entries** (**734 active VDPs & bug bounties** and **528 passive reporting channels**). Policy terms were reviewed via AI + QA audit across **873** entries, while **320** still require direct browser verification; human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and SQLite databases are auto-generated.
 
 ## Quick Links
@@ -60,9 +60,9 @@ All **16 programs** below currently pass our stricter checks: **explicit written
 |---|---:|---:|
 | [Global & Multi-Country Programs](directory/en/global.md) | 111 | 8 |
 | [Netherlands](directory/en/Netherlands.md) | 87 | 7 |
+| [Indonesia](directory/en/Indonesia.md) | 71 | 76 |
 | [United States](directory/en/United-States.md) | 69 | 17 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 41 | 25 |
-| [Indonesia](directory/en/Indonesia.md) | 40 | 42 |
 | [Australia](directory/en/Australia.md) | 25 | 3 |
 | [Germany](directory/en/Germany.md) | 20 | 10 |
 | [Belgium](directory/en/Belgium.md) | 17 | 1 |
@@ -106,7 +106,7 @@ All **16 programs** below currently pass our stricter checks: **explicit written
 | [Guinea](directory/en/Guinea.md) | 1 | 1 |
 | [Iceland](directory/en/Iceland.md) | 2 | 1 |
 | [India](directory/en/India.md) | 17 | 6 |
-| [Indonesia](directory/en/Indonesia.md) | 40 | 42 |
+| [Indonesia](directory/en/Indonesia.md) | 71 | 76 |
 | [Iraq](directory/en/Iraq.md) | 3 | 4 |
 | [Ireland](directory/en/Ireland.md) | 1 | 1 |
 | [Israel](directory/en/Israel.md) | 2 | 1 |
