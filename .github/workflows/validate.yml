@@ -7,10 +7,14 @@ on:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: validate-build-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  validate:
+  validate-and-build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -24,7 +28,16 @@ jobs:
       - name: Validate JSON data, enums, duplicates & EN/ID parity
         run: python3 scripts/validate.py data
 
-      - name: Verify generated directory listings and READMEs match data/*.json
+      - name: Build directory listings, READMEs & dist (dry-run on PRs)
+        run: python3 scripts/build.py .
+
+      - name: Auto-commit generated outputs on push to main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
-          python3 scripts/build.py .
-          git diff --exit-code README.md README-id.md directory/
+          if [ -n "$(git status --porcelain README.md README-id.md directory/ dist/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md README-id.md directory/ dist/
+            git commit -m "chore: rebuild directory, READMEs, and dist [skip ci]"
+            git push
+          fi

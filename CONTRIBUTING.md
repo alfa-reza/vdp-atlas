@@ -71,4 +71,4 @@ Run Python 3 (stdlib only, zero extra packages required):
 python3 scripts/validate.py data
 python3 scripts/build.py .
 ```
-CI (`.github/workflows/validate.yml`) runs both commands and enforces `git diff --exit-code README.md README-id.md directory/`, so commit the regenerated `README.md`, `README-id.md`, and `directory/` files alongside any `data/*.json` changes.
+CI (`.github/workflows/validate.yml`) runs `validate.py` and `build.py` on every PR. **You only need to edit and commit `data/*.json` in your PR**; GitHub Actions automatically rebuilds and commits `README.md`, `README-id.md`, `directory/`, and `dist/` after merge to `main`.
