@@ -6,7 +6,7 @@
 
 ## Pemerintah pusat (1)
 
-- [**CERT Polska CVD**](https://cert.pl/en/cvd) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE · EN/PL · *(Perlu cek langsung)*
+- [**CERT Polska CVD**](https://cert.pl/en/cvd) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE · EN/PL
   Koordinasi; CVE dimungkinkan untuk perangkat lunak multi-sistem.
 
 ## Pemerintah daerah (2)
@@ -19,7 +19,7 @@
 
   </details>
 
-- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru.
 
 ## Universitas & institusi (1)

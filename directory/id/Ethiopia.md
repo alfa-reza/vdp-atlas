@@ -9,7 +9,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Addis Ababa University**](https://aau.edu.et) (`ict@aau.edu.et`, EN, perlu cek langsung) - Surat apresiasi terbukti (24 Agu 2026); temuan pasif saja, minta surat secara sopan.
+- [**Addis Ababa University**](https://aau.edu.et) (`ict@aau.edu.et`, EN) - Surat apresiasi terbukti (24 Agu 2026); temuan pasif saja, minta surat secara sopan.
 - [**ETHIO-CERT / INSA**](https://www.ethiocert.gov.et/) (`ethiocert@insa.gov.et`, EN) - Responsivitas ke peneliti asing diragukan; temuan pasif saja.
 
 ---

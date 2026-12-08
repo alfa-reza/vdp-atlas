@@ -14,7 +14,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**MOCERT**](https://www.mocert.org/) (ZH/PT/EN, needs live check) - mocert.org; community CERT (APCERT/FIRST), accepts phishing/malware reports; verify live site before sending.
+- [**MOCERT**](https://www.mocert.org/) (ZH/PT/EN) - mocert.org; community CERT (APCERT/FIRST), accepts phishing/malware reports; verify live site before sending.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

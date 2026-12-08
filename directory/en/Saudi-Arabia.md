@@ -6,13 +6,13 @@
 
 ## Companies & platforms (3)
 
-- [**BugBounty.sa**](https://bugbounty.sa/) · **Safe harbor:** None · **Recognition:** Hall of Fame, Swag · **Reward:** Paid bounty (per program; SAR 5M+ earned by researchers; quarterly SAR 5,000 prize) · EN/AR · *(Needs live check)*
+- [**BugBounty.sa**](https://bugbounty.sa/) · **Safe harbor:** None · **Recognition:** Hall of Fame, Swag · **Reward:** Paid bounty (per program; SAR 5M+ earned by researchers; quarterly SAR 5,000 prize) · EN/AR
   National platform run by SAFCSP (since 2019), 300+ organizations and 15K+ researchers; public and private programs; VPN for internal environments. Distinct from NCA Haseen (already catalogued). Rewards and legal terms are set per program; platform terms were not reviewed.
 
-- [**RatePro**](https://www.ratepro-sa.com/marketing/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**RatePro**](https://www.ratepro-sa.com/marketing/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Security Hall of Fame; ask scope in writing first.
 
-- [**ReWhats**](https://rewhats.reit.sa/responsible-disclosure?lang=en) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · AR/EN · *(Needs live check)*
+- [**ReWhats**](https://rewhats.reit.sa/responsible-disclosure?lang=en) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · AR/EN
   Hall of Fame (1 name); very narrow scope; confirm channel first.
 
 ## Passive reporting channels (2)

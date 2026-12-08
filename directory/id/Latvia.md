@@ -25,7 +25,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Kontak keamanan registry domain; kanal pelaporan kerentanan; perlindungan infrastruktur operasional.
 
 ## Universitas & institusi (2)

@@ -9,7 +9,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CD-CERT**](https://cert.cd/) (FR, perlu cek langsung) - Tanpa kontak laporan/alert yang terlihat di homepage.
+- [**CD-CERT**](https://cert.cd/) (FR) - Tanpa kontak laporan/alert yang terlihat di homepage.
 - [**Ministère de l'Intérieur security.txt**](https://interieur.gouv.cd/.well-known/security.txt) (`info@interieur.gouv.cd`, FR) - Kontak lokal info@interieur.gouv.cd, tanpa kebijakan.
 
 ---

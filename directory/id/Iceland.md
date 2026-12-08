@@ -6,10 +6,10 @@
 
 ## Perusahaan & platform (2)
 
-- [**Defend Iceland / Hackpod VDP**](https://vdp.defendiceland.is/onboarding/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Defend Iceland / Hackpod VDP**](https://vdp.defendiceland.is/onboarding/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan per program; tier VDP gratis dengan kebijakan keamanan + templat safe harbor terpublikasi untuk SME/badan pemerintah Islandia peserta; enumerasi daftar program dan kelayakan asing di portal sebelum menyentuh target apa pun; hindari bank peserta pada awal; pendanaan proyek berakhir 21 Okt 2026; cek kelanjutan.
 
-- [**ISNIC - .is registry**](https://www.isnic.is/en/about/disclosure) · `isnic@isnic.is` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**ISNIC - .is registry**](https://www.isnic.is/en/about/disclosure) · `isnic@isnic.is` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); temuan pasif/minimal saja, koordinasikan linimasa dulu.
 
 ## Kontak pelaporan pasif (1)

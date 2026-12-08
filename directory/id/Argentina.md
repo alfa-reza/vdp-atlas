@@ -11,10 +11,10 @@
 
 ## Perusahaan & platform (3)
 
-- [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES · *(Perlu cek langsung)*
+- [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; SaaS penagihan/CRM multi-tenant dengan security.txt; periksa security.txt live untuk SLA/pengakuan.
 
-- [**InvGate**](https://www.invgate.com/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/ES · *(Perlu cek langsung)*
+- [**InvGate**](https://www.invgate.com/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/ES
   Kredit changelog produk; akun demo disediakan; verifikasi SLA triase live.
 
 - [**Tech del Fuego**](https://www.techdelfuego.com/legal/divulgacion/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES
@@ -34,7 +34,7 @@
 - [**CSIRT-NQN Neuquén**](https://csirt-nqn.neuquen.gov.ar/) (ES) - Formulir insiden berorientasi instansi provinsi; kanal izin-dulu.
 - [**CSIRT-PBA Buenos Aires Province**](https://www.ciberseguridad.gba.gob.ar/) (ES) - Isi portal belum terverifikasi (429); kanal izin-dulu.
 - [**Entre Ríos - Dirección General de Informática**](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) (ES) - Tanpa pengakuan dijanjikan; provinsi, berorientasi internal; permission-first.
-- [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES, perlu cek langsung) - ⚠️ Pengujian dilarang; kanal belum aktif. Regulasi pelaksana belum berlaku (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji.
+- [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES) - ⚠️ Pengujian dilarang; kanal belum aktif. Regulasi pelaksana belum berlaku (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

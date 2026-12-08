@@ -11,10 +11,10 @@
 
 ## Subnational governments (3)
 
-- [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** None · **Recognition:** Hall of Fame · FR/EN · *(Needs live check)*
+- [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** None · **Recognition:** Hall of Fame · FR/EN
   Open to international researchers. Official HoF with 1 entry; evaluation SLA 3 workdays; ⚠️ patient data.
 
-- [**CHU Lyon**](https://www.chu-lyon.fr/security-policy.html) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**CHU Lyon**](https://www.chu-lyon.fr/security-policy.html) · **Safe harbor:** None · EN
   Open to international researchers. Explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)
 
 - [**Département de la Gironde**](https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites) · `vulnerabilites@gironde.fr` · **Safe harbor:** Partial · **Recognition:** Letter · EN
@@ -40,13 +40,13 @@
 
 - [**ANSSI/CERT-FR**](https://cert.ssi.gouv.fr/contact/) (FR) - Good-faith disclosure to ANSSI only is legally protected; not a general hacking authorization.
 - [**Breizh Cyber**](https://breizhcyber.bzh) (`contact@breizhcyber.bzh`, FR) - Brittany territorial CSIRT whose RFC 2350 lists external attack-surface vulnerability scanning; the most explicit alerting culture in metropolitan France.
-- [**Centre Cyber du Pacifique**](https://centrecyberpacifique.nc/qui-sommes-nous/) (FR, needs live check) - French territorial CSIRT (with ANSSI), hotline 505300; significant incidents route via CERT-FR; official page requires direct browser verification.
+- [**Centre Cyber du Pacifique**](https://centrecyberpacifique.nc/qui-sommes-nous/) (FR) - French territorial CSIRT (with ANSSI), hotline 505300; significant incidents route via CERT-FR; official page requires direct browser verification.
 - [**CERT Santé**](https://esante.gouv.fr/produits-services/cybersecurite/cert-sante) (FR) - Health-sector CERT; escalation route for serious CHU/hôpital exposures; never access patient data, minimal passive evidence only.
 - [**CSIRT Bourgogne-Franche-Comté**](https://www.csirt-bfc.fr/transparence/) (FR) - CSIRT BFC transparency page for passive reporting requiring prior written authorization.
 - [**CSIRT CyberCorsica**](https://www.cyber.corsica) (`contact@cyber.corsica`, FR) - Corsica territorial CSIRT, operational since Apr 2024, strategy adopted Apr 2026; small island ecosystem still maturing; very low competition.
 - [**CSIRT Hauts-de-France**](https://csirt-hdf.fr) (`urgence-cyber@csirt-hdf.fr`, FR) - Territorial CSIRT with secure BlueFiles deposit; natural escalation partner for Université de Lille findings.
 - [**CSIRT La Réunion / Cyber Réunion**](https://www.cyber-reunion.fr/rfc-2350) (`csirt@cyber-reunion.fr`, FR) - Most proactive French territorial CSIRT: continuous attack-surface monitoring of .re domains + RFC 2350/PGP; report Université de La Réunion / CHU Réunion findings through the CSIRT.
-- [**CSIRT-ATLANTIC / ACCYB**](https://www.accyb.org/fr/FindOutAtlantic) (FR, needs live check) - One door for Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 is stale (PGP key expired 30 Jun 2025); verify current contact before reporting.
+- [**CSIRT-ATLANTIC / ACCYB**](https://www.accyb.org/fr/FindOutAtlantic) (FR) - One door for Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 is stale (PGP key expired 30 Jun 2025); verify current contact before reporting.
 - [**Cyber'Occ**](https://cyberocc.com/nos-services/urgence-cyber-occitanie/) (`urgence@cyberocc.fr`, FR) - ANSSI-recognized Occitanie territorial CSIRT.
 - [**CybeRéponse - Centre-Val de Loire**](https://www.cybereponse.fr) (FR) - Regional CSIRT (GIP RECIA) for PME/collectivités; regional escalation route for the Bourges area.
 - [**Grand Est Cybersécurité**](https://www.cybersecurite.grandest.fr) (FR) - Grand Est territorial CSIRT (Région Grand Est), RFC 2350 published, 24/7 web hotline.
@@ -58,7 +58,7 @@
 - [**Université de Lorraine**](https://numerique.univ-lorraine.fr/organisation/securite-des-systemes-dinformation) (`rssi@univ-lorraine.fr`, FR) - Mature SSI governance (three named RSSI + per-component CSSI, escalation to CERT-RENATER)
 - [**Université de Montpellier**](https://numerique.umontpellier.fr/assistance-aux-usagers/foire-aux-questions/que-faire-si-je-suis-victime-dun-incident-de-securite-avere-comme-la-compromission-dun-serveur-de-services-externes-ou-un-vol-de-donnees/) (`contact-rssi@umontpellier.fr`, FR) - Official FAQ routes server compromise/data theft to contact-rssi@umontpellier.fr; large research university.
 - [**Université de Strasbourg**](https://www.unistra.fr/.well-known/policy.txt) (EN) - University of Strasbourg security.txt explicitly warns of prosecution without testing safe harbor.
-- [**Université Gustave Eiffel**](https://nouveaux-arrivants.univ-eiffel.fr/informatique-1) (`protectiondesdonneesdpo@univeiffel.fr`, FR, needs live check) - Data-compromising incidents must be reported to the RSSI and DPO (named contacts on the official LCS page); use the institutional RSSI address and copy the DPO for personal-data findings;. The DPO address appears in two variants in snippets (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); confirm live before sending.
+- [**Université Gustave Eiffel**](https://nouveaux-arrivants.univ-eiffel.fr/informatique-1) (`protectiondesdonneesdpo@univeiffel.fr`, FR) - Data-compromising incidents must be reported to the RSSI and DPO (named contacts on the official LCS page); use the institutional RSSI address and copy the DPO for personal-data findings;. The DPO address appears in two variants in snippets (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); confirm live before sending.
 - [**Urgence Cyber Région Sud**](https://www.urgencecyber-regionsud.fr) (`contact@urgencecyber-regionsud.fr`, FR) - PACA territorial CSIRT (Région Sud + ANSSI)
 - [**Urgence Cyber Île-de-France**](http://urgencecyber.iledefrance.fr) (FR) - Île-de-France territorial CSIRT with PGP + proactive services; densest collectivité ecosystem in France, relatively higher researcher attention.
 - [**Ville de Bourges**](https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0) (FR) - Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.

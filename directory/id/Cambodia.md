@@ -6,7 +6,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**TrueMoney Cambodia / Ascend Money**](https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN · *(Perlu cek langsung)*
+- [**TrueMoney Cambodia / Ascend Money**](https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Hall of Fame dan/atau swag eksklusif; akui ≤7 hari kerja; cakupan grup regional (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ disclosure publik dilarang dan hak laporan dialihkan; bukti kredit publik adalah entri HoF mereka, minta konfirmasi HoF tertulis saat melapor; konfirmasi email pelaporan live.
 
 ## Kontak pelaporan pasif (1)

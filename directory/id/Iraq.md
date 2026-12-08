@@ -20,9 +20,9 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**DarCulture book portal**](https://book.darculture.gov.iq/.well-known/security.txt) (`tech@darculture.gov.iq`, AR, perlu cek langsung) - security.txt book.darculture.gov.iq, kontak tech@darculture.gov.iq; permukaan portal budaya kecil; isi file belum terverifikasi; pasif dulu.
-- [**Elite Pipe Iraq**](https://bugbounty.fyi/companies/elitepipeiraq.com) (EN/AR, perlu cek langsung) - Pengakuan belum terverifikasi; direktori mencantumkan program security.txt tanpa uang tunai untuk elitepipeiraq.com; kontak persis belum terverifikasi; verifikasi halaman resmi sebelum pendekatan apa pun.
-- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN, perlu cek langsung) - Kontak keamanan lembaga keuangan; kanal pelaporan kerentanan portal; penanganan keamanan operasional.
+- [**DarCulture book portal**](https://book.darculture.gov.iq/.well-known/security.txt) (`tech@darculture.gov.iq`, AR) - security.txt book.darculture.gov.iq, kontak tech@darculture.gov.iq; permukaan portal budaya kecil; isi file belum terverifikasi; pasif dulu.
+- [**Elite Pipe Iraq**](https://bugbounty.fyi/companies/elitepipeiraq.com) (EN/AR) - Pengakuan belum terverifikasi; direktori mencantumkan program security.txt tanpa uang tunai untuk elitepipeiraq.com; kontak persis belum terverifikasi; verifikasi halaman resmi sebelum pendekatan apa pun.
+- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN) - Kontak keamanan lembaga keuangan; kanal pelaporan kerentanan portal; penanganan keamanan operasional.
 - [**Ministry of Communications - MOC**](https://moc.gov.iq/security-policy.txt) (`cybersecurity@moc.gov.iq`, EN/AR) - Kanal komunikasi kementerian; kontak keamanan portal resmi; mekanisme pelaporan operasional.
 
 ---

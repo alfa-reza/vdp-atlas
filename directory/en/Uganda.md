@@ -6,7 +6,7 @@
 
 ## Companies & platforms (1)
 
-- [**Wifii / Liky Corporation**](https://www.likycorporation.com/legal/security) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Wifii / Liky Corporation**](https://www.likycorporation.com/legal/security) · **Safe harbor:** None · EN
   Ack within 24 work hours claimed; verify full policy + scope live before active testing.
 
 ## Passive reporting channels (4)

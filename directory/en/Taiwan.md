@@ -11,24 +11,24 @@
 
 ## Subnational governments (1)
 
-- [**HITCON ZeroDay**](https://zeroday.hitcon.org) · **Safe harbor:** None · **Recognition:** Thank-you credit · ZH · *(Needs live check)*
+- [**HITCON ZeroDay**](https://zeroday.hitcon.org) · **Safe harbor:** None · **Recognition:** Thank-you credit · ZH
   Trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition.
 
 ## Companies & platforms (5)
 
-- [**ASUS PSIRT**](https://www.asus.com/security-advisory) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**ASUS PSIRT**](https://www.asus.com/security-advisory) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open to international researchers. Active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized.
 
 - [**AUO Display Plus**](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · EN
   Open to international researchers. Advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026.
 
-- [**ITE Tech PSIRT**](https://www.ite.com.tw/en/about/vision) · `PSIRT@ite.com.tw` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**ITE Tech PSIRT**](https://www.ite.com.tw/en/about/vision) · `PSIRT@ite.com.tw` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Product advisories still empty ("TBA"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting.
 
-- [**LILIN PSIRT**](https://meritlilin.com/en/security) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**LILIN PSIRT**](https://meritlilin.com/en/security) · **Safe harbor:** None · EN
   Public Security Bulletins; reporter credit not promised; reply ≤72h; camera/NVR/VMS niche; confirm the reporting email directly on the live page.
 
-- [**MediaTek Product Security**](https://corp.mediatek.com/product-security-bulletin/January-2026) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**MediaTek Product Security**](https://corp.mediatek.com/product-security-bulletin/January-2026) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit.
 
 ## Passive reporting channels (4)
@@ -36,10 +36,10 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**D-Link Security**](http://securityadvisories.dlink.com/security/) (`security@dlink.com`, EN, needs live check) - Advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit.
+- [**D-Link Security**](http://securityadvisories.dlink.com/security/) (`security@dlink.com`, EN) - Advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit.
 - [**TANet CERT**](https://info.cert.tanet.edu.tw/) (`service@cert.tanet.edu.tw`) - Education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply.
 - [**ZyTemp / Radiant Innovation**](https://www.zytemp.com/support/security/) (`inbound-psirt-v26@radiantek.com.tw`, EN) - No recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition.
-- [**Zyxel PSIRT**](https://www.zyxel.com/global/en/support/security-psirt-policy) (`security@zyxel.com.tw`, EN, needs live check) - Public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed)
+- [**Zyxel PSIRT**](https://www.zyxel.com/global/en/support/security-psirt-policy) (`security@zyxel.com.tw`, EN) - Public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed)
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

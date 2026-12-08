@@ -19,31 +19,31 @@
 
 ## Subnational governments (27)
 
-- [**ACE Learning - multi-academy trust**](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) · `security@ace-learning.org.uk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**ACE Learning - multi-academy trust**](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) · `security@ace-learning.org.uk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Public thanks on request after fix; good-faith reports under the policy "will not seek legal action or refer you to the police", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; small trust (3 sites); pupil data = safeguarding; stop and report immediately.
 
-- [**Brunel University London**](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Brunel University London**](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Intranet HoF (weak public credit); response 5 workdays.
 
-- [**Calderdale Council**](https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy) · `ithelpdesk@calderdale.gov.uk` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Calderdale Council**](https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy) · `ithelpdesk@calderdale.gov.uk` · **Safe harbor:** None · EN
   Open to international researchers. NCSC baseline; SLA 5/10 days; security.txt expired 2026-08-18.
 
-- [**Christleton Parish Council**](https://christleton-pc.gov.uk/vulnerability-disclosure-policy/) · `clerk@christleton-pc.gov.uk` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Christleton Parish Council**](https://christleton-pc.gov.uk/vulnerability-disclosure-policy/) · `clerk@christleton-pc.gov.uk` · **Safe harbor:** None · EN
   Open to international researchers. Small local parish council; SLA 10/10 days; confirm reporting email via clerk@christleton-pc.gov.uk.
 
-- [**Coventry City Council**](https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Coventry City Council**](https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print) · **Safe harbor:** None · EN
   Welcomes non-exploitative findings (security headers, weak TLS); very beginner-friendly.
 
-- [**Dartmoor National Park Authority**](https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy) · `dataprotectionofficer@dartmoor.gov.uk` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Dartmoor National Park Authority**](https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy) · `dataprotectionofficer@dartmoor.gov.uk` · **Safe harbor:** None · EN
   Open to international researchers. Coordinated disclosure welcomed, no thanks page stated; own NCSC-style policy, direct DPO contact (dataprotectionofficer@dartmoor.gov.uk); small authority, narrow web surface; security.txt lacks an Expires field.
 
 - [**Department of Finance Northern Ireland**](https://www.finance-ni.gov.uk/vulnerability-disclosure) · **Safe harbor:** Partial · EN
   Open to international researchers. HackerOne (NCC Group triage); 13 NI domains in scope.
 
-- [**Guy's and St Thomas' NHS Foundation Trust**](https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy) · `gstt.informationsecurityteam@nhs.net` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Guy's and St Thomas' NHS Foundation Trust**](https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy) · `gstt.informationsecurityteam@nhs.net` · **Safe harbor:** None · EN
   Open to international researchers. Slow SLA 10/20 days; ⚠️ health data.
 
-- [**Hampshire Police & Crime Commissioner**](https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain) · `opcc.comms@hampshire.police.uk` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Hampshire Police & Crime Commissioner**](https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain) · `opcc.comms@hampshire.police.uk` · **Safe harbor:** None · EN
   Open to international researchers. Coordinated disclosure after fix; policy from 2022.
 
 - [**Midlothian Council**](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) · **Safe harbor:** Partial · EN
@@ -52,7 +52,7 @@
 - [**New Forest National Park Authority**](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) · **Safe harbor:** Partial · EN
   Open to international researchers. HackerOne; SLA 5/10 days; very small body.
 
-- [**Newark and Sherwood District Council**](https://www.newark-sherwooddc.gov.uk/council-elections/strategies-policies-plans/vulnerability-disclosure-policy) · `security@newark-sherwooddc.gov.uk` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Newark and Sherwood District Council**](https://www.newark-sherwooddc.gov.uk/council-elections/strategies-policies-plans/vulnerability-disclosure-policy) · `security@newark-sherwooddc.gov.uk` · **Safe harbor:** None · EN
   Open to international researchers. NCSC baseline; SLA 5/10 days.
 
 - [**NHS National Services Scotland**](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
@@ -66,10 +66,10 @@
 - [**North Lincolnshire Council**](https://www.northlincs.gov.uk/site/vulnerability-reporting/) · **Safe harbor:** Partial · EN
   VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. The "Legalities" section says the policy is compatible with good practice but "does not give you permission to act in any manner that is inconsistent with the law"; no express no-legal-action promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.
 
-- [**North York Moors National Park Authority**](https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**North York Moors National Park Authority**](https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy) · **Safe harbor:** None · EN
   Open to international researchers. Coordinated disclosure after fix; own NCSC-style policy; exact security.txt contact not yet retrieved; check /.well-known/security.txt live before reporting.
 
-- [**Peak District National Park Authority**](https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy) · `reporting@peakdistrict.gov.uk` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Peak District National Park Authority**](https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy) · `reporting@peakdistrict.gov.uk` · **Safe harbor:** None · EN
   Open to international researchers. Coordinated disclosure after fix; own policy, dedicated reporting@peakdistrict.gov.uk mailbox; security.txt expires 2026-12-31; check renewal in 2027.
 
 - [**Scottish Government**](https://www.gov.scot/publications/vulnerability-disclosure-policy/) · **Safe harbor:** Partial · EN
@@ -84,16 +84,16 @@
 - [**Senedd / Welsh Parliament**](https://senedd.wales/vulnerability-reporting) · **Safe harbor:** Partial · EN
   Open to international researchers. HackerOne; SLA 5/10 days.
 
-- [**Sheffield Children's NHS Foundation Trust**](https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Sheffield Children's NHS Foundation Trust**](https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/) · **Safe harbor:** None · EN
   Open to international researchers. Coordinated disclosure after fix, no Hall of Fame stated; trust's own policy; exploitable reports via HackerOne, response ≤5 workdays, assessment ≤10; ⚠️ children's health data; minimal PoC, never access patient data.
 
-- [**UK Parliament**](https://www.parliament.uk/.well-known/security.txt) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**UK Parliament**](https://www.parliament.uk/.well-known/security.txt) · **Safe harbor:** None · EN
   Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing.
 
 - [**University of Chichester**](https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/) · **Safe harbor:** None · EN
   University VDP with responsible disclosure terms but no non-prosecution pledge or safe harbor.
 
-- [**University of Sheffield**](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**University of Sheffield**](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Public credit (37 names); ack ≤5 workdays; ⚠️ automated scanners banned; stop after first vuln.
 
 - [**University of York**](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
@@ -123,10 +123,10 @@
 
   </details>
 
-- [**CCW - Consumer Council for Water**](https://www.ccw.org.uk/vulnerability-reporting/) · **Safe harbor:** Partial · EN · *(Needs live check)*
+- [**CCW - Consumer Council for Water**](https://www.ccw.org.uk/vulnerability-reporting/) · **Safe harbor:** Partial · EN
   No HoF promised; coordinated disclosure welcomed; response ≤5 workdays, triage ≤10; HackerOne embedded form; small web surface (consumer body, not operator)
 
-- [**EMBL-EBI**](https://www.ebi.ac.uk/security/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**EMBL-EBI**](https://www.ebi.ac.uk/security/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open to international researchers. Active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution.
 
 - [**Historic Environment Scotland**](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) · **Safe harbor:** Explicit · EN
@@ -193,7 +193,7 @@
 - [**Islington Council**](https://www.islington.gov.uk/.well-known/security.txt) (`cybersecurity@islington.gov.uk`, EN) - Open to international researchers. NCSC baseline.
 - [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive.
-- [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN, needs live check) - Discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt.
+- [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt.
 - [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Open to international researchers. ⚠️ Testing prohibited (no authorization under the Computer Misuse Act 1990); passive/incidental findings only. HackerOne profile recognition.
 - [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**Sheffield City Council**](https://www.sheffield.gov.uk/.well-known/security.txt) (`security@sheffield.gov.uk`, EN) - Open to international researchers. Website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline.

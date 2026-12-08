@@ -9,7 +9,7 @@
 - [**delaware Morocco**](https://www.delaware.pro/en-ma/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Finder name published; response in 5 workdays with evaluation + ETA; PGP available; IT-consulting group's Morocco entity (not Delaware, USA)
 
-- [**Harch Atelier**](https://atelier.harchcorp.com/atelier/trust) · **Safe harbor:** None · FR · *(Needs live check)*
+- [**Harch Atelier**](https://atelier.harchcorp.com/atelier/trust) · **Safe harbor:** None · FR
   Ack 24 work hours, critical first response 4 hours; confirm security email + authorization in writing before active testing.
 
 - [**Karizma Conseil / Karizma One**](https://www.karizma.ma/centre-de-confiance) · `support@karizma.ma` · **Safe harbor:** Explicit · FR/EN/AR
@@ -35,11 +35,11 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CARCS**](https://carcs.gov.ma/.well-known/security.txt) (`security@safe-hosting.net`, needs live check) - One of only 3 Moroccan gov sites (of 195) with its own security.txt; contact is the hosting vendor (security@safe-hosting.net); institution identity unconfirmed (presumed regional agriculture chamber); passive findings only.
+- [**CARCS**](https://carcs.gov.ma/.well-known/security.txt) (`security@safe-hosting.net`) - One of only 3 Moroccan gov sites (of 195) with its own security.txt; contact is the hosting vendor (security@safe-hosting.net); institution identity unconfirmed (presumed regional agriculture chamber); passive findings only.
 - [**CERT-BAM (Bank Al-Maghrib)**](https://www.bkam.ma/fr/Cert-bam) (FR/EN) - Central-bank CERT with PGP key (0xF4A63015). Incident reporting only; no public VDP, scope, recognition or SLA. MaCERT (already catalogued) is the national channel.
 - [**datasouv.ma**](https://datasouv.ma/.well-known/security.txt) (FR/EN/AR) - security.txt points its Policy field to a privacy-policy anchor (`#securite-divulgation-responsable`). No standalone VDP text, scope or SLA observed. Passive only.
-- [**EDU-CERT / MARWAN**](http://www.educert.ma/) (FR/EN, needs live check) - Academic CSIRT for MARWAN institutions; email/PGP not yet obtained.
-- [**EnvoiSMS.ma**](https://envoisms.ma/en/security/) (EN/FR, needs live check) - Ack 24 working hours; CPaaS SMS/OTP/WhatsApp API surface; confirm safe harbor in the live security.txt Policy before active testing.
+- [**EDU-CERT / MARWAN**](http://www.educert.ma/) (FR/EN) - Academic CSIRT for MARWAN institutions; email/PGP not yet obtained.
+- [**EnvoiSMS.ma**](https://envoisms.ma/en/security/) (EN/FR) - Ack 24 working hours; CPaaS SMS/OTP/WhatsApp API surface; confirm safe harbor in the live security.txt Policy before active testing.
 - [**Hisab.ma**](https://hisab.ma/en/security) (`contact@hisab.ma`, EN) - Founder reads and answers reports personally (contact@hisab.ma); e-invoicing platform; start with passive findings.
 - [**KFC (kfc.ma)**](https://www.kfc.ma/security) (EN) - The page describes an async decision/engineering product, not the restaurant chain. 72-hour acknowledgement target; no scope, SLA or legal protection. RFC 9116 contact details referenced. Passive only.
 - [**maCERT / DGSSI**](https://www.dgssi.gov.ma/) (`contact-macert@dgssi.gov.ma`, FR) - Active CVE bulletins.

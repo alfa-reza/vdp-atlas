@@ -6,7 +6,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**TAS Belize Limited**](https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**TAS Belize Limited**](https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan publik diskresioner dengan persetujuan peneliti; safe harbor lemah ("generally seek to resolve cooperatively"); permission-first: minta scope/otorisasi dan bentuk pengakuan tertulis sebelum pengujian.
 
 ---

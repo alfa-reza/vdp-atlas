@@ -14,7 +14,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Opština Mogila**](https://mogila.gov.mk/.well-known/security.txt) (`websec@mogila.gov.mk`, EN/MK, needs live check) - Unknown (policy unreachable); the Balkans' only municipality with its own websec@ contact + own policy link; ⚠️ security.txt expired 2025-12-31 and the policy page returns 404; email websec@mogila.gov.mk for the current policy before anything else.
+- [**Opština Mogila**](https://mogila.gov.mk/.well-known/security.txt) (`websec@mogila.gov.mk`, EN/MK) - Unknown (policy unreachable); the Balkans' only municipality with its own websec@ contact + own policy link; ⚠️ security.txt expired 2025-12-31 and the policy page returns 404; email websec@mogila.gov.mk for the current policy before anything else.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

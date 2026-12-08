@@ -11,10 +11,10 @@
 
 ## Pemerintah daerah (3)
 
-- [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · FR/EN · *(Perlu cek langsung)*
+- [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · FR/EN
   Terbuka untuk peneliti internasional. HoF resmi 1 entri; SLA evaluasi 3 hari kerja; ⚠️ data pasien.
 
-- [**CHU Lyon**](https://www.chu-lyon.fr/security-policy.html) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**CHU Lyon**](https://www.chu-lyon.fr/security-policy.html) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Eksplisit bukan bug bounty; ack dalam 2 minggu; ⚠️ data kesehatan; email kontak di security.txt (verifikasi live)
 
 - [**Département de la Gironde**](https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites) · `vulnerabilites@gironde.fr` · **Safe harbor:** Parsial · **Pengakuan:** Surat apresiasi · EN
@@ -40,13 +40,13 @@
 
 - [**ANSSI/CERT-FR**](https://cert.ssi.gouv.fr/contact/) (FR) - Transmisi beritikad baik hanya ke ANSSI dilindungi hukum; bukan otorisasi hacking umum.
 - [**Breizh Cyber**](https://breizhcyber.bzh) (`contact@breizhcyber.bzh`, FR) - CSIRT territorial Bretagne yang RFC 2350-nya mencantumkan pemindaian kerentanan permukaan serangan eksternal; budaya alerting paling eksplisit di Prancis métropole.
-- [**Centre Cyber du Pacifique**](https://centrecyberpacifique.nc/qui-sommes-nous/) (FR, perlu cek langsung) - CSIRT teritorial Prancis (bersama ANSSI), hotline 505300; insiden signifikan lewat CERT-FR; halaman resmi perlu diverifikasi langsung di browser.
+- [**Centre Cyber du Pacifique**](https://centrecyberpacifique.nc/qui-sommes-nous/) (FR) - CSIRT teritorial Prancis (bersama ANSSI), hotline 505300; insiden signifikan lewat CERT-FR; halaman resmi perlu diverifikasi langsung di browser.
 - [**CERT Santé**](https://esante.gouv.fr/produits-services/cybersecurite/cert-sante) (FR) - CERT sektoral kesehatan; jalur eskalasi untuk paparan serius CHU/hôpital; jangan pernah mengakses data pasien, bukti pasif seminimal mungkin.
 - [**CSIRT Bourgogne-Franche-Comté**](https://www.csirt-bfc.fr/transparence/) (FR) - Halaman transparansi CSIRT BFC untuk pelaporan pasif yang memerlukan otorisasi tertulis sebelumnya.
 - [**CSIRT CyberCorsica**](https://www.cyber.corsica) (`contact@cyber.corsica`, FR) - CSIRT territorial Korsika, operasional sejak Apr 2024, strategi diadopsi Apr 2026; ekosistem pulau kecil masih matang; kompetisi sangat rendah.
 - [**CSIRT Hauts-de-France**](https://csirt-hdf.fr) (`urgence-cyber@csirt-hdf.fr`, FR) - CSIRT territorial dengan deposit aman BlueFiles; pasangan eskalasi alami untuk temuan Université de Lille.
 - [**CSIRT La Réunion / Cyber Réunion**](https://www.cyber-reunion.fr/rfc-2350) (`csirt@cyber-reunion.fr`, FR) - CSIRT territorial Prancis paling proaktif: pemantauan permukaan serangan domain .re berkelanjutan + RFC 2350/PGP; laporkan temuan Université de La Réunion / CHU Réunion melalui CSIRT.
-- [**CSIRT-ATLANTIC / ACCYB**](https://www.accyb.org/fr/FindOutAtlantic) (FR, perlu cek langsung) - Satu pintu untuk Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 usang (kunci PGP kedaluwarsa 30 Jun 2025); verifikasi kontak terkini sebelum melapor.
+- [**CSIRT-ATLANTIC / ACCYB**](https://www.accyb.org/fr/FindOutAtlantic) (FR) - Satu pintu untuk Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 usang (kunci PGP kedaluwarsa 30 Jun 2025); verifikasi kontak terkini sebelum melapor.
 - [**Cyber'Occ**](https://cyberocc.com/nos-services/urgence-cyber-occitanie/) (`urgence@cyberocc.fr`, FR) - CSIRT territorial Occitanie yang diakui ANSSI.
 - [**CybeRéponse - Centre-Val de Loire**](https://www.cybereponse.fr) (FR) - CSIRT regional (GIP RECIA) untuk PME/collectivités; jalur eskalasi regional untuk kawasan Bourges.
 - [**Grand Est Cybersécurité**](https://www.cybersecurite.grandest.fr) (FR) - CSIRT territorial Grand Est (Région Grand Est), RFC 2350 terpublikasi, hotline web 24/7.
@@ -58,7 +58,7 @@
 - [**Université de Lorraine**](https://numerique.univ-lorraine.fr/organisation/securite-des-systemes-dinformation) (`rssi@univ-lorraine.fr`, FR) - Tata kelola SSI matang (tiga RSSI bernama + CSSI per komponen, eskalasi ke CERT-RENATER)
 - [**Université de Montpellier**](https://numerique.umontpellier.fr/assistance-aux-usagers/foire-aux-questions/que-faire-si-je-suis-victime-dun-incident-de-securite-avere-comme-la-compromission-dun-serveur-de-services-externes-ou-un-vol-de-donnees/) (`contact-rssi@umontpellier.fr`, FR) - FAQ resmi mengarahkan kompromi server/pencurian data ke contact-rssi@umontpellier.fr; universitas riset besar.
 - [**Université de Strasbourg**](https://www.unistra.fr/.well-known/policy.txt) (EN) - Security.txt Universitas Strasbourg secara eksplisit memperingatkan penuntutan tanpa safe harbor pengujian.
-- [**Université Gustave Eiffel**](https://nouveaux-arrivants.univ-eiffel.fr/informatique-1) (`protectiondesdonneesdpo@univeiffel.fr`, FR, perlu cek langsung) - Insiden yang mengompromikan data wajib dilaporkan ke RSSI dan DPO (kontak bernama di halaman resmi LCS); gunakan alamat RSSI institusional dan tembuskan DPO untuk temuan data pribadi;. Alamat DPO muncul dalam dua varian di snippet (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); konfirmasi live sebelum mengirim.
+- [**Université Gustave Eiffel**](https://nouveaux-arrivants.univ-eiffel.fr/informatique-1) (`protectiondesdonneesdpo@univeiffel.fr`, FR) - Insiden yang mengompromikan data wajib dilaporkan ke RSSI dan DPO (kontak bernama di halaman resmi LCS); gunakan alamat RSSI institusional dan tembuskan DPO untuk temuan data pribadi;. Alamat DPO muncul dalam dua varian di snippet (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); konfirmasi live sebelum mengirim.
 - [**Urgence Cyber Région Sud**](https://www.urgencecyber-regionsud.fr) (`contact@urgencecyber-regionsud.fr`, FR) - CSIRT territorial PACA (Région Sud + ANSSI)
 - [**Urgence Cyber Île-de-France**](http://urgencecyber.iledefrance.fr) (FR) - CSIRT territorial Île-de-France dengan PGP + layanan proaktif; ekosistem collectivité terpadat di Prancis, perhatian peneliti relatif lebih tinggi.
 - [**Ville de Bourges**](https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0) (FR) - Saluran pelaporan keamanan IT Ville de Bourges yang ditujukan untuk temuan pasif tanpa safe harbor.

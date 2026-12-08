@@ -33,7 +33,7 @@
 - [**UBC Physics & Astronomy**](https://phas.ubc.ca/.well-known/security-policy.html) · **Safe harbor:** Explicit · EN
   Small department scope.
 
-- [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing.
 
 ## Companies & platforms (5)
@@ -41,7 +41,7 @@
 - [**AIOrouter**](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/FR
   Tiered HoF P0-P3; ack 48h + tracking ID.
 
-- [**ATB Financial**](https://www.atb.com/company/privacy-and-security/report-vulnerability) · **Safe harbor:** Partial · EN · *(Needs live check)*
+- [**ATB Financial**](https://www.atb.com/company/privacy-and-security/report-vulnerability) · **Safe harbor:** Partial · EN
   No HoF; confirm written recognition; explicitly unpaid; in-policy research is "authorized conduct" but ATB "reserves all legal rights"
 
 - [**Clinical Support Systems - cab.md/mend.md**](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN

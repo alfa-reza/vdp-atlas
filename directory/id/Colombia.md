@@ -6,7 +6,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**ZATO I.A SAS**](https://zatoautopilotbot.com/security.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES · *(Perlu cek langsung)*
+- [**ZATO I.A SAS**](https://zatoautopilotbot.com/security.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; ack ≤2 hari kerja, update progres ≤15 hari kerja; verifikasi email pelaporan persis live.
 
 ## Kontak pelaporan pasif (4)

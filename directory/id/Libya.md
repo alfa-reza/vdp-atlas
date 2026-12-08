@@ -11,7 +11,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**OTIT**](https://otit.ly/ar/responsible-disclosure/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · AR/EN · *(Perlu cek langsung)*
+- [**OTIT**](https://otit.ly/ar/responsible-disclosure/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · AR/EN
   Terima kasih diskresioner saja; eksplisit tanpa reward uang; ⚠️ konteks konflik; minta otorisasi tertulis via email dulu, PoC minimal.
 
 ## Kontak pelaporan pasif (1)
@@ -19,7 +19,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**NISSA / LibyaCERT**](https://nissa.gov.ly/en/) (EN/AR, perlu cek langsung) - ⚠️ konteks konflik, tanpa kanal laporan di homepage; cadangan pasif lemah saja.
+- [**NISSA / LibyaCERT**](https://nissa.gov.ly/en/) (EN/AR) - ⚠️ konteks konflik, tanpa kanal laporan di homepage; cadangan pasif lemah saja.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

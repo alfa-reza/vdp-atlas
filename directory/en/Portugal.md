@@ -24,10 +24,10 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Açores SOC - Governo Regional dos Açores**](https://autarquias.azores.gov.pt/.well-known/security.txt) (`soc@azores.gov.pt`, PT/EN, needs live check) - Open to international researchers. Regional security.txt covering autarquias + regional portals; ⚠️ security.txt expired 2025-11-27; confirm the mailbox is monitored before sending details.
+- [**Açores SOC - Governo Regional dos Açores**](https://autarquias.azores.gov.pt/.well-known/security.txt) (`soc@azores.gov.pt`, PT/EN) - Open to international researchers. Regional security.txt covering autarquias + regional portals; ⚠️ security.txt expired 2025-11-27; confirm the mailbox is monitored before sending details.
 - [**IPV Viseu**](https://www.ipv.pt/csirtipv) (`csirt@sc.ipv.pt`, PT) - Permission first.
 - [**Madeira GCPD / Direção Regional de Informática**](https://www.madeira.gov.pt/gcpd/) (`gcpd@madeira.gov.pt`, PT) - Regional digital-compliance/cybersecurity office; weak channel; CERT.PT remains the main route.
-- [**Município de Braga - CISIC**](https://form.jotform.com/231852291963361) (`tic.incidentes@cm-braga.pt`, PT, needs live check) - Municipal incident-communication form; tic.incidentes@cm-braga.pt (from the official CISIC form PDF; linking page on cm-braga.pt not found; verify live)
+- [**Município de Braga - CISIC**](https://form.jotform.com/231852291963361) (`tic.incidentes@cm-braga.pt`, PT) - Municipal incident-communication form; tic.incidentes@cm-braga.pt (from the official CISIC form PDF; linking page on cm-braga.pt not found; verify live)
 - [**Universidade de Évora**](https://uevora.pt/.well-known/security.txt) (`csirt@uevora.pt`, EN/PT) - Contact csirt@uevora.pt; expires 2030-06-30. Contact channel only, no policy or testing permission.
 
 ---

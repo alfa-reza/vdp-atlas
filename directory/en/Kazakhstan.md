@@ -17,7 +17,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Kazakhstan invest.gov.kz cluster**](https://invest.gov.kz/.well-known/security.txt) (`security@kazinsys.kz`, needs live check) - security.txt cluster on government investment sites.
+- [**Kazakhstan invest.gov.kz cluster**](https://invest.gov.kz/.well-known/security.txt) (`security@kazinsys.kz`) - security.txt cluster on government investment sites.
 - [**KZ-CERT**](https://www.cert.gov.kz/) (`team@cert.gov.kz`) - Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID)
 
 ---

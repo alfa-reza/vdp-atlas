@@ -6,13 +6,13 @@
 
 ## Companies & platforms (4)
 
-- [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** None · EN
   No HoF promised; request written credit; coordinated disclosure welcomed; response ≤5 workdays, triage ≤15; ask permission before active testing; high-intensity scanning banned.
 
 - [**Enkelt Overblik**](https://enkeltoverblik.dk/security) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/DA
   Name/alias credit after fix on request; good-faith research under the policy is treated as authorized (no civil action, no police referral by Enkelt Overblik); ack ≤3 workdays, assessment ≤10, 90-day embargo; housing-association platform (not a kommune); ask for a test account in the first message; scanner output without CIA impact rejected.
 
-- [**Punktum dk - .dk registry**](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) · `disclosure@punktum.dk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · DA · *(Needs live check)*
+- [**Punktum dk - .dk registry**](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) · `disclosure@punktum.dk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · DA
   Name credit on request in an agreed publication; reply ≤1 workday, investigation result ≤5 workdays, fix always ≤3 months; page is Danish only; English acceptance not stated in writing.
 
 - [**Saxo Bank / Saxo Group**](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN

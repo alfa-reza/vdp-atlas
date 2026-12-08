@@ -23,7 +23,7 @@
 - [**Canton of Jura / RCJU**](https://www.jura.ch/scripts/index.aspx?idn=12853) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Thank-you credit · **Reward:** Discretionary reward · FR/EN
   Open to international researchers. Name credit with consent + CVE coordination; formal bilingual CVD: ack ≤5 workdays, triage ≤10, remediation coordination ≤60 days; anonymous allowed; small French-speaking canton, very low competition; possible reward eligibility via Bug Bounty Switzerland (see PAID)
 
-- [**Canton of Valais**](https://vs.ch/vdp) · `security-incidents@vs.ch` · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Canton of Valais**](https://vs.ch/vdp) · `security-incidents@vs.ch` · **Safe harbor:** None · EN
   Open to international researchers. No credit promised; ask explicitly; official VDP for all cantonal digital assets, 90-day publication embargo; test very conservatively, no non-prosecution clause.
 
 - [**City of Zürich**](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
@@ -34,12 +34,12 @@
 
   </details>
 
-- [**University of Basel**](https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**University of Basel**](https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) · **Safe harbor:** None · EN
   New Intigriti program 2026; avoid Reflected XSS (known)
 
 ## Companies & platforms (2)
 
-- [**Aargau Verkehr AG**](https://www.aargauverkehr.ch/vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/DE · *(Needs live check)*
+- [**Aargau Verkehr AG**](https://www.aargauverkehr.ch/vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/DE
   Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated.
 
 - [**Universitätsspital Zürich / USZ**](https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail) · **Safe harbor:** Explicit · **Recognition:** Leaderboard · **Reward:** Discretionary reward · EN/DE
@@ -60,7 +60,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE, needs live check) - Open to international researchers. Official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use.
+- [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE) - Open to international researchers. Official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use.
 - [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with a legal safe harbor for good-faith participants: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
 
 ---

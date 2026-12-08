@@ -6,7 +6,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**Wifii / Liky Corporation**](https://www.likycorporation.com/legal/security) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**Wifii / Liky Corporation**](https://www.likycorporation.com/legal/security) · **Safe harbor:** Tidak ada · EN
   Klaim ack 24 jam kerja; verifikasi kebijakan penuh + scope secara live sebelum pengujian aktif.
 
 ## Kontak pelaporan pasif (4)

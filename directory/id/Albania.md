@@ -14,7 +14,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Këshilli i Qarkut Elbasan**](https://qarkuelbasan.gov.al) (SQ, perlu cek langsung) - Tidak diketahui; satu-satunya pemerintah regional Albania dengan security.txt, tetapi kontaknya Gmail perorangan (pola vendor); verifikasi kepemilikan via kanal resmi dewan sebelum mengirim detail; security.txt perlu diverifikasi langsung di browser.
+- [**Këshilli i Qarkut Elbasan**](https://qarkuelbasan.gov.al) (SQ) - Tidak diketahui; satu-satunya pemerintah regional Albania dengan security.txt, tetapi kontaknya Gmail perorangan (pola vendor); verifikasi kepemilikan via kanal resmi dewan sebelum mengirim detail; security.txt perlu diverifikasi langsung di browser.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

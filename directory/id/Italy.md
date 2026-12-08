@@ -6,7 +6,7 @@
 
 ## Pemerintah pusat (1)
 
-- [**CSIRT Italia / ACN**](https://www.csirt.gov.it) · `info@csirt.gov.it` · **Safe harbor:** Tidak ada · IT · *(Perlu cek langsung)*
+- [**CSIRT Italia / ACN**](https://www.csirt.gov.it) · `info@csirt.gov.it` · **Safe harbor:** Tidak ada · IT
   Terbuka untuk peneliti internasional. Kebijakan CVD nasional yang diadopsi ACN (Okt 2026, NIS2 d.lgs. 138/2024): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum disclosure publik; tanpa safe harbor; akses tidak sah tetap tindak pidana di Italia, uji hanya yang boleh diuji secara sah; URL platform di csirt.gov.it perlu cek langsung.
 
 ## Pemerintah daerah (2)
@@ -41,11 +41,11 @@
 - [**CSIRT Puglia**](https://www.csirt.puglia.it) (`info@csirt.puglia.it`, IT) - CSIRT regional untuk 200+ administrasi lokal RUPAR, termasuk layanan penilaian kerentanan.
 - [**CSIRT Regione Calabria**](https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt) (`CSIRT@regione.calabria.it`, IT) - CSIRT regional terafiliasi CSIRT Italia.
 - [**CSIRT Regione Campania**](https://csirt.regione.campania.it) (`csirt@regione.campania.it`, IT/EN) - Terbuka untuk peneliti internasional. CSIRT regional muda (2024) dengan RFC 2350 segar.
-- [**CSIRT Regione Emilia-Romagna / Lepida**](https://www.regione.emilia-romagna.it/csirt) (IT, perlu cek langsung) - CSIRT regional tertua saat pengecekan (2022); tidak ada email peneliti publik di halaman landing; eskalasi via CSIRT Italia bila kontak langsung tidak ditemukan.
+- [**CSIRT Regione Emilia-Romagna / Lepida**](https://www.regione.emilia-romagna.it/csirt) (IT) - CSIRT regional tertua saat pengecekan (2022); tidak ada email peneliti publik di halaman landing; eskalasi via CSIRT Italia bila kontak langsung tidak ditemukan.
 - [**CSIRT Regione Lombardia**](https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt) (`cybersoc@ariaspa.it`, IT) - CSIRT regional via Aria S.p.A.
-- [**CSIRT Toscana**](https://csirt.regione.toscana.it/contatti/) (IT, perlu cek langsung) - Formulir kontak pihak ketiga di balik registrasi akun; kelayakan pendaftar asing belum terverifikasi; eskalasi via CSIRT Italia bila registrasi gagal.
+- [**CSIRT Toscana**](https://csirt.regione.toscana.it/contatti/) (IT) - Formulir kontak pihak ketiga di balik registrasi akun; kelayakan pendaftar asing belum terverifikasi; eskalasi via CSIRT Italia bila registrasi gagal.
 - [**CSIRT Umbria**](https://csirt.regione.umbria.it) (`csirt@regione.umbria.it`, IT) - CSIRT regional pendukung administrasi lokal; csirt@regione.umbria.it + modul "Segnalazioni"
-- [**Sardegna Servizio SicurezzaIT / Settore CERT**](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) (`ldevola@regione.sardegna.it`, IT, perlu cek langsung) - Struktur CERT regional tanpa kanal laporan publik yang dipromosikan; jalur utama tetap CSIRT Italia.
+- [**Sardegna Servizio SicurezzaIT / Settore CERT**](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) (`ldevola@regione.sardegna.it`, IT) - Struktur CERT regional tanpa kanal laporan publik yang dipromosikan; jalur utama tetap CSIRT Italia.
 - [**Università Ca' Foscari Venezia**](https://www.unive.it/.well-known/security.txt) (`security@unive.it`, EN/IT) - Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut.
 
 ---

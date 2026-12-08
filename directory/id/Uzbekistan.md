@@ -9,7 +9,7 @@
 - [**Birinchi Shop**](https://birinchishop.uz/en/vulnerability-disclosure) · **Safe harbor:** Eksplisit · EN/RU/UZ
   Tanpa Hall of Fame yang dijanjikan; respons SLA tertulis adalah buktinya; akui ≤3 hari, penilaian ≤10 hari; cakupan: web, /api/v1, server MCP, OAuth, aplikasi Android, bot Telegram (@birinchishop_support); eksplisit tanpa bounty berbayar; ⚠️ jangan pernah membuat pesanan sungguhan (call center menelepon orang asli)
 
-- [**cdCTF.uz**](https://www.cdctf.uz/security) · **Safe harbor:** Eksplisit · EN/UZ · *(Perlu cek langsung)*
+- [**cdCTF.uz**](https://www.cdctf.uz/security) · **Safe harbor:** Eksplisit · EN/UZ
   Pengakuan belum terkonfirmasi; safe harbor swasta terkuat kawasan (riset beritikad baik dalam cakupan "will NOT be subjected to legal prosecution under Criminal Code Article 278"); triase 24-48 jam; reward belum terkonfirmasi; konfirmasi sebelum menguji (bila berbayar, pindahkan ke sekunder berbayar)
 
 - [**EYWA Responsible Disclosure Policy (Alcyone Technologies)**](https://eywa.uz/legal/responsible-disclosure) · `security@eywa.uz` · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi, Ucapan terima kasih · **Imbalan:** Imbalan opsional · RU/IS/EN

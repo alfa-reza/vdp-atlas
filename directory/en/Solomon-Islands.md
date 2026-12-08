@@ -9,7 +9,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**SICERT**](https://www.mca.gov.sb/news-updates/520-solomon-islands-launches-sicert-project-to-combat-cybersecurity-threats.html) (EN, needs live check) - Launched 2 Apr 2025; early-mover passive channel, public report contact still to confirm.
+- [**SICERT**](https://www.mca.gov.sb/news-updates/520-solomon-islands-launches-sicert-project-to-combat-cybersecurity-threats.html) (EN) - Launched 2 Apr 2025; early-mover passive channel, public report contact still to confirm.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -9,7 +9,7 @@
 - [**AFAP Itaú**](https://www.afapitau.com.uy/ciberseguridad) · **Safe harbor:** Explicit · ES
   No recognition; publication prohibited without Itaú approval; conditional safe harbor, response ≤2 workdays; automated scanners banned; public credit weak unless publication is negotiated; see TRAPS.
 
-- [**La Banca de Quinielas**](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · ES · *(Needs live check)*
+- [**La Banca de Quinielas**](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · ES
   General thanks, no HoF; conditional non-litigation promise, explicitly no economic compensation; ⚠ policy verified only on the bqmtest.com.uy testing subdomain; verify the production labanca.com.uy policy before testing anything.
 
 ## Passive reporting channels (1)

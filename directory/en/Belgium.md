@@ -20,7 +20,7 @@
 - [**Digitaal Vlaanderen**](https://app.intigriti.com/programs/vod/digitaalvlaanderen/detail) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Public credit (name + finding counts); safe harbour stated; explicitly no bounties.
 
-- [**Ghent University**](https://helpdesk.ugent.be/security/en/cvdp.php) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Ghent University**](https://helpdesk.ugent.be/security/en/cvdp.php) · **Safe harbor:** None · EN
   Public path unpaid (paid YesWeHack track is invite-only); response not guaranteed.
 
 - [**KU Leuven - Enrollment bug bounty (Tier 2)**](https://app.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) · **Safe harbor:** Explicit · **Reward:** Paid bounty · NL/EN
@@ -40,7 +40,7 @@
 
 ## Companies & platforms (7)
 
-- [**Mobile Vikings**](https://hackerone.com/mobilevikings) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Mobile Vikings**](https://hackerone.com/mobilevikings) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. HoF guaranteed for valid reports; 2-domain scope; automated scanners banned.
 
 - [**Nexuzhealth VDP**](https://app.intigriti.com/programs/nexuzhealth/nexuzhealthvdp) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
@@ -51,7 +51,7 @@
 
   </details>
 
-- [**Port of Antwerp-Bruges**](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) · **Safe harbor:** Explicit · EN · *(Needs live check)*
+- [**Port of Antwerp-Bruges**](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) · **Safe harbor:** Explicit · EN
   Major European port; research via Intigriti only; Intigriti programme page https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Duplicate reports across shared codebase are treated as duplicates. No participant limit stated.
 
 - [**PSA Antwerp / PSA Zeebrugge**](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) · **Safe harbor:** Partial · EN

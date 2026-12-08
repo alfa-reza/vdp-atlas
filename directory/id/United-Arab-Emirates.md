@@ -6,7 +6,7 @@
 
 ## Pemerintah daerah (1)
 
-- [**Cyber Security Council VDP**](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) · **Safe harbor:** Tidak ada · EN/AR · *(Perlu cek langsung)*
+- [**Cyber Security Council VDP**](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) · **Safe harbor:** Tidak ada · EN/AR
   Platform registrasi tester/entitas; reward non-moneter.
 
 ## Perusahaan & platform (3)

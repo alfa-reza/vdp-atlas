@@ -11,10 +11,10 @@
 
 ## Companies & platforms (3)
 
-- [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Explicit · **Recognition:** Letter · ES · *(Needs live check)*
+- [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Explicit · **Recognition:** Letter · ES
   Request written credit; multi-tenant billing/CRM SaaS with security.txt; check security.txt live for SLA/recognition.
 
-- [**InvGate**](https://www.invgate.com/vulnerability-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/ES · *(Needs live check)*
+- [**InvGate**](https://www.invgate.com/vulnerability-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/ES
   Product-changelog credit; demo account provided; verify triage SLA live.
 
 - [**Tech del Fuego**](https://www.techdelfuego.com/legal/divulgacion/) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES
@@ -34,7 +34,7 @@
 - [**CSIRT-NQN Neuquén**](https://csirt-nqn.neuquen.gov.ar/) (ES) - Incident form oriented to provincial agencies; permission-first channel.
 - [**CSIRT-PBA Buenos Aires Province**](https://www.ciberseguridad.gba.gob.ar/) (ES) - Portal content unverified (429); permission-first channel.
 - [**Entre Ríos - Dirección General de Informática**](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) (ES) - Provincial, internally oriented; permission-first.
-- [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES, needs live check) - ⚠️ Testing prohibited; channel not yet active. Implementing regulation is not yet in effect (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test.
+- [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES) - ⚠️ Testing prohibited; channel not yet active. Implementing regulation is not yet in effect (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

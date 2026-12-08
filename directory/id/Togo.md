@@ -10,7 +10,7 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**CERT.tg / ANCy**](https://ancy.gouv.tg) (`incidents@cert.tg`, FR) - Anggota FIRST.
-- [**Togo ministries security.txt cluster**](https://numerique.gouv.tg/.well-known/security.txt) (FR/EN, perlu cek langsung) - Kontak bersama lintas kementerian; halaman policy masih dalam pembangunan.
+- [**Togo ministries security.txt cluster**](https://numerique.gouv.tg/.well-known/security.txt) (FR/EN) - Kontak bersama lintas kementerian; halaman policy masih dalam pembangunan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

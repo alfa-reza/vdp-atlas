@@ -6,10 +6,10 @@
 
 ## Subnational governments (2)
 
-- [**Oslo**](https://www.oslo.kommune.no/security-policy/) · **Safe harbor:** None · **Recognition:** Thank-you credit · NO/EN · *(Needs live check)*
+- [**Oslo**](https://www.oslo.kommune.no/security-policy/) · **Safe harbor:** None · **Recognition:** Thank-you credit · NO/EN
   Public acknowledgment for higher severity (1 entry, Nov 2025)
 
-- [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN/NO · *(Needs live check)*
+- [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN/NO
   Appreciation letter and/or HoF; PoC required.
 
 ## Companies & platforms (4)
@@ -36,7 +36,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN, needs live check) - Open to international researchers. The official security.txt welcomes "friendly bug reports" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed.
+- [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN) - Open to international researchers. The official security.txt welcomes "friendly bug reports" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed.
 - [**NTNU (Norwegian University of Science and Technology)**](https://www.ntnu.no/.well-known/security.txt) (`soc@ntnu.no`, EN) - Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only.
 - [**Stavanger kommune**](https://www.stavanger.kommune.no/.well-known/security.txt) (NO) - The security.txt contents (collected 2026-10-23) welcome "friendly bug reports" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed.
 - [**University of Bergen**](https://www.uib.no/en/about-uib/organization/it-division) (`it@uib.no`, EN/NO) - Permission first.

@@ -6,7 +6,7 @@
 
 ## Companies & platforms (2)
 
-- [**BugBounty.om**](https://bugbounty.om/Home/BugbountyProgram) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty (per program; severity-based, amounts vary) · AR/EN · *(Needs live check)*
+- [**BugBounty.om**](https://bugbounty.om/Home/BugbountyProgram) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty (per program; severity-based, amounts vary) · AR/EN
   Omani bug-bounty platform operated by a private company (CR 1413362) and listed in MTCIT's cybersecurity services catalogue. Public and private programs. Foreign eligibility not stated. Platform terms have not yet been reviewed.
 
 - [**Vodafone Oman**](https://www.vodafone.om/report-a-vulnerability) · **Safe harbor:** None · **Reward:** Paid bounty (HackerOne bounty referenced; amounts not published on official page) · EN

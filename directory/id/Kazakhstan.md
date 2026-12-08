@@ -17,7 +17,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Kazakhstan invest.gov.kz cluster**](https://invest.gov.kz/.well-known/security.txt) (`security@kazinsys.kz`, perlu cek langsung) - Klaster security.txt situs investasi pemerintah.
+- [**Kazakhstan invest.gov.kz cluster**](https://invest.gov.kz/.well-known/security.txt) (`security@kazinsys.kz`) - Klaster security.txt situs investasi pemerintah.
 - [**KZ-CERT**](https://www.cert.gov.kz/) (`team@cert.gov.kz`) - Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID)
 
 ---

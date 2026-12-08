@@ -6,7 +6,7 @@
 
 ## Pemerintah daerah (1)
 
-- [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · **Safe harbor:** Tidak ada · EN
   ⚠️ kebijakan eksplisit bukan jaminan hukum mengikat; program baru.
 
 ## Perusahaan & platform (3)
@@ -30,9 +30,9 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Land Niederösterreich**](https://noel.gv.at/.well-known/security.txt) (DE, perlu cek langsung) - Contact-only; ⚠️ "laporan usaha rendah seperti AI slop bisa diabaikan"; verifikasi manual + PoC visual wajib.
-- [**Land Oberösterreich**](https://ooe.gv.at/.well-known/security.txt) (`Security@ooe.gv.at`, DE, perlu cek langsung) - Contact-only; temuan pasif.
-- [**Land Tirol**](https://tirol.gv.at/.well-known/security.txt) (DE, perlu cek langsung) - Via DVT; contact-only; temuan pasif.
+- [**Land Niederösterreich**](https://noel.gv.at/.well-known/security.txt) (DE) - Contact-only; ⚠️ "laporan usaha rendah seperti AI slop bisa diabaikan"; verifikasi manual + PoC visual wajib.
+- [**Land Oberösterreich**](https://ooe.gv.at/.well-known/security.txt) (`Security@ooe.gv.at`, DE) - Contact-only; temuan pasif.
+- [**Land Tirol**](https://tirol.gv.at/.well-known/security.txt) (DE) - Via DVT; contact-only; temuan pasif.
 - [**Vienna / WienCERT**](https://digitales.wien.gv.at/en/wiencert/) (EN/DE) - Kontak CERT kota (PGP diterbitkan); tanpa teks kebijakan.
 
 ---

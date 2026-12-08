@@ -20,7 +20,7 @@
 - [**FH Münster**](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · EN
   HoF or letter of thanks.
 
-- [**Fulda UAS**](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) · **Safe harbor:** None · **Recognition:** Letter · EN · *(Needs live check)*
+- [**Fulda UAS**](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) · **Safe harbor:** None · **Recognition:** Letter · EN
   Letter of thanks for qualified vulns; explicitly unpaid.
 
 - [**Landkreis Miltenberg**](https://www.landkreis-miltenberg.de/vdp.html) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · DE
@@ -32,13 +32,13 @@
 - [**Mainz**](https://mainz.de/cvd-meldung-von-schwachstellen) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · DE
   HoF with name/alias + reference; anonymous/pseudonymous allowed.
 
-- [**Munich**](https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html) · **Safe harbor:** None · EN/DE · *(Needs live check)*
+- [**Munich**](https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html) · **Safe harbor:** None · EN/DE
   Explicitly not a bug bounty; no recognition; ack ≤3 workdays; automated scanning banned.
 
 - [**Oberhausen**](https://www.oberhausen.de/vdp) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · DE
   HoF for significant findings + possible city-council recognition; program tracked since Nov 2026, 0 public CVEs.
 
-- [**Ravensburg**](https://www.ravensburg.de/rv/security-policy.php) · **Safe harbor:** None · **Recognition:** Hall of Fame · DE/EN · *(Needs live check)*
+- [**Ravensburg**](https://www.ravensburg.de/rv/security-policy.php) · **Safe harbor:** None · **Recognition:** Hall of Fame · DE/EN
   English summary for international researchers; ack ≤3 days, fix target ≤90 days; acknowledgments list: 3 names.
 
 - [**Sächsische Staatskanzlei**](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) · **Safe harbor:** Explicit · DE
@@ -55,7 +55,7 @@
 - [**TU Braunschweig**](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF (9 entries, latest Oct 2026); no legal action if compliant; full report in email body.
 
-- [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) · **Safe harbor:** None · **Recognition:** Hall of Fame · DE/EN · *(Needs live check)*
+- [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) · **Safe harbor:** None · **Recognition:** Hall of Fame · DE/EN
   Dated acknowledgments list; latest entry 23 Nov 2026.
 
 - [**Wuppertal**](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) · **Safe harbor:** Explicit · **Recognition:** Letter · DE
@@ -91,7 +91,7 @@
 - [**Bayern-CERT / LSI Bayern**](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) (`cert@bayern.de`, DE/EN) - Constituency is Bavarian authorities; passive findings/coordination only.
 - [**CERT-Brandenburg / ZIT-BB**](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) (DE) - CERT-Brandenburg service page accepting passive vulnerability reports without safe harbor.
 - [**Dataport / CERT Nord**](https://www.dataport.de/.well-known/security.txt) (DE/EN) - Dataport security.txt providing passive reporting contact without safe harbor terms.
-- [**FH Aachen**](https://www.fh-aachen.de/.well-known/security.txt) (`soc@fh-aachen.de`, EN/DE, needs live check) - Permission first.
+- [**FH Aachen**](https://www.fh-aachen.de/.well-known/security.txt) (`soc@fh-aachen.de`, EN/DE) - Permission first.
 - [**Goethe-Universität Frankfurt**](https://assets.uni-frankfurt.de/.well-known/security.txt) (`it-sicherheit@uni-frankfurt.de`, EN/DE) - Contact it-sicherheit@uni-frankfurt.de; signed file. No policy or testing permission in the file itself.
 - [**Stadtwerke München (SWM)**](https://www.swm.de/.well-known/security.txt) (`security@swm.de`, EN/DE) - Contact security@swm.de; expires 2027-01-26. Utility of the City of Munich; the file is a contact channel only. Distinct from the already-catalogued City of Munich entry.
 - [**Stuttgart**](https://stuttgart.de/.well-known/security.txt) (DE/EN) - Open to international researchers. security.txt contact only; passive findings.

@@ -6,12 +6,12 @@
 
 ## Subnational governments (1)
 
-- [**Uthai Thani City**](https://www.uthaicity.go.th/.well-known/security.txt) · `security@uthaicity.go.th` · **Safe harbor:** None · TH/EN · *(Needs live check)*
+- [**Uthai Thani City**](https://www.uthaicity.go.th/.well-known/security.txt) · `security@uthaicity.go.th` · **Safe harbor:** None · TH/EN
   Explicit responsible-disclosure policy + SLA (first contact 3 workdays, fix/roadmap 30 days); no HoF; request a written reply.
 
 ## Companies & platforms (2)
 
-- [**AIS**](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) · `vulnerability@ais.co.th` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**AIS**](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) · `vulnerability@ais.co.th` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Vague recognition promise ("recognize your generosity"); request a written acknowledgment; official CVD of Thailand's largest operator; vulnerability scanners explicitly banned; manual, minimal testing only; PGP requested; named reports only (no anonymity)
 
 - [**SCB Vulnerability Exposure Program**](https://www.scb.co.th/en/about-us/scb-vulnerability-exposure) · **Safe harbor:** None · **Reward:** Paid bounty (amount not published; per SCBX Group Bug Bounty Program guidelines) · EN/TH
@@ -22,7 +22,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- **DOT Knowledge** (`security@dot.go.th`, needs live check) - security.txt contact security@dot.go.th (aggregator-sourced; verify live)
+- **DOT Knowledge** (`security@dot.go.th`) - security.txt contact security@dot.go.th (aggregator-sourced; verify live)
 - [**NABC - National Agricultural Big Data Center**](https://nabc.go.th/privacy-policy) (`nabc@oae.go.th`, TH) - Privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th.
 - [**Phitsanulok Municipality**](https://phsmun.go.th/.well-known/security.txt) (`webmaster@phsmun.go.th`, TH/EN) - Passive findings only.
 - [**ThaiCERT (NCERT) incident coordination**](https://www.thaicert.or.th/en/support-coordination-activities/) (`thaicert@ncsa.or.th`, TH/EN) - National CERT under NCSA. Contact thaicert@ncsa.or.th, hotline 0-2114-3531, LINE official and THCert HelpDesk app. Handles incident reports and coordination. No VDP terms, safe harbor, HoF or reward are published.

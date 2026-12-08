@@ -31,7 +31,7 @@
 
   </details>
 
-- [**PONA Teknoloji**](https://www.pona.com.tr/en/psirt/acknowledgments/) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · TR/EN · *(Needs live check)*
+- [**PONA Teknoloji**](https://www.pona.com.tr/en/psirt/acknowledgments/) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · TR/EN
   Acknowledgments list (2026 empty) + written letter on request; confirm scope by email first.
 
 - [**Tekno Borsa**](https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi) · **Safe harbor:** Explicit · **Recognition:** Certificate, Hall of Fame · TR/EN

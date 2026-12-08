@@ -14,9 +14,9 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Algeria Certify / TKAWEN**](https://apis.io/security/algeriacertify-com/algeriacertify-com-vulnerability-disclosure/) (`DIRECTION@takawen.dz`, EN/AR/FR, perlu cek langsung) - Pengakuan tidak diketahui; platform verifikasi sertifikat first-mover Aljazair (logika QR/UUID); isi security.txt belum terverifikasi; cek live sebelum pengujian apa pun; kontak DIRECTION@takawen.dz.
-- [**AéroNéo Algérie**](https://aeroneo.dz/confidentialite/) (FR, perlu cek langsung) - Proyek aeronautika pra-peluncuran; halaman privasi menyebut kebijakan responsible disclosure via security.txt, isi file belum terverifikasi; permukaan institusional kecil.
-- [**DZ-CERT / CERIST**](https://www.cerist.dz/index.php/en/site-map.html) (EN, perlu cek langsung) - Tim respons insiden nasional, bukan VDP peneliti; email pelaporan publik belum terverifikasi; yurisdiksi ekstrateritorial untuk serangan ke target negara; temuan pasif saja.
+- [**Algeria Certify / TKAWEN**](https://apis.io/security/algeriacertify-com/algeriacertify-com-vulnerability-disclosure/) (`DIRECTION@takawen.dz`, EN/AR/FR) - Pengakuan tidak diketahui; platform verifikasi sertifikat first-mover Aljazair (logika QR/UUID); isi security.txt belum terverifikasi; cek live sebelum pengujian apa pun; kontak DIRECTION@takawen.dz.
+- [**AéroNéo Algérie**](https://aeroneo.dz/confidentialite/) (FR) - Proyek aeronautika pra-peluncuran; halaman privasi menyebut kebijakan responsible disclosure via security.txt, isi file belum terverifikasi; permukaan institusional kecil.
+- [**DZ-CERT / CERIST**](https://www.cerist.dz/index.php/en/site-map.html) (EN) - Tim respons insiden nasional, bukan VDP peneliti; email pelaporan publik belum terverifikasi; yurisdiksi ekstrateritorial untuk serangan ke target negara; temuan pasif saja.
 - [**Université d'El Oued Research Portal Vulnerability Reporting**](https://research.univ-eloued.dz/ar/about/report-vulnerability/) (AR/FR/EN) - University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive.
 
 ---

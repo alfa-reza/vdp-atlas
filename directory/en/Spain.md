@@ -35,7 +35,7 @@
 
   </details>
 
-- [**Málaga**](https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/) · **Safe harbor:** None · ES · *(Needs live check)*
+- [**Málaga**](https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/) · **Safe harbor:** None · ES
   Thin CVD page.
 
 ## Passive reporting channels (7)
@@ -46,9 +46,9 @@
 - [**Andalucía SOC / AndalucíaCERT**](https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html) (`incidentes.soc@juntadeandalucia.es`, ES) - Regional SOC for Junta systems.
 - [**Canarias CSIRT-CAN / CiberCentro**](https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html) (`cibercentro@gobiernodecanarias.org`, ES) - Shared CSIRT for 95 local entities (cabildos/ayuntamientos), 24/7 operation.
 - [**CATALONIA-CERT**](https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents) (`cert@ciberseguretat.cat`, CA) - Generalitat CSIRT (FIRST member); separate controlled-access bug bounty in PAID.
-- [**CCN-CERT**](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) (`incidentes@ccncert.cni.es`, ES, needs live check) - Government CERT for the Spanish public sector/classified systems (vulnerability services are for adhering public bodies; public CVD coordination in Spain sits with INCIBE-CERT); RFC 2350 page body needs live verification.
+- [**CCN-CERT**](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) (`incidentes@ccncert.cni.es`, ES) - Government CERT for the Spanish public sector/classified systems (vulnerability services are for adhering public bodies; public CVD coordination in Spain sits with INCIBE-CERT); RFC 2350 page body needs live verification.
 - [**CSIRT.gal / Amtega**](https://amtega.xunta.gal/gl/tematica/ciberseguridade) (`012@xunta.gal`, GL/ES) - Galician CSIRT covering local administration; no direct researcher email found; use 012@xunta.gal with a clear CSIRT.gal subject.
-- [**Illes Balears - IB Digital / Consell de Mallorca**](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) (CA/ES, needs live check) - New Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites.
+- [**Illes Balears - IB Digital / Consell de Mallorca**](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) (CA/ES) - New Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites.
 - [**Talaia / CSIRT-CV**](https://talaia.gva.es/es/contacte-csirt) (`csirtcv@gva.es`, ES/CA) - Valencian regional CSIRT.
 
 ---

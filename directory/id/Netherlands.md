@@ -11,10 +11,10 @@
 
 ## Pemerintah pusat (2)
 
-- [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NL · *(Perlu cek langsung)*
+- [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NL
   HoF; laporan terbaik bisa menerima surat atau Trofi Pajak.
 
-- [**NCSC-NL CVD**](https://www.ncsc.nl/en/services/report-a-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · **Imbalan:** Suvenir / poin · EN · *(Perlu cek langsung)*
+- [**NCSC-NL CVD**](https://www.ncsc.nl/en/services/report-a-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Wall of Fame tahunan; kaos s.d. Gift certificate untuk temuan serius; kemungkinan CVE.
 
 ## Pemerintah daerah (48)
@@ -22,13 +22,13 @@
 - [**Alkmaar**](https://www.alkmaar.nl/responsible-disclosure/) · `security@alkmaar.nl` · **Safe harbor:** Eksplisit · NL
   Halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari.
 
-- [**Amsterdam**](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Amsterdam**](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Hall of Fame IBD; balasan pertama ≤5 hari kerja.
 
 - [**Apeldoorn**](https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd) · **Safe harbor:** Eksplisit · **Imbalan:** Suvenir / poin · EN
   Halaman CVD resmi menjanjikan tidak mengambil tindakan hukum bila semua syarat terpenuhi; token apresiasi diskresioner ("dankjewel") sampai maks €300, hanya untuk temuan serius yang belum diketahui; temuan risiko rendah/accepted-risk tidak dibayar; ack ≤1 hari kerja, asesmen pertama ≤3 hari kerja, target perbaikan ≤30 hari; tanpa pengakuan publik.
 
-- [**Beverwijk**](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN · *(Perlu cek langsung)*
+- [**Beverwijk**](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN
   HoF dijanjikan untuk laporan valid, tampak kosong; ack 2 hari kerja.
 
 - [**Breda**](https://www.breda.nl/kwetsbaarheid-melden) · **Safe harbor:** Eksplisit · NL
@@ -49,7 +49,7 @@
 - [**Enschede**](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) · `resdis@enschede.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
   Halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 3 hari.
 
-- [**Epe**](https://www.epe.nl/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL · *(Perlu cek langsung)*
+- [**Epe**](https://www.epe.nl/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL
   Eksplisit tanpa beloning + jaminan HoF IBD untuk laporan valid; ack 1 hari kerja.
 
 - [**Flevoland Province**](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
@@ -58,7 +58,7 @@
 - [**Fryslân Province**](https://www.fryslan.frl/over-deze-site) · `abuse@fryslan.frl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
   Bagian CVD tertanam di halaman resmi "Over deze site"; safe harbor eksplisit (tidak ada konsekuensi hukum bila syarat terpenuhi); nama disebut atas persetujuan; ack 1 hari, penilaian 3 hari; security.txt provinsi dilaporkan kedaluwarsa.
 
-- [**Gelderland Province**](https://www.gelderland.nl/informatiebeveiliging) · `security@gelderland.nl` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN · *(Perlu cek langsung)*
+- [**Gelderland Province**](https://www.gelderland.nl/informatiebeveiliging) · `security@gelderland.nl` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN
   Halaman resmi "Informatiebeveiliging" dengan bagian Responsible Disclosure (Inggris: https://www.gelderland.nl/en/informatiebeveiliging); buka bagian lipat Responsible Disclosure di browser untuk membaca prosedur pelaporan dan mengonfirmasi redaksi safe harbor sebelum uji aktif.
 
 - [**Gemeente Den Haag**](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) · **Safe harbor:** Eksplisit · **Imbalan:** Imbalan opsional · EN
@@ -108,7 +108,7 @@
 - [**Noord-Brabant Province**](https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/) · `informatiebeveiliging@brabant.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
   Halaman responsible disclosure resmi provinsi; safe harbor eksplisit; penemu bisa disebut; ack 2 hari, respons 5 hari, perbaikan ≤90 hari.
 
-- [**Noord-Holland Province**](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL · *(Perlu cek langsung)*
+- [**Noord-Holland Province**](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL
   Nama penemu atas kesepakatan; tercepat: ack ≤1 hari, penilaian ≤3 hari, perbaikan ≤90 hari.
 
 - [**Omgevingsdienst Zuidoost-Brabant**](https://odzob.nl/file-download/download/public/2962) · `digitaleveiligheid@odzob.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
@@ -117,13 +117,13 @@
 - [**Overbetuwe**](https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure) · **Safe harbor:** Eksplisit · **Imbalan:** Suvenir / poin · NL
   Halaman responsible disclosure resmi; safe harbor eksplisit; reward berupa hadiah khas Overbetuwe ("presentje"); tidak ada janji penyebutan nama/Hall of Fame; respons 5 hari.
 
-- [**Overijssel Province**](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) · `informatiebeveiliging@overijssel.nl` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL · *(Perlu cek langsung)*
+- [**Overijssel Province**](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) · `informatiebeveiliging@overijssel.nl` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL
   Halaman resmi "Informatiebeveiliging" (security.txt kanonis: https://overijssel.nl/.well-known/security.txt); buka bagian CVD di browser untuk membaca detail lengkap dan mengonfirmasi redaksi safe harbor sebelum uji aktif.
 
 - [**RID Utrecht**](https://www.rid-utrecht.nl/responsible-disclosure/) · `servicedesk@rid-utrecht.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · NL
   Halaman responsible disclosure resmi; safe harbor eksplisit; reward yang pantas untuk setiap laporan masalah yang belum diketahui; nama disebut atas persetujuan; satu pintu untuk banyak gemeente regio Utrecht; ack 1 hari, penilaian 3 hari.
 
-- [**Rotterdam**](https://www.rotterdam.nl/responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL/EN · *(Perlu cek langsung)*
+- [**Rotterdam**](https://www.rotterdam.nl/responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL/EN
   Nama penemu dalam pemberitaan bila diinginkan; anonim bisa.
 
 - [**Súdwest-Fryslân**](https://sudwestfryslan.nl/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NL/EN
@@ -138,7 +138,7 @@
 - [**Veenendaal**](https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden) · `cvd@veenendaal.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NL
   Halaman resmi "Kwetsbaarheid melden": tidak ada langkah hukum bila syarat terpenuhi; laporan valid mendapat penyebutan nama di Hall of Fame gemeente sendiri; penilaian pertama ≤5 hari kerja.
 
-- [**Veere**](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL/EN · *(Perlu cek langsung)*
+- [**Veere**](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL/EN
   Bedankpagina publik membuktikan kredit diberikan (12 entri, terakhir Jan 2024; antrean sepi); ack 1 hari kerja.
 
 - [**Veiligheidsregio IJsselland**](https://www.vrijsselland.nl/kwetsbaarheid-melden/) · `info@vrijsselland.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NL
@@ -170,10 +170,10 @@
 
 ## Perusahaan & platform (14)
 
-- [**Apptimate Academy**](https://apptimate.academy/en/legal/security/download) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Apptimate Academy**](https://apptimate.academy/en/legal/security/download) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame diskresioner ("may acknowledge"); kebijakan efektif 15 Nov 2026 (sangat baru); upaya ack 5 hari kerja; konfirmasi scope aset tertulis dulu.
 
-- [**HTM**](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**HTM**](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Daftar Hall of Fame pengungkapan bertanggung jawab untuk operator angkutan umum HTM.
 
 - [**MMC**](https://www.mmc.nl/disclaimer/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NL
@@ -185,7 +185,7 @@
 - [**Port of Amsterdam**](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/NL
   Penyebutan penemu dalam info publik; respons ≤5 hari kerja; daftar out-of-scope rinci; output scanner tanpa PoC ditolak.
 
-- [**Port of Rotterdam Authority**](https://www.portofrotterdam.com/en/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/NL · *(Perlu cek langsung)*
+- [**Port of Rotterdam Authority**](https://www.portofrotterdam.com/en/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/NL
   Penyebutan penemu dalam info publik + bagian HoF (tampak kosong; cek visual); respons ≤5 hari kerja; konfirmasi kanal laporan langsung di halaman resmi; infrastruktur kritis; web publik saja.
 
 - [**Portbase**](https://www.portbase.com/en/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
@@ -194,16 +194,16 @@
 - [**Royal Schiphol Group**](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/NL
   Hall of Fame (2026: 6 nama/9 notifikasi; entri dihapus setelah 2 tahun; ambil tangkapan layar); ack ≤5 hari kerja, target perbaikan 90 hari; berhenti meneliti begitu menemukan celah.
 
-- [**Stedin**](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/NL · *(Perlu cek langsung)*
+- [**Stedin**](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/NL
   Daftar publik kerentanan teratasi dengan nama penemu + LinkedIn/X (60+ entri sejak 2017; lebih kompetitif); respons ≤5 hari kerja; kirim via Zerocopter (cek syarat platform live)
 
-- [**SURF**](https://www.surf.nl/en/hall-of-fame-0) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN · *(Perlu cek langsung)*
+- [**SURF**](https://www.surf.nl/en/hall-of-fame-0) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN
   Hall of Fame pengungkapan kerentanan terkoordinasi koperasi SURF dengan tautan profil LinkedIn.
 
 - [**Taxi2Airport / Transferz**](https://www.taxi2airport.com/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Penyebutan penemu dalam info publik; respons ≤10 hari kerja; kebijakan diperbarui Mei 2026, reward uang dihentikan.
 
-- [**Waterschap Limburg**](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL · *(Perlu cek langsung)*
+- [**Waterschap Limburg**](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
   Penyebutan penemu dalam pemberitaan bila diinginkan; ack ≤1 hari kerja (tercepat di sektor); bukan undangan scanning aktif ekstensif; ambil email persis dari halaman live.
 
 - [**Waterschap Noorderzijlvest**](https://www.noorderzijlvest.nl/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · NL
@@ -223,16 +223,16 @@
 - [**Erasmus University Rotterdam**](https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure) · `cert@eur.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · EN/NL
   Halaman responsible disclosure resmi: komitmen eksplisit tidak mengambil tindakan hukum (caveat Openbaar Ministerie Belanda); reward gift; penyebutan kontributor; penilaian ≤3 hari.
 
-- [**Fontys**](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Fontys**](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Wall of Fame sejak 2018; balasan ≤5 hari kerja.
 
-- [**HAN UAS**](https://www.han.nl/contact/responsible-disclosure/) · `cert@han.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · EN/NL · *(Perlu cek langsung)*
+- [**HAN UAS**](https://www.han.nl/contact/responsible-disclosure/) · `cert@han.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · EN/NL
   Halaman responsible disclosure resmi; safe harbor eksplisit (Openbaar Ministerie tetap berhak menuntut sendiri); reward diskresioner berdasarkan keparahan/risiko/kualitas; penemu disebut atas permintaan; respons 5 hari kerja; scan otomatis bukan undangan; konfirmasi redaksi persis langsung di browser.
 
 - [**Hogeschool Rotterdam**](https://www.hogeschoolrotterdam.nl/footer-pages/security/) · `cert@hr.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · NL
   Halaman security resmi: komitmen tidak mengambil langkah hukum (caveat Openbaar Ministerie); reward diskresioner per kasus (staf & mahasiswa HR dikecualikan dari reward); penemu disebut atas permintaan; respons ≤5 hari kerja.
 
-- [**Inholland UAS**](https://www.inholland.nl/inhollandcom/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN/NL · *(Perlu cek langsung)*
+- [**Inholland UAS**](https://www.inholland.nl/inhollandcom/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN/NL
   Halaman responsible disclosure resmi (NL: https://www.inholland.nl/responsible-disclosure/); Wall of Fame (±31 nama); reward token diskresioner; respons 5 hari kerja; konfirmasi redaksi safe harbor langsung di browser.
   <details><summary>Tautan kebijakan</summary>
 
@@ -243,31 +243,31 @@
 - [**Leiden University**](https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents) · `abuse@leidenuniv.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/NL
   Halaman staf resmi "Report vulnerabilities in the systems" dengan kebijakan yang dapat diunduh (PDF EN: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); safe harbor bersyarat (tidak ada tindakan hukum kecuali wajib oleh hukum); penemu bisa disebut di pemberitaan; respons 5 hari; security.txt leidenuniv.nl dilaporkan kedaluwarsa; halaman staf dan PDF kebijakan tetap hidup.
 
-- [**Radboud University**](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Radboud University**](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Nama penemu di info publik; kontak CERT dulu sebelum scanning aktif.
 
-- [**ROC Midden Nederland**](https://www.rocmn.nl/responsible-disclosure-en) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · EN · *(Perlu cek langsung)*
+- [**ROC Midden Nederland**](https://www.rocmn.nl/responsible-disclosure-en) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · EN
   Kredit penemu + HoF; balasan ≤3 hari; reward diskresioner mungkin.
 
-- [**Saxion**](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Saxion**](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF (4 nama); respons 5 hari; konfirmasi email kontak di halaman resmi.
 
-- [**Tilburg University**](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Tilburg University**](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Penyebutan di publikasi disclosure; XSS eksplisit diterima.
 
 - [**TU Delft**](https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities) · `abuse@tudelft.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Halaman responsible disclosure resmi; tidak ada tindakan hukum untuk laporan yang patuh (Openbaar Ministerie tetap berhak menuntut sendiri); Hall of Fame setelah laporan valid dan serius; HoF sangat ramai (115+ entri), kompetitif; respons ≤3 hari kerja; bukan undangan scan aktif; daftar out-of-scope rinci (404, clickjacking, SPF/DKIM/DMARC, versi usang tanpa PoC); laporan "beg bounty" tidak diproses.
 
-- [**TU/e Eindhoven**](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**TU/e Eindhoven**](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF bertautan profil; respons 5-7 hari kerja; 6 pelapor/10 laporan pada 2026.
 
-- [**University of Amsterdam**](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN · *(Perlu cek langsung)*
+- [**University of Amsterdam**](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Token gift cards; HoF (4 nama); verifikasi syarat Zerocopter.
 
-- [**University of Groningen**](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL · *(Perlu cek langsung)*
+- [**University of Groningen**](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL
   Tempat HoF mungkin; respons ≤5 hari kerja.
 
-- [**University of Twente**](https://www.utwente.nl/en/cyber-safety/responsible/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**University of Twente**](https://www.utwente.nl/en/cyber-safety/responsible/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF + tautan profil; respons ≤5 hari kerja; langkah reproduksi wajib di body email (lampiran PDF/DOC dibuang)
 
 - [**Utrecht University**](https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
@@ -284,7 +284,7 @@
 
   </details>
 
-- [**Wageningen WUR**](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN · *(Perlu cek langsung)*
+- [**Wageningen WUR**](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN
   HoF (23 entri 2026); responsif, lebih kompetitif.
 
 - [**Windesheim UAS**](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) · `CSIRT@windesheim.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/NL
@@ -301,8 +301,8 @@
 - [**Brabant Water**](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) (NL) - Tanpa pengakuan publik terjanji; ⚠️ penyalahgunaan dapat berujung laporan polisi; temuan pasif saja; pelaporan hanya via formulir; kontak ≤5 hari kerja.
 - [**Groningen Seaports**](https://www.groningen-seaports.com/responsible-disclosure/) (EN/NL) - Hanya paragraf singkat responsible disclosure; tanpa detail kebijakan, SLA, atau teks safe harbor. Kanal pasif.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Titik pelaporan kerentanan: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan.
-- [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL, perlu cek langsung) - Menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi.
-- [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL, perlu cek langsung) - Regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok.
+- [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL) - Menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi.
+- [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok.
 - [**Waterschap Hollandse Delta**](https://www.wshd.nl/responsible-disclosure) (EN) - Kerentanan dilaporkan melalui CERT-WM (Computer Emergency Response Team - Watermanagement), CERT sektoral; halaman ini adalah rujukan, bukan program pengujian mandiri.
 - [**Waterschap Rijn en IJssel**](https://www.wrij.nl/responsible-disclosure) (EN) - Saluran pelaporan dewan air: "Bij iedere melding verrassen we je graag met een leuke beloning!" Halaman tidak mengajak pemindaian aktif dan tidak menyatakan izin pengujian atau jaminan tanpa tindakan hukum.
 

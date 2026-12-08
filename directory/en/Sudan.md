@@ -19,10 +19,10 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Nile Health (Sudan)**](https://nilehealth.gov.sd/.well-known/security.txt) (AR, needs live check) - Government domain security.txt; conflict context applies; passive findings only, never active testing.
-- [**Nile Planning (Sudan)**](https://nileplaning.gov.sd/.well-known/security.txt) (AR, needs live check) - Government domain security.txt; conflict context applies; passive findings only, never active testing.
-- [**Sudan Consulate Aswan**](https://sudanconsulate-aswan.gov.sd/.well-known/security.txt) (AR, needs live check) - Consulate security.txt; conflict context applies; passive findings only, never active testing.
-- [**Sudan-CERT**](https://www.cert.sd) (`incident@cert.sd`, EN, needs live check) - FIRST member (host TPRA); wartime operational status uncertain.
+- [**Nile Health (Sudan)**](https://nilehealth.gov.sd/.well-known/security.txt) (AR) - Government domain security.txt; conflict context applies; passive findings only, never active testing.
+- [**Nile Planning (Sudan)**](https://nileplaning.gov.sd/.well-known/security.txt) (AR) - Government domain security.txt; conflict context applies; passive findings only, never active testing.
+- [**Sudan Consulate Aswan**](https://sudanconsulate-aswan.gov.sd/.well-known/security.txt) (AR) - Consulate security.txt; conflict context applies; passive findings only, never active testing.
+- [**Sudan-CERT**](https://www.cert.sd) (`incident@cert.sd`, EN) - FIRST member (host TPRA); wartime operational status uncertain.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

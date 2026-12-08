@@ -17,7 +17,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CI-CERT / ANSSI**](https://signalement.anssi.gouv.ci/) (`cert.incidents@anssi.gouv.ci`, FR, perlu cek langsung) - Anggota FIRST, alert aktif; portal pelaporan perlu diverifikasi langsung di browser.
+- [**CI-CERT / ANSSI**](https://signalement.anssi.gouv.ci/) (`cert.incidents@anssi.gouv.ci`, FR) - Anggota FIRST, alert aktif; portal pelaporan perlu diverifikasi langsung di browser.
 - [**JELOGO**](https://www.jelogo.net/securite.html) (FR) - Ack + update; aturan eksplisit tidak mengizinkan bertindak di luar hukum.
 
 ---

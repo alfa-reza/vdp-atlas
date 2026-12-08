@@ -6,7 +6,7 @@
 
 ## Subnational governments (1)
 
-- [**Cyber Security Council VDP**](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) · **Safe harbor:** None · EN/AR · *(Needs live check)*
+- [**Cyber Security Council VDP**](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) · **Safe harbor:** None · EN/AR
   Tester/entity registration platform; non-monetary rewards.
 
 ## Companies & platforms (3)

@@ -14,7 +14,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**zhichar.systems.gov.bt**](https://zhichar.systems.gov.bt/.well-known/security.txt) (`security@gov.bt`, perlu cek langsung) - security.txt pemerintah; satu-satunya security.txt pemerintah Bhutan di luar VDP GovTech.
+- [**zhichar.systems.gov.bt**](https://zhichar.systems.gov.bt/.well-known/security.txt) (`security@gov.bt`) - security.txt pemerintah; satu-satunya security.txt pemerintah Bhutan di luar VDP GovTech.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

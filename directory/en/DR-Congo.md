@@ -9,7 +9,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CD-CERT**](https://cert.cd/) (FR, needs live check) - No report contact or alerts visible on homepage.
+- [**CD-CERT**](https://cert.cd/) (FR) - No report contact or alerts visible on homepage.
 - [**Ministère de l'Intérieur security.txt**](https://interieur.gouv.cd/.well-known/security.txt) (`info@interieur.gouv.cd`, FR) - Local contact info@interieur.gouv.cd, no policy.
 
 ---

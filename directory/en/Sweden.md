@@ -25,7 +25,7 @@
 
   </details>
 
-- [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form.
 
 ## Passive reporting channels (3)

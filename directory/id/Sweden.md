@@ -25,7 +25,7 @@
 
   </details>
 
-- [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter.
 
 ## Kontak pelaporan pasif (3)

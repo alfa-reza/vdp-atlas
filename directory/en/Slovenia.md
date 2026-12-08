@@ -6,7 +6,7 @@
 
 ## Companies & platforms (1)
 
-- [**Bankart**](https://www.bankart.si/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · SL/EN · *(Needs live check)*
+- [**Bankart**](https://www.bankart.si/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · SL/EN
   Security Researcher Wall of Fame (confirm; policy principles contradict commitment); ⚠️ written authorization required before any testing (email first; incidental findings may be reported directly); response ≤5 workdays.
 
 ---

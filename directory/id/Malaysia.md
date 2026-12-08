@@ -14,7 +14,7 @@
 - [**Funding Societies Malaysia**](https://fundingsocieties.com.my/vdp) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia.
 
-- [**idataraya**](https://idataraya.com/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**idataraya**](https://idataraya.com/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan hanya diskresioner; safe harbor bersyarat hanya mengikat idataraya, bukan pihak ketiga/penegak hukum; akui ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan live.
 
 - [**Lumos / SRKK**](https://www.prismlumos.com/responsible-disclosure.html) · `security@srkk.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
@@ -28,9 +28,9 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Bank Negara Malaysia security.txt cluster**](https://aces.bnm.gov.my/.well-known/security.txt) (`csdstu@bnm.gov.my`, perlu cek langsung) - Puluhan subdomain bnm.gov.my, csdstu@bnm.gov.my (URL representatif, sumber agregator; verifikasi live); bank sentral = infrastruktur keuangan kritis, temuan pasif saja.
-- [**Department of Fisheries**](https://dof.gov.my/.well-known/security.txt) (`webmaster@dof.gov.my`, perlu cek langsung) - Kontak security.txt webmaster@dof.gov.my.
-- [**JAKOA**](https://jakoa.gov.my/.well-known/security.txt) (`webmaster@jakoa.gov.my`, perlu cek langsung) - Kontak security.txt webmaster@jakoa.gov.my.
+- [**Bank Negara Malaysia security.txt cluster**](https://aces.bnm.gov.my/.well-known/security.txt) (`csdstu@bnm.gov.my`) - Puluhan subdomain bnm.gov.my, csdstu@bnm.gov.my (URL representatif, sumber agregator; verifikasi live); bank sentral = infrastruktur keuangan kritis, temuan pasif saja.
+- [**Department of Fisheries**](https://dof.gov.my/.well-known/security.txt) (`webmaster@dof.gov.my`) - Kontak security.txt webmaster@dof.gov.my.
+- [**JAKOA**](https://jakoa.gov.my/.well-known/security.txt) (`webmaster@jakoa.gov.my`) - Kontak security.txt webmaster@jakoa.gov.my.
 - [**JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting**](https://www.jmg.gov.my/en/csirt.html) (`helpdesk@jmg.gov.my`, EN/MS) - Insiden pada sistem, akun, situs, dan aplikasi JMG dilaporkan ke helpdesk@jmg.gov.my. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah; ini kanal respons insiden.
 - [**Sabah DAVETSA**](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) (`dvsskie@sabah.gov.my`, EN/MS) - Temuan pasif saja.
 - [**sgCSIRT (Sabah Government Cyber Security Incident Response Team)**](https://sgcsirt.org/?view=about) (`Keselamatan.JTDI@sabah.gov.my`, EN/MS) - CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah.

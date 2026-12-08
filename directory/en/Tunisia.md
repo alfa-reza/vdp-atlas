@@ -32,7 +32,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**go2.tn**](https://www.go2.tn/security) (EN) - Contact form only, no direct security email found; URL-shortener surface (open-redirect abuse, link IDOR, preview SSRF)
-- [**JORTIA**](https://jortia.tn/cgu) (FR/AR, needs live check) - Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing; ⚠️ décret-loi 2022-54 criminalizes unauthorized access.
+- [**JORTIA**](https://jortia.tn/cgu) (FR/AR) - Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing; ⚠️ décret-loi 2022-54 criminalizes unauthorized access.
 - [**tunCERT / ANCS**](https://www.ancs.tn/fr/tuncert) (`incident@ancs.tn`, FR) - incident@ancs.tn / assistance@ancs.tn; ⚠️ décret-loi 2022-54; passive findings only.
 
 ---

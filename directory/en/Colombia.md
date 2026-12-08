@@ -6,7 +6,7 @@
 
 ## Companies & platforms (1)
 
-- [**ZATO I.A SAS**](https://zatoautopilotbot.com/security.html) · **Safe harbor:** Explicit · **Recognition:** Letter · ES · *(Needs live check)*
+- [**ZATO I.A SAS**](https://zatoautopilotbot.com/security.html) · **Safe harbor:** Explicit · **Recognition:** Letter · ES
   Request written credit; ack ≤2 workdays, progress updates ≤15 workdays; verify exact reporting email live.
 
 ## Passive reporting channels (4)

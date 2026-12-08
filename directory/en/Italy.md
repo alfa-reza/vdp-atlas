@@ -6,7 +6,7 @@
 
 ## National government (1)
 
-- [**CSIRT Italia / ACN**](https://www.csirt.gov.it) · `info@csirt.gov.it` · **Safe harbor:** None · IT · *(Needs live check)*
+- [**CSIRT Italia / ACN**](https://www.csirt.gov.it) · `info@csirt.gov.it` · **Safe harbor:** None · IT
   Open to international researchers. National CVD policy adopted by ACN (Oct 2026, NIS2 d.lgs. 138/2024): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor; unauthorized access remains a criminal offence in Italy, test only what you may lawfully test; platform URL on csirt.gov.it needs live check.
 
 ## Subnational governments (2)
@@ -41,11 +41,11 @@
 - [**CSIRT Puglia**](https://www.csirt.puglia.it) (`info@csirt.puglia.it`, IT) - Regional CSIRT for 200+ RUPAR local administrations, incl. vulnerability-assessment services.
 - [**CSIRT Regione Calabria**](https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt) (`CSIRT@regione.calabria.it`, IT) - Regional CSIRT affiliated with CSIRT Italia.
 - [**CSIRT Regione Campania**](https://csirt.regione.campania.it) (`csirt@regione.campania.it`, IT/EN) - Open to international researchers. Young regional CSIRT (2024) with fresh RFC 2350.
-- [**CSIRT Regione Emilia-Romagna / Lepida**](https://www.regione.emilia-romagna.it/csirt) (IT, needs live check) - Oldest regional CSIRT at check time (2022); no public researcher email on the landing page; escalate via CSIRT Italia if no direct contact is found.
+- [**CSIRT Regione Emilia-Romagna / Lepida**](https://www.regione.emilia-romagna.it/csirt) (IT) - Oldest regional CSIRT at check time (2022); no public researcher email on the landing page; escalate via CSIRT Italia if no direct contact is found.
 - [**CSIRT Regione Lombardia**](https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt) (`cybersoc@ariaspa.it`, IT) - Regional CSIRT via Aria S.p.A.
-- [**CSIRT Toscana**](https://csirt.regione.toscana.it/contatti/) (IT, needs live check) - Third-party contact form sits behind account registration; foreign registration eligibility unverified; escalate via CSIRT Italia if registration fails.
+- [**CSIRT Toscana**](https://csirt.regione.toscana.it/contatti/) (IT) - Third-party contact form sits behind account registration; foreign registration eligibility unverified; escalate via CSIRT Italia if registration fails.
 - [**CSIRT Umbria**](https://csirt.regione.umbria.it) (`csirt@regione.umbria.it`, IT) - Regional CSIRT supporting local administrations; csirt@regione.umbria.it + "Segnalazioni" module.
-- [**Sardegna Servizio SicurezzaIT / Settore CERT**](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) (`ldevola@regione.sardegna.it`, IT, needs live check) - Regional CERT structure without a promoted public reporting channel; main route remains CSIRT Italia.
+- [**Sardegna Servizio SicurezzaIT / Settore CERT**](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) (`ldevola@regione.sardegna.it`, IT) - Regional CERT structure without a promoted public reporting channel; main route remains CSIRT Italia.
 - [**Università Ca' Foscari Venezia**](https://www.unive.it/.well-known/security.txt) (`security@unive.it`, EN/IT) - Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.
 
 ---

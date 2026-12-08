@@ -17,7 +17,7 @@
 - [**ACT Government VDP**](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor.
 
-- [**CEnet Limited**](https://cenet.catholic.edu.au/vulnerabilitydisclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**CEnet Limited**](https://cenet.catholic.edu.au/vulnerabilitydisclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Pengakuan dijanjikan, daftar kosong; email izin dulu.
 
 - [**NSW / Service NSW**](https://bugcrowd.com/engagements/service-nsw-vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
@@ -39,7 +39,7 @@
 
   </details>
 
-- [**RMIT University**](https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**RMIT University**](https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   VDP Bugcrowd Universitas RMIT tercatat dengan safe harbor parsial di bugbounty.fyi; ketentuan Bugcrowd langsung perlu diperiksa.
   <details><summary>Kutipan safe harbor</summary>
 
@@ -47,7 +47,7 @@
 
   </details>
 
-- [**South Australia**](https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**South Australia**](https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Kebijakan v1.1 (Nov 2025); tanpa SLA.
 
 - [**Tasmania Department of Education**](https://tracshelp.tasc.tas.gov.au/security/) · **Safe harbor:** Eksplisit · EN
@@ -58,16 +58,16 @@
 
   </details>
 
-- [**University of Melbourne**](https://www.unimelb.edu.au/cybersecurity/report/vdp) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**University of Melbourne**](https://www.unimelb.edu.au/cybersecurity/report/vdp) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Bugcrowd; HoF (100+ nama); konfirmasi URL engagement persis live.
 
-- [**Victoria API Platform**](https://www.developer.vic.gov.au/policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Victoria API Platform**](https://www.developer.vic.gov.au/policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit penemu; respons ≤5 hari kerja; scope API saja.
 
-- [**Western Australia - CITS**](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Western Australia - CITS**](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit penemu; scope budaya/pariwisata/museum/perpustakaan.
 
-- [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit penemu; ack ≤5 hari; scope transportasi luas.
 
 ## Perusahaan & platform (10)
@@ -78,7 +78,7 @@
 - [**Aussie Broadband**](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame (2 nama); eksplisit tanpa kompensasi moneter.
 
-- [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Pengakuan publik di halaman resmi (daftar tampak kosong; verifikasi live); kontak awal ≤72 jam; scanner otomatis dilarang dan laporan scanner ditolak; hanya akun sendiri.
 
 - [**Bendigo Bank**](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
@@ -89,7 +89,7 @@
 
   </details>
 
-- [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. HoF Bugcrowd; tanpa reward moneter; non-disclosure ketat; ⚠️ data kesehatan.
 
 - [**Frollo**](https://frollo.com.au/vulnerability-disclosures/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
@@ -106,7 +106,7 @@
 
   </details>
 
-- [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan publik kasus per kasus, tanpa reward; target ack ≤3 hari kerja; minta konfirmasi tertulis sebelum uji aktif; scanning otomatis agresif dilarang.
 
 - [**Victorian Chamber of Commerce and Industry / VCCI**](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN

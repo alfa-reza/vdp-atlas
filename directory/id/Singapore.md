@@ -14,10 +14,10 @@
 
 ## Universitas & institusi (2)
 
-- [**NUS Bug Bounty Challenge**](https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (hingga S$3.000 (edisi 2026 via YesWeHack)) · EN · *(Perlu cek langsung)*
+- [**NUS Bug Bounty Challenge**](https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (hingga S$3.000 (edisi 2026 via YesWeHack)) · EN
   Tantangan bug bounty staf dan mahasiswa berkala yang dikelola melalui HackerOne. **Batasan:** khusus mahasiswa dan staf.
 
-- [**SMU InterUni Hacking Challenge**](https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (hadiah kompetisi per edisi) · EN · *(Perlu cek langsung)*
+- [**SMU InterUni Hacking Challenge**](https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (hadiah kompetisi per edisi) · EN
   Tantangan peretasan antar-universitas yang diselenggarakan bersama NUS melalui HackerOne. **Batasan:** khusus mahasiswa dan staf.
 
 ## Kontak pelaporan pasif (3)
@@ -26,7 +26,7 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi (peringatan Computer Misuse Act); tanpa jaminan respons; hanya kanal pelaporan pasif.
-- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN, perlu cek langsung) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang tanpa imunitas hukum; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
+- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang tanpa imunitas hukum; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
 - [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Pengujian dilarang (peringatan Computer Misuse Act); hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
 
 ---

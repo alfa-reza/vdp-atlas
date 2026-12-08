@@ -6,7 +6,7 @@
 
 ## Pemerintah pusat (1)
 
-- [**CERT-EE / RIA**](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) · `cert@cert.ee` · **Safe harbor:** Tidak ada · EN/ET · *(Perlu cek langsung)*
+- [**CERT-EE / RIA**](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) · `cert@cert.ee` · **Safe harbor:** Tidak ada · EN/ET
   Terbuka untuk peneliti internasional. CERT-EE (di bawah RIA) adalah koordinator CVD nasional terdesignasi Estonia (NIS2, daftar ENISA Sep 2026) dan CSIRT .ee; cert@cert.ee 24/7 (PGP); verifikasi halaman kebijakan CVD publik terperinci (scope/tenggat/perlindungan peneliti) secara langsung sebelum uji aktif.
 
 ## Perusahaan & platform (1)

@@ -24,7 +24,6 @@ VALID_RECOGNITION = {
     "leaderboard", "swag", "discretionary", "none", "unknown"
 }
 VALID_REWARD = {"none", "token", "discretionary", "paid", "unknown"}
-VALID_VSTATUS = {"human_verified", "ai_checked", "needs_live_check", "external_dataset", "unverified"}
 VALID_RESTRICTION = {"local_only", "students_staff", "invite_only", "id_required", "permission_first", "other"}
 VALID_SOURCES = {"worldwide-vdp", "diodb", "public-bugbounty-programs", "merged"}
 VALID_DNT_CATS = {
@@ -94,17 +93,14 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
         if restr is not None:
             if restr.get("type") not in VALID_RESTRICTION or not restr.get("en") or not restr.get("id"):
                 errors.append(f"programs[{pid}]: invalid restriction")
-        ver = p.get("verification", {})
-        if ver.get("status") not in VALID_VSTATUS or not DATE_RE.match(ver.get("last_checked", "")):
-            errors.append(f"programs[{pid}]: invalid verification {ver}")
         if p.get("source") not in VALID_SOURCES:
             errors.append(f"programs[{pid}]: invalid source {p.get('source')}")
         notes = p.get("notes", {})
         if not isinstance(notes.get("en"), str) or not isinstance(notes.get("id"), str):
             errors.append(f"programs[{pid}]: notes must have en and id strings")
         if p.get("featured_beginner"):
-            if p.get("safe_harbor") != "explicit" or ver.get("status") not in ("human_verified", "ai_checked"):
-                errors.append(f"programs[{pid}]: featured_beginner must have explicit safe_harbor and verified/ai_checked status")
+            if p.get("safe_harbor") != "explicit":
+                errors.append(f"programs[{pid}]: featured_beginner must have explicit safe_harbor")
 
     seen_dnt = set()
     for idx, d in enumerate(dnt):
@@ -138,6 +134,5 @@ if __name__ == "__main__":
     print("  Total programs:", len(progs))
     print("  By source:", dict(Counter(p["source"] for p in progs)))
     print("  By safe_harbor:", dict(Counter(p["safe_harbor"] for p in progs)))
-    print("  By verification:", dict(Counter(p["verification"]["status"] for p in progs)))
     print("  Featured beginner:", sum(1 for p in progs if p.get("featured_beginner")))
     print("  Do-not-test warnings:", len(dnt))

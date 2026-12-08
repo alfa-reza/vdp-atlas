@@ -9,8 +9,8 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**NC3 / SL-CSIRT**](https://www.nccc.gov.sl) (EN, needs live check) - Verify reporting email on official page (two variants in press)
-- [**WanGov**](https://citizens.wan.gov.sl/.well-known/security.txt) (EN, needs live check) - Acknowledgments page exists, activity unverified; government services portal; open the policy page directly in a browser before acting; do not test actively until safe harbor is confirmed.
+- [**NC3 / SL-CSIRT**](https://www.nccc.gov.sl) (EN) - Verify reporting email on official page (two variants in press)
+- [**WanGov**](https://citizens.wan.gov.sl/.well-known/security.txt) (EN) - Acknowledgments page exists, activity unverified; government services portal; open the policy page directly in a browser before acting; do not test actively until safe harbor is confirmed.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

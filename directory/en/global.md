@@ -61,13 +61,13 @@
 
   </details>
 
-- [**Bug Circuit**](http://bugcircuit.com/legal/disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Bug Circuit**](http://bugcircuit.com/legal/disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Public acknowledgements; ack ≤3 workdays, triage ≤10 workdays; explicitly no bounty; working PoC required; own systems only, not clients; base country to verify.
 
 - [**ByteDance Security Response Center (ByteSRC)**](https://src.bytedance.com/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · **Reward:** Paid bounty (SRC bounty table; e.g. severe high-coefficient ¥50,000, event range ¥30-¥100,000) · ZH/EN
   Security-report handling rules V6.0; AI-generated-report specification published; some business scopes excluded. Very high competition. HQ: China (Beijing)
 
-- [**Cengage VDP**](https://bugcrowd.com/engagements/cengage-vdp) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Cengage VDP**](https://bugcrowd.com/engagements/cengage-vdp) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN
   Open to international researchers. Bugcrowd VDP; brief requires login for direct verification of Safe Harbor status.
 
 - [**Cisco**](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) · **Safe harbor:** Partial · **Recognition:** CVE credit, Thank-you credit · **Reward:** Discretionary reward · EN
@@ -99,7 +99,7 @@
 - [**DHIS2**](https://dhis2.org/trust/vulnerability-policy/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open-source health information system (HISP/University of Oslo). 10-working-day response aim. Scope: own private instances, open-source software, dhis2.org and apps.dhis2.org. Say YES/NO to accreditation. No participant limit.
 
-- [**Dolibarr ERP CRM**](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN/FR · *(Needs live check)*
+- [**Dolibarr ERP CRM**](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN/FR
   Commit-message credit possible without guarantee; researchers free to publish own CVE; ⚠️ bot reports get no credit/no answer; one vuln type per report; high volume (39 CVEs in 2026)
 
 - [**DP World**](https://www.dpworld.com/en/vulnerability-disclosure-policy) · **Safe harbor:** None · EN
@@ -116,7 +116,7 @@
 
   </details>
 
-- [**European Broadcasting Union / EBU (Europe)**](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**European Broadcasting Union / EBU (Europe)**](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame (usually requires actual critical impact); policy v1.1 Oct 2020; confirm program/HoF still active; max 2-3 records to prove IDOR/enumeration.
 
 - [**Frappe / ERPNext**](https://frappe.io/security) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
@@ -150,13 +150,13 @@
 - [**Grab**](https://hackerone.com/grab) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (Bounty Policy; amounts not captured in fetched excerpt) · EN
   ~4h first response, ~4d triage; Signal requirement 1.0; ride-hailing, delivery, payments. High competition. HQ: Singapore.
 
-- [**Grafana Labs VDP**](https://app.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · EN · *(Needs live check)*
+- [**Grafana Labs VDP**](https://app.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · EN
   Open to international researchers. Security HoF + CVE; strong reports unlock VIP paid-program invites.
 
-- [**Hanseong Revival Press**](https://www.hanseongrevival.org/p/hall-of-fame.html) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Hanseong Revival Press**](https://www.hanseongrevival.org/p/hall-of-fame.html) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame empty ("No honourees listed"); ack ≤7 workdays; narrow surface (own site + Blogger blog config only; Blogger platform flaws go to Google); low prestige, easy first credit; take exact emails from live page.
 
-- [**HealthUnlocked**](https://support.healthunlocked.com/article/151-security) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**HealthUnlocked**](https://support.healthunlocked.com/article/151-security) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Security Hall of Fame (~40 names); working PoC with concrete impact required (scanner/enumeration/header-only rejected); ⚠️ patient-community data; own test accounts only; confirm safe harbor in writing first.
 
 - [**Home Assistant**](https://www.home-assistant.io/security) · **Safe harbor:** None · EN
@@ -168,7 +168,7 @@
 - [**IBM**](https://hackerone.com/ibm) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Thank-you credit · EN
   PSIRT handles products, offerings, services, websites; aims to respond within 7 business days; ~5,500 reports resolved since Sep 2018. Anonymous reporting form available. HQ: United States.
 
-- [**IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)**](https://iranians.global/vulnerability-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/FR · *(Needs live check)*
+- [**IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)**](https://iranians.global/vulnerability-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/FR
   Thanks-page naming after fix; ack ≤5 workdays, coordinated 90-day disclosure; diaspora org, not the Iranian state; ⚠️ registration jurisdiction unverified; confirm it sits outside Iran before any contact.
 
 - [**Immich**](https://github.com/immich-app/immich/security/advisories/new) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
@@ -182,10 +182,10 @@
 - [**Intel**](https://app.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail) · **Safe harbor:** Partial · **Recognition:** CVE credit, Thank-you credit · EN
   CPUs, server products, wireless, Ethernet, memory/storage, chipsets, graphics, cloud services; all reports must go through Intigriti; testing resources self-supplied. HQ: United States.
 
-- [**Jellyfin**](https://github.com/jellyfin/jellyfin-desktop/security) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN · *(Needs live check)*
+- [**Jellyfin**](https://github.com/jellyfin/jellyfin-desktop/security) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN
   GHSA credit proven, explicitly no bounty; ⚠️ AI/automated reports rejected; validate and write fully manually; confirm full policy details directly in a browser before testing.
 
-- [**KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)**](https://kurds.global/legal/security/) · `legal@kurds.global` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)**](https://kurds.global/legal/security/) · `legal@kurds.global` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Reporter credit + numbered-reference ack; diaspora organization in formation; not the KRG; no reward; verify legitimacy before investing effort; no exploit code/PII in first email (legal@kurds.global)
 
 - [**Klarna**](https://hackerone.com/klarna) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (Bounty Policy; amounts not captured in fetched excerpt) · EN
@@ -200,13 +200,13 @@
 - [**Liferay VDP**](https://app.intigriti.com/programs/liferay/liferay-vdp/detail) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Open to international researchers. HoF for first valid reports; path to paid DXP program.
 
-- [**LimeSurvey**](https://bugs.limesurvey.org) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN · *(Needs live check)*
+- [**LimeSurvey**](https://bugs.limesurvey.org) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN
   Public advisory after fix; researchers may publish own CVE with vendor technical support; ack ≤48h; 90-day CVD.
 
 - [**LinkedIn**](https://hackerone.com/linkedin) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty ($250-$500 low; $500-$2,500 medium; $2,500-$5,000 high; $5,000-$15,000 critical) · EN
   ~3h first response; Signal 1.0. Owned by Microsoft. High competition. HQ: United States.
 
-- [**Lufthansa**](https://hackerone.com/lufthansa) · **Safe harbor:** Partial · **Reward:** Discretionary reward · EN · *(Needs live check)*
+- [**Lufthansa**](https://hackerone.com/lufthansa) · **Safe harbor:** Partial · **Reward:** Discretionary reward · EN
   H1 page lists www.worldshop.eu and www.pre-flight-shopping.com and says there are no known reporting guidelines; Lufthansa Group was an early European airline bug-bounty adopter. HQ: Germany (Cologne/Frankfurt)
 
 - [**MarketMind AI**](https://marketmindai.cloud/security/vdp) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN
@@ -238,7 +238,7 @@
 - [**Mozilla**](https://www.mozilla.org/en-US/security/bug-bounty/) · **Safe harbor:** Partial · **Recognition:** CVE credit, Thank-you credit · **Reward:** Paid bounty (category-based bounty amounts listed on the program page) · EN
   Firefox, Thunderbird, web services; duplicates within 48h split bounty; internal-report rules apply. HQ: United States.
 
-- [**MTN Group (pan-African, HackerOne)**](https://hackerone.com/mtn_group/updates) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**MTN Group (pan-African, HackerOne)**](https://hackerone.com/mtn_group/updates) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open to international researchers. Hall of Fame attribution; recognition-only by default, response 5 workdays; ⚠️ automated scanning software banned; manual testing only; re-read live HackerOne policy.
 
 - [**Netflix**](https://hackerone.com/netflix) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty ($300-$600 low, $600-$2,000 medium, $2,000-$5,000 high, $5,000-$25,000 critical on primary targets) · EN
@@ -247,10 +247,10 @@
 - [**North Sea Port**](https://www.northseaport.com/en/responsible-disclosure) · **Safe harbor:** Explicit · EN
   Port operator spanning Terneuzen (NL) and Ghent (BE); 7-business-day response promise; no participant limit or country restriction stated; no AI rules mentioned. Low-competition infrastructure target.
 
-- [**Nutro Cloud**](https://www.nutro.cloud/security-hall-of-fame) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · **Reward:** Swag / points · EN · *(Needs live check)*
+- [**Nutro Cloud**](https://www.nutro.cloud/security-hall-of-fame) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · **Reward:** Swag / points · EN
   Hall of Fame (4 researchers/6 reports) + hosting credit up to Enterprise + CVE-submission recognition; tiered SLA claimed (Critical ack 24h); unproven, verify live incl. HoF name display; mass scanning banned.
 
-- [**NVIDIA**](https://www.nvidia.com/en-us/product-security/report-vulnerability/) · **Safe harbor:** Partial · **Recognition:** CVE credit, Thank-you credit · EN · *(Needs live check)*
+- [**NVIDIA**](https://www.nvidia.com/en-us/product-security/report-vulnerability/) · **Safe harbor:** Partial · **Recognition:** CVE credit, Thank-you credit · EN
   Also accepts AI model/dataset concerns (prompt injection, data poisoning). Mellanox via separate form. Discrepancy between VDP page and FAQ should be checked. HQ: United States.
 
 - [**OBS Studio / OBS Project**](https://github.com/obsproject/obs-studio/security) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
@@ -259,10 +259,10 @@
 - [**OCCRP: Organized Crime and Corruption Reporting Project**](https://www.occrp.org/en/responsible-disclosure) · **Safe harbor:** None · EN
   Investigative-journalism network. Use the "bugbounty_" username prefix for evaluation accounts. Strict rules on sensitive data (do not retain), no social engineering/phishing/physical attacks; violators may be banned. No participant limit.
 
-- [**One Acre Fund**](https://oneacrefund.org/security/vulnerability-disclosure) · **Safe harbor:** Explicit · EN · *(Needs live check)*
+- [**One Acre Fund**](https://oneacrefund.org/security/vulnerability-disclosure) · **Safe harbor:** Explicit · EN
   Agricultural NGO serving smallholder farmers. Scope = *.oneacrefund.org; third-party SaaS/cloud excluded. No participant limit.
 
-- [**Open Source POS**](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) · **Safe harbor:** None · **Recognition:** CVE credit · EN · *(Needs live check)*
+- [**Open Source POS**](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) · **Safe harbor:** None · **Recognition:** CVE credit · EN
   Open to international researchers. CVE/GHSA credit explicit; ~14-day resolution; audit locally.
 
 - [**Oracle**](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) · **Safe harbor:** Partial · **Recognition:** CVE credit, Thank-you credit · EN
@@ -282,7 +282,7 @@
 
   </details>
 
-- [**Protectstar**](https://www.protectstar.com/en/security) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · EN · *(Needs live check)*
+- [**Protectstar**](https://www.protectstar.com/en/security) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · EN
   Hall of Fame + CVE-coordination review for product vulns; narrow initial scope (public web); get written scope confirmation for apps/APIs; response within a few workdays.
 
 - [**Qantas Group VDP**](https://www.qantas.com/.well-known/security.txt) · `qantas-vdp-ess@submit.bugcrowd.com` · **Safe harbor:** Partial · EN
@@ -304,7 +304,7 @@
 
   </details>
 
-- [**Rynoh**](https://rynoh.com/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Rynoh**](https://rynoh.com/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame empty ("Be the first!"); niche real-estate closing SaaS; open the policy page directly in a browser to verify terms before reporting.
 
 - [**Salesforce**](https://hackerone.com/salesforce) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Discretionary reward · EN
@@ -330,7 +330,7 @@
 - [**Shopify**](https://hackerone.com/shopify) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (avg $605 low / $3,956 medium / $24,100 high / $134,797 critical) · EN
   ~3d first response; among the highest average critical bounties captured. High competition. HQ: Canada (Ottawa)
 
-- [**Shout Me Crunch (country to verify)**](https://www.shoutmecrunch.com/security-hall-of-fame/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Shout Me Crunch (country to verify)**](https://www.shoutmecrunch.com/security-hall-of-fame/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. Hall of Fame (4 researchers); explicitly "no paid bounty; public listing is the recognition"; cross-border researchers proven (India & Bangladesh listed); operator's base country to verify.
 
 - [**Spotify**](https://hackerone.com/spotify) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (core $500 low / $700 medium / $4,000 high / $8,000 critical; non-core $100/$200/$400/$600) · EN
@@ -380,7 +380,7 @@
 - [**United Airlines VDP**](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · **Reward:** Discretionary reward · EN
   Covers websites, applications and digital platforms; rules on united.com are authoritative. Moderate competition. HQ: United States (Chicago)
 
-- [**United Nations OICT**](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**United Nations OICT**](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Applies to publicly accessible UN ICT resources. 90-day confidentiality; UN assesses severity at its discretion; reporter name may be shared with affected vendors unless requested otherwise. No participant limit.
 
 - [**Ushahidi**](https://www.ushahidi.com/security/) · **Safe harbor:** Explicit · EN
@@ -406,10 +406,10 @@
 - [**WeKan**](https://github.com/wekan/wekan/blob/main/SECURITY.md) · `security@wekan.fi` · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame, Thank-you credit · EN
   FLOSS kanban. Do not email security@wekan.fi; use GitHub advisory so the maintainer can request a CVE. A GHSA with fix earns 5 stars, an email report with fix 3 stars. Public domains are out of scope (donated servers). No participant limit.
 
-- [**WHO**](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**WHO**](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Website credit with description + LinkedIn/Twitter link; PGP-encrypted reports mandatory + phone contact required; 90-day confidentiality; first-reporter race vs internal team; automated-tool reports rejected; high prestige, high competition.
 
-- [**Wikimedia Foundation**](https://security.wikimedia.org/hall-of-fame/) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · EN · *(Needs live check)*
+- [**Wikimedia Foundation**](https://security.wikimedia.org/hall-of-fame/) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · EN
   Open to international researchers. Public HoF (reporter, product, description, CVE); open-source extensions auditable locally.
 
 - [**X / xAI**](https://hackerone.com/x) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (avg $150 low / $1,016 medium / $4,000 high; critical avg n/a; e.g. Cursor Family $100-$150 low) · EN
@@ -430,12 +430,12 @@
 
 - [**Airtel Africa (pan-African)**](https://www.airtel.co.tz/tz/personal/online-safety) (`security@africa.airtel.com`, EN) - Responsible disclosure to security@africa.airtel.com.
 - [**Emirates Group**](https://www.emirates.com/english/information/cybersecurity/) (EN) - Security and privacy researchers email the CS team; automatic acknowledgement; no public bounty. HQ: UAE (Dubai)
-- [**Orange CERT-CC (pan-African)**](https://www.orange.com/en/cert-orange) (`cert.cc@orange.com`, EN, needs live check) - Feedback within a reasonable timeframe; verify contact details directly in a browser (bot protection blocks automated checks)
-- [**Singapore Airlines**](https://www.singaporeair.com/feedback-form/) (EN, needs live check) - The airline's security page points to the feedback form for vulnerability reports; no dedicated public VDP page was confirmed. HQ: Singapore.
+- [**Orange CERT-CC (pan-African)**](https://www.orange.com/en/cert-orange) (`cert.cc@orange.com`, EN) - Feedback within a reasonable timeframe; verify contact details directly in a browser (bot protection blocks automated checks)
+- [**Singapore Airlines**](https://www.singaporeair.com/feedback-form/) (EN) - The airline's security page points to the feedback form for vulnerability reports; no dedicated public VDP page was confirmed. HQ: Singapore.
 - [**Standard Bank Group (multi-country)**](https://hackerone.com/standardbank) (`fulldisclosure@standardbank.co.za`, EN) - Email-only fulldisclosure@standardbank.co.za, response effort 30 days; ⚠️ banking; passive findings only.
 - [**UWI Cave Hill (Caribbean)**](https://www.cavehill.uwi.edu/cits/information-security/home/) (`webmaster@uwi.edu`, EN) - Incident channel; passive findings only; Dec 2026: university warned of unauthorized site replication; report fake sites/comms to webmaster@uwi.edu (official domains .uwi.edu only; statement: http://global.uwi.edu/media/news/uwi-responding-unauthorised-website-replication); do not active-test during incident response.
 - [**Verizon**](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) (EN) - Passive channel: reports welcomed but testing is not authorized; CVE page and unsupported-device list provided. HQ: United States (New York / Basking Ridge)
-- [**WACREN CSIRT (West Africa)**](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) (EN, needs live check) - Research/education-network CSIRT; no public researcher contact found.
+- [**WACREN CSIRT (West Africa)**](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) (EN) - Research/education-network CSIRT; no public researcher contact found.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

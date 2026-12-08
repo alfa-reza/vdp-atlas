@@ -6,7 +6,7 @@
 
 ## Companies & platforms (4)
 
-- [**AAUA**](https://aaua.edu.ng/newupload/security/) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**AAUA**](https://aaua.edu.ng/newupload/security/) · **Safe harbor:** None · EN
   Very new program (Oct-Nov 2026); check the official page live for the exact email.
 
 - [**Devwalls Security**](https://www.devwalls.com.ng/disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN

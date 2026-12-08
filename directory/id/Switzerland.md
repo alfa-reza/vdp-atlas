@@ -23,7 +23,7 @@
 - [**Canton of Jura / RCJU**](https://www.jura.ch/scripts/index.aspx?idn=12853) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Ucapan terima kasih · **Imbalan:** Imbalan opsional · FR/EN
   Terbuka untuk peneliti internasional. Kredit nama dengan persetujuan + koordinasi CVE; CVD formal dwibahasa: tanda terima ≤5 hari kerja, triase ≤10, koordinasi remediasi ≤60 hari; anonim diperbolehkan; kanton kecil berbahasa Prancis, kompetisi sangat rendah; kemungkinan kelayakan reward via Bug Bounty Switzerland (lihat PAID)
 
-- [**Canton of Valais**](https://vs.ch/vdp) · `security-incidents@vs.ch` · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**Canton of Valais**](https://vs.ch/vdp) · `security-incidents@vs.ch` · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Tanpa kredit yang dijanjikan; minta secara eksplisit; VDP resmi untuk semua aset digital kanton, embargo publikasi 90 hari; uji sangat konservatif, tanpa klausul non-penuntutan.
 
 - [**City of Zürich**](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
@@ -34,12 +34,12 @@
 
   </details>
 
-- [**University of Basel**](https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**University of Basel**](https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) · **Safe harbor:** Tidak ada · EN
   Program Intigriti baru 2026; hindari Reflected XSS (dikenal)
 
 ## Perusahaan & platform (2)
 
-- [**Aargau Verkehr AG**](https://www.aargauverkehr.ch/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/DE · *(Perlu cek langsung)*
+- [**Aargau Verkehr AG**](https://www.aargauverkehr.ch/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/DE
   Operator kereta/bus regional (AVA) dan anak perusahaan, Aargau. Aturan data FADP Swiss; tanpa phishing, spam, brute force atau DoS. Tanpa batas peserta.
 
 - [**Universitätsspital Zürich / USZ**](https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail) · **Safe harbor:** Eksplisit · **Pengakuan:** Papan peringkat · **Imbalan:** Imbalan opsional · EN/DE
@@ -60,7 +60,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE, perlu cek langsung) - Terbuka untuk peneliti internasional. security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai.
+- [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE) - Terbuka untuk peneliti internasional. security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai.
 - [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Terbuka untuk peneliti internasional. Apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan safe harbor hukum bagi peserta beritikad baik: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
 
 ---

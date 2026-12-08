@@ -6,7 +6,7 @@
 
 ## National government (1)
 
-- [**NVDP - National Vulnerability Disclosure Program (BCSI)**](https://bcsi.gov.bd/nvdp/) · **Safe harbor:** Unknown · **Reward:** Paid bounty (likely paid) · EN · *(Needs live check)*
+- [**NVDP - National Vulnerability Disclosure Program (BCSI)**](https://bcsi.gov.bd/nvdp/) · **Safe harbor:** Unknown · **Reward:** Paid bounty (likely paid) · EN
   National Vulnerability Disclosure Program portal is invite-only, live page details unverified. **Restriction:** invite-only.
 
 ## Companies & platforms (8)
@@ -20,16 +20,16 @@
 - [**civic.bd Vulnerability Disclosure Policy**](https://civic.bd/legal/vdp) · `security@civic.bd` · **Safe harbor:** Explicit · EN/BN
   civic.bd is described as a national digital civic operating system that handles citizen complaint data. Scope: civic.bd and *.civic.bd, authenticated and unauthenticated; third-party dependencies and routed agency systems excluded. Reports to security@civic.bd; acknowledgment target within 72 hours. Safe harbor: no legal action for good-faith compliance. No public disclosure before remediation; no HoF or bounty stated.
 
-- [**Khulna University**](https://hackzar.com/programs/khulna-university) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Khulna University**](https://hackzar.com/programs/khulna-university) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF; 48 reports; 50% accept rate.
 
-- [**KISC**](https://hackzar.com/programs/kisc) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**KISC**](https://hackzar.com/programs/kisc) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Public recognition promised; HoF: 1 researcher / 1 report (easiest credit, lowest prestige)
 
-- [**NUBTK**](https://hackzar.com/programs/nubtk) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**NUBTK**](https://hackzar.com/programs/nubtk) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF; 5 reports; 80% accept rate.
 
-- [**ShopUp**](https://shopup.com.bd/web/vulnerability-disclosure-policy) · `security@shopup.org` · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN · *(Needs live check)*
+- [**ShopUp**](https://shopup.com.bd/web/vulnerability-disclosure-policy) · `security@shopup.org` · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN
   Hall of Fame + occasional swag, explicitly no money; confirm safe harbor in writing first (Bangladesh DSA/CSA risk); ack ≤5 workdays; automated scanners banned; public disclosure banned.
 
 - [**ZeroDay Test**](https://www.zerodaytest.com/contact) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
@@ -41,8 +41,8 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**BGD e-GOV CIRT incident reporting**](https://cirt.gov.bd/report-incident) (EN/BN) - Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published.
-- [**gems.gov.bd**](https://gems.gov.bd/.well-known/security.txt) (needs live check) - Government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT.
-- [**land.gov.bd**](https://land.gov.bd/.well-known/security.txt) (BN/EN, needs live check) - security.txt expired; ask first.
+- [**gems.gov.bd**](https://gems.gov.bd/.well-known/security.txt) - Government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT.
+- [**land.gov.bd**](https://land.gov.bd/.well-known/security.txt) (BN/EN) - security.txt expired; ask first.
 - [**ldtax**](https://ldtax.gov.bd/.well-known/security.txt) (BN/EN) - Land-tax service; developer Gmail contact; passive findings only; citizen data; extra care.
 
 ---

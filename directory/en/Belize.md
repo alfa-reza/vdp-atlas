@@ -6,7 +6,7 @@
 
 ## Companies & platforms (1)
 
-- [**TAS Belize Limited**](https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**TAS Belize Limited**](https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Discretionary public recognition with researcher consent; weak safe harbor ("generally seek to resolve cooperatively"); permission-first: request written scope/authorization and recognition terms before testing.
 
 ---

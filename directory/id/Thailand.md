@@ -6,12 +6,12 @@
 
 ## Pemerintah daerah (1)
 
-- [**Uthai Thani City**](https://www.uthaicity.go.th/.well-known/security.txt) · `security@uthaicity.go.th` · **Safe harbor:** Tidak ada · TH/EN · *(Perlu cek langsung)*
+- [**Uthai Thani City**](https://www.uthaicity.go.th/.well-known/security.txt) · `security@uthaicity.go.th` · **Safe harbor:** Tidak ada · TH/EN
   Kebijakan responsible disclosure eksplisit + SLA (kontak pertama 3 hari kerja, perbaikan/roadmap 30 hari); tanpa HoF; minta balasan tertulis.
 
 ## Perusahaan & platform (2)
 
-- [**AIS**](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) · `vulnerability@ais.co.th` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**AIS**](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) · `vulnerability@ais.co.th` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Janji pengakuan samar ("recognize your generosity"); minta pengakuan tertulis; CVD resmi operator terbesar Thailand; pemindai kerentanan eksplisit dilarang; pengujian manual minimal saja; PGP diminta; laporan wajib bernama (tidak anonim)
 
 - [**SCB Vulnerability Exposure Program**](https://www.scb.co.th/en/about-us/scb-vulnerability-exposure) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (nominal tidak dipublikasikan sesuai panduan SCBX Group Bug Bounty) · EN/TH
@@ -22,7 +22,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- **DOT Knowledge** (`security@dot.go.th`, perlu cek langsung) - Kontak security.txt security@dot.go.th (sumber agregator; verifikasi live)
+- **DOT Knowledge** (`security@dot.go.th`) - Kontak security.txt security@dot.go.th (sumber agregator; verifikasi live)
 - [**NABC - National Agricultural Big Data Center**](https://nabc.go.th/privacy-policy) (`nabc@oae.go.th`, TH) - Kebijakan privasi secara eksplisit menginstruksikan laporan kerentanan ke nabc@oae.go.th.
 - [**Phitsanulok Municipality**](https://phsmun.go.th/.well-known/security.txt) (`webmaster@phsmun.go.th`, TH/EN) - Temuan pasif saja.
 - [**ThaiCERT (NCERT) incident coordination**](https://www.thaicert.or.th/en/support-coordination-activities/) (`thaicert@ncsa.or.th`, TH/EN) - CERT nasional di bawah NCSA. Kontak thaicert@ncsa.or.th, hotline 0-2114-3531, LINE resmi, dan aplikasi THCert HelpDesk. Menangani laporan insiden dan koordinasi. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.

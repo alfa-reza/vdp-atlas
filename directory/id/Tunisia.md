@@ -32,7 +32,7 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**go2.tn**](https://www.go2.tn/security) (EN) - Hanya form kontak, email keamanan langsung tidak ditemukan; permukaan pemendek URL (open-redirect abuse, IDOR link, SSRF preview)
-- [**JORTIA**](https://jortia.tn/cgu) (FR/AR, perlu cek langsung) - Pengakuan belum terverifikasi; ack 72 jam per snippet indeks; halaman kebijakan dirender JS; verifikasi live sebelum pengujian apa pun; ⚠️ décret-loi 2022-54 mengkriminalisasi akses tanpa otorisasi.
+- [**JORTIA**](https://jortia.tn/cgu) (FR/AR) - Pengakuan belum terverifikasi; ack 72 jam per snippet indeks; halaman kebijakan dirender JS; verifikasi live sebelum pengujian apa pun; ⚠️ décret-loi 2022-54 mengkriminalisasi akses tanpa otorisasi.
 - [**tunCERT / ANCS**](https://www.ancs.tn/fr/tuncert) (`incident@ancs.tn`, FR) - incident@ancs.tn / assistance@ancs.tn; ⚠️ décret-loi 2022-54; temuan pasif saja.
 
 ---

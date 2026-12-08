@@ -6,13 +6,13 @@
 
 ## Companies & platforms (3)
 
-- [**ELOT / LotoBola**](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES · *(Needs live check)*
+- [**ELOT / LotoBola**](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES
   Lottery and digital services security contact; vulnerability reporting channel; operational security handling.
 
 - [**Koana**](https://www.koana.fit/security) · `security@koana.fit` · **Safe harbor:** Explicit · **Recognition:** Letter · ES
   Request written credit; good-faith non-litigation promise.
 
-- [**Piloto**](https://www.piloto.pe/seguridad) · **Safe harbor:** None · **Recognition:** Hall of Fame · ES · *(Needs live check)*
+- [**Piloto**](https://www.piloto.pe/seguridad) · **Safe harbor:** None · **Recognition:** Hall of Fame · ES
   Hall of Fame; response <72h promised, but safe harbor and exact channel unconfirmed in writing; permission-first: confirm both before active testing; clinical data, minimal PoC only.
 
 ## Passive reporting channels (1)

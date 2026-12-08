@@ -27,7 +27,7 @@
 
 - [**CERT-MX**](https://www.gob.mx/gncertmx) (`cert-mx@gn.gob.mx`, ES) - Tanpa pengakuan dijanjikan; cert-mx@gn.gob.mx (satu sumber menulis cert-mx@gn.cert.gob.mx; konfirmasi langsung), hotline 088, hanya eskalasi insiden.
 - [**Kueski**](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) (ES) - Program disclosure terkoordinasi resmi, halaman publik minimal; email minta aturan program + otorisasi dulu.
-- [**UNAM-CERT**](https://www.cert.unam.mx/incidentes) (ES, perlu cek langsung) - "semua laporan ditangani"; izin dulu.
+- [**UNAM-CERT**](https://www.cert.unam.mx/incidentes) (ES) - "semua laporan ditangani"; izin dulu.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

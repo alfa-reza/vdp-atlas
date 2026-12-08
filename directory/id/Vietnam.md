@@ -9,7 +9,7 @@
 - [**AgileTech**](https://agiletech.vn/security/) · `hello@agiletech.vn` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Kredit atas permintaan ("glad to credit you"); akui ≤5 hari kerja; cakupan sempit (situs/sistem sendiri; sistem klien diteruskan)
 
-- [**VNG Security Response Center / Zalo**](https://vsrc.vng.com.vn/responsible-disclosure/) · `vsrc@vng.com.vn` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/VI · *(Perlu cek langsung)*
+- [**VNG Security Response Center / Zalo**](https://vsrc.vng.com.vn/responsible-disclosure/) · `vsrc@vng.com.vn` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/VI
   HoF lama (halaman Zalo lama; verifikasi ulang live); terotorisasi di bawah Cybersecurity Law Vietnam termasuk anti-circumvention dan pengecualian ToS/AUP; disclosure ≥90 hari; cakupan: seluruh aset digital VNG.
 
 ## Kontak pelaporan pasif (3)

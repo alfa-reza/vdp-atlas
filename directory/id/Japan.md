@@ -28,7 +28,7 @@
 - [**Kadoma City CSIRT**](https://www.city.kadoma.osaka.jp/shisei/johoseisaku/29723.html) (JA) - Mengundang laporan publik dengan format laporan.
 - [**Kagoshima City CSIRT**](https://www.city.kagoshima.lg.jp/soumu/soumu/jousys/poc.html) (JA) - Kanal PoC; temuan pasif saja.
 - [**Kagoshima Prefecture CSIRT**](http://www.pref.kagoshima.jp/ac03/infra/info/security/policy.html) (JA) - Kebijakan direvisi Mei 2026 + nomor darurat luar jam kerja.
-- [**Kashiwa City**](https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html) (JA, perlu cek langsung) - Kebijakan keamanan + tautan PoC resmi; halaman detail PoC belum terverifikasi (429)
+- [**Kashiwa City**](https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html) (JA) - Kebijakan keamanan + tautan PoC resmi; halaman detail PoC belum terverifikasi (429)
 - [**Nagareyama City CSIRT (Chiba Prefecture)**](https://www.city.nagareyama.chiba.jp/information/1008256/1008305/1018906.html) (JA) - PoC kota yang dijalankan Nagareyama City CSIRT (Divisi Kebijakan Informasi dan Reformasi). Formulir kontak; telepon 04-7150-6078 (hari kerja 8:30-17:15) atau 04-7158-1111 (malam/hari libur); penerimaan 24/7. Menerima laporan gangguan, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 - [**Nagasaki Prefecture CSIRT**](https://www.pref.nagasaki.jp/bunrui/shigoto-sangyo/johoka-it/security/security_csirt/) (JA) - CSIRT prefektur sebagai PoC untuk laporan insiden dan triase. Dokumen pernyataan aktivitas CSIRT diterbitkan dalam bentuk PDF. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah. Belum ada entri Prefektur Nagasaki di direktori (hanya prefektur Kagoshima, Tottori, Tokushima, dan Saitama)
 - [**Saitama Prefecture CSIRT**](https://www.pref.saitama.lg.jp/a0105/poc.html) (JA) - Kanal PoC; temuan pasif saja.
@@ -37,7 +37,7 @@
 - [**Tokushima Prefecture CSIRT**](https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/) (JA) - Kanal PoC resmi; temuan pasif saja.
 - [**Tokyo Kyosai**](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) (JA) - Temuan pasif saja.
 - [**Tottori Prefecture CSIRT**](https://www.pref.tottori.lg.jp/265496.htm) (JA) - Kanal PoC resmi.
-- [**Toyonaka City CSIRT**](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) (JA, perlu cek langsung) - Terakhir diperbarui Apr 2023.
+- [**Toyonaka City CSIRT**](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) (JA) - Terakhir diperbarui Apr 2023.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -6,10 +6,10 @@
 
 ## Pemerintah daerah (2)
 
-- [**HRTC Himachal Pradesh**](https://hrtchp.com/security.txt) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**HRTC Himachal Pradesh**](https://hrtchp.com/security.txt) · **Safe harbor:** Tidak ada · EN
   Eksplisit tanpa kompensasi uang; scope web + aplikasi booking mobile; daftar qualifying rinci.
 
-- [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN/HI · *(Perlu cek langsung)*
+- [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN/HI
   Halaman Acknowledgements + Policy resmi ada (verifikasi teks Policy live sebelum uji aktif)
 
 ## Perusahaan & platform (15)
@@ -50,7 +50,7 @@
 
   </details>
 
-- [**Mata Sundri College for Women, Univ. of Delhi**](https://mail.mscw.ac.in/gallery/terms-and-conditions) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**Mata Sundri College for Women, Univ. of Delhi**](https://mail.mscw.ac.in/gallery/terms-and-conditions) · **Safe harbor:** Tidak ada · EN
   Safe-harbour disipliner saja (lemah); tanpa pengakuan dijanjikan.
 
 - [**NPPA - National Positive Psychology Association**](https://nppassociation.org/page/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
@@ -65,10 +65,10 @@
 - [**Pingovo**](https://pingovo.com/responsible-disclosure) · **Safe harbor:** Eksplisit · EN
   Ack Critical 24 jam; laporan scanner-saja ditolak.
 
-- [**TeenFounders**](https://teenfounders.in/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**TeenFounders**](https://teenfounders.in/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame permanen untuk submission terverifikasi; ⚠️ pengguna remaja + verifikasi usia kamera; hanya akun sendiri, bukti minimal, minta konfirmasi safe harbor tertulis sebelum uji aktif; ack 24-48 jam.
 
-- [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Pengakuan publik, Hall of Fame hanya Critical/High; scope hanya thyrocare.com + thyronxt; ⚠️ data diagnostik pasien; berhenti-dan-lapor; konfirmasi kebijakan di subdomain archive. Masih berlaku di situs utama.
 
 - [**Yubi**](https://www.go-yubi.com/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
@@ -82,8 +82,8 @@
 - [**AMUL**](https://amul.com/.well-known/security.txt) (EN) - Saluran pelaporan pasif melalui kontak security.txt tanpa izin pengujian aktif.
 - [**CERT-Kerala (CERT-K)**](https://www.eitd.kerala.gov.in/en/cert-k/) (`secy.itd@kerala.gov.in`, EN) - CERT negara bagian Kerala, berdiri Mei 2010 di bawah Departemen Elektronika & TI. Nomor kontak bagian E&IT dan secy.itd@kerala.gov.in. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah; ini kanal respons/pelaporan insiden.
 - [**CSIRT Tamil Nadu (CSIRT TN)**](https://csirt.tn.gov.in/index.html) (`info.csatn@tn.gov.in`, EN) - CSIRT negara bagian Tamil Nadu dengan pelaporan insiden ke info.csatn@tn.gov.in dan nomor telepon yang dipublikasikan. Formulir pelaporan kerentanan tersedia di https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. Tidak ditemukan safe harbor, Hall of Fame, atau hadiah publik. Entri Tamil Nadu lain (TTFC) sudah ada di direktori.
-- [**MJP - Maharashtra Jeevan Pradhikaran**](https://mjp.maharashtra.gov.in/.well-known/security.txt) (`admin@mjp.gov.in`, EN, perlu cek langsung) - security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target.
-- [**TTFC - Tamil Nadu**](https://ttfc.tn.gov.in/.well-known/security.txt) (`info@q-tether.com`, EN, perlu cek langsung) - Kontak vendor info@q-tether.com; identitas entitas belum terkonfirmasi; verifikasi live; temuan pasif saja.
+- [**MJP - Maharashtra Jeevan Pradhikaran**](https://mjp.maharashtra.gov.in/.well-known/security.txt) (`admin@mjp.gov.in`, EN) - security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target.
+- [**TTFC - Tamil Nadu**](https://ttfc.tn.gov.in/.well-known/security.txt) (`info@q-tether.com`, EN) - Kontak vendor info@q-tether.com; identitas entitas belum terkonfirmasi; verifikasi live; temuan pasif saja.
 - [**Ulhasnagar Municipal Corporation**](https://library.umc.gov.in/.well-known/security.txt) (EN) - Kontak keamanan.
 
 ---

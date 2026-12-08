@@ -61,13 +61,13 @@
 
   </details>
 
-- [**Bug Circuit**](http://bugcircuit.com/legal/disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**Bug Circuit**](http://bugcircuit.com/legal/disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Acknowledgements publik; akui ≤3 hari kerja, triase ≤10 hari kerja; eksplisit tanpa bounty; PoC kerja wajib; hanya sistem milik sendiri, bukan klien; negara basis perlu verifikasi.
 
 - [**ByteDance Security Response Center (ByteSRC)**](https://src.bytedance.com/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (SRC bounty table; e.g. severe high-coefficient ¥50,000, event range ¥30-¥100,000) · ZH/EN
   Aturan penanganan laporan V6.0; spesifikasi laporan AI; sebagian lingkup bisnis dikecualikan; kompetisi sangat tinggi; HQ Tiongkok (Beijing)
 
-- [**Cengage VDP**](https://bugcrowd.com/engagements/cengage-vdp) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Cengage VDP**](https://bugcrowd.com/engagements/cengage-vdp) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. VDP Bugcrowd; ringkasan program memerlukan login untuk verifikasi langsung status Safe Harbor.
 
 - [**Cisco**](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE, Ucapan terima kasih · **Imbalan:** Imbalan opsional · EN
@@ -99,7 +99,7 @@
 - [**DHIS2**](https://dhis2.org/trust/vulnerability-policy/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   Sistem informasi kesehatan open-source (HISP/Universitas Oslo). Target respons 10 hari kerja. Ruang lingkup: instance privat sendiri, perangkat lunak open-source, dhis2.org dan apps.dhis2.org. Nyatakan YES/NO untuk akreditasi. Tanpa batas peserta.
 
-- [**Dolibarr ERP CRM**](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN/FR · *(Perlu cek langsung)*
+- [**Dolibarr ERP CRM**](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN/FR
   Kredit commit message mungkin tanpa jaminan; peneliti bebas menerbitkan CVE sendiri; ⚠️ laporan bot tanpa kredit/jawaban; satu tipe kerentanan per laporan; volume tinggi (39 CVE pada 2026)
 
 - [**DP World**](https://www.dpworld.com/en/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · EN
@@ -116,7 +116,7 @@
 
   </details>
 
-- [**European Broadcasting Union / EBU (Europe)**](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**European Broadcasting Union / EBU (Europe)**](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame (biasanya mensyaratkan dampak kritis aktual); kebijakan v1.1 Okt 2020; konfirmasi program/HoF masih aktif; maks. 2-3 record untuk membuktikan IDOR/enumerasi.
 
 - [**Frappe / ERPNext**](https://frappe.io/security) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
@@ -150,13 +150,13 @@
 - [**Grab**](https://hackerone.com/grab) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (kebijakan bounty berlaku; nominal rinci ada di halaman program) · EN
   Respons ~4 jam; sinyal 1.0; ride-hailing, pengiriman, pembayaran; kompetisi tinggi; HQ Singapura.
 
-- [**Grafana Labs VDP**](https://app.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Grafana Labs VDP**](https://app.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · EN
   Terbuka untuk peneliti internasional. Security HoF + CVE; laporan kuat membuka undangan program VIP berbayar.
 
-- [**Hanseong Revival Press**](https://www.hanseongrevival.org/p/hall-of-fame.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Hanseong Revival Press**](https://www.hanseongrevival.org/p/hall-of-fame.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame kosong ("No honourees listed"); ack ≤7 hari kerja; permukaan sempit (situs sendiri + konfigurasi blog Blogger saja; celah platform Blogger ke Google); prestise rendah, kredit pertama mudah; ambil email persis dari halaman live.
 
-- [**HealthUnlocked**](https://support.healthunlocked.com/article/151-security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**HealthUnlocked**](https://support.healthunlocked.com/article/151-security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame (±40 nama); PoC bekerja berdampak konkret wajib (scanner/enumerasi/header-saja ditolak); ⚠️ data komunitas pasien; hanya akun uji sendiri; konfirmasi safe harbor tertulis dulu.
 
 - [**Home Assistant**](https://www.home-assistant.io/security) · **Safe harbor:** Tidak ada · EN
@@ -168,7 +168,7 @@
 - [**IBM**](https://hackerone.com/ibm) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN
   Target respons 7 hari kerja; ~5.500 laporan diselesaikan sejak 2018; formulir anonim tersedia; HQ AS.
 
-- [**IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)**](https://iranians.global/vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/FR · *(Perlu cek langsung)*
+- [**IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)**](https://iranians.global/vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/FR
   Nama di ucapan terima kasih setelah perbaikan; ack ≤5 hari kerja, disclosure terkoordinasi 90 hari; organisasi diaspora, bukan negara Iran; ⚠️ yurisdiksi pendaftaran belum terverifikasi; pastikan berada di luar Iran sebelum kontak apa pun.
 
 - [**Immich**](https://github.com/immich-app/immich/security/advisories/new) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
@@ -182,10 +182,10 @@
 - [**Intel**](https://app.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN
   CPU, server, wireless, Ethernet, penyimpanan, chipset, GPU, cloud; semua laporan via Intigriti; HQ AS.
 
-- [**Jellyfin**](https://github.com/jellyfin/jellyfin-desktop/security) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN · *(Perlu cek langsung)*
+- [**Jellyfin**](https://github.com/jellyfin/jellyfin-desktop/security) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN
   Kredit GHSA terbukti, eksplisit tanpa bounty; ⚠️ laporan AI/otomatis ditolak; validasi & tulis sepenuhnya manual; konfirmasi detail kebijakan lengkap langsung di browser sebelum menguji.
 
-- [**KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)**](https://kurds.global/legal/security/) · `legal@kurds.global` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)**](https://kurds.global/legal/security/) · `legal@kurds.global` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Kredit pelapor + ack bernomor referensi; organisasi diaspora dalam pembentukan; bukan KRG; tanpa reward; verifikasi legitimasi sebelum investasi usaha; jangan sertakan kode exploit/PII di email pertama (legal@kurds.global)
 
 - [**Klarna**](https://hackerone.com/klarna) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (kebijakan bounty berlaku; nominal rinci ada di halaman program) · EN
@@ -200,13 +200,13 @@
 - [**Liferay VDP**](https://app.intigriti.com/programs/liferay/liferay-vdp/detail) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. HoF laporan valid pertama; jalur ke program berbayar DXP.
 
-- [**LimeSurvey**](https://bugs.limesurvey.org) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN · *(Perlu cek langsung)*
+- [**LimeSurvey**](https://bugs.limesurvey.org) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN
   Advisory publik setelah fix; peneliti boleh menerbitkan CVE sendiri dengan dukungan teknis vendor; ack ≤48 jam; CVD 90 hari.
 
 - [**LinkedIn**](https://hackerone.com/linkedin) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar ($250-$500 low; $500-$2,500 medium; $2,500-$5,000 high; $5,000-$15,000 critical) · EN
   Respons ~3 jam; sinyal 1.0; bagian dari Microsoft; kompetisi tinggi; HQ AS.
 
-- [**Lufthansa**](https://hackerone.com/lufthansa) · **Safe harbor:** Parsial · **Imbalan:** Imbalan opsional · EN · *(Perlu cek langsung)*
+- [**Lufthansa**](https://hackerone.com/lufthansa) · **Safe harbor:** Parsial · **Imbalan:** Imbalan opsional · EN
   Halaman H1 mencantumkan worldshop.eu dan pre-flight-shopping.com serta menyatakan belum ada pedoman; Lufthansa Group pelopor bug bounty maskapai Eropa; HQ Jerman.
 
 - [**MarketMind AI**](https://marketmindai.cloud/security/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN
@@ -238,7 +238,7 @@
 - [**Mozilla**](https://www.mozilla.org/en-US/security/bug-bounty/) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE, Ucapan terima kasih · **Imbalan:** Berbayar (category-based bounty amounts listed on the program page) · EN
   Firefox, Thunderbird, layanan web; duplikat dalam 48 jam dibagi; HQ AS.
 
-- [**MTN Group (pan-African, HackerOne)**](https://hackerone.com/mtn_group/updates) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**MTN Group (pan-African, HackerOne)**](https://hackerone.com/mtn_group/updates) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Atribusi Hall of Fame; recognition-only secara default, respons 5 hari kerja; ⚠️ automated scanning software dilarang; pengujian manual saja; baca ulang kebijakan live HackerOne.
 
 - [**Netflix**](https://hackerone.com/netflix) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar ($300-$600 low, $600-$2,000 medium, $2,000-$5,000 high, $5,000-$25,000 critical on primary targets) · EN
@@ -247,10 +247,10 @@
 - [**North Sea Port**](https://www.northseaport.com/en/responsible-disclosure) · **Safe harbor:** Eksplisit · EN
   Operator pelabuhan di Terneuzen (NL) dan Ghent (BE); janji respons 7 hari kerja; tidak ada batas peserta atau negara; tidak disebut aturan AI. Target infrastruktur dengan kompetisi rendah.
 
-- [**Nutro Cloud**](https://www.nutro.cloud/security-hall-of-fame) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame · **Imbalan:** Suvenir / poin · EN · *(Perlu cek langsung)*
+- [**Nutro Cloud**](https://www.nutro.cloud/security-hall-of-fame) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Hall of Fame (4 peneliti/6 laporan) + kredit hosting hingga Enterprise + pengakuan pengajuan CVE; SLA bertingkat diklaim (Critical ack 24 jam); belum terbukti, verifikasi live termasuk tampilan nama HoF; mass scanning dilarang.
 
-- [**NVIDIA**](https://www.nvidia.com/en-us/product-security/report-vulnerability/) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**NVIDIA**](https://www.nvidia.com/en-us/product-security/report-vulnerability/) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN
   Menerima laporan AI (prompt injection, data poisoning); Mellanox via formulir terpisah; HQ AS.
 
 - [**OBS Studio / OBS Project**](https://github.com/obsproject/obs-studio/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
@@ -259,10 +259,10 @@
 - [**OCCRP: Organized Crime and Corruption Reporting Project**](https://www.occrp.org/en/responsible-disclosure) · **Safe harbor:** Tidak ada · EN
   Jaringan jurnalisme investigasi. Gunakan awalan username "bugbounty_" untuk akun evaluasi. Aturan ketat data sensitif (jangan disimpan), tanpa social engineering/phishing/serangan fisik; pelanggar dapat dilarang. Tanpa batas peserta.
 
-- [**One Acre Fund**](https://oneacrefund.org/security/vulnerability-disclosure) · **Safe harbor:** Eksplisit · EN · *(Perlu cek langsung)*
+- [**One Acre Fund**](https://oneacrefund.org/security/vulnerability-disclosure) · **Safe harbor:** Eksplisit · EN
   NGO pertanian untuk petani kecil. Ruang lingkup *.oneacrefund.org; SaaS/cloud pihak ketiga dikecualikan. Tanpa batas peserta.
 
-- [**Open Source POS**](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE · EN · *(Perlu cek langsung)*
+- [**Open Source POS**](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE · EN
   Terbuka untuk peneliti internasional. Kredit CVE/GHSA eksplisit; resolusi ±14 hari; audit lokal.
 
 - [**Oracle**](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN
@@ -282,7 +282,7 @@
 
   </details>
 
-- [**Protectstar**](https://www.protectstar.com/en/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Protectstar**](https://www.protectstar.com/en/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame · EN
   Hall of Fame + tinjauan koordinasi CVE untuk kerentanan produk; scope awal sempit (web publik); minta konfirmasi scope tertulis untuk aplikasi/API; respons dalam beberapa hari kerja.
 
 - [**Qantas Group VDP**](https://www.qantas.com/.well-known/security.txt) · `qantas-vdp-ess@submit.bugcrowd.com` · **Safe harbor:** Parsial · EN
@@ -304,7 +304,7 @@
 
   </details>
 
-- [**Rynoh**](https://rynoh.com/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Rynoh**](https://rynoh.com/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame kosong ("Be the first!"); SaaS niche penutupan real-estate; buka halaman kebijakan langsung di browser untuk memverifikasi ketentuan sebelum melapor.
 
 - [**Salesforce**](https://hackerone.com/salesforce) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Imbalan opsional · EN
@@ -330,7 +330,7 @@
 - [**Shopify**](https://hackerone.com/shopify) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (avg $605 low / $3,956 medium / $24,100 high / $134,797 critical) · EN
   Respons ~3 hari; rata-rata hadiah kritis tertinggi di ronde ini; kompetisi tinggi; HQ Kanada (Ottawa)
 
-- [**Shout Me Crunch (country to verify)**](https://www.shoutmecrunch.com/security-hall-of-fame/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Shout Me Crunch (country to verify)**](https://www.shoutmecrunch.com/security-hall-of-fame/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Hall of Fame (4 peneliti); eksplisit "no paid bounty; public listing is the recognition"; peneliti lintas negara terbukti diterima (India & Bangladesh terdaftar); negara basis operator perlu verifikasi.
 
 - [**Spotify**](https://hackerone.com/spotify) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (core $500 low / $700 medium / $4,000 high / $8,000 critical; non-core $100/$200/$400/$600) · EN
@@ -380,7 +380,7 @@
 - [**United Airlines VDP**](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Imbalan opsional · EN
   Situs web, aplikasi, platform digital; aturan di united.com berlaku; HQ AS (Chicago)
 
-- [**United Nations OICT**](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**United Nations OICT**](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Berlaku untuk sumber daya TIK PBB yang dapat diakses publik. Kerahasiaan 90 hari; tingkat keparahan dinilai PBB; nama pelapor dapat dibagikan ke vendor terdampak kecuali diminta lain. Tanpa batas peserta.
 
 - [**Ushahidi**](https://www.ushahidi.com/security/) · **Safe harbor:** Eksplisit · EN
@@ -406,10 +406,10 @@
 - [**WeKan**](https://github.com/wekan/wekan/blob/main/SECURITY.md) · `security@wekan.fi` · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame, Ucapan terima kasih · EN
   Kanban FLOSS. Jangan email security@wekan.fi; gunakan advisory GitHub agar maintainer bisa meminta CVE. GHSA dengan perbaikan = 5 bintang, laporan email dengan perbaikan = 3 bintang. Domain publik di luar lingkup (server donasi). Tanpa batas peserta.
 
-- [**WHO**](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**WHO**](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Kredit situs dengan deskripsi + tautan LinkedIn/Twitter; laporan terenkripsi PGP wajib + kontak telepon wajib; kerahasiaan 90 hari; lomba pelapor-pertama melawan tim internal; laporan alat otomatis ditolak; prestise tinggi, kompetisi tinggi.
 
-- [**Wikimedia Foundation**](https://security.wikimedia.org/hall-of-fame/) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Wikimedia Foundation**](https://security.wikimedia.org/hall-of-fame/) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · EN
   Terbuka untuk peneliti internasional. HoF publik (pelapor, produk, deskripsi, CVE); ekstensi open source bisa diaudit lokal.
 
 - [**X / xAI**](https://hackerone.com/x) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (avg $150 low / $1,016 medium / $4,000 high; critical avg n/a; e.g. Cursor Family $100-$150 low) · EN
@@ -430,12 +430,12 @@
 
 - [**Airtel Africa (pan-African)**](https://www.airtel.co.tz/tz/personal/online-safety) (`security@africa.airtel.com`, EN) - Responsible disclosure ke security@africa.airtel.com.
 - [**Emirates Group**](https://www.emirates.com/english/information/cybersecurity/) (EN) - Peneliti keamanan/privacy mengirim email; konfirmasi otomatis; HQ UEA (Dubai)
-- [**Orange CERT-CC (pan-African)**](https://www.orange.com/en/cert-orange) (`cert.cc@orange.com`, EN, perlu cek langsung) - Umpan balik dalam waktu wajar; verifikasi detail kontak langsung di browser (proteksi bot menghalangi pemeriksaan otomatis)
-- [**Singapore Airlines**](https://www.singaporeair.com/feedback-form/) (EN, perlu cek langsung) - Halaman keamanan menunjuk formulir umpan balik untuk laporan kerentanan; HQ Singapura.
+- [**Orange CERT-CC (pan-African)**](https://www.orange.com/en/cert-orange) (`cert.cc@orange.com`, EN) - Umpan balik dalam waktu wajar; verifikasi detail kontak langsung di browser (proteksi bot menghalangi pemeriksaan otomatis)
+- [**Singapore Airlines**](https://www.singaporeair.com/feedback-form/) (EN) - Halaman keamanan menunjuk formulir umpan balik untuk laporan kerentanan; HQ Singapura.
 - [**Standard Bank Group (multi-country)**](https://hackerone.com/standardbank) (`fulldisclosure@standardbank.co.za`, EN) - Email saja fulldisclosure@standardbank.co.za, upaya respons 30 hari; ⚠️ perbankan; temuan pasif saja.
 - [**UWI Cave Hill (Caribbean)**](https://www.cavehill.uwi.edu/cits/information-security/home/) (`webmaster@uwi.edu`, EN) - Kanal insiden; temuan pasif saja; Des 2026: universitas memperingatkan replika situs tak sah; laporkan situs/komunikasi palsu ke webmaster@uwi.edu (domain resmi hanya .uwi.edu; pernyataan: http://global.uwi.edu/media/news/uwi-responding-unauthorised-website-replication); jangan pengujian aktif selama respons insiden.
 - [**Verizon**](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) (EN) - Kanal pasif: laporan diterima tetapi pengujian tidak diizinkan; ada halaman CVE; HQ AS (New York/Basking Ridge)
-- [**WACREN CSIRT (West Africa)**](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) (EN, perlu cek langsung) - CSIRT jaringan riset/pendidikan; kontak peneliti publik belum ditemukan.
+- [**WACREN CSIRT (West Africa)**](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) (EN) - CSIRT jaringan riset/pendidikan; kontak peneliti publik belum ditemukan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

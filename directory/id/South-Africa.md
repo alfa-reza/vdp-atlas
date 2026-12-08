@@ -9,7 +9,7 @@
 - [**Capitec Vulnerability Disclosure Policy**](https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf) · **Safe harbor:** Eksplisit · EN
   Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated.
 
-- [**Electrum**](http://electrum.co.za/policies/vulnerability-disclosure) · **Safe harbor:** Eksplisit · EN · *(Perlu cek langsung)*
+- [**Electrum**](http://electrum.co.za/policies/vulnerability-disclosure) · **Safe harbor:** Eksplisit · EN
   Pengakuan tidak dinyatakan; minta kredit eksplisit (PDF kebijakan penuh belum dibaca); permukaan teknologi pembayaran publik; pengujian perangkat pelanggan butuh izin pelanggan; kompetisi sangat rendah.
 
 - [**Kief Skole**](https://app.kiefskole.co.za/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · **Imbalan:** Suvenir / poin · EN
@@ -32,7 +32,7 @@
 - [**skillSYMS**](https://skillsyms.com/legal/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   Hall of Fame + surat apresiasi atas permintaan; ack 24 jam.
 
-- [**Small Enterprise Foundation**](https://security.sef.co.za) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Small Enterprise Foundation**](https://security.sef.co.za) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame publik (masih kosong); NGO microfinance; verifikasi kanal laporan, safe harbor, scope + SLA di halaman program sebelum pengujian aktif.
 
 ## Universitas & institusi (1)

@@ -14,7 +14,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**zhichar.systems.gov.bt**](https://zhichar.systems.gov.bt/.well-known/security.txt) (`security@gov.bt`, needs live check) - Government security.txt; the only Bhutan government security.txt outside the GovTech VDP.
+- [**zhichar.systems.gov.bt**](https://zhichar.systems.gov.bt/.well-known/security.txt) (`security@gov.bt`) - Government security.txt; the only Bhutan government security.txt outside the GovTech VDP.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

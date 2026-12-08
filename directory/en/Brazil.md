@@ -14,7 +14,7 @@
 - [**Afya**](https://security.afya.com.br/vdp/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT/EN
   Public recognition with consent; policy updated Aug 2026.
 
-- [**Network Education**](https://network.education/seguranca) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT · *(Needs live check)*
+- [**Network Education**](https://network.education/seguranca) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT
   Recognition promised; ack ≤5 workdays; verify security.txt live.
 
 - [**Santana de Parnaíba: Anna-IA Responsible Disclosure**](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) · **Safe harbor:** Partial · PT
@@ -22,7 +22,7 @@
 
 ## Companies & platforms (6)
 
-- [**Hotmart VDP**](https://hackerone.com/hotmartvdp) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Hotmart VDP**](https://hackerone.com/hotmartvdp) · **Safe harbor:** None · EN
   Open to international researchers. HackerOne; staging only, path to paid private program; public disclosure banned; fake CPF from a generator explicitly allowed.
 
 - [**Inter & Co / Banco Inter**](https://hackerone.com/interco_vdp/hacktivity) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
@@ -44,10 +44,10 @@
 - [**Planton / Planton Genius**](https://planton.eco.br/es/seguridad) · **Safe harbor:** Explicit · PT/EN
   No HoF promised; request written credit / agreed publication date; ack ≤1 workday, English reports accepted; multi-tenant emissions-inventory SaaS.
 
-- [**SentinelHub**](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT · *(Needs live check)*
+- [**SentinelHub**](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT
   Discretionary public recognition; confirm SLA details directly on the live policy page.
 
-- [**XP Inc**](https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**XP Inc**](https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Open to international researchers. Discretionary recognition; non-bank surfaces testable without CPF; public write-ups banned.
 
 ## Passive reporting channels (31)
@@ -70,8 +70,8 @@
 - [**MIDR ETIR**](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) (`etir@mdr.gov.br`, PT) - etir@mdr.gov.br + PGP.
 - [**Procempa TRI Porto Alegre**](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) (`seguranca@procempa.com.br`, PT) - Permission-first channel.
 - [**Prodam-AM**](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) (`abuse@prodam.am.gov.br`, PT) - Permission-first channel.
-- [**TJDFT ETIR**](https://www.tjdft.jus.br/.well-known/security.txt) (`csirt@tjdft.jus.br`, PT, needs live check) - Federal judiciary security.txt cluster; read the live security.txt before use.
-- [**TJGO**](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) (PT, needs live check) - State judiciary security.txt/ETIR; verify public ETIR email directly on the live page.
+- [**TJDFT ETIR**](https://www.tjdft.jus.br/.well-known/security.txt) (`csirt@tjdft.jus.br`, PT) - Federal judiciary security.txt cluster; read the live security.txt before use.
+- [**TJGO**](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) (PT) - State judiciary security.txt/ETIR; verify public ETIR email directly on the live page.
 - [**TJRJ DESEG**](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) (`deseg.atendimento@tjrj.jus.br`, PT) - Weakest, internally oriented; permission-first channel.
 - **TRF1** (`clri@trf1.jus.br`, PT)
 - [**TRF3 CLRI**](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) (`security@trf3.jus.br`, PT) - CERT.br-registered.
@@ -84,7 +84,7 @@
 - [**UFSCar security.txt (Universidade Federal de São Carlos)**](https://www.ufscar.br/.well-known/security.txt) (PT/EN) - RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file.
 - [**UnB - Universidade de Brasília**](https://etir.unb.br/quem-somos/) (PT) - ETIR central contact; permission first.
 - [**Unifor**](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) (PT) - Open to international researchers. Security/data incident form open to anyone.
-- [**USP CSIRT**](https://CERT.br/csirts/brazil/) (`security@usp.br`, PT, needs live check) - security@usp.br per CERT.br directory; verify the university's own page live before reporting.
+- [**USP CSIRT**](https://CERT.br/csirts/brazil/) (`security@usp.br`, PT) - security@usp.br per CERT.br directory; verify the university's own page live before reporting.
 - [**VTEX**](https://www.vtex.com/.well-known/security-disclosure-policy.txt) (EN) - Discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required.
 
 ---

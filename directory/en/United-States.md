@@ -98,7 +98,7 @@
 - [**Medina County Board of Elections**](https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. EI-ISAC process credit, no HoF; same EI-ISAC pattern as Wayne County; voter data caution.
 
-- [**Minnesota Secretary of State**](https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Minnesota Secretary of State**](https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/) · **Safe harbor:** None · EN
   Open to international researchers. Ack ≤7 days, 120-day remediation; election/business scope.
 
 - [**MUSL Powerball**](https://www.powerball.com/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · EN
@@ -139,7 +139,7 @@
 - [**Newcastle Municipal Services Commission**](https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/) · **Safe harbor:** Explicit · **Recognition:** Letter · EN
   Open to international researchers. Written acknowledgment on request, no HoF; municipal electric/water utility with full written VDP (v1.0 Jun 2025), ack ≤3 workdays; web/payment portal only; never touch OT.
 
-- [**NJCCIC VDP - New Jersey**](https://www.cyber.nj.gov/report/vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**NJCCIC VDP - New Jersey**](https://www.cyber.nj.gov/report/vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. Acknowledgements page, 7 names; very low competition; confirm safe-harbor text live.
 
 - [**Ohio Attorney General**](https://bugbounty.fyi/programs/ohio-attorney-general-s-office-vulnerability-disclosure-engagement) · **Safe harbor:** Explicit · EN
@@ -201,7 +201,7 @@
 
   </details>
 
-- [**Tuscarawas County Board of Elections**](https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**Tuscarawas County Board of Elections**](https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf) · **Safe harbor:** None · EN
   Open to international researchers. No HoF; scope clear (voting machines/pollbooks/voter registration explicitly out of scope); full authorization text must be read live in the PDF before active testing.
 
 - [**UMMC**](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
@@ -341,8 +341,8 @@
 - [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Open to international researchers. ocbssnj.gov security.txt; sensitive social-services data, passive findings only.
 - [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Open to international researchers. piercecolo.gov security.txt; read live before use.
 - [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Open to international researchers. security.txt channel (partially verified; confirm live)
-- [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN, needs live check) - Open to international researchers. stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use.
-- [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN, needs live check) - Open to international researchers. islipny.gov security.txt; read live before use.
+- [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN) - Open to international researchers. stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use.
+- [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN) - Open to international researchers. islipny.gov security.txt; read live before use.
 - [**TxDMV**](https://www.txdmv.gov/about-us) (EN) - Open to international researchers. Open the live page in a browser to obtain the Security Office email.
 - [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned.
 - [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Open to international researchers. zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry.

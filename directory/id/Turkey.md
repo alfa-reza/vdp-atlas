@@ -31,7 +31,7 @@
 
   </details>
 
-- [**PONA Teknoloji**](https://www.pona.com.tr/en/psirt/acknowledgments/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · TR/EN · *(Perlu cek langsung)*
+- [**PONA Teknoloji**](https://www.pona.com.tr/en/psirt/acknowledgments/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · TR/EN
   Daftar pengakuan (2026 kosong) + surat terima kasih tertulis atas permintaan; konfirmasi scope via email dulu.
 
 - [**Tekno Borsa**](https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi) · **Safe harbor:** Eksplisit · **Pengakuan:** Sertifikat, Hall of Fame · TR/EN

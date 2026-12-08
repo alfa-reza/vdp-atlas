@@ -6,10 +6,10 @@
 
 ## Pemerintah daerah (2)
 
-- [**Oslo**](https://www.oslo.kommune.no/security-policy/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NO/EN · *(Perlu cek langsung)*
+- [**Oslo**](https://www.oslo.kommune.no/security-policy/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NO/EN
   Pengakuan publik severity tinggi (1 entri, Nov 2025)
 
-- [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NO · *(Perlu cek langsung)*
+- [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NO
   Surat apresiasi dan/atau HoF; PoC wajib.
 
 ## Perusahaan & platform (4)
@@ -36,7 +36,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN, perlu cek langsung) - Terbuka untuk peneliti internasional. Security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui.
+- [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN) - Terbuka untuk peneliti internasional. Security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui.
 - [**NTNU (Norwegian University of Science and Technology)**](https://www.ntnu.no/.well-known/security.txt) (`soc@ntnu.no`, EN) - File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak.
 - [**Stavanger kommune**](https://www.stavanger.kommune.no/.well-known/security.txt) (NO) - Isi security.txt (dikoleksi 2026-10-23) menyambut "friendly bug report" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui.
 - [**University of Bergen**](https://www.uib.no/en/about-uib/organization/it-division) (`it@uib.no`, EN/NO) - Izin dulu.

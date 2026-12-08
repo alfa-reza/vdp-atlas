@@ -9,7 +9,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**gmCSIRT**](https://gmcsirt.gm/report-vulnerability/) (EN, perlu cek langsung) - Kanal koordinasi CVD nasional, anggota FIRST sejak Nov 2026; halaman pelaporan kerentanan perlu diverifikasi langsung di browser.
+- [**gmCSIRT**](https://gmcsirt.gm/report-vulnerability/) (EN) - Kanal koordinasi CVD nasional, anggota FIRST sejak Nov 2026; halaman pelaporan kerentanan perlu diverifikasi langsung di browser.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

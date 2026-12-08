@@ -27,7 +27,7 @@
 
 - [**CERT-MX**](https://www.gob.mx/gncertmx) (`cert-mx@gn.gob.mx`, ES) - cert-mx@gn.gob.mx (one source writes cert-mx@gn.cert.gob.mx; confirm live), hotline 088, incident escalation only.
 - [**Kueski**](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) (ES) - Official coordinated-disclosure program, minimal public page; email for program rules + authorization first.
-- [**UNAM-CERT**](https://www.cert.unam.mx/incidentes) (ES, needs live check) - "all reports handled"; permission first.
+- [**UNAM-CERT**](https://www.cert.unam.mx/incidentes) (ES) - "all reports handled"; permission first.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

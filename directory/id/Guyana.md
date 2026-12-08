@@ -10,7 +10,7 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Board of Industrial Training / BIT**](https://bit.gov.gy/.well-known/security.txt) (`info@bit.gov.gy`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; memproses nomor ID nasional; kehati-hatian ekstra, temuan pasif saja.
-- [**CIRT.GY**](https://incidentreporting.cirt.gy/) (EN, perlu cek langsung) - Tanpa pengakuan dijanjikan; portal pelaporan insiden nasional, kolom formulir perlu cek live.
+- [**CIRT.GY**](https://incidentreporting.cirt.gy/) (EN) - Tanpa pengakuan dijanjikan; portal pelaporan insiden nasional, kolom formulir perlu cek live.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

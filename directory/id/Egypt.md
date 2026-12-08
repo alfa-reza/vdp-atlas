@@ -11,19 +11,19 @@
 
 ## Perusahaan & platform (6)
 
-- [**AFDEI / Arab Unified Market**](https://afdei.org/en/market/legal/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**AFDEI / Arab Unified Market**](https://afdei.org/en/market/legal/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Halaman pengakuan publik dijanjikan; ack <=72 jam, triase <=7 hari, disclosure terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih "operational draft v0.9"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar scope; standar regulasi nasional berlaku.
 
 - [**Al-Azab Construction**](https://alazab.com/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · AR
   Kontribusi diakui saat perbaikan atas permintaan; ack 48 jam kerja, jendela disclosure 90 hari; scope termasuk ERP + API; sektor konstruksi jarang disentuh peneliti.
 
-- [**AlZayat International Law Firm**](https://alzayatfirm.com/security-policy/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN/AR · *(Perlu cek langsung)*
+- [**AlZayat International Law Firm**](https://alzayatfirm.com/security-policy/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN/AR
   Security Hall of Fame; ack ≤5 hari kerja; redaksi lemah ("does not grant permission to probe beyond what is necessary"); temuan pasif/minimal-PoC + konfirmasi tertulis dulu; isi HoF belum terverifikasi.
 
 - [**My App Solutions / MAS**](https://myappmas.com/en/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/AR
   Kredit publik setelah perbaikan bila diinginkan; eksplisit tanpa bounty berbayar; kebijakan diperbarui 21 Nov 2026 (berumur hitungan hari saat riset); scope situs + API kecil.
 
-- [**Nezam / Nomeda**](https://nezam.nomeda.tech/security) · **Safe harbor:** Parsial · AR · *(Perlu cek langsung)*
+- [**Nezam / Nomeda**](https://nezam.nomeda.tech/security) · **Safe harbor:** Parsial · AR
   Penilaian awal ≤30 hari; konfirmasi scope + kontrol safe harbor acceptable-use via email dulu.
 
 - [**Nomakkin**](https://nomakkin.com/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · AR

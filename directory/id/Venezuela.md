@@ -9,7 +9,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**VenCERT**](https://vencert.suscerte.gob.ve/) (ES, perlu cek langsung) - Tanpa pengakuan dijanjikan; kontak publik basi; verifikasi live sebelum kontak apa pun, jangan uji aktif.
+- [**VenCERT**](https://vencert.suscerte.gob.ve/) (ES) - Tanpa pengakuan dijanjikan; kontak publik basi; verifikasi live sebelum kontak apa pun, jangan uji aktif.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

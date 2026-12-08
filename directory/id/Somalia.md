@@ -9,7 +9,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**SOMCIRT**](https://www.somcirt.gov.so) (EN, perlu cek langsung) - Baru diluncurkan di bawah NCA; verifikasi URL/kontak resmi secara live.
+- [**SOMCIRT**](https://www.somcirt.gov.so) (EN) - Baru diluncurkan di bawah NCA; verifikasi URL/kontak resmi secara live.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

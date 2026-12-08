@@ -14,7 +14,7 @@
 - [**Afya**](https://security.afya.com.br/vdp/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · PT/EN
   Pengakuan publik dengan persetujuan; kebijakan diperbarui Agu 2026.
 
-- [**Network Education**](https://network.education/seguranca) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · PT · *(Perlu cek langsung)*
+- [**Network Education**](https://network.education/seguranca) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · PT
   Pengakuan dijanjikan; ack ≤5 hari kerja; verifikasi security.txt live.
 
 - [**Santana de Parnaíba: Anna-IA Responsible Disclosure**](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) · **Safe harbor:** Parsial · PT
@@ -22,7 +22,7 @@
 
 ## Perusahaan & platform (6)
 
-- [**Hotmart VDP**](https://hackerone.com/hotmartvdp) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**Hotmart VDP**](https://hackerone.com/hotmartvdp) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. HackerOne; staging saja, jalur ke program privat berbayar; disclosure publik dilarang; CPF palsu dari generator eksplisit diizinkan.
 
 - [**Inter & Co / Banco Inter**](https://hackerone.com/interco_vdp/hacktivity) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
@@ -44,10 +44,10 @@
 - [**Planton / Planton Genius**](https://planton.eco.br/es/seguridad) · **Safe harbor:** Eksplisit · PT/EN
   Tanpa HoF dijanjikan; minta kredit tertulis / tanggal publikasi disepakati; ack ≤1 hari kerja, laporan EN diterima; SaaS inventaris emisi multi-tenant.
 
-- [**SentinelHub**](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · PT · *(Perlu cek langsung)*
+- [**SentinelHub**](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · PT
   Pengakuan publik diskresioner; konfirmasi detail SLA langsung di halaman kebijakan resmi.
 
-- [**XP Inc**](https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**XP Inc**](https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Pengakuan diskresioner; permukaan non-bank bisa diuji tanpa CPF; write-up publik dilarang.
 
 ## Kontak pelaporan pasif (31)
@@ -70,8 +70,8 @@
 - [**MIDR ETIR**](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) (`etir@mdr.gov.br`, PT) - Tanpa pengakuan dijanjikan; etir@mdr.gov.br + PGP.
 - [**Procempa TRI Porto Alegre**](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) (`seguranca@procempa.com.br`, PT) - Kanal izin-dulu.
 - [**Prodam-AM**](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) (`abuse@prodam.am.gov.br`, PT) - Kanal izin-dulu.
-- [**TJDFT ETIR**](https://www.tjdft.jus.br/.well-known/security.txt) (`csirt@tjdft.jus.br`, PT, perlu cek langsung) - Tanpa pengakuan dijanjikan; klaster security.txt yudisial federal; baca security.txt live sebelum memakai.
-- [**TJGO**](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) (PT, perlu cek langsung) - Tanpa pengakuan dijanjikan; security.txt/ETIR yudisial negara bagian; verifikasi email publik ETIR langsung di halaman resmi.
+- [**TJDFT ETIR**](https://www.tjdft.jus.br/.well-known/security.txt) (`csirt@tjdft.jus.br`, PT) - Tanpa pengakuan dijanjikan; klaster security.txt yudisial federal; baca security.txt live sebelum memakai.
+- [**TJGO**](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) (PT) - Tanpa pengakuan dijanjikan; security.txt/ETIR yudisial negara bagian; verifikasi email publik ETIR langsung di halaman resmi.
 - [**TJRJ DESEG**](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) (`deseg.atendimento@tjrj.jus.br`, PT) - Terlemah, berorientasi internal; kanal izin-dulu.
 - **TRF1** (`clri@trf1.jus.br`, PT) - Tanpa pengakuan dijanjikan.
 - [**TRF3 CLRI**](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) (`security@trf3.jus.br`, PT) - Tanpa pengakuan dijanjikan; terdaftar CERT.br.
@@ -84,7 +84,7 @@
 - [**UFSCar security.txt (Universidade Federal de São Carlos)**](https://www.ufscar.br/.well-known/security.txt) (PT/EN) - Berkas RFC 9116 di domain resmi universitas, ditandatangani PGP dan berlaku hingga 2027-06-26. Policy menunjuk https://www.sin.ufscar.br/governanca/politicas-e-normas; kunci PGP di https://www.sin.ufscar.br/chave-pgp.asc. Tidak ada safe harbor, hadiah, atau pengakuan dalam berkas.
 - [**UnB - Universidade de Brasília**](https://etir.unb.br/quem-somos/) (PT) - Titik kontak sentral ETIR; izin dulu.
 - [**Unifor**](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) (PT) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; formulir insiden keamanan/data terbuka untuk siapa pun.
-- [**USP CSIRT**](https://CERT.br/csirts/brazil/) (`security@usp.br`, PT, perlu cek langsung) - Tanpa pengakuan dijanjikan; security@usp.br menurut direktori CERT.br; verifikasi halaman universitas sendiri live sebelum melapor.
+- [**USP CSIRT**](https://CERT.br/csirts/brazil/) (`security@usp.br`, PT) - Tanpa pengakuan dijanjikan; security@usp.br menurut direktori CERT.br; verifikasi halaman universitas sendiri live sebelum melapor.
 - [**VTEX**](https://www.vtex.com/.well-known/security-disclosure-policy.txt) (EN) - Pengakuan publik diskresioner + koordinasi CVE; ⚠️ tanpa izin pentest aktif; temuan pasif atau tanya dulu; validasi manual temuan scanner wajib.
 
 ---

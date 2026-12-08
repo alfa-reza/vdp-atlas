@@ -17,7 +17,7 @@
 - [**ACT Government VDP**](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor.
 
-- [**CEnet Limited**](https://cenet.catholic.edu.au/vulnerabilitydisclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**CEnet Limited**](https://cenet.catholic.edu.au/vulnerabilitydisclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Recognition promised, list empty; email permission first.
 
 - [**NSW / Service NSW**](https://bugcrowd.com/engagements/service-nsw-vdp) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
@@ -39,7 +39,7 @@
 
   </details>
 
-- [**RMIT University**](https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**RMIT University**](https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   RMIT University Bugcrowd VDP listed with partial safe harbor on bugbounty.fyi; live Bugcrowd terms need direct check.
   <details><summary>Safe harbor quote</summary>
 
@@ -47,7 +47,7 @@
 
   </details>
 
-- [**South Australia**](https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**South Australia**](https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf) · **Safe harbor:** None · EN
   Open to international researchers. Policy v1.1 (Nov 2025); no SLA.
 
 - [**Tasmania Department of Education**](https://tracshelp.tasc.tas.gov.au/security/) · **Safe harbor:** Explicit · EN
@@ -58,16 +58,16 @@
 
   </details>
 
-- [**University of Melbourne**](https://www.unimelb.edu.au/cybersecurity/report/vdp) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**University of Melbourne**](https://www.unimelb.edu.au/cybersecurity/report/vdp) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Bugcrowd; HoF (100+ names); confirm exact engagement URL live.
 
-- [**Victoria API Platform**](https://www.developer.vic.gov.au/policy) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Victoria API Platform**](https://www.developer.vic.gov.au/policy) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Finder credit; response ≤5 workdays; API scope only.
 
-- [**Western Australia - CITS**](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Western Australia - CITS**](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Finder credit; culture/tourism/museum/library scope.
 
-- [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Finder credit; ack ≤5 days; broad transport scope.
 
 ## Companies & platforms (10)
@@ -78,7 +78,7 @@
 - [**Aussie Broadband**](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame (2 names); explicitly no monetary compensation.
 
-- [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public recognition on official page (list appears empty; verify live); first contact ≤72h; automated scanners banned and scanner reports rejected; own accounts only.
 
 - [**Bendigo Bank**](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
@@ -89,7 +89,7 @@
 
   </details>
 
-- [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. Bugcrowd HoF; no monetary reward; strict non-disclosure; ⚠️ health data.
 
 - [**Frollo**](https://frollo.com.au/vulnerability-disclosures/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
@@ -106,7 +106,7 @@
 
   </details>
 
-- [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Case-by-case public recognition, no rewards; ack target ≤3 workdays; ask written confirmation before active testing; aggressive automated scanning banned.
 
 - [**Victorian Chamber of Commerce and Industry / VCCI**](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN

@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-08**, this directory tracks **1,262 entries** (**734 active VDPs & bug bounties** and **528 passive reporting channels**). Policy terms were reviewed via AI + QA audit across **873** entries, while **320** still require direct browser verification; human review PRs are welcome.
+> As of **2026-12-08**, this directory tracks **1,262 entries** (**734 active VDPs & bug bounties** and **528 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and SQLite databases are auto-generated.
 
 ## Quick Links

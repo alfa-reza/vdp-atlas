@@ -6,7 +6,7 @@
 
 ## National government (1)
 
-- [**CERT Bulgaria**](https://www.govcert.bg/en/csirt-handbook/) · `cert@govcert.bg` · **Safe harbor:** None · BG/EN · *(Needs live check)*
+- [**CERT Bulgaria**](https://www.govcert.bg/en/csirt-handbook/) · `cert@govcert.bg` · **Safe harbor:** None · BG/EN
   Designated national CVD coordinator (NIS2/ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor; public reporting procedure needs live verification.
 
 ---

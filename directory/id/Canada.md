@@ -33,7 +33,7 @@
 - [**UBC Physics & Astronomy**](https://phas.ubc.ca/.well-known/security-policy.html) · **Safe harbor:** Eksplisit · EN
   Scope departemen kecil.
 
-- [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Ucapan terima kasih resmi terbukti dalam praktik (peneliti asing, Feb 2026), tanpa HoF; eksplisit tanpa reward; permission-first untuk pengujian aktif.
 
 ## Perusahaan & platform (5)
@@ -41,7 +41,7 @@
 - [**AIOrouter**](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/FR
   HoF bertingkat P0-P3; ack 48 jam + tracking ID.
 
-- [**ATB Financial**](https://www.atb.com/company/privacy-and-security/report-vulnerability) · **Safe harbor:** Parsial · EN · *(Perlu cek langsung)*
+- [**ATB Financial**](https://www.atb.com/company/privacy-and-security/report-vulnerability) · **Safe harbor:** Parsial · EN
   Tanpa HoF; konfirmasi pengakuan tertulis; eksplisit tanpa reward; riset sesuai kebijakan adalah "authorized conduct" tetapi ATB "reserves all legal rights"
 
 - [**Clinical Support Systems - cab.md/mend.md**](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN

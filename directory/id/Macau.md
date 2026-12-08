@@ -14,7 +14,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**MOCERT**](https://www.mocert.org/) (ZH/PT/EN, perlu cek langsung) - mocert.org; CERT komunitas (APCERT/FIRST), menerima laporan phishing/malware; verifikasi situs live sebelum mengirim.
+- [**MOCERT**](https://www.mocert.org/) (ZH/PT/EN) - mocert.org; CERT komunitas (APCERT/FIRST), menerima laporan phishing/malware; verifikasi situs live sebelum mengirim.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

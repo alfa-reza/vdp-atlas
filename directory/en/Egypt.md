@@ -11,19 +11,19 @@
 
 ## Companies & platforms (6)
 
-- [**AFDEI / Arab Unified Market**](https://afdei.org/en/market/legal/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**AFDEI / Arab Unified Market**](https://afdei.org/en/market/legal/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still "operational draft v0.9"; confirm final go-live before testing; scanner output without working PoC out of scope; national regulatory standards apply.
 
 - [**Al-Azab Construction**](https://alazab.com/security) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · AR
   Contribution acknowledged at fix time on request; ack 48 work hours, 90-day disclosure window; scope incl. ERP + APIs; construction sector rarely hunted.
 
-- [**AlZayat International Law Firm**](https://alzayatfirm.com/security-policy/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN/AR · *(Needs live check)*
+- [**AlZayat International Law Firm**](https://alzayatfirm.com/security-policy/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN/AR
   Security Hall of Fame; ack ≤5 workdays; weak wording ("does not grant permission to probe beyond what is necessary"); passive/minimal-PoC findings + written confirmation first; HoF contents unverified.
 
 - [**My App Solutions / MAS**](https://myappmas.com/en/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/AR
   Public credit after fix if desired; explicitly no paid bounty; policy updated 21 Nov 2026 (days old at research time); small site + API scope.
 
-- [**Nezam / Nomeda**](https://nezam.nomeda.tech/security) · **Safe harbor:** Partial · AR · *(Needs live check)*
+- [**Nezam / Nomeda**](https://nezam.nomeda.tech/security) · **Safe harbor:** Partial · AR
   Initial assessment ≤30 days; confirm scope + acceptable-use safe-harbor controls by email first.
 
 - [**Nomakkin**](https://nomakkin.com/security) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · AR

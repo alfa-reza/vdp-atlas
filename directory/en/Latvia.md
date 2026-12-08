@@ -25,7 +25,7 @@
 
 ## Companies & platforms (1)
 
-- [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Domain registry security contact; vulnerability reporting channel; operational infrastructure protection.
 
 ## Universities & institutions (2)

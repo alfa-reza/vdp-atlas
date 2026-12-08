@@ -14,7 +14,7 @@
 
 ## Perusahaan & platform (3)
 
-- [**KVUC**](https://kvuc.ac.ke/security/report) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN · *(Perlu cek langsung)*
+- [**KVUC**](https://kvuc.ac.ke/security/report) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Kredit opt-in; SLA ack ≤5 hari kerja (belum terbukti); institusi & program brand-new 2026.
 
 - [**Safaricom Responsible Disclosure**](https://www.safaricom.co.ke/responsible-disclosure/) · `bugbounty@safaricom.co.ke` · **Safe harbor:** Tidak ada · EN

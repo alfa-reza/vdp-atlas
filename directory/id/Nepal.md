@@ -14,13 +14,13 @@
 - [**SkillShikshya**](https://platform.encryptsec.com/programs/skillshikshya) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · EN
   Kredit + swag; median triase 0 hari; 10 peneliti, 3 laporan.
 
-- [**StockYatra**](https://www.stockyatra.com/legal/responsible-disclosure) · `security@stockyatra.com` · **Safe harbor:** Eksplisit · EN · *(Perlu cek langsung)*
+- [**StockYatra**](https://www.stockyatra.com/legal/responsible-disclosure) · `security@stockyatra.com` · **Safe harbor:** Eksplisit · EN
   Pengakuan belum terkonfirmasi; kebijakan v1.0 (Agu 2026) dengan bab Safe Harbour tersendiri; simulator paper-trading; tanpa uang riil, target latihan paling aman saat pengecekan.
 
-- [**TechPSC**](https://techpsc.com/hall-of-fame/) · `official@techpsc.com` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**TechPSC**](https://techpsc.com/hall-of-fame/) · `official@techpsc.com` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   Hall of Fame baru 3 nama (2026); "recognition, not bounty"; cakupan: aplikasi Android com.techpsc.nepal + web; minta konfirmasi safe harbor tertulis sebelum pengujian aktif.
 
-- [**Yatra For Fun**](https://yatraforfun.com/security) · `security@yatraforfun.com` · **Safe harbor:** Eksplisit · EN · *(Perlu cek langsung)*
+- [**Yatra For Fun**](https://yatraforfun.com/security) · `security@yatraforfun.com` · **Safe harbor:** Eksplisit · EN
   Pengakuan belum terkonfirmasi; minta kredit saat melapor; safe harbour berlandaskan ISO 29147/30111; akui ≤24 jam, inbox 24×7.
 
 ## Kontak pelaporan pasif (4)
@@ -28,9 +28,9 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**IP Sewa**](https://ipsewa.com/security) (`info@ipsewa.com`, EN, perlu cek langsung) - Pengakuan belum terkonfirmasi; platform legal-tech, kebijakan ditinjau 20 Nov 2026; baca halaman penuh soal safe harbor/pengakuan sebelum pengujian aktif; portal klien hanya akun sendiri, gateway pembayaran di luar cakupan.
+- [**IP Sewa**](https://ipsewa.com/security) (`info@ipsewa.com`, EN) - Pengakuan belum terkonfirmasi; platform legal-tech, kebijakan ditinjau 20 Nov 2026; baca halaman penuh soal safe harbor/pengakuan sebelum pengujian aktif; portal klien hanya akun sendiri, gateway pembayaran di luar cakupan.
 - [**Madhesh Province**](https://p2.gov.np/.well-known/security.txt) (NE/EN) - Satu-satunya provinsi Nepal berkontak resmi; temuan pasif saja.
-- [**Nagarik App helpdesk**](https://nagarikapp.gov.np/.well-known/security.txt) (`helpdesk@nagarikapp.gov.np`, perlu cek langsung) - helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP.
+- [**Nagarik App helpdesk**](https://nagarikapp.gov.np/.well-known/security.txt) (`helpdesk@nagarikapp.gov.np`) - helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP.
 - [**National Cyber Security Center (NCSC) contact channel**](https://ncsc.gov.np/contact-us/) (`info@ncsc.gov.np`, NE/EN) - NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory.
 
 ---

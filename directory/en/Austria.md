@@ -6,7 +6,7 @@
 
 ## Subnational governments (1)
 
-- [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · **Safe harbor:** None · EN · *(Needs live check)*
+- [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · **Safe harbor:** None · EN
   ⚠️ policy explicitly not a binding legal waiver; new program.
 
 ## Companies & platforms (3)
@@ -30,9 +30,9 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Land Niederösterreich**](https://noel.gv.at/.well-known/security.txt) (DE, needs live check) - Contact-only; ⚠️ "low-effort reports such as AI slop might be ignored"; manual verification + visual PoC required.
-- [**Land Oberösterreich**](https://ooe.gv.at/.well-known/security.txt) (`Security@ooe.gv.at`, DE, needs live check) - Contact-only; passive findings.
-- [**Land Tirol**](https://tirol.gv.at/.well-known/security.txt) (DE, needs live check) - Via DVT; contact-only; passive findings.
+- [**Land Niederösterreich**](https://noel.gv.at/.well-known/security.txt) (DE) - Contact-only; ⚠️ "low-effort reports such as AI slop might be ignored"; manual verification + visual PoC required.
+- [**Land Oberösterreich**](https://ooe.gv.at/.well-known/security.txt) (`Security@ooe.gv.at`, DE) - Contact-only; passive findings.
+- [**Land Tirol**](https://tirol.gv.at/.well-known/security.txt) (DE) - Via DVT; contact-only; passive findings.
 - [**Vienna / WienCERT**](https://digitales.wien.gv.at/en/wiencert/) (EN/DE) - City CERT contact (PGP published); no policy text.
 
 ---

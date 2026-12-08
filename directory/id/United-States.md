@@ -98,7 +98,7 @@
 - [**Medina County Board of Elections**](https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit proses EI-ISAC, tanpa HoF; pola EI-ISAC sama seperti Wayne County; kehati-hatian data pemilih.
 
-- [**Minnesota Secretary of State**](https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**Minnesota Secretary of State**](https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Ack ≤7 hari, remediasi 120 hari; scope pemilu/bisnis.
 
 - [**MUSL Powerball**](https://www.powerball.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · EN
@@ -139,7 +139,7 @@
 - [**Newcastle Municipal Services Commission**](https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · EN
   Terbuka untuk peneliti internasional. Pengakuan tertulis atas permintaan, tanpa HoF; utilitas listrik/air kota dengan VDP tertulis penuh (v1.0 Jun 2025), ack ≤3 hari kerja; hanya web/portal pembayaran; jangan sentuh OT.
 
-- [**NJCCIC VDP - New Jersey**](https://www.cyber.nj.gov/report/vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**NJCCIC VDP - New Jersey**](https://www.cyber.nj.gov/report/vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Halaman Acknowledgements, 7 nama; kompetisi sangat rendah.
 
 - [**Ohio Attorney General**](https://bugbounty.fyi/programs/ohio-attorney-general-s-office-vulnerability-disclosure-engagement) · **Safe harbor:** Eksplisit · EN
@@ -201,7 +201,7 @@
 
   </details>
 
-- [**Tuscarawas County Board of Elections**](https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**Tuscarawas County Board of Elections**](https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Tanpa HoF; scope jelas (mesin voting/pollbook/registrasi pemilih eksplisit out-of-scope); teks otorisasi penuh wajib dibaca live di PDF sebelum pengujian aktif.
 
 - [**UMMC**](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
@@ -341,8 +341,8 @@
 - [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ocbssnj.gov; data layanan sosial sensitif, temuan pasif saja.
 - [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt piercecolo.gov; baca live sebelum memakai.
 - [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Terbuka untuk peneliti internasional. Kanal security.txt (terverifikasi sebagian; konfirmasi live)
-- [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN, perlu cek langsung) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt stutsmancounty.gov; baca Contact/Expires/Policy live sebelum memakai.
-- [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN, perlu cek langsung) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt islipny.gov; baca live sebelum memakai.
+- [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt stutsmancounty.gov; baca Contact/Expires/Policy live sebelum memakai.
+- [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt islipny.gov; baca live sebelum memakai.
 - [**TxDMV**](https://www.txdmv.gov/about-us) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; buka halaman resmi di browser untuk mendapatkan email Security Office.
 - [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental; pemindaian aktif atau pentest dilarang.
 - [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt zerowastesonoma.gov; periksa tumpang tindih scope dengan entri Sonoma County eksisting.

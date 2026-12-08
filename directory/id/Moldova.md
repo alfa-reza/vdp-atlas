@@ -6,7 +6,7 @@
 
 ## Pemerintah pusat (1)
 
-- [**NCSC-MD / ASC**](https://asc.gov.md) · `csirt@asc.gov.md` · **Safe harbor:** Tidak ada · RO/EN · *(Perlu cek langsung)*
+- [**NCSC-MD / ASC**](https://asc.gov.md) · `csirt@asc.gov.md` · **Safe harbor:** Tidak ada · RO/EN
   Kontak pelaporan pusat keamanan siber nasional; kanal koordinasi kerentanan; pelaporan keamanan operasional. **Batasan:** jalur peneliti terdaftar wajib registrasi, sertifikasi, dan izin resmi.
 
 ---

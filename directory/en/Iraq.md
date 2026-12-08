@@ -20,9 +20,9 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**DarCulture book portal**](https://book.darculture.gov.iq/.well-known/security.txt) (`tech@darculture.gov.iq`, AR, needs live check) - book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first.
-- [**Elite Pipe Iraq**](https://bugbounty.fyi/companies/elitepipeiraq.com) (EN/AR, needs live check) - Recognition unverified; directory lists a no-cash security.txt program for elitepipeiraq.com; exact contact unverified; verify the official page before any approach.
-- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN, needs live check) - Financial institution security contact; portal vulnerability reporting channel; operational security handling.
+- [**DarCulture book portal**](https://book.darculture.gov.iq/.well-known/security.txt) (`tech@darculture.gov.iq`, AR) - book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first.
+- [**Elite Pipe Iraq**](https://bugbounty.fyi/companies/elitepipeiraq.com) (EN/AR) - Recognition unverified; directory lists a no-cash security.txt program for elitepipeiraq.com; exact contact unverified; verify the official page before any approach.
+- [**Industrial Bank of Iraq**](https://indbk.gov.iq/.well-known/security.txt) (`is@indbk.gov.iq`, AR/EN) - Financial institution security contact; portal vulnerability reporting channel; operational security handling.
 - [**Ministry of Communications - MOC**](https://moc.gov.iq/security-policy.txt) (`cybersecurity@moc.gov.iq`, EN/AR) - Ministry communications channel; official portal security contact; operational reporting mechanism.
 
 ---

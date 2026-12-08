@@ -6,7 +6,7 @@
 
 ## National government (1)
 
-- [**CERT-EE / RIA**](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) · `cert@cert.ee` · **Safe harbor:** None · EN/ET · *(Needs live check)*
+- [**CERT-EE / RIA**](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) · `cert@cert.ee` · **Safe harbor:** None · EN/ET
   Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (NIS2, ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/researcher protection) live before active testing.
 
 ## Companies & platforms (1)

@@ -17,7 +17,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CI-CERT / ANSSI**](https://signalement.anssi.gouv.ci/) (`cert.incidents@anssi.gouv.ci`, FR, needs live check) - FIRST member, active alerts; signalement portal requires direct browser verification.
+- [**CI-CERT / ANSSI**](https://signalement.anssi.gouv.ci/) (`cert.incidents@anssi.gouv.ci`, FR) - FIRST member, active alerts; signalement portal requires direct browser verification.
 - [**JELOGO**](https://www.jelogo.net/securite.html) (FR) - Ack + updates; rules expressly do not authorize acting outside the law.
 
 ---

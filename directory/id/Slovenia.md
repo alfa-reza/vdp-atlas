@@ -6,7 +6,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**Bankart**](https://www.bankart.si/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · SL/EN · *(Perlu cek langsung)*
+- [**Bankart**](https://www.bankart.si/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · SL/EN
   Security Researcher Wall of Fame (konfirmasi; prinsip kebijakan bertentangan dengan komitmen); ⚠️ otorisasi tertulis wajib sebelum pengujian apa pun (email dulu; temuan insidental boleh dilaporkan langsung); respons ≤5 hari kerja.
 
 ---

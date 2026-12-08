@@ -6,7 +6,7 @@
 
 ## National government (1)
 
-- [**CERT Polska CVD**](https://cert.pl/en/cvd) · **Safe harbor:** None · **Recognition:** CVE credit · EN/PL · *(Needs live check)*
+- [**CERT Polska CVD**](https://cert.pl/en/cvd) · **Safe harbor:** None · **Recognition:** CVE credit · EN/PL
   Coordination; CVE possible for multi-system software.
 
 ## Subnational governments (2)
@@ -19,7 +19,7 @@
 
   </details>
 
-- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Acknowledgment publishable with consent; very new institution.
 
 ## Universities & institutions (1)

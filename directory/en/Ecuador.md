@@ -11,7 +11,7 @@
 
 ## Companies & platforms (1)
 
-- [**MiBoleto.ec**](https://www.miboleto.ec/uso-aceptable) · **Safe harbor:** Partial · ES · *(Needs live check)*
+- [**MiBoleto.ec**](https://www.miboleto.ec/uso-aceptable) · **Safe harbor:** Partial · ES
   Narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing.
 
 ## Passive reporting channels (3)

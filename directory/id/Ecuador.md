@@ -11,7 +11,7 @@
 
 ## Perusahaan & platform (1)
 
-- [**MiBoleto.ec**](https://www.miboleto.ec/uso-aceptable) · **Safe harbor:** Parsial · ES · *(Perlu cek langsung)*
+- [**MiBoleto.ec**](https://www.miboleto.ec/uso-aceptable) · **Safe harbor:** Parsial · ES
   Tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; pedoman keamanan digital mensyaratkan persetujuan eksplisit untuk pengujian.
 
 ## Kontak pelaporan pasif (3)

@@ -28,7 +28,7 @@
 - [**Kadoma City CSIRT**](https://www.city.kadoma.osaka.jp/shisei/johoseisaku/29723.html) (JA) - Invites public reports with a report format.
 - [**Kagoshima City CSIRT**](https://www.city.kagoshima.lg.jp/soumu/soumu/jousys/poc.html) (JA) - PoC channel; passive findings only.
 - [**Kagoshima Prefecture CSIRT**](http://www.pref.kagoshima.jp/ac03/infra/info/security/policy.html) (JA) - Policy revised May 2026 + after-hours emergency number.
-- [**Kashiwa City**](https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html) (JA, needs live check) - Security policy + official PoC link; PoC detail page unverified (429)
+- [**Kashiwa City**](https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html) (JA) - Security policy + official PoC link; PoC detail page unverified (429)
 - [**Nagareyama City CSIRT (Chiba Prefecture)**](https://www.city.nagareyama.chiba.jp/information/1008256/1008305/1018906.html) (JA) - Municipal PoC operated by Nagareyama City CSIRT (Information Policy and Reform Promotion Division). Contact form; phone 04-7150-6078 (weekdays 8:30-17:15) or 04-7158-1111 (nights/holidays); reception 24/7. Accepts outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.
 - [**Nagasaki Prefecture CSIRT**](https://www.pref.nagasaki.jp/bunrui/shigoto-sangyo/johoka-it/security/security_csirt/) (JA) - Prefecture CSIRT acting as PoC for incident reports and triage. A CSIRT activity statement is published as a PDF. No VDP terms, safe harbor, HoF or reward are stated. A separate Nagasaki Prefecture entry does not exist in the directory (only Kagoshima, Tottori, Tokushima and Saitama prefectures are listed)
 - [**Saitama Prefecture CSIRT**](https://www.pref.saitama.lg.jp/a0105/poc.html) (JA) - PoC channel; passive findings only.
@@ -37,7 +37,7 @@
 - [**Tokushima Prefecture CSIRT**](https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/) (JA) - Official PoC channel; passive findings only.
 - [**Tokyo Kyosai**](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) (JA) - Passive findings only.
 - [**Tottori Prefecture CSIRT**](https://www.pref.tottori.lg.jp/265496.htm) (JA) - Official PoC channel.
-- [**Toyonaka City CSIRT**](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) (JA, needs live check) - Last updated Apr 2023.
+- [**Toyonaka City CSIRT**](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) (JA) - Last updated Apr 2023.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

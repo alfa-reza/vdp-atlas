@@ -17,10 +17,10 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Charles University Prague**](https://cuni.cz/.well-known/security.txt) (`abuse@cuni.cz`, EN/CS, needs live check) - Researcher recognition evidenced (security.txt program); ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; official policy page unverified.
+- [**Charles University Prague**](https://cuni.cz/.well-known/security.txt) (`abuse@cuni.cz`, EN/CS) - Researcher recognition evidenced (security.txt program); ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; official policy page unverified.
 - [**Masaryk University**](https://it.muni.cz/en/services/security-incidents-reporting) (`csirt@muni.cz`, EN/CS) - Practically community-limited; confirm foreign eligibility.
 - [**NPI / mojeedu (National Pedagogical Institute of the Czech Republic)**](https://www.npi.cz/.well-known/security.txt) (`security@npi.cz`, EN/CS) - RFC 9116 file: "Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below." Contact security@npi.cz; expires 2027-06-11. No policy or testing permission.
-- [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS, needs live check) - Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.
+- [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS) - Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -14,7 +14,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Vilnius Cyber Grid**](https://www.first.org/members/teams/vcg) (`csirt@vilnius.lt`, LT/EN, needs live check) - Open to international researchers. No Hall of Fame verified; city CSIRT for *.vilnius.lt, mailboxes monitored continuously; active testing only inside the official paid competition (see PAID)
+- [**Vilnius Cyber Grid**](https://www.first.org/members/teams/vcg) (`csirt@vilnius.lt`, LT/EN) - Open to international researchers. No Hall of Fame verified; city CSIRT for *.vilnius.lt, mailboxes monitored continuously; active testing only inside the official paid competition (see PAID)
 - [**Vilnius University / LITNET**](https://litnet.lt/en/about-litnet/structure/) (`cert@vu.lt`, EN/LT) - Abuse contact only (cert@vu.lt via RIPE, weak verification); confirm on official vu.lt page first.
 
 ---

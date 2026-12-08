@@ -24,10 +24,10 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Açores SOC - Governo Regional dos Açores**](https://autarquias.azores.gov.pt/.well-known/security.txt) (`soc@azores.gov.pt`, PT/EN, perlu cek langsung) - Terbuka untuk peneliti internasional. security.txt regional yang mencakup autarquias + portal regional; ⚠️ security.txt kedaluwarsa 2025-11-27; konfirmasi kotak surat masih dipantau sebelum mengirim detail.
+- [**Açores SOC - Governo Regional dos Açores**](https://autarquias.azores.gov.pt/.well-known/security.txt) (`soc@azores.gov.pt`, PT/EN) - Terbuka untuk peneliti internasional. security.txt regional yang mencakup autarquias + portal regional; ⚠️ security.txt kedaluwarsa 2025-11-27; konfirmasi kotak surat masih dipantau sebelum mengirim detail.
 - [**IPV Viseu**](https://www.ipv.pt/csirtipv) (`csirt@sc.ipv.pt`, PT) - Izin dulu.
 - [**Madeira GCPD / Direção Regional de Informática**](https://www.madeira.gov.pt/gcpd/) (`gcpd@madeira.gov.pt`, PT) - Kantor kepatuhan digital/keamanan siber regional; kanal lemah; CERT.PT tetap jalur utama.
-- [**Município de Braga - CISIC**](https://form.jotform.com/231852291963361) (`tic.incidentes@cm-braga.pt`, PT, perlu cek langsung) - Formulir komunikasi insiden município; tic.incidentes@cm-braga.pt (dari PDF formulir CISIC resmi; halaman penghubung di cm-braga.pt tidak ditemukan; verifikasi live)
+- [**Município de Braga - CISIC**](https://form.jotform.com/231852291963361) (`tic.incidentes@cm-braga.pt`, PT) - Formulir komunikasi insiden município; tic.incidentes@cm-braga.pt (dari PDF formulir CISIC resmi; halaman penghubung di cm-braga.pt tidak ditemukan; verifikasi live)
 - [**Universidade de Évora**](https://uevora.pt/.well-known/security.txt) (`csirt@uevora.pt`, EN/PT) - Kontak csirt@uevora.pt; berlaku hingga 2030-06-30. Hanya saluran kontak, tanpa kebijakan atau izin pengujian.
 
 ---

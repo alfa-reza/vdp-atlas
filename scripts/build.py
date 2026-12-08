@@ -200,8 +200,6 @@ def build_sqlite(data_dir: pathlib.Path, out_path: pathlib.Path, programs: list,
         restriction_type TEXT,
         restriction_en TEXT,
         restriction_id TEXT,
-        verification_status TEXT NOT NULL,
-        last_checked TEXT NOT NULL,
         source TEXT NOT NULL,
         featured_beginner INTEGER NOT NULL,
         notes_en TEXT NOT NULL,
@@ -221,7 +219,7 @@ def build_sqlite(data_dir: pathlib.Path, out_path: pathlib.Path, programs: list,
 
     CREATE INDEX idx_programs_country ON programs(country_code);
     CREATE INDEX idx_programs_safe_harbor ON programs(safe_harbor);
-    CREATE INDEX idx_programs_verification ON programs(verification_status);
+
     CREATE INDEX idx_programs_source ON programs(source);
     CREATE INDEX idx_programs_featured ON programs(featured_beginner);
     CREATE INDEX idx_dnt_country ON do_not_test(country_code);
@@ -238,7 +236,7 @@ def build_sqlite(data_dir: pathlib.Path, out_path: pathlib.Path, programs: list,
         restr = p.get("restriction") or {}
         cur.execute(
             """INSERT INTO programs VALUES (
-                ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
+                ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
             )""",
             (
                 p["id"], p["name"], p["country_code"], p["category"],
@@ -251,7 +249,6 @@ def build_sqlite(data_dir: pathlib.Path, out_path: pathlib.Path, programs: list,
                 p["reward"], rdet.get("en"), rdet.get("id"),
                 json.dumps(p["languages"], ensure_ascii=False),
                 restr.get("type"), restr.get("en"), restr.get("id"),
-                p["verification"]["status"], p["verification"]["last_checked"],
                 p["source"], 1 if p.get("featured_beginner") else 0,
                 p["notes"]["en"], p["notes"]["id"],
             ),
@@ -298,9 +295,6 @@ def format_active_card(p: dict, country_en: str, is_global: bool, lang: str) -> 
     langs = [x for x in p["languages"] if x != "unknown"]
     if langs:
         pills.append("/".join(langs))
-
-    if p["verification"]["status"] == "needs_live_check":
-        pills.append("*(Perlu cek langsung)*" if is_id else "*(Needs live check)*")
 
     line1 = "- " + " · ".join([title] + pills)
     note = clean_note_prose(p["notes"][lang], p.get("contact_email"), lang)
@@ -356,8 +350,6 @@ def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str) ->
     langs = [x for x in p["languages"] if x != "unknown"]
     if langs:
         meta.append("/".join(langs))
-    if p["verification"]["status"] == "needs_live_check":
-        meta.append("perlu cek langsung" if is_id else "needs live check")
 
     meta_str = f" ({', '.join(meta)})" if meta else ""
     note = clean_note_prose(p["notes"][lang], p.get("contact_email"), lang)
@@ -528,8 +520,6 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     total_vdp = sum(by_country_vdp.values())
     total_passive = sum(by_country_passive.values())
     num_countries = sum(1 for c in countries if c["country_code"] != "GLOBAL")
-    cnt_ai = sum(1 for p in programs if p["verification"]["status"] == "ai_checked")
-    cnt_live = sum(1 for p in programs if p["verification"]["status"] == "needs_live_check")
     cnt_explicit = sum(1 for p in programs if p["safe_harbor"] == "explicit")
 
     active_countries = [c for c in countries if c["country_code"] != "GLOBAL" and by_country_vdp[c["country_code"]] > 0]
@@ -559,7 +549,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "> **Always read the live official policy before touching any target.**",
         "",
         "> [!NOTE]",
-        f"> As of **2026-12-08**, this directory tracks **{fmt_num(total, 'en')} entries** (**{fmt_num(total_vdp, 'en')} active VDPs & bug bounties** and **{fmt_num(total_passive, 'en')} passive reporting channels**). Policy terms were reviewed via AI + QA audit across **{fmt_num(cnt_ai, 'en')}** entries, while **{fmt_num(cnt_live, 'en')}** still require direct browser verification; human review PRs are welcome.",
+        f"> As of **2026-12-08**, this directory tracks **{fmt_num(total, 'en')} entries** (**{fmt_num(total_vdp, 'en')} active VDPs & bug bounties** and **{fmt_num(total_passive, 'en')} passive reporting channels**). Human review PRs are welcome.",
         "> **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and SQLite databases are auto-generated.",
         "",
         "## Quick Links",
@@ -668,7 +658,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "> **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**",
         "",
         "> [!NOTE]",
-        f"> Per **2026-12-08**, direktori ini menghimpun **{fmt_num(total, 'id')} entri** (**{fmt_num(total_vdp, 'id')} VDP & bug bounty aktif** dan **{fmt_num(total_passive, 'id')} kontak pelaporan pasif**). Sebanyak **{fmt_num(cnt_ai, 'id')}** entri telah diperiksa terhadap halaman resmi dengan audit AI + QA, sedangkan **{fmt_num(cnt_live, 'id')}** entri masih memerlukan pengecekan langsung di browser; PR verifikasi manusia sangat diterima.",
+        f"> Per **2026-12-08**, direktori ini menghimpun **{fmt_num(total, 'id')} entri** (**{fmt_num(total_vdp, 'id')} VDP & bug bounty aktif** dan **{fmt_num(total_passive, 'id')} kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.",
         "> **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan database SQLite dihasilkan secara otomatis.",
         "",
         "## Navigasi Cepat",

@@ -6,7 +6,7 @@
 
 ## National government (1)
 
-- [**NCSC-MD / ASC**](https://asc.gov.md) · `csirt@asc.gov.md` · **Safe harbor:** None · RO/EN · *(Needs live check)*
+- [**NCSC-MD / ASC**](https://asc.gov.md) · `csirt@asc.gov.md` · **Safe harbor:** None · RO/EN
   National cybersecurity center reporting contact; vulnerability coordination channel; operational security reporting. **Restriction:** registered-researcher route requires registration, certification, and authorized testing only.
 
 ---

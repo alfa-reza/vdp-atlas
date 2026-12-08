@@ -6,13 +6,13 @@
 
 ## Perusahaan & platform (4)
 
-- [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** Tidak ada · EN
   Tanpa HoF terjanji; minta kredit tertulis; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤15; minta izin sebelum uji aktif; scanning intensitas tinggi dilarang.
 
 - [**Enkelt Overblik**](https://enkeltoverblik.dk/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/DA
   Kredit nama/alias setelah perbaikan atas permintaan; riset itikad baik sesuai kebijakan diperlakukan sebagai terotorisasi (tanpa gugatan perdata, tanpa rujukan polisi oleh Enkelt Overblik); tanda terima ≤3 hari kerja, asesmen ≤10, embargo 90 hari; platform asosiasi perumahan (bukan kommune); minta akun uji pada pesan pertama; output scanner tanpa dampak CIA ditolak.
 
-- [**Punktum dk - .dk registry**](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) · `disclosure@punktum.dk` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · DA · *(Perlu cek langsung)*
+- [**Punktum dk - .dk registry**](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) · `disclosure@punktum.dk` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · DA
   Kredit nama atas permintaan pada publikasi yang disepakati; SLA tercepat saat pengecekan: balasan ≤1 hari kerja, hasil investigasi ≤5 hari kerja, perbaikan selalu ≤3 bulan; halaman hanya bahasa Denmark; penerimaan bahasa Inggris tidak dinyatakan tertulis.
 
 - [**Saxo Bank / Saxo Group**](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN

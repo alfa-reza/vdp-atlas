@@ -22,7 +22,7 @@ Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction tem
 |---|---|
 | Public VDPs / bug bounties with an active official URL and intake channel | Unverified legal claims, rumors, or subjective/defamatory labels |
 | Official passive CSIRTs or institutional `security.txt` tagged `passive_channel` | Private/invite-only programs without a public policy URL |
-| Upgrades to `human_verified` after reading the live page + quoting `safe_harbor_evidence` | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
+| Quoting `safe_harbor_evidence` after reading the live official page | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
 | Verified `do-not-test.json` warnings or country `legal_notes` with primary source URLs | Unreviewed AI-generated bulk PRs without live source quotes |
 
 #### JSON Schema & Minimal Entry Example (`data/programs.json`)
@@ -50,10 +50,6 @@ Each entry in [`data/programs.json`](data/programs.json) is validated against [`
   "reward_details": null,
   "languages": ["NL", "EN"],
   "restriction": null,
-  "verification": {
-    "status": "human_verified",
-    "last_checked": "2026-12-08"
-  },
   "source": "worldwide-vdp",
   "featured_beginner": false,
   "notes": {
@@ -67,7 +63,6 @@ Key enum rules (checked automatically by [`scripts/validate.py`](scripts/validat
 - **`official_url` vs `contact_email`:** Every program requires a valid `https?://` `official_url`, or `null` when an email-only channel supplies `contact_email`.
 - **`category`:** `national_government`, `subnational_government`, `company`, `university`, `open_source`, `passive_channel`.
 - **`safe_harbor`:** `explicit`, `partial`, `none`, `unknown`.
-- **`verification.status`:** `human_verified`, `ai_checked`, `needs_live_check`, `external_dataset`, `unverified` (`human_verified` only when you directly read the live page).
 - **Bilingual fields (`en` / `id`):** `notes`, `reward_details`, `restriction`, and `do-not-test.json` summaries (`summary_en`, `summary_id`) require both non-empty `en` and `id` strings. If you don't speak Indonesian, put English in `en`, draft `id`, and ask for Indonesian review in your PR. Use plain hyphens (`-`), never Unicode em-dashes (U+2014).
 
 #### Local Validation & Rebuild

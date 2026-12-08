@@ -9,7 +9,7 @@
 - [**Astrum Company**](https://www.astrum.company/legal/seguridad/) · `hola@astrum.company` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · ES
   Public credit with researcher consent; policy dated 20 Jul 2026, small company.
 
-- [**KeepTap / Sintelio**](https://keeptap.cl/legal/seguridad) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES · *(Needs live check)*
+- [**KeepTap / Sintelio**](https://keeptap.cl/legal/seguridad) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES
   Discretionary acknowledgment with researcher consent; permission-first: good-faith analysis allowed on own accounts/data but no non-litigation promise.
 
 ## Passive reporting channels (4)

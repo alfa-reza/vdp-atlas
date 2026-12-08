@@ -11,10 +11,10 @@
 
 ## National government (2)
 
-- [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN/NL · *(Needs live check)*
+- [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN/NL
   HoF; best reports may get a letter or Tax Trophy.
 
-- [**NCSC-NL CVD**](https://www.ncsc.nl/en/services/report-a-vulnerability) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · **Reward:** Swag / points · EN · *(Needs live check)*
+- [**NCSC-NL CVD**](https://www.ncsc.nl/en/services/report-a-vulnerability) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · **Reward:** Swag / points · EN
   Annual Wall of Fame; t-shirt to gift certificate for serious findings; possible CVE.
 
 ## Subnational governments (48)
@@ -22,13 +22,13 @@
 - [**Alkmaar**](https://www.alkmaar.nl/responsible-disclosure/) · `security@alkmaar.nl` · **Safe harbor:** Explicit · NL
   Official responsible-disclosure page; explicit safe harbor; explicitly no monetary reward; very strict scope (only new, substantially impactful vulnerabilities; known CVEs and missing DNSSEC/SPF/DKIM/DMARC are rejected); ack 5 days, response/solution target 60 days.
 
-- [**Amsterdam**](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Amsterdam**](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   IBD Hall of Fame; first reply ≤5 workdays.
 
 - [**Apeldoorn**](https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd) · **Safe harbor:** Explicit · **Reward:** Swag / points · EN
   Official CVD page promises no legal action when all conditions are met; discretionary appreciation token ("dankjewel") up to a maximum of €300, only for serious, previously unknown findings; low-risk/accepted-risk findings are not paid; ack ≤1 workday, first assessment ≤3 workdays, fix target ≤30 days; no public recognition.
 
-- [**Beverwijk**](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN · *(Needs live check)*
+- [**Beverwijk**](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN
   HoF promised for valid reports, appears empty; ack 2 workdays.
 
 - [**Breda**](https://www.breda.nl/kwetsbaarheid-melden) · **Safe harbor:** Explicit · NL
@@ -49,7 +49,7 @@
 - [**Enschede**](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) · `resdis@enschede.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
   Official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 3 days.
 
-- [**Epe**](https://www.epe.nl/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL · *(Needs live check)*
+- [**Epe**](https://www.epe.nl/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL
   Explicitly no reward + guaranteed IBD HoF listing for valid reports; ack 1 workday.
 
 - [**Flevoland Province**](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
@@ -58,7 +58,7 @@
 - [**Fryslân Province**](https://www.fryslan.frl/over-deze-site) · `abuse@fryslan.frl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
   CVD section embedded in the official "Over deze site" page; explicit safe harbor (no legal consequences when conditions are met); name mentioned on consent; ack 1 day, assessment 3 days; the provincial security.txt is reported expired.
 
-- [**Gelderland Province**](https://www.gelderland.nl/informatiebeveiliging) · `security@gelderland.nl` · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN · *(Needs live check)*
+- [**Gelderland Province**](https://www.gelderland.nl/informatiebeveiliging) · `security@gelderland.nl` · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN
   Official "Informatiebeveiliging" page with a Responsible Disclosure section (English: https://www.gelderland.nl/en/informatiebeveiliging); open the collapsible Responsible Disclosure section in a browser to read the reporting procedure and confirm safe-harbor wording before active testing.
 
 - [**Gemeente Den Haag**](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) · **Safe harbor:** Explicit · **Reward:** Discretionary reward · EN
@@ -108,7 +108,7 @@
 - [**Noord-Brabant Province**](https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/) · `informatiebeveiliging@brabant.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
   Official provincial responsible-disclosure page; explicit safe harbor; finder may be named; ack 2 days, response 5 days, fix ≤90 days.
 
-- [**Noord-Holland Province**](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) · **Safe harbor:** None · **Recognition:** Thank-you credit · NL · *(Needs live check)*
+- [**Noord-Holland Province**](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) · **Safe harbor:** None · **Recognition:** Thank-you credit · NL
   Finder naming by agreement; fastest: ack ≤1 day, assessment ≤3 days, fix ≤90 days.
 
 - [**Omgevingsdienst Zuidoost-Brabant**](https://odzob.nl/file-download/download/public/2962) · `digitaleveiligheid@odzob.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
@@ -117,13 +117,13 @@
 - [**Overbetuwe**](https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure) · **Safe harbor:** Explicit · **Reward:** Swag / points · NL
   Official responsible-disclosure page; explicit safe harbor; reward is a typical Overbetuwe present ("presentje"); no name-mention or Hall of Fame promised; response 5 days.
 
-- [**Overijssel Province**](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) · `informatiebeveiliging@overijssel.nl` · **Safe harbor:** None · **Recognition:** Hall of Fame · NL · *(Needs live check)*
+- [**Overijssel Province**](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) · `informatiebeveiliging@overijssel.nl` · **Safe harbor:** None · **Recognition:** Hall of Fame · NL
   Official "Informatiebeveiliging" page (canonical security.txt: https://overijssel.nl/.well-known/security.txt); open the CVD section in a browser to read full details and confirm safe-harbor wording before active testing.
 
 - [**RID Utrecht**](https://www.rid-utrecht.nl/responsible-disclosure/) · `servicedesk@rid-utrecht.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · NL
   Official responsible-disclosure page; explicit safe harbor; a fitting reward for every report of a previously unknown issue; name mentioned on consent; single door for many Utrecht-region municipalities; ack 1 day, assessment 3 days.
 
-- [**Rotterdam**](https://www.rotterdam.nl/responsible-disclosure) · **Safe harbor:** None · **Recognition:** Thank-you credit · NL/EN · *(Needs live check)*
+- [**Rotterdam**](https://www.rotterdam.nl/responsible-disclosure) · **Safe harbor:** None · **Recognition:** Thank-you credit · NL/EN
   Finder naming in vuln news if desired; anonymous possible.
 
 - [**Súdwest-Fryslân**](https://sudwestfryslan.nl/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL/EN
@@ -138,7 +138,7 @@
 - [**Veenendaal**](https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden) · `cvd@veenendaal.nl` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL
   Official "Kwetsbaarheid melden" page: no legal steps when conditions are met; valid reports get a name mention in the municipality's own Hall of Fame; first assessment ≤5 workdays.
 
-- [**Veere**](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) · **Safe harbor:** None · **Recognition:** Thank-you credit · NL/EN · *(Needs live check)*
+- [**Veere**](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) · **Safe harbor:** None · **Recognition:** Thank-you credit · NL/EN
   Public Bedankpagina proves credit is given (12 entries, last Jan 2024; quiet queue); ack 1 workday.
 
 - [**Veiligheidsregio IJsselland**](https://www.vrijsselland.nl/kwetsbaarheid-melden/) · `info@vrijsselland.nl` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL
@@ -170,10 +170,10 @@
 
 ## Companies & platforms (14)
 
-- [**Apptimate Academy**](https://apptimate.academy/en/legal/security/download) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Apptimate Academy**](https://apptimate.academy/en/legal/security/download) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame discretionary ("may acknowledge"); policy effective 15 Nov 2026 (very new); ack effort 5 workdays; confirm asset scope in writing first.
 
-- [**HTM**](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**HTM**](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Responsible disclosure Hall of Fame listing for public transport operator HTM.
 
 - [**MMC**](https://www.mmc.nl/disclaimer/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL
@@ -185,7 +185,7 @@
 - [**Port of Amsterdam**](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/NL
   Finder naming in public info; response ≤5 workdays; detailed out-of-scope list; scanner output without PoC rejected.
 
-- [**Port of Rotterdam Authority**](https://www.portofrotterdam.com/en/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/NL · *(Needs live check)*
+- [**Port of Rotterdam Authority**](https://www.portofrotterdam.com/en/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/NL
   Finder naming in public info + HoF section (appears empty; verify visually); response ≤5 workdays; confirm the reporting channel directly on the live page; critical infrastructure; public web only.
 
 - [**Portbase**](https://www.portbase.com/en/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
@@ -194,16 +194,16 @@
 - [**Royal Schiphol Group**](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/NL
   Hall of Fame (2026: 6 names/9 notifications; entries removed after 2 years; screenshot for your records); ack ≤5 workdays, 90-day fix target; stop researching once a flaw is found.
 
-- [**Stedin**](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/NL · *(Needs live check)*
+- [**Stedin**](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/NL
   Public resolved-vulns list with finder names + LinkedIn/X (60+ entries since 2017; more competitive); response ≤5 workdays; submit via Zerocopter (check platform terms live)
 
-- [**SURF**](https://www.surf.nl/en/hall-of-fame-0) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN · *(Needs live check)*
+- [**SURF**](https://www.surf.nl/en/hall-of-fame-0) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN
   SURF cooperative coordinated vulnerability disclosure Hall of Fame with LinkedIn profile links.
 
 - [**Taxi2Airport / Transferz**](https://www.taxi2airport.com/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Finder naming in public info; response ≤10 workdays; policy updated May 2026, monetary rewards discontinued.
 
-- [**Waterschap Limburg**](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL · *(Needs live check)*
+- [**Waterschap Limburg**](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
   Finder naming in vuln news if desired; ack ≤1 workday (fastest in sector); not an invitation for extensive active scanning; take exact email from live page.
 
 - [**Waterschap Noorderzijlvest**](https://www.noorderzijlvest.nl/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · NL
@@ -223,16 +223,16 @@
 - [**Erasmus University Rotterdam**](https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure) · `cert@eur.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · EN/NL
   Official responsible-disclosure page: explicit commitment to take no legal action (Dutch Public Prosecution Service caveat); gift rewards; contributor naming; assessment ≤3 days.
 
-- [**Fontys**](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Fontys**](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Wall of Fame since 2018; reply ≤5 workdays.
 
-- [**HAN UAS**](https://www.han.nl/contact/responsible-disclosure/) · `cert@han.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · EN/NL · *(Needs live check)*
+- [**HAN UAS**](https://www.han.nl/contact/responsible-disclosure/) · `cert@han.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · EN/NL
   Official responsible-disclosure page; explicit safe harbor (Public Prosecution Service retains its own right to prosecute); discretionary reward based on severity/risk/quality; finder named on request; response 5 workdays; automated scanning is not invited; confirm exact wording directly in a browser.
 
 - [**Hogeschool Rotterdam**](https://www.hogeschoolrotterdam.nl/footer-pages/security/) · `cert@hr.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · NL
   Official security page: commitment to take no legal steps (Public Prosecution Service caveat); discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays.
 
-- [**Inholland UAS**](https://www.inholland.nl/inhollandcom/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN/NL · *(Needs live check)*
+- [**Inholland UAS**](https://www.inholland.nl/inhollandcom/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN/NL
   Official responsible-disclosure page (NL: https://www.inholland.nl/responsible-disclosure/); Wall of Fame (±31 names); discretionary token rewards; response 5 workdays; confirm safe-harbor wording directly in a browser.
   <details><summary>Policy links</summary>
 
@@ -243,31 +243,31 @@
 - [**Leiden University**](https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents) · `abuse@leidenuniv.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/NL
   Official staff page "Report vulnerabilities in the systems" with downloadable policy (EN PDF: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); conditional safe harbor (no legal action unless obliged by law); finder may be named in coverage; response 5 days; the leidenuniv.nl security.txt is reported expired; the staff page and policy PDF remain live.
 
-- [**Radboud University**](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Radboud University**](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Finder naming in public info; contact CERT before active scanning.
 
-- [**ROC Midden Nederland**](https://www.rocmn.nl/responsible-disclosure-en) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Discretionary reward · EN · *(Needs live check)*
+- [**ROC Midden Nederland**](https://www.rocmn.nl/responsible-disclosure-en) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Discretionary reward · EN
   Finder credit + HoF; reply ≤3 days; discretionary reward possible.
 
-- [**Saxion**](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**Saxion**](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF (4 names); 5-day response; confirm contact email on the official page.
 
-- [**Tilburg University**](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN · *(Needs live check)*
+- [**Tilburg University**](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Disclosure-publication mention; XSS explicitly accepted.
 
 - [**TU Delft**](https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities) · `abuse@tudelft.nl` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Official responsible-disclosure page; no legal action for compliant reports (the Public Prosecution Service retains its own right to prosecute); Hall of Fame after a valid, serious report; very busy HoF (115+ entries), competitive; response ≤3 workdays; not an invitation for active scanning; detailed out-of-scope list (404s, clickjacking, SPF/DKIM/DMARC, outdated versions without PoC); "beg bounty" reports are not processed.
 
-- [**TU/e Eindhoven**](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**TU/e Eindhoven**](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF with profile links; 5-7 workday response; 6 reporters/10 reports in 2026.
 
-- [**University of Amsterdam**](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN · *(Needs live check)*
+- [**University of Amsterdam**](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN
   Token gift cards; HoF (4 names); verify Zerocopter terms.
 
-- [**University of Groningen**](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL · *(Needs live check)*
+- [**University of Groningen**](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL
   HoF place possible; response ≤5 workdays.
 
-- [**University of Twente**](https://www.utwente.nl/en/cyber-safety/responsible/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN · *(Needs live check)*
+- [**University of Twente**](https://www.utwente.nl/en/cyber-safety/responsible/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF + profile link; response ≤5 workdays; reproduction steps must be in email body (PDF/DOC attachments discarded)
 
 - [**Utrecht University**](https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · EN
@@ -284,7 +284,7 @@
 
   </details>
 
-- [**Wageningen WUR**](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN · *(Needs live check)*
+- [**Wageningen WUR**](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN
   HoF (23 entries in 2026); responsive, more competitive.
 
 - [**Windesheim UAS**](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) · `CSIRT@windesheim.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/NL
@@ -301,8 +301,8 @@
 - [**Brabant Water**](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) (NL) - No public recognition promised; ⚠️ misuse may lead to police report; passive findings only; form-only reporting; contact ≤5 workdays.
 - [**Groningen Seaports**](https://www.groningen-seaports.com/responsible-disclosure/) (EN/NL) - Short responsible-disclosure paragraph only; no policy detail, no SLA, no safe-harbor text. Passive channel.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Reporting point for vulnerabilities: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." No testing rules or no-action promise retrieved; treat as a reporting channel.
-- [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL, needs live check) - Pending verification of official responsible disclosure policy URL.
-- [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL, needs live check) - Safety region; recognition not promised; passive findings fit best.
+- [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL) - Pending verification of official responsible disclosure policy URL.
+- [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Safety region; recognition not promised; passive findings fit best.
 - [**Waterschap Hollandse Delta**](https://www.wshd.nl/responsible-disclosure) (EN) - Vulnerabilities are reported through CERT-WM (Computer Emergency Response Team - Watermanagement), the sectoral CERT; the page is a referral, not a standalone testing program.
 - [**Waterschap Rijn en IJssel**](https://www.wrij.nl/responsible-disclosure) (EN) - Reporting channel of the water board: "Bij iedere melding verrassen we je graag met een leuke beloning!" The page does not invite active scanning and states no testing authorization or no-action guarantee.
 

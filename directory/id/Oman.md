@@ -6,7 +6,7 @@
 
 ## Perusahaan & platform (2)
 
-- [**BugBounty.om**](https://bugbounty.om/Home/BugbountyProgram) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (bervariasi per program sesuai tingkat keparahan) · AR/EN · *(Perlu cek langsung)*
+- [**BugBounty.om**](https://bugbounty.om/Home/BugbountyProgram) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (bervariasi per program sesuai tingkat keparahan) · AR/EN
   Platform bug bounty Oman yang dijalankan perusahaan swasta (CR 1413362) dan terdaftar di katalog layanan keamanan siber MTCIT. Program publik dan privat. Kelayakan peneliti asing tidak dinyatakan. Ketentuan platform belum ditinjau.
 
 - [**Vodafone Oman**](https://www.vodafone.om/report-a-vulnerability) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (merujuk bounty HackerOne; nominal tidak dicantumkan di halaman resmi) · EN

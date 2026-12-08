@@ -20,7 +20,7 @@
 - [**FH Münster**](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   HoF atau surat terima kasih.
 
-- [**Fulda UAS**](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN · *(Perlu cek langsung)*
+- [**Fulda UAS**](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
   Surat terima kasih untuk vuln qualified; eksplisit unpaid.
 
 - [**Landkreis Miltenberg**](https://www.landkreis-miltenberg.de/vdp.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE
@@ -32,13 +32,13 @@
 - [**Mainz**](https://mainz.de/cvd-meldung-von-schwachstellen) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE
   HoF nama/alias + referensi; anonim/pseudonim boleh.
 
-- [**Munich**](https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html) · **Safe harbor:** Tidak ada · EN/DE · *(Perlu cek langsung)*
+- [**Munich**](https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html) · **Safe harbor:** Tidak ada · EN/DE
   Eksplisit bukan bug bounty; tanpa pengakuan; ack ≤3 hari kerja; pemindaian otomatis dilarang.
 
 - [**Oberhausen**](https://www.oberhausen.de/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE
   HoF temuan signifikan + kemungkinan pengakuan dewan kota; program terlacak sejak Nov 2026, 0 CVE publik.
 
-- [**Ravensburg**](https://www.ravensburg.de/rv/security-policy.php) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · DE/EN · *(Perlu cek langsung)*
+- [**Ravensburg**](https://www.ravensburg.de/rv/security-policy.php) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · DE/EN
   Ringkasan Inggris untuk peneliti internasional; ack ≤3 hari, target perbaikan ≤90 hari; daftar pengakuan: 3 nama.
 
 - [**Sächsische Staatskanzlei**](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) · **Safe harbor:** Eksplisit · DE
@@ -55,7 +55,7 @@
 - [**TU Braunschweig**](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF (9 entri, terbaru Okt 2026); tanpa tindakan hukum bila patuh; laporan utuh di body email.
 
-- [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · DE/EN · *(Perlu cek langsung)*
+- [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · DE/EN
   Daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026.
 
 - [**Wuppertal**](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · DE
@@ -91,7 +91,7 @@
 - [**Bayern-CERT / LSI Bayern**](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) (`cert@bayern.de`, DE/EN) - Konstituensi otoritas Bayern; temuan pasif/koordinasi saja.
 - [**CERT-Brandenburg / ZIT-BB**](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) (DE) - Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor.
 - [**Dataport / CERT Nord**](https://www.dataport.de/.well-known/security.txt) (DE/EN) - Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor.
-- [**FH Aachen**](https://www.fh-aachen.de/.well-known/security.txt) (`soc@fh-aachen.de`, EN/DE, perlu cek langsung) - Izin dulu.
+- [**FH Aachen**](https://www.fh-aachen.de/.well-known/security.txt) (`soc@fh-aachen.de`, EN/DE) - Izin dulu.
 - [**Goethe-Universität Frankfurt**](https://assets.uni-frankfurt.de/.well-known/security.txt) (`it-sicherheit@uni-frankfurt.de`, EN/DE) - Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri.
 - [**Stadtwerke München (SWM)**](https://www.swm.de/.well-known/security.txt) (`security@swm.de`, EN/DE) - Kontak security@swm.de; berlaku hingga 2027-01-26. Perusahaan utilitas Kota Munich; file hanya saluran kontak. Berbeda dari entri Kota Munich yang sudah ada di katalog.
 - [**Stuttgart**](https://stuttgart.de/.well-known/security.txt) (DE/EN) - Terbuka untuk peneliti internasional. Kontak security.txt saja; temuan pasif.

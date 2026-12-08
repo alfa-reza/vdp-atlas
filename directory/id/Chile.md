@@ -9,7 +9,7 @@
 - [**Astrum Company**](https://www.astrum.company/legal/seguridad/) · `hola@astrum.company` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · ES
   Kredit publik dengan persetujuan peneliti; kebijakan 20 Jul 2026, perusahaan kecil.
 
-- [**KeepTap / Sintelio**](https://keeptap.cl/legal/seguridad) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES · *(Perlu cek langsung)*
+- [**KeepTap / Sintelio**](https://keeptap.cl/legal/seguridad) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES
   Pengakuan diskresioner dengan persetujuan peneliti; permission-first: analisis iktikad baik diizinkan dengan akun/data sendiri tetapi tanpa janji non-litigasi.
 
 ## Kontak pelaporan pasif (4)

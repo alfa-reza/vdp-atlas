@@ -9,7 +9,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**LaoCERT / Department of Cybersecurity**](https://www.laocert.gov.la/) (`report@laocert.gov.la`, needs live check) - National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism.
+- [**LaoCERT / Department of Cybersecurity**](https://www.laocert.gov.la/) (`report@laocert.gov.la`) - National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

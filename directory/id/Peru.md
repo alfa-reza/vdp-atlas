@@ -6,13 +6,13 @@
 
 ## Perusahaan & platform (3)
 
-- [**ELOT / LotoBola**](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES · *(Perlu cek langsung)*
+- [**ELOT / LotoBola**](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES
   Kontak keamanan layanan lotre dan digital; kanal pelaporan kerentanan; penanganan keamanan operasional.
 
 - [**Koana**](https://www.koana.fit/security) · `security@koana.fit` · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; janji non-litigasi iktikad baik.
 
-- [**Piloto**](https://www.piloto.pe/seguridad) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · ES · *(Perlu cek langsung)*
+- [**Piloto**](https://www.piloto.pe/seguridad) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · ES
   Hall of Fame; respons <72 jam dijanjikan, tetapi safe harbor dan kanal persis belum terkonfirmasi tertulis; permission-first: konfirmasi keduanya sebelum pengujian aktif; data klinis, PoC minimal saja.
 
 ## Kontak pelaporan pasif (1)

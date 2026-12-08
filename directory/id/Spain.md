@@ -35,7 +35,7 @@
 
   </details>
 
-- [**Málaga**](https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/) · **Safe harbor:** Tidak ada · ES · *(Perlu cek langsung)*
+- [**Málaga**](https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/) · **Safe harbor:** Tidak ada · ES
   Halaman CVD tipis.
 
 ## Kontak pelaporan pasif (7)
@@ -46,9 +46,9 @@
 - [**Andalucía SOC / AndalucíaCERT**](https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html) (`incidentes.soc@juntadeandalucia.es`, ES) - SOC regional untuk sistem Junta.
 - [**Canarias CSIRT-CAN / CiberCentro**](https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html) (`cibercentro@gobiernodecanarias.org`, ES) - CSIRT bersama untuk 95 entitas lokal (cabildos/ayuntamientos), operasi 24/7.
 - [**CATALONIA-CERT**](https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents) (`cert@ciberseguretat.cat`, CA) - CSIRT Generalitat (anggota FIRST); bug bounty akses terkontrol terpisah di PAID.
-- [**CCN-CERT**](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) (`incidentes@ccncert.cni.es`, ES, perlu cek langsung) - CERT sektor publik Spanyol (CNI); koordinasi CVD Spanyol berada di INCIBE-CERT; isi halaman RFC 2350 perlu verifikasi langsung.
+- [**CCN-CERT**](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) (`incidentes@ccncert.cni.es`, ES) - CERT sektor publik Spanyol (CNI); koordinasi CVD Spanyol berada di INCIBE-CERT; isi halaman RFC 2350 perlu verifikasi langsung.
 - [**CSIRT.gal / Amtega**](https://amtega.xunta.gal/gl/tematica/ciberseguridade) (`012@xunta.gal`, GL/ES) - CSIRT Galicia yang mencakup administrasi lokal; tidak ditemukan email peneliti langsung; gunakan 012@xunta.gal dengan subjek CSIRT.gal yang jelas.
-- [**Illes Balears - IB Digital / Consell de Mallorca**](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) (CA/ES, perlu cek langsung) - Strategi keamanan siber Balearic baru (€20,5 jt, Jun 2026); tahap 2 memperluas layanan ke administrasi lokal; belum ada kontak peneliti, pantau 2027; Consell de Mallorca mengelola 37 situs municipio.
+- [**Illes Balears - IB Digital / Consell de Mallorca**](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) (CA/ES) - Strategi keamanan siber Balearic baru (€20,5 jt, Jun 2026); tahap 2 memperluas layanan ke administrasi lokal; belum ada kontak peneliti, pantau 2027; Consell de Mallorca mengelola 37 situs municipio.
 - [**Talaia / CSIRT-CV**](https://talaia.gva.es/es/contacte-csirt) (`csirtcv@gva.es`, ES/CA) - CSIRT regional Valencia.
 
 ---

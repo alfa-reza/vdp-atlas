@@ -20,7 +20,7 @@
 - [**Digitaal Vlaanderen**](https://app.intigriti.com/programs/vod/digitaalvlaanderen/detail) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kredit publik (nama + jumlah temuan); safe harbour dinyatakan; eksplisit tanpa bounty.
 
-- [**Ghent University**](https://helpdesk.ugent.be/security/en/cvdp.php) · **Safe harbor:** Tidak ada · EN · *(Perlu cek langsung)*
+- [**Ghent University**](https://helpdesk.ugent.be/security/en/cvdp.php) · **Safe harbor:** Tidak ada · EN
   Jalur publik unpaid (jalur berbayar YesWeHack undangan saja); respons tidak dijamin.
 
 - [**KU Leuven - Enrollment bug bounty (Tier 2)**](https://app.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar · NL/EN
@@ -40,7 +40,7 @@
 
 ## Perusahaan & platform (7)
 
-- [**Mobile Vikings**](https://hackerone.com/mobilevikings) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN · *(Perlu cek langsung)*
+- [**Mobile Vikings**](https://hackerone.com/mobilevikings) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. HoF terjamin untuk laporan valid; scope 2 domain; scanner otomatis dilarang.
 
 - [**Nexuzhealth VDP**](https://app.intigriti.com/programs/nexuzhealth/nexuzhealthvdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
@@ -51,7 +51,7 @@
 
   </details>
 
-- [**Port of Antwerp-Bruges**](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) · **Safe harbor:** Eksplisit · EN · *(Perlu cek langsung)*
+- [**Port of Antwerp-Bruges**](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) · **Safe harbor:** Eksplisit · EN
   Pelabuhan utama Eropa; riset hanya via Intigriti; halaman program https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Laporan duplikat pada basis kode bersama dianggap duplikat. Tidak ada batas peserta.
 
 - [**PSA Antwerp / PSA Zeebrugge**](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) · **Safe harbor:** Parsial · EN

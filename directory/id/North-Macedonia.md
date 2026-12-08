@@ -14,7 +14,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Opština Mogila**](https://mogila.gov.mk/.well-known/security.txt) (`websec@mogila.gov.mk`, EN/MK, perlu cek langsung) - Tidak diketahui (policy tidak terakses); satu-satunya munisipalitas Balkan dengan kontak websec@ sendiri + tautan policy sendiri; ⚠️ security.txt kedaluwarsa 2025-12-31 dan halaman policy 404; email websec@mogila.gov.mk meminta policy terkini sebelum apa pun.
+- [**Opština Mogila**](https://mogila.gov.mk/.well-known/security.txt) (`websec@mogila.gov.mk`, EN/MK) - Tidak diketahui (policy tidak terakses); satu-satunya munisipalitas Balkan dengan kontak websec@ sendiri + tautan policy sendiri; ⚠️ security.txt kedaluwarsa 2025-12-31 dan halaman policy 404; email websec@mogila.gov.mk meminta policy terkini sebelum apa pun.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

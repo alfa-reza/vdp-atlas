@@ -9,7 +9,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**SamCERT**](https://samcert.gov.ws/) (EN, perlu cek langsung) - Advisory aktif 2026; email kontak teredaksi di sumber; ambil dari situs live.
+- [**SamCERT**](https://samcert.gov.ws/) (EN) - Advisory aktif 2026; email kontak teredaksi di sumber; ambil dari situs live.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

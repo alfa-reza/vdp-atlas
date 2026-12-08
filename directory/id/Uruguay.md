@@ -9,7 +9,7 @@
 - [**AFAP Itaú**](https://www.afapitau.com.uy/ciberseguridad) · **Safe harbor:** Eksplisit · ES
   Tanpa pengakuan; publikasi dilarang tanpa persetujuan Itaú; safe harbor bersyarat, respons ≤2 hari kerja; scanner otomatis dilarang; kredit publik terbatas kecuali publikasi dinegosiasikan; lihat TRAPS.
 
-- [**La Banca de Quinielas**](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · ES · *(Perlu cek langsung)*
+- [**La Banca de Quinielas**](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · ES
   Ucapan terima kasih umum, tanpa HoF; janji non-litigasi bersyarat, eksplisit tanpa kompensasi ekonomi; ⚠ kebijakan hanya terverifikasi di subdomain testing bqmtest.com.uy; verifikasi kebijakan produksi labanca.com.uy sebelum menguji apa pun.
 
 ## Kontak pelaporan pasif (1)

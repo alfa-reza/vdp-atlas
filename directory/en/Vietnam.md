@@ -9,7 +9,7 @@
 - [**AgileTech**](https://agiletech.vn/security/) · `hello@agiletech.vn` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Credit on request ("glad to credit you"); ack ≤5 workdays; narrow scope (own site/systems; client systems are forwarded)
 
-- [**VNG Security Response Center / Zalo**](https://vsrc.vng.com.vn/responsible-disclosure/) · `vsrc@vng.com.vn` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/VI · *(Needs live check)*
+- [**VNG Security Response Center / Zalo**](https://vsrc.vng.com.vn/responsible-disclosure/) · `vsrc@vng.com.vn` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/VI
   Long-standing HoF (legacy Zalo page; re-verify live); authorized under Vietnam Cybersecurity Law incl. anti-circumvention and ToS/AUP carve-outs; disclosure ≥90 days; scope: all VNG digital assets.
 
 ## Passive reporting channels (3)

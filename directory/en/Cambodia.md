@@ -6,7 +6,7 @@
 
 ## Companies & platforms (1)
 
-- [**TrueMoney Cambodia / Ascend Money**](https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN · *(Needs live check)*
+- [**TrueMoney Cambodia / Ascend Money**](https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN
   Hall of Fame and/or exclusive swag; ack ≤7 workdays; regional group scope (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ public disclosure banned and report rights assigned; public credit proof is their HoF entry, ask for written HoF confirmation when reporting; confirm the reporting email live.
 
 ## Passive reporting channels (1)
