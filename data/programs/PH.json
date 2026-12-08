@@ -1,0 +1,403 @@
+[
+  {
+    "id": "ph-asian-development-bank",
+    "name": "Asian Development Bank",
+    "country_code": "PH",
+    "category": "company",
+    "official_url": "https://www.adb.org/who-we-are/cybersecurity",
+    "policy_url": "https://www.adb.org/who-we-are/cybersecurity",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "adb.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Security Researcher Hall of Fame (name + brief finding description); cooperation framework without an explicit non-prosecution promise; follow the limits literally; confirm ≤5 workdays; PGP required; long out-of-scope list; Manila HQ, high institutional public credit; confirm the reporting email live",
+      "id": "Terbuka untuk peneliti internasional. Security Researcher Hall of Fame (nama + deskripsi singkat temuan); kerangka kerja sama tanpa janji anti-penuntutan eksplisit; patuhi batasannya secara harfiah; konfirmasi ≤5 hari kerja; PGP wajib; daftar out-of-scope panjang; markas Manila, nilai kredit publik institusional tinggi; konfirmasi email pelaporan live"
+    }
+  },
+  {
+    "id": "ph-bago-city-water-district",
+    "name": "Bago City Water District",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://bagocitywd.gov.ph/.well-known/security.txt",
+    "policy_url": "https://bagocitywd.gov.ph/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://bagocitywd.gov.ph/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bagocitywd.gov.ph"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Gmail contact (weak professionalism signal)",
+      "id": "kontak Gmail (sinyal lemah)"
+    }
+  },
+  {
+    "id": "ph-davao-city-water-district",
+    "name": "Davao City Water District",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://davao-water.gov.ph/.well-known/security.txt",
+    "policy_url": "https://davao-water.gov.ph/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://davao-water.gov.ph/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "davao-water.gov.ph"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "infosec contact",
+      "id": "kontak infosec"
+    }
+  },
+  {
+    "id": "ph-department-of-energy",
+    "name": "Department of Energy",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://doe.gov.ph/.well-known/security.txt",
+    "policy_url": "https://doe.gov.ph/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://doe.gov.ph/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "doe.gov.ph"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; verified security.txt (expires 2027-07-01); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt terverifikasi (kedaluwarsa 2027-07-01); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ph-gcash",
+    "name": "GCash",
+    "country_code": "PH",
+    "category": "company",
+    "official_url": "https://gcash.com/vulnerability-disclosure-program-policy",
+    "policy_url": "https://gcash.com/vulnerability-disclosure-program-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gcash.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne thanks (19 hackers); launched Nov 2026, 127 reports/90 days",
+      "id": "Terbuka untuk peneliti internasional. HackerOne thanks (19 hacker); meluncur Nov 2026, 127 laporan/90 hari"
+    }
+  },
+  {
+    "id": "ph-national-computer-emergency-response-team-ncert-cert-ph-incident-su",
+    "name": "National Computer Emergency Response Team (NCERT / CERT-PH) incident submission",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://www.ncert.gov.ph/submit-an-incident/",
+    "policy_url": "https://www.ncert.gov.ph/submit-an-incident/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncert.gov.ph"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The national CERT under the DICT Cybersecurity Bureau accepts incident reports (check the live page for current email and phone contacts). NCERT also publishes advisories. No public VDP terms, safe harbor, HoF or bounty are stated.",
+      "id": "CERT nasional di bawah Biro Keamanan Siber DICT menerima laporan insiden (lihat halaman resmi untuk kontak email dan telepon terkini). NCERT juga menerbitkan advisory. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau bounty."
+    }
+  },
+  {
+    "id": "ph-pcssd",
+    "name": "PCSSD",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://pcssd.gov.ph/.well-known/security.txt",
+    "policy_url": "https://pcssd.gov.ph/.well-known/security.txt",
+    "contact_url": "https://pcssd.gov.ph/contact",
+    "contact_email": null,
+    "securitytxt_url": "https://pcssd.gov.ph/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pcssd.gov.ph"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; security.txt pointing to pcssd.gov.ph/contact (aggregator-sourced; verify live); small sports-scuba body; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt mengarah ke pcssd.gov.ph/contact (sumber agregator; verifikasi live); badan kecil olahraga selam; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ph-university-of-nueva-caceres",
+    "name": "University of Nueva Caceres",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://unc.edu.ph/.well-known/security.txt",
+    "policy_url": "https://unc.edu.ph/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://unc.edu.ph/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unc.edu.ph"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; security.txt per aggregator only (unc.edu.ph); verify live before reporting; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt hanya menurut agregator (unc.edu.ph); verifikasi live sebelum melapor; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ph-up-diliman",
+    "name": "UP Diliman",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/",
+    "policy_url": "https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/",
+    "contact_url": null,
+    "contact_email": "dpo.updiliman@up.edu.ph",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "privacy.upd.edu.ph"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; privacy-incident channel open to anyone (dpo.updiliman@up.edu.ph); incident reporting, not a vuln VDP",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan terjanji; kanal temuan pasif; kanal insiden privasi terbuka siapa pun (dpo.updiliman@up.edu.ph); pelaporan insiden, bukan VDP kerentanan"
+    }
+  },
+  {
+    "id": "ph-up-mindanao",
+    "name": "UP Mindanao",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://upmin.edu.ph/.well-known/security.txt",
+    "policy_url": "https://upmin.edu.ph/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://upmin.edu.ph/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "upmin.edu.ph"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; security.txt per aggregator only (upmin.edu.ph); verify live before reporting; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt hanya menurut agregator (upmin.edu.ph); verifikasi live sebelum melapor; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ph-valenzuela-city-security-txt",
+    "name": "Valenzuela City security.txt",
+    "country_code": "PH",
+    "category": "passive_channel",
+    "official_url": "https://nocontact.valenzuela.gov.ph/security.txt",
+    "policy_url": "https://nocontact.valenzuela.gov.ph/security.txt",
+    "contact_url": null,
+    "contact_email": "nocontact@valenzula.gov.ph",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nocontact.valenzuela.gov.ph"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Local government security.txt that welcomes responsible disclosure from human researchers but explicitly forbids automated, AI-driven or scripted scanning without prior written authorization, citing RA 10175. Researchers are asked to contact the published address (as written: nocontact@valenzula.gov.ph) before any testing beyond passive observation.",
+      "id": "security.txt pemerintah daerah yang menyambut pengungkapan bertanggung jawab dari peneliti manusia, tetapi secara tegas melarang pemindaian otomatis, berbasis AI, atau skrip tanpa izin tertulis, dengan merujuk RA 10175. Peneliti diminta menghubungi alamat yang tercantum (sesuai tulisan: nocontact@valenzula.gov.ph) sebelum pengujian selain observasi pasif."
+    }
+  }
+]

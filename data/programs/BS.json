@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bs-cirt-bs",
+    "name": "CIRT-BS",
+    "country_code": "BS",
+    "category": "passive_channel",
+    "official_url": "https://www.cirt.bs/updates/",
+    "policy_url": "https://www.cirt.bs/updates/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cirt.bs"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif"
+    }
+  }
+]

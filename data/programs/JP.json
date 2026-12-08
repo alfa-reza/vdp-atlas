@@ -1,0 +1,583 @@
+[
+  {
+    "id": "jp-hiroshima-kouiki-rengo",
+    "name": "Hiroshima Kouiki Rengo",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "http://www.kouiki-hiroshima.jp/common/pdf/jyouhousekyurity-renrakusaki.pdf",
+    "policy_url": "http://www.kouiki-hiroshima.jp/common/pdf/jyouhousekyurity-renrakusaki.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kouiki-hiroshima.jp"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "wide-area municipal union; passive findings only",
+      "id": "union municipal wilayah luas; temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-japan-ipa-jpcert-cc-early-warning-partnership",
+    "name": "Japan; IPA/JPCERT/CC Early Warning Partnership",
+    "country_code": "JP",
+    "category": "national_government",
+    "official_url": "https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html",
+    "policy_url": "https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ipa.go.jp"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "scope limited to products/software widely used in Japan and Japanese-language/.jp web apps",
+      "id": "scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Scope is limited to products/software widely used in Japan and web apps mainly accessed from Japan (Japanese-language, .jp domains); formal national CVD coordination (IPA receives reports, JPCERT/CC coordinates with developers, ISO/IEC 29147-aligned); discoverer credit in countermeasure documents/JVN; reporting form in Japanese; no written safe harbor",
+      "id": "⚠️ Scope terbatas; hanya produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp; formulir dalam bahasa Jepang, tanpa safe harbor; kredit penemu dalam dokumen countermeasure/advisory (JVN)"
+    }
+  },
+  {
+    "id": "jp-kadoma-city-csirt",
+    "name": "Kadoma City CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.city.kadoma.osaka.jp/shisei/johoseisaku/29723.html",
+    "policy_url": "https://www.city.kadoma.osaka.jp/shisei/johoseisaku/29723.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.kadoma.osaka.jp"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "invites public reports with a report format",
+      "id": "mengundang laporan publik dengan format laporan"
+    }
+  },
+  {
+    "id": "jp-kagoshima-city-csirt",
+    "name": "Kagoshima City CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.city.kagoshima.lg.jp/soumu/soumu/jousys/poc.html",
+    "policy_url": "https://www.city.kagoshima.lg.jp/soumu/soumu/jousys/poc.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.kagoshima.lg.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC channel; passive findings only",
+      "id": "kanal PoC; temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-kagoshima-prefecture-csirt",
+    "name": "Kagoshima Prefecture CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "http://www.pref.kagoshima.jp/ac03/infra/info/security/policy.html",
+    "policy_url": "http://www.pref.kagoshima.jp/ac03/infra/info/security/policy.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pref.kagoshima.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "policy revised May 2026 + after-hours emergency number",
+      "id": "kebijakan direvisi Mei 2026 + nomor darurat luar jam kerja"
+    }
+  },
+  {
+    "id": "jp-kashiwa-city",
+    "name": "Kashiwa City",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html",
+    "policy_url": "https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.kashiwa.lg.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security policy + official PoC link; PoC detail page unverified (429)",
+      "id": "kebijakan keamanan + tautan PoC resmi; halaman detail PoC belum terverifikasi (429)"
+    }
+  },
+  {
+    "id": "jp-nagareyama-city-csirt-chiba-prefecture",
+    "name": "Nagareyama City CSIRT (Chiba Prefecture)",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.city.nagareyama.chiba.jp/information/1008256/1008305/1018906.html",
+    "policy_url": "https://www.city.nagareyama.chiba.jp/information/1008256/1008305/1018906.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.nagareyama.chiba.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal PoC operated by Nagareyama City CSIRT (Information Policy and Reform Promotion Division). Contact form; phone 04-7150-6078 (weekdays 8:30-17:15) or 04-7158-1111 (nights/holidays); reception 24/7. Accepts outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.",
+      "id": "PoC kota yang dijalankan Nagareyama City CSIRT (Divisi Kebijakan Informasi dan Reformasi). Formulir kontak; telepon 04-7150-6078 (hari kerja 8:30-17:15) atau 04-7158-1111 (malam/hari libur); penerimaan 24/7. Menerima laporan gangguan, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "jp-nagasaki-prefecture-csirt",
+    "name": "Nagasaki Prefecture CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.pref.nagasaki.jp/bunrui/shigoto-sangyo/johoka-it/security/security_csirt/",
+    "policy_url": "https://www.pref.nagasaki.jp/bunrui/shigoto-sangyo/johoka-it/security/security_csirt/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pref.nagasaki.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Prefecture CSIRT acting as PoC for incident reports and triage. A CSIRT activity statement is published as a PDF. No VDP terms, safe harbor, HoF or reward are stated. A separate Nagasaki Prefecture entry does not exist in the directory (only Kagoshima, Tottori, Tokushima and Saitama prefectures are listed).",
+      "id": "CSIRT prefektur sebagai PoC untuk laporan insiden dan triase. Dokumen pernyataan aktivitas CSIRT diterbitkan dalam bentuk PDF. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah. Belum ada entri Prefektur Nagasaki di direktori (hanya prefektur Kagoshima, Tottori, Tokushima, dan Saitama)."
+    }
+  },
+  {
+    "id": "jp-saitama-prefecture-csirt",
+    "name": "Saitama Prefecture CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.pref.saitama.lg.jp/a0105/poc.html",
+    "policy_url": "https://www.pref.saitama.lg.jp/a0105/poc.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pref.saitama.lg.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC channel; passive findings only",
+      "id": "kanal PoC; temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-smarthp-one",
+    "name": "SmartHP One",
+    "country_code": "JP",
+    "category": "company",
+    "official_url": "https://bugbounty.fyi/programs/yamagatan-com",
+    "policy_url": "https://bugbounty.fyi/programs/yamagatan-com",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.fyi"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "善意の脆弱性調査および本ポリシーに沿ったご報告について、弊社は法的措置を行いません。(Full safe harbor on bugbounty.fyi).",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt disclosure program tracked on bugbounty.fyi with full safe harbor and credit.",
+      "id": "Program pengungkapan security.txt yang dilacak di bugbounty.fyi dengan safe harbor penuh dan kredit."
+    }
+  },
+  {
+    "id": "jp-suwa-city-csirt-nagano-prefecture",
+    "name": "Suwa City CSIRT (Nagano Prefecture)",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.city.suwa.lg.jp/soshiki/5/4420.html",
+    "policy_url": "https://www.city.suwa.lg.jp/soshiki/5/4420.html",
+    "contact_url": null,
+    "contact_email": "info2@city.suwa.lg.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.suwa.lg.jp"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal PoC operated by Suwa City CSIRT (Planning and Policy Division, Smart Promotion Section). Email info2@city.suwa.lg.jp or the city contact form; phone 0266-52-4141 (ext. 360/361), weekdays 8:30-17:15 with holiday/night reception. Accepts system outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.",
+      "id": "PoC kota yang dijalankan Suwa City CSIRT (Divisi Perencanaan dan Kebijakan, Seksi Promosi Cerdas). Email info2@city.suwa.lg.jp atau formulir kontak kota; telepon 0266-52-4141 (ext. 360/361), hari kerja 8:30-17:15 dengan penerimaan malam/hari libur. Menerima laporan gangguan sistem, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "jp-takeo-city-csirt-saga-prefecture",
+    "name": "Takeo City CSIRT (Saga Prefecture)",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.city.takeo.lg.jp/shisei/sesaku/informationsecurityPoC.html",
+    "policy_url": "https://www.city.takeo.lg.jp/shisei/sesaku/informationsecurityPoC.html",
+    "contact_url": null,
+    "contact_email": "digital@city.takeo.lg.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.takeo.lg.jp"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal PoC run by Takeo City CSIRT (Digital Policy Division, Information System Section). Email digital@city.takeo.lg.jp, phone 0954-27-7107, weekdays 8:30-17:15. Accepts outage, cyber-attack, data-leak and similar reports. No VDP terms, safe harbor, HoF or reward.",
+      "id": "PoC kota yang dijalankan Takeo City CSIRT (Divisi Kebijakan Digital, Seksi Sistem Informasi). Email digital@city.takeo.lg.jp, telepon 0954-27-7107, hari kerja 8:30-17:15. Menerima laporan gangguan, serangan siber, kebocoran data, dan sejenisnya. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "jp-tokushima-prefecture-csirt",
+    "name": "Tokushima Prefecture CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/",
+    "policy_url": "https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pref.tokushima.lg.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official PoC channel; passive findings only",
+      "id": "kanal PoC resmi; temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-tokyo-kyosai",
+    "name": "Tokyo Kyosai",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php",
+    "policy_url": "https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kyosai.metro.tokyo.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "passive findings only",
+      "id": "temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-tottori-prefecture-csirt",
+    "name": "Tottori Prefecture CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.pref.tottori.lg.jp/265496.htm",
+    "policy_url": "https://www.pref.tottori.lg.jp/265496.htm",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pref.tottori.lg.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official PoC channel",
+      "id": "kanal PoC resmi"
+    }
+  },
+  {
+    "id": "jp-toyonaka-city-csirt",
+    "name": "Toyonaka City CSIRT",
+    "country_code": "JP",
+    "category": "passive_channel",
+    "official_url": "https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html",
+    "policy_url": "https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.toyonaka.osaka.jp"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "last updated Apr 2023",
+      "id": "terakhir diperbarui Apr 2023"
+    }
+  }
+]

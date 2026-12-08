@@ -1,0 +1,112 @@
+[
+  {
+    "id": "jo-jo-fincert-central-bank-of-jordan",
+    "name": "Jo-FinCERT (Central Bank of Jordan)",
+    "country_code": "JO",
+    "category": "passive_channel",
+    "official_url": "https://www.cbj.gov.jo/EN/ListDetails/banks_departments/2301/11",
+    "policy_url": "https://www.cbj.gov.jo/EN/ListDetails/banks_departments/2301/11",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cbj.gov.jo"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Financial-sector CERT: incident response, PKI, oversight of payment providers, information sharing. No public VDP, scope or SLA. JoCERT/ncsc.jo is already catalogued. Passive only; do not test bank infrastructure.",
+      "id": "CERT sektor keuangan: respons insiden, PKI, pengawasan penyedia pembayaran, berbagi informasi. Tanpa VDP publik, cakupan, atau SLA. JoCERT/ncsc.jo sudah terkatalog. Pasif saja; jangan menguji infrastruktur bank."
+    }
+  },
+  {
+    "id": "jo-jordan",
+    "name": "Jordan",
+    "country_code": "JO",
+    "category": "passive_channel",
+    "official_url": "https://ncsc.jo/",
+    "policy_url": "https://ncsc.jo/",
+    "contact_url": null,
+    "contact_email": "info@ncsc.jo",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.jo"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "info@ncsc.jo; passive findings only; other regional municipalities (Irbid, Karak, …) have no standalone VDP; national framework activated in 6 institutions in 2026 (responsiveness improving)",
+      "id": "info@ncsc.jo; temuan pasif saja; kotamadya tambahan (Irbid, Karak, …) tanpa VDP mandiri; kerangka nasional diaktifkan di 6 institusi pada 2026 (responsivitas membaik)"
+    }
+  },
+  {
+    "id": "jo-university-of-jordan",
+    "name": "University of Jordan",
+    "country_code": "JO",
+    "category": "passive_channel",
+    "official_url": "https://itc.ju.edu.jo/Lists/CenterStaff/All_Staff_Edited.aspx",
+    "policy_url": "https://itc.ju.edu.jo/Lists/CenterStaff/All_Staff_Edited.aspx",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itc.ju.edu.jo"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition proven Dec 2026 (examination-system vuln, collaborative remediation); passive-findings channel; permission-first; no official VDP page found; negotiate recognition in the permission email",
+      "id": "pengakuan terbukti Des 2026 (kerentanan sistem ujian, remediasi kolaboratif); kanal temuan pasif; izin-dulu; halaman VDP resmi belum ditemukan; negosiasikan pengakuan dalam email izin"
+    }
+  }
+]

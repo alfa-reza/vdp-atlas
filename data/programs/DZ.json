@@ -1,0 +1,188 @@
+[
+  {
+    "id": "dz-a-ron-o-alg-rie",
+    "name": "AéroNéo Algérie",
+    "country_code": "DZ",
+    "category": "passive_channel",
+    "official_url": "https://aeroneo.dz/confidentialite/",
+    "policy_url": "https://aeroneo.dz/confidentialite/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aeroneo.dz"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; pre-launch aeronautics project; privacy page states a responsible-disclosure policy via security.txt, file contents unverified; small institutional surface",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; proyek aeronautika pra-peluncuran; halaman privasi menyebut kebijakan responsible disclosure via security.txt, isi file belum terverifikasi; permukaan institusional kecil"
+    }
+  },
+  {
+    "id": "dz-alcess",
+    "name": "Alcess",
+    "country_code": "DZ",
+    "category": "company",
+    "official_url": "https://www.alcess.com/fr/divulgation-responsable",
+    "policy_url": "https://www.alcess.com/fr/divulgation-responsable",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alcess.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Restaurant SaaS. Scope: alcess.com and operated subdomains, Android app, POS API. Providers and restaurant-published content excluded. Acknowledgement 3 business days, first assessment 10 business days, 90-day embargo. No participant cap. Algeria has no statutory safe harbour.",
+      "id": "SaaS restoran. Cakupan: alcess.com dan subdomain yang dioperasikan, aplikasi Android, API kasir. Penyedia layanan dan konten restoran dikecualikan. Konfirmasi 3 hari kerja, penilaian awal 10 hari kerja, embargo 90 hari. Tanpa batas peserta. Aljazair belum punya safe harbor statutori."
+    }
+  },
+  {
+    "id": "dz-algeria-certify-tkawen",
+    "name": "Algeria Certify / TKAWEN",
+    "country_code": "DZ",
+    "category": "passive_channel",
+    "official_url": "https://apis.io/security/algeriacertify-com/algeriacertify-com-vulnerability-disclosure/",
+    "policy_url": "https://apis.io/security/algeriacertify-com/algeriacertify-com-vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "DIRECTION@takawen.dz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apis.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unknown; passive-findings channel; first-mover Algerian certificate-verification platform (QR/UUID logic); security.txt contents unverified; check live before any testing; contact DIRECTION@takawen.dz",
+      "id": "pengakuan tidak diketahui; kanal temuan pasif; platform verifikasi sertifikat first-mover Aljazair (logika QR/UUID); isi security.txt belum terverifikasi; cek live sebelum pengujian apa pun; kontak DIRECTION@takawen.dz"
+    }
+  },
+  {
+    "id": "dz-dz-cert-cerist",
+    "name": "DZ-CERT / CERIST",
+    "country_code": "DZ",
+    "category": "passive_channel",
+    "official_url": "https://www.cerist.dz/index.php/en/site-map.html",
+    "policy_url": "https://www.cerist.dz/index.php/en/site-map.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cerist.dz"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; national incident-response team, not a researcher VDP; public reporting email unverified; extraterritorial reach for state-target attacks; passive findings only",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; tim respons insiden nasional, bukan VDP peneliti; email pelaporan publik belum terverifikasi; yurisdiksi ekstrateritorial untuk serangan ke target negara; temuan pasif saja"
+    }
+  },
+  {
+    "id": "dz-universit-d-el-oued-research-portal-vulnerability-reporting",
+    "name": "Université d'El Oued Research Portal Vulnerability Reporting",
+    "country_code": "DZ",
+    "category": "passive_channel",
+    "official_url": "https://research.univ-eloued.dz/ar/about/report-vulnerability/",
+    "policy_url": "https://research.univ-eloued.dz/ar/about/report-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "research.univ-eloued.dz"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive. Additional official link: (security.txt: https://research.univ-eloued.dz/.well-known/security.txt)",
+      "id": "University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive."
+    }
+  }
+]

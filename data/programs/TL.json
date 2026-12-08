@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tl-tic-timor",
+    "name": "TIC TIMOR",
+    "country_code": "TL",
+    "category": "passive_channel",
+    "official_url": "https://www.tic.gov.tl",
+    "policy_url": "https://www.tic.gov.tl",
+    "contact_url": null,
+    "contact_email": "info@tic.gov.tl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tic.gov.tl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; info@tic.gov.tl; runs government network/data center with a cybersecurity unit; national cyber legislation not yet in force (tabled 31 Jul 2026); official site requires direct browser verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; info@tic.gov.tl; mengelola jaringan/data center pemerintah dengan unit keamanan siber; legislasi siber nasional belum berlaku (diajukan 31 Jul 2026); URL resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  }
+]

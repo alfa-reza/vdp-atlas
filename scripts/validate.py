@@ -43,7 +43,13 @@ def has_dash_abuse(obj) -> bool:
 
 def validate_all(data_dir: pathlib.Path) -> list[str]:
     errors: list[str] = []
-    programs = json.loads((data_dir / "programs.json").read_text(encoding="utf-8"))
+    programs = []
+    for pfile in sorted((data_dir / "programs").glob("*.json")):
+        items = json.loads(pfile.read_text(encoding="utf-8"))
+        for item in items:
+            if item.get("country_code") != pfile.stem:
+                errors.append(f"{pfile.name}: country_code {item.get('country_code')!r} does not match filename")
+        programs.extend(items)
     countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
 
@@ -128,7 +134,9 @@ if __name__ == "__main__":
         for e in errs[:30]:
             print(" -", e)
         sys.exit(1)
-    progs = json.loads((data_dir / "programs.json").read_text(encoding="utf-8"))
+    progs = []
+    for pfile in sorted((data_dir / "programs").glob("*.json")):
+        progs.extend(json.loads(pfile.read_text(encoding="utf-8")))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
     print("OK! Zero validation errors.")
     print("  Total programs:", len(progs))

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "bb-bra-barbados-revenue-authority",
+    "name": "BRA; Barbados Revenue Authority",
+    "country_code": "BB",
+    "category": "passive_channel",
+    "official_url": "https://bra.gov.bb/.well-known/security.txt",
+    "policy_url": "https://bra.gov.bb/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://bra.gov.bb/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bra.gov.bb"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; not a testing authorization; policy page body needs live check",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\"; bukan izin pengujian; badan halaman policy perlu cek live"
+    }
+  },
+  {
+    "id": "bb-cibc-vdp-firstcaribbean-fcib",
+    "name": "CIBC VDP / FirstCaribbean FCIB",
+    "country_code": "BB",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/engagements/cibc-vdp",
+    "policy_url": "https://bugcrowd.com/engagements/cibc-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Bugcrowd profile credit only, public disclosure prohibited; unauthenticated Bugcrowd VDP incl. FirstCaribbean (FCIB) Caribbean assets; check the Bugcrowd safe-harbor badge live before testing",
+      "id": "Terbuka untuk peneliti internasional. hanya kredit profil Bugcrowd, divulgación publik dilarang; VDP Bugcrowd unauthenticated termasuk aset FirstCaribbean (FCIB) Karibia; periksa badge safe harbor Bugcrowd live sebelum pengujian"
+    }
+  },
+  {
+    "id": "bb-epd-environmental-protection-department",
+    "name": "EPD; Environmental Protection Department",
+    "country_code": "BB",
+    "category": "passive_channel",
+    "official_url": "https://epd.gov.bb/.well-known/security.txt",
+    "policy_url": "https://epd.gov.bb/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://epd.gov.bb/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "epd.gov.bb"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\""
+    }
+  },
+  {
+    "id": "bb-ministry-of-health",
+    "name": "Ministry of Health",
+    "country_code": "BB",
+    "category": "passive_channel",
+    "official_url": "https://health.gov.bb/.well-known/security.txt",
+    "policy_url": "https://health.gov.bb/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://health.gov.bb/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "health.gov.bb"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; linked policy page body could not be verified.",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\"; URL policy terhubung tidak ditemukan saat verifikasi"
+    }
+  },
+  {
+    "id": "bb-tourism-portal",
+    "name": "Tourism portal",
+    "country_code": "BB",
+    "category": "passive_channel",
+    "official_url": "https://portal.tourism.gov.bb/.well-known/security.txt",
+    "policy_url": "https://portal.tourism.gov.bb/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://portal.tourism.gov.bb/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portal.tourism.gov.bb"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt menyatakan \"Permission: none\""
+    }
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ss-office-of-the-president-security-txt",
+    "name": "Office of the President security.txt",
+    "country_code": "SS",
+    "category": "passive_channel",
+    "official_url": "https://op.gov.ss/.well-known/security.txt",
+    "policy_url": "https://op.gov.ss/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://op.gov.ss/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "op.gov.ss"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; only local government security.txt found; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt pemerintah lokal yang ditemukan; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ss-ss-cirt",
+    "name": "SS-CIRT",
+    "country_code": "SS",
+    "category": "passive_channel",
+    "official_url": "https://cirt.gov.ss/",
+    "policy_url": "https://cirt.gov.ss/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cirt.gov.ss"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National computer incident response team contact; vulnerability reporting channel; operational incident management.",
+      "id": "Kontak tim respons insiden komputer nasional; kanal pelaporan kerentanan; manajemen insiden operasional."
+    }
+  }
+]

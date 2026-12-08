@@ -1,0 +1,39 @@
+[
+  {
+    "id": "sv-ace-agencia-de-ciberseguridad-del-estado-reporte-de-incidentes",
+    "name": "ACE (Agencia de Ciberseguridad del Estado): Reporte de Incidentes",
+    "country_code": "SV",
+    "category": "passive_channel",
+    "official_url": "https://ace.gob.sv/page/formularios",
+    "policy_url": "https://ace.gob.sv/page/formularios",
+    "contact_url": null,
+    "contact_email": "contacto@ace.gob.sv",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ace.gob.sv"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National cybersecurity agency. The forms page includes a \"Reporte de Incidentes\" service (24/7 emergencies) plus data-protection forms, and lists contacto@ace.gob.sv / (503) 7530-6114. No vulnerability disclosure policy, scope or safe harbor is published. Passive incident channel only.",
+      "id": "Badan keamanan siber nasional. Halaman formulir memuat layanan \"Reporte de Incidentes\" (darurat 24/7) plus formulir perlindungan data, dan mencantumkan contacto@ace.gob.sv / (503) 7530-6114. Tidak ada kebijakan pengungkapan kerentanan, cakupan, atau safe harbor. Hanya kanal insiden pasif."
+    }
+  }
+]

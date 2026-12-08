@@ -1,0 +1,75 @@
+[
+  {
+    "id": "cd-cd-cert",
+    "name": "CD-CERT",
+    "country_code": "CD",
+    "category": "passive_channel",
+    "official_url": "https://cert.cd/",
+    "policy_url": "https://cert.cd/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.cd"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; no report contact or alerts visible on homepage; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; tanpa kontak laporan/alert yang terlihat di homepage; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "cd-minist-re-de-l-int-rieur-security-txt",
+    "name": "Ministère de l'Intérieur security.txt",
+    "country_code": "CD",
+    "category": "passive_channel",
+    "official_url": "https://interieur.gouv.cd/.well-known/security.txt",
+    "policy_url": "https://interieur.gouv.cd/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "info@interieur.gouv.cd",
+    "securitytxt_url": "https://interieur.gouv.cd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "interieur.gouv.cd"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; local contact info@interieur.gouv.cd, no policy; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kontak lokal info@interieur.gouv.cd, tanpa kebijakan; kanal temuan pasif"
+    }
+  }
+]

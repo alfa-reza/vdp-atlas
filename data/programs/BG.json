@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bg-cert-bulgaria",
+    "name": "CERT Bulgaria",
+    "country_code": "BG",
+    "category": "national_government",
+    "official_url": "https://www.govcert.bg/en/csirt-handbook/",
+    "policy_url": "https://www.govcert.bg/en/csirt-handbook/",
+    "contact_url": null,
+    "contact_email": "cert@govcert.bg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "govcert.bg"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "BG",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "designated national CVD coordinator (NIS2/ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor; public reporting procedure needs live verification; cert@govcert.bg",
+      "id": "koordinator CVD nasional terdesignasi (NIS2/daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg"
+    }
+  }
+]

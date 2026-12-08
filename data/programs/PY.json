@@ -1,0 +1,74 @@
+[
+  {
+    "id": "py-cert-py",
+    "name": "CERT-PY",
+    "country_code": "PY",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.gov.py/rfc-2350/",
+    "policy_url": "https://www.cert.gov.py/rfc-2350/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gov.py"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; incident-management service explicitly open to anyone incl. foreign organizations reporting incidents on Paraguay's digital ecosystem",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; layanan manajemen insiden eksplisit terbuka untuk siapa pun termasuk organisasi asing yang melaporkan insiden pada ekosistem digital Paraguay"
+    }
+  },
+  {
+    "id": "py-infodoc",
+    "name": "INFODOC",
+    "country_code": "PY",
+    "category": "passive_channel",
+    "official_url": "https://infodoc.com.py/seguridad",
+    "policy_url": "https://infodoc.com.py/seguridad",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "infodoc.com.py"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; permission-first: report invitation only, no safe harbor/HoF/SLA promised",
+      "id": "tanpa pengakuan dijanjikan; permission-first: hanya undangan melapor, tanpa safe harbor/HoF/SLA dijanjikan"
+    }
+  }
+]

@@ -1,0 +1,3435 @@
+[
+  {
+    "id": "nl-alkmaar",
+    "name": "Alkmaar",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.alkmaar.nl/responsible-disclosure/",
+    "policy_url": "https://www.alkmaar.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@alkmaar.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alkmaar.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; explicit safe harbor; explicitly no monetary reward; very strict scope (only new, substantially impactful vulnerabilities; known CVEs and missing DNSSEC/SPF/DKIM/DMARC are rejected); ack 5 days, response/solution target 60 days",
+      "id": "halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari"
+    }
+  },
+  {
+    "id": "nl-amsterdam",
+    "name": "Amsterdam",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/",
+    "policy_url": "https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amsterdam.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IBD Hall of Fame; first reply ≤5 workdays",
+      "id": "Hall of Fame IBD; balasan pertama ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-amsterdam-university-of-applied-sciences-auas",
+    "name": "Amsterdam University of Applied Sciences (AUAS)",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amsterdamuas.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official CVD page: reports via a Zerocopter form; response ≤5 days; gift-card rewards; Hall of Fame with 9 names including researchers from India and Nepal; foreign eligibility proven in practice. No explicit anti-prosecution commitment (confidential handling only); confirm terms before active testing",
+      "id": "Terbuka untuk peneliti internasional. halaman CVD resmi: laporan via formulir Zerocopter; respons ≤5 hari; reward gift card; Hall of Fame 9 nama termasuk peneliti India & Nepal; kelayakan asing terbukti dalam praktik. Tanpa komitmen anti-tuntutan eksplisit (hanya kerahasiaan penanganan); konfirmasi syarat sebelum uji aktif"
+    }
+  },
+  {
+    "id": "nl-apeldoorn",
+    "name": "Apeldoorn",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd",
+    "policy_url": "https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apeldoorn.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD page promises no legal action when all conditions are met; discretionary appreciation token (\"dankjewel\") up to a maximum of €300, only for serious, previously unknown findings; low-risk/accepted-risk findings are not paid; ack ≤1 workday, first assessment ≤3 workdays, fix target ≤30 days; no public recognition",
+      "id": "halaman CVD resmi menjanjikan tidak mengambil tindakan hukum bila semua syarat terpenuhi; token apresiasi diskresioner (\"dankjewel\") sampai maks €300, hanya untuk temuan serius yang belum diketahui; temuan risiko rendah/accepted-risk tidak dibayar; ack ≤1 hari kerja, asesmen pertama ≤3 hari kerja, target perbaikan ≤30 hari; tanpa pengakuan publik"
+    }
+  },
+  {
+    "id": "nl-apptimate-academy",
+    "name": "Apptimate Academy",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://apptimate.academy/en/legal/security/download",
+    "policy_url": "https://apptimate.academy/en/legal/security/download",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apptimate.academy"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame discretionary (\"may acknowledge\"); policy effective 15 Nov 2026 (very new); ack effort 5 workdays; confirm asset scope in writing first",
+      "id": "Hall of Fame diskresioner (\"may acknowledge\"); kebijakan efektif 15 Nov 2026 (sangat baru); upaya ack 5 hari kerja; konfirmasi scope aset tertulis dulu"
+    }
+  },
+  {
+    "id": "nl-avans-uas",
+    "name": "Avans UAS",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.avans.nl/en/int/about-avans/responsible-disclosure",
+    "policy_url": "https://www.avans.nl/en/int/about-avans/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@avans.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avans.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure policy (NL: https://www.avans.nl/over-avans/responsible-disclosure); refrains from legal action for compliant reports; finder named on request; contact ≤5 workdays; no sharing of information within 3 months after the report",
+      "id": "kebijakan responsible disclosure resmi (NL: https://www.avans.nl/over-avans/responsible-disclosure); menahan diri dari tindakan hukum untuk laporan yang patuh; penemu disebut atas permintaan; kontak ≤5 hari kerja; larangan berbagi info <3 bulan setelah laporan"
+    }
+  },
+  {
+    "id": "nl-beverwijk",
+    "name": "Beverwijk",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl",
+    "policy_url": "https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "beverwijk.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF promised for valid reports, appears empty; ack 2 workdays",
+      "id": "HoF dijanjikan untuk laporan valid, tampak kosong; ack 2 hari kerja"
+    }
+  },
+  {
+    "id": "nl-brabant-water",
+    "name": "Brabant Water",
+    "country_code": "NL",
+    "category": "passive_channel",
+    "official_url": "https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden",
+    "policy_url": "https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brabantwater.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no public recognition promised; ⚠️ misuse may lead to police report; passive findings only; form-only reporting; contact ≤5 workdays",
+      "id": "tanpa pengakuan publik terjanji; ⚠️ penyalahgunaan dapat berujung laporan polisi; temuan pasif saja; pelaporan hanya via formulir; kontak ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-breda",
+    "name": "Breda",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.breda.nl/kwetsbaarheid-melden",
+    "policy_url": "https://www.breda.nl/kwetsbaarheid-melden",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "breda.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Kwetsbaarheid melden\" page; explicit safe harbor (no criminal steps when conditions are met); response 5 days; no Hall of Fame or recognition promised on the page",
+      "id": "halaman resmi \"Kwetsbaarheid melden\"; safe harbor eksplisit (tidak ada langkah pidana bila syarat terpenuhi); respons 5 hari; tidak ada janji Hall of Fame/pengakuan di halaman"
+    }
+  },
+  {
+    "id": "nl-cert-wm",
+    "name": "CERT-WM",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.cert-wm.nl/coordinated-vulnerability-disclosure-policy",
+    "policy_url": "https://www.cert-wm.nl/coordinated-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert-wm.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD policy of the Dutch water-sector CERT: explicit safe harbor (no police report for rule-compliant reports); ack ≤3 workdays, substantive response ≤30 workdays; ranked Hall of Fame for the whole water sector (21 waterschappen) at https://www.cert-wm.nl/coordinated-vulnerability-disclosure-cvd-hall-of-fame; tiered rewards (thanks → gift), money only for major vulnerabilities affecting the whole domain",
+      "id": "kebijakan CVD resmi CERT sektor air Belanda: safe harbor eksplisit (tidak ada laporan polisi untuk laporan yang patuh aturan); ack ≤3 hari kerja, respons substantif ≤30 hari kerja; Hall of Fame berperingkat sektor air (21 waterschappen) di https://www.cert-wm.nl/coordinated-vulnerability-disclosure-cvd-hall-of-fame; reward bertingkat (terima kasih → gift), uang hanya untuk kerentanan besar berdampak seluruh domain"
+    }
+  },
+  {
+    "id": "nl-de-fryske-marren",
+    "name": "De Fryske Marren",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.defryskemarren.nl/privacy/datalek-melden-responsible-disclosure/",
+    "policy_url": "https://www.defryskemarren.nl/privacy/datalek-melden-responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "info@defryskemarren.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "defryskemarren.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 7 days",
+      "id": "halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 7 hari"
+    }
+  },
+  {
+    "id": "nl-drenthe-province",
+    "name": "Drenthe Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/",
+    "policy_url": "https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "provincie.drenthe.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ official \"Melding vermoeden kwetsbaarheid\" page exists, but its safe-harbor wording is defective; it literally states legal consequences WILL in principle be attached to a report (the word \"geen\"/\"no\" appears missing) and warns that even the slightest suspicion should stop further searching because of computer-trespass liability (Art. 138ab Dutch Penal Code). Treat as passive-only until the province clarifies the wording; do not actively test. A fitting token of appreciation is offered; name mention on consent; contact back ≤48 office hours",
+      "id": "⚠️ halaman resmi \"Melding vermoeden kwetsbaarheid\" ada, tetapi redaksi safe harbor-nya cacat; secara harfiah menyatakan konsekuensi hukum PADA PRINSIPNYA akan dikaitkan dengan laporan (kata \"geen\"/\"tidak ada\" tampaknya hilang) dan memperingatkan agar pada kecurigaan sekecil apa pun berhenti mencari karena tanggung jawab computervredebreuk (Pasal 138ab KUHP Belanda). Perlakukan pasif saja sampai provinsi mengklarifikasi redaksi; jangan uji aktif. Tanda apresiasi yang pantas ditawarkan; nama disebut atas persetujuan; kontak balik ≤48 jam kantor"
+    }
+  },
+  {
+    "id": "nl-emmen",
+    "name": "Emmen",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://gemeente.emmen.nl/coordinated-vulnerability-disclosure",
+    "policy_url": "https://gemeente.emmen.nl/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "gemeente@emmen.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gemeente.emmen.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD page; explicit safe harbor; name mention on consent (no Hall of Fame promised); ack 1 day, assessment 3 days",
+      "id": "halaman CVD resmi; safe harbor eksplisit; penyebutan nama atas persetujuan (tanpa janji Hall of Fame); ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-enschede",
+    "name": "Enschede",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure",
+    "policy_url": "https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "resdis@enschede.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "enschede.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 3 days",
+      "id": "halaman responsible disclosure resmi; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-epe",
+    "name": "Epe",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.epe.nl/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.epe.nl/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "epe.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "explicitly no reward + guaranteed IBD HoF listing for valid reports; ack 1 workday",
+      "id": "eksplisit tanpa beloning + jaminan HoF IBD untuk laporan valid; ack 1 hari kerja"
+    }
+  },
+  {
+    "id": "nl-erasmus-university-rotterdam",
+    "name": "Erasmus University Rotterdam",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure",
+    "policy_url": "https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "cert@eur.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eur.nl"
+    ],
+    "channels": [
+      "cert",
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page: explicit commitment to take no legal action (Dutch Public Prosecution Service caveat); gift rewards; contributor naming; assessment ≤3 days",
+      "id": "halaman responsible disclosure resmi: komitmen eksplisit tidak mengambil tindakan hukum (caveat Openbaar Ministerie Belanda); reward gift; penyebutan kontributor; penilaian ≤3 hari"
+    }
+  },
+  {
+    "id": "nl-flevoland-province",
+    "name": "Flevoland Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen",
+    "policy_url": "https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flevoland.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Zwakke plek informatiesystemen\" page with on-page form; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 5 days",
+      "id": "halaman resmi \"Zwakke plek informatiesystemen\" dengan formulir di halaman; safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 5 hari"
+    }
+  },
+  {
+    "id": "nl-fontys",
+    "name": "Fontys",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm",
+    "policy_url": "https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fontys.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Wall of Fame since 2018; reply ≤5 workdays",
+      "id": "Wall of Fame sejak 2018; balasan ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-frysl-n-province",
+    "name": "Fryslân Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.fryslan.frl/over-deze-site",
+    "policy_url": "https://www.fryslan.frl/over-deze-site",
+    "contact_url": null,
+    "contact_email": "abuse@fryslan.frl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fryslan.frl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CVD section embedded in the official \"Over deze site\" page; explicit safe harbor (no legal consequences when conditions are met); name mentioned on consent; ack 1 day, assessment 3 days; the provincial security.txt is reported expired",
+      "id": "bagian CVD tertanam di halaman resmi \"Over deze site\"; safe harbor eksplisit (tidak ada konsekuensi hukum bila syarat terpenuhi); nama disebut atas persetujuan; ack 1 hari, penilaian 3 hari; security.txt provinsi dilaporkan kedaluwarsa"
+    }
+  },
+  {
+    "id": "nl-gelderland-province",
+    "name": "Gelderland Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.gelderland.nl/informatiebeveiliging",
+    "policy_url": "https://www.gelderland.nl/informatiebeveiliging",
+    "contact_url": null,
+    "contact_email": "security@gelderland.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gelderland.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Informatiebeveiliging\" page with a Responsible Disclosure section (English: https://www.gelderland.nl/en/informatiebeveiliging); open the collapsible Responsible Disclosure section in a browser to read the reporting procedure and confirm safe-harbor wording before active testing",
+      "id": "halaman resmi \"Informatiebeveiliging\" dengan bagian Responsible Disclosure (Inggris: https://www.gelderland.nl/en/informatiebeveiliging); buka bagian lipat Responsible Disclosure di browser untuk membaca prosedur pelaporan dan mengonfirmasi redaksi safe harbor sebelum uji aktif"
+    }
+  },
+  {
+    "id": "nl-gemeente-den-haag",
+    "name": "Gemeente Den Haag",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/",
+    "policy_url": "https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "denhaag.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden.\" Reward per report, based on severity and quality. Anonymous reports accepted (but then no contact possible). Confidential handling; pseudonyms allowed.",
+      "id": "\"onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden.\" Hadiah per laporan, berdasarkan keparahan dan kualitas. Laporan anonim diterima (tetapi tidak mungkin dihubungi). Penanganan rahasia; nama samaran diperbolehkan."
+    }
+  },
+  {
+    "id": "nl-gemeente-raalte",
+    "name": "Gemeente Raalte",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.raalte.nl/kwetsbaarheid-melden",
+    "policy_url": "https://www.raalte.nl/kwetsbaarheid-melden",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "raalte.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact form / CISO. \"Als dank voor je hulp kun je van ons een passende beloning krijgen\" depending on severity and quality; taxes/costs are the recipient's. Anonymity possible. Standard responsible-disclosure conditions; no distinct no-action sentence retrieved.",
+      "id": "Formulir kontak / CISO. \"Als dank voor je hulp kun je van ons een passende beloning krijgen\" tergantung keparahan dan kualitas; pajak/biaya menjadi tanggungan penerima. Anonimitas dimungkinkan. Ketentuan responsible disclosure standar; tidak ada kalimat tegas tanpa tindakan hukum yang diambil."
+    }
+  },
+  {
+    "id": "nl-gemeente-sluis",
+    "name": "Gemeente Sluis",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.gemeentesluis.nl/responsible-disclosure/",
+    "policy_url": "https://www.gemeentesluis.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gemeentesluis.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reward varies from a relationship gift to gift vouchers depending on severity and report quality; must be a previously unknown, serious issue. Conditions require coordinated publication and no data misuse. No explicit no-action sentence in the retrieved text.",
+      "id": "Hadiah bervariasi dari cendera mata hingga voucher tergantung keparahan dan kualitas laporan; harus masalah serius yang belum diketahui. Ketentuan mewajibkan publikasi terkoordinasi dan tanpa penyalahgunaan data. Tidak ada kalimat tegas tanpa tindakan hukum dalam teks yang diambil."
+    }
+  },
+  {
+    "id": "nl-gemeente-waalwijk",
+    "name": "Gemeente Waalwijk",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.waalwijk.nl/responsible-disclosure",
+    "policy_url": "https://www.waalwijk.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aalwijk.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reward is \"een typisch Waalwijks presentje\"; no financial compensation. First reporter only. No distinct no-legal-action sentence in the retrieved text; standard responsible-disclosure conditions apply.",
+      "id": "Hadiah berupa \"een typisch Waalwijks presentje\"; tanpa kompensasi finansial. Hanya pelapor pertama. Tidak ada kalimat tegas tanpa tindakan hukum dalam teks yang diambil; berlaku ketentuan responsible disclosure standar."
+    }
+  },
+  {
+    "id": "nl-gemeente-wageningen",
+    "name": "Gemeente Wageningen",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.wageningen.nl/kwetsbaarheid-melden/",
+    "policy_url": "https://www.wageningen.nl/kwetsbaarheid-melden/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ageningen.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen.\" Possible reward depending on severity. Social engineering only where strictly necessary to demonstrate.",
+      "id": "\"Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen.\" Kemungkinan hadiah tergantung keparahan. Social engineering hanya bila benar-benar diperlukan untuk membuktikan."
+    }
+  },
+  {
+    "id": "nl-groningen-city",
+    "name": "Groningen city",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://gemeente.groningen.nl/file/beleid-responsible-disclosure-gemeente-groningen",
+    "policy_url": "https://gemeente.groningen.nl/file/beleid-responsible-disclosure-gemeente-groningen",
+    "contact_url": null,
+    "contact_email": "cert@groningen.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gemeente.groningen.nl"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure policy document; explicit safe harbor; ack 1 day, assessment 3 days; note the municipality's disclaimer page points to a contact form instead; the policy document's email is the primary channel",
+      "id": "dokumen kebijakan responsible disclosure resmi; safe harbor eksplisit; ack 1 hari, penilaian 3 hari; catatan halaman disclaimer gemeente menunjuk formulir kontak; email dokumen kebijakan adalah kanal utama"
+    }
+  },
+  {
+    "id": "nl-groningen-province",
+    "name": "Groningen Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.provinciegroningen.nl/service/kwetsbaarheid-melden-/-responsible-disclosure/",
+    "policy_url": "https://www.provinciegroningen.nl/service/kwetsbaarheid-melden-/-responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "cert@provinciegroningen.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "provinciegroningen.nl"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official provincial responsible-disclosure page (English version linked); explicit safe harbor; ack 1 day, assessment 3 days",
+      "id": "halaman responsible disclosure resmi provinsi (versi Inggris tertaut); safe harbor eksplisit; ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-groningen-seaports",
+    "name": "Groningen Seaports",
+    "country_code": "NL",
+    "category": "passive_channel",
+    "official_url": "https://www.groningen-seaports.com/responsible-disclosure/",
+    "policy_url": "https://www.groningen-seaports.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "groningen-seaports.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Short responsible-disclosure paragraph only; no policy detail, no SLA, no safe-harbor text. Passive channel.",
+      "id": "Hanya paragraf singkat responsible disclosure; tanpa detail kebijakan, SLA, atau teks safe harbor. Kanal pasif."
+    }
+  },
+  {
+    "id": "nl-han-uas",
+    "name": "HAN UAS",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.han.nl/contact/responsible-disclosure/",
+    "policy_url": "https://www.han.nl/contact/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "cert@han.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "han.nl"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; explicit safe harbor (Public Prosecution Service retains its own right to prosecute); discretionary reward based on severity/risk/quality; finder named on request; response 5 workdays; automated scanning is not invited; confirm exact wording directly in a browser",
+      "id": "halaman responsible disclosure resmi; safe harbor eksplisit (Openbaar Ministerie tetap berhak menuntut sendiri); reward diskresioner berdasarkan keparahan/risiko/kualitas; penemu disebut atas permintaan; respons 5 hari kerja; scan otomatis bukan undangan; konfirmasi redaksi persis langsung di browser"
+    }
+  },
+  {
+    "id": "nl-het-waterschapshuis",
+    "name": "Het Waterschapshuis",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.hetwaterschapshuis.nl/responsible-disclosure-policy",
+    "policy_url": "https://www.hetwaterschapshuis.nl/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hetwaterschapshuis.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinating ICT organisation for the 21 Dutch water boards. Reward: \"Een gepast gebaar (cadeaubon), afhankelijk van de volledigheid van de melding en de omvang van de kwetsbaarheid.\" 60-day disclosure period. No hall of fame; anonymity offered. No distinct no-action promise retrieved.",
+      "id": "Organisasi ICT koordinasi untuk 21 dewan air Belanda. Hadiah: \"Een gepast gebaar (cadeaubon), afhankelijk van de volledigheid van de melding en de omvang van de kwetsbaarheid.\" Periode pengungkapan 60 hari. Tanpa hall of fame; anonimitas ditawarkan. Tidak ada janji tegas tanpa tindakan hukum yang diambil."
+    }
+  },
+  {
+    "id": "nl-hogeschool-rotterdam",
+    "name": "Hogeschool Rotterdam",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.hogeschoolrotterdam.nl/footer-pages/security/",
+    "policy_url": "https://www.hogeschoolrotterdam.nl/footer-pages/security/",
+    "contact_url": null,
+    "contact_email": "cert@hr.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hogeschoolrotterdam.nl"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official security page: commitment to take no legal steps (Public Prosecution Service caveat); discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays",
+      "id": "halaman security resmi: komitmen tidak mengambil langkah hukum (caveat Openbaar Ministerie); reward diskresioner per kasus (staf & mahasiswa HR dikecualikan dari reward); penemu disebut atas permintaan; respons ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-hoogheemraadschap-van-rijnland",
+    "name": "Hoogheemraadschap van Rijnland",
+    "country_code": "NL",
+    "category": "passive_channel",
+    "official_url": "https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/",
+    "policy_url": "https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rijnland.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting point for vulnerabilities: \"Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding.\" No testing rules or no-action promise retrieved; treat as a reporting channel.",
+      "id": "Titik pelaporan kerentanan: \"Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding.\" Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan."
+    }
+  },
+  {
+    "id": "nl-hoorn",
+    "name": "Hoorn",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.hoorn.nl/responsibledisclosure",
+    "policy_url": "https://www.hoorn.nl/responsibledisclosure",
+    "contact_url": null,
+    "contact_email": "cert@hoorn.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hoorn.nl"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official responsible-disclosure page; explicit safe harbor; busy HoF (±25 names); proves foreign eligibility, not a quiet target; response 3 days",
+      "id": "Terbuka untuk peneliti internasional. halaman responsible disclosure resmi; safe harbor eksplisit; HoF ramai (±25 nama); membuktikan kelayakan asing, bukan target sepi; respons 3 hari"
+    }
+  },
+  {
+    "id": "nl-htm",
+    "name": "HTM",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/",
+    "policy_url": "https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "htm.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Hall of Fame page acknowledging responsible disclosure reporters without explicit policy safe harbor text on the subpage.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure Hall of Fame listing for public transport operator HTM.",
+      "id": "Daftar Hall of Fame pengungkapan bertanggung jawab untuk operator angkutan umum HTM."
+    }
+  },
+  {
+    "id": "nl-inholland-uas",
+    "name": "Inholland UAS",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.inholland.nl/inhollandcom/responsible-disclosure/",
+    "policy_url": "https://www.inholland.nl/inhollandcom/responsible-disclosure/",
+    "contact_url": "https://www.inholland.nl/responsible-disclosure/melden-kwetsbaarheid/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "inholland.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page (NL: https://www.inholland.nl/responsible-disclosure/); Wall of Fame (±31 names); discretionary token rewards; response 5 workdays; confirm safe-harbor wording directly in a browser",
+      "id": "halaman responsible disclosure resmi (NL: https://www.inholland.nl/responsible-disclosure/); Wall of Fame (±31 nama); reward token diskresioner; respons 5 hari kerja; konfirmasi redaksi safe harbor langsung di browser"
+    }
+  },
+  {
+    "id": "nl-leiden",
+    "name": "Leiden",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://gemeente.leiden.nl/responsible-disclosure-meld-een-zwakke-plek-in-onze-systemen/",
+    "policy_url": "https://gemeente.leiden.nl/responsible-disclosure-meld-een-zwakke-plek-in-onze-systemen/",
+    "contact_url": "https://gemeente.leiden.nl/formulieren/melding-van-een-beveiligingslek-of-ict-probleem/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gemeente.leiden.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; explicit safe harbor; reward ranges from a simple \"dankjewel\" to a monetary amount to be determined, for serious previously unknown issues; potentially paid; ack 1 day, assessment 3 days; the form was reported as malfunctioning when crawled",
+      "id": "halaman responsible disclosure resmi; safe harbor eksplisit; reward dari sekadar \"dankjewel\" sampai nominal uang yang ditentukan kemudian, untuk masalah serius yang belum diketahui; berpotensi berbayar; ack 1 hari, penilaian 3 hari; formulir dilaporkan sedang gangguan saat crawl"
+    }
+  },
+  {
+    "id": "nl-leiden-university",
+    "name": "Leiden University",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents",
+    "policy_url": "https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents",
+    "contact_url": null,
+    "contact_email": "abuse@leidenuniv.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "staff.universiteitleiden.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official staff page \"Report vulnerabilities in the systems\" with downloadable policy (EN PDF: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); conditional safe harbor (no legal action unless obliged by law); finder may be named in coverage; response 5 days; the leidenuniv.nl security.txt is reported expired; the staff page and policy PDF remain live",
+      "id": "halaman staf resmi \"Report vulnerabilities in the systems\" dengan kebijakan yang dapat diunduh (PDF EN: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); safe harbor bersyarat (tidak ada tindakan hukum kecuali wajib oleh hukum); penemu bisa disebut di pemberitaan; respons 5 hari; security.txt leidenuniv.nl dilaporkan kedaluwarsa; halaman staf dan PDF kebijakan tetap hidup"
+    }
+  },
+  {
+    "id": "nl-limburg-province",
+    "name": "Limburg Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.limburg.nl/publish/pages/133/beleid_responsible_disclosure_provincie_limburg_1.pdf",
+    "policy_url": "https://www.limburg.nl/publish/pages/133/beleid_responsible_disclosure_provincie_limburg_1.pdf",
+    "contact_url": null,
+    "contact_email": "cert@prvlimburg.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "limburg.nl"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official provincial responsible-disclosure policy (PDF; parent page https://www.limburg.nl/algemeen/informatieveiligheid/); explicit safe harbor; name mentioned on consent; ack 1 day, assessment 5 days",
+      "id": "kebijakan responsible disclosure resmi provinsi (PDF; halaman induk https://www.limburg.nl/algemeen/informatieveiligheid/); safe harbor eksplisit; nama disebut atas persetujuan; ack 1 hari, penilaian 5 hari"
+    }
+  },
+  {
+    "id": "nl-maasdriel",
+    "name": "Maasdriel",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.maasdriel.nl/inwoner-en-ondernemer/privacy/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.maasdriel.nl/inwoner-en-ondernemer/privacy/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "info@maasdriel.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "maasdriel.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD page (English version available); explicit safe harbor; valid reports nominated for the IBD Hall of Fame; discretionary reward; ack 1 workday; no public finder list",
+      "id": "halaman CVD resmi (versi Inggris tersedia); safe harbor eksplisit; laporan valid dinominasikan ke Hall of Fame IBD; reward diskresioner; ack 1 hari kerja; tanpa daftar penemu publik"
+    }
+  },
+  {
+    "id": "nl-mmc",
+    "name": "MMC",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.mmc.nl/disclaimer/responsible-disclosure/",
+    "policy_url": "https://www.mmc.nl/disclaimer/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mmc.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (1 name in 2026; pseudonyms allowed); response within 2 weeks; ⚠️ hospital/patient data; encrypted-zip password by Dutch phone; propose PGP alternative in first email",
+      "id": "Hall of Fame (1 nama pada 2026; pseudonim boleh); respons dalam 2 minggu; ⚠️ data rumah sakit/pasien; password zip terenkripsi via telepon Belanda; usulkan alternatif PGP di email pertama"
+    }
+  },
+  {
+    "id": "nl-moerdijk",
+    "name": "Moerdijk",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://werkenbij.moerdijk.nl/responsible-disclosure/",
+    "policy_url": "https://werkenbij.moerdijk.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "erkenbij.moerdijk.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page (hosted on the werkenbij subdomain); explicit safe harbor; Hall of Fame on request; discretionary reward; response 5 days; strict scope (long in/out-of-scope list, automated scanning without consultation prohibited, no publication within 30 days after fix without written permission)",
+      "id": "halaman responsible disclosure resmi (di subdomain werkenbij); safe harbor eksplisit; Hall of Fame atas permintaan; reward diskresioner; respons 5 hari; scope ketat (daftar in/out-of-scope panjang, scan otomatis tanpa konsultasi dilarang, publikasi tidak boleh <30 hari setelah perbaikan tanpa izin tertulis)"
+    }
+  },
+  {
+    "id": "nl-netherlands-dutch-tax-fiod-toeslagen-cvd",
+    "name": "Netherlands; Dutch Tax / FIOD / Toeslagen CVD",
+    "country_code": "NL",
+    "category": "national_government",
+    "official_url": "https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure",
+    "policy_url": "https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "belastingdienst.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF; best reports may get a letter or Tax Trophy",
+      "id": "HoF; laporan terbaik bisa menerima surat atau Trofi Pajak"
+    }
+  },
+  {
+    "id": "nl-netherlands-ncsc-nl-cvd",
+    "name": "Netherlands; NCSC-NL CVD",
+    "country_code": "NL",
+    "category": "national_government",
+    "official_url": "https://www.ncsc.nl/en/services/report-a-vulnerability",
+    "policy_url": "https://www.ncsc.nl/en/services/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "annual Wall of Fame; t-shirt to gift certificate for serious findings; possible CVE",
+      "id": "Wall of Fame tahunan; kaos s.d. gift certificate untuk temuan serius; kemungkinan CVE"
+    }
+  },
+  {
+    "id": "nl-noord-brabant-province",
+    "name": "Noord-Brabant Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/",
+    "policy_url": "https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/",
+    "contact_url": null,
+    "contact_email": "informatiebeveiliging@brabant.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brabant.nl"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official provincial responsible-disclosure page; explicit safe harbor; finder may be named; ack 2 days, response 5 days, fix ≤90 days",
+      "id": "halaman responsible disclosure resmi provinsi; safe harbor eksplisit; penemu bisa disebut; ack 2 hari, respons 5 hari, perbaikan ≤90 hari"
+    }
+  },
+  {
+    "id": "nl-noord-holland-province",
+    "name": "Noord-Holland Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure",
+    "policy_url": "https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "noord-holland.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming by agreement; fastest: ack ≤1 day, assessment ≤3 days, fix ≤90 days",
+      "id": "nama penemu atas kesepakatan; tercepat: ack ≤1 hari, penilaian ≤3 hari, perbaikan ≤90 hari"
+    }
+  },
+  {
+    "id": "nl-omgevingsdienst-zuidoost-brabant",
+    "name": "Omgevingsdienst Zuidoost-Brabant",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://odzob.nl/file-download/download/public/2962",
+    "policy_url": "https://odzob.nl/file-download/download/public/2962",
+    "contact_url": null,
+    "contact_email": "digitaleveiligheid@odzob.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "odzob.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD document (PDF) of the regional environmental service; explicit safe harbor; name mentioned on consent; ack 3 days, assessment 5 days, fix target ≤30 days",
+      "id": "dokumen CVD resmi (PDF) dinas lingkungan regional; safe harbor eksplisit; nama disebut atas persetujuan; ack 3 hari, penilaian 5 hari, target perbaikan ≤30 hari"
+    }
+  },
+  {
+    "id": "nl-omroep-gelderland",
+    "name": "Omroep Gelderland",
+    "country_code": "NL",
+    "category": "passive_channel",
+    "official_url": "https://www.gld.nl",
+    "policy_url": "https://www.gld.nl",
+    "contact_url": null,
+    "contact_email": "privacy@gld.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gld.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": "Official policy URL unverified on main domain; directory listings suggest full safe harbor.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "pending verification of official responsible disclosure policy URL",
+      "id": "menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi"
+    }
+  },
+  {
+    "id": "nl-ov-chipkaart-translink",
+    "name": "OV-chipkaart / Translink",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.ov-chipkaart.nl/en/responsible-disclocure",
+    "policy_url": "https://www.ov-chipkaart.nl/en/responsible-disclocure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ov-chipkaart.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (23 names); first response ≤2 workdays; discretionary \"appropriate reward\" token for first reporter (no payout table; treat as unpaid + token); station/vehicle equipment out of scope",
+      "id": "Hall of Fame (23 nama); respons awal ≤2 hari kerja; token \"appropriate reward\" diskresioner untuk pelapor pertama (tanpa tabel payout; perlakukan tanpa bayaran + token); peralatan stasiun/kendaraan di luar scope"
+    }
+  },
+  {
+    "id": "nl-overbetuwe",
+    "name": "Overbetuwe",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure",
+    "policy_url": "https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "overbetuwe.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; explicit safe harbor; reward is a typical Overbetuwe present (\"presentje\"); no name-mention or Hall of Fame promised; response 5 days",
+      "id": "halaman responsible disclosure resmi; safe harbor eksplisit; reward berupa hadiah khas Overbetuwe (\"presentje\"); tidak ada janji penyebutan nama/Hall of Fame; respons 5 hari"
+    }
+  },
+  {
+    "id": "nl-overijssel-province",
+    "name": "Overijssel Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.overijssel.nl/over-overijssel/informatiebeveiliging",
+    "policy_url": "https://www.overijssel.nl/over-overijssel/informatiebeveiliging",
+    "contact_url": null,
+    "contact_email": "informatiebeveiliging@overijssel.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "overijssel.nl"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Informatiebeveiliging\" page (canonical security.txt: https://overijssel.nl/.well-known/security.txt); open the CVD section in a browser to read full details and confirm safe-harbor wording before active testing",
+      "id": "halaman resmi \"Informatiebeveiliging\" (security.txt kanonis: https://overijssel.nl/.well-known/security.txt); buka bagian CVD di browser untuk membaca detail lengkap dan mengonfirmasi redaksi safe harbor sebelum uji aktif"
+    }
+  },
+  {
+    "id": "nl-port-of-amsterdam",
+    "name": "Port of Amsterdam",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement",
+    "policy_url": "https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portofamsterdam.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming in public info; response ≤5 workdays; detailed out-of-scope list; scanner output without PoC rejected",
+      "id": "penyebutan penemu dalam info publik; respons ≤5 hari kerja; daftar out-of-scope rinci; output scanner tanpa PoC ditolak"
+    }
+  },
+  {
+    "id": "nl-port-of-rotterdam-authority",
+    "name": "Port of Rotterdam Authority",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.portofrotterdam.com/en/responsible-disclosure",
+    "policy_url": "https://www.portofrotterdam.com/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portofrotterdam.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming in public info + HoF section (appears empty; verify visually); response ≤5 workdays; confirm the reporting channel directly on the live page; critical infrastructure; public web only",
+      "id": "penyebutan penemu dalam info publik + bagian HoF (tampak kosong; cek visual); respons ≤5 hari kerja; konfirmasi kanal laporan langsung di halaman resmi; infrastruktur kritis; web publik saja"
+    }
+  },
+  {
+    "id": "nl-portbase",
+    "name": "Portbase",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.portbase.com/en/responsible-disclosure/",
+    "policy_url": "https://www.portbase.com/en/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portbase.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming in vuln news if desired; policy effective 14 Aug 2026 (very new, quiet); ack ≤3 workdays; Rotterdam-Amsterdam port community platform",
+      "id": "penyebutan penemu dalam pemberitaan bila diinginkan; kebijakan efektif 14 Agu 2026 (sangat baru, sepi); ack ≤3 hari kerja; platform komunitas pelabuhan Rotterdam-Amsterdam"
+    }
+  },
+  {
+    "id": "nl-radboud-university",
+    "name": "Radboud University",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability",
+    "policy_url": "https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ru.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming in public info; contact CERT before active scanning",
+      "id": "nama penemu di info publik; kontak CERT dulu sebelum scanning aktif"
+    }
+  },
+  {
+    "id": "nl-rid-utrecht",
+    "name": "RID Utrecht",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.rid-utrecht.nl/responsible-disclosure/",
+    "policy_url": "https://www.rid-utrecht.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "servicedesk@rid-utrecht.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rid-utrecht.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; explicit safe harbor; a fitting reward for every report of a previously unknown issue; name mentioned on consent; single door for many Utrecht-region municipalities; ack 1 day, assessment 3 days",
+      "id": "halaman responsible disclosure resmi; safe harbor eksplisit; reward yang pantas untuk setiap laporan masalah yang belum diketahui; nama disebut atas persetujuan; satu pintu untuk banyak gemeente regio Utrecht; ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-roc-midden-nederland",
+    "name": "ROC Midden Nederland",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.rocmn.nl/responsible-disclosure-en",
+    "policy_url": "https://www.rocmn.nl/responsible-disclosure-en",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rocmn.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder credit + HoF; reply ≤3 days; discretionary reward possible",
+      "id": "kredit penemu + HoF; balasan ≤3 hari; reward diskresioner mungkin"
+    }
+  },
+  {
+    "id": "nl-rotterdam",
+    "name": "Rotterdam",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.rotterdam.nl/responsible-disclosure",
+    "policy_url": "https://www.rotterdam.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rotterdam.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming in vuln news if desired; anonymous possible",
+      "id": "nama penemu dalam pemberitaan bila diinginkan; anonim bisa"
+    }
+  },
+  {
+    "id": "nl-royal-schiphol-group",
+    "name": "Royal Schiphol Group",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/",
+    "policy_url": "https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "schiphol.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (2026: 6 names/9 notifications; entries removed after 2 years; screenshot for your records); ack ≤5 workdays, 90-day fix target; stop researching once a flaw is found",
+      "id": "Hall of Fame (2026: 6 nama/9 notifikasi; entri dihapus setelah 2 tahun; ambil tangkapan layar); ack ≤5 hari kerja, target perbaikan 90 hari; berhenti meneliti begitu menemukan celah"
+    }
+  },
+  {
+    "id": "nl-s-dwest-frysl-n",
+    "name": "Súdwest-Fryslân",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://sudwestfryslan.nl/responsible-disclosure/",
+    "policy_url": "https://sudwestfryslan.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sudwestfryslan.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "official HoF still empty; ack 1 workday, assessment 3 days",
+      "id": "HoF resmi masih kosong; ack 1 hari kerja, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-saxion",
+    "name": "Saxion",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "saxion.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF (4 names); 5-day response; confirm contact email on the official page",
+      "id": "HoF (4 nama); respons 5 hari; konfirmasi email kontak di halaman resmi"
+    }
+  },
+  {
+    "id": "nl-stedin",
+    "name": "Stedin",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english",
+    "policy_url": "https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stedin.net"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public resolved-vulns list with finder names + LinkedIn/X (60+ entries since 2017; more competitive); response ≤5 workdays; submit via Zerocopter (check platform terms live)",
+      "id": "daftar publik kerentanan teratasi dengan nama penemu + LinkedIn/X (60+ entri sejak 2017; lebih kompetitif); respons ≤5 hari kerja; kirim via Zerocopter (cek syarat platform live)"
+    }
+  },
+  {
+    "id": "nl-surf",
+    "name": "SURF",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.surf.nl/en/hall-of-fame-0",
+    "policy_url": "https://www.surf.nl/en/hall-of-fame-0",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "surf.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Tiered Hall of Fame page for coordinated vulnerability disclosure reporters.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SURF cooperative coordinated vulnerability disclosure Hall of Fame with LinkedIn profile links.",
+      "id": "Hall of Fame pengungkapan kerentanan terkoordinasi koperasi SURF dengan tautan profil LinkedIn."
+    }
+  },
+  {
+    "id": "nl-taxi2airport-transferz",
+    "name": "Taxi2Airport / Transferz",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.taxi2airport.com/responsible-disclosure",
+    "policy_url": "https://www.taxi2airport.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "taxi2airport.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming in public info; response ≤10 workdays; policy updated May 2026, monetary rewards discontinued",
+      "id": "penyebutan penemu dalam info publik; respons ≤10 hari kerja; kebijakan diperbarui Mei 2026, reward uang dihentikan"
+    }
+  },
+  {
+    "id": "nl-tilburg",
+    "name": "Tilburg",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.tilburg.nl/proclaimer/responsible-disclosure/",
+    "policy_url": "https://www.tilburg.nl/proclaimer/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tilburg.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page (disclaimer section); no safe-harbor promise (confidentiality only); reward is a typical Tilburg present (\"presentje\"); response 5 days; check form access without DigiD",
+      "id": "halaman responsible disclosure resmi (bagian disclaimer); tanpa janji safe harbor (hanya kerahasiaan); reward berupa hadiah khas Tilburg (\"presentje\"); respons 5 hari; cek akses formulir tanpa DigiD"
+    }
+  },
+  {
+    "id": "nl-tilburg-university",
+    "name": "Tilburg University",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf",
+    "policy_url": "https://www.Tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tilburguniversity.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "disclosure-publication mention; XSS explicitly accepted",
+      "id": "penyebutan di publikasi disclosure; XSS eksplisit diterima"
+    }
+  },
+  {
+    "id": "nl-tu-delft",
+    "name": "TU Delft",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities",
+    "policy_url": "https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities",
+    "contact_url": null,
+    "contact_email": "abuse@tudelft.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tudelft.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure page; no legal action for compliant reports (the Public Prosecution Service retains its own right to prosecute); Hall of Fame after a valid, serious report; very busy HoF (115+ entries), competitive; response ≤3 workdays; not an invitation for active scanning; detailed out-of-scope list (404s, clickjacking, SPF/DKIM/DMARC, outdated versions without PoC); \"beg bounty\" reports are not processed",
+      "id": "halaman responsible disclosure resmi; tidak ada tindakan hukum untuk laporan yang patuh (Openbaar Ministerie tetap berhak menuntut sendiri); Hall of Fame setelah laporan valid dan serius; HoF sangat ramai (115+ entri), kompetitif; respons ≤3 hari kerja; bukan undangan scan aktif; daftar out-of-scope rinci (404, clickjacking, SPF/DKIM/DMARC, versi usang tanpa PoC); laporan \"beg bounty\" tidak diproses"
+    }
+  },
+  {
+    "id": "nl-tu-e-eindhoven",
+    "name": "TU/e Eindhoven",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure",
+    "policy_url": "https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tue.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF with profile links; 5-7 workday response; 6 reporters/10 reports in 2026",
+      "id": "HoF bertautan profil; respons 5-7 hari kerja; 6 pelapor/10 laporan pada 2026"
+    }
+  },
+  {
+    "id": "nl-university-of-amsterdam",
+    "name": "University of Amsterdam",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html",
+    "policy_url": "https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uva.nl"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "token gift cards; HoF (4 names); verify Zerocopter terms",
+      "id": "token gift cards; HoF (4 nama); verifikasi syarat Zerocopter"
+    }
+  },
+  {
+    "id": "nl-university-of-groningen",
+    "name": "University of Groningen",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure",
+    "policy_url": "https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rug.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF place possible; response ≤5 workdays",
+      "id": "tempat HoF mungkin; respons ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-university-of-twente",
+    "name": "University of Twente",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.utwente.nl/en/cyber-safety/responsible/",
+    "policy_url": "https://www.utwente.nl/en/cyber-safety/responsible/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "utwente.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF + profile link; response ≤5 workdays; reproduction steps must be in email body (PDF/DOC attachments discarded)",
+      "id": "HoF + tautan profil; respons ≤5 hari kerja; langkah reproduksi wajib di body email (lampiran PDF/DOC dibuang)"
+    }
+  },
+  {
+    "id": "nl-utrecht-province",
+    "name": "Utrecht Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.provincie-utrecht.nl/responsible-disclosure",
+    "policy_url": "https://www.provincie-utrecht.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "cvd@provincie-utrecht.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "provincie-utrecht.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official provincial responsible-disclosure page; no explicit safe-harbor promise (legal steps reserved when conditions are breached); finder may be named; ack 1 day, assessment 3 days",
+      "id": "halaman responsible disclosure resmi provinsi; tanpa janji safe harbor eksplisit (langkah hukum dicadangkan bila syarat dilanggar); penemu boleh disebut namanya; ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-utrecht-university",
+    "name": "Utrecht University",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure",
+    "policy_url": "https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uu.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF + possible CISO letter; 5-day response; pseudonyms allowed",
+      "id": "HoF + peluang surat CISO; respons 5 hari; pseudonim boleh"
+    }
+  },
+  {
+    "id": "nl-van-gogh-museum",
+    "name": "Van Gogh Museum",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vangoghmuseum.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Amsterdam museum. Detailed report template requested (URL, type, steps, risk). No malware, no data copying/altering/deleting. No participant limit.",
+      "id": "Museum Amsterdam. Diminta templat laporan rinci (URL, tipe, langkah, risiko). Tanpa malware, tanpa menyalin/mengubah/menghapus data. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "nl-veenendaal",
+    "name": "Veenendaal",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden",
+    "policy_url": "https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden",
+    "contact_url": null,
+    "contact_email": "cvd@veenendaal.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "veenendaal.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Kwetsbaarheid melden\" page: no legal steps when conditions are met; valid reports get a name mention in the municipality's own Hall of Fame; first assessment ≤5 workdays",
+      "id": "halaman resmi \"Kwetsbaarheid melden\": tidak ada langkah hukum bila syarat terpenuhi; laporan valid mendapat penyebutan nama di Hall of Fame gemeente sendiri; penilaian pertama ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-veere",
+    "name": "Veere",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.veere.nl/coordinated-vulnerability-disclosure-veere",
+    "policy_url": "https://www.veere.nl/coordinated-vulnerability-disclosure-veere",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "veere.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public Bedankpagina proves credit is given (12 entries, last Jan 2024; quiet queue); ack 1 workday",
+      "id": "Bedankpagina publik membuktikan kredit diberikan (12 entri, terakhir Jan 2024; antrean sepi); ack 1 hari kerja"
+    }
+  },
+  {
+    "id": "nl-veiligheidsregio-ijsselland",
+    "name": "Veiligheidsregio IJsselland",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.vrijsselland.nl/kwetsbaarheid-melden/",
+    "policy_url": "https://www.vrijsselland.nl/kwetsbaarheid-melden/",
+    "contact_url": null,
+    "contact_email": "info@vrijsselland.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vrijsselland.nl"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Kwetsbaarheid melden\" page; explicit safe harbor (no criminal complaint or civil case for compliant reports); explicitly never a financial reward; valid reporters are listed in the Hall of Fame for at least a year (one name recorded); anonymous reporting possible; reaction ≤4 weeks; 60-day disclosure guideline",
+      "id": "halaman resmi \"Kwetsbaarheid melden\"; safe harbor eksplisit (tidak ada laporan pidana atau perkara perdata untuk laporan yang patuh); eksplisit tidak pernah reward finansial; pelapor valid dimuat di Hall of Fame minimal setahun (satu nama tercatat); pelaporan anonim bisa; reaksi ≤4 minggu; pedoman disclosure 60 hari"
+    }
+  },
+  {
+    "id": "nl-veiligheidsregio-rotterdam-rijnmond",
+    "name": "Veiligheidsregio Rotterdam-Rijnmond",
+    "country_code": "NL",
+    "category": "passive_channel",
+    "official_url": "https://vr-rr.nl/contact/",
+    "policy_url": "https://vr-rr.nl/contact/",
+    "contact_url": null,
+    "contact_email": "info@vr-rr.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vr-rr.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "safety region; recognition not promised; passive findings fit best",
+      "id": "regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok"
+    }
+  },
+  {
+    "id": "nl-veiligheidsregio-zeeland",
+    "name": "Veiligheidsregio Zeeland",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden",
+    "policy_url": "https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden",
+    "contact_url": null,
+    "contact_email": "security@vrzeeland.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "veiligheidsregiozeeland.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Melden kwetsbaarheden\" page; no explicit safe harbor (abuse may lead to a police report; explicitly not an invitation for active scanning); no recognition promised; contact back ≤2 workdays",
+      "id": "halaman resmi \"Melden kwetsbaarheden\"; tanpa safe harbor eksplisit (penyalahgunaan dapat berujung laporan polisi; eksplisit bukan undangan scan aktif); tanpa janji pengakuan; kontak balik ≤2 hari kerja"
+    }
+  },
+  {
+    "id": "nl-velsen",
+    "name": "Velsen",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.velsen.nl/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.velsen.nl/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "kwetsbaarheden@velsen.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "velsen.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD page; explicit safe harbor; discretionary reward for serious, previously unknown issues; ack 3 workdays; report subject \"Kwetsbaarheidsmelding\"",
+      "id": "halaman CVD resmi; safe harbor eksplisit; reward diskresioner untuk masalah serius yang belum diketahui; ack 3 hari kerja; subjek laporan \"Kwetsbaarheidsmelding\""
+    }
+  },
+  {
+    "id": "nl-vu-amsterdam",
+    "name": "VU Amsterdam",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center",
+    "policy_url": "https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vu.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Heb je je aan onderstaande voorwaarden gehouden, dan ondernemen wij geen juridische stappen tegen je. Het Openbaar Ministerie heeft echter altijd het recht om zelf te beslissen of het je strafrechtelijk vervolgt.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure policy with prosecutor caveat and Hall of Fame.",
+      "id": "Kebijakan pengungkapan kerentanan terkoordinasi dengan catatan jaksa penuntut dan Hall of Fame."
+    }
+  },
+  {
+    "id": "nl-wageningen-wur",
+    "name": "Wageningen WUR",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure",
+    "policy_url": "https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ur.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF (23 entries in 2026); responsive, more competitive",
+      "id": "HoF (23 entri 2026); responsif, lebih kompetitif"
+    }
+  },
+  {
+    "id": "nl-waterschap-hollandse-delta",
+    "name": "Waterschap Hollandse Delta",
+    "country_code": "NL",
+    "category": "passive_channel",
+    "official_url": "https://www.wshd.nl/responsible-disclosure",
+    "policy_url": "https://www.wshd.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shd.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerabilities are reported through CERT-WM (Computer Emergency Response Team - Watermanagement), the sectoral CERT; the page is a referral, not a standalone testing program.",
+      "id": "Kerentanan dilaporkan melalui CERT-WM (Computer Emergency Response Team - Watermanagement), CERT sektoral; halaman ini adalah rujukan, bukan program pengujian mandiri."
+    }
+  },
+  {
+    "id": "nl-waterschap-limburg",
+    "name": "Waterschap Limburg",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/",
+    "policy_url": "https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aterschaplimburg.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder naming in vuln news if desired; ack ≤1 workday (fastest in sector); not an invitation for extensive active scanning; take exact email from live page",
+      "id": "penyebutan penemu dalam pemberitaan bila diinginkan; ack ≤1 hari kerja (tercepat di sektor); bukan undangan scanning aktif ekstensif; ambil email persis dari halaman live"
+    }
+  },
+  {
+    "id": "nl-waterschap-noorderzijlvest",
+    "name": "Waterschap Noorderzijlvest",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.noorderzijlvest.nl/responsible-disclosure",
+    "policy_url": "https://www.noorderzijlvest.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "noorderzijlvest.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"appropriate gesture\" of thanks (token, no HoF; request written credit); ack ≤3 workdays, assessment ≤7, fix target ≤60 days (software)",
+      "id": "\"gestur pantas\" terima kasih (token, tanpa HoF; minta kredit tertulis); ack ≤3 hari kerja, penilaian ≤7, target perbaikan ≤60 hari (software)"
+    }
+  },
+  {
+    "id": "nl-waterschap-rijn-en-ijssel",
+    "name": "Waterschap Rijn en IJssel",
+    "country_code": "NL",
+    "category": "passive_channel",
+    "official_url": "https://www.wrij.nl/responsible-disclosure",
+    "policy_url": "https://www.wrij.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rij.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reporting channel of the water board: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" The page does not invite active scanning and states no testing authorization or no-action guarantee.",
+      "id": "Saluran pelaporan dewan air: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" Halaman tidak mengajak pemindaian aktif dan tidak menyatakan izin pengujian atau jaminan tanpa tindakan hukum."
+    }
+  },
+  {
+    "id": "nl-webok",
+    "name": "WebOké",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.weboke.mt/report-a-vulnerability",
+    "policy_url": "https://www.weboke.mt/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eboke.mt"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public HoF (\"No entries yet\") + thank-you letter; ack 3 workdays",
+      "id": "HoF publik (\"belum ada entri\") + surat terima kasih; ack 3 hari kerja"
+    }
+  },
+  {
+    "id": "nl-windesheim-uas",
+    "name": "Windesheim UAS",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy",
+    "policy_url": "https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "CSIRT@windesheim.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "indesheim.nl"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official responsible-disclosure policy; no legal steps for compliant reports; finder named on request; anonymous/pseudonymous reporting possible; response ≤5 workdays; security.txt contact security@windesheim.nl (expires 2027-02-07)",
+      "id": "kebijakan responsible disclosure resmi; tidak ada langkah hukum untuk laporan yang patuh; penemu disebut atas permintaan; pelaporan anonim/pseudonim bisa; respons ≤5 hari kerja; kontak security.txt security@windesheim.nl (kedaluwarsa 2027-02-07)"
+    }
+  },
+  {
+    "id": "nl-zaanstad",
+    "name": "Zaanstad",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.zaanstad.nl/responsible-disclosure/",
+    "policy_url": "https://www.zaanstad.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zaanstad.nl"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "reports via Zerocopter (https://app.zerocopter.com/nl/cvd/359de5f7-50df-4d56-96d2-50bcba8065cc); explicit safe harbor; explicitly no rewards; public recognition considered per case; response 5 days",
+      "id": "laporan via Zerocopter (https://app.zerocopter.com/nl/cvd/359de5f7-50df-4d56-96d2-50bcba8065cc); safe harbor eksplisit; eksplisit tanpa reward; pengakuan publik dipertimbangkan per kasus; respons 5 hari"
+    }
+  },
+  {
+    "id": "nl-zaltbommel",
+    "name": "Zaltbommel",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.zaltbommel.nl/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.zaltbommel.nl/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "info@zaltbommel.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zaltbommel.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD page promises no legal consequences when conditions are met; valid reports are nominated for the IBD Hall of Fame; discretionary reward (thank-you/t-shirt/gift card); ack 1 workday; no public finder list",
+      "id": "halaman CVD resmi menjanjikan tidak ada konsekuensi hukum bila syarat terpenuhi; laporan valid dinominasikan ke Hall of Fame IBD; reward diskresioner (dankjewel/t-shirt/cadeaubon); ack 1 hari kerja; tanpa daftar penemu publik"
+    }
+  },
+  {
+    "id": "nl-zeeland-province",
+    "name": "Zeeland Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.zeeland.nl/responsible-disclosure",
+    "policy_url": "https://www.zeeland.nl/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "servicedesk@zeeland.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zeeland.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official provincial responsible-disclosure page; explicit safe harbor; discretionary relationship gift (\"relatiegeschenk\"); no name mention promised; fix ≤60 days; report generally first, then a secure upload link follows",
+      "id": "halaman responsible disclosure resmi provinsi; safe harbor eksplisit; hadiah relasi diskresioner (\"relatiegeschenk\"); tanpa janji penyebutan nama; perbaikan ≤60 hari; laporan umum dulu, lalu tautan upload aman menyusul"
+    }
+  },
+  {
+    "id": "nl-zuid-holland-province",
+    "name": "Zuid-Holland Province",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.zuid-holland.nl/algemeen/coordinated-vulnerable-disclosure-english/",
+    "policy_url": "https://www.zuid-holland.nl/algemeen/coordinated-vulnerable-disclosure-english/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zuid-holland.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no claims if conditions met; reply ≤5 workdays",
+      "id": "tanpa tuntutan bila syarat dipenuhi; balasan ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "nl-zutphen",
+    "name": "Zutphen",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://zutphen.nl/privacy/coordinated-vulnerability-disclosure",
+    "policy_url": "https://zutphen.nl/privacy/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zutphen.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official CVD page; explicit safe harbor; name mentioned on consent (not a Hall of Fame); ack 1 day, assessment 5 days",
+      "id": "halaman CVD resmi; safe harbor eksplisit; nama disebut atas persetujuan (bukan Hall of Fame); ack 1 hari, penilaian 5 hari"
+    }
+  },
+  {
+    "id": "nl-zuyd",
+    "name": "Zuyd",
+    "country_code": "NL",
+    "category": "university",
+    "official_url": "https://www.zuyd.nl/en/responsible-disclosure",
+    "policy_url": "https://www.zuyd.nl/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zuyd.nl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "annual HoF; ack 1 day, assessment 3 days",
+      "id": "HoF tahunan; ack 1 hari, penilaian 3 hari"
+    }
+  },
+  {
+    "id": "nl-zwolle",
+    "name": "Zwolle",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://www.zwolle.nl/kwetsbaarheid-melden",
+    "policy_url": "https://www.zwolle.nl/kwetsbaarheid-melden",
+    "contact_url": null,
+    "contact_email": "security@zwolle.nl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zwolle.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "English page https://www.zwolle.nl/report-vulnerability-cvd; explicit safe harbor; finder named on request; discretionary reward; ack 2 days, assessment 5 days",
+      "id": "halaman Inggris https://www.zwolle.nl/report-vulnerability-cvd; safe harbor eksplisit; penemu disebut atas permintaan; reward diskresioner; ack 2 hari, penilaian 5 hari"
+    }
+  }
+]

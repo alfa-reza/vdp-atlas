@@ -1,0 +1,74 @@
+[
+  {
+    "id": "zm-devosec",
+    "name": "Devosec",
+    "country_code": "ZM",
+    "category": "company",
+    "official_url": "https://www.devosec.com/security",
+    "policy_url": "https://www.devosec.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "devosec.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ack 3 workdays; client systems need client written permission",
+      "id": "tanpa pengakuan yang dijanjikan; ack 3 hari kerja; sistem klien memerlukan izin tertulis klien"
+    }
+  },
+  {
+    "id": "zm-zcsa-cirt",
+    "name": "ZCSA CIRT",
+    "country_code": "ZM",
+    "category": "national_government",
+    "official_url": "https://www.csa.gov.zm/cirt",
+    "policy_url": "https://www.csa.gov.zm/cirt",
+    "contact_url": null,
+    "contact_email": "incidents@csa.gov.zm",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csa.gov.zm"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. formal Vulnerability Coordination service: when researchers or the public discover vulnerabilities in Zambian systems, ZCSA facilitates responsible disclosure as a trusted intermediary with the affected organisation; incidents@csa.gov.zm",
+      "id": "Terbuka untuk peneliti internasional. layanan Vulnerability Coordination formal: bila peneliti atau publik menemukan kerentanan di sistem Zambia, ZCSA memfasilitasi responsible disclosure sebagai perantara tepercaya dengan organisasi terdampak; incidents@csa.gov.zm"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "sr-sur-csirt",
+    "name": "SUR-CSIRT",
+    "country_code": "SR",
+    "category": "passive_channel",
+    "official_url": "https://csirt.sr/contact/",
+    "policy_url": "https://csirt.sr/contact/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.sr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CSIRT contact form for cybercrime/incident reports. The site says the platform is still being built. No VDP terms, scope, safe harbor or recognition are published.",
+      "id": "Formulir kontak CSIRT nasional untuk laporan kejahatan siber/insiden. Situs menyatakan platform masih dibangun. Tidak ada ketentuan VDP, cakupan, safe harbor, atau pengakuan."
+    }
+  }
+]

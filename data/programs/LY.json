@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ly-nissa-libyacert",
+    "name": "NISSA / LibyaCERT",
+    "country_code": "LY",
+    "category": "passive_channel",
+    "official_url": "https://nissa.gov.ly/en/",
+    "policy_url": "https://nissa.gov.ly/en/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nissa.gov.ly"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ⚠️ conflict context, no report channel on homepage; weak passive fallback only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; ⚠️ konteks konflik, tanpa kanal laporan di homepage; cadangan pasif lemah saja; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ly-otit",
+    "name": "OTIT",
+    "country_code": "LY",
+    "category": "company",
+    "official_url": "https://otit.ly/ar/responsible-disclosure/",
+    "policy_url": "https://otit.ly/ar/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "otit.ly"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary thanks only; explicitly no monetary reward; ⚠️ conflict context; get written authorization by email first, minimal PoC",
+      "id": "terima kasih diskresioner saja; eksplisit tanpa reward uang; ⚠️ konteks konflik; minta otorisasi tertulis via email dulu, PoC minimal"
+    }
+  }
+]

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "ec-cedia-csirt",
+    "name": "CEDIA CSIRT",
+    "country_code": "EC",
+    "category": "passive_channel",
+    "official_url": "https://www.investigacionsalud.gob.ec/socializacion-de-servicios/",
+    "policy_url": "https://www.investigacionsalud.gob.ec/socializacion-de-servicios/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "investigacionsalud.gob.ec"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; university-network CSIRT for member institutions; coordination referral only, with asset-owner permission",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; CSIRT jaringan universitas untuk institusi anggota; hanya rujukan koordinasi, dengan izin pemilik aset"
+    }
+  },
+  {
+    "id": "ec-ecucert",
+    "name": "EcuCERT",
+    "country_code": "EC",
+    "category": "passive_channel",
+    "official_url": "http://www.ecucert.gob.ec/rfc2350/",
+    "policy_url": "http://www.ecucert.gob.ec/rfc2350/",
+    "contact_url": null,
+    "contact_email": "incidente@ecucert.gob.ec",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ecucert.gob.ec"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; incidente@ecucert.gob.ec; cybersecurity guidelines require explicit consent for testing; permission-first absolute",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; incidente@ecucert.gob.ec; pedoman siber mensyaratkan persetujuan eksplisit; permission-first mutlak"
+    }
+  },
+  {
+    "id": "ec-miboleto-ec",
+    "name": "MiBoleto.ec",
+    "country_code": "EC",
+    "category": "company",
+    "official_url": "https://www.miboleto.ec/uso-aceptable",
+    "policy_url": "https://www.miboleto.ec/uso-aceptable",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "miboleto.ec"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing",
+      "id": "tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; pedoman keamanan digital mensyaratkan persetujuan eksplisit untuk pengujian"
+    }
+  },
+  {
+    "id": "ec-uta",
+    "name": "UTA",
+    "country_code": "EC",
+    "category": "passive_channel",
+    "official_url": "https://uta.edu.ec/seguridad-de-la-informacion/",
+    "policy_url": "https://uta.edu.ec/seguridad-de-la-informacion/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uta.edu.ec"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ digital security guidelines require explicit consent; ask first",
+      "id": "⚠️ Pedoman keamanan digital mewajibkan persetujuan tegas; tanya dulu"
+    }
+  },
+  {
+    "id": "ec-utpl",
+    "name": "UTPL",
+    "country_code": "EC",
+    "category": "subnational_government",
+    "official_url": "https://csirt.utpl.edu.ec/vulnerabilidades",
+    "policy_url": "https://csirt.utpl.edu.ec/vulnerabilidades",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.utpl.edu.ec"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "get written permission before active testing",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UTPL CSIRT vulnerability disclosure page requiring prior authorization for active testing.",
+      "id": "Halaman pengungkapan kerentanan CSIRT UTPL yang memerlukan otorisasi sebelumnya untuk pengujian aktif."
+    }
+  }
+]

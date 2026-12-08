@@ -1,0 +1,38 @@
+[
+  {
+    "id": "na-nam-csirt",
+    "name": "NAM-CSIRT",
+    "country_code": "NA",
+    "category": "national_government",
+    "official_url": "https://nam-csirt.na/wp-content/uploads/2024/12/NAMCSIRT-Disclosure-Policy-2.pdf",
+    "policy_url": "https://nam-csirt.na/wp-content/uploads/2024/12/NAMCSIRT-Disclosure-Policy-2.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nam-csirt.na"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official Vulnerability Coordination and Disclosure Policy (effective 12 Sep 2025): NAM-CSIRT acts as a CVE Numbering Authority, accepts reports from researchers/users/organisations, ack ≤5 workdays, coordinates remediation, publishes advisories with CVE IDs after patch (~120 days); product/vendor coordination, not permission to test government sites",
+      "id": "Terbuka untuk peneliti internasional. kredit CVE sebagai CNA (kebijakan disclosure efektif 12 Sep 2025, CNA terdaftar MITRE); kebijakan CVD formal (ack ≤5 hari kerja, disclosure terkoordinasi ±120 hari); koordinasi produk/vendor, bukan izin menguji situs pemerintah"
+    }
+  }
+]

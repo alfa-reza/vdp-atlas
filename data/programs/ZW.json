@@ -1,0 +1,38 @@
+[
+  {
+    "id": "zw-zorithal",
+    "name": "Zorithal",
+    "country_code": "ZW",
+    "category": "passive_channel",
+    "official_url": "https://zorithal.com/security",
+    "policy_url": "https://zorithal.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zorithal.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ No testing authorization; written permission first / channel not yet active. no recognition promised; page expressly grants no testing authorization; passive-findings channel",
+      "id": "⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. tanpa pengakuan yang dijanjikan; halaman secara eksplisit tidak memberi otorisasi pengujian; kanal temuan pasif"
+    }
+  }
+]

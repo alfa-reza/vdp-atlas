@@ -1,0 +1,115 @@
+[
+  {
+    "id": "is-cert-is",
+    "name": "CERT-IS",
+    "country_code": "IS",
+    "category": "passive_channel",
+    "official_url": "https://island.is/en/report-security-incidents-to-cert-is",
+    "policy_url": "https://island.is/en/report-security-incidents-to-cert-is",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "island.is"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "IS"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "report form requires Icelandic eID",
+      "id": "formulir laporan membutuhkan eID Islandia"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "is is the fallback). Incident channel for telecom operators + ministries; no CVD policy or safe harbor; passive-findings channel",
+      "id": "is membutuhkan eID Islandia; cert@cert.is adalah satu-satunya jalur cadangan, tanpa pengakuan yang dijanjikan; konstituensi operator telekomunikasi + kementerian; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "is-defend-iceland-hackpod-vdp",
+    "name": "Defend Iceland / Hackpod VDP",
+    "country_code": "IS",
+    "category": "company",
+    "official_url": "https://vdp.defendiceland.is/onboarding/",
+    "policy_url": "https://vdp.defendiceland.is/onboarding/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vdp.defendiceland.is"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "per-program recognition; free VDP tier with published security policy + safe harbor template for participating Icelandic SMEs/government bodies; enumerate the program list and foreign eligibility in the portal before touching any target; avoid participating banks at first; project funding ended 21 Oct 2026; check continuation",
+      "id": "pengakuan per program; tier VDP gratis dengan kebijakan keamanan + templat safe harbor terpublikasi untuk SME/badan pemerintah Islandia peserta; enumerasi daftar program dan kelayakan asing di portal sebelum menyentuh target apa pun; hindari bank peserta pada awal; pendanaan proyek berakhir 21 Okt 2026; cek kelanjutan"
+    }
+  },
+  {
+    "id": "is-isnic-is-registry",
+    "name": "ISNIC; .is registry",
+    "country_code": "IS",
+    "category": "company",
+    "official_url": "https://www.isnic.is/en/about/disclosure",
+    "policy_url": "https://www.isnic.is/en/about/disclosure",
+    "contact_url": null,
+    "contact_email": "isnic@isnic.is",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "isnic.is"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first",
+      "id": "kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); isnic@isnic.is; temuan pasif/minimal saja, koordinasikan linimasa dulu"
+    }
+  }
+]

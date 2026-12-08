@@ -1,0 +1,39 @@
+[
+  {
+    "id": "az-cert-gov-az",
+    "name": "CERT.GOV.AZ",
+    "country_code": "AZ",
+    "category": "passive_channel",
+    "official_url": "https://cert.gov.az",
+    "policy_url": "https://cert.gov.az",
+    "contact_url": null,
+    "contact_email": "info@cert.gov.az",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gov.az"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; hotline 1654; government testing only inside Qarabug rounds (see PAID); passive-findings channel. Identity note: this is CERT.GOV.AZ (FIRST-listed team, info@cert.gov.az); distinct from CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), which this entry previously conflated",
+      "id": "tanpa pengakuan yang dijanjikan; hotline 1654; pengujian pemerintah hanya di dalam putaran Qarabug (lihat PAID); kanal temuan pasif. Catatan identitas: ini CERT.GOV.AZ (tim tercantum di FIRST, info@cert.gov.az); berbeda dari CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), yang sebelumnya tercampur di entri ini"
+    }
+  }
+]

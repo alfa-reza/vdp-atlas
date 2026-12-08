@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ge-bitsec",
+    "name": "Bitsec",
+    "country_code": "GE",
+    "category": "company",
+    "official_url": "https://bitsec.ge/responsible-disclosure",
+    "policy_url": "https://bitsec.ge/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "info@bitsec.ge",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitsec.ge"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "acknowledgment + fix updates promised; info@bitsec.ge, subject \"Security report\"; no accessing others' data, no DoS/social engineering; niche Tbilisi security firm, very low competition",
+      "id": "pengakuan + kabar perbaikan dijanjikan; info@bitsec.ge, subjek \"Security report\"; tanpa akses data orang lain, tanpa DoS/social engineering; perusahaan keamanan niche Tbilisi, kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "ge-cert-dga",
+    "name": "CERT.DGA",
+    "country_code": "GE",
+    "category": "passive_channel",
+    "official_url": "https://cert.dga.gov.ge",
+    "policy_url": "https://cert.dga.gov.ge",
+    "contact_url": null,
+    "contact_email": "cert@dga.gov.ge",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.dga.gov.ge"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; cert@dga.gov.ge; Digital Governance Agency CERT covering government sites; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; cert@dga.gov.ge; CERT Digital Governance Agency yang mencakup situs pemerintah; kanal temuan pasif"
+    }
+  }
+]

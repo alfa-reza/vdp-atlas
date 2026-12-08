@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cg-minist-re-du-d-veloppement-durable-security-txt-republic-of-congo",
+    "name": "Ministère du Développement Durable security.txt (Republic of Congo)",
+    "country_code": "CG",
+    "category": "passive_channel",
+    "official_url": "https://developpement-durable.gouv.cg/.well-known/security.txt",
+    "policy_url": "https://developpement-durable.gouv.cg/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://developpement-durable.gouv.cg/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "developpement-durable.gouv.cg"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; local contact, no policy; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kontak lokal, tanpa kebijakan; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "cg-pssn-congo-vulnerability-reporting",
+    "name": "PSSN Congo Vulnerability Reporting",
+    "country_code": "CG",
+    "category": "passive_channel",
+    "official_url": "https://pssn.cg/declaration",
+    "policy_url": "https://pssn.cg/declaration",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pssn.cg"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PSSN (Plateforme de Sensibilisation sur la Sécurité Numérique) is the national awareness/reporting platform; its footer names CIRAS (Centre d'Informatique et de Recherche de l'Armée et de la Sécurité, ciras.cg). The digital ministry describes a national SOC and CERT (numerique.gouv.cg), and ANSSI Congo (anssi.cg) is the national cybersecurity authority. The vulnerability form asks for reporter identity/contact and details, and promises confidentiality of identity and report. No scope, SLA, safe harbor or reward is published.",
+      "id": "PSSN (Plateforme de Sensibilisation sur la Sécurité Numérique) is the national awareness/reporting platform; its footer names CIRAS (Centre d'Informatique et de Recherche de l'Armée et de la Sécurité, ciras.cg). The digital ministry describes a national SOC and CERT (numerique.gouv.cg), and ANSSI Congo (anssi.cg) is the national cybersecurity authority. The vulnerability form asks for reporter identity/contact and details, and promises confidentiality of identity and report. No scope, SLA, safe harbor or reward is published."
+    }
+  }
+]

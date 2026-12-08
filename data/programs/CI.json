@@ -1,0 +1,148 @@
+[
+  {
+    "id": "ci-ci-cert-anssi",
+    "name": "CI-CERT / ANSSI",
+    "country_code": "CI",
+    "category": "passive_channel",
+    "official_url": "https://signalement.anssi.gouv.ci/",
+    "policy_url": "https://signalement.anssi.gouv.ci/",
+    "contact_url": null,
+    "contact_email": "cert.incidents@anssi.gouv.ci",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "signalement.anssi.gouv.ci"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; FIRST member, active alerts; cert.incidents@anssi.gouv.ci; signalement portal requires direct browser verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; anggota FIRST, alert aktif; cert.incidents@anssi.gouv.ci; portal pelaporan perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ci-clinik-africa-responsible-disclosure",
+    "name": "CLINIK Africa Responsible Disclosure",
+    "country_code": "CI",
+    "category": "company",
+    "official_url": "https://clinik.africa/legal/responsible-disclosure",
+    "policy_url": "https://clinik.africa/legal/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clinik.africa"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated.",
+      "id": "Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated."
+    }
+  },
+  {
+    "id": "ci-inopay-responsible-disclosure",
+    "name": "Inopay Responsible Disclosure",
+    "country_code": "CI",
+    "category": "company",
+    "official_url": "https://getinopay.com/fr/legal/responsible-disclosure",
+    "policy_url": "https://getinopay.com/fr/legal/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "getinopay.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Fintech/payments group based in Abidjan (Cocody-Angré). Scope covers public domains and officially published client libraries; excludes partner SGI apps, regulator sites (BRVM, AMF-UMOA, BCEAO), cloud infrastructure and third-party SaaS. Agreed embargo, no DoS/social engineering/automated scans without exploitation attempt. Hall of Fame currently empty (\"program just opened\"). No geographic restriction stated.",
+      "id": "Fintech/payments group based in Abidjan (Cocody-Angré). Scope covers public domains and officially published client libraries; excludes partner SGI apps, regulator sites (BRVM, AMF-UMOA, BCEAO), cloud infrastructure and third-party SaaS. Agreed embargo, no DoS/social engineering/automated scans without exploitation attempt. Hall of Fame currently empty (\"program just opened\"). No geographic restriction stated."
+    }
+  },
+  {
+    "id": "ci-jelogo",
+    "name": "JELOGO",
+    "country_code": "CI",
+    "category": "passive_channel",
+    "official_url": "https://www.jelogo.net/securite.html",
+    "policy_url": "https://www.jelogo.net/securite.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jelogo.net"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ack + updates; rules expressly do not authorize acting outside the law; passive-findings channel",
+      "id": "ack + update; aturan eksplisit tidak mengizinkan bertindak di luar hukum; kanal temuan pasif"
+    }
+  }
+]

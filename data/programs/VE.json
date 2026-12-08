@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ve-vencert",
+    "name": "VenCERT",
+    "country_code": "VE",
+    "category": "passive_channel",
+    "official_url": "https://vencert.suscerte.gob.ve/",
+    "policy_url": "https://vencert.suscerte.gob.ve/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vencert.suscerte.gob.ve"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; public contacts stale; verify live before any contact, do not test actively",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; kontak publik basi; verifikasi live sebelum kontak apa pun, jangan uji aktif"
+    }
+  }
+]

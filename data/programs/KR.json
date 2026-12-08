@@ -1,0 +1,83 @@
+[
+  {
+    "id": "kr-kisa-programs",
+    "name": "KISA programs",
+    "country_code": "KR",
+    "category": "national_government",
+    "official_url": "http://www.kisa.or.kr/1020901",
+    "policy_url": "http://www.kisa.or.kr/1020901",
+    "contact_url": "https://knvd.krcert.or.kr",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kisa.or.kr"
+    ],
+    "channels": [
+      "cert",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Official KISA vulnerability-report reward program.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "citizens only",
+      "id": "khusus warga negara"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official software vulnerability reward scheme rather than live service testing VDP.",
+      "id": "Skema imbalan kerentanan perangkat lunak resmi daripada VDP pengujian layanan langsung."
+    }
+  },
+  {
+    "id": "kr-skku-sungkyunkwan-university-program",
+    "name": "SKKU (Sungkyunkwan University) program",
+    "country_code": "KR",
+    "category": "university",
+    "official_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "policy_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "contact_url": null,
+    "contact_email": "skku.secu@skku.edu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.skku.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Annual bug bounty competition for university members only.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "SKKU students & staff only",
+      "id": "khusus mahasiswa dan staf SKKU"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Periodic competition restricted to university members.",
+      "id": "Kompetisi berkala yang dibatasi untuk anggota universitas."
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "td-ansice",
+    "name": "ANSICE",
+    "country_code": "TD",
+    "category": "passive_channel",
+    "official_url": "https://www.ansice.td",
+    "policy_url": "https://www.ansice.td",
+    "contact_url": null,
+    "contact_email": "contact@ansice.td",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ansice.td"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; contact@ansice.td from official poster, verify live; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; contact@ansice.td dari poster resmi, verifikasi live; kanal temuan pasif"
+    }
+  }
+]

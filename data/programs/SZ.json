@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sz-szcirt",
+    "name": "SzCIRT",
+    "country_code": "SZ",
+    "category": "passive_channel",
+    "official_url": "https://ncsirt.org.sz/page.php?p=public-advisories",
+    "policy_url": "https://ncsirt.org.sz/page.php?p=public-advisories",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsirt.org.sz"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; national CIRT under ESCCOM, fast advisories; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CIRT nasional di bawah ESCCOM, advisory cepat; kanal temuan pasif"
+    }
+  }
+]

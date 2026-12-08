@@ -1,0 +1,74 @@
+[
+  {
+    "id": "et-addis-ababa-university",
+    "name": "Addis Ababa University",
+    "country_code": "ET",
+    "category": "passive_channel",
+    "official_url": "https://aau.edu.et",
+    "policy_url": "https://aau.edu.et",
+    "contact_url": null,
+    "contact_email": "ict@aau.edu.et",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aau.edu.et"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "appreciation letter evidenced (24 Aug 2026); ict@aau.edu.et; passive findings only, politely request a letter; passive-findings channel",
+      "id": "surat apresiasi terbukti (24 Agu 2026); ict@aau.edu.et; temuan pasif saja, minta surat secara sopan; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "et-ethio-cert-insa",
+    "name": "ETHIO-CERT / INSA",
+    "country_code": "ET",
+    "category": "passive_channel",
+    "official_url": "https://www.ethiocert.gov.et/",
+    "policy_url": "https://www.ethiocert.gov.et/",
+    "contact_url": null,
+    "contact_email": "ethiocert@insa.gov.et",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ethiocert.gov.et"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ethiocert@insa.gov.et; foreign-researcher responsiveness doubtful; passive findings only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; ethiocert@insa.gov.et; responsivitas ke peneliti asing diragukan; temuan pasif saja; kanal temuan pasif"
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fj-fiji-cert",
+    "name": "Fiji CERT",
+    "country_code": "FJ",
+    "category": "passive_channel",
+    "official_url": "https://www.cyber.gov.fj/",
+    "policy_url": "https://www.cyber.gov.fj/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber.gov.fj"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; active alerts/advisories (2026); public report contact not visible on the homepage; confirm live; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; alert/advisory aktif (2026); kontak lapor publik tidak terlihat di halaman utama; konfirmasi live; kanal temuan pasif"
+    }
+  }
+]

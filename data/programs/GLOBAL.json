@@ -1,0 +1,4372 @@
+[
+  {
+    "id": "global-adobe",
+    "name": "Adobe",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.adobe.com/trust/security/bug-bounty.html",
+    "policy_url": "https://www.adobe.com/trust/security/bug-bounty.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "adobe.com"
+    ],
+    "channels": [
+      "intigriti"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "bug bounty via Intigriti; ranges by severity/tier on program page",
+      "id": "bug bounty via Intigriti; ranges by severity/tier on program page"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope includes Adobe Commerce, Express, Stock, Acrobat Web, Firefly, ColdFusion, Lightroom Web, Photoshop Web. Email PGP submissions accepted. Very high competition. HQ: United States.",
+      "id": "Commerce, Express, Stock, Acrobat Web, Firefly, ColdFusion; kiriman email PGP diterima; kompetisi sangat tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-airbnb",
+    "name": "Airbnb",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/airbnb",
+    "policy_url": "https://hackerone.com/airbnb",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "$249-$250 low; $1,000-$5,000 medium; $10,000-$17,999 high; $18,000-$25,000 critical",
+      "id": "$249-$250 low; $1,000-$5,000 medium; $10,000-$17,999 high; $18,000-$25,000 critical"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "~2h first response, <1d triage; very fast. Signal requirement 1.0. High competition. HQ: United States.",
+      "id": "Program bug bounty Airbnb via HackerOne mencakup platform dan aplikasi Airbnb. Kompetisi tinggi. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-airtel-africa-pan-african",
+    "name": "Airtel Africa (pan-African)",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://www.airtel.co.tz/tz/personal/online-safety",
+    "policy_url": "https://www.airtel.co.tz/tz/personal/online-safety",
+    "contact_url": null,
+    "contact_email": "security@africa.airtel.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "airtel.co.tz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; responsible disclosure to security@africa.airtel.com; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; responsible disclosure ke security@africa.airtel.com; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "global-alibaba-security-response-center-asrc",
+    "name": "Alibaba Security Response Center (ASRC)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://asrc.alibaba.com/",
+    "policy_url": "https://asrc.alibaba.com/",
+    "contact_url": null,
+    "contact_email": "security@service.alibaba.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "asrc.alibaba.com"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Covers Alibaba Group products; contact security@service.alibaba.com; very high competition. HQ: China (Hangzhou).",
+      "id": "mencakup produk Alibaba Group; kontak security@service.alibaba.com; kompetisi sangat tinggi; HQ Tiongkok (Hangzhou)."
+    }
+  },
+  {
+    "id": "global-amazon-web-services-aws-vdp",
+    "name": "Amazon Web Services (AWS VDP)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://aws.amazon.com/security/vulnerability-reporting/",
+    "policy_url": "https://aws.amazon.com/security/vulnerability-reporting/",
+    "contact_url": null,
+    "contact_email": "aws-security@amazon.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aws.amazon.com"
+    ],
+    "channels": [
+      "email",
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AWS cloud services + AWS OSS; out-of-platform reports via aws-security@amazon.com (PGP). Amazon CNA issues CVEs. Pen-testing of AWS services allowed under separate policy. HQ: United States.",
+      "id": "VDP AWS menerima laporan kerentanan layanan AWS via formulir keamanan; tidak ada tabel bounty publik. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-apnic",
+    "name": "APNIC",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/",
+    "policy_url": "https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apnic.net"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. public \"Thank you\" section; registry surface; no registry data in PoCs",
+      "id": "Terbuka untuk peneliti internasional. bagian \"Thank you\" publik; permukaan registry; jangan data registry di PoC"
+    }
+  },
+  {
+    "id": "global-apple-apple-security-bounty",
+    "name": "Apple (Apple Security Bounty)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://security.apple.com/bounty/",
+    "policy_url": "https://security.apple.com/bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.apple.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "up to $2,000,000 for exploit chains; over $5M with bonuses",
+      "id": "up to $2,000,000 for exploit chains; over $5M with bonuses"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Categories for remote attacks, wireless proximity, physical access, app sandbox escape; Target Flags speed up confirmation. Very high barrier (deep Apple-platform expertise). HQ: United States.",
+      "id": "Bounty keamanan Apple untuk iOS, macOS, dan layanan Apple dengan kategori hadiah tinggi untuk rantai eksploitasi; laporan via portal keamanan Apple. Kompetisi sangat tinggi. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-at-t-bug-bounty",
+    "name": "AT&T Bug Bounty",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/att",
+    "policy_url": "https://hackerone.com/att",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "pay-per-vulnerability model; amounts not captured in fetched excerpt",
+      "id": "pay-per-vulnerability model; amounts not captured in fetched excerpt"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Websites, exposed APIs, mobile apps and devices; exclusions include SupplierGateway, Xandr, DIRECTV Latin America, WarnerMedia/HBO assets. HQ: United States (Dallas).",
+      "id": "situs, API, aplikasi mobile, perangkat; pengecualian SupplierGateway, Xandr, DIRECTV LA, WarnerMedia/HBO; HQ AS (Dallas)."
+    }
+  },
+  {
+    "id": "global-atlassian",
+    "name": "Atlassian",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/atlassian",
+    "policy_url": "https://bugcrowd.com/atlassian",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg payout $1,582.75 in last 3 months; 3,385 vulnerabilities rewarded",
+      "id": "avg payout $1,582.75 in last 3 months; 3,385 vulnerabilities rewarded"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ongoing since Nov 2023; scope rating 4/4; 75% validated/rejected within ~2 months. Very high competition. HQ: Australia (Sydney).",
+      "id": "aktif sejak Nov 2023; rating lingkup 4/4; 75% divalidasi/ditolak ~2 bulan; kompetisi sangat tinggi; HQ Australia (Sydney)."
+    }
+  },
+  {
+    "id": "global-baidu-security-response-center-bsrc",
+    "name": "Baidu Security Response Center (BSRC)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bsrc.baidu.com/",
+    "policy_url": "https://bsrc.baidu.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bsrc.baidu.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Collects vulnerabilities across Baidu product lines; community ranking by contribution. HQ: China (Beijing).",
+      "id": "mengumpulkan kerentanan lini produk Baidu; peringkat kontribusi; HQ Tiongkok (Beijing)."
+    }
+  },
+  {
+    "id": "global-booking-com",
+    "name": "Booking.com",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/bookingcom",
+    "policy_url": "https://hackerone.com/bookingcom",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg $150 low; higher tiers not captured",
+      "id": "avg $150 low; higher tiers not captured"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Managed by H1; near-zero first-response time, ~3.5d triage. High competition. HQ: Netherlands (Amsterdam).",
+      "id": "dikelola H1; respons hampir nol; triase ~3,5 hari; kompetisi tinggi; HQ Belanda (Amsterdam)."
+    }
+  },
+  {
+    "id": "global-bookstack",
+    "name": "BookStack",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://codeberg.org/bookstack/bookstack/releases",
+    "policy_url": "https://codeberg.org/bookstack/bookstack/releases",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "codeberg.org"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Test locally on own instances.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Name and link in every security release; monthly security releases.",
+      "id": "Nama dan tautan di setiap rilis keamanan; rilis keamanan bulanan."
+    }
+  },
+  {
+    "id": "global-bug-circuit",
+    "name": "Bug Circuit",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "http://bugcircuit.com/legal/disclosure",
+    "policy_url": "http://bugcircuit.com/legal/disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugcircuit.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public acknowledgements; ack ≤3 workdays, triage ≤10 workdays; explicitly no bounty; working PoC required; own systems only, not clients; base country to verify",
+      "id": "acknowledgements publik; akui ≤3 hari kerja, triase ≤10 hari kerja; eksplisit tanpa bounty; PoC kerja wajib; hanya sistem milik sendiri, bukan klien; negara basis perlu verifikasi"
+    }
+  },
+  {
+    "id": "global-bytedance-security-response-center-bytesrc",
+    "name": "ByteDance Security Response Center (ByteSRC)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://src.bytedance.com/",
+    "policy_url": "https://src.bytedance.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "src.bytedance.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "SRC bounty table; e.g. severe high-coefficient ¥50,000, event range ¥30-¥100,000",
+      "id": "SRC bounty table; e.g. severe high-coefficient ¥50,000, event range ¥30-¥100,000"
+    },
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security-report handling rules V6.0; AI-generated-report specification published; some business scopes excluded. Very high competition. HQ: China (Beijing).",
+      "id": "aturan penanganan laporan V6.0; spesifikasi laporan AI; sebagian lingkup bisnis dikecualikan; kompetisi sangat tinggi; HQ Tiongkok (Beijing)."
+    }
+  },
+  {
+    "id": "global-cengage-vdp",
+    "name": "Cengage VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/engagements/cengage-vdp",
+    "policy_url": "https://bugcrowd.com/engagements/cengage-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": "Bugcrowd engagement page requires login to view full brief and safe harbor badge status.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Bugcrowd VDP; brief requires login for direct verification of Safe Harbor status.",
+      "id": "Terbuka untuk peneliti internasional. VDP Bugcrowd; ringkasan program memerlukan login untuk verifikasi langsung status Safe Harbor."
+    }
+  },
+  {
+    "id": "global-cisco",
+    "name": "Cisco",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html",
+    "policy_url": "https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sec.cloudapps.cisco.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP plus optional bounty programs; some bounty engagements are private/invite-only. High competition. HQ: United States (San Jose).",
+      "id": "VDP + bounty opsional; sebagian bounty privat/invite-only; kompetisi tinggi; HQ AS (San Jose)."
+    }
+  },
+  {
+    "id": "global-cloudflare",
+    "name": "Cloudflare",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/cloudflare",
+    "policy_url": "https://hackerone.com/cloudflare",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg $179 low / $476 medium / $1,254 high; critical average not captured",
+      "id": "avg $179 low / $476 medium / $1,254 high; critical average not captured"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open scope (rewards all owned assets based on impact, even if not listed); ~11h first response. High competition. HQ: United States.",
+      "id": "lingkup terbuka (semua aset milik perusahaan berdasarkan dampak); respons ~11 jam; kompetisi tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-coinbase",
+    "name": "Coinbase",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/coinbase",
+    "policy_url": "https://hackerone.com/coinbase",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounty Policy; amounts not captured in fetched excerpt",
+      "id": "kebijakan bounty berlaku; nominal rinci ada di halaman program"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Major crypto exchange; managed by H1; top response efficiency. High competition. HQ: United States.",
+      "id": "bursa kripto besar; dikelola H1; efisiensi respons tinggi; kompetisi tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-deedster",
+    "name": "Deedster",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://deedster.com/security/",
+    "policy_url": "https://deedster.com/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deedster.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Deedster extends Safe Harbor to security research conducted in accordance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Request written credit in first report; disclosure after 60 days; own test accounts only.",
+      "id": "Minta kredit tertulis dalam laporan pertama; pengungkapan setelah 60 hari; akun uji sendiri saja."
+    }
+  },
+  {
+    "id": "global-dell-technologies-application-bug-bounty",
+    "name": "Dell Technologies (Application Bug Bounty)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/engagements/dell-com",
+    "policy_url": "https://bugcrowd.com/engagements/dell-com",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg payout $1,105.71 in last 3 months; 3,409 vulnerabilities rewarded",
+      "id": "avg payout $1,105.71 in last 3 months; 3,409 vulnerabilities rewarded"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Started Jul 2019; limited to in-scope dell.com and delltechnologies.com pages; scope rating 2/4; 75% validated/rejected within ~2 months. HQ: United States (Round Rock).",
+      "id": "aktif sejak Jul 2019; hanya halaman dell.com/delltechnologies.com yang masuk lingkup; rating lingkup 2/4; HQ AS (Round Rock)."
+    }
+  },
+  {
+    "id": "global-delta-air-lines-vulnerability-disclosure-guidelines",
+    "name": "Delta Air Lines Vulnerability Disclosure Guidelines",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines",
+    "policy_url": "https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "delta.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Delta Assets include website and mobile app; disclosure process outlined in the guidelines. HQ: United States (Atlanta).",
+      "id": "aset Delta termasuk situs dan aplikasi mobile; HQ AS (Atlanta)."
+    }
+  },
+  {
+    "id": "global-deutsche-telekom-bug-bounty",
+    "name": "Deutsche Telekom Bug Bounty",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty",
+    "policy_url": "https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "telekom.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "P1 €5,000 / P2 €2,000 / P3 €1,000; private program has higher rewards",
+      "id": "P1 €5,000 / P2 €2,000 / P3 €1,000; private program has higher rewards"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope *.telekom.de, *.telekom.net, *.telekom.com, *.t-systems.com, *.open-telekom-cloud.com and OTC endpoints; T-Mobile US runs separately; PHP RCE CVEs excluded. HQ: Germany (Bonn).",
+      "id": "lingkup telekom.de/.net/.com, t-systems.com, open-telekom-cloud.com; T-Mobile US terpisah; CVE PHP RCE dikecualikan; HQ Jerman (Bonn)."
+    }
+  },
+  {
+    "id": "global-dhis2",
+    "name": "DHIS2",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://dhis2.org/trust/vulnerability-policy/",
+    "policy_url": "https://dhis2.org/trust/vulnerability-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dhis2.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open-source health information system (HISP/University of Oslo). 10-working-day response aim. Scope: own private instances, open-source software, dhis2.org and apps.dhis2.org. Say YES/NO to accreditation. No participant limit.",
+      "id": "Sistem informasi kesehatan open-source (HISP/Universitas Oslo). Target respons 10 hari kerja. Ruang lingkup: instance privat sendiri, perangkat lunak open-source, dhis2.org dan apps.dhis2.org. Nyatakan YES/NO untuk akreditasi. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-dolibarr-erp-crm",
+    "name": "Dolibarr ERP CRM",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md",
+    "policy_url": "https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "raw.githubusercontent.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "commit-message credit possible without guarantee; researchers free to publish own CVE; ⚠️ bot reports get no credit/no answer; one vuln type per report; high volume (39 CVEs in 2026)",
+      "id": "kredit commit message mungkin tanpa jaminan; peneliti bebas menerbitkan CVE sendiri; ⚠️ laporan bot tanpa kredit/jawaban; satu tipe kerentanan per laporan; volume tinggi (39 CVE pada 2026)"
+    }
+  },
+  {
+    "id": "global-dp-world",
+    "name": "DP World",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.dpworld.com/en/vulnerability-disclosure-policy",
+    "policy_url": "https://www.dpworld.com/en/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dpworld.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global port/terminal operator. Scope includes www.dpworld.com, *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, *.mediqlive.co.za. No participant limit. Research only on listed assets. Official intake link: https://vdp.dpworld.com/",
+      "id": "Operator pelabuhan/terminal global. Ruang lingkup: www.dpworld.com, *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, *.mediqlive.co.za. Tidak ada batas peserta. Riset hanya pada aset terdaftar."
+    }
+  },
+  {
+    "id": "global-emirates-group",
+    "name": "Emirates Group",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://www.emirates.com/english/information/cybersecurity/",
+    "policy_url": "https://www.emirates.com/english/information/cybersecurity/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "emirates.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security and privacy researchers email the CS team; automatic acknowledgement; no public bounty. HQ: UAE (Dubai).",
+      "id": "peneliti keamanan/privacy mengirim email; konfirmasi otomatis; HQ UEA (Dubai)."
+    }
+  },
+  {
+    "id": "global-eu4ua",
+    "name": "EU4UA",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.eu4ua.org/en/responsible-disclosure-policy",
+    "policy_url": "https://www.eu4ua.org/en/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eu4ua.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Association helping Ukrainian refugees and hosts. Scope = all eu4ua.org assets except third-party ones. Requires `X-Bug-Hunter:` header and source IP in reports; delete PII after disclosure. No participant limit.",
+      "id": "Asosiasi yang membantu pengungsi Ukraina dan tuan rumah. Ruang lingkup semua aset eu4ua.org kecuali pihak ketiga. Wajib header `X-Bug-Hunter:` dan IP sumber di laporan; hapus PII setelah pengungkapan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-eurocontrol-europe",
+    "name": "EUROCONTROL (Europe)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/engagements/eurocontrol-vdpc",
+    "policy_url": "https://bugcrowd.com/engagements/eurocontrol-vdpc",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Bugcrowd platform safe harbor terms apply.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Gratitude only, no Hall of Fame promised; Bugcrowd; test systems only, never active test operational aviation.",
+      "id": "Ucapan terima kasih saja, tidak ada Hall of Fame yang dijanjikan; Bugcrowd; sistem uji saja, jangan pernah uji aktif penerbangan operasional."
+    }
+  },
+  {
+    "id": "global-european-broadcasting-union-ebu-europe",
+    "name": "European Broadcasting Union / EBU (Europe)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf",
+    "policy_url": "https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ebu.ch"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (usually requires actual critical impact); policy v1.1 Oct 2020; confirm program/HoF still active; max 2-3 records to prove IDOR/enumeration",
+      "id": "Hall of Fame (biasanya mensyaratkan dampak kritis aktual); kebijakan v1.1 Okt 2020; konfirmasi program/HoF masih aktif; maks. 2-3 record untuk membuktikan IDOR/enumerasi"
+    }
+  },
+  {
+    "id": "global-european-commission-vdp",
+    "name": "European Commission VDP",
+    "country_code": "GLOBAL",
+    "category": "national_government",
+    "official_url": "https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en",
+    "policy_url": "https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "commission.europa.eu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "EU"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. finder credit by agreement; very broad scope",
+      "id": "Terbuka untuk peneliti internasional. kredit penemu atas kesepakatan; scope sangat luas; uji produk Komisi milik sendiri saja, jangan menguji sistem Komisi lain"
+    }
+  },
+  {
+    "id": "global-frappe-erpnext",
+    "name": "Frappe / ERPNext",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://frappe.io/security",
+    "policy_url": "https://frappe.io/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "frappe.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Own test accounts and local bench testing only.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "GitHub username credit in GHSA after fix; confirmation within 10 to 15 days.",
+      "id": "Kredit nama pengguna GitHub di GHSA setelah perbaikan; konfirmasi dalam 10 hingga 15 hari."
+    }
+  },
+  {
+    "id": "global-gitea",
+    "name": "Gitea",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://github.com/go-gitea/gitea/blob/main/SECURITY.md",
+    "policy_url": "https://github.com/go-gitea/gitea/blob/main/SECURITY.md",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-hosted Git service. Only the latest major release and main branch are supported; one advisory per issue. No participant limit. Additional official link: (advisories: https://about.gitea.com/security)",
+      "id": "Layanan Git self-hosted. Hanya rilis mayor terbaru dan branch main yang didukung; satu advisory per isu. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-github",
+    "name": "GitHub",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/github",
+    "policy_url": "https://hackerone.com/github",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg $751 low / $4,208 medium / $7,917 high; critical average n/a",
+      "id": "avg $751 low / $4,208 medium / $7,917 high; critical average n/a"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Signal requirement 3.0 (steep); ~1 week first response, months to bounty. High competition. HQ: United States.",
+      "id": "syarat sinyal 3.0; respons ~1 minggu; kompetisi tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-gitlab",
+    "name": "GitLab",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/gitlab",
+    "policy_url": "https://hackerone.com/gitlab",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg $602 low / $1,385 medium / $10,589 high / $31,892 critical",
+      "id": "avg $602 low / $1,385 medium / $10,589 high / $31,892 critical"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "~1h first response; managed by H1; includes GitLab products and services. All-remote company, HQ: United States.",
+      "id": "respons ~1 jam; dikelola H1; perusahaan remote, HQ AS."
+    }
+  },
+  {
+    "id": "global-gojek-goto-group",
+    "name": "Gojek (GoTo Group)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/gojek",
+    "policy_url": "https://hackerone.com/gojek",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Any activities in relation to your participation in this program conducted in a manner with full submission and compliance with this Policy Page will be considered authorized conduct and we will not initiate or suggest legal action against you.",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Tier 1 assets: Low 00-300, Medium 00-1,500, High ,500-3,000, Critical ,000-5,000. Tier 2 assets: Low 0-150, Medium 50-500, High 00-1,000, Critical ,000-2,000.",
+      "id": "Aset Tier 1: Low 00-300, Medium 00-1.500, High .500-3.000, Critical .000-5.000. Aset Tier 2: Low 0-150, Medium 50-500, High 00-1.000, Critical .000-2.000."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public HackerOne bug bounty with explicit safe harbor. Operates in Indonesia, Singapore, Vietnam, and Thailand; an Indonesian phone number is needed for transfers. Testing traffic must carry the X-HackerOne-Research header. No swag, no pre-configured test accounts.",
+      "id": "Bug bounty publik HackerOne dengan safe harbor eksplisit. Beroperasi di Indonesia, Singapura, Vietnam, dan Thailand; nomor ponsel Indonesia diperlukan untuk transfer. Lalu lintas pengujian wajib memakai header X-HackerOne-Research. Tanpa swag, tanpa akun uji siap pakai."
+    }
+  },
+  {
+    "id": "global-google-bug-hunters-vrp",
+    "name": "Google (Bug Hunters / VRP)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bughunters.google.com/",
+    "policy_url": "https://bughunters.google.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bughunters.google.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Google VRP; amounts by severity/product with bonus multipliers; Android and Chrome have dedicated reward schedules",
+      "id": "Google VRP; amounts by severity/product with bonus multipliers; Android and Chrome have dedicated reward schedules"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Google & Alphabet VRP covers most Google products; separate Android, Chrome, and open-source VRPs; patch-rewards for OSS. Very high competition (global leaderboard). HQ: United States. Payout via Bug Hunters portal.",
+      "id": "VRP Google & Alphabet mencakup sebagian besar produk Google; ada VRP terpisah untuk Android, Chrome, dan open source; hadiah patch untuk OSS. Kompetisi sangat tinggi (leaderboard global). Kantor pusat: Amerika Serikat. Pembayaran via portal Bug Hunters."
+    }
+  },
+  {
+    "id": "global-grab",
+    "name": "Grab",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/grab",
+    "policy_url": "https://hackerone.com/grab",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounty Policy; amounts not captured in fetched excerpt",
+      "id": "kebijakan bounty berlaku; nominal rinci ada di halaman program"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "~4h first response, ~4d triage; Signal requirement 1.0; ride-hailing, delivery, payments. High competition. HQ: Singapore.",
+      "id": "respons ~4 jam; sinyal 1.0; ride-hailing, pengiriman, pembayaran; kompetisi tinggi; HQ Singapura."
+    }
+  },
+  {
+    "id": "global-grafana-labs-vdp",
+    "name": "Grafana Labs VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Security HoF + CVE; strong reports unlock VIP paid-program invites",
+      "id": "Terbuka untuk peneliti internasional. Security HoF + CVE; laporan kuat membuka undangan program VIP berbayar"
+    }
+  },
+  {
+    "id": "global-hanseong-revival-press",
+    "name": "Hanseong Revival Press",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.hanseongrevival.org/p/hall-of-fame.html",
+    "policy_url": "https://www.hanseongrevival.org/p/hall-of-fame.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hanseongrevival.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame empty (\"No honourees listed\"); ack ≤7 workdays; narrow surface (own site + Blogger blog config only; Blogger platform flaws go to Google); low prestige, easy first credit; take exact emails from live page",
+      "id": "Hall of Fame kosong (\"No honourees listed\"); ack ≤7 hari kerja; permukaan sempit (situs sendiri + konfigurasi blog Blogger saja; celah platform Blogger ke Google); prestise rendah, kredit pertama mudah; ambil email persis dari halaman live"
+    }
+  },
+  {
+    "id": "global-healthunlocked",
+    "name": "HealthUnlocked",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://support.healthunlocked.com/article/151-security",
+    "policy_url": "https://support.healthunlocked.com/article/151-security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "support.healthunlocked.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security Hall of Fame (~40 names); working PoC with concrete impact required (scanner/enumeration/header-only rejected); ⚠️ patient-community data; own test accounts only; confirm safe harbor in writing first",
+      "id": "Security Hall of Fame (±40 nama); PoC bekerja berdampak konkret wajib (scanner/enumerasi/header-saja ditolak); ⚠️ data komunitas pasien; hanya akun uji sendiri; konfirmasi safe harbor tertulis dulu"
+    }
+  },
+  {
+    "id": "global-home-assistant",
+    "name": "Home Assistant",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.home-assistant.io/security",
+    "policy_url": "https://www.home-assistant.io/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "home-assistant.io"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Smart-home platform. Do not open public issues. 7-day response aim; volunteer-run. No participant limit.",
+      "id": "Platform smart-home. Jangan membuka isu publik. Target respons 7 hari; dijalankan relawan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-hp-coordinated-vulnerability-disclosure",
+    "name": "HP (Coordinated Vulnerability Disclosure)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://enable.hp.com/potentialsecurityvulnerability-report",
+    "policy_url": "https://enable.hp.com/potentialsecurityvulnerability-report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "enable.hp.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HP commits to acknowledge within two business days and to give status updates; coordinated disclosure. HQ: United States (Palo Alto).",
+      "id": "konfirmasi penerimaan ≤2 hari kerja; pengungkapan terkoordinasi; HQ AS (Palo Alto)."
+    }
+  },
+  {
+    "id": "global-ibm",
+    "name": "IBM",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/ibm",
+    "policy_url": "https://hackerone.com/ibm",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PSIRT handles products, offerings, services, websites; aims to respond within 7 business days; ~5,500 reports resolved since Sep 2018. Anonymous reporting form available. HQ: United States.",
+      "id": "target respons 7 hari kerja; ~5.500 laporan diselesaikan sejak 2018; formulir anonim tersedia; HQ AS."
+    }
+  },
+  {
+    "id": "global-idcdc-iranian-diaspora-cooperation-development-council-iranian-",
+    "name": "IDCDC; Iranian Diaspora Cooperation & Development Council (Iranian diaspora)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://iranians.global/vulnerability-disclosure/",
+    "policy_url": "https://iranians.global/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iranians.global"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "thanks-page naming after fix; ack ≤5 workdays, coordinated 90-day disclosure; diaspora org, not the Iranian state; ⚠️ registration jurisdiction unverified; confirm it sits outside Iran before any contact",
+      "id": "nama di ucapan terima kasih setelah perbaikan; ack ≤5 hari kerja, disclosure terkoordinasi 90 hari; organisasi diaspora, bukan negara Iran; ⚠️ yurisdiksi pendaftaran belum terverifikasi; pastikan berada di luar Iran sebelum kontak apa pun"
+    }
+  },
+  {
+    "id": "global-immich",
+    "name": "Immich",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://github.com/immich-app/immich/security/advisories/new",
+    "policy_url": "https://github.com/immich-app/immich/security/advisories/new",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Test on fresh local instance only.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "GHSA reporter credit proven; strict LLM rules; self confirm on fresh instance.",
+      "id": "Kredit pelapor GHSA terbukti; aturan LLM ketat; konfirmasi mandiri pada instans baru."
+    }
+  },
+  {
+    "id": "global-intel",
+    "name": "Intel",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail",
+    "policy_url": "https://app.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "intigriti"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CPUs, server products, wireless, Ethernet, memory/storage, chipsets, graphics, cloud services; all reports must go through Intigriti; testing resources self-supplied. HQ: United States.",
+      "id": "CPU, server, wireless, Ethernet, penyimpanan, chipset, GPU, cloud; semua laporan via Intigriti; HQ AS."
+    }
+  },
+  {
+    "id": "global-jellyfin",
+    "name": "Jellyfin",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://github.com/jellyfin/jellyfin-desktop/security",
+    "policy_url": "https://github.com/jellyfin/jellyfin-desktop/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "GHSA credit proven, explicitly no bounty; ⚠️ AI/automated reports rejected; validate and write fully manually; confirm full policy details directly in a browser before testing",
+      "id": "kredit GHSA terbukti, eksplisit tanpa bounty; ⚠️ laporan AI/otomatis ditolak; validasi & tulis sepenuhnya manual; konfirmasi detail kebijakan lengkap langsung di browser sebelum menguji"
+    }
+  },
+  {
+    "id": "global-kdcdc-kurdish-diaspora-cooperation-development-council-kurdish-",
+    "name": "KDCDC; Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://kurds.global/legal/security/",
+    "policy_url": "https://kurds.global/legal/security/",
+    "contact_url": null,
+    "contact_email": "legal@kurds.global",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kurds.global"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "reporter credit + numbered-reference ack; diaspora organization in formation; not the KRG; no reward; verify legitimacy before investing effort; no exploit code/PII in first email (legal@kurds.global)",
+      "id": "kredit pelapor + ack bernomor referensi; organisasi diaspora dalam pembentukan; bukan KRG; tanpa reward; verifikasi legitimasi sebelum investasi usaha; jangan sertakan kode exploit/PII di email pertama (legal@kurds.global)"
+    }
+  },
+  {
+    "id": "global-klarna",
+    "name": "Klarna",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/klarna",
+    "policy_url": "https://hackerone.com/klarna",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounty Policy; amounts not captured in fetched excerpt",
+      "id": "kebijakan bounty berlaku; nominal rinci ada di halaman program"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "~2h first response; Signal requirement 2.0. High competition. HQ: Sweden (Stockholm).",
+      "id": "respons ~2 jam; sinyal 2.0; kompetisi tinggi; HQ Swedia (Stockholm)."
+    }
+  },
+  {
+    "id": "global-latam-airlines",
+    "name": "LATAM Airlines",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/latamairlines",
+    "policy_url": "https://hackerone.com/latamairlines",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. weak contractual recognition (HackerOne thanks in practice); first response 2 days",
+      "id": "Terbuka untuk peneliti internasional. pengakuan kontraktual lemah (thanks HackerOne dalam praktik); respons pertama 2 hari"
+    }
+  },
+  {
+    "id": "global-lenovo-psirt-vulnerability-disclosure-policy",
+    "name": "Lenovo (PSIRT Vulnerability Disclosure Policy)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy",
+    "policy_url": "https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "support.lenovo.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure; good-faith non-commercial testing authorized under the policy. HQ: China (Beijing) / United States (Morrisville).",
+      "id": "CVD; pengujian non-komersial beriktikad baik diizinkan; HQ Tiongkok (Beijing)/AS (Morrisville)."
+    }
+  },
+  {
+    "id": "global-liferay-vdp",
+    "name": "Liferay VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/liferay/liferay-vdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/liferay/liferay-vdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HoF for first valid reports; path to paid DXP program",
+      "id": "Terbuka untuk peneliti internasional. HoF laporan valid pertama; jalur ke program berbayar DXP"
+    }
+  },
+  {
+    "id": "global-limesurvey",
+    "name": "LimeSurvey",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugs.limesurvey.org",
+    "policy_url": "https://bugs.limesurvey.org",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugs.limesurvey.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public advisory after fix; researchers may publish own CVE with vendor technical support; ack ≤48h; 90-day CVD",
+      "id": "advisory publik setelah fix; peneliti boleh menerbitkan CVE sendiri dengan dukungan teknis vendor; ack ≤48 jam; CVD 90 hari"
+    }
+  },
+  {
+    "id": "global-linkedin",
+    "name": "LinkedIn",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/linkedin",
+    "policy_url": "https://hackerone.com/linkedin",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "$250-$500 low; $500-$2,500 medium; $2,500-$5,000 high; $5,000-$15,000 critical",
+      "id": "$250-$500 low; $500-$2,500 medium; $2,500-$5,000 high; $5,000-$15,000 critical"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "~3h first response; Signal 1.0. Owned by Microsoft. High competition. HQ: United States.",
+      "id": "respons ~3 jam; sinyal 1.0; bagian dari Microsoft; kompetisi tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-lufthansa",
+    "name": "Lufthansa",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/lufthansa",
+    "policy_url": "https://hackerone.com/lufthansa",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "H1 page lists www.worldshop.eu and www.pre-flight-shopping.com and says there are no known reporting guidelines; Lufthansa Group was an early European airline bug-bounty adopter. HQ: Germany (Cologne/Frankfurt).",
+      "id": "halaman H1 mencantumkan worldshop.eu dan pre-flight-shopping.com serta menyatakan belum ada pedoman; Lufthansa Group pelopor bug bounty maskapai Eropa; HQ Jerman."
+    }
+  },
+  {
+    "id": "global-marketmind-ai",
+    "name": "MarketMind AI",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://marketmindai.cloud/security/vdp",
+    "policy_url": "https://marketmindai.cloud/security/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "marketmindai.cloud"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against security researchers who comply with our policy.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame credit and swag for accepted reports; acknowledgment within 48 hours.",
+      "id": "Kredit Hall of Fame dan cendera mata untuk laporan yang diterima; konfirmasi dalam 48 jam."
+    }
+  },
+  {
+    "id": "global-mastercard-public-bug-bounty",
+    "name": "Mastercard Public Bug Bounty",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/engagements/mastercard",
+    "policy_url": "https://bugcrowd.com/engagements/mastercard",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg payout $233.86 in last 3 months; 1,335 vulnerabilities rewarded",
+      "id": "avg payout $233.86 in last 3 months; 1,335 vulnerabilities rewarded"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Started Aug 2016; 75% validated/rejected within 17 days; scope rating 3/4. Good responsiveness, modest average payout. HQ: United States (Purchase).",
+      "id": "aktif sejak Agu 2016; 75% divalidasi/ditolak ≤17 hari; rating lingkup 3/4; HQ AS (Purchase)."
+    }
+  },
+  {
+    "id": "global-mastodon",
+    "name": "Mastodon",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://github.com/mastodon/mastodon/security/policy",
+    "policy_url": "https://github.com/mastodon/mastodon/security/policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Decentralized social network; scope is the code distributed via the main repository, not individual installations. Supported versions listed (5.0/4.7/4.6/4.5). No participant limit.",
+      "id": "Jaringan sosial terdesentralisasi; ruang lingkup kode di repositori utama, bukan instalasi tertentu. Versi didukung tercantum (5.0/4.7/4.6/4.5). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-mercadolibre",
+    "name": "MercadoLibre",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/mercadolibre",
+    "policy_url": "https://hackerone.com/mercadolibre",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounty Policy; fast payment within 1 month; amounts not captured",
+      "id": "Bounty Policy; fast payment within 1 month; amounts not captured"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Managed by H1; ~1h first response; fast-payment badge. High competition. HQ: Argentina (Buenos Aires).",
+      "id": "dikelola H1; respons ~1 jam; kompetisi tinggi; HQ Argentina (Buenos Aires)."
+    }
+  },
+  {
+    "id": "global-meta-meta-bug-bounty",
+    "name": "Meta (Meta Bug Bounty)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugbounty.meta.com/",
+    "policy_url": "https://bugbounty.meta.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.meta.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "maximums per category up to $300,000; Hacker Plus bonuses up to 30%",
+      "id": "maximums per category up to $300,000; Hacker Plus bonuses up to 30%"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Covers Facebook, Instagram, WhatsApp, Messenger, Quest/Reality Labs and more; $8M+ paid to date per program page. High competition. HQ: United States.",
+      "id": "Program bug bounty Meta untuk Facebook, Instagram, WhatsApp, dan produk Meta lain; hadiah berdasarkan dampak. Kompetisi sangat tinggi. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-microsoft-msrc-bounty",
+    "name": "Microsoft (MSRC Bounty)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.microsoft.com/en-us/msrc/bounty",
+    "policy_url": "https://www.microsoft.com/en-us/msrc/bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "microsoft.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "per-program awards; each Microsoft bounty page lists its own amount ranges",
+      "id": "per-program awards; each Microsoft bounty page lists its own amount ranges"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Many sub-programs with their own rules and ranges; coordinated disclosure required. Heavy competition from professional researchers. HQ: United States.",
+      "id": "Program bounty Microsoft mencakup Windows, Azure, M365, Edge, dan produk lain dengan tabel hadiah per kategori; laporan via portal MSRC. Kompetisi sangat tinggi. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-moodle-hq",
+    "name": "Moodle HQ",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://moodle.org/mod/page/view.php?id=8722&lang=br",
+    "policy_url": "https://moodle.org/mod/page/view.php?id=8722&lang=br",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moodle.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. first reporter always credited on CVE publication; test only on a local/test instance (credit to vendor)",
+      "id": "Terbuka untuk peneliti internasional. pelapor pertama selalu dikreditkan saat publikasi CVE; uji hanya di instans uji/instalasi lokal (kredit ke vendor)"
+    }
+  },
+  {
+    "id": "global-mozilla",
+    "name": "Mozilla",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.mozilla.org/en-US/security/bug-bounty/",
+    "policy_url": "https://www.mozilla.org/en-US/security/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mozilla.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "category-based bounty amounts listed on the program page",
+      "id": "category-based bounty amounts listed on the program page"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Firefox, Thunderbird, web services; duplicates within 48h split bounty; internal-report rules apply. HQ: United States.",
+      "id": "Firefox, Thunderbird, layanan web; duplikat dalam 48 jam dibagi; HQ AS."
+    }
+  },
+  {
+    "id": "global-mtn-group-pan-african-hackerone",
+    "name": "MTN Group (pan-African, HackerOne)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/mtn_group/updates",
+    "policy_url": "https://hackerone.com/mtn_group/updates",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Hall of Fame attribution; recognition-only by default, response 5 workdays; ⚠️ automated scanning software banned; manual testing only; re-read live HackerOne policy",
+      "id": "Terbuka untuk peneliti internasional. atribusi Hall of Fame; recognition-only secara default, respons 5 hari kerja; ⚠️ automated scanning software dilarang; pengujian manual saja; baca ulang kebijakan live HackerOne"
+    }
+  },
+  {
+    "id": "global-netflix",
+    "name": "Netflix",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/netflix",
+    "policy_url": "https://hackerone.com/netflix",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "$300-$600 low, $600-$2,000 medium, $2,000-$5,000 high, $5,000-$25,000 critical on primary targets",
+      "id": "$300-$600 low, $600-$2,000 medium, $2,000-$5,000 high, $5,000-$25,000 critical on primary targets"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Primary targets = netflix.com user experience, mobile apps, corporate assets. ~1h first response, ~4d triage, ~1w bounty. Signal requirement 0.0. Award-winning fast triage; competition high but response excellent. HQ: United States.",
+      "id": "Program bug bounty Netflix via Bugcrowd untuk layanan streaming dan infrastruktur pendukung. Kompetisi tinggi. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-north-sea-port",
+    "name": "North Sea Port",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.northseaport.com/en/responsible-disclosure",
+    "policy_url": "https://www.northseaport.com/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "northseaport.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Port operator spanning Terneuzen (NL) and Ghent (BE); 7-business-day response promise; no participant limit or country restriction stated; no AI rules mentioned. Low-competition infrastructure target.",
+      "id": "Operator pelabuhan di Terneuzen (NL) dan Ghent (BE); janji respons 7 hari kerja; tidak ada batas peserta atau negara; tidak disebut aturan AI. Target infrastruktur dengan kompetisi rendah."
+    }
+  },
+  {
+    "id": "global-nutro-cloud",
+    "name": "Nutro Cloud",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.nutro.cloud/security-hall-of-fame",
+    "policy_url": "https://www.nutro.cloud/security-hall-of-fame",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nutro.cloud"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (4 researchers/6 reports) + hosting credit up to Enterprise + CVE-submission recognition; tiered SLA claimed (Critical ack 24h); unproven, verify live incl. HoF name display; mass scanning banned",
+      "id": "Hall of Fame (4 peneliti/6 laporan) + kredit hosting hingga Enterprise + pengakuan pengajuan CVE; SLA bertingkat diklaim (Critical ack 24 jam); belum terbukti, verifikasi live termasuk tampilan nama HoF; mass scanning dilarang"
+    }
+  },
+  {
+    "id": "global-nvidia",
+    "name": "NVIDIA",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.nvidia.com/en-us/product-security/report-vulnerability/",
+    "policy_url": "https://www.nvidia.com/en-us/product-security/report-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nvidia.com"
+    ],
+    "channels": [
+      "intigriti"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Also accepts AI model/dataset concerns (prompt injection, data poisoning). Mellanox via separate form. Discrepancy between VDP page and FAQ should be checked. HQ: United States.",
+      "id": "menerima laporan AI (prompt injection, data poisoning); Mellanox via formulir terpisah; HQ AS."
+    }
+  },
+  {
+    "id": "global-obs-studio-obs-project",
+    "name": "OBS Studio / OBS Project",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://github.com/obsproject/obs-studio/security",
+    "policy_url": "https://github.com/obsproject/obs-studio/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Streaming/recording software. 72-hour initial confirmation commitment; 120 days before public disclosure. No participant limit.",
+      "id": "Perangkat lunak streaming/rekaman. Komitmen konfirmasi awal 72 jam; pengungkapan publik setelah 120 hari. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-occrp-organized-crime-and-corruption-reporting-project",
+    "name": "OCCRP: Organized Crime and Corruption Reporting Project",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.occrp.org/en/responsible-disclosure",
+    "policy_url": "https://www.occrp.org/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "occrp.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Investigative-journalism network. Use the \"bugbounty_\" username prefix for evaluation accounts. Strict rules on sensitive data (do not retain), no social engineering/phishing/physical attacks; violators may be banned. No participant limit.",
+      "id": "Jaringan jurnalisme investigasi. Gunakan awalan username \"bugbounty_\" untuk akun evaluasi. Aturan ketat data sensitif (jangan disimpan), tanpa social engineering/phishing/serangan fisik; pelanggar dapat dilarang. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-one-acre-fund",
+    "name": "One Acre Fund",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://oneacrefund.org/security/vulnerability-disclosure",
+    "policy_url": "https://oneacrefund.org/security/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oneacrefund.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Agricultural NGO serving smallholder farmers. Scope = *.oneacrefund.org; third-party SaaS/cloud excluded. No participant limit.",
+      "id": "NGO pertanian untuk petani kecil. Ruang lingkup *.oneacrefund.org; SaaS/cloud pihak ketiga dikecualikan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-open-source-pos",
+    "name": "Open Source POS",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md",
+    "policy_url": "https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "raw.githubusercontent.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. CVE/GHSA credit explicit; ~14-day resolution; audit locally",
+      "id": "Terbuka untuk peneliti internasional. kredit CVE/GHSA eksplisit; resolusi ±14 hari; audit lokal"
+    }
+  },
+  {
+    "id": "global-oracle",
+    "name": "Oracle",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/",
+    "policy_url": "https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oracle.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Customers/partners report via My Oracle Support; others email Security Alerts; PGP encouraged; no advance individual notification. HQ: United States.",
+      "id": "pelanggan via My Oracle Support; lainnya email secalert_us@oracle.com; PGP dianjurkan; HQ AS."
+    }
+  },
+  {
+    "id": "global-orange-cert-cc-pan-african",
+    "name": "Orange CERT-CC (pan-African)",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://www.orange.com/en/cert-orange",
+    "policy_url": "https://www.orange.com/en/cert-orange",
+    "contact_url": null,
+    "contact_email": "cert.cc@orange.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "orange.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "feedback within a reasonable timeframe; cert.cc@orange.com; verify contact details directly in a browser (bot protection blocks automated checks); passive-findings channel",
+      "id": "umpan balik dalam waktu wajar; cert.cc@orange.com; verifikasi detail kontak langsung di browser (proteksi bot menghalangi pemeriksaan otomatis); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "global-orange-cyberdefense-vulnerability-disclosure-policy",
+    "name": "Orange Cyberdefense Vulnerability Disclosure Policy",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy",
+    "policy_url": "https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "vulnerability@orangecyberdefense.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "orangecyberdefense.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public VDP for Orange Cyberdefense Group domains (vulnerability@orangecyberdefense.com; PGP available); *.orange.com and *.orange-business.com are out of scope. Policy commits to not pursuing legal action against good-faith researchers who follow its principles, acknowledges reports within 5 business days, and publicly recognizes contributions on request after fixes. No reward program. Distinct from the Orange CERT-CC incident channel and from Orange France's private YesWeHack bounty.",
+      "id": "VDP publik untuk domain Orange Cyberdefense Group (vulnerability@orangecyberdefense.com; PGP tersedia); *.orange.com dan *.orange-business.com di luar cakupan. Kebijakan berkomitmen tidak menempuh tindakan hukum terhadap peneliti beritikad baik yang mengikuti prinsipnya, mengonfirmasi laporan dalam 5 hari kerja, dan mengakui kontribusi secara publik atas permintaan setelah perbaikan. Tanpa program hadiah. Berbeda dari kanal insiden Orange CERT-CC dan bounty privat Orange France di YesWeHack."
+    }
+  },
+  {
+    "id": "global-paypal",
+    "name": "PayPal",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/paypal",
+    "policy_url": "https://hackerone.com/paypal",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg $604 low / $2,922 medium / $8,377 high; critical average not captured",
+      "id": "avg $604 low / $2,922 medium / $8,377 high; critical average not captured"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Brands in scope: PayPal, Venmo, Xoom, Braintree, Hyperwallet, Swift Financial/LoanBuilder. Target first response 2 business days, bounty 15-30 days. AI/ML products in scope. HQ: United States.",
+      "id": "merek PayPal, Venmo, Xoom, Braintree, Hyperwallet; target respons 2 hari kerja, hadiah 15-30 hari; produk AI/ML masuk lingkup; HQ AS."
+    }
+  },
+  {
+    "id": "global-plausible-analytics",
+    "name": "Plausible Analytics",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://plausible.io",
+    "policy_url": "https://plausible.io",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "plausible.io"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you (plausible.io/vulnerability-disclosure-program).",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public disclosure banned without permission; minimal public credit.",
+      "id": "Pengungkapan publik dilarang tanpa izin; kredit publik minimal."
+    }
+  },
+  {
+    "id": "global-protectstar",
+    "name": "Protectstar",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.protectstar.com/en/security",
+    "policy_url": "https://www.protectstar.com/en/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "protectstar.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame + CVE-coordination review for product vulns; narrow initial scope (public web); get written scope confirmation for apps/APIs; response within a few workdays",
+      "id": "Hall of Fame + tinjauan koordinasi CVE untuk kerentanan produk; scope awal sempit (web publik); minta konfirmasi scope tertulis untuk aplikasi/API; respons dalam beberapa hari kerja"
+    }
+  },
+  {
+    "id": "global-qantas-group-vdp",
+    "name": "Qantas Group VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.qantas.com/.well-known/security.txt",
+    "policy_url": "https://www.qantas.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "qantas-vdp-ess@submit.bugcrowd.com",
+    "securitytxt_url": "https://www.qantas.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "qantas.com"
+    ],
+    "channels": [
+      "bugcrowd",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Submit via qantas-vdp-ess@submit.bugcrowd.com; Bugcrowd account encouraged; strict prohibited-activity list. HQ: Australia (Sydney).",
+      "id": "kirim via qantas-vdp-ess@submit.bugcrowd.com; akun Bugcrowd dianjurkan; daftar aktivitas terlarang ketat; HQ Australia (Sydney)."
+    }
+  },
+  {
+    "id": "global-revive-adserver",
+    "name": "Revive Adserver",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/revive_adserver/thanks",
+    "policy_url": "https://hackerone.com/revive_adserver/thanks",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Source code scope; test locally without attacking third party instances.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HackerOne; CVE and advisory with named credit; high competition.",
+      "id": "HackerOne; CVE dan penasihat dengan kredit nama; kompetisi tinggi."
+    }
+  },
+  {
+    "id": "global-rocket-chat",
+    "name": "Rocket.Chat",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://developer.rocket.chat/docs/responsible-disclosure-policy",
+    "policy_url": "https://developer.rocket.chat/docs/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "developer.rocket.chat"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Own local install only; Community server testing banned.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "WhiteHat Hall of Fame and swag for high or critical; first response within 24 hours.",
+      "id": "WhiteHat Hall of Fame dan cendera mata untuk tingkat tinggi atau kritis; respons pertama dalam 24 jam."
+    }
+  },
+  {
+    "id": "global-rynoh",
+    "name": "Rynoh",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://rynoh.com/responsible-disclosure/",
+    "policy_url": "https://rynoh.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rynoh.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame empty (\"Be the first!\"); niche real-estate closing SaaS; open the policy page directly in a browser to verify terms before reporting",
+      "id": "Hall of Fame kosong (\"Be the first!\"); SaaS niche penutupan real-estate; buka halaman kebijakan langsung di browser untuk memverifikasi ketentuan sebelum melapor"
+    }
+  },
+  {
+    "id": "global-salesforce",
+    "name": "Salesforce",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/salesforce",
+    "policy_url": "https://hackerone.com/salesforce",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Test on trial/Developer Edition where available; use demo accounts. High competition. HQ: United States.",
+      "id": "uji di edisi trial/demo; kompetisi tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-samsung-mobile-security-rewards-program",
+    "name": "Samsung Mobile Security Rewards Program",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://security.samsungmobile.com/rewardsProgram.smsb",
+    "policy_url": "https://security.samsungmobile.com/rewardsProgram.smsb",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.samsungmobile.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Samsung Mobile Security Rewards; amounts on program page",
+      "id": "Samsung Mobile Security Rewards; amounts on program page"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Smartphones, tablets, wearables, PCs, services and apps; eligibility rules apply. Very high competition. HQ: South Korea (Suwon).",
+      "id": "ponsel, tablet, wearable, PC, layanan/aplikasi; kompetisi sangat tinggi; HQ Korea Selatan (Suwon)."
+    }
+  },
+  {
+    "id": "global-sap-security-issue-management",
+    "name": "SAP (Security Issue Management)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.sap.com/about/trust-center/security/incident-management.html",
+    "policy_url": "https://www.sap.com/about/trust-center/security/incident-management.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sap.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Customers report via support; non-customers can report vulnerabilities in SAP products and SAP-owned domains; monthly security patches. HQ: Germany (Walldorf).",
+      "id": "pelanggan via support; non-pelanggan dapat melapor produk/domain SAP; patch bulanan; HQ Jerman (Walldorf)."
+    }
+  },
+  {
+    "id": "global-sardine-vdp",
+    "name": "Sardine VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/engagements/sardine-vdp-ess",
+    "policy_url": "https://bugcrowd.com/engagements/sardine-vdp-ess",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Bugcrowd HoF; strict PoC standards",
+      "id": "Terbuka untuk peneliti internasional. HoF Bugcrowd; standar PoC ketat"
+    }
+  },
+  {
+    "id": "global-sas-scandinavian-airlines",
+    "name": "SAS; Scandinavian Airlines",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.sasgroup.net/contact/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.sasgroup.net/contact/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sasgroup.net"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Good faith research consistent with policy is considered authorized.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Discretionary private recognition; automated scanner output out of scope.",
+      "id": "Pengakuan pribadi diskresioner; output pemindai otomatis di luar cakupan."
+    }
+  },
+  {
+    "id": "global-shopify",
+    "name": "Shopify",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/shopify",
+    "policy_url": "https://hackerone.com/shopify",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg $605 low / $3,956 medium / $24,100 high / $134,797 critical",
+      "id": "avg $605 low / $3,956 medium / $24,100 high / $134,797 critical"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "~3d first response; among the highest average critical bounties captured. High competition. HQ: Canada (Ottawa).",
+      "id": "respons ~3 hari; rata-rata hadiah kritis tertinggi di ronde ini; kompetisi tinggi; HQ Kanada (Ottawa)."
+    }
+  },
+  {
+    "id": "global-shout-me-crunch-country-to-verify",
+    "name": "Shout Me Crunch (country to verify)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.shoutmecrunch.com/security-hall-of-fame/",
+    "policy_url": "https://www.shoutmecrunch.com/security-hall-of-fame/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shoutmecrunch.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Hall of Fame (4 researchers); explicitly \"no paid bounty; public listing is the recognition\"; cross-border researchers proven (India & Bangladesh listed); operator's base country to verify",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame (4 peneliti); eksplisit \"no paid bounty; public listing is the recognition\"; peneliti lintas negara terbukti diterima (India & Bangladesh terdaftar); negara basis operator perlu verifikasi"
+    }
+  },
+  {
+    "id": "global-singapore-airlines",
+    "name": "Singapore Airlines",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://www.singaporeair.com/feedback-form/",
+    "policy_url": "https://www.singaporeair.com/feedback-form/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "singaporeair.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The airline's security page points to the feedback form for vulnerability reports; no dedicated public VDP page was confirmed. HQ: Singapore.",
+      "id": "halaman keamanan menunjuk formulir umpan balik untuk laporan kerentanan; HQ Singapura."
+    }
+  },
+  {
+    "id": "global-spotify",
+    "name": "Spotify",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/spotify",
+    "policy_url": "https://hackerone.com/spotify",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "core $500 low / $700 medium / $4,000 high / $8,000 critical; non-core $100/$200/$400/$600",
+      "id": "core $500 low / $700 medium / $4,000 high / $8,000 critical; non-core $100/$200/$400/$600"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "~13h first response, ~2 months to bounty. Signal requirement 2.0. High competition. HQ: Sweden (Stockholm).",
+      "id": "respons ~13 jam; sinyal 2.0; kompetisi tinggi; HQ Swedia."
+    }
+  },
+  {
+    "id": "global-standard-bank-group-multi-country",
+    "name": "Standard Bank Group (multi-country)",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://hackerone.com/standardbank",
+    "policy_url": "https://hackerone.com/standardbank",
+    "contact_url": null,
+    "contact_email": "fulldisclosure@standardbank.co.za",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "hackerone"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; email-only fulldisclosure@standardbank.co.za, response effort 30 days; ⚠️ banking; passive findings only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; email saja fulldisclosure@standardbank.co.za, upaya respons 30 hari; ⚠️ perbankan; temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "global-stripe",
+    "name": "Stripe",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/stripe",
+    "policy_url": "https://hackerone.com/stripe",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounty Policy; amounts not captured in fetched excerpt",
+      "id": "kebijakan bounty berlaku; nominal rinci ada di halaman program"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Managed by H1; ~1h first response, ~1 week triage. High competition. HQ: United States.",
+      "id": "dikelola H1; respons ~1 jam; kompetisi tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-t-mobile-us-bug-bounty",
+    "name": "T-Mobile US Bug Bounty",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.t-mobile.com/privacy-center/education/bug-bounty",
+    "policy_url": "https://www.t-mobile.com/privacy-center/education/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "t-mobile.com"
+    ],
+    "channels": [
+      "bugcrowd"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "public Bugcrowd program relaunched 30 Aug 2023; amounts on Bugcrowd",
+      "id": "public Bugcrowd program relaunched 30 Aug 2023; amounts on Bugcrowd"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Subsidiary of Deutsche Telekom; scope and payout on the Bugcrowd resource page. HQ: United States (Bellevue).",
+      "id": "anak perusahaan Deutsche Telekom; lingkup & hadiah di halaman Bugcrowd; HQ AS (Bellevue)."
+    }
+  },
+  {
+    "id": "global-telef-nica",
+    "name": "Telefónica",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/",
+    "policy_url": "https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "telefonica.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Global vulnerability discovery program plus internal RedTeam and CSIRT; responsible disclosure to vendors/CERTs. HQ: Spain (Madrid).",
+      "id": "program penemuan kerentanan global + RedTeam internal + CSIRT; HQ Spanyol (Madrid)."
+    }
+  },
+  {
+    "id": "global-tencent-security-response-center-tsrc",
+    "name": "Tencent Security Response Center (TSRC)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://security.tencent.com/",
+    "policy_url": "https://security.tencent.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.tencent.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TSRC security-testing specification v2.0 published; covers Tencent products. HQ: China (Shenzhen).",
+      "id": "spesifikasi pengujian TSRC v2.0; mencakup produk Tencent; HQ Tiongkok (Shenzhen)."
+    }
+  },
+  {
+    "id": "global-ticketdaddy",
+    "name": "TicketDaddy",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://ticketdaddy.io/security/disclosure",
+    "policy_url": "https://ticketdaddy.io/security/disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ticketdaddy.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "TicketDaddy commits that it will not initiate or recommend legal action against researchers.",
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Explicit letter of appreciation for public credit; acknowledgment within 24 hours.",
+      "id": "Surat apresiasi eksplisit untuk kredit publik; konfirmasi dalam 24 jam."
+    }
+  },
+  {
+    "id": "global-tiktok",
+    "name": "TikTok",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/tiktok",
+    "policy_url": "https://hackerone.com/tiktok",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounty Policy; ranges not captured in fetched excerpt",
+      "id": "kebijakan bounty berlaku; kisaran hadiah ada di halaman program"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Some assets temporarily excluded/paused (FBT platform reports after 13 May 2026; historical exclusions after 2023/2024). Parent ByteDance (China); TikTok HQ Singapore/Los Angeles. ~3h first response.",
+      "id": "sebagian aset dikecualikan sementara/dijeda; induk ByteDance (Tiongkok); HQ TikTok Singapura/LA; respons ~3 jam."
+    }
+  },
+  {
+    "id": "global-tiqets",
+    "name": "Tiqets",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.tiqets.com/en/responsible-disclosure/",
+    "policy_url": "https://www.tiqets.com/en/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tiqets.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no Hall of Fame/recognition offered; weak public credit; publication needs ≥1 month notice + explicit consent to name Tiqets; don't place multiple unpaid orders",
+      "id": "tanpa Hall of Fame/pengakuan ditawarkan; kredit publik terbatas; publikasi butuh pemberitahuan ≥1 bulan + persetujuan eksplisit menyebut Tiqets; jangan membuat banyak pesanan tak berbayar"
+    }
+  },
+  {
+    "id": "global-traveloka-vdp",
+    "name": "Traveloka VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.traveloka.com/en-en/vulnerability-disclosure-program",
+    "policy_url": "https://www.traveloka.com/en-en/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "traveloka.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Monetary rewards for valid vulnerabilities via Bugcrowd; no ranges published on the policy page.",
+      "id": "Imbalan uang untuk kerentanan valid via Bugcrowd; tanpa rentang terpublikasi di halaman kebijakan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Travel platform VDP (policy last modified December 2023) accepting reports from all sources for any Traveloka digital asset, with monetary rewards via Bugcrowd. No safe harbor wording published.",
+      "id": "VDP platform travel (kebijakan terakhir diubah Desember 2023) yang menerima laporan dari semua sumber untuk aset digital Traveloka mana pun, dengan imbalan uang via Bugcrowd. Tanpa rumusan safe harbor yang dipublikasikan."
+    }
+  },
+  {
+    "id": "global-twin-health",
+    "name": "Twin Health",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy",
+    "policy_url": "https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "usa.twinhealth.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Digital diabetes/health platform; scope *.twinhealth.com web, mobile and APIs; third-party platforms, social engineering and DoS excluded. No participant limit stated.",
+      "id": "Platform kesehatan diabetes digital; ruang lingkup web, mobile dan API *.twinhealth.com; platform pihak ketiga, social engineering dan DoS dikecualikan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-uber",
+    "name": "Uber",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/uber",
+    "policy_url": "https://hackerone.com/uber",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "$300 low; $500-$2,500 medium; $4,000-$11,000 high; $11,000-$15,000 critical",
+      "id": "$300 low; $500-$2,500 medium; $4,000-$11,000 high; $11,000-$15,000 critical"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Managed by H1; strong response stats (~1d first response). Core ineligible findings excluded; scope focused on user-data impact. High competition. HQ: United States.",
+      "id": "Program bug bounty Uber via HackerOne mencakup aplikasi dan platform Uber. Kompetisi tinggi. Kantor pusat: Amerika Serikat."
+    }
+  },
+  {
+    "id": "global-undp-myanmar-msme-elearning-ngo",
+    "name": "UNDP Myanmar MSME eLearning (NGO)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame",
+    "policy_url": "https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "msmelearning.mm.undp.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HoF (2 entries) + LinkedIn/GitHub links; single-portal scope",
+      "id": "Terbuka untuk peneliti internasional. HoF (2 entri) + tautan LinkedIn/GitHub; scope satu portal"
+    }
+  },
+  {
+    "id": "global-unicef-information-security-hall-of-fame-ngo",
+    "name": "UNICEF Information Security Hall of Fame (NGO)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame",
+    "policy_url": "https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unicef.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. busy HoF (~50 entries Aug-Dec 2025); ack 3 workdays",
+      "id": "Terbuka untuk peneliti internasional. HoF ramai (±50 entri Agu-Des 2025); ack 3 hari kerja"
+    }
+  },
+  {
+    "id": "global-united-airlines-vdp",
+    "name": "United Airlines VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html",
+    "policy_url": "https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "united.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Covers websites, applications and digital platforms; rules on united.com are authoritative. Moderate competition. HQ: United States (Chicago).",
+      "id": "situs web, aplikasi, platform digital; aturan di united.com berlaku; HQ AS (Chicago)."
+    }
+  },
+  {
+    "id": "global-united-nations-oict",
+    "name": "United Nations OICT",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy",
+    "policy_url": "https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unite.un.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Applies to publicly accessible UN ICT resources. 90-day confidentiality; UN assesses severity at its discretion; reporter name may be shared with affected vendors unless requested otherwise. No participant limit.",
+      "id": "Berlaku untuk sumber daya TIK PBB yang dapat diakses publik. Kerahasiaan 90 hari; tingkat keparahan dinilai PBB; nama pelapor dapat dibagikan ke vendor terdampak kecuali diminta lain. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-ushahidi",
+    "name": "Ushahidi",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.ushahidi.com/security/",
+    "policy_url": "https://www.ushahidi.com/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ushahidi.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Civic-tech/data-collection platform used in crisis mapping. Good-faith research, no privacy violations or service degradation. No participant limit.",
+      "id": "Platform civic-tech/pengumpulan data untuk pemetaan krisis. Riset itikad baik, tanpa pelanggaran privasi atau gangguan layanan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-uwi-cave-hill-caribbean",
+    "name": "UWI Cave Hill (Caribbean)",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://www.cavehill.uwi.edu/cits/information-security/home/",
+    "policy_url": "https://www.cavehill.uwi.edu/cits/information-security/home/",
+    "contact_url": null,
+    "contact_email": "webmaster@uwi.edu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cavehill.uwi.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "incident channel; passive findings only; Dec 2026: university warned of unauthorized site replication; report fake sites/comms to webmaster@uwi.edu (official domains .uwi.edu only; statement: http://global.uwi.edu/media/news/uwi-responding-unauthorised-website-replication); do not active-test during incident response",
+      "id": "kanal insiden; temuan pasif saja; Des 2026: universitas memperingatkan replika situs tak sah; laporkan situs/komunikasi palsu ke webmaster@uwi.edu (domain resmi hanya .uwi.edu; pernyataan: http://global.uwi.edu/media/news/uwi-responding-unauthorised-website-replication); jangan pengujian aktif selama respons insiden"
+    }
+  },
+  {
+    "id": "global-verizon",
+    "name": "Verizon",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://www.verizon.com/solutions-and-services/report-security-vulnerability/",
+    "policy_url": "https://www.verizon.com/solutions-and-services/report-security-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "verizon.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive channel: reports welcomed but testing is not authorized; CVE page and unsupported-device list provided. HQ: United States (New York / Basking Ridge).",
+      "id": "kanal pasif: laporan diterima tetapi pengujian tidak diizinkan; ada halaman CVE; HQ AS (New York/Basking Ridge)."
+    }
+  },
+  {
+    "id": "global-vf-corporation-vdp",
+    "name": "VF Corporation VDP",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/vf-corporation-vdp/policy_versions",
+    "policy_url": "https://hackerone.com/vf-corporation-vdp/policy_versions",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not bring any legal action against anyone for complying with this Policy in good faith.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HackerOne; e-commerce scope for Vans, The North Face, Timberland; public write-ups banned.",
+      "id": "HackerOne; cakupan e-commerce untuk Vans, The North Face, Timberland; penulisan publik dilarang."
+    }
+  },
+  {
+    "id": "global-visa-vulnerability-disclosure-program",
+    "name": "Visa Vulnerability Disclosure Program",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.visa.com/en-us/company/vulnerability-disclosure",
+    "policy_url": "https://www.visa.com/en-us/company/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "visa.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Program rules define authorized testing; Visa promises timely initial response and reasonable remediation. HQ: United States (San Francisco).",
+      "id": "aturan mendefinisikan pengujian resmi; respons awal cepat; HQ AS (San Francisco)."
+    }
+  },
+  {
+    "id": "global-vlc-videolan",
+    "name": "VLC / VideoLAN",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.videolan.org/security/",
+    "policy_url": "https://www.videolan.org/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "videolan.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Media player. Security bulletins per release; third-party library issues should go upstream. No participant limit.",
+      "id": "Pemutar media. Buletin keamanan per rilis; isu pustaka pihak ketiga ke upstream. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-vodafone",
+    "name": "Vodafone",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/vodafone",
+    "policy_url": "https://hackerone.com/vodafone",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ISP caution: many IP ranges belong to customers, so validate ownership before reporting; no permission to test third-party-hosted services. HQ: United Kingdom (Newbury/London).",
+      "id": "banyak IP milik pelanggan - validasi kepemilikan sebelum melapor; tanpa izin menguji layanan pihak ketiga; HQ Inggris (Newbury/London)."
+    }
+  },
+  {
+    "id": "global-wacren-csirt-west-africa",
+    "name": "WACREN CSIRT (West Africa)",
+    "country_code": "GLOBAL",
+    "category": "passive_channel",
+    "official_url": "https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/",
+    "policy_url": "https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "acren.net"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; research/education-network CSIRT; no public researcher contact found; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT jaringan riset/pendidikan; kontak peneliti publik belum ditemukan; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "global-wekan",
+    "name": "WeKan",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://github.com/wekan/wekan/blob/main/SECURITY.md",
+    "policy_url": "https://github.com/wekan/wekan/blob/main/SECURITY.md",
+    "contact_url": null,
+    "contact_email": "security@wekan.fi",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "FLOSS kanban. Do not email security@wekan.fi; use GitHub advisory so the maintainer can request a CVE. A GHSA with fix earns 5 stars, an email report with fix 3 stars. Public domains are out of scope (donated servers). No participant limit.",
+      "id": "Kanban FLOSS. Jangan email security@wekan.fi; gunakan advisory GitHub agar maintainer bisa meminta CVE. GHSA dengan perbaikan = 5 bintang, laporan email dengan perbaikan = 3 bintang. Domain publik di luar lingkup (server donasi). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "global-who",
+    "name": "WHO",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame",
+    "policy_url": "https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ho.int"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "website credit with description + LinkedIn/Twitter link; PGP-encrypted reports mandatory + phone contact required; 90-day confidentiality; first-reporter race vs internal team; automated-tool reports rejected; high prestige, high competition",
+      "id": "kredit situs dengan deskripsi + tautan LinkedIn/Twitter; laporan terenkripsi PGP wajib + kontak telepon wajib; kerahasiaan 90 hari; lomba pelapor-pertama melawan tim internal; laporan alat otomatis ditolak; prestise tinggi, kompetisi tinggi"
+    }
+  },
+  {
+    "id": "global-wikimedia-foundation",
+    "name": "Wikimedia Foundation",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://security.wikimedia.org/hall-of-fame/",
+    "policy_url": "https://security.wikimedia.org/hall-of-fame/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.wikimedia.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. public HoF (reporter, product, description, CVE); open-source extensions auditable locally",
+      "id": "Terbuka untuk peneliti internasional. HoF publik (pelapor, produk, deskripsi, CVE); ekstensi open source bisa diaudit lokal"
+    }
+  },
+  {
+    "id": "global-x-xai",
+    "name": "X / xAI",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://hackerone.com/x",
+    "policy_url": "https://hackerone.com/x",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "avg $150 low / $1,016 medium / $4,000 high; critical avg n/a; e.g. Cursor Family $100-$150 low",
+      "id": "avg $150 low / $1,016 medium / $4,000 high; critical avg n/a; e.g. Cursor Family $100-$150 low"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Covers X and xAI products; ~1d first response. Very high competition. HQ: United States.",
+      "id": "mencakup produk X dan xAI; respons ~1 hari; kompetisi sangat tinggi; HQ AS."
+    }
+  },
+  {
+    "id": "global-zulip",
+    "name": "Zulip",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://github.com/zulip/zulip/security",
+    "policy_url": "https://github.com/zulip/zulip/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Test in own dev environment; pentesting third party production banned.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vendor issued CVE and release blog credit; acknowledgment within 2 workdays.",
+      "id": "CVE yang dikeluarkan vendor dan kredit blog rilis; konfirmasi dalam 2 hari kerja."
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "am-am-cert",
+    "name": "AM-CERT",
+    "country_code": "AM",
+    "category": "passive_channel",
+    "official_url": "https://am-cert.am/report",
+    "policy_url": "https://am-cert.am/report",
+    "contact_url": null,
+    "contact_email": "cert@am-cert.am",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "am-cert.am"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; cert@am-cert.am; FIRST/TF-CSIRT-accredited, critical-infrastructure constituency; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; cert@am-cert.am; terakreditasi FIRST/TF-CSIRT, konstituensi infrastruktur kritis; kanal temuan pasif"
+    }
+  }
+]

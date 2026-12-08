@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cv-csirt-rtpe-nosi",
+    "name": "CSIRT RTPE / NOSi",
+    "country_code": "CV",
+    "category": "passive_channel",
+    "official_url": "https://nosi.cv/en/web/guest/w/operationalization-of-the-soc-and-csirt-rtpe",
+    "policy_url": "https://nosi.cv/en/web/guest/w/operationalization-of-the-soc-and-csirt-rtpe",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nosi.cv"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; government-network CSIRT; no researcher instructions published; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT jaringan pemerintah; tanpa instruksi peneliti yang diterbitkan; kanal temuan pasif"
+    }
+  }
+]

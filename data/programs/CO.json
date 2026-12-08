@@ -1,0 +1,182 @@
+[
+  {
+    "id": "co-bogot-csirt-distrital",
+    "name": "Bogotá CSIRT Distrital",
+    "country_code": "CO",
+    "category": "passive_channel",
+    "official_url": "https://tic.bogota.gov.co/",
+    "policy_url": "https://tic.bogota.gov.co/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tic.bogota.gov.co"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "new 2026 structure; permission-first channel; passive findings only",
+      "id": "struktur baru 2026; kanal izin-dulu; temuan pasif saja"
+    }
+  },
+  {
+    "id": "co-colcert",
+    "name": "ColCERT",
+    "country_code": "CO",
+    "category": "passive_channel",
+    "official_url": "https://www.colcert.gov.co/800/articles-282135_Infografia_Procedimiento_Gestion_de_Incidentes_de_Seguridad_Digital_COLCERT_V2.pdf",
+    "policy_url": "https://www.colcert.gov.co/800/articles-282135_Infografia_Procedimiento_Gestion_de_Incidentes_de_Seguridad_Digital_COLCERT_V2.pdf",
+    "contact_url": null,
+    "contact_email": "contacto@colcert.gov.co",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "colcert.gov.co"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; contacto@colcert.gov.co, single national contact point",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; contacto@colcert.gov.co, titik kontak nasional tunggal"
+    }
+  },
+  {
+    "id": "co-skyfall-it-security",
+    "name": "SkyFall IT Security",
+    "country_code": "CO",
+    "category": "passive_channel",
+    "official_url": "https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades",
+    "policy_url": "https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skyfallitsecurity.com.co"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ No testing authorization; written permission first / channel not yet active. recognition only if agreed beforehand; permission-first pure: policy explicitly states it is NOT a testing authorization; ack target ≤5 workdays",
+      "id": "⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. pengakuan hanya bila disepakati sebelumnya; permission-first murni: kebijakan eksplisit menyatakan BUKAN otorisasi pengujian; target ack ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "co-unad-csirt-acad-mico-universidad-nacional-abierta-y-a-distancia",
+    "name": "UNAD CSIRT Académico (Universidad Nacional Abierta y a Distancia)",
+    "country_code": "CO",
+    "category": "passive_channel",
+    "official_url": "https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf",
+    "policy_url": "https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "selloeditorial.unad.edu.co"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Guide \"Gestión de Vulnerabilidades de Ciberseguridad\" v1.0 (17/06/2024). It describes user detection/reporting, ticket creation, communication to the asset owner and validation of the fix. Web: https://csirt.unad.edu.co. No public safe harbor, reward or recognition.",
+      "id": "Panduan \"Gestión de Vulnerabilidades de Ciberseguridad\" v1.0 (17/06/2024). Menjelaskan deteksi/pelaporan oleh pengguna, pembuatan tiket, komunikasi ke pemilik aset, dan validasi perbaikan. Web: https://csirt.unad.edu.co. Tidak ada safe harbor, hadiah, atau pengakuan publik."
+    }
+  },
+  {
+    "id": "co-zato-i-a-sas",
+    "name": "ZATO I.A SAS",
+    "country_code": "CO",
+    "category": "company",
+    "official_url": "https://zatoautopilotbot.com/security.html",
+    "policy_url": "https://zatoautopilotbot.com/security.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zatoautopilotbot.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "request written credit; ack ≤2 workdays, progress updates ≤15 workdays; verify exact reporting email live",
+      "id": "minta kredit tertulis; ack ≤2 hari kerja, update progres ≤15 hari kerja; verifikasi email pelaporan persis live"
+    }
+  }
+]

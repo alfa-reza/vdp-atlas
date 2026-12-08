@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ml-ml-cert",
+    "name": "ML-CERT",
+    "country_code": "ML",
+    "category": "passive_channel",
+    "official_url": "https://www.mlcert.ml",
+    "policy_url": "https://www.mlcert.ml",
+    "contact_url": null,
+    "contact_email": "contact@mlcert.ml",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mlcert.ml"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; web reporting platform launched Oct 2026; contact@mlcert.ml; official site requires direct browser verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; platform pelaporan web diluncurkan Oktober 2026; contact@mlcert.ml; URL resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  }
+]

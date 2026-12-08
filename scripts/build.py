@@ -752,7 +752,9 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
 def main() -> None:
     root = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(".")
     data_dir = root / "data"
-    programs = json.loads((data_dir / "programs.json").read_text(encoding="utf-8"))
+    programs = []
+    for pfile in sorted((data_dir / "programs").glob("*.json")):
+        programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
     countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
 

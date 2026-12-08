@@ -1,0 +1,267 @@
+[
+  {
+    "id": "iq-darculture-book-portal",
+    "name": "DarCulture book portal",
+    "country_code": "IQ",
+    "category": "passive_channel",
+    "official_url": "https://book.darculture.gov.iq/.well-known/security.txt",
+    "policy_url": "https://book.darculture.gov.iq/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "tech@darculture.gov.iq",
+    "securitytxt_url": "https://book.darculture.gov.iq/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "book.darculture.gov.iq"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; security.txt book.darculture.gov.iq, kontak tech@darculture.gov.iq; permukaan portal budaya kecil; isi file belum terverifikasi; pasif dulu"
+    }
+  },
+  {
+    "id": "iq-earthlink-iraq",
+    "name": "Earthlink Iraq",
+    "country_code": "IQ",
+    "category": "company",
+    "official_url": "https://earthlink.iq/en/bug-bounty-program/",
+    "policy_url": "https://earthlink.iq/en/bug-bounty-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "earthlink.iq"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "$250-$2,000 by CVSS; discretionary",
+      "id": "$250-$2,000 by CVSS; discretionary"
+    },
+    "languages": [
+      "EN",
+      "IS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, \"any vulnerability affecting users/servers\"; DDoS excluded. No SLA and no written legal protection; the bounty exists but active testing carries legal risk.",
+      "id": "ISP Irak. Cakupan: RCE, SQLi, akses sistem berkas tanpa batas, bypass autentikasi/otorisasi, XSS, CSRF aksi kritis, \"kerentanan apa pun yang memengaruhi pengguna/server\"; DDoS dikecualikan. Tanpa SLA dan tanpa perlindungan hukum tertulis; ada bounty tetapi pengujian aktif berisiko hukum."
+    }
+  },
+  {
+    "id": "iq-elite-pipe-iraq",
+    "name": "Elite Pipe Iraq",
+    "country_code": "IQ",
+    "category": "passive_channel",
+    "official_url": "https://bugbounty.fyi/companies/elitepipeiraq.com",
+    "policy_url": "https://bugbounty.fyi/companies/elitepipeiraq.com",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.fyi"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unverified; passive-findings channel; directory lists a no-cash security.txt program for elitepipeiraq.com; exact contact unverified; verify the official page before any approach",
+      "id": "pengakuan belum terverifikasi; kanal temuan pasif; direktori mencantumkan program security.txt tanpa uang tunai untuk elitepipeiraq.com; kontak persis belum terverifikasi; verifikasi halaman resmi sebelum pendekatan apa pun"
+    }
+  },
+  {
+    "id": "iq-industrial-bank-of-iraq",
+    "name": "Industrial Bank of Iraq",
+    "country_code": "IQ",
+    "category": "passive_channel",
+    "official_url": "https://indbk.gov.iq/.well-known/security.txt",
+    "policy_url": "https://indbk.gov.iq/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "is@indbk.gov.iq",
+    "securitytxt_url": "https://indbk.gov.iq/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "indbk.gov.iq"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Financial institution security contact; portal vulnerability reporting channel; operational security handling.",
+      "id": "Kontak keamanan lembaga keuangan; kanal pelaporan kerentanan portal; penanganan keamanan operasional."
+    }
+  },
+  {
+    "id": "iq-iraq-bug-bounty-platform-host-programs",
+    "name": "Iraq Bug Bounty platform; host programs",
+    "country_code": "IQ",
+    "category": "company",
+    "official_url": "https://iraqbugbounty.com/",
+    "policy_url": "https://iraqbugbounty.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iraqbugbounty.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "leaderboard"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "reputation points + possible host-org Hall of Fame on VDP track; platform ToS §6 obliges host organizations to grant safe harbor; watch for new public programs (esp. government VDPs); paid BBP track (USD 50-50,000+) exists alongside (only the VDP track is covered by this entry)",
+      "id": "poin reputasi + kemungkinan Hall of Fame organisasi tuan rumah pada jalur VDP; ToS platform §6 mewajibkan organisasi peserta memberi safe harbor; pantau program publik baru (terutama VDP pemerintah); jalur BBP berbayar (USD 50-50.000+) berjalan berdampingan (entri ini hanya mencakup jalur VDP)"
+    }
+  },
+  {
+    "id": "iq-iraq-bug-bounty-platform-vdp",
+    "name": "Iraq Bug Bounty; platform VDP",
+    "country_code": "IQ",
+    "category": "company",
+    "official_url": "https://iraqbugbounty.com/programs/ce0129ca-cdc8-4cc7-83e6-cc063cbcd5e7",
+    "policy_url": "https://iraqbugbounty.com/programs/ce0129ca-cdc8-4cc7-83e6-cc063cbcd5e7",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iraqbugbounty.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "public Hall of Fame + personal appreciation letter; full written safe harbor; response ≤48h, triage ≤5 workdays; very early platform (homepage stats still placeholder) = very low competition; manual-first; high-volume scanners banned, scanner reports without verified PoC out of scope",
+      "id": "Hall of Fame publik + surat apresiasi personal; safe harbor penuh tertulis; respons ≤48 jam, triase ≤5 hari kerja; platform sangat awal (statistik beranda masih placeholder) = kompetisi sangat rendah; manual-first; scanner bervolume tinggi dilarang, laporan scanner tanpa PoC terverifikasi di luar scope"
+    }
+  },
+  {
+    "id": "iq-ministry-of-communications-moc",
+    "name": "Ministry of Communications; MOC",
+    "country_code": "IQ",
+    "category": "passive_channel",
+    "official_url": "https://moc.gov.iq/security-policy.txt",
+    "policy_url": "https://moc.gov.iq/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "cybersecurity@moc.gov.iq",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moc.gov.iq"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ministry communications channel; official portal security contact; operational reporting mechanism.",
+      "id": "Kanal komunikasi kementerian; kontak keamanan portal resmi; mekanisme pelaporan operasional."
+    }
+  }
+]

@@ -1,0 +1,297 @@
+[
+  {
+    "id": "dk-aalborg-kommune",
+    "name": "Aalborg Kommune",
+    "country_code": "DK",
+    "category": "passive_channel",
+    "official_url": "https://www.aalborg.dk/.well-known/security.txt",
+    "policy_url": "https://www.aalborg.dk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "sikkerhed@aalborg.dk",
+    "securitytxt_url": "https://www.aalborg.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aalborg.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact addresses sikkerhed@aalborg.dk and security@aalborg.dk. No published policy or testing rules in the file.",
+      "id": "Alamat kontak sikkerhed@aalborg.dk dan security@aalborg.dk. Tidak ada kebijakan atau aturan pengujian yang dipublikasikan di file tersebut."
+    }
+  },
+  {
+    "id": "dk-aarhus-university",
+    "name": "Aarhus University",
+    "country_code": "DK",
+    "category": "passive_channel",
+    "official_url": "https://au.dk/.well-known/security.txt",
+    "policy_url": "https://au.dk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@au.dk",
+    "securitytxt_url": "https://au.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "au.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact security@au.dk and the @aarhusunicyber X account; expires 2027-11-24. Contact channel only; the university's \"Report security breach\" page is incident guidance, not a testing program.",
+      "id": "Kontak security@au.dk dan akun X @aarhusunicyber; berlaku hingga 2027-11-24. Hanya saluran kontak; halaman \"Report security breach\" universitas adalah panduan insiden, bukan program pengujian."
+    }
+  },
+  {
+    "id": "dk-dfds",
+    "name": "DFDS",
+    "country_code": "DK",
+    "category": "company",
+    "official_url": "https://www.dfds.com/en/legal/responsible-disclosure-policy",
+    "policy_url": "https://www.dfds.com/en/legal/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dfds.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no HoF promised; request written credit; coordinated disclosure welcomed; response ≤5 workdays, triage ≤15; ask permission before active testing; high-intensity scanning banned",
+      "id": "tanpa HoF terjanji; minta kredit tertulis; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤15; minta izin sebelum uji aktif; scanning intensitas tinggi dilarang"
+    }
+  },
+  {
+    "id": "dk-enkelt-overblik",
+    "name": "Enkelt Overblik",
+    "country_code": "DK",
+    "category": "company",
+    "official_url": "https://enkeltoverblik.dk/security",
+    "policy_url": "https://enkeltoverblik.dk/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "enkeltoverblik.dk"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "name/alias credit after fix on request; good-faith research under the policy is treated as authorized (no civil action, no police referral by Enkelt Overblik); ack ≤3 workdays, assessment ≤10, 90-day embargo; housing-association platform (not a kommune); ask for a test account in the first message; scanner output without CIA impact rejected",
+      "id": "kredit nama/alias setelah perbaikan atas permintaan; riset itikad baik sesuai kebijakan diperlakukan sebagai terotorisasi (tanpa gugatan perdata, tanpa rujukan polisi oleh Enkelt Overblik); tanda terima ≤3 hari kerja, asesmen ≤10, embargo 90 hari; platform asosiasi perumahan (bukan kommune); minta akun uji pada pesan pertama; output scanner tanpa dampak CIA ditolak"
+    }
+  },
+  {
+    "id": "dk-k-benhavns-kommune",
+    "name": "Københavns Kommune",
+    "country_code": "DK",
+    "category": "passive_channel",
+    "official_url": "https://www.kk.dk/.well-known/security.txt",
+    "policy_url": "https://www.kk.dk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@kk.dk",
+    "securitytxt_url": "https://www.kk.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kk.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.",
+      "id": "Kota Kopenhagen mempublikasikan security@kk.dk dan formulir pelaporan borger.dk. Pemindaian independen (2026-11-26) tidak menemukan kebijakan coordinated vulnerability disclosure di domain tersebut; anggap hanya saluran kontak."
+    }
+  },
+  {
+    "id": "dk-lolland-kommune",
+    "name": "Lolland Kommune",
+    "country_code": "DK",
+    "category": "passive_channel",
+    "official_url": "https://www.lolland.dk/.well-known/security.txt",
+    "policy_url": "https://www.lolland.dk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.lolland.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lolland.dk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt says it is for \"security findings only\" and warns vendors that sales mail will be marked spam. \"Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation...\" No testing permission or safe-harbor language; expires 2026-12-31.",
+      "id": "security.txt menyatakan hanya untuk \"security findings\" dan memperingatkan vendor bahwa email penjualan akan ditandai spam. \"Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation...\" Tidak ada izin pengujian atau pernyataan safe harbor; berlaku hingga 2026-12-31."
+    }
+  },
+  {
+    "id": "dk-punktum-dk-dk-registry",
+    "name": "Punktum dk; .dk registry",
+    "country_code": "DK",
+    "category": "company",
+    "official_url": "https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl",
+    "policy_url": "https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl",
+    "contact_url": null,
+    "contact_email": "disclosure@punktum.dk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "punktum.dk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "name credit on request in an agreed publication; reply ≤1 workday, investigation result ≤5 workdays, fix always ≤3 months; disclosure@punktum.dk (PGP); page is Danish only; English acceptance not stated in writing",
+      "id": "kredit nama atas permintaan pada publikasi yang disepakati; SLA tercepat saat pengecekan: balasan ≤1 hari kerja, hasil investigasi ≤5 hari kerja, perbaikan selalu ≤3 bulan; disclosure@punktum.dk (PGP); halaman hanya bahasa Denmark; penerimaan bahasa Inggris tidak dinyatakan tertulis"
+    }
+  },
+  {
+    "id": "dk-saxo-bank-saxo-group",
+    "name": "Saxo Bank / Saxo Group",
+    "country_code": "DK",
+    "category": "company",
+    "official_url": "https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy",
+    "policy_url": "https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "home.saxo"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame for first reporter triggering a fix; confirmation ≤72h, patch target ≤90 days; Simulation SaxoInvestor/Trader/OpenAPI in scope; test trading/API flows without real funds; scanner results not accepted",
+      "id": "Hall of Fame untuk pelapor pertama pemicu perbaikan; konfirmasi ≤72 jam, target patch ≤90 hari; Simulation SaxoInvestor/Trader/OpenAPI in-scope; uji alur trading/API tanpa dana riil; hasil scanner tidak diterima"
+    }
+  }
+]

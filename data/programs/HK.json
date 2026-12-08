@@ -1,0 +1,184 @@
+[
+  {
+    "id": "hk-cuhk-itsc",
+    "name": "CUHK ITSC",
+    "country_code": "HK",
+    "category": "passive_channel",
+    "official_url": "https://www.itsc.cuhk.edu.hk/en/it-policies/information-security-policies/information-security-incident-report-policy/",
+    "policy_url": "https://www.itsc.cuhk.edu.hk/en/it-policies/information-security-policies/information-security-incident-report-policy/",
+    "contact_url": null,
+    "contact_email": "infosec@cuhk.edu.hk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itsc.cuhk.edu.hk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incident-report policy (INM 001), internal-framed but public address infosec@cuhk.edu.hk; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kebijakan pelaporan insiden (INM 001), berbingkai internal tetapi alamat publik infosec@cuhk.edu.hk; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "hk-govcert-hk",
+    "name": "GovCERT.HK",
+    "country_code": "HK",
+    "category": "passive_channel",
+    "official_url": "https://www.govcert.gov.hk/en/rfc2350_profile.html",
+    "policy_url": "https://www.govcert.gov.hk/en/rfc2350_profile.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "govcert.gov.hk"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "government CERT (PGP published), not a public VDP",
+      "id": "CERT pemerintah (PGP diterbitkan), bukan VDP publik"
+    }
+  },
+  {
+    "id": "hk-hkcert",
+    "name": "HKCERT",
+    "country_code": "HK",
+    "category": "passive_channel",
+    "official_url": "https://www.hkcert.org/zh/incident-reporting",
+    "policy_url": "https://www.hkcert.org/zh/incident-reporting",
+    "contact_url": null,
+    "contact_email": "hkcert@hkcert.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hkcert.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; hkcert@hkcert.org, 24h hotline 8105 6060; public incident channel run by HKPC (distinct from GovCERT.HK); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; hkcert@hkcert.org, hotline 24 jam 8105 6060; kanal insiden publik yang dioperasikan HKPC (berbeda dari GovCERT.HK); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "hk-hku-its",
+    "name": "HKU ITS",
+    "country_code": "HK",
+    "category": "passive_channel",
+    "official_url": "https://its.hku.hk/services/information-security/security-abuse-handling/",
+    "policy_url": "https://its.hku.hk/services/information-security/security-abuse-handling/",
+    "contact_url": null,
+    "contact_email": "ithelp@hku.hk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "its.hku.hk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; campus network-abuse handling, internal-framed; ithelp@hku.hk; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; penanganan abuse jaringan kampus, berbingkai internal; ithelp@hku.hk; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "hk-hkust-itso",
+    "name": "HKUST ITSO",
+    "country_code": "HK",
+    "category": "passive_channel",
+    "official_url": "https://itso.hkust.edu.hk/services/cyber-security/incident-responses",
+    "policy_url": "https://itso.hkust.edu.hk/services/cyber-security/incident-responses",
+    "contact_url": null,
+    "contact_email": "security@ust.hk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itso.hkust.edu.hk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; explicitly a channel \"for users or outsiders to report security incident or abuse\"; security@ust.hk; best Hong Kong university passive channel; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; secara eksplisit kanal \"for users or outsiders to report security incident or abuse\"; security@ust.hk; kanal pasif universitas Hong Kong terbaik; kanal temuan pasif"
+    }
+  }
+]

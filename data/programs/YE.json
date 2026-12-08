@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ye-ministry-of-communications-and-information-technology",
+    "name": "Ministry of Communications and Information Technology",
+    "country_code": "YE",
+    "category": "passive_channel",
+    "official_url": "https://www.mtit.gov.ye/",
+    "policy_url": "https://www.mtit.gov.ye/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mtit.gov.ye"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠ WARNING. Conflict zone. The ministry publishes a cybersecurity initiative but no VDP, scope, safe harbour or SLA. No testing. Passive contact only; do not send sensitive data. A national cyber conference page exists at ncsc.ye.",
+      "id": "⚠ PERINGATAN. Zona konflik. Kementerian menerbitkan inisiatif keamanan siber tetapi tanpa VDP, cakupan, safe harbor, atau SLA. Jangan menguji. Hanya kontak pasif; jangan kirim data sensitif. Halaman konferensi siber nasional ada di ncsc.ye."
+    }
+  }
+]

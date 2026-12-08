@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "de-akdb",
+    "name": "AKDB",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://www.akdb.de/service/schwachstelle-melden/",
+    "policy_url": "https://www.akdb.de/service/schwachstelle-melden/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "akdb.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "no safe harbor",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AKDB vulnerability reporting portal for passive findings without safe harbor or recognition.",
+      "id": "Portal pelaporan kerentanan AKDB untuk temuan pasif tanpa safe harbor atau pengakuan."
+    }
+  },
+  {
+    "id": "de-bamf-federal-office-for-migration-and-refugees",
+    "name": "BAMF; Federal Office for Migration and Refugees",
+    "country_code": "DE",
+    "category": "national_government",
+    "official_url": "https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html",
+    "policy_url": "https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bamf.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official CVD guideline (30 Sep 2026) for 7 listed BAMF sites; reports in German or English, PGP-encrypted to the security.txt address, reply ≤3 workdays; automated-tool findings require manual verification; no Hall of Fame stated; sensitive migration topic; minimal PoC, never touch user data",
+      "id": "Terbuka untuk peneliti internasional. tanpa Hall of Fame yang dinyatakan; kebijakan CVD 30 Sep 2026 mencakup 7 situs BAMF (laporan DE/EN diterima); balasan ≤3 hari kerja, PGP via security.txt; temuan alat otomatis wajib verifikasi manual; topik migrasi sensitif; PoC minimal, jangan sentuh data pengguna"
+    }
+  },
+  {
+    "id": "de-bayern-cert-lsi-bayern",
+    "name": "Bayern-CERT / LSI Bayern",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt",
+    "policy_url": "https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt",
+    "contact_url": null,
+    "contact_email": "cert@bayern.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.bayern.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "cert@bayern.de; constituency is Bavarian authorities; passive findings/coordination only",
+      "id": "cert@bayern.de; konstituensi otoritas Bayern; temuan pasif/koordinasi saja"
+    }
+  },
+  {
+    "id": "de-berlin",
+    "name": "Berlin",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html",
+    "policy_url": "https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "berlin.de"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public Dankesseite (description + name/alias); explicit no-prosecution; policy updated Aug 2025",
+      "id": "Dankesseite publik (deskripsi + nama/alias); anti-tuntutan eksplisit; kebijakan diperbarui Agu 2025"
+    }
+  },
+  {
+    "id": "de-cert-brandenburg-zit-bb",
+    "name": "CERT-Brandenburg / ZIT-BB",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/",
+    "policy_url": "https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zit-bb.brandenburg.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "no safe harbor",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT-Brandenburg service page accepting passive vulnerability reports without safe harbor.",
+      "id": "Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor."
+    }
+  },
+  {
+    "id": "de-dataport-cert-nord",
+    "name": "Dataport / CERT Nord",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://www.dataport.de/.well-known/security.txt",
+    "policy_url": "https://www.dataport.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.dataport.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dataport.de"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "no safe harbor",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dataport security.txt providing passive reporting contact without safe harbor terms.",
+      "id": "Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "de-elevatry",
+    "name": "Elevatry",
+    "country_code": "DE",
+    "category": "company",
+    "official_url": "https://www.elevatry.ai/en/responsible-disclosure/",
+    "policy_url": "https://www.elevatry.ai/en/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elevatry.ai"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF on request; policy 31 Oct 2026",
+      "id": "HoF atas permintaan; kebijakan 31 Okt 2026"
+    }
+  },
+  {
+    "id": "de-fh-aachen",
+    "name": "FH Aachen",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://www.fh-aachen.de/.well-known/security.txt",
+    "policy_url": "https://www.fh-aachen.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "soc@fh-aachen.de",
+    "securitytxt_url": "https://www.fh-aachen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fh-aachen.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "de-fh-m-nster",
+    "name": "FH Münster",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure",
+    "policy_url": "https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fh-muenster.de"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF or letter of thanks",
+      "id": "HoF atau surat terima kasih"
+    }
+  },
+  {
+    "id": "de-forgejo",
+    "name": "Forgejo",
+    "country_code": "DE",
+    "category": "company",
+    "official_url": "https://forgejo.org/faq/",
+    "policy_url": "https://forgejo.org/faq/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "forgejo.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "own local instance testing",
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Forgejo security reporting via email with CVE issuance for valid local instance findings.",
+      "id": "Pelaporan keamanan Forgejo melalui email dengan penerbitan CVE untuk temuan instance lokal yang valid."
+    }
+  },
+  {
+    "id": "de-fulda-uas",
+    "name": "Fulda UAS",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html",
+    "policy_url": "https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "it-sicherheit.hs-fulda.de"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "letter of thanks for qualified vulns; explicitly unpaid",
+      "id": "surat terima kasih untuk vuln qualified; eksplisit unpaid"
+    }
+  },
+  {
+    "id": "de-germany-bsi-cert-bund-cvd",
+    "name": "Germany; BSI/CERT-Bund CVD",
+    "country_code": "DE",
+    "category": "national_government",
+    "official_url": "https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html",
+    "policy_url": "https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html",
+    "contact_url": null,
+    "contact_email": "vulnerability@bsi.bund.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bsi.bund.de"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. BSI CVD guideline for German government systems: BSI promises not to pursue criminal charges for policy-compliant research; PoC + CWE + CVSS required (raw automated-scan reports invalid); feedback on every report, Hall of Fame/acknowledgment on request; vulnerability@bsi.bund.de",
+      "id": "Terbuka untuk peneliti internasional. formulir CVD terenkripsi; BSI adalah koordinator CVD nasional Jerman (NIS2UmsuCG §3(3)) dan bertindak sebagai perantara tepercaya; safe harbor tertulis (CVD di bawah proses BSI bukan tindak pidana §202a StGB; riset beritikad baik tidak dilaporkan ke penegak hukum); nama/alias diterbitkan di acknowledgement page setelah CVD selesai"
+    }
+  },
+  {
+    "id": "de-goethe-universit-t-frankfurt",
+    "name": "Goethe-Universität Frankfurt",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://assets.uni-frankfurt.de/.well-known/security.txt",
+    "policy_url": "https://assets.uni-frankfurt.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "it-sicherheit@uni-frankfurt.de",
+    "securitytxt_url": "https://assets.uni-frankfurt.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "assets.uni-frankfurt.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact it-sicherheit@uni-frankfurt.de; signed file. No policy or testing permission in the file itself.",
+      "id": "Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri."
+    }
+  },
+  {
+    "id": "de-landkreis-miltenberg",
+    "name": "Landkreis Miltenberg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.landkreis-miltenberg.de/vdp.html",
+    "policy_url": "https://www.landkreis-miltenberg.de/vdp.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "landkreis-miltenberg.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF on request (high threshold); \"we check reports immediately\"",
+      "id": "HoF atas permintaan (ambang tinggi); \"laporan langsung kami periksa\""
+    }
+  },
+  {
+    "id": "de-main-kinzig-kreis",
+    "name": "Main-Kinzig-Kreis",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf",
+    "policy_url": "https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf",
+    "contact_url": null,
+    "contact_email": "it-sicherheit@mkk.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mkk.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "thank-you on request, no Hall of Fame; official CVD guideline, explicitly unpaid (public-budget rules); promises no criminal steps for good-faith reports but states this is not a legal guarantee; it-sicherheit@mkk.de",
+      "id": "ucapan terima kasih atas permintaan, tanpa Hall of Fame; pedoman CVD resmi, eksplisit tanpa reward (aturan anggaran publik); menjanjikan tidak ada langkah pidana untuk laporan itikad baik tetapi menyatakan ini bukan jaminan hukum; it-sicherheit@mkk.de"
+    }
+  },
+  {
+    "id": "de-mainz",
+    "name": "Mainz",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://mainz.de/cvd-meldung-von-schwachstellen",
+    "policy_url": "https://mainz.de/cvd-meldung-von-schwachstellen",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mainz.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF with name/alias + reference; anonymous/pseudonymous allowed",
+      "id": "HoF nama/alias + referensi; anonim/pseudonim boleh"
+    }
+  },
+  {
+    "id": "de-munich",
+    "name": "Munich",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html",
+    "policy_url": "https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lhm.muenchen.swm.de"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "explicitly not a bug bounty; no recognition; ack ≤3 workdays; automated scanning banned",
+      "id": "eksplisit bukan bug bounty; tanpa pengakuan; ack ≤3 hari kerja; pemindaian otomatis dilarang"
+    }
+  },
+  {
+    "id": "de-oberhausen",
+    "name": "Oberhausen",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.oberhausen.de/vdp",
+    "policy_url": "https://www.oberhausen.de/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oberhausen.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF for significant findings + possible city-council recognition; program tracked since Nov 2026, 0 public CVEs",
+      "id": "HoF temuan signifikan + kemungkinan pengakuan dewan kota; program terlacak sejak Nov 2026, 0 CVE publik"
+    }
+  },
+  {
+    "id": "de-ravensburg",
+    "name": "Ravensburg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.ravensburg.de/rv/security-policy.php",
+    "policy_url": "https://www.ravensburg.de/rv/security-policy.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ravensburg.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "English summary for international researchers; ack ≤3 days, fix target ≤90 days; acknowledgments list: 3 names",
+      "id": "ringkasan Inggris untuk peneliti internasional; ack ≤3 hari, target perbaikan ≤90 hari; daftar pengakuan: 3 nama"
+    }
+  },
+  {
+    "id": "de-s-chsische-staatskanzlei",
+    "name": "Sächsische Staatskanzlei",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html",
+    "policy_url": "https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sachsen.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wir versprechen, dass wir keine strafrechtlichen Schritte gegen Sie einleiten, solange Sie diese Richtlinie und Grundsatze einhalten.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Saxony State Chancellery CVD policy providing explicit safe harbor guarantees.",
+      "id": "Kebijakan CVD Kanselir Negara Bagian Sachsen yang memberikan jaminan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "de-stadtwerke-bielefeld-gruppe",
+    "name": "Stadtwerke Bielefeld-Gruppe",
+    "country_code": "DE",
+    "category": "company",
+    "official_url": "https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf",
+    "policy_url": "https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stadtwerke-bielefeld.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PDF policy covering the entire Stadtwerke Bielefeld group incl. subsidiaries. Reports via the web form at stadtwerke-bielefeld.de (IT security notices). \"Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten.\" No obligation to grant remuneration or a bonus; recognition at the affected company's discretion.",
+      "id": "Kebijakan PDF mencakup seluruh grup Stadtwerke Bielefeld termasuk anak perusahaan. Laporan via formulir web di stadtwerke-bielefeld.de (IT security notices). \"Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten.\" Tidak ada kewajiban memberi remunerasi atau bonus; pengakuan atas kebijaksanaan perusahaan terdampak."
+    }
+  },
+  {
+    "id": "de-stadtwerke-m-nchen-swm",
+    "name": "Stadtwerke München (SWM)",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://www.swm.de/.well-known/security.txt",
+    "policy_url": "https://www.swm.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@swm.de",
+    "securitytxt_url": "https://www.swm.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "swm.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact security@swm.de; expires 2027-01-26. Utility of the City of Munich; the file is a contact channel only. Distinct from the already-catalogued City of Munich entry.",
+      "id": "Kontak security@swm.de; berlaku hingga 2027-01-26. Perusahaan utilitas Kota Munich; file hanya saluran kontak. Berbeda dari entri Kota Munich yang sudah ada di katalog."
+    }
+  },
+  {
+    "id": "de-stuttgart",
+    "name": "Stuttgart",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://stuttgart.de/.well-known/security.txt",
+    "policy_url": "https://stuttgart.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://stuttgart.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stuttgart.de"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. security.txt contact only; passive findings",
+      "id": "Terbuka untuk peneliti internasional. kontak security.txt saja; temuan pasif"
+    }
+  },
+  {
+    "id": "de-thws",
+    "name": "THWS",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://itsc.thws.de/en/itsc/white-hat-heroes/",
+    "policy_url": "https://itsc.thws.de/en/itsc/white-hat-heroes/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itsc.thws.de"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "White Hat Heroes list (no pseudonyms); 7 entries in 2025",
+      "id": "daftar White Hat Heroes (pseudonim ditolak); 7 entri 2025"
+    }
+  },
+  {
+    "id": "de-tu-braunschweig",
+    "name": "TU Braunschweig",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.tu-braunschweig.de/en/ciso/security-operations-center/",
+    "policy_url": "https://www.tu-braunschweig.de/en/ciso/security-operations-center/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tu-braunschweig.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF (9 entries, latest Oct 2026); no legal action if compliant; full report in email body",
+      "id": "HoF (9 entri, terbaru Okt 2026); tanpa tindakan hukum bila patuh; laporan utuh di body email"
+    }
+  },
+  {
+    "id": "de-universit-t-augsburg",
+    "name": "Universität Augsburg",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://www.uni-augsburg.de/.well-known/security.txt",
+    "policy_url": "https://www.uni-augsburg.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "abuse@uni-augsburg.de",
+    "securitytxt_url": "https://www.uni-augsburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-augsburg.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact abuse@uni-augsburg.de; points to the university security page (https://www.uni-augsburg.de/sicherheit) and privacy policy. No testing authorization in the file.",
+      "id": "Kontak abuse@uni-augsburg.de; merujuk halaman keamanan universitas (https://www.uni-augsburg.de/sicherheit) dan kebijakan privasi. Tidak ada izin pengujian di file tersebut."
+    }
+  },
+  {
+    "id": "de-universit-t-stuttgart-rus-cert",
+    "name": "Universität Stuttgart (RUS-CERT)",
+    "country_code": "DE",
+    "category": "university",
+    "official_url": "https://cert.uni-stuttgart.de/responsible-disclosure",
+    "policy_url": "https://cert.uni-stuttgart.de/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "mail@cert.uni-stuttgart.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.uni-stuttgart.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "mail@cert.uni-stuttgart.de. Rules prohibit downloading/uploading/changing/deleting data, code execution, DoS, social engineering, spam. \"Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten.\" A \"Dankesschreiben\" (letter of thanks) can be issued for qualified vulnerabilities on request. No explicit no-legal-action promise.",
+      "id": "mail@cert.uni-stuttgart.de. Aturan melarang mengunduh/mengunggah/mengubah/menghapus data, eksekusi kode, DoS, social engineering, spam. \"Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten.\" \"Dankesschreiben\" (surat terima kasih) dapat diterbitkan untuk kerentanan berkualitas atas permintaan. Tidak ada janji eksplisit tanpa tindakan hukum."
+    }
+  },
+  {
+    "id": "de-universit-t-zu-k-ln",
+    "name": "Universität zu Köln",
+    "country_code": "DE",
+    "category": "passive_channel",
+    "official_url": "https://uni-koeln.de/.well-known/security.txt",
+    "policy_url": "https://uni-koeln.de/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "it-sicherheit@uni-koeln.de",
+    "securitytxt_url": "https://uni-koeln.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-koeln.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact it-sicherheit@uni-koeln.de plus the ITCC security operations page; S/MIME certificates provided for encrypted mail. Reporting channel only.",
+      "id": "Kontak it-sicherheit@uni-koeln.de plus halaman ITCC security operations; sertifikat S/MIME disediakan untuk email terenkripsi. Hanya saluran pelaporan."
+    }
+  },
+  {
+    "id": "de-university-of-m-nster",
+    "name": "University of Münster",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html",
+    "policy_url": "https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uni-muenster.de"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "dated acknowledgments list; latest entry 23 Nov 2026",
+      "id": "daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026"
+    }
+  },
+  {
+    "id": "de-wuppertal",
+    "name": "Wuppertal",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "official_url": "https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf",
+    "policy_url": "https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "digital.wuppertal.de"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official thank-you letter (Dankesschreiben) for relevant findings",
+      "id": "surat terima kasih resmi (Dankesschreiben) untuk temuan relevan"
+    }
+  }
+]

@@ -1,0 +1,654 @@
+[
+  {
+    "id": "be-antwerp-city-group-digipolis",
+    "name": "Antwerp city group / Digipolis",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://www.antwerpen.be/info/responsible-disclosure-policy",
+    "policy_url": "https://www.antwerpen.be/info/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "soc@digipolis.be",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "antwerpen.be"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official City of Antwerp responsible-disclosure policy: explicit commitment to take no legal steps against good-faith reporters who follow the rules; response ≤5 workdays where possible; scope = all Antwerp city-group systems; no recognition promised",
+      "id": "Terbuka untuk peneliti internasional. kebijakan responsible disclosure resmi Kota Antwerpen: komitmen eksplisit tidak mengambil langkah hukum terhadap pelapor itikad baik yang patuh aturan; respons ≤5 hari kerja bila memungkinkan; scope seluruh sistem grup kota Antwerpen; tanpa pengakuan yang dijanjikan"
+    }
+  },
+  {
+    "id": "be-brussels-airlines",
+    "name": "Brussels Airlines",
+    "country_code": "BE",
+    "category": "passive_channel",
+    "official_url": "https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement",
+    "policy_url": "https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brusselsairlines.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Airline statement: \"We investigate all reports of security vulnerabilities affecting our web presence.\" No policy details, SLA or safe harbor published. Passive channel.",
+      "id": "Pernyataan maskapai: \"We investigate all reports of security vulnerabilities affecting our web presence.\" Tidak ada detail kebijakan, SLA, atau safe harbor. Kanal pasif."
+    }
+  },
+  {
+    "id": "be-city-of-ghent",
+    "name": "City of Ghent",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://app.zerocopter.com/en/cvd/fa7bb5e0-eb3e-443e-abee-90d34a201f0b",
+    "policy_url": "https://app.zerocopter.com/en/cvd/fa7bb5e0-eb3e-443e-abee-90d34a201f0b",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "app.zerocopter.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Hall of Fame; explicit anti-prosecution; SLA 5 workdays",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame; anti-tuntutan eksplisit; SLA 5 hari kerja"
+    }
+  },
+  {
+    "id": "be-digitaal-vlaanderen",
+    "name": "Digitaal Vlaanderen",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://app.intigriti.com/programs/vod/digitaalvlaanderen/detail",
+    "policy_url": "https://app.intigriti.com/programs/vod/digitaalvlaanderen/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public credit (name + finding counts); safe harbour stated; explicitly no bounties",
+      "id": "kredit publik (nama + jumlah temuan); safe harbour dinyatakan; eksplisit tanpa bounty"
+    }
+  },
+  {
+    "id": "be-ghent-university",
+    "name": "Ghent University",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://helpdesk.ugent.be/security/en/cvdp.php",
+    "policy_url": "https://helpdesk.ugent.be/security/en/cvdp.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "helpdesk.ugent.be"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public path unpaid (paid YesWeHack track is invite-only); response not guaranteed",
+      "id": "jalur publik unpaid (jalur berbayar YesWeHack undangan saja); respons tidak dijamin"
+    }
+  },
+  {
+    "id": "be-ku-leuven-enrollment-bug-bounty-tier-2",
+    "name": "KU Leuven; Enrollment bug bounty (Tier 2)",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://app.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail",
+    "policy_url": "https://app.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. paid Intigriti bug bounty (Tier 2 scale €0/€500/€1,000/€1,500/€2,000) for the online student enrollment application; public to any Intigriti account; create your own test account with an @intigriti.me email (registration/login itself out of scope, the logged-in application is in scope); payout by Intigriti after criticality agreement, first valid report only",
+      "id": "Terbuka untuk peneliti internasional. bug bounty Intigriti berbayar (skala Tier 2 €0/€500/€1.000/€1.500/€2.000) untuk aplikasi pendaftaran mahasiswa online; publik untuk akun Intigriti mana pun; buat akun uji sendiri dengan email @intigriti.me (registrasi/login itu sendiri out of scope, aplikasi setelah login in scope); pembayaran oleh Intigriti setelah kesepakatan kritikalitas, hanya laporan valid pertama"
+    }
+  },
+  {
+    "id": "be-ku-leuven-housing-bug-bounty-tier-2",
+    "name": "KU Leuven; Housing bug bounty (Tier 2)",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://app.intigriti.com/programs/kuleuven/huisvesting/detail",
+    "policy_url": "https://app.intigriti.com/programs/kuleuven/huisvesting/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. paid Intigriti bug bounty (Tier 2 scale €0-€2,000) for the student housing application; public to any Intigriti account; create your own test account with an @intigriti.me email (registration/login itself out of scope, the logged-in application is in scope)",
+      "id": "Terbuka untuk peneliti internasional. bug bounty Intigriti berbayar (skala Tier 2 €0-€2.000) untuk aplikasi permohonan kamar hunian mahasiswa; publik untuk akun Intigriti mana pun; buat akun uji sendiri dengan email @intigriti.me (registrasi/login itu sendiri out of scope, aplikasi setelah login in scope)"
+    }
+  },
+  {
+    "id": "be-ku-leuven-rdp",
+    "name": "KU Leuven RDP",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://app.intigriti.com/programs/kuleuven/kuleuvenrdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/kuleuven/kuleuvenrdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. responsible disclosure program officially without bounties, but discretionary cash bonuses are paid for serious, high-quality reports (recorded: €2,000 in 2022, €2,500 in 2023, €4,050 in 2025, €1,500 in 2026; historical bonuses, not a severity range; no promised amount); scope 134.58.0.0/16 + 2a02:2c40::/32; automated tooling not allowed; safe harbour applies",
+      "id": "Terbuka untuk peneliti internasional. program responsible disclosure resmi tanpa bounty, tetapi bonus tunai diskresioner dibayarkan untuk temuan serius berkualitas (tercatat: €2.000 pada 2022, €2.500 pada 2023, €4.050 pada 2025, €1.500 pada 2026; bonus historis, bukan kisaran severity; tanpa janji nominal); scope 134.58.0.0/16 + 2a02:2c40::/32; automated tooling tidak diperbolehkan; safe harbour berlaku"
+    }
+  },
+  {
+    "id": "be-mobile-vikings",
+    "name": "Mobile Vikings",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://hackerone.com/mobilevikings",
+    "policy_url": "https://hackerone.com/mobilevikings",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HoF guaranteed for valid reports; 2-domain scope; automated scanners banned",
+      "id": "Terbuka untuk peneliti internasional. HoF terjamin untuk laporan valid; scope 2 domain; scanner otomatis dilarang"
+    }
+  },
+  {
+    "id": "be-nexuzhealth-vdp",
+    "name": "Nexuzhealth VDP",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/nexuzhealth/nexuzhealthvdp",
+    "policy_url": "https://app.intigriti.com/programs/nexuzhealth/nexuzhealthvdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe harbour for researchers is applied (Intigriti program brief).",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nexuzhealth Intigriti VDP featuring explicit safe harbor and Hall of Fame recognition.",
+      "id": "Intigriti VDP Nexuzhealth yang menampilkan safe harbor eksplisit dan pengakuan Hall of Fame."
+    }
+  },
+  {
+    "id": "be-port-of-antwerp-bruges",
+    "name": "Port of Antwerp-Bruges",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd",
+    "policy_url": "https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portofantwerpbruges.com"
+    ],
+    "channels": [
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Major European port; research via Intigriti only; Intigriti programme page https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Duplicate reports across shared codebase are treated as duplicates. No participant limit stated.",
+      "id": "Pelabuhan utama Eropa; riset hanya via Intigriti; halaman program https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Laporan duplikat pada basis kode bersama dianggap duplikat. Tidak ada batas peserta."
+    }
+  },
+  {
+    "id": "be-psa-antwerp-psa-zeebrugge",
+    "name": "PSA Antwerp / PSA Zeebrugge",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf",
+    "policy_url": "https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "psa-antwerp.be"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Container-terminal operator; scope limited to psa-eportal.antwerpterminals.be, antwerpterminalservices.be, psa-antwerp.be, psa-zeebrugge.be and the PSA Optritruck/Optibarge apps; excludes third-party products. Belgian CVDP model; report via structured form (Annex I). Additional official link: (Zeebrugge mirror: https://www.psa-zeebrugge.be/sites/psa-zeebrugge/files/2026-09/psaz---responsible-disclosure.pdf)",
+      "id": "Operator terminal kontainer; ruang lingkup terbatas pada psa-eportal.antwerpterminals.be, antwerpterminalservices.be, psa-antwerp.be, psa-zeebrugge.be dan aplikasi PSA Optritruck/Optibarge; produk pihak ketiga dikecualikan. Model CVDP Belgia; laporan melalui formulir terstruktur (Lampiran I)."
+    }
+  },
+  {
+    "id": "be-rgf-staffing-belgium",
+    "name": "RGF Staffing Belgium",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. explicit Security HoF; safe harbour; Critical validation 2 workdays",
+      "id": "Terbuka untuk peneliti internasional. Security HoF eksplisit; safe harbour; validasi Critical 2 hari kerja"
+    }
+  },
+  {
+    "id": "be-sncb-nmbs",
+    "name": "SNCB-NMBS",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure",
+    "policy_url": "https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "belgiantrain.be"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Wall of Fame (only 3 names); answer ≤2 weeks; operator runs deeper testing itself; report initial findings only; take exact report email/PGP from live page",
+      "id": "Wall of Fame (hanya 3 nama); jawaban ≤2 minggu; operator melakukan pengujian lanjutan sendiri; laporkan temuan awal saja; ambil email/PGP persis dari halaman live"
+    }
+  },
+  {
+    "id": "be-vivalis-iriscare-brussels",
+    "name": "Vivalis / Iriscare Brussels",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://www.vivalis.brussels/fr/form/responsible-disclosure",
+    "policy_url": "https://www.vivalis.brussels/fr/form/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "cybersecurity@ccc-ggc.brussels",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vivalis.brussels"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official Vivalis (Iriscare) responsible-disclosure page/form: explicit safe harbor (no legal action for compliant reports); response ≤5 workdays; scope = all Iriscare systems; health/social domain; extra care",
+      "id": "halaman/formulir responsible disclosure resmi Vivalis (Iriscare): safe harbor eksplisit (tidak ada tindakan hukum untuk laporan yang patuh); respons ≤5 hari kerja; scope seluruh sistem Iriscare; domain kesehatan/sosial; ekstra hati-hati"
+    }
+  },
+  {
+    "id": "be-vlerick-business-school",
+    "name": "Vlerick Business School",
+    "country_code": "BE",
+    "category": "subnational_government",
+    "official_url": "https://app.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail",
+    "policy_url": "https://app.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF for all valid reports; safe harbour stated; UAT credentials provided",
+      "id": "HoF semua laporan valid; safe harbour dinyatakan; kredensial UAT disediakan"
+    }
+  },
+  {
+    "id": "be-vub-bug-hunt",
+    "name": "VUB Bug Hunt",
+    "country_code": "BE",
+    "category": "university",
+    "official_url": "https://ivp.vub.be/en/bug-hunt/",
+    "policy_url": "https://ivp.vub.be/en/bug-hunt/",
+    "contact_url": null,
+    "contact_email": "helpdesk@vub.be",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ivp.vub.be"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "criminal-law warning",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "VUB students only",
+      "id": "khusus mahasiswa VUB"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VUB student bug hunt program with no safe harbor and historical contributor recognition.",
+      "id": "Program perburuan bug mahasiswa VUB tanpa safe harbor dan pengakuan kontributor historis."
+    }
+  },
+  {
+    "id": "be-ziekenhuis-oost-limburg-zol",
+    "name": "Ziekenhuis Oost-Limburg / ZOL",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/ziekenhuisoost-limburg/ziekenhuisoostlimburgvdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/ziekenhuisoost-limburg/ziekenhuisoostlimburgvdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe harbour for researchers is applied (Intigriti program brief).",
+    "recognition": [
+      "leaderboard"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Intigriti VDP for ZOL with explicit safe harbor and leaderboard recognition.",
+      "id": "Intigriti VDP untuk ZOL dengan safe harbor eksplisit dan pengakuan leaderboard."
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "la-laocert-department-of-cybersecurity",
+    "name": "LaoCERT / Department of Cybersecurity",
+    "country_code": "LA",
+    "category": "passive_channel",
+    "official_url": "https://www.laocert.gov.la/",
+    "policy_url": "https://www.laocert.gov.la/",
+    "contact_url": null,
+    "contact_email": "report@laocert.gov.la",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "laocert.gov.la"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism.",
+      "id": "Kanal pelaporan CERT nasional dan departemen siber; kontak respons insiden; mekanisme temuan pasif."
+    }
+  }
+]

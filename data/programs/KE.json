@@ -1,0 +1,401 @@
+[
+  {
+    "id": "ke-ke-cirt-report-a-vulnerability",
+    "name": "KE-CIRT Report a Vulnerability",
+    "country_code": "KE",
+    "category": "passive_channel",
+    "official_url": "https://ke-cirt.go.ke/report-a-vulnerability/",
+    "policy_url": "https://ke-cirt.go.ke/report-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ke-cirt.go.ke"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kenya Communications Authority national CIRT. Form accepts incident/vulnerability details; anonymous submission allowed (name \"Anonymous\", email Anonymous@anonymous) though then no follow-up is possible. Hotlines +254-703-042700 / +254-730-172700. No published policy or safe harbor, so counted as passive.",
+      "id": "Kenya Communications Authority national CIRT. Form accepts incident/vulnerability details; anonymous submission allowed (name \"Anonymous\", email Anonymous@anonymous) though then no follow-up is possible. Hotlines +254-703-042700 / +254-730-172700. No published policy or safe harbor, so counted as passive."
+    }
+  },
+  {
+    "id": "ke-kenet-cert-kenya",
+    "name": "KENET-CERT (Kenya)",
+    "country_code": "KE",
+    "category": "passive_channel",
+    "official_url": "https://www.kenet.or.ke/node/106",
+    "policy_url": "https://www.kenet.or.ke/node/106",
+    "contact_url": null,
+    "contact_email": "info@kenet.or.ke",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kenet.or.ke"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "education-network coordination channel (not open testing); portal https://cert.kenet.or.ke/; incidents reported via email/support portal/helpdesk; passive-findings channel",
+      "id": "kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); portal https://cert.kenet.or.ke/; insiden dilaporkan via email/portal dukungan/helpdesk; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ke-kenya-ncsa-coordinated-vulnerability-disclosure",
+    "name": "Kenya NCSA Coordinated Vulnerability Disclosure",
+    "country_code": "KE",
+    "category": "national_government",
+    "official_url": "https://www.ncsa.go.ke/cvd",
+    "policy_url": "https://www.ncsa.go.ke/cvd",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsa.go.ke"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kenya's autonomous regulatory and technical cybersecurity body (NCSA). Form collects researcher identity, affected asset, reproduction steps, impact. Reporter must accept a non-disclosure agreement; NCSA may contact the researcher. No participant restriction stated. This is a national CVD intake, not a paid program.",
+      "id": "Kenya's autonomous regulatory and technical cybersecurity body (NCSA). Form collects researcher identity, affected asset, reproduction steps, impact. Reporter must accept a non-disclosure agreement; NCSA may contact the researcher. No participant restriction stated. This is a national CVD intake, not a paid program."
+    }
+  },
+  {
+    "id": "ke-kenyatta-university",
+    "name": "Kenyatta University",
+    "country_code": "KE",
+    "category": "passive_channel",
+    "official_url": "https://ku.ac.ke/.well-known/security.txt",
+    "policy_url": "https://ku.ac.ke/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://ku.ac.ke/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ku.ac.ke"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "ke-kvuc",
+    "name": "KVUC",
+    "country_code": "KE",
+    "category": "company",
+    "official_url": "https://kvuc.ac.ke/security/report",
+    "policy_url": "https://kvuc.ac.ke/security/report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kvuc.ac.ke"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "opt-in credit; ack SLA ≤5 workdays (unproven); institution & program brand-new in 2026",
+      "id": "kredit opt-in; SLA ack ≤5 hari kerja (belum terbukti); institusi & program brand-new 2026"
+    }
+  },
+  {
+    "id": "ke-kwale-county",
+    "name": "Kwale County",
+    "country_code": "KE",
+    "category": "passive_channel",
+    "official_url": "https://kwale.go.ke/.well-known/security.txt",
+    "policy_url": "https://kwale.go.ke/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://kwale.go.ke/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kwale.go.ke"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "county contact",
+      "id": "kontak county"
+    }
+  },
+  {
+    "id": "ke-nc4-kenya-responsible-vulnerability-disclosure",
+    "name": "NC4 Kenya Responsible Vulnerability Disclosure",
+    "country_code": "KE",
+    "category": "national_government",
+    "official_url": "https://nc4.go.ke/get-involved/cvd",
+    "policy_url": "https://nc4.go.ke/get-involved/cvd",
+    "contact_url": null,
+    "contact_email": "info@nc4.go.ke",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nc4.go.ke"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Computer and Cybercrimes Coordination Committee. Published CVD process: factual, reproducible submissions; valid reports are acknowledged and routed to coordination workflows. Hotline +254 716 148 341, info@nc4.go.ke. No geographic limit stated.",
+      "id": "National Computer and Cybercrimes Coordination Committee. Published CVD process: factual, reproducible submissions; valid reports are acknowledged and routed to coordination workflows. Hotline +254 716 148 341, info@nc4.go.ke. No geographic limit stated."
+    }
+  },
+  {
+    "id": "ke-ng-cdf-likoni",
+    "name": "NG-CDF Likoni",
+    "country_code": "KE",
+    "category": "passive_channel",
+    "official_url": "https://likoni.cdf.go.ke/.well-known/security.txt",
+    "policy_url": "https://likoni.cdf.go.ke/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "admin@likoni.cdf.go.ke",
+    "securitytxt_url": "https://likoni.cdf.go.ke/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "likoni.cdf.go.ke"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "admin@likoni.cdf.go.ke; constituency development fund channel; passive findings only",
+      "id": "admin@likoni.cdf.go.ke; kanal dana pembangunan konstituensi; temuan pasif saja"
+    }
+  },
+  {
+    "id": "ke-open-university-of-kenya",
+    "name": "Open University of Kenya",
+    "country_code": "KE",
+    "category": "passive_channel",
+    "official_url": "https://ouk.ac.ke/.well-known/security.txt",
+    "policy_url": "https://ouk.ac.ke/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://ouk.ac.ke/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ouk.ac.ke"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "ke-safaricom-responsible-disclosure",
+    "name": "Safaricom Responsible Disclosure",
+    "country_code": "KE",
+    "category": "company",
+    "official_url": "https://www.safaricom.co.ke/responsible-disclosure/",
+    "policy_url": "https://www.safaricom.co.ke/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "bugbounty@safaricom.co.ke",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "safaricom.co.ke"
+    ],
+    "channels": [
+      "email",
+      "hackerone"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP covers \"products and services\". The disclosure form explicitly does NOT qualify for bounty rewards; bounty requires onboarding via bugbounty@safaricom.co.ke with a Bugcrowd profile/CV, then a private program invite. HackerOne policy forbids public disclosure and bars rewards to sanctions-listed individuals. No geographic restriction stated; international researchers appear eligible.",
+      "id": "VDP covers \"products and services\". The disclosure form explicitly does NOT qualify for bounty rewards; bounty requires onboarding via bugbounty@safaricom.co.ke with a Bugcrowd profile/CV, then a private program invite. HackerOne policy forbids public disclosure and bars rewards to sanctions-listed individuals. No geographic restriction stated; international researchers appear eligible."
+    }
+  },
+  {
+    "id": "ke-workpay",
+    "name": "Workpay",
+    "country_code": "KE",
+    "category": "company",
+    "official_url": "https://www.myworkpay.com/workpay-vulnerability-disclosure-policy",
+    "policy_url": "https://www.myworkpay.com/workpay-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "myworkpay.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (2 entries); SLA ack 2 workdays, resolution 30-60 days",
+      "id": "Hall of Fame (2 entri); SLA ack 2 hari kerja, resolusi 30-60 hari"
+    }
+  }
+]

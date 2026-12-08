@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gn-gn-cert-anssi",
+    "name": "GN-CERT / ANSSI",
+    "country_code": "GN",
+    "category": "passive_channel",
+    "official_url": "https://anssi.gov.gn",
+    "policy_url": "https://anssi.gov.gn",
+    "contact_url": null,
+    "contact_email": "incident.gncert@anssi.gov.gn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anssi.gov.gn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incident.gncert@anssi.gov.gn, DjamaSutura platform; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; incident.gncert@anssi.gov.gn, platform DjamaSutura; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "gn-sadikou",
+    "name": "Sadikou",
+    "country_code": "GN",
+    "category": "company",
+    "official_url": "https://www.sadikou.com/politique-vulnerabilites",
+    "policy_url": "https://www.sadikou.com/politique-vulnerabilites",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sadikou.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  }
+]

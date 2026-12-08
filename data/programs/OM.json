@@ -1,0 +1,118 @@
+[
+  {
+    "id": "om-bugbounty-om",
+    "name": "BugBounty.om",
+    "country_code": "OM",
+    "category": "company",
+    "official_url": "https://bugbounty.om/Home/BugbountyProgram",
+    "policy_url": "https://bugbounty.om/Home/BugbountyProgram",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.om"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "per program; severity-based, amounts vary",
+      "id": "bervariasi per program sesuai tingkat keparahan"
+    },
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Omani bug-bounty platform operated by a private company (CR 1413362) and listed in MTCIT's cybersecurity services catalogue. Public and private programs. Foreign eligibility not stated. Platform terms have not yet been reviewed.",
+      "id": "Platform bug bounty Oman yang dijalankan perusahaan swasta (CR 1413362) dan terdaftar di katalog layanan keamanan siber MTCIT. Program publik dan privat. Kelayakan peneliti asing tidak dinyatakan. Ketentuan platform belum ditinjau."
+    }
+  },
+  {
+    "id": "om-oman",
+    "name": "Oman",
+    "country_code": "OM",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.gov.om",
+    "policy_url": "https://www.cert.gov.om",
+    "contact_url": null,
+    "contact_email": "ocert999@ita.gov.om",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gov.om"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ocert999@ita.gov.om (verify at cert.gov.om); passive findings only; other regional municipalities (Dhofar, Sohar, Nizwa, Sur, …) all route to OCERT; some gov security.txt files are vendor-inherited security.txt files",
+      "id": "ocert999@ita.gov.om (verifikasi di cert.gov.om); temuan pasif saja; kotamadya tambahan (Dhofar, Sohar, Nizwa, Sur, …) semua rute OCERT; sebagian security.txt pemerintah adalah jebakan vendor (Moodle/Nextcloud/Bitly)"
+    }
+  },
+  {
+    "id": "om-vodafone-oman",
+    "name": "Vodafone Oman",
+    "country_code": "OM",
+    "category": "company",
+    "official_url": "https://www.vodafone.om/report-a-vulnerability",
+    "policy_url": "https://www.vodafone.om/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vodafone.om"
+    ],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "HackerOne bounty referenced; amounts not published on official page",
+      "id": "merujuk bounty HackerOne; nominal tidak dicantumkan di halaman resmi"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Omani telecom. Out-of-scope list published; no acknowledgement SLA; promises confidential handling and timely fixes, but no legal no-action assurance. No participant limit. No AI rules stated.",
+      "id": "Telekomunikasi Oman. Daftar di luar cakupan dipublikasikan; tanpa SLA konfirmasi; berjanji menangani rahasia dan memperbaiki cepat, tetapi tanpa jaminan hukum tidak menuntut. Tanpa batas peserta. Belum ada aturan AI."
+    }
+  }
+]

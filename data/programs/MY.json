@@ -1,0 +1,441 @@
+[
+  {
+    "id": "my-bank-negara-malaysia-security-txt-cluster",
+    "name": "Bank Negara Malaysia security.txt cluster",
+    "country_code": "MY",
+    "category": "passive_channel",
+    "official_url": "https://aces.bnm.gov.my/.well-known/security.txt",
+    "policy_url": "https://aces.bnm.gov.my/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "csdstu@bnm.gov.my",
+    "securitytxt_url": "https://aces.bnm.gov.my/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aces.bnm.gov.my"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; dozens of bnm.gov.my subdomains, csdstu@bnm.gov.my (representative URL, aggregator-sourced; verify live); central bank = critical financial infrastructure, passive findings only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; puluhan subdomain bnm.gov.my, csdstu@bnm.gov.my (URL representatif, sumber agregator; verifikasi live); bank sentral = infrastruktur keuangan kritis, temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "my-department-of-fisheries",
+    "name": "Department of Fisheries",
+    "country_code": "MY",
+    "category": "passive_channel",
+    "official_url": "https://dof.gov.my/.well-known/security.txt",
+    "policy_url": "https://dof.gov.my/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "webmaster@dof.gov.my",
+    "securitytxt_url": "https://dof.gov.my/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dof.gov.my"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; security.txt contact webmaster@dof.gov.my; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kontak security.txt webmaster@dof.gov.my; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "my-funding-societies-malaysia",
+    "name": "Funding Societies Malaysia",
+    "country_code": "MY",
+    "category": "company",
+    "official_url": "https://fundingsocieties.com.my/vdp",
+    "policy_url": "https://fundingsocieties.com.my/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fundingsocieties.com.my"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "No explicit safe harbor legal immunity text published.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame for substantial contributors; sibling of Modalku Indonesia.",
+      "id": "Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia."
+    }
+  },
+  {
+    "id": "my-idataraya",
+    "name": "idataraya",
+    "country_code": "MY",
+    "category": "company",
+    "official_url": "https://idataraya.com/responsible-disclosure/",
+    "policy_url": "https://idataraya.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "idataraya.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary recognition only; conditional safe harbor binds idataraya only, not third parties/law enforcement; ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live",
+      "id": "pengakuan hanya diskresioner; safe harbor bersyarat hanya mengikat idataraya, bukan pihak ketiga/penegak hukum; akui ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan live"
+    }
+  },
+  {
+    "id": "my-jakoa",
+    "name": "JAKOA",
+    "country_code": "MY",
+    "category": "passive_channel",
+    "official_url": "https://jakoa.gov.my/.well-known/security.txt",
+    "policy_url": "https://jakoa.gov.my/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "webmaster@jakoa.gov.my",
+    "securitytxt_url": "https://jakoa.gov.my/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jakoa.gov.my"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; security.txt contact webmaster@jakoa.gov.my; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kontak security.txt webmaster@jakoa.gov.my; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "my-jmg-csirt-department-of-mineral-and-geoscience-malaysia-incident-re",
+    "name": "JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting",
+    "country_code": "MY",
+    "category": "passive_channel",
+    "official_url": "https://www.jmg.gov.my/en/csirt.html",
+    "policy_url": "https://www.jmg.gov.my/en/csirt.html",
+    "contact_url": null,
+    "contact_email": "helpdesk@jmg.gov.my",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jmg.gov.my"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "MS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Incidents involving JMG systems, accounts, websites and apps are reported to helpdesk@jmg.gov.my. No vulnerability disclosure terms, safe harbor, HoF or reward are stated; this is an incident-response contact.",
+      "id": "Insiden pada sistem, akun, situs, dan aplikasi JMG dilaporkan ke helpdesk@jmg.gov.my. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah; ini kanal respons insiden."
+    }
+  },
+  {
+    "id": "my-lumos-srkk",
+    "name": "Lumos / SRKK",
+    "country_code": "MY",
+    "category": "company",
+    "official_url": "https://www.prismlumos.com/responsible-disclosure.html",
+    "policy_url": "https://www.prismlumos.com/responsible-disclosure.html",
+    "contact_url": null,
+    "contact_email": "security@srkk.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prismlumos.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. security acknowledgements \"planned for GA\"; first-name opportunity; AI-safety vulnerability classes explicitly in scope (prompt injection, output-validation bypass, Atlas grounding bypass); explicitly not a paid bounty; anonymous reports accepted (no credit); security@srkk.com",
+      "id": "Terbuka untuk peneliti internasional. security acknowledgements \"planned for GA\"; peluang nama pertama; kelas kerentanan keamanan AI eksplisit dalam cakupan (prompt injection, output-validation bypass, Atlas grounding bypass); eksplisit bukan bounty berbayar; laporan anonim diterima (tanpa kredit); security@srkk.com"
+    }
+  },
+  {
+    "id": "my-mycert-coordinated-vulnerability-disclosure-cvd",
+    "name": "MyCERT Coordinated Vulnerability Disclosure (CVD)",
+    "country_code": "MY",
+    "category": "national_government",
+    "official_url": "https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c",
+    "policy_url": "https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c",
+    "contact_url": null,
+    "contact_email": "cvd@cybersecurity.my",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mycert.org.my"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CERT (CyberSecurity Malaysia) coordinated disclosure. Reports go to cvd@cybersecurity.my with product/vendor details and an optional PGP key. No bounty, no safe-harbor statement and no HoF are published on this page; reporters may opt in or out of being named.",
+      "id": "Pengungkapan terkoordinasi oleh CERT nasional (CyberSecurity Malaysia). Laporan ke cvd@cybersecurity.my dengan detail produk/vendor dan PGP opsional. Tidak ada bounty, pernyataan safe harbor, atau Hall of Fame di halaman ini; pelapor dapat memilih dicantumkan namanya atau tidak."
+    }
+  },
+  {
+    "id": "my-peripamo",
+    "name": "Peripamo",
+    "country_code": "MY",
+    "category": "company",
+    "official_url": "https://www.peripamo.com/vulnerability-disclosure/",
+    "policy_url": "https://www.peripamo.com/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "peripamo.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"Hall of thanks: to be populated\"; still empty, credit at fix release; ack ≤3 workdays, triage ≤10 workdays; scanner-only reports without exploitable impact are out of scope; confirm the reporting email directly on the live page",
+      "id": "\"Hall of thanks: to be populated\"; masih kosong, kredit saat perbaikan dirilis; akui ≤3 hari kerja, triase ≤10 hari kerja; laporan murni pemindai tanpa dampak yang dapat dieksploitasi di luar cakupan; konfirmasi email pelaporan langsung di halaman resmi"
+    }
+  },
+  {
+    "id": "my-sabah-davetsa",
+    "name": "Sabah DAVETSA",
+    "country_code": "MY",
+    "category": "passive_channel",
+    "official_url": "https://exim.davetsa.sabah.gov.my/.well-known/security.txt",
+    "policy_url": "https://exim.davetsa.sabah.gov.my/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "dvsskie@sabah.gov.my",
+    "securitytxt_url": "https://exim.davetsa.sabah.gov.my/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "exim.davetsa.sabah.gov.my"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "MS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "dvsskie@sabah.gov.my; passive findings only",
+      "id": "dvsskie@sabah.gov.my; temuan pasif saja"
+    }
+  },
+  {
+    "id": "my-sgcsirt-sabah-government-cyber-security-incident-response-team",
+    "name": "sgCSIRT (Sabah Government Cyber Security Incident Response Team)",
+    "country_code": "MY",
+    "category": "passive_channel",
+    "official_url": "https://sgcsirt.org/?view=about",
+    "policy_url": "https://sgcsirt.org/?view=about",
+    "contact_url": null,
+    "contact_email": "Keselamatan.JTDI@sabah.gov.my",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sgcsirt.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "MS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward.",
+      "id": "CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "my-u-mobile",
+    "name": "U Mobile",
+    "country_code": "MY",
+    "category": "passive_channel",
+    "official_url": "https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1",
+    "policy_url": "https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1",
+    "contact_url": null,
+    "contact_email": "Bugreport@u.com.my",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "u.com.my"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ⚠️ weak class: report rights assigned and even disclosing that you reported is banned; response not guaranteed; passive findings only in practice; Bugreport@u.com.my (official URL slug is misleading; page content verified as the VDP)",
+      "id": "tanpa pengakuan yang dijanjikan; ⚠️ kelas lemah: hak atas laporan dialihkan dan bahkan mengungkap fakta telah melapor dilarang; respons tidak dijamin; dalam praktik hanya temuan pasif; Bugreport@u.com.my (slug URL resmi menyesatkan; isi halaman terverifikasi sebagai VDP)"
+    }
+  }
+]

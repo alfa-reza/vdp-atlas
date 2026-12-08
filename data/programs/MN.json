@@ -1,0 +1,113 @@
+[
+  {
+    "id": "mn-mncert-cc-mongolia",
+    "name": "MNCERT/CC (Mongolia)",
+    "country_code": "MN",
+    "category": "passive_channel",
+    "official_url": "https://www.mncert.org",
+    "policy_url": "https://www.mncert.org",
+    "contact_url": null,
+    "contact_email": "info@mncert.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mncert.org"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; non-government community CERT (APCERT/FIRST operational member), phishing monitoring and threat statistics; coordination channel, not a VDP; passive-findings channel. Mongolia has three CERTs: the National CSIRT (ncsirt.gov.mn), this NGO MNCERT/CC, and a Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, est. 2023 under the Ministry of Digital Development) listed separately under Mongolia",
+      "id": "tanpa pengakuan yang dijanjikan; CERT komunitas non-pemerintah (anggota operasional APCERT/FIRST), pemantauan phishing dan statistik ancaman; kanal koordinasi, bukan VDP; kanal temuan pasif. Mongolia punya tiga CERT: National CSIRT (ncsirt.gov.mn), MNCERT/CC NGO ini, dan Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, berdiri 2023 di bawah Kementerian Pengembangan Digital) yang tercantum terpisah di halaman Mongolia"
+    }
+  },
+  {
+    "id": "mn-national-csirt-of-mongolia-mongolia",
+    "name": "National CSIRT of Mongolia (Mongolia)",
+    "country_code": "MN",
+    "category": "passive_channel",
+    "official_url": "https://ncsirt.gov.mn/",
+    "policy_url": "https://ncsirt.gov.mn/",
+    "contact_url": null,
+    "contact_email": "contact@ncsirt.gov.mn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsirt.gov.mn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "MN",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; contact@ncsirt.gov.mn; covers government sites incl. Ulaanbaatar city; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; contact@ncsirt.gov.mn; mencakup situs pemerintah termasuk Kota Ulaanbaatar; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "mn-public-csirt-of-mongolia-pubcert-incident-vulnerability-reporting",
+    "name": "Public CSIRT of Mongolia (Pubcert) incident & vulnerability reporting",
+    "country_code": "MN",
+    "category": "passive_channel",
+    "official_url": "https://pubcert.mn/en/rfc2350",
+    "policy_url": "https://pubcert.mn/en/rfc2350",
+    "contact_url": null,
+    "contact_email": "contact@pubcert.mn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pubcert.mn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "MN",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 2350 §4.1 lists vulnerability reports among handled incidents. Contacts: contact@pubcert.mn, hotline 113, online form https://www.113.mn/report/. No public VDP terms, no safe harbor, no HoF, no reward. Constituency includes critical infrastructure, private organizations and citizens. Foreign-researcher eligibility is not stated.",
+      "id": "RFC 2350 §4.1 mencantumkan laporan kerentanan sebagai salah satu insiden yang ditangani. Kontak: contact@pubcert.mn, hotline 113, formulir daring https://www.113.mn/report/. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau hadiah. Konstituen mencakup infrastruktur kritis, organisasi swasta, dan warga. Kelayakan peneliti asing tidak dinyatakan."
+    }
+  }
+]

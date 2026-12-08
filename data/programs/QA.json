@@ -1,0 +1,112 @@
+[
+  {
+    "id": "qa-noqoody-payment-services",
+    "name": "Noqoody Payment Services",
+    "country_code": "QA",
+    "category": "company",
+    "official_url": "https://www.noqoody.com/noqoody-responsible-disclosure",
+    "policy_url": "https://www.noqoody.com/noqoody-responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "noqoody.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "acknowledgments credit with consent; exact email subject required; use sandbox/test cards",
+      "id": "kredit acknowledgements atas persetujuan; subjek email persis wajib; pakai sandbox/kartu uji"
+    }
+  },
+  {
+    "id": "qa-ooredoo-qpsc",
+    "name": "Ooredoo QPSC",
+    "country_code": "QA",
+    "category": "company",
+    "official_url": "https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program",
+    "policy_url": "https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "yeswehack"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "$50 low - $1,500 critical per asset; max $15,000; average $499.74",
+      "id": "$50 low - $1,500 critical per asset; max $15,000; average $499.74"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope: www.ooredoo.qa, mobile.ooredoo.qa, selfcare.ooredoo.qa and the Android/iOS apps. No DoS, no automated scanners, no public disclosure; Ooredoo reviews reports within 4 weeks. 872 reports and <1-day first response; YesWeHack partnership since 2022, program now public. No participant cap. High competition. Additional official link: (company: https://www.ooredoo.qa/)",
+      "id": "Cakupan: www.ooredoo.qa, mobile.ooredoo.qa, selfcare.ooredoo.qa dan aplikasi Android/iOS. Tanpa DoS, tanpa scanner otomatis, tanpa pengungkapan publik; Ooredoo meninjau laporan dalam 4 minggu. 872 laporan dan respons pertama <1 hari; kemitraan YesWeHack sejak 2022, program kini publik. Tanpa batas peserta. Persaingan tinggi."
+    }
+  },
+  {
+    "id": "qa-qatar",
+    "name": "Qatar",
+    "country_code": "QA",
+    "category": "passive_channel",
+    "official_url": "https://ncsa.gov.qa/",
+    "policy_url": "https://ncsa.gov.qa/",
+    "contact_url": null,
+    "contact_email": "cert@ncsa.gov.qa",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsa.gov.qa"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "cert@ncsa.gov.qa; passive findings only",
+      "id": "cert@ncsa.gov.qa; temuan pasif saja"
+    }
+  }
+]

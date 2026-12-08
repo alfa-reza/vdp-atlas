@@ -1,0 +1,75 @@
+[
+  {
+    "id": "gy-board-of-industrial-training-bit",
+    "name": "Board of Industrial Training / BIT",
+    "country_code": "GY",
+    "category": "passive_channel",
+    "official_url": "https://bit.gov.gy/.well-known/security.txt",
+    "policy_url": "https://bit.gov.gy/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "info@bit.gov.gy",
+    "securitytxt_url": "https://bit.gov.gy/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bit.gov.gy"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; info@bit.gov.gy; processes national ID numbers; extra caution, passive findings only",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; info@bit.gov.gy; memproses nomor ID nasional; kehati-hatian ekstra, temuan pasif saja"
+    }
+  },
+  {
+    "id": "gy-cirt-gy",
+    "name": "CIRT.GY",
+    "country_code": "GY",
+    "category": "passive_channel",
+    "official_url": "https://incidentreporting.cirt.gy/",
+    "policy_url": "https://incidentreporting.cirt.gy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "incidentreporting.cirt.gy"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; national incident-reporting portal, form fields need live check",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; portal pelaporan insiden nasional, kolom formulir perlu cek live"
+    }
+  }
+]

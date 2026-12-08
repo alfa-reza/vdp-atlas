@@ -1,0 +1,76 @@
+[
+  {
+    "id": "bo-agetic-csirt",
+    "name": "AGETIC CSIRT",
+    "country_code": "BO",
+    "category": "national_government",
+    "official_url": "https://www.cgii.gob.bo/reportar-incidente",
+    "policy_url": "https://www.cgii.gob.bo/reportar-incidente",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cgii.gob.bo"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "leaderboard"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official \"Muro de la Fama\" vulnerability mechanism (CGII/AGETIC): the form accepts a \"Vulnerabilidades\" category from external reporters, PoC/verification mechanism required, CGII validates reports and awards points per vulnerability type with a public ranking (alias, avatar, total points/reports); open to all interested persons; ⚠️ no written safe-harbor/non-prosecution clause; keep testing minimal, ethical, and lawful",
+      "id": "Terbuka untuk peneliti internasional. mekanisme kerentanan resmi \"Muro de la Fama\" (CGII/AGETIC): formulir menerima kategori \"Vulnerabilidades\" dari pelapor eksternal, PoC/mekanisme verifikasi wajib, CGII memvalidasi laporan dan memberi poin per tipe kerentanan dengan ranking publik (alias, avatar, total poin/laporan); terbuka bagi semua orang yang berminat; ⚠️ tanpa klausul safe harbor/non-penuntutan tertulis; jaga pengujian seminimal mungkin, etis, dan sah"
+    }
+  },
+  {
+    "id": "bo-gadsc-santa-cruz",
+    "name": "GADSC Santa Cruz",
+    "country_code": "BO",
+    "category": "subnational_government",
+    "official_url": "https://seguridad.santacruz.gob.bo/alcance",
+    "policy_url": "https://seguridad.santacruz.gob.bo/alcance",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "seguridad.santacruz.gob.bo"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "No safe harbor or non-prosecution clause found on official scope or home pages.",
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "GADSC Santa Cruz security portal with defined scope, HoF, and written constancia, but no written safe harbor clause.",
+      "id": "Portal keamanan GADSC Santa Cruz dengan cakupan terdefinisi, HoF, dan constancia tertulis, tetapi tanpa klausul safe harbor tertulis."
+    }
+  }
+]

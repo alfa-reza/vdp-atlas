@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ag-ab-govcirt",
+    "name": "AB govCIRT",
+    "country_code": "AG",
+    "category": "passive_channel",
+    "official_url": "https://abgovcirt.gov.ag/",
+    "policy_url": "https://abgovcirt.gov.ag/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "abgovcirt.gov.ag"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; launched 28 Aug 2026, official contact not yet published",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; diluncurkan 28 Agu 2026, kontak resmi belum muncul"
+    }
+  }
+]

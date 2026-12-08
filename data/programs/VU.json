@@ -1,0 +1,38 @@
+[
+  {
+    "id": "vu-cert-vu",
+    "name": "CERT VU",
+    "country_code": "VU",
+    "category": "passive_channel",
+    "official_url": "https://cert.gov.vu/",
+    "policy_url": "https://cert.gov.vu/",
+    "contact_url": null,
+    "contact_email": "incident@cert.gov.vu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gov.vu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incident@cert.gov.vu; most active Pacific CERT (387 advisories by Nov 2026, monthly bulletins, FIRST/APCERT); priority Pacific passive channel; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; incident@cert.gov.vu; CERT Pasifik paling aktif (387 advisory per Nov 2026, buletin bulanan, FIRST/APCERT); kanal pasif prioritas Pasifik; kanal temuan pasif"
+    }
+  }
+]

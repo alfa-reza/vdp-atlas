@@ -1,0 +1,150 @@
+[
+  {
+    "id": "nz-air-new-zealand",
+    "name": "Air New Zealand",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
+    "policy_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "airnewzealand.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated.",
+      "id": "Maskapai; ruang lingkup domain airnewzealand.* serta properti Airpoints/Grabaseat; target konfirmasi 3 hari kerja; PGP atas permintaan. Tidak ada batas peserta atau aturan AI."
+    }
+  },
+  {
+    "id": "nz-anz-vdp",
+    "name": "ANZ VDP",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://bugcrowd.com/engagements/anz-vdp",
+    "policy_url": "https://bugcrowd.com/engagements/anz-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "local_only",
+      "en": "local eligibility restrictions (see notes)",
+      "id": "pembatasan kelayakan lokal (lihat catatan)"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no monetary payment; public disclosure banned; unauthenticated program; ⚠️ banking; account-holder testing only",
+      "id": "tanpa pembayaran moneter; disclosure publik dilarang; program unauthenticated; ⚠️ perbankan; pengujian pemegang akun saja"
+    }
+  },
+  {
+    "id": "nz-new-zealand-ncsc-nz",
+    "name": "New Zealand; NCSC NZ",
+    "country_code": "NZ",
+    "category": "passive_channel",
+    "official_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+    "policy_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.govt.nz"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details",
+      "id": "perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya"
+    }
+  },
+  {
+    "id": "nz-university-of-canterbury",
+    "name": "University of Canterbury",
+    "country_code": "NZ",
+    "category": "subnational_government",
+    "official_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
+    "policy_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "canterbury.ac.nz"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
+      "id": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
+    }
+  }
+]

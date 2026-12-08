@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mc-cert-mc",
+    "name": "CERT-MC",
+    "country_code": "MC",
+    "category": "passive_channel",
+    "official_url": "https://amsn.gouv.mc/CERT-MC",
+    "policy_url": "https://amsn.gouv.mc/CERT-MC",
+    "contact_url": null,
+    "contact_email": "cert-mc@gouv.mc",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amsn.gouv.mc"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; national CERT for government/vital operators; cert-mc@gouv.mc; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CERT nasional untuk pemerintah/operator vital; cert-mc@gouv.mc; kanal temuan pasif"
+    }
+  }
+]

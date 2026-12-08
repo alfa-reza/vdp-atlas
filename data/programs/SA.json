@@ -1,0 +1,191 @@
+[
+  {
+    "id": "sa-bugbounty-sa",
+    "name": "BugBounty.sa",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://bugbounty.sa/",
+    "policy_url": "https://bugbounty.sa/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.sa"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "per program; SAR 5M+ earned by researchers; quarterly SAR 5,000 prize",
+      "id": "per program; SAR 5M+ earned by researchers; quarterly SAR 5,000 prize"
+    },
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National platform run by SAFCSP (since 2019), 300+ organizations and 15K+ researchers; public and private programs; VPN for internal environments. Distinct from NCA Haseen (already catalogued). Rewards and legal terms are set per program; platform terms were not reviewed.",
+      "id": "Platform nasional yang dijalankan SAFCSP (sejak 2019), 300+ organisasi dan 15 ribu+ peneliti; program publik dan privat; VPN untuk lingkungan internal. Berbeda dari NCA Haseen (sudah terkatalog). Hadiah dan ketentuan hukum ditetapkan per program; ketentuan platform belum ditinjau."
+    }
+  },
+  {
+    "id": "sa-ministry-of-tourism",
+    "name": "Ministry of Tourism",
+    "country_code": "SA",
+    "category": "passive_channel",
+    "official_url": "https://mt.gov.sa/.well-known/security.txt",
+    "policy_url": "https://mt.gov.sa/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://mt.gov.sa/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mt.gov.sa"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bare security.txt (expires 2027-11-05). No Policy field, scope or SLA. Saudi government sites are also covered by BugBounty.sa and NCA Haseen (Haseen already catalogued). Similar security.txt contacts exist at nelc.gov.sa, vision2030.gov.sa and gmedia.gov.sa but were not independently verified. Passive only.",
+      "id": "security.txt polos (kedaluwarsa 2027-11-05). Tanpa kolom Policy, cakupan, atau SLA. Situs pemerintah Saudi juga tercakup BugBounty.sa dan NCA Haseen (Haseen sudah terkatalog). Kontak security.txt serupa ada di nelc.gov.sa, vision2030.gov.sa dan gmedia.gov.sa tetapi belum diverifikasi tersendiri. Pasif saja."
+    }
+  },
+  {
+    "id": "sa-ratepro",
+    "name": "RatePro",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://www.ratepro-sa.com/marketing/security",
+    "policy_url": "https://www.ratepro-sa.com/marketing/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ratepro-sa.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security Hall of Fame; ask scope in writing first",
+      "id": "Security Hall of Fame; tanya scope tertulis dulu"
+    }
+  },
+  {
+    "id": "sa-rewhats",
+    "name": "ReWhats",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://rewhats.reit.sa/responsible-disclosure?lang=en",
+    "policy_url": "https://rewhats.reit.sa/responsible-disclosure?lang=en",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rewhats.reit.sa"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (1 name); very narrow scope; confirm channel first",
+      "id": "Hall of Fame (1 nama); scope sangat sempit; konfirmasi kanal dulu"
+    }
+  },
+  {
+    "id": "sa-saudi-arabia-amanahs-via-nca-haseen",
+    "name": "Saudi Arabia; amanahs via NCA Haseen",
+    "country_code": "SA",
+    "category": "passive_channel",
+    "official_url": "https://nca.gov.sa/en/services/report-a-security-vulnerability/",
+    "policy_url": "https://nca.gov.sa/en/services/report-a-security-vulnerability/",
+    "contact_url": null,
+    "contact_email": "Support@haseen.gov.sa",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nca.gov.sa"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "24/7 e-form; Support@haseen.gov.sa; passive findings only",
+      "id": "e-form 24/7; Support@haseen.gov.sa; temuan pasif saja"
+    }
+  }
+]

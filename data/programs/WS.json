@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ws-samcert",
+    "name": "SamCERT",
+    "country_code": "WS",
+    "category": "passive_channel",
+    "official_url": "https://samcert.gov.ws/",
+    "policy_url": "https://samcert.gov.ws/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "samcert.gov.ws"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; advisories active in 2026; contact email redacted in sources; take it from the live site; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; advisory aktif 2026; email kontak teredaksi di sumber; ambil dari situs live; kanal temuan pasif"
+    }
+  }
+]

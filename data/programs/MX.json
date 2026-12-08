@@ -1,0 +1,218 @@
+[
+  {
+    "id": "mx-aerom-xico",
+    "name": "Aeroméxico",
+    "country_code": "MX",
+    "category": "company",
+    "official_url": "https://hackerone.com/aeromexico_vdp?type=team",
+    "policy_url": "https://hackerone.com/aeromexico_vdp?type=team",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Gold Standard Safe Harbor (HackerOne): Will not bring legal action against you or report you for Good Faith Security Research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HackerOne VDP program open to international researchers.",
+      "id": "Program VDP HackerOne terbuka untuk peneliti internasional."
+    }
+  },
+  {
+    "id": "mx-cert-mx",
+    "name": "CERT-MX",
+    "country_code": "MX",
+    "category": "passive_channel",
+    "official_url": "https://www.gob.mx/gncertmx",
+    "policy_url": "https://www.gob.mx/gncertmx",
+    "contact_url": null,
+    "contact_email": "cert-mx@gn.gob.mx",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gob.mx"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; cert-mx@gn.gob.mx (one source writes cert-mx@gn.cert.gob.mx; confirm live), hotline 088, incident escalation only",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; cert-mx@gn.gob.mx (satu sumber menulis cert-mx@gn.cert.gob.mx; konfirmasi langsung), hotline 088, hanya eskalasi insiden"
+    }
+  },
+  {
+    "id": "mx-ensep-escuela-normal-superior-del-estado-de-puebla-responsible-vuln",
+    "name": "ENSEP (Escuela Normal Superior del Estado de Puebla): Responsible Vulnerability Disclosure",
+    "country_code": "MX",
+    "category": "company",
+    "official_url": "https://ensep.edu.mx/seguridad",
+    "policy_url": "https://ensep.edu.mx/seguridad",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ensep.edu.mx"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Explicit responsible disclosure invitation for the institutional portal. Reports should include the affected address, description, minimal reproduction steps, estimated impact, evidence without passwords/personal data, and a contact. No reward, recognition or legal safe harbor. A rare explicit VDP in Mexican public education.",
+      "id": "Undangan pengungkapan bertanggung jawab yang eksplisit untuk portal institusi. Laporan harus memuat alamat terdampak, deskripsi, langkah reproduksi minimal, perkiraan dampak, bukti tanpa kata sandi/data pribadi, dan kontak. Tidak ada hadiah, pengakuan, atau safe harbor hukum. VDP eksplisit yang langka di pendidikan publik Meksiko."
+    }
+  },
+  {
+    "id": "mx-kueski",
+    "name": "Kueski",
+    "country_code": "MX",
+    "category": "passive_channel",
+    "official_url": "https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades",
+    "policy_url": "https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "preguntas.frecuentes.kueski.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official coordinated-disclosure program, minimal public page; email for program rules + authorization first",
+      "id": "program disclosure terkoordinasi resmi, halaman publik minimal; email minta aturan program + otorisasi dulu"
+    }
+  },
+  {
+    "id": "mx-primero-seguros",
+    "name": "Primero Seguros",
+    "country_code": "MX",
+    "category": "company",
+    "official_url": "https://portal.primeroseguros.com/politicas_vdp.php",
+    "policy_url": "https://portal.primeroseguros.com/politicas_vdp.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portal.primeroseguros.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (4 names); confirm asset scope by email first",
+      "id": "Hall of Fame (4 nama); konfirmasi scope aset via email dulu"
+    }
+  },
+  {
+    "id": "mx-unam-cert",
+    "name": "UNAM-CERT",
+    "country_code": "MX",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.unam.mx/incidentes",
+    "policy_url": "https://www.cert.unam.mx/incidentes",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.unam.mx"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"all reports handled\"; permission first",
+      "id": "\"semua laporan ditangani\"; izin dulu"
+    }
+  }
+]

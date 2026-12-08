@@ -1,0 +1,186 @@
+[
+  {
+    "id": "vn-agiletech",
+    "name": "AgileTech",
+    "country_code": "VN",
+    "category": "company",
+    "official_url": "https://agiletech.vn/security/",
+    "policy_url": "https://agiletech.vn/security/",
+    "contact_url": null,
+    "contact_email": "hello@agiletech.vn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agiletech.vn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "credit on request (\"glad to credit you\"); ack ≤5 workdays; narrow scope (own site/systems; client systems are forwarded); hello@agiletech.vn",
+      "id": "kredit atas permintaan (\"glad to credit you\"); akui ≤5 hari kerja; cakupan sempit (situs/sistem sendiri; sistem klien diteruskan); hello@agiletech.vn"
+    }
+  },
+  {
+    "id": "vn-hung-yen-province",
+    "name": "Hung Yen Province",
+    "country_code": "VN",
+    "category": "passive_channel",
+    "official_url": "https://hungyen.gov.vn/.well-known/security.txt",
+    "policy_url": "https://hungyen.gov.vn/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "doanhuumanh@gmail.com",
+    "securitytxt_url": "https://hungyen.gov.vn/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hungyen.gov.vn"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "VI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; the only provincial security.txt in Vietnam; contact is a personal Gmail (doanhuumanh@gmail.com); weak professionalism signal; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt provinsi di Vietnam; kontak berupa Gmail pribadi (doanhuumanh@gmail.com); sinyal profesionalisme lemah; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "vn-ncsc-vietnam-vulnerability-warning-portal-canhbao-ncsc-gov-vn",
+    "name": "NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)",
+    "country_code": "VN",
+    "category": "passive_channel",
+    "official_url": "https://canhbao.ncsc.gov.vn/",
+    "policy_url": "https://canhbao.ncsc.gov.vn/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "canhbao.ncsc.gov.vn"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "VI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Cyber Security Monitoring Centre (NCSC, Authority of Information Security) portal. Accepts vulnerability alerts for any .vn website whose owner does not respond, plus phishing, attack-incident and other reports. No safe harbor, HoF or reward are stated.",
+      "id": "Portal National Cyber Security Monitoring Centre (NCSC, Cục An toàn thông tin). Menerima peringatan kerentanan untuk situs .vn mana pun yang pemiliknya tidak merespons, serta laporan phishing, insiden serangan, dan lainnya. Tidak ada safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "vn-vietnam-authority-of-information-security-ais-incident-reporting",
+    "name": "Vietnam Authority of Information Security (AIS) incident reporting",
+    "country_code": "VN",
+    "category": "passive_channel",
+    "official_url": "https://ais.gov.vn/",
+    "policy_url": "https://ais.gov.vn/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ais.gov.vn"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "VI"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The MICT Authority of Information Security homepage offers reporting for information-security incidents, IoC sharing, impersonation, malware and online fraud. No VDP terms, safe harbor, HoF or reward are published.",
+      "id": "Halaman Cục An toàn thông tin (Kementerian Informasi dan Komunikasi) menyediakan pelaporan insiden keamanan informasi, berbagi IoC, penipuan identitas, malware, dan penipuan daring. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "vn-vng-security-response-center-zalo",
+    "name": "VNG Security Response Center / Zalo",
+    "country_code": "VN",
+    "category": "company",
+    "official_url": "https://vsrc.vng.com.vn/responsible-disclosure/",
+    "policy_url": "https://vsrc.vng.com.vn/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "vsrc@vng.com.vn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vsrc.vng.com.vn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "VI"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "long-standing HoF (legacy Zalo page; re-verify live); authorized under Vietnam Cybersecurity Law incl. anti-circumvention and ToS/AUP carve-outs; disclosure ≥90 days; scope: all VNG digital assets; vsrc@vng.com.vn",
+      "id": "HoF lama (halaman Zalo lama; verifikasi ulang live); terotorisasi di bawah Cybersecurity Law Vietnam termasuk anti-circumvention dan pengecualian ToS/AUP; disclosure ≥90 hari; cakupan: seluruh aset digital VNG; vsrc@vng.com.vn"
+    }
+  }
+]

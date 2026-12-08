@@ -1,0 +1,38 @@
+[
+  {
+    "id": "jm-jacirt",
+    "name": "JaCIRT",
+    "country_code": "JM",
+    "category": "passive_channel",
+    "official_url": "https://www.cirt.gov.jm/form/report-an-incident",
+    "policy_url": "https://www.cirt.gov.jm/form/report-an-incident",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cirt.gov.jm"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; national vulnerability-disclosure framework still being formed, legal protection still in legislation",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; kerangka divulgación kerentanan nasional sedang dibentuk, perlindungan hukum masih legislasi"
+    }
+  }
+]

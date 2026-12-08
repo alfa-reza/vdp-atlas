@@ -1,0 +1,1013 @@
+[
+  {
+    "id": "au-act-government-vdp",
+    "name": "ACT Government VDP",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability",
+    "policy_url": "https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "act.gov.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "The program does not authorise or endorse anyone to perform penetration testing or hacking against our systems.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor.",
+      "id": "VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor."
+    }
+  },
+  {
+    "id": "au-asd-acsc",
+    "name": "ASD/ACSC",
+    "country_code": "AU",
+    "category": "national_government",
+    "official_url": "https://www.cyber.gov.au/report-a-vulnerability",
+    "policy_url": "https://www.cyber.gov.au/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber.gov.au"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "formal CVD intake: ASD's ACSC accepts reports of not-yet-public vulnerabilities (high-impact, critical-infrastructure, and major business/government systems) through a secure reporting process and coordinates disclosure with vendors; no safe harbor, testing scope, or public credit promised on the program page",
+      "id": "intake CVD formal ASD: formulir \"Report a vulnerability\" di cyber.gov.au menerima kerentanan sistem/produk Australia berdampak tinggi yang belum diketahui vendor (scope produk/sistem; bukan lisensi umum menguji sistem pemerintah; agency menjalankan VDP mereka sendiri di bawah kerangka ini); tanpa kredit publik dijanjikan"
+    }
+  },
+  {
+    "id": "au-ausgrid",
+    "name": "Ausgrid",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program",
+    "policy_url": "https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ausgrid.com.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public.",
+      "id": "Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik."
+    }
+  },
+  {
+    "id": "au-aussie-broadband",
+    "name": "Aussie Broadband",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/",
+    "policy_url": "https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aussiebroadband.com.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame (2 names); explicitly no monetary compensation",
+      "id": "Hall of Fame (2 nama); eksplisit tanpa kompensasi moneter"
+    }
+  },
+  {
+    "id": "au-australia-post",
+    "name": "Australia Post",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://auspost.com.au/about-us/about-our-site/responsible-disclosure",
+    "policy_url": "https://auspost.com.au/about-us/about-our-site/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "auspost.com.au"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition on official page (list appears empty; verify live); first contact ≤72h; automated scanners banned and scanner reports rejected; own accounts only",
+      "id": "pengakuan publik di halaman resmi (daftar tampak kosong; verifikasi live); kontak awal ≤72 jam; scanner otomatis dilarang dan laporan scanner ditolak; hanya akun sendiri"
+    }
+  },
+  {
+    "id": "au-bendigo-bank",
+    "name": "Bendigo Bank",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/",
+    "policy_url": "https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bendigobank.com.au"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Bugcrowd brief lacks the Safe harbor badge and refers to Bugcrowd Standard Disclosure Terms and compliance with applicable laws.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bendigo Bank Bugcrowd-backed VDP with Bugcrowd Standard Disclosure Terms; lacks explicit Bugcrowd Safe Harbor badge.",
+      "id": "VDP Bendigo Bank di Bugcrowd dengan Ketentuan Pengungkapan Standar Bugcrowd; tidak memiliki lencana Safe Harbor eksplisit."
+    }
+  },
+  {
+    "id": "au-bupa-australia",
+    "name": "Bupa Australia",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.bupa.com.au/help/privacy-and-security-trust-centre",
+    "policy_url": "https://www.bupa.com.au/help/privacy-and-security-trust-centre",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bupa.com.au"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Bugcrowd HoF; no monetary reward; strict non-disclosure; ⚠️ health data",
+      "id": "Terbuka untuk peneliti internasional. HoF Bugcrowd; tanpa reward moneter; non-disclosure ketat; ⚠️ data kesehatan"
+    }
+  },
+  {
+    "id": "au-cenet-limited",
+    "name": "CEnet Limited",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://cenet.catholic.edu.au/vulnerabilitydisclosure",
+    "policy_url": "https://cenet.catholic.edu.au/vulnerabilitydisclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cenet.catholic.edu.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition promised, list empty; email permission first",
+      "id": "pengakuan dijanjikan, daftar kosong; email izin dulu"
+    }
+  },
+  {
+    "id": "au-cricket-australia",
+    "name": "Cricket Australia",
+    "country_code": "AU",
+    "category": "passive_channel",
+    "official_url": "https://www.cricket.com.au/vulnerability-disclosure-program",
+    "policy_url": "https://www.cricket.com.au/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cricket.com.au"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Testing prohibited; passive/incidental findings only. Public acknowledgement register (38 names, international researchers proven); program does not authorize active testing; report incidental findings only, or get written permission first; ack ≤5 workdays",
+      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Register pengakuan publik (38 nama, peneliti internasional terbukti); program tidak mengizinkan pengujian aktif; laporkan temuan insidental saja atau minta izin tertulis dulu; ack ≤5 hari kerja"
+    }
+  },
+  {
+    "id": "au-department-of-health-disability-and-ageing",
+    "name": "Department of Health, Disability and Ageing",
+    "country_code": "AU",
+    "category": "national_government",
+    "official_url": "https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy",
+    "policy_url": "https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "health.gov.au"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. department policy invites researchers to share findings on department/public credit systems accessed lawfully; reports via the ACSC form; public finder-credit list (30+ names, many international); no compensation; ⚠️ health-public credit services; minimal PoC",
+      "id": "Terbuka untuk peneliti internasional. kebijakan disclosure tersendiri di bawah kerangka ACSC: akses sah dengan itikad baik, tanpa eksploitasi/exfiltration; kredit penemu terbukti (daftar 30+ nama); laporan via formulir ASD/ACSC; ⚠️ layanan kredit publik kesehatan; PoC minimal"
+    }
+  },
+  {
+    "id": "au-education-services-australia",
+    "name": "Education Services Australia",
+    "country_code": "AU",
+    "category": "passive_channel",
+    "official_url": "https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mathematicshub.edu.au"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "No formal legal safe harbor statement included in disclosure guidelines.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Non-invasive findings only; no formal safe harbor.",
+      "id": "Temuan non-invasif saja; tidak ada safe harbor formal."
+    }
+  },
+  {
+    "id": "au-frollo",
+    "name": "Frollo",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://frollo.com.au/vulnerability-disclosures/",
+    "policy_url": "https://frollo.com.au/vulnerability-disclosures/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "frollo.com.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Frollo vulnerability disclosure policy with Hall of Fame for significant issues, but no safe harbor promise.",
+      "id": "Kebijakan pengungkapan kerentanan Frollo dengan Hall of Fame untuk isu signifikan, tetapi tanpa janji safe harbor."
+    }
+  },
+  {
+    "id": "au-heidi-health",
+    "name": "Heidi Health",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy",
+    "policy_url": "https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heidihealth.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AI medical scribe/health platform. Explicitly in scope: prompt injection and AI model manipulation, AI persistence. 5-business-day triage aim, 90-day coordinated disclosure cap. No participant limit.",
+      "id": "Platform kesehatan/AI medical scribe. Termasuk lingkup: prompt injection dan manipulasi model AI, persistensi AI. Target triase 5 hari kerja, pengungkapan terkoordinasi maksimal 90 hari. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "au-macquarie-university",
+    "name": "Macquarie University",
+    "country_code": "AU",
+    "category": "passive_channel",
+    "official_url": "https://policies.mq.edu.au/document/view.php?id=414",
+    "policy_url": "https://policies.mq.edu.au/document/view.php?id=414",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "policies.mq.edu.au"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "au-museum-of-australian-democracy",
+    "name": "Museum of Australian Democracy",
+    "country_code": "AU",
+    "category": "university",
+    "official_url": "https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program",
+    "policy_url": "https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "loadb.live.moadoph.gov.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Museum at Old Parliament House, Canberra. Covers systems it owns and third-party services used as part of its services; no automated scanners, no reverse engineering, no data exfiltration. Initial response within 4 business days. No participant limit.",
+      "id": "Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "au-nsw-service-nsw",
+    "name": "NSW / Service NSW",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://bugcrowd.com/engagements/service-nsw-vdp",
+    "policy_url": "https://bugcrowd.com/engagements/service-nsw-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Bugcrowd engagement lists 'Safe harbor' badge and scope for Service NSW VDP.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bugcrowd platform VDP with explicit Bugcrowd safe harbor terms and Hall of Fame recognition.",
+      "id": "VDP platform Bugcrowd dengan ketentuan safe harbor eksplisit Bugcrowd dan pengakuan Hall of Fame."
+    }
+  },
+  {
+    "id": "au-openbook-clinical",
+    "name": "OpenBook Clinical",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.openbookclinical.com.au/security/vulnerability-disclosure",
+    "policy_url": "https://www.openbookclinical.com.au/security/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "openbookclinical.com.au"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you conduct security research in good faith, in accordance with this policy, we will not: Initiate legal action against you under the Copyright Act 1968, Criminal Code Act 1995, or equivalent legislation; File a complaint with law enforcement.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "OpenBook Clinical VDP offering safe harbor and Hall of Fame recognition.",
+      "id": "VDP OpenBook Clinical yang menawarkan safe harbor dan pengakuan Hall of Fame."
+    }
+  },
+  {
+    "id": "au-queensland",
+    "name": "Queensland",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement",
+    "policy_url": "https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "forgov.qld.gov.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no legal action for compliant good-faith research; contact ≤3 workdays",
+      "id": "Terbuka untuk peneliti internasional. tanpa tindakan hukum untuk riset good-faith yang patuh; kontak ≤3 hari kerja"
+    }
+  },
+  {
+    "id": "au-qut-queensland-university-of-technology",
+    "name": "QUT; Queensland University of Technology",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf",
+    "policy_url": "https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf",
+    "contact_url": null,
+    "contact_email": "security@qut.edu.au",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cms.qut.edu.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against security researchers acting in good faith in relation to the discovery and reporting of a potential security vulnerability.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "QUT vulnerability disclosure statement providing explicit safe harbor and adherence to ISO/IEC 29147.",
+      "id": "Pernyataan pengungkapan kerentanan QUT yang memberikan safe harbor eksplisit dan mematuhi ISO/IEC 29147."
+    }
+  },
+  {
+    "id": "au-rmit-university",
+    "name": "RMIT University",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program",
+    "policy_url": "https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.fyi"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Listed as 'Partial safe harbor' on bugbounty.fyi; live Bugcrowd brief requires direct login/check.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RMIT University Bugcrowd VDP listed with partial safe harbor on bugbounty.fyi; live Bugcrowd terms need direct check.",
+      "id": "VDP Bugcrowd Universitas RMIT tercatat dengan safe harbor parsial di bugbounty.fyi; ketentuan Bugcrowd langsung perlu diperiksa."
+    }
+  },
+  {
+    "id": "au-shell-energy-powershop",
+    "name": "Shell Energy Powershop",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy",
+    "policy_url": "https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "powershop.com.au"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "case-by-case public recognition, no rewards; ack target ≤3 workdays; ask written confirmation before active testing; aggressive automated scanning banned",
+      "id": "pengakuan publik kasus per kasus, tanpa reward; target ack ≤3 hari kerja; minta konfirmasi tertulis sebelum uji aktif; scanning otomatis agresif dilarang"
+    }
+  },
+  {
+    "id": "au-south-australia",
+    "name": "South Australia",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf",
+    "policy_url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "treasury.sa.gov.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. policy v1.1 (Nov 2025); no SLA",
+      "id": "Terbuka untuk peneliti internasional. kebijakan v1.1 (Nov 2025); tanpa SLA"
+    }
+  },
+  {
+    "id": "au-tasmania-department-of-education",
+    "name": "Tasmania Department of Education",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://tracshelp.tasc.tas.gov.au/security/",
+    "policy_url": "https://tracshelp.tasc.tas.gov.au/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tracshelp.tasc.tas.gov.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not take legal action against you nor ask law enforcement to investigate you provided you comply with the following Responsible Disclosure Guidelines",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tasmania DoE responsible disclosure policy offering safe harbor protection against legal action.",
+      "id": "Kebijakan pengungkapan bertanggung jawab Tasmania DoE yang menawarkan perlindungan safe harbor dari tindakan hukum."
+    }
+  },
+  {
+    "id": "au-university-of-melbourne",
+    "name": "University of Melbourne",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://www.unimelb.edu.au/cybersecurity/report/vdp",
+    "policy_url": "https://www.unimelb.edu.au/cybersecurity/report/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unimelb.edu.au"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bugcrowd; HoF (100+ names); confirm exact engagement URL live",
+      "id": "Bugcrowd; HoF (100+ nama); konfirmasi URL engagement persis live"
+    }
+  },
+  {
+    "id": "au-victoria-api-platform",
+    "name": "Victoria API Platform",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://www.developer.vic.gov.au/policy",
+    "policy_url": "https://www.developer.vic.gov.au/policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "developer.vic.gov.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. finder credit; response ≤5 workdays; API scope only",
+      "id": "Terbuka untuk peneliti internasional. kredit penemu; respons ≤5 hari kerja; scope API saja"
+    }
+  },
+  {
+    "id": "au-victorian-chamber-of-commerce-and-industry-vcci",
+    "name": "Victorian Chamber of Commerce and Industry / VCCI",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy",
+    "policy_url": "https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "victorianchamber.com.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "No safe harbor or non-prosecution statement published in policy.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VCCI vulnerability disclosure policy featuring public contributor credit, without written legal safe harbor.",
+      "id": "Kebijakan pengungkapan kerentanan VCCI yang menampilkan kredit kontributor publik, tanpa safe harbor hukum tertulis."
+    }
+  },
+  {
+    "id": "au-western-australia-cits",
+    "name": "Western Australia; CITS",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy",
+    "policy_url": "https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cits.wa.gov.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. finder credit; culture/tourism/museum/library scope",
+      "id": "Terbuka untuk peneliti internasional. kredit penemu; scope budaya/pariwisata/museum/perpustakaan"
+    }
+  },
+  {
+    "id": "au-western-australia-dtmi-transport",
+    "name": "Western Australia; DTMI Transport",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "official_url": "https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement",
+    "policy_url": "https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "transport.wa.gov.au"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. finder credit; ack ≤5 days; broad transport scope",
+      "id": "Terbuka untuk peneliti internasional. kredit penemu; ack ≤5 hari; scope transportasi luas"
+    }
+  }
+]

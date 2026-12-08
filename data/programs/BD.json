@@ -1,0 +1,485 @@
+[
+  {
+    "id": "bd-aihr-bd",
+    "name": "AIHR BD",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://aihrbd.com/vulnerability-disclosure",
+    "policy_url": "https://aihrbd.com/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aihrbd.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF + advisory credit; 24h ack; multi-tenant HR auth/billing/API surface",
+      "id": "HoF + kredit advisory; ack 24 jam; permukaan auth/billing/API multi-tenant"
+    }
+  },
+  {
+    "id": "bd-bangladeshexport-com",
+    "name": "BangladeshExport.com",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://bangladeshexport.com/vdp",
+    "policy_url": "https://bangladeshexport.com/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bangladeshexport.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official VDP page: explicit safe harbor (no prosecution of good-faith researchers); ack ≤72 hours, triage & retest; public \"Security Testing Helpers\" recognition (1 name so far: Sh3kaf, reported 2026-10-14, fix confirmed 2026-11-05); explicitly no money (beta platform)",
+      "id": "halaman VDP resmi: safe harbor eksplisit (tidak menuntut peneliti itikad baik); ack ≤72 jam, triase & retest; pengakuan publik \"Security Testing Helpers\" (1 nama sejauh ini: Sh3kaf, lapor 2026-10-14, perbaikan terkonfirmasi 2026-11-05); eksplisit tanpa uang (platform beta)"
+    }
+  },
+  {
+    "id": "bd-bgd-e-gov-cirt-incident-reporting",
+    "name": "BGD e-GOV CIRT incident reporting",
+    "country_code": "BD",
+    "category": "passive_channel",
+    "official_url": "https://cirt.gov.bd/report-incident",
+    "policy_url": "https://cirt.gov.bd/report-incident",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cirt.gov.bd"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "BN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published.",
+      "id": "Formulir insiden daring CIRT Bangladesh Computer Council dengan data pelapor, domain/IP terdampak, unggahan bukti, dan jenis insiden. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "bd-civic-bd-vulnerability-disclosure-policy",
+    "name": "civic.bd Vulnerability Disclosure Policy",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://civic.bd/legal/vdp",
+    "policy_url": "https://civic.bd/legal/vdp",
+    "contact_url": null,
+    "contact_email": "security@civic.bd",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "civic.bd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "BN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "civic.bd is described as a national digital civic operating system that handles citizen complaint data. Scope: civic.bd and *.civic.bd, authenticated and unauthenticated; third-party dependencies and routed agency systems excluded. Reports to security@civic.bd; acknowledgment target within 72 hours. Safe harbor: no legal action for good-faith compliance. No public disclosure before remediation; no HoF or bounty stated.",
+      "id": "civic.bd dijelaskan sebagai sistem operasi sipil digital nasional yang menangani data pengaduan warga. Cakupan: civic.bd dan *.civic.bd, permukaan terautentikasi maupun tidak; dependensi pihak ketiga dan sistem instansi yang dirutekan dikecualikan. Laporan ke security@civic.bd; target konfirmasi 72 jam. Safe harbor: tidak ada tindakan hukum bagi kepatuhan beriktikad baik. Dilarang mengungkap publik sebelum perbaikan; tidak ada Hall of Fame atau bounty."
+    }
+  },
+  {
+    "id": "bd-gems-gov-bd",
+    "name": "gems.gov.bd",
+    "country_code": "BD",
+    "category": "passive_channel",
+    "official_url": "https://gems.gov.bd/.well-known/security.txt",
+    "policy_url": "https://gems.gov.bd/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://gems.gov.bd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gems.gov.bd"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt pemerintah, baru tercatat; situs pemerintah lain lewat BGD e-GOV CIRT; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "bd-khulna-university",
+    "name": "Khulna University",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://hackzar.com/programs/khulna-university",
+    "policy_url": "https://hackzar.com/programs/khulna-university",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hackzar.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF; 48 reports; 50% accept rate",
+      "id": "HoF; 48 laporan; accept rate 50%"
+    }
+  },
+  {
+    "id": "bd-kisc",
+    "name": "KISC",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://hackzar.com/programs/kisc",
+    "policy_url": "https://hackzar.com/programs/kisc",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hackzar.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition promised; HoF: 1 researcher / 1 report (easiest credit, lowest prestige)",
+      "id": "janji pengakuan publik; HoF: 1 peneliti / 1 laporan (kredit termudah, prestise terendah)"
+    }
+  },
+  {
+    "id": "bd-land-gov-bd",
+    "name": "land.gov.bd",
+    "country_code": "BD",
+    "category": "passive_channel",
+    "official_url": "https://land.gov.bd/.well-known/security.txt",
+    "policy_url": "https://land.gov.bd/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://land.gov.bd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "land.gov.bd"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "BN",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt expired; ask first",
+      "id": "security.txt kedaluwarsa; tanya dulu"
+    }
+  },
+  {
+    "id": "bd-ldtax",
+    "name": "ldtax",
+    "country_code": "BD",
+    "category": "passive_channel",
+    "official_url": "https://ldtax.gov.bd/.well-known/security.txt",
+    "policy_url": "https://ldtax.gov.bd/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://ldtax.gov.bd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ldtax.gov.bd"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "BN",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "land-tax service; developer Gmail contact; passive findings only; citizen data; extra care",
+      "id": "layanan pajak tanah; kontak Gmail pengembang; temuan pasif saja; data warga; ekstra hati-hati"
+    }
+  },
+  {
+    "id": "bd-nubtk",
+    "name": "NUBTK",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://hackzar.com/programs/nubtk",
+    "policy_url": "https://hackzar.com/programs/nubtk",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hackzar.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF; 5 reports; 80% accept rate",
+      "id": "HoF; 5 laporan; accept rate 80%"
+    }
+  },
+  {
+    "id": "bd-nvdp-national-vulnerability-disclosure-program-bcsi",
+    "name": "NVDP; National Vulnerability Disclosure Program (BCSI)",
+    "country_code": "BD",
+    "category": "national_government",
+    "official_url": "https://bcsi.gov.bd/nvdp/",
+    "policy_url": "https://bcsi.gov.bd/nvdp/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bcsi.gov.bd"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": "invite-only portal",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "likely paid",
+      "id": "likely paid"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "invite_only",
+      "en": "invite-only",
+      "id": "khusus undangan"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Vulnerability Disclosure Program portal is invite-only, live page details unverified.",
+      "id": "Portal National Vulnerability Disclosure Program hanya dengan undangan, detail halaman langsung belum terverifikasi."
+    }
+  },
+  {
+    "id": "bd-shopup",
+    "name": "ShopUp",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://shopup.com.bd/web/vulnerability-disclosure-policy",
+    "policy_url": "https://shopup.com.bd/web/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@shopup.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shopup.com.bd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame + occasional swag, explicitly no money; confirm safe harbor in writing first (Bangladesh DSA/CSA risk); ack ≤5 workdays; automated scanners banned; public disclosure banned; security@shopup.org",
+      "id": "Hall of Fame + swag sesekali, eksplisit tanpa uang; konfirmasi safe harbor tertulis dulu (risiko DSA/CSA Bangladesh); akui ≤5 hari kerja; pemindai otomatis dilarang; disclosure publik dilarang; security@shopup.org"
+    }
+  },
+  {
+    "id": "bd-zeroday-test",
+    "name": "ZeroDay Test",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://www.zerodaytest.com/contact",
+    "policy_url": "https://www.zerodaytest.com/contact",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zerodaytest.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "global Hall of Fame; \"we will not take any legal action\" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition",
+      "id": "Hall of Fame global; \"we will not take any legal action\" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah"
+    }
+  }
+]

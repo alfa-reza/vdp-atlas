@@ -1,0 +1,36 @@
+[
+  {
+    "id": "kg-cert-kg",
+    "name": "CERT-KG",
+    "country_code": "KG",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@cert.gov.kg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; info@cert.gov.kg; under the State Committee for National Security (GKNB); passive findings only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; info@cert.gov.kg; di bawah Komite Negara untuk Keamanan Nasional (GKNB); temuan pasif saja; kanal temuan pasif"
+    }
+  }
+]

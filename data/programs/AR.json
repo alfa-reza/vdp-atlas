@@ -1,0 +1,510 @@
+[
+  {
+    "id": "ar-arca-agencia-de-recaudaci-n-y-control-aduanero-vulnerability-disclo",
+    "name": "ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://servicioscf.arca.gob.ar/vdp/",
+    "policy_url": "https://servicioscf.arca.gob.ar/vdp/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "servicioscf.arca.gob.ar"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Minimal intake. The page only offers a vulnerability report form for ARCA services; anonymous reports are possible with an alias and an email. No scope, safe harbor, disclosure timeline or recognition is published. Treat as a notification channel, not an authorized testing program.",
+      "id": "Intake minimal. Halaman hanya menyediakan formulir laporan kerentanan untuk layanan ARCA; laporan anonim dimungkinkan dengan alias dan email. Tidak ada cakupan, safe harbor, tenggat pengungkapan, atau pengakuan yang dipublikasikan. Anggap kanal notifikasi, bukan program pengujian resmi."
+    }
+  },
+  {
+    "id": "ar-ba-csirt-caba",
+    "name": "BA-CSIRT CABA",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos",
+    "policy_url": "https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos",
+    "contact_url": null,
+    "contact_email": "ciberseguridad@ba-csirt.gob.ar",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "buenosaires.gob.ar"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ciberseguridad@ba-csirt.gob.ar; permission-first channel; passive findings only",
+      "id": "ciberseguridad@ba-csirt.gob.ar; kanal izin-dulu; temuan pasif saja"
+    }
+  },
+  {
+    "id": "ar-boldt-b-gaming",
+    "name": "Boldt / B-Gaming",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://www.boldt.com.ar/category/uncategorised/",
+    "policy_url": "https://www.boldt.com.ar/category/uncategorised/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boldt.com.ar"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Testing prohibited; passive/incidental findings only. no recognition promised; passive findings only: vulnerability scanning explicitly out of scope, explicitly no economic reward; provincial lottery-systems operator; do not test actively",
+      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. tanpa pengakuan dijanjikan; temuan pasif saja: pemindaian kerentanan eksplisit di luar scope, eksplisit tanpa reward ekonomi; operator sistem lotere provinsi; jangan uji aktif"
+    }
+  },
+  {
+    "id": "ar-cert-ar",
+    "name": "CERT.ar",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente",
+    "policy_url": "https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "argentina.gob.ar"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; public form accepts vulnerability findings, anonymous reporting possible; best government channel in South America track",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; formulir publik menerima laporan kerentanan, bisa anonim; kanal pemerintah terbaik jalur Amerika Selatan"
+    }
+  },
+  {
+    "id": "ar-certunlp-universidad-nacional-de-la-plata-csirt",
+    "name": "CERTUNLP (Universidad Nacional de La Plata): CSIRT",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.unlp.edu.ar/",
+    "policy_url": "https://www.cert.unlp.edu.ar/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.unlp.edu.ar"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University CSIRT for unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). It accepts reports of vulnerabilities in software and protocols from anyone who believes they detected an incident. No VDP terms, scope authorization or safe harbor are published; this is a passive incident channel.",
+      "id": "CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif."
+    }
+  },
+  {
+    "id": "ar-cobratia",
+    "name": "Cobratia",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://cobratia.com/seguridad/",
+    "policy_url": "https://cobratia.com/seguridad/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cobratia.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "request written credit; multi-tenant billing/CRM SaaS with security.txt; check security.txt live for SLA/recognition",
+      "id": "minta kredit tertulis; SaaS penagihan/CRM multi-tenant dengan security.txt; periksa security.txt live untuk SLA/pengakuan"
+    }
+  },
+  {
+    "id": "ar-csirt-c-rdoba",
+    "name": "CSIRT Córdoba",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://csirtcordoba.ar/",
+    "policy_url": "https://csirtcordoba.ar/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirtcordoba.ar"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public email not found; permission-first channel",
+      "id": "email publik belum ditemukan; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "ar-csirt-nqn-neuqu-n",
+    "name": "CSIRT-NQN Neuquén",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://csirt-nqn.neuquen.gov.ar/",
+    "policy_url": "https://csirt-nqn.neuquen.gov.ar/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt-nqn.neuquen.gov.ar"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "incident form oriented to provincial agencies; permission-first channel",
+      "id": "formulir insiden berorientasi instansi provinsi; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "ar-csirt-pba-buenos-aires-province",
+    "name": "CSIRT-PBA Buenos Aires Province",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://www.ciberseguridad.gba.gob.ar/",
+    "policy_url": "https://www.ciberseguridad.gba.gob.ar/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ciberseguridad.gba.gob.ar"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "portal content unverified (429); permission-first channel",
+      "id": "isi portal belum terverifikasi (429); kanal izin-dulu"
+    }
+  },
+  {
+    "id": "ar-entre-r-os-direcci-n-general-de-inform-tica",
+    "name": "Entre Ríos; Dirección General de Informática",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410",
+    "policy_url": "https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portal.entrerios.gov.ar"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; provincial, internally oriented; permission-first",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; provinsi, berorientasi internal; permission-first"
+    }
+  },
+  {
+    "id": "ar-invgate",
+    "name": "InvGate",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://www.invgate.com/vulnerability-disclosure",
+    "policy_url": "https://www.invgate.com/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "invgate.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "product-changelog credit; demo account provided; verify triage SLA live",
+      "id": "kredit changelog produk; akun demo disediakan; verifikasi SLA triase live"
+    }
+  },
+  {
+    "id": "ar-mendoza-province",
+    "name": "Mendoza Province",
+    "country_code": "AR",
+    "category": "passive_channel",
+    "official_url": "https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08",
+    "policy_url": "https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boe.mendoza.gov.ar"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Testing prohibited; channel not yet active. Implementing regulation is not yet in effect (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test.",
+      "id": "⚠️ Pengujian dilarang; kanal belum aktif. Regulasi pelaksana belum berlaku (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji."
+    }
+  },
+  {
+    "id": "ar-ostigerlab",
+    "name": "OsTigerLab",
+    "country_code": "AR",
+    "category": "subnational_government",
+    "official_url": "https://ostigerlab.com/seguridad.php",
+    "policy_url": "https://ostigerlab.com/seguridad.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ostigerlab.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate",
+      "hall_of_fame",
+      "letter",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official security policy with response SLAs and multiple recognition forms, but no explicit legal safe harbor clause.",
+      "id": "Kebijakan keamanan resmi dengan SLA respons dan berbagai bentuk pengakuan, tetapi tanpa klausul safe harbor hukum eksplisit."
+    }
+  },
+  {
+    "id": "ar-tech-del-fuego",
+    "name": "Tech del Fuego",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://www.techdelfuego.com/legal/divulgacion/",
+    "policy_url": "https://www.techdelfuego.com/legal/divulgacion/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "techdelfuego.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition with consent; non-prosecution guarantee; ack ≤5 workdays",
+      "id": "pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja"
+    }
+  }
+]

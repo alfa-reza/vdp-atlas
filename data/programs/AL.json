@@ -1,0 +1,75 @@
+[
+  {
+    "id": "al-aksk",
+    "name": "AKSK",
+    "country_code": "AL",
+    "category": "national_government",
+    "official_url": "https://www.aksk.gov.al",
+    "policy_url": "https://www.aksk.gov.al",
+    "contact_url": null,
+    "contact_email": "info@aksk.gov.al",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aksk.gov.al"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SQ",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. national CVD coordinator under Law 25/2024 (CVD Policy approved by Urdher 317, 3 Nov 2025): accepts vulnerability reports from security researchers, protects reporter anonymity, coordinates with product/system owners, public disclosure only after mitigation; info@aksk.gov.al (PGP recommended); no safe harbor; reporting does not exempt anyone from Albanian law, non-aggressive proof only",
+      "id": "Terbuka untuk peneliti internasional. koordinator CVD nasional di bawah UU 25/2024 (Politika CVD disahkan Urdher 317, 3 Nov 2025): menerima laporan kerentanan dari peneliti keamanan, melindungi anonimitas pelapor, mengoordinasikan dengan pemilik produk/sistem, disclosure publik hanya setelah mitigasi; info@aksk.gov.al (PGP dianjurkan); tanpa safe harbor; pelaporan tidak membebaskan siapa pun dari hukum Albania, bukti non-agresif saja"
+    }
+  },
+  {
+    "id": "al-k-shilli-i-qarkut-elbasan",
+    "name": "Këshilli i Qarkut Elbasan",
+    "country_code": "AL",
+    "category": "passive_channel",
+    "official_url": "https://qarkuelbasan.gov.al",
+    "policy_url": "https://qarkuelbasan.gov.al",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "qarkuelbasan.gov.al"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SQ"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "unknown; only Albanian regional government with a security.txt, but the contact is a personal Gmail (vendor pattern); verify ownership via an official council channel before sending details; security.txt requires direct browser verification; passive-findings channel",
+      "id": "tidak diketahui; satu-satunya pemerintah regional Albania dengan security.txt, tetapi kontaknya Gmail perorangan (pola vendor); verifikasi kepemilikan via kanal resmi dewan sebelum mengirim detail; security.txt perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  }
+]

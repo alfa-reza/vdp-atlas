@@ -1,0 +1,75 @@
+[
+  {
+    "id": "pg-png-national-cyber-security-centre-ncsc-incident-reporting",
+    "name": "PNG National Cyber Security Centre (NCSC) incident reporting",
+    "country_code": "PG",
+    "category": "passive_channel",
+    "official_url": "https://www.ncsc.gov.pg/report-it/",
+    "policy_url": "https://www.ncsc.gov.pg/report-it/",
+    "contact_url": null,
+    "contact_email": "info@ncsc.gov.pg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.gov.pg"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Online incident report form for suspicious emails, account activity, outages, unauthorized changes and data loss; reporters may request confidentiality. Contact info@ncsc.gov.pg, +675 3250171. The NCSC is run under the Department of Information & Communications Technology; PNGCERT is catalogued separately. No VDP terms, safe harbor, HoF or rewards are published.",
+      "id": "Formulir laporan insiden daring untuk email mencurigakan, aktivitas akun, gangguan layanan, perubahan tanpa izin, dan kehilangan data; pelapor dapat meminta kerahasiaan. Kontak info@ncsc.gov.pg, +675 3250171. NCSC berada di bawah Department of Information & Communications Technology; PNGCERT tercatat terpisah. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "pg-pngcert",
+    "name": "PNGCERT",
+    "country_code": "PG",
+    "category": "passive_channel",
+    "official_url": "https://www.pngcert.org.pg/",
+    "policy_url": "https://www.pngcert.org.pg/",
+    "contact_url": null,
+    "contact_email": "report@pngcert.org.pg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pngcert.org.pg"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; report@pngcert.org.pg; site stale since Feb 2021; low reply expectation; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; report@pngcert.org.pg; situs basi sejak Feb 2021; ekspektasi balasan rendah; kanal temuan pasif"
+    }
+  }
+]

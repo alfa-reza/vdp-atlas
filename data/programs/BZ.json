@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bz-tas-belize-limited",
+    "name": "TAS Belize Limited",
+    "country_code": "BZ",
+    "category": "company",
+    "official_url": "https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/",
+    "policy_url": "https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tasbelize.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary public recognition with researcher consent; weak safe harbor (\"generally seek to resolve cooperatively\"); permission-first: request written scope/authorization and recognition terms before testing",
+      "id": "pengakuan publik diskresioner dengan persetujuan peneliti; safe harbor lemah (\"generally seek to resolve cooperatively\"); permission-first: minta scope/otorisasi dan bentuk pengakuan tertulis sebelum pengujian"
+    }
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kh-camcert",
+    "name": "CamCERT",
+    "country_code": "KH",
+    "category": "passive_channel",
+    "official_url": "https://www.camcert.gov.kh/en/report-incident/",
+    "policy_url": "https://www.camcert.gov.kh/en/report-incident/",
+    "contact_url": null,
+    "contact_email": "incident@camcert.gov.kh",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "camcert.gov.kh"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incident@camcert.gov.kh, report-incident page on camcert.gov.kh (verify live); under the Ministry of Posts and Telecommunications; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; incident@camcert.gov.kh, halaman report-incident di camcert.gov.kh (verifikasi live); di bawah Kementerian Pos & Telekomunikasi; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "kh-truemoney-cambodia-ascend-money",
+    "name": "TrueMoney Cambodia / Ascend Money",
+    "country_code": "KH",
+    "category": "company",
+    "official_url": "https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/",
+    "policy_url": "https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "truemoney.com.kh"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame and/or exclusive swag; ack ≤7 workdays; regional group scope (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ public disclosure banned and report rights assigned; public credit proof is their HoF entry, ask for written HoF confirmation when reporting; confirm the reporting email live",
+      "id": "Hall of Fame dan/atau swag eksklusif; akui ≤7 hari kerja; cakupan grup regional (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ disclosure publik dilarang dan hak laporan dialihkan; bukti kredit publik adalah entri HoF mereka, minta konfirmasi HoF tertulis saat melapor; konfirmasi email pelaporan live"
+    }
+  }
+]

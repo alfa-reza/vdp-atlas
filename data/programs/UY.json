@@ -1,0 +1,110 @@
+[
+  {
+    "id": "uy-afap-ita",
+    "name": "AFAP Itaú",
+    "country_code": "UY",
+    "category": "company",
+    "official_url": "https://www.afapitau.com.uy/ciberseguridad",
+    "policy_url": "https://www.afapitau.com.uy/ciberseguridad",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "afapitau.com.uy"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition; publication prohibited without Itaú approval; conditional safe harbor, response ≤2 workdays; automated scanners banned; public credit weak unless publication is negotiated; see TRAPS",
+      "id": "tanpa pengakuan; publikasi dilarang tanpa persetujuan Itaú; safe harbor bersyarat, respons ≤2 hari kerja; scanner otomatis dilarang; kredit publik terbatas kecuali publikasi dinegosiasikan; lihat TRAPS"
+    }
+  },
+  {
+    "id": "uy-certuy",
+    "name": "CERTuy",
+    "country_code": "UY",
+    "category": "passive_channel",
+    "official_url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
+    "policy_url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gub.uy"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; voluntary reports handled by priority",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; laporan sukarela ditangani menurut prioritas"
+    }
+  },
+  {
+    "id": "uy-la-banca-de-quinielas",
+    "name": "La Banca de Quinielas",
+    "country_code": "UY",
+    "category": "company",
+    "official_url": "https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable",
+    "policy_url": "https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "labanca-cloud-testing.bqmtest.com.uy"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "general thanks, no HoF; conditional non-litigation promise, explicitly no economic compensation; ⚠ policy verified only on the bqmtest.com.uy testing subdomain; verify the production labanca.com.uy policy before testing anything",
+      "id": "ucapan terima kasih umum, tanpa HoF; janji non-litigasi bersyarat, eksplisit tanpa kompensasi ekonomi; ⚠ kebijakan hanya terverifikasi di subdomain testing bqmtest.com.uy; verifikasi kebijakan produksi labanca.com.uy sebelum menguji apa pun"
+    }
+  }
+]

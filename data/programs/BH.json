@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bh-bahrain-capital-muharraq-via-ncsc-bh",
+    "name": "Bahrain; Capital & Muharraq via NCSC-BH",
+    "country_code": "BH",
+    "category": "passive_channel",
+    "official_url": "https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html",
+    "policy_url": "https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html",
+    "contact_url": null,
+    "contact_email": "cert@ncsc.gov.bh",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.gov.bh"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "cert@ncsc.gov.bh; passive findings only; Northern/Southern councils and agencies route the same way; stc Bahrain VOC is business-only (watchlist, not a public program)",
+      "id": "cert@ncsc.gov.bh; temuan pasif saja; dewan Utara/Selatan dan lembaga rute yang sama; VOC stc Bahrain khusus bisnis (watchlist, bukan program publik)"
+    }
+  }
+]

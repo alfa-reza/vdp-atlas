@@ -1,0 +1,38 @@
+[
+  {
+    "id": "to-cert-tonga",
+    "name": "CERT Tonga",
+    "country_code": "TO",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.gov.to",
+    "policy_url": "https://www.cert.gov.to",
+    "contact_url": null,
+    "contact_email": "report@cert.gov.to",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gov.to"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; report@cert.gov.to; mandate includes application/hardware vulnerabilities; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; report@cert.gov.to; mandat mencakup kerentanan aplikasi/perangkat keras; kanal temuan pasif"
+    }
+  }
+]

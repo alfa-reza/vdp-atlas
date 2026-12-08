@@ -1,0 +1,444 @@
+[
+  {
+    "id": "ch-aargau-verkehr-ag",
+    "name": "Aargau Verkehr AG",
+    "country_code": "CH",
+    "category": "company",
+    "official_url": "https://www.aargauverkehr.ch/vdp",
+    "policy_url": "https://www.aargauverkehr.ch/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aargauverkehr.ch"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated.",
+      "id": "Operator kereta/bus regional (AVA) dan anak perusahaan, Aargau. Aturan data FADP Swiss; tanpa phishing, spam, brute force atau DoS. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "ch-canton-of-aargau",
+    "name": "Canton of Aargau",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "official_url": "https://www.ag.ch/en/vdp",
+    "policy_url": "https://www.ag.ch/en/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ag.ch"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take civil action or file a complaint with law enforcement authorities against participants for accidental, good faith violations of this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Canton-level VDP welcoming international researchers.",
+      "id": "VDP tingkat kanton yang menyambut peneliti internasional."
+    }
+  },
+  {
+    "id": "ch-canton-of-bern-kaio",
+    "name": "Canton of Bern KAIO",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "official_url": "https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html",
+    "policy_url": "https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kaio.fin.be.ch"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official KAIO CVD page with reporting form; rules page (…/rahmenbedingungen-und-regeln--cvd-.html): explicit safe harbor (no civil/criminal steps when the rules are followed), no compensation, anonymous allowed; fastest DACH SLA (ack ≤3 workdays, triage ≤5 workdays, solution coordination ≤60 days); no HoF",
+      "id": "Terbuka untuk peneliti internasional. halaman CVD resmi KAIO dengan formulir pelaporan; halaman aturan (…/rahmenbedingungen-und-regeln--cvd-.html): safe harbor eksplisit (tidak ada langkah perdata/pidana bila aturan dipatuhi), tanpa kompensasi, anonim boleh; SLA DACH tercepat (ack ≤3 hari kerja, triase ≤5 hari kerja, koordinasi solusi ≤60 hari); tanpa HoF"
+    }
+  },
+  {
+    "id": "ch-canton-of-geneva",
+    "name": "Canton of Geneva",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "official_url": "https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability",
+    "policy_url": "https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ge.ch"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official disclosure policy (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): allow a reasonable time to fix before disclosure, do not disclose to third parties before the fix; scope = Geneva cantonal administration services; aimed at cybersecurity specialists and vigilant citizens; acknowledgement with estimated processing time ≤3 workdays; no safe-harbor promise",
+      "id": "kebijakan disclosure resmi (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): beri waktu wajar untuk perbaikan sebelum disclosure, jangan ungkap ke pihak ketiga sebelum diperbaiki; scope = layanan administrasi kanton Jenewa; ditujukan bagi spesialis keamanan siber dan warga waspada; tanda terima dengan estimasi waktu pemrosesan ≤3 hari kerja; tanpa janji safe harbor"
+    }
+  },
+  {
+    "id": "ch-canton-of-jura-rcju",
+    "name": "Canton of Jura / RCJU",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "official_url": "https://www.jura.ch/scripts/index.aspx?idn=12853",
+    "policy_url": "https://www.jura.ch/scripts/index.aspx?idn=12853",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jura.ch"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Open to international researchers. name credit with consent + CVE coordination; formal bilingual CVD: ack ≤5 workdays, triage ≤10, remediation coordination ≤60 days; anonymous allowed; small French-speaking canton, very low competition; possible reward eligibility via Bug Bounty Switzerland (see PAID)",
+      "id": "Terbuka untuk peneliti internasional. kredit nama dengan persetujuan + koordinasi CVE; CVD formal dwibahasa: tanda terima ≤5 hari kerja, triase ≤10, koordinasi remediasi ≤60 hari; anonim diperbolehkan; kanton kecil berbahasa Prancis, kompetisi sangat rendah; kemungkinan kelayakan reward via Bug Bounty Switzerland (lihat PAID)"
+    }
+  },
+  {
+    "id": "ch-canton-of-valais",
+    "name": "Canton of Valais",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "official_url": "https://vs.ch/vdp",
+    "policy_url": "https://vs.ch/vdp",
+    "contact_url": null,
+    "contact_email": "security-incidents@vs.ch",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vs.ch"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no credit promised; ask explicitly; official VDP for all cantonal digital assets, 90-day publication embargo; security-incidents@vs.ch; test very conservatively, no non-prosecution clause",
+      "id": "Terbuka untuk peneliti internasional. tanpa kredit yang dijanjikan; minta secara eksplisit; VDP resmi untuk semua aset digital kanton, embargo publikasi 90 hari; security-incidents@vs.ch; uji sangat konservatif, tanpa klausul non-penuntutan"
+    }
+  },
+  {
+    "id": "ch-city-of-z-rich",
+    "name": "City of Zürich",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "official_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
+    "policy_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stadt-zuerich.ch"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take civil action or file a complaint with law enforcement authorities against participants for accidental, good faith violations of this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal VDP aligned with Swiss legal protections.",
+      "id": "VDP munisipal yang diselaraskan dengan perlindungan hukum Swiss."
+    }
+  },
+  {
+    "id": "ch-eth-zurich",
+    "name": "ETH Zurich",
+    "country_code": "CH",
+    "category": "university",
+    "official_url": "https://www.ethz.ch/.well-known/security.txt",
+    "policy_url": "https://www.ethz.ch/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@ethz.ch",
+    "securitytxt_url": "https://www.ethz.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ethz.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "reclassified from passive: the official security.txt (expires 2028-01-31) invites reports (\"we encourage you to report it to us\") under a Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) run by the CISEC unit; explicitly no bug bounties and no accreditation offered. Confirm the policy's safe-harbor wording live before active testing",
+      "id": "direklasifikasi dari pasif: security.txt resmi (kedaluwarsa 2028-01-31) mengundang laporan (\"we encourage you to report it to us\") di bawah Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) yang dikelola unit CISEC; eksplisit tanpa bug bounty dan tanpa akreditasi. Konfirmasi redaksi safe harbor kebijakan live sebelum uji aktif"
+    }
+  },
+  {
+    "id": "ch-kanton-schwyz",
+    "name": "Kanton Schwyz",
+    "country_code": "CH",
+    "category": "passive_channel",
+    "official_url": "https://www.sz.ch/.well-known/security.txt",
+    "policy_url": "https://www.sz.ch/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "incidents.afi@sz.ch",
+    "securitytxt_url": "https://www.sz.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sz.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan yang dijanjikan; security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ch-kanton-st-gallen",
+    "name": "Kanton St. Gallen",
+    "country_code": "CH",
+    "category": "passive_channel",
+    "official_url": "https://www.sg.ch/.well-known/security.txt",
+    "policy_url": "https://www.sg.ch/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "cms.sk@sg.ch",
+    "securitytxt_url": "https://www.sg.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sg.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; passive-findings channel; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with a legal safe harbor for good-faith participants: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html",
+      "id": "Terbuka untuk peneliti internasional. apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; kanal temuan pasif; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan safe harbor hukum bagi peserta beritikad baik: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html"
+    }
+  },
+  {
+    "id": "ch-universit-tsspital-z-rich-usz",
+    "name": "Universitätsspital Zürich / USZ",
+    "country_code": "CH",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe harbour for researchers is applied (Intigriti program brief).",
+    "recognition": [
+      "leaderboard"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hospital VDP hosted on Intigriti with leaderboard.",
+      "id": "VDP rumah sakit di Intigriti dengan papan peringkat."
+    }
+  },
+  {
+    "id": "ch-university-of-basel",
+    "name": "University of Basel",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "official_url": "https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "new Intigriti program 2026; avoid Reflected XSS (known)",
+      "id": "program Intigriti baru 2026; hindari Reflected XSS (dikenal)"
+    }
+  }
+]

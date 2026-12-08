@@ -1,0 +1,229 @@
+[
+  {
+    "id": "pl-agh-krak-w",
+    "name": "AGH Kraków",
+    "country_code": "PL",
+    "category": "passive_channel",
+    "official_url": "https://bezpieczenstwo.agh.edu.pl/en/contact#c44278",
+    "policy_url": "https://bezpieczenstwo.agh.edu.pl/en/contact#c44278",
+    "contact_url": null,
+    "contact_email": "security@agh.edu.pl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bezpieczenstwo.agh.edu.pl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official Centre for Information Security contact page (AGH CSIRT is TF-CSIRT-listed since 29 Jun 2026; also bezpieczenstwo@agh.edu.pl). Permission first: an aggregator claims a self-hosted disclosure program scoped to agh.edu.pl, but that is unconfirmed on official pages; verify live before treating this as a testing-allowed VDP",
+      "id": "halaman kontak resmi Centre for Information Security (AGH CSIRT terdaftar TF-CSIRT sejak 29 Jun 2026; juga bezpieczenstwo@agh.edu.pl). Izin dulu: agregator mengklaim program disclosure self-hosted scope agh.edu.pl, tetapi belum terkonfirmasi di halaman resmi; verifikasi live sebelum memperlakukannya sebagai VDP yang mengizinkan pengujian"
+    }
+  },
+  {
+    "id": "pl-gmina-w-adys-awowo-via-cert-polska",
+    "name": "Gmina Władysławowo via CERT Polska",
+    "country_code": "PL",
+    "category": "subnational_government",
+    "official_url": "https://cert.pl/posts/2026/11/bug-bounty/",
+    "policy_url": "https://cert.pl/posts/2026/11/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.pl"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Contest terms govern participation on hack.cert.pl platform with resident restrictions.",
+    "recognition": [
+      "leaderboard",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "PLN 1,000,000 pool",
+      "id": "total hadiah PLN 1.000.000"
+    },
+    "languages": [
+      "PL"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "residents only (PESEL + Polish tax residency + Polish bank account required)",
+      "id": "khusus residen (wajib PESEL + residensi pajak Polandia + rekening bank Polandia)"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal bug bounty run via CERT Polska platform hack.cert.pl with PLN 1M reward pool.",
+      "id": "Bug bounty municipal yang dijalankan melalui platform CERT Polska hack.cert.pl dengan total hadiah 1 juta PLN."
+    }
+  },
+  {
+    "id": "pl-kn-white-hats-wroc-aw-university-of-science-and-technology",
+    "name": "KN White Hats, Wrocław University of Science and Technology",
+    "country_code": "PL",
+    "category": "passive_channel",
+    "official_url": "https://whitehats.pwr.edu.pl/contact-us/",
+    "policy_url": "https://whitehats.pwr.edu.pl/contact-us/",
+    "contact_url": null,
+    "contact_email": "kn.whitehats@pwr.edu.pl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hitehats.pwr.edu.pl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Student security group reporting channel (kn.whitehats@pwr.edu.pl). Asks for affected URL, discovery time, evidence and PoC; can forward anonymously; the reporter may be named to the responsible portal if they wish. No testing authorization or safe-harbor statement.",
+      "id": "Saluran pelaporan grup keamanan mahasiswa (kn.whitehats@pwr.edu.pl). Meminta URL terdampak, waktu penemuan, bukti dan PoC; dapat diteruskan anonim; pelapor boleh disebutkan ke portal terkait jika mau. Tidak ada izin pengujian atau pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "pl-poland-cert-polska-cvd",
+    "name": "Poland; CERT Polska CVD",
+    "country_code": "PL",
+    "category": "national_government",
+    "official_url": "https://cert.pl/en/cvd",
+    "policy_url": "https://cert.pl/en/cvd",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.pl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PL"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "coordination; CVE possible for multi-system software",
+      "id": "koordinasi; CVE dimungkinkan untuk perangkat lunak multi-sistem"
+    }
+  },
+  {
+    "id": "pl-pozna-university-of-technology-hackpp",
+    "name": "Poznań University of Technology: hackPP",
+    "country_code": "PL",
+    "category": "university",
+    "official_url": "https://hackpp.put.poznan.pl/",
+    "policy_url": "https://hackpp.put.poznan.pl/",
+    "contact_url": null,
+    "contact_email": "hackpp@put.poznan.pl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hackpp.put.poznan.pl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Rewards are risk-based; a 3-month internship is offered to PUT students for serious bugs. First reporter only; testing limited to PUT systems/domains; DoS, social engineering, brute force and data extraction prohibited; no public disclosure without approval. Reports to hackpp@put.poznan.pl (24/7).",
+      "id": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Hadiah berdasarkan risiko; mahasiswa PUT dapat magang 3 bulan untuk bug serius. Hanya pelapor pertama; pengujian terbatas pada sistem/domain PUT; DoS, social engineering, brute force dan ekstraksi data dilarang; tidak boleh mengungkap publik tanpa persetujuan. Laporan ke hackpp@put.poznan.pl (24/7)."
+    }
+  },
+  {
+    "id": "pl-university-of-cz-stochowa-land",
+    "name": "University of Częstochowa Land",
+    "country_code": "PL",
+    "category": "subnational_government",
+    "official_url": "https://www.uzc.edu.pl/en/bezpieczenstwo",
+    "policy_url": "https://www.uzc.edu.pl/en/bezpieczenstwo",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uzc.edu.pl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "acknowledgment publishable with consent; very new institution",
+      "id": "acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru"
+    }
+  }
+]

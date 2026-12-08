@@ -1,0 +1,1439 @@
+[
+  {
+    "id": "br-afya",
+    "name": "Afya",
+    "country_code": "BR",
+    "category": "subnational_government",
+    "official_url": "https://security.afya.com.br/vdp/",
+    "policy_url": "https://security.afya.com.br/vdp/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.afya.com.br"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition with consent; policy updated Aug 2026",
+      "id": "pengakuan publik dengan persetujuan; kebijakan diperbarui Agu 2026"
+    }
+  },
+  {
+    "id": "br-ati-pe",
+    "name": "ATI-PE",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov",
+    "policy_url": "https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov",
+    "contact_url": null,
+    "contact_email": "abuse@ati.pe.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ati.pe.gov.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "abuse@ati.pe.gov.br; \"any citizen may notify\"; permission-first channel",
+      "id": "abuse@ati.pe.gov.br; \"warga mana pun boleh memberi tahu\"; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "br-cais-rnp",
+    "name": "CAIS/RNP",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://plataforma.rnp.br/cais/rfc2350",
+    "policy_url": "https://plataforma.rnp.br/cais/rfc2350",
+    "contact_url": null,
+    "contact_email": "cais@cais.rnp.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "plataforma.rnp.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; cais@cais.rnp.br, national academic-network coordinator; referral route for Brazilian universities without their own channel",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; cais@cais.rnp.br, koordinator jaringan akademik nasional; jalur rujukan untuk universitas Brasil tanpa kanal sendiri"
+    }
+  },
+  {
+    "id": "br-cefet-rj",
+    "name": "CEFET-RJ",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://chamados.cefet-rj.br/open.php",
+    "policy_url": "https://chamados.cefet-rj.br/open.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "chamados.cefet-rj.br"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ETIR ticket system; permission first",
+      "id": "sistem tiket ETIR; izin dulu"
+    }
+  },
+  {
+    "id": "br-cnj-etir-cnj",
+    "name": "CNJ / ETIR-CNJ",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/",
+    "policy_url": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/",
+    "contact_url": null,
+    "contact_email": "cptric@cnj.jus.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cnj.jus.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; cptric@cnj.jus.br; ETIR-CNJ also accepts reports from \"qualquer pessoa\" via abuse@cnj.jus.br per official FAQ",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; cptric@cnj.jus.br; ETIR-CNJ juga menerima laporan \"qualquer pessoa\" via abuse@cnj.jus.br per FAQ resmi"
+    }
+  },
+  {
+    "id": "br-csirt-prodesp",
+    "name": "CSIRT PRODESP",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@sp.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "csirt@sp.gov.br; permission-first channel",
+      "id": "csirt@sp.gov.br; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "br-csirt-sefaz-sp",
+    "name": "CSIRT Sefaz-SP",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.sfp.sp.gov.br/sefaz/servicos/csirt",
+    "policy_url": "https://www.sfp.sp.gov.br/sefaz/servicos/csirt",
+    "contact_url": null,
+    "contact_email": "csirt@fazenda.sp.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sfp.sp.gov.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "csirt@fazenda.sp.gov.br; email reply ≤2 workdays; permission-first channel",
+      "id": "csirt@fazenda.sp.gov.br; balasan email ≤2 hari kerja; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "br-ctir-gov",
+    "name": "CTIR Gov",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes",
+    "policy_url": "https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes",
+    "contact_url": null,
+    "contact_email": "ctir@ctir.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; ctir@ctir.gov.br; report to the asset-owning ETIR first, CTIR as coordinator/fallback",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; ctir@ctir.gov.br; laporkan ke ETIR pemilik aset dulu, CTIR sebagai koordinator/fallback"
+    }
+  },
+  {
+    "id": "br-etir-ufgd-universidade-federal-da-grande-dourados",
+    "name": "ETIR-UFGD (Universidade Federal da Grande Dourados)",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://portal.ufgd.edu.br/coordenadoria/coin/etir",
+    "policy_url": "https://portal.ufgd.edu.br/coordenadoria/coin/etir",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portal.ufgd.edu.br"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University incident team created by Resolution 12/2023. Its duties include \"tratamento de vulnerabilidades\". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published.",
+      "id": "Tim insiden universitas yang dibentuk lewat Resolusi 12/2023. Tugasnya mencakup \"tratamento de vulnerabilidades\". Agen internal dan eksternal dapat melapor melalui email, halaman, telepon (67) 3410-2505, atau meja layanan COIN. Tidak ada ketentuan VDP, safe harbor, atau pengakuan yang dipublikasikan."
+    }
+  },
+  {
+    "id": "br-hotmart-vdp",
+    "name": "Hotmart VDP",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://hackerone.com/hotmartvdp",
+    "policy_url": "https://hackerone.com/hotmartvdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne; staging only, path to paid private program; public disclosure banned; fake CPF from a generator explicitly allowed",
+      "id": "Terbuka untuk peneliti internasional. HackerOne; staging saja, jalur ke program privat berbayar; disclosure publik dilarang; CPF palsu dari generator eksplisit diizinkan"
+    }
+  },
+  {
+    "id": "br-ifap",
+    "name": "IFAP",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
+    "policy_url": "https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ifap.edu.br"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "br-ifrn",
+    "name": "IFRN",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
+    "policy_url": "https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "portal.ifrn.edu.br"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "br-inter-co-banco-inter",
+    "name": "Inter & Co / Banco Inter",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://hackerone.com/interco_vdp/hacktivity",
+    "policy_url": "https://hackerone.com/interco_vdp/hacktivity",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Gold Standard Safe Harbor; Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HackerOne VDP for Banco Inter featuring platform safe harbor and researcher thanks.",
+      "id": "HackerOne VDP untuk Banco Inter yang menampilkan platform safe harbor dan ucapan terima kasih kepada peneliti."
+    }
+  },
+  {
+    "id": "br-itanha-m",
+    "name": "Itanhaém",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tecnologia@itanhaem.sp.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; tecnologia@itanhaem.sp.gov.br, municipal-level find",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; tecnologia@itanhaem.sp.gov.br, temuan tingkat kota"
+    }
+  },
+  {
+    "id": "br-lexxen",
+    "name": "Lexxen",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://www.lexxen.com/pt-br/security",
+    "policy_url": "https://www.lexxen.com/pt-br/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lexxen.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "A Lexxen nao adotara medidas judiciais ou extrajudiciais contra quem, de boa-fe: seguir esta Politica... Consideraremos a pesquisa conduzida nesses termos como acesso autorizado para os fins da legislacao aplicavel, inclusive o art. 154-A do Codigo Penal.",
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Lexxen security policy offering explicit safe harbor.",
+      "id": "Kebijakan keamanan Lexxen yang menawarkan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "br-mapa-etir",
+    "name": "MAPA ETIR",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes",
+    "policy_url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes",
+    "contact_url": null,
+    "contact_email": "etir@agro.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; etir@agro.gov.br, structured email report format",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; etir@agro.gov.br, format laporan email terstruktur"
+    }
+  },
+  {
+    "id": "br-midr-etir",
+    "name": "MIDR ETIR",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico",
+    "policy_url": "https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico",
+    "contact_url": null,
+    "contact_email": "etir@mdr.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; etir@mdr.gov.br + PGP",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; etir@mdr.gov.br + PGP"
+    }
+  },
+  {
+    "id": "br-network-education",
+    "name": "Network Education",
+    "country_code": "BR",
+    "category": "subnational_government",
+    "official_url": "https://network.education/seguranca",
+    "policy_url": "https://network.education/seguranca",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "network.education"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition promised; ack ≤5 workdays; verify security.txt live",
+      "id": "pengakuan dijanjikan; ack ≤5 hari kerja; verifikasi security.txt live"
+    }
+  },
+  {
+    "id": "br-planton-planton-genius",
+    "name": "Planton / Planton Genius",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://planton.eco.br/es/seguridad",
+    "policy_url": "https://planton.eco.br/es/seguridad",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "planton.eco.br"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no HoF promised; request written credit / agreed publication date; ack ≤1 workday, English reports accepted; multi-tenant emissions-inventory SaaS",
+      "id": "tanpa HoF dijanjikan; minta kredit tertulis / tanggal publikasi disepakati; ack ≤1 hari kerja, laporan EN diterima; SaaS inventaris emisi multi-tenant"
+    }
+  },
+  {
+    "id": "br-procempa-tri-porto-alegre",
+    "name": "Procempa TRI Porto Alegre",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao",
+    "policy_url": "https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao",
+    "contact_url": null,
+    "contact_email": "seguranca@procempa.com.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prefeitura.poa.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "seguranca@procempa.com.br; permission-first channel",
+      "id": "seguranca@procempa.com.br; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "br-prodam-am",
+    "name": "Prodam-AM",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/",
+    "policy_url": "https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/",
+    "contact_url": null,
+    "contact_email": "abuse@prodam.am.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prodam.am.gov.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "abuse@prodam.am.gov.br; permission-first channel",
+      "id": "abuse@prodam.am.gov.br; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "br-santana-de-parna-ba-anna-ia-responsible-disclosure",
+    "name": "Santana de Parnaíba: Anna-IA Responsible Disclosure",
+    "country_code": "BR",
+    "category": "subnational_government",
+    "official_url": "https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao",
+    "policy_url": "https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anna-ia.santanadeparnaiba.sp.gov.br"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal AI assistant. The security page (v1.1, June/July 2026) states that responsible disclosure reports are welcome through the institutional channels of the Municipal Secretariat of Digital Services / AI Department, and that good-faith vulnerability reporters face no retaliation. No dedicated security email, scope, SLA or formal legal authorization is published. Municipal target with a rare written no-retaliation statement.",
+      "id": "Asisten AI milik kota. Halaman keamanan (v1.1, Juni/Juli 2026) menyatakan laporan pengungkapan bertanggung jawab diterima melalui kanal institusional Sekretariat Layanan Digital / Departemen AI, dan pelapor kerentanan beriktikad baik tidak akan menghadapi pembalasan. Tidak ada email keamanan khusus, cakupan, SLA, atau otorisasi hukum formal yang dipublikasikan. Target kota dengan pernyataan tertulis anti-pembalasan yang langka."
+    }
+  },
+  {
+    "id": "br-sentinelhub",
+    "name": "SentinelHub",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://sentinelhub.com.br/pt-br/divulgacao-responsavel",
+    "policy_url": "https://sentinelhub.com.br/pt-br/divulgacao-responsavel",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sentinelhub.com.br"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary public recognition; confirm SLA details directly on the live policy page",
+      "id": "pengakuan publik diskresioner; konfirmasi detail SLA langsung di halaman kebijakan resmi"
+    }
+  },
+  {
+    "id": "br-tjdft-etir",
+    "name": "TJDFT ETIR",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.tjdft.jus.br/.well-known/security.txt",
+    "policy_url": "https://www.tjdft.jus.br/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "csirt@tjdft.jus.br",
+    "securitytxt_url": "https://www.tjdft.jus.br/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tjdft.jus.br"
+    ],
+    "channels": [
+      "cert",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; csirt@tjdft.jus.br, federal judiciary security.txt cluster; read the live security.txt before use",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; csirt@tjdft.jus.br, klaster security.txt yudisial federal; baca security.txt live sebelum memakai"
+    }
+  },
+  {
+    "id": "br-tjgo",
+    "name": "TJGO",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao",
+    "policy_url": "https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tjgo.jus.br"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; state judiciary security.txt/ETIR; verify public ETIR email directly on the live page",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt/ETIR yudisial negara bagian; verifikasi email publik ETIR langsung di halaman resmi"
+    }
+  },
+  {
+    "id": "br-tjrj-deseg",
+    "name": "TJRJ DESEG",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506",
+    "policy_url": "https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506",
+    "contact_url": null,
+    "contact_email": "deseg.atendimento@tjrj.jus.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tjrj.jus.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "deseg.atendimento@tjrj.jus.br; weakest, internally oriented; permission-first channel",
+      "id": "deseg.atendimento@tjrj.jus.br; terlemah, berorientasi internal; kanal izin-dulu"
+    }
+  },
+  {
+    "id": "br-trf1",
+    "name": "TRF1",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "clri@trf1.jus.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; clri@trf1.jus.br",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; clri@trf1.jus.br"
+    }
+  },
+  {
+    "id": "br-trf3-clri",
+    "name": "TRF3 CLRI",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/",
+    "policy_url": "https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/",
+    "contact_url": null,
+    "contact_email": "security@trf3.jus.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trf3.jus.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security@trf3.jus.br, CERT.br-registered",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security@trf3.jus.br, terdaftar CERT.br"
+    }
+  },
+  {
+    "id": "br-trt16",
+    "name": "TRT16",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744",
+    "policy_url": "https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744",
+    "contact_url": null,
+    "contact_email": "sic@trt16.jus.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trt16.jus.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; sic@trt16.jus.br",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; sic@trt16.jus.br"
+    }
+  },
+  {
+    "id": "br-tst",
+    "name": "TST",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "nssc@tst.jus.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; nssc@tst.jus.br",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; nssc@tst.jus.br"
+    }
+  },
+  {
+    "id": "br-ufca",
+    "name": "UFCA",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/",
+    "policy_url": "https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ufca.edu.br"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "no published policy",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UFCA ETIR incident response page supporting passive reporting without testing permission or safe harbor.",
+      "id": "Halaman respons insiden ETIR UFCA yang mendukung pelaporan pasif tanpa izin pengujian atau safe harbor."
+    }
+  },
+  {
+    "id": "br-ufg",
+    "name": "UFG",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://protic.ufg.br/p/etir",
+    "policy_url": "https://protic.ufg.br/p/etir",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "protic.ufg.br"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ETIR channel; permission first",
+      "id": "kanal ETIR; izin dulu"
+    }
+  },
+  {
+    "id": "br-ufob",
+    "name": "UFOB",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://ufob.edu.br",
+    "policy_url": "https://ufob.edu.br",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ufob.edu.br"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "no published policy",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UFOB institutional portal with passive reporting channel and no safe harbor or recognition policy.",
+      "id": "Portal institusional UFOB dengan saluran pelaporan pasif dan tanpa kebijakan safe harbor atau pengakuan."
+    }
+  },
+  {
+    "id": "br-ufrgs-tri",
+    "name": "UFRGS TRI",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.ufrgs.br/tri/reportar-incidente/",
+    "policy_url": "https://www.ufrgs.br/tri/reportar-incidente/",
+    "contact_url": null,
+    "contact_email": "tri@ufrgs.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ufrgs.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; incident-notification service explicitly open to the general public; tri@ufrgs.br",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; layanan notifikasi insiden eksplisit terbuka untuk publik umum; tri@ufrgs.br"
+    }
+  },
+  {
+    "id": "br-ufscar-security-txt-universidade-federal-de-s-o-carlos",
+    "name": "UFSCar security.txt (Universidade Federal de São Carlos)",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.ufscar.br/.well-known/security.txt",
+    "policy_url": "https://www.ufscar.br/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.ufscar.br/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ufscar.br"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file.",
+      "id": "Berkas RFC 9116 di domain resmi universitas, ditandatangani PGP dan berlaku hingga 2027-06-26. Policy menunjuk https://www.sin.ufscar.br/governanca/politicas-e-normas; kunci PGP di https://www.sin.ufscar.br/chave-pgp.asc. Tidak ada safe harbor, hadiah, atau pengakuan dalam berkas."
+    }
+  },
+  {
+    "id": "br-unb-universidade-de-bras-lia",
+    "name": "UnB; Universidade de Brasília",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://etir.unb.br/quem-somos/",
+    "policy_url": "https://etir.unb.br/quem-somos/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "etir.unb.br"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ETIR central contact; permission first",
+      "id": "titik kontak sentral ETIR; izin dulu"
+    }
+  },
+  {
+    "id": "br-unifor",
+    "name": "Unifor",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor",
+    "policy_url": "https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unifor.br"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; security/data incident form open to anyone",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; formulir insiden keamanan/data terbuka untuk siapa pun"
+    }
+  },
+  {
+    "id": "br-usp-csirt",
+    "name": "USP CSIRT",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://CERT.br/csirts/brazil/",
+    "policy_url": "https://CERT.br/csirts/brazil/",
+    "contact_url": null,
+    "contact_email": "security@usp.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security@usp.br per CERT.br directory; verify the university's own page live before reporting",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security@usp.br menurut direktori CERT.br; verifikasi halaman universitas sendiri live sebelum melapor"
+    }
+  },
+  {
+    "id": "br-vtex",
+    "name": "VTEX",
+    "country_code": "BR",
+    "category": "passive_channel",
+    "official_url": "https://www.vtex.com/.well-known/security-disclosure-policy.txt",
+    "policy_url": "https://www.vtex.com/.well-known/security-disclosure-policy.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vtex.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required",
+      "id": "pengakuan publik diskresioner + koordinasi CVE; ⚠️ tanpa izin pentest aktif; temuan pasif atau tanya dulu; validasi manual temuan scanner wajib"
+    }
+  },
+  {
+    "id": "br-xp-inc",
+    "name": "XP Inc",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure",
+    "policy_url": "https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.fyi"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. discretionary recognition; non-bank surfaces testable without CPF; public write-ups banned",
+      "id": "Terbuka untuk peneliti internasional. pengakuan diskresioner; permukaan non-bank bisa diuji tanpa CPF; write-up publik dilarang"
+    }
+  }
+]

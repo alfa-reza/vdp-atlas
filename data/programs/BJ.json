@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bj-beventt",
+    "name": "Beventt",
+    "country_code": "BJ",
+    "category": "passive_channel",
+    "official_url": "https://www.beventt.com/security",
+    "policy_url": "https://www.beventt.com/security",
+    "contact_url": null,
+    "contact_email": "contact@beventt.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "beventt.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; one-line security page, contact@beventt.com; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; halaman keamanan satu baris, contact@beventt.com; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "bj-bjcsirt-asin",
+    "name": "bjCSIRT / ASIN",
+    "country_code": "BJ",
+    "category": "passive_channel",
+    "official_url": "https://csirt.bj/report",
+    "policy_url": "https://csirt.bj/report",
+    "contact_url": null,
+    "contact_email": "bjcsirt@asin.bj",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.bj"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; 24/7, bjcsirt@asin.bj, PGP available; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; 24/7, bjcsirt@asin.bj, PGP tersedia; kanal temuan pasif"
+    }
+  }
+]

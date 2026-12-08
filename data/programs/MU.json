@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mu-cert-mu-ncvd",
+    "name": "CERT-MU / NCVD",
+    "country_code": "MU",
+    "category": "national_government",
+    "official_url": "https://tmkh.govmu.org/misp/?page_id=4761",
+    "policy_url": "https://tmkh.govmu.org/misp/?page_id=4761",
+    "contact_url": null,
+    "contact_email": "vulnerability@cert.govmu.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tmkh.govmu.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. formal National Coordinated Vulnerability Disclosure (NCVD) framework open to researchers, organisations, and individuals; but findings must be obtained lawfully/authorised: ⚠️ unauthorised scanning or active testing is not permitted under this framework (passive findings only); vulnerability@cert.govmu.org",
+      "id": "Terbuka untuk peneliti internasional. kerangka National Coordinated Vulnerability Disclosure (NCVD) formal yang terbuka bagi peneliti, organisasi, dan individu; tetapi temuan wajib diperoleh secara sah/terotorisasi: ⚠️ scanning atau pengujian aktif tanpa otorisasi tidak diizinkan dalam kerangka ini (temuan pasif saja); vulnerability@cert.govmu.org"
+    }
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "ls-ls-comcsirt",
+    "name": "Ls ComCSIRT",
+    "country_code": "LS",
+    "category": "passive_channel",
+    "official_url": "https://comcsirt.ls/",
+    "policy_url": "https://comcsirt.ls/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comcsirt.ls"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; interim national CSIRT launched Jul 2026, FIRST member, same/next-day advisories; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT nasional interim diluncurkan Jul 2026, anggota FIRST, advisory same/next-day; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ls-vodacom-lesotho-m-pesa-bug-bounty",
+    "name": "Vodacom Lesotho M-PESA Bug Bounty",
+    "country_code": "LS",
+    "category": "company",
+    "official_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
+    "policy_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vodacom.co.ls"
+    ],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "amounts not published; private HackerOne program",
+      "id": "nominal tidak dipublikasikan (program privat HackerOne)"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Employees/contractors, and former ones within 3 years, of Safaricom, Vodacom and Vodafone markets are not eligible",
+      "id": "karyawan/kontraktor aktif maupun mantan (dalam 3 tahun) Safaricom, Vodacom, dan Vodafone tidak memenuhi syarat"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Covers M-PESA products/services. Out-of-scope subdomains: Uat, Oat, Mat, Dev, Jenkins, Sandpit, Nonprodss, Test. Public disclosure is not permitted. Reports go by email first; strong HackerOne reputation may earn a private-program invite. International payout is via HackerOne (subject to its sanctions/eligibility checks), not directly by Vodacom Lesotho.",
+      "id": "Covers M-PESA products/services. Out-of-scope subdomains: Uat, Oat, Mat, Dev, Jenkins, Sandpit, Nonprodss, Test. Public disclosure is not permitted. Reports go by email first; strong HackerOne reputation may earn a private-program invite. International payout is via HackerOne (subject to its sanctions/eligibility checks), not directly by Vodacom Lesotho."
+    }
+  }
+]

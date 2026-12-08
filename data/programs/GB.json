@@ -1,0 +1,2401 @@
+[
+  {
+    "id": "gb-ace-learning-multi-academy-trust",
+    "name": "ACE Learning; multi-academy trust",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.ace-learning.org.uk/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.ace-learning.org.uk/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@ace-learning.org.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ace-learning.org.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public thanks on request after fix; good-faith reports under the policy \"will not seek legal action or refer you to the police\", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; security@ace-learning.org.uk; small trust (3 sites); pupil data = safeguarding; stop and report immediately",
+      "id": "ucapan terima kasih publik atas permintaan setelah perbaikan; laporan itikad baik sesuai kebijakan \"tidak akan menempuh tindakan hukum atau merujuk Anda ke polisi\", tetapi pengujian aktif/penetration testing butuh izin tertulis di muka; temuan pasif adalah jalur aman; tanda terima ≤5 hari kerja, triase ≤10, target perbaikan ≤90 hari; security@ace-learning.org.uk; trust kecil (3 situs); data pupil = safeguarding; berhenti dan lapor segera"
+    }
+  },
+  {
+    "id": "gb-ags-airports",
+    "name": "AGS Airports",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.agsairports.co.uk/report-a-vulnerability/",
+    "policy_url": "https://www.agsairports.co.uk/report-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agsairports.co.uk"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated.",
+      "id": "Operator bandara Aberdeen, Glasgow, Southampton; respons 5 hari kerja, triase 10 hari; tanpa DoS, tanpa laporan TLS/header, tanpa tuntutan kompensasi. Tidak ada batas peserta."
+    }
+  },
+  {
+    "id": "gb-argyll-and-bute-council",
+    "name": "Argyll and Bute Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://argyll-bute.gov.uk/.well-known/security.txt",
+    "policy_url": "https://argyll-bute.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://argyll-bute.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "argyll-bute.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. none stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); security.txt tersegar saat pengecekan (diperbarui 2026-12-04, kedaluwarsa 2027-03-04) via BigBlueDoor; council Skotlandia kepulauan/pesisir barat; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "gb-barnsley-hospital-nhs-foundation-trust",
+    "name": "Barnsley Hospital NHS Foundation Trust",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.barnsleyhospital.nhs.uk/.well-known/security.txt",
+    "policy_url": "https://www.barnsleyhospital.nhs.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.barnsleyhospital.nhs.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "barnsleyhospital.nhs.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via Big Blue Door; NCSC baseline; ⚠️ health data",
+      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC; ⚠️ data kesehatan"
+    }
+  },
+  {
+    "id": "gb-bournemouth-university-bu-cert",
+    "name": "Bournemouth University BU-CERT",
+    "country_code": "GB",
+    "category": "university",
+    "official_url": "https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/",
+    "policy_url": "https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "cert@bournemouth.ac.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.bournemouth.ac.uk"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing",
+      "id": "direklasifikasi dari pasif: kebijakan responsible disclosure resmi BU-CERT beserta Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). Kebijakan mencadangkan hak BU-CERT menerima/menolak laporan dan redaksi safe harbor-nya belum terkonfirmasi; email izin dulu sebelum pengujian aktif apa pun"
+    }
+  },
+  {
+    "id": "gb-british-library",
+    "name": "British Library",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.bl.uk/.well-known/VDP-Policy.txt",
+    "policy_url": "https://www.bl.uk/.well-known/VDP-Policy.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bl.uk"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
+      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    }
+  },
+  {
+    "id": "gb-brunel-university-london",
+    "name": "Brunel University London",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.brunel.ac.uk/about/administration/vulnerability-reporting",
+    "policy_url": "https://www.brunel.ac.uk/about/administration/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brunel.ac.uk"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "intranet HoF (weak public credit); response 5 workdays",
+      "id": "HoF intranet (kredit publik lemah); respons 5 hari kerja"
+    }
+  },
+  {
+    "id": "gb-calderdale-council",
+    "name": "Calderdale Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy",
+    "policy_url": "https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "ithelpdesk@calderdale.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "new.calderdale.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. ithelpdesk@calderdale.gov.uk; NCSC baseline; SLA 5/10 days; security.txt expired 2026-08-18",
+      "id": "Terbuka untuk peneliti internasional. ithelpdesk@calderdale.gov.uk; baseline NCSC; SLA 5/10 hari; security.txt kedaluwarsa 2026-08-18"
+    }
+  },
+  {
+    "id": "gb-causeway-coast-and-glens-borough-council",
+    "name": "Causeway Coast and Glens Borough Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://causewaycoastandglens.gov.uk/.well-known/security.txt",
+    "policy_url": "https://causewaycoastandglens.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://causewaycoastandglens.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "causewaycoastandglens.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Contact via security.txt for incidental findings.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt contact for incidental findings only.",
+      "id": "Kontak security.txt hanya untuk temuan insidental."
+    }
+  },
+  {
+    "id": "gb-ccw-consumer-council-for-water",
+    "name": "CCW; Consumer Council for Water",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.ccw.org.uk/vulnerability-reporting/",
+    "policy_url": "https://www.ccw.org.uk/vulnerability-reporting/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ccw.org.uk"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no HoF promised; coordinated disclosure welcomed; response ≤5 workdays, triage ≤10; HackerOne embedded form; small web surface (consumer body, not operator)",
+      "id": "tanpa HoF terjanji; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤10; formulir HackerOne tertanam; permukaan web kecil (badan konsumen, bukan operator)"
+    }
+  },
+  {
+    "id": "gb-christleton-parish-council",
+    "name": "Christleton Parish Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://christleton-pc.gov.uk/vulnerability-disclosure-policy/",
+    "policy_url": "https://christleton-pc.gov.uk/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "clerk@christleton-pc.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "christleton-pc.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Small local parish council; SLA 10/10 days; confirm reporting email via clerk@christleton-pc.gov.uk",
+      "id": "Terbuka untuk peneliti internasional. Dewan paroki lokal kecil; SLA 10/10 hari; konfirmasi email laporan via clerk@christleton-pc.gov.uk"
+    }
+  },
+  {
+    "id": "gb-city-of-wolverhampton-council",
+    "name": "City of Wolverhampton Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.wolverhampton.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.wolverhampton.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.wolverhampton.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "olverhampton.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-city-of-york-council",
+    "name": "City of York Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.york.gov.uk/security",
+    "policy_url": "https://www.york.gov.uk/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "york.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Contact security team for reporting.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel without active testing permission.",
+      "id": "Saluran pelaporan pasif tanpa izin pengujian aktif."
+    }
+  },
+  {
+    "id": "gb-coventry-city-council",
+    "name": "Coventry City Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print",
+    "policy_url": "https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coventry.gov.uk"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "welcomes non-exploitative findings (security headers, weak TLS); very beginner-friendly",
+      "id": "menyambut temuan non-eksploitatif (header keamanan, TLS lemah); paling ramah pemula"
+    }
+  },
+  {
+    "id": "gb-dartmoor-national-park-authority",
+    "name": "Dartmoor National Park Authority",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy",
+    "policy_url": "https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "dataprotectionofficer@dartmoor.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dartmoor.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. coordinated disclosure welcomed, no thanks page stated; own NCSC-style policy, direct DPO contact (dataprotectionofficer@dartmoor.gov.uk); small authority, narrow web surface; security.txt lacks an Expires field",
+      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi disambut, tanpa halaman terima kasih yang dinyatakan; kebijakan pola NCSC sendiri, kontak langsung DPO (dataprotectionofficer@dartmoor.gov.uk); otoritas kecil, permukaan web sempit; security.txt tanpa field Expires"
+    }
+  },
+  {
+    "id": "gb-department-of-finance-northern-ireland",
+    "name": "Department of Finance Northern Ireland",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.finance-ni.gov.uk/vulnerability-disclosure",
+    "policy_url": "https://www.finance-ni.gov.uk/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "finance-ni.gov.uk"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne (NCC Group triage); 13 NI domains in scope",
+      "id": "Terbuka untuk peneliti internasional. HackerOne (triase NCC Group); 13 domain NI dalam scope"
+    }
+  },
+  {
+    "id": "gb-derby-city-council",
+    "name": "Derby City Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.derby.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.derby.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@derby.gov.uk",
+    "securitytxt_url": "https://www.derby.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "derby.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. security@derby.gov.uk; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. security@derby.gov.uk; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-embl-ebi",
+    "name": "EMBL-EBI",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.ebi.ac.uk/security/",
+    "policy_url": "https://www.ebi.ac.uk/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ebi.ac.uk"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame aktif dengan tautan LinkedIn/GitHub (peneliti Indonesia terbukti); ack ≤3 hari kerja; permukaan bioinformatika luas; hapus data terambil ≤1 bulan setelah resolusi"
+    }
+  },
+  {
+    "id": "gb-epping-forest-district-council",
+    "name": "Epping Forest District Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.eppingforestdc.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.eppingforestdc.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.eppingforestdc.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eppingforestdc.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via CivicUK; no written SLA",
+      "id": "Terbuka untuk peneliti internasional. via CivicUK; tanpa SLA tertulis"
+    }
+  },
+  {
+    "id": "gb-erewash-borough-council",
+    "name": "Erewash Borough Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.erewash.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.erewash.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "cybersecurity@erewash.gov.uk",
+    "securitytxt_url": "https://www.erewash.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "erewash.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. cybersecurity@erewash.gov.uk; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. cybersecurity@erewash.gov.uk; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-essex-county-council",
+    "name": "Essex County Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.essex.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.essex.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.essex.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "essex.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. none stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); security.txt via BigBlueDoor, berlaku s.d. 2027-02-21; county besar; perhatian relatif lebih tinggi, tetap tanpa reward; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "gb-gc3-ncsc-government-vulnerability-reporting-service",
+    "name": "GC3 / NCSC Government Vulnerability Reporting Service",
+    "country_code": "GB",
+    "category": "national_government",
+    "official_url": "https://vulnerability-reporting.service.security.gov.uk/",
+    "policy_url": "https://vulnerability-reporting.service.security.gov.uk/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vulnerability-reporting.service.security.gov.uk"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays",
+      "id": "Terbuka untuk peneliti internasional. halaman acknowledgement atas permintaan; jalur se-UK yang meneruskan laporan ke pemilik sistem pemerintah lain atas nama peneliti; jalur resmi untuk temuan situs parish/town council dan badan publik kecil; respons ≤5 hari kerja, triase ≤10 hari kerja; layanan pelaporan murni; temuan pasif saja, tanpa otorisasi pengujian"
+    }
+  },
+  {
+    "id": "gb-guy-s-and-st-thomas-nhs-foundation-trust",
+    "name": "Guy's and St Thomas' NHS Foundation Trust",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy",
+    "policy_url": "https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "gstt.informationsecurityteam@nhs.net",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "guysandstthomas.nhs.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. gstt.informationsecurityteam@nhs.net; slow SLA 10/20 days; ⚠️ health data",
+      "id": "Terbuka untuk peneliti internasional. gstt.informationsecurityteam@nhs.net; SLA lambat 10/20 hari; ⚠️ data kesehatan"
+    }
+  },
+  {
+    "id": "gb-hampshire-police-crime-commissioner",
+    "name": "Hampshire Police & Crime Commissioner",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain",
+    "policy_url": "https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain",
+    "contact_url": null,
+    "contact_email": "opcc.comms@hampshire.police.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hampshire-pcc.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. opcc.comms@hampshire.police.uk; coordinated disclosure after fix; policy from 2022",
+      "id": "Terbuka untuk peneliti internasional. opcc.comms@hampshire.police.uk; disclosure terkoordinasi setelah perbaikan; kebijakan 2022"
+    }
+  },
+  {
+    "id": "gb-harlow-district-council",
+    "name": "Harlow District Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.harlow.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.harlow.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "it.security@harlow.gov.uk",
+    "securitytxt_url": "https://www.harlow.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "harlow.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. it.security@harlow.gov.uk; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. it.security@harlow.gov.uk; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-historic-environment-scotland",
+    "name": "Historic Environment Scotland",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "historicenvironment.scot"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Historic Environment Scotland affirms that it will not seek prosecution of any security researcher who reports any security vulnerability on a Historic Environment Scotland's service or system, where the researcher has acted in good faith and in accordance with this disclosure policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP with explicit safe harbor protecting good faith research.",
+      "id": "VDP dengan safe harbor eksplisit yang melindungi penelitian iktikad baik."
+    }
+  },
+  {
+    "id": "gb-imperial-war-museums-iwm",
+    "name": "Imperial War Museums / IWM",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.iwm.org.uk/corporate/policies/vulnerability-reporting",
+    "policy_url": "https://www.iwm.org.uk/corporate/policies/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iwm.org.uk"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
+      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    }
+  },
+  {
+    "id": "gb-islington-council",
+    "name": "Islington Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.islington.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.islington.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "cybersecurity@islington.gov.uk",
+    "securitytxt_url": "https://www.islington.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "islington.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. cybersecurity@islington.gov.uk; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. cybersecurity@islington.gov.uk; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-merton-council",
+    "name": "Merton Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.merton.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.merton.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.merton.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "merton.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-midlothian-council",
+    "name": "Midlothian Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability",
+    "policy_url": "https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "midlothian.gov.uk"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne (SC3); SLA 5/10 days",
+      "id": "Terbuka untuk peneliti internasional. HackerOne (SC3); SLA 5/10 hari"
+    }
+  },
+  {
+    "id": "gb-national-farmers-union-nfu",
+    "name": "National Farmers' Union / NFU",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/",
+    "policy_url": "https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nfuonline.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Corporate VDP with disclosure guidelines, without explicit safe harbor or non-prosecution commitment.",
+      "id": "VDP perusahaan dengan panduan pengungkapan, tanpa safe harbor eksplisit atau komitmen non-penuntutan."
+    }
+  },
+  {
+    "id": "gb-national-records-of-scotland",
+    "name": "National Records of Scotland",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://nrscotland.gov.uk/security.txt",
+    "policy_url": "https://nrscotland.gov.uk/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nrscotland.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. none stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "gb-nationwide-building-society",
+    "name": "Nationwide Building Society",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability",
+    "policy_url": "https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nationwide.co.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt",
+      "id": "pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live"
+    }
+  },
+  {
+    "id": "gb-new-forest-national-park-authority",
+    "name": "New Forest National Park Authority",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy",
+    "policy_url": "https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "newforestnpa.gov.uk"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne; SLA 5/10 days; very small body",
+      "id": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari; badan sangat kecil"
+    }
+  },
+  {
+    "id": "gb-newark-and-sherwood-district-council",
+    "name": "Newark and Sherwood District Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.newark-sherwooddc.gov.uk/council-elections/strategies-policies-plans/vulnerability-disclosure-policy",
+    "policy_url": "https://www.newark-sherwooddc.gov.uk/council-elections/strategies-policies-plans/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@newark-sherwooddc.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "newark-sherwooddc.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. security@newark-sherwooddc.gov.uk; NCSC baseline; SLA 5/10 days",
+      "id": "Terbuka untuk peneliti internasional. security@newark-sherwooddc.gov.uk; baseline NCSC; SLA 5/10 hari"
+    }
+  },
+  {
+    "id": "gb-nhs-england-vdp",
+    "name": "NHS England VDP",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.england.nhs.uk/security-vulnerability-disclosure/",
+    "policy_url": "https://www.england.nhs.uk/security-vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "england.nhs.uk"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. ⚠️ Testing prohibited (no authorization under the Computer Misuse Act 1990); passive/incidental findings only. HackerOne profile recognition",
+      "id": "Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang (tanpa izin di bawah Computer Misuse Act 1990); hanya temuan pasif/insidental. Pengakuan profil HackerOne"
+    }
+  },
+  {
+    "id": "gb-nhs-national-services-scotland",
+    "name": "NHS National Services Scotland",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.scot.nhs.uk/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.scot.nhs.uk/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scot.nhs.uk"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "NHS National Services Scotland affirms that it will not seek prosecution of any security researcher who reports any security vulnerability on an NHS service or system, where the researcher has acted in good faith and in accordance with this disclosure policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NHS Scotland VDP with explicit safe harbor.",
+      "id": "VDP NHS Skotlandia dengan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "gb-north-lincolnshire-council",
+    "name": "North Lincolnshire Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.northlincs.gov.uk/site/vulnerability-reporting/",
+    "policy_url": "https://www.northlincs.gov.uk/site/vulnerability-reporting/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "northlincs.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. The \"Legalities\" section says the policy is compatible with good practice but \"does not give you permission to act in any manner that is inconsistent with the law\"; no express no-legal-action promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.",
+      "id": "VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Bagian \"Legalities\" menyatakan kebijakan sesuai praktik baik tetapi \"does not give you permission to act in any manner that is inconsistent with the law\"; tidak ada janji tegas tanpa tindakan hukum. Pemindaian destruktif, gangguan, social engineering dan tuntutan kompensasi dilarang."
+    }
+  },
+  {
+    "id": "gb-north-york-moors-national-park-authority",
+    "name": "North York Moors National Park Authority",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy",
+    "policy_url": "https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "northyorkmoors.org.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. coordinated disclosure after fix; own NCSC-style policy; exact security.txt contact not yet retrieved; check /.well-known/security.txt live before reporting",
+      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan; kebijakan pola NCSC sendiri; kontak security.txt persis belum terambil; cek /.well-known/security.txt langsung sebelum melapor"
+    }
+  },
+  {
+    "id": "gb-peak-district-national-park-authority",
+    "name": "Peak District National Park Authority",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy",
+    "policy_url": "https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "reporting@peakdistrict.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "peakdistrict.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. coordinated disclosure after fix; own policy, dedicated reporting@peakdistrict.gov.uk mailbox; security.txt expires 2026-12-31; check renewal in 2027",
+      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan; kebijakan sendiri, kotak surat khusus reporting@peakdistrict.gov.uk; security.txt kedaluwarsa 2026-12-31; cek perpanjangan pada 2027"
+    }
+  },
+  {
+    "id": "gb-reading-borough-council",
+    "name": "Reading Borough Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.reading.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.reading.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.reading.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "reading.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-recognise-bank",
+    "name": "Recognise Bank",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://recognisebank.co.uk/responsible-disclosure-policy/",
+    "policy_url": "https://recognisebank.co.uk/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "recognisebank.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit.",
+      "id": "Bank tantangan Inggris; layanan yang menghadap internet masuk lingkup; kunci PGP ditawarkan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "gb-scottish-government",
+    "name": "Scottish Government",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.gov.scot/publications/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.gov.scot/publications/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.scot"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne; SLA 5/10 days; SC3 route covers Scottish public-sector sites",
+      "id": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari; jalur SC3 mencakup situs sektor publik Skotlandia"
+    }
+  },
+  {
+    "id": "gb-scottish-parliament",
+    "name": "Scottish Parliament",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.parliament.scot/about/how-parliament-works/policies/vulnerability-reporting",
+    "policy_url": "https://www.parliament.scot/about/how-parliament-works/policies/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "parliament.scot"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Parliamentary VDP using a HackerOne reporting form, without an explicit non-prosecution or safe harbor commitment in its policy.",
+      "id": "VDP parlemen yang menggunakan formulir pelaporan HackerOne, tanpa komitmen non-penuntutan atau safe harbor eksplisit dalam kebijakannya."
+    }
+  },
+  {
+    "id": "gb-scottish-public-pensions-agency",
+    "name": "Scottish Public Pensions Agency",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://pensions.gov.scot/vulnerability-disclosure-policy",
+    "policy_url": "https://pensions.gov.scot/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pensions.gov.scot"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. fastest acknowledgement (24 working hours); small agency",
+      "id": "Terbuka untuk peneliti internasional. acknowledgement tercepat (24 jam kerja); agensi kecil"
+    }
+  },
+  {
+    "id": "gb-senedd-welsh-parliament",
+    "name": "Senedd / Welsh Parliament",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://senedd.wales/vulnerability-reporting",
+    "policy_url": "https://senedd.wales/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "senedd.wales"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne; SLA 5/10 days",
+      "id": "Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari"
+    }
+  },
+  {
+    "id": "gb-sheffield-children-s-nhs-foundation-trust",
+    "name": "Sheffield Children's NHS Foundation Trust",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/",
+    "policy_url": "https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sheffieldchildrens.nhs.uk"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. coordinated disclosure after fix, no Hall of Fame stated; trust's own policy; exploitable reports via HackerOne, response ≤5 workdays, assessment ≤10; ⚠️ children's health data; minimal PoC, never access patient data",
+      "id": "Terbuka untuk peneliti internasional. disclosure terkoordinasi setelah perbaikan, tanpa Hall of Fame yang dinyatakan; kebijakan trust sendiri; laporan exploitable via HackerOne, respons ≤5 hari kerja, asesmen ≤10; ⚠️ data kesehatan anak; PoC minimal, jangan akses data pasien"
+    }
+  },
+  {
+    "id": "gb-sheffield-city-council",
+    "name": "Sheffield City Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.sheffield.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.sheffield.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@sheffield.gov.uk",
+    "securitytxt_url": "https://www.sheffield.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sheffield.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-somerset-council",
+    "name": "Somerset Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.somerset.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.somerset.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "cybersecurity@somerset.gov.uk",
+    "securitytxt_url": "https://www.somerset.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "somerset.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. cybersecurity@somerset.gov.uk; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. cybersecurity@somerset.gov.uk; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-south-kesteven-district-council",
+    "name": "South Kesteven District Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.southkesteven.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.southkesteven.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.southkesteven.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "southkesteven.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. via Big Blue Door; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-south-staffordshire-council",
+    "name": "South Staffordshire Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.sstaffs.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.sstaffs.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.sstaffs.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sstaffs.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. none stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "gb-the-alan-turing-institute",
+    "name": "The Alan Turing Institute",
+    "country_code": "GB",
+    "category": "university",
+    "official_url": "https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy",
+    "policy_url": "https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "turing.ac.uk"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Scope: Institute-owned websites, systems and services (third-party platforms excluded). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent.",
+      "id": "Cakupan: situs, sistem, dan layanan milik Institute (platform pihak ketiga dikecualikan). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Konfirmasi penerimaan dalam 7 hari kerja; tanpa NDA; tanpa bug bounty. Pengakuan publik dengan persetujuan."
+    }
+  },
+  {
+    "id": "gb-the-national-archives",
+    "name": "The National Archives",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt",
+    "policy_url": "https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nationalarchives.gov.uk"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
+      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    }
+  },
+  {
+    "id": "gb-the-wallace-collection",
+    "name": "The Wallace Collection",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.wallacecollection.org/vulnerability-reporting/",
+    "policy_url": "https://www.wallacecollection.org/vulnerability-reporting/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "allacecollection.org"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
+      "id": "VDP menggunakan templat bergaya NCSC yang menawarkan konfirmasi kepatuhan pihak ketiga tanpa janji non-penuntutan pihak pertama."
+    }
+  },
+  {
+    "id": "gb-uk-gov-uk-vulnerability-reporting",
+    "name": "UK; GOV.UK vulnerability reporting",
+    "country_code": "GB",
+    "category": "national_government",
+    "official_url": "https://www.gov.uk/help/report-vulnerability",
+    "policy_url": "https://www.gov.uk/help/report-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.uk"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official policy for GOV.UK domains whose security.txt points here; reports via HackerOne with written rules of engagement (ack ≤5 workdays, assessment ≤10); explicitly no bug-bounty reward; coordinated disclosure/publication after fix; public thanks page at vdp.cabinetoffice.gov.uk/thanks.txt",
+      "id": "Terbuka untuk peneliti internasional. HackerOne; tanpa bounty; disclosure terkoordinasi setelah perbaikan; halaman terima kasih publik di vdp.cabinetoffice.gov.uk/thanks.txt; perlindungan terbatas pada tindakan untuk menemukan/mengonfirmasi kerentanan dan pengajuan laporan, bukan lisensi umum; hanya scope terdaftar dan berhenti pada PoC"
+    }
+  },
+  {
+    "id": "gb-uk-parliament",
+    "name": "UK Parliament",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.parliament.uk/.well-known/security.txt",
+    "policy_url": "https://www.parliament.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.parliament.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "parliament.uk"
+    ],
+    "channels": [
+      "form",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing",
+      "id": "Terbuka untuk peneliti internasional. formulir HackerOne di seluruh *.parliament.uk; syarat di formulir; baca sebelum menguji"
+    }
+  },
+  {
+    "id": "gb-university-of-chichester",
+    "name": "University of Chichester",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/",
+    "policy_url": "https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "help.chi.ac.uk"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University VDP with responsible disclosure terms but no non-prosecution pledge or safe harbor.",
+      "id": "VDP universitas dengan ketentuan pengungkapan bertanggung jawab tetapi tanpa janji non-penuntutan atau safe harbor."
+    }
+  },
+  {
+    "id": "gb-university-of-sheffield",
+    "name": "University of Sheffield",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://sheffield.ac.uk/it-services/security-vulnerability-disclosure",
+    "policy_url": "https://sheffield.ac.uk/it-services/security-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sheffield.ac.uk"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public credit (37 names); ack ≤5 workdays; ⚠️ automated scanners banned; stop after first vuln",
+      "id": "kredit publik (37 nama); ack ≤5 hari kerja; ⚠️ scanner otomatis dilarang; berhenti setelah vuln pertama"
+    }
+  },
+  {
+    "id": "gb-university-of-york",
+    "name": "University of York",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/",
+    "policy_url": "https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "york.ac.uk"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Promise not to take legal action against you for accessing (or attempting to access) our systems, as long as this policy is followed and you do not cause foreseeable harm.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University VDP with explicit safe harbor and hall of fame.",
+      "id": "VDP universitas dengan safe harbor eksplisit dan hall of fame."
+    }
+  },
+  {
+    "id": "gb-vale-of-white-horse-district-council",
+    "name": "Vale of White Horse District Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.whitehorsedc.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.whitehorsedc.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.whitehorsedc.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hitehorsedc.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via CivicUK; no written SLA",
+      "id": "Terbuka untuk peneliti internasional. via CivicUK; tanpa SLA tertulis"
+    }
+  },
+  {
+    "id": "gb-wealden-district-council",
+    "name": "Wealden District Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://wealden.gov.uk/.well-known/security.txt",
+    "policy_url": "https://wealden.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@wealden.gov.uk",
+    "securitytxt_url": "https://wealden.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ealden.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. security@wealden.gov.uk; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. security@wealden.gov.uk; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-welsh-government",
+    "name": "Welsh Government",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.gov.wales/report-vulnerability-welsh-government-system",
+    "policy_url": "https://www.gov.wales/report-vulnerability-welsh-government-system",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.wales"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne profile feedback as recognition; SLA 5/10 days",
+      "id": "Terbuka untuk peneliti internasional. umpan balik profil HackerOne sebagai pengakuan; SLA 5/10 hari"
+    }
+  },
+  {
+    "id": "gb-west-suffolk-council",
+    "name": "West Suffolk Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "official_url": "https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm",
+    "policy_url": "https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm",
+    "contact_url": null,
+    "contact_email": "cyber.security@westsuffolk.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "estsuffolk.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days",
+      "id": "Terbuka untuk peneliti internasional. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 hari"
+    }
+  },
+  {
+    "id": "gb-west-yorkshire-fire-rescue-service",
+    "name": "West Yorkshire Fire & Rescue Service",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.westyorksfire.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.westyorksfire.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.westyorksfire.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "estyorksfire.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. none stated (NCSC baseline); verified fire service (via BigBlueDoor); security.txt lacks Expires/Last-Updated fields; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); layanan pemadam kebakaran terverifikasi (via BigBlueDoor); security.txt tanpa field Expires/Last-Updated; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "gb-westminster-city-council",
+    "name": "Westminster City Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.westminster.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.westminster.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.westminster.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "estminster.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. via web agency Big Blue Door; NCSC baseline",
+      "id": "Terbuka untuk peneliti internasional. via agensi web Big Blue Door; baseline NCSC"
+    }
+  },
+  {
+    "id": "gb-worcestershire-county-council",
+    "name": "Worcestershire County Council",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.worcestershire.gov.uk/.well-known/security.txt",
+    "policy_url": "https://www.worcestershire.gov.uk/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "cybersecurity@worcestershire.gov.uk",
+    "securitytxt_url": "https://www.worcestershire.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "orcestershire.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. none stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21; passive-findings channel",
+      "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21; kanal temuan pasif"
+    }
+  }
+]

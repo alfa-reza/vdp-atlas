@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rw-cmu-africa",
+    "name": "CMU-Africa",
+    "country_code": "RW",
+    "category": "company",
+    "official_url": "https://www.cmu.edu/computing/safe/report-concerns/index.html",
+    "policy_url": "https://www.cmu.edu/computing/safe/report-concerns/index.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cmu.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "CMU will not pursue legal action against researchers who act in good faith and follow the CVD guidelines.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated vulnerability disclosure guidelines with non-retaliation safe harbor.",
+      "id": "Panduan pengungkapan kerentanan terkoordinasi dengan safe harbor anti pembalasan."
+    }
+  },
+  {
+    "id": "rw-rw-csirt",
+    "name": "Rw-CSIRT",
+    "country_code": "RW",
+    "category": "passive_channel",
+    "official_url": "https://cyber.gov.rw",
+    "policy_url": "https://cyber.gov.rw",
+    "contact_url": null,
+    "contact_email": "rwcsirt@ncsa.gov.rw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber.gov.rw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; rwcsirt@ncsa.gov.rw, RFC 2350 published; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; rwcsirt@ncsa.gov.rw, RFC 2350 diterbitkan; kanal temuan pasif"
+    }
+  }
+]

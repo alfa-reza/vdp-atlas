@@ -1,0 +1,39 @@
+[
+  {
+    "id": "si-bankart",
+    "name": "Bankart",
+    "country_code": "SI",
+    "category": "company",
+    "official_url": "https://www.bankart.si/responsible-disclosure",
+    "policy_url": "https://www.bankart.si/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankart.si"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security Researcher Wall of Fame (confirm; policy principles contradict commitment); ⚠️ written authorization required before any testing (email first; incidental findings may be reported directly); response ≤5 workdays",
+      "id": "Security Researcher Wall of Fame (konfirmasi; prinsip kebijakan bertentangan dengan komitmen); ⚠️ otorisasi tertulis wajib sebelum pengujian apa pun (email dulu; temuan insidental boleh dilaporkan langsung); respons ≤5 hari kerja"
+    }
+  }
+]

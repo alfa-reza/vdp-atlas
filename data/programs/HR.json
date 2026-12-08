@@ -1,0 +1,39 @@
+[
+  {
+    "id": "hr-ncsc-hr-via-cert-hr",
+    "name": "NCSC-HR via CERT.hr",
+    "country_code": "HR",
+    "category": "passive_channel",
+    "official_url": "https://cert.hr/en/prijava-incidenta/",
+    "policy_url": "https://cert.hr/en/prijava-incidenta/",
+    "contact_url": null,
+    "contact_email": "incident@cert.hr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.hr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "HR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; CERT.hr officially routes state bodies and local/regional self-government units to NCSC-HR; the official path for grad/županija assets; incident@cert.hr; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CERT.hr resmi merutekan badan negara dan unit pemerintahan lokal/regional ke NCSC-HR; jalur resmi untuk aset grad/županija; incident@cert.hr; kanal temuan pasif"
+    }
+  }
+]

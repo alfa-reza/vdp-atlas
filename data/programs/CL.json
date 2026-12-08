@@ -1,0 +1,223 @@
+[
+  {
+    "id": "cl-anci",
+    "name": "ANCI",
+    "country_code": "CL",
+    "category": "passive_channel",
+    "official_url": "https://anci.gob.cl/noticias/obligacion-de-reportar/",
+    "policy_url": "https://anci.gob.cl/noticias/obligacion-de-reportar/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anci.gob.cl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": {
+      "type": "local_only",
+      "en": "local eligibility restrictions (see notes)",
+      "id": "pembatasan kelayakan lokal (lihat catatan)"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; reporting portal requires Chilean Clave Única, foreign researchers effectively blocked; use contingency channel or report to the asset owner",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; portal pelaporan wajib Clave Única Chile, peneliti asing praktis terhambat; gunakan kanal kontingensi atau laporkan ke pemilik aset"
+    }
+  },
+  {
+    "id": "cl-astrum-company",
+    "name": "Astrum Company",
+    "country_code": "CL",
+    "category": "company",
+    "official_url": "https://www.astrum.company/legal/seguridad/",
+    "policy_url": "https://www.astrum.company/legal/seguridad/",
+    "contact_url": null,
+    "contact_email": "hola@astrum.company",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "astrum.company"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "public credit with researcher consent; policy dated 20 Jul 2026, small company; hola@astrum.company",
+      "id": "kredit publik dengan persetujuan peneliti; kebijakan 20 Jul 2026, perusahaan kecil; hola@astrum.company"
+    }
+  },
+  {
+    "id": "cl-ilustre-municipalidad-de-rancagua-ciberseguridad",
+    "name": "Ilustre Municipalidad de Rancagua: Ciberseguridad",
+    "country_code": "CL",
+    "category": "passive_channel",
+    "official_url": "https://munirancagua.gob.cl/ciberseguridad",
+    "policy_url": "https://munirancagua.gob.cl/ciberseguridad",
+    "contact_url": null,
+    "contact_email": "ciberseguridad@rancagua.cl",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "munirancagua.gob.cl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel, not a coordinated disclosure policy. The page asks citizens to report possible security incidents, fraud attempts or misuse of the municipality's name to ciberseguridad@rancagua.cl. No scope, testing authorization, disclosure timeline or recognition is published. Do not assume authorization to test.",
+      "id": "Kanal pelaporan pasif, bukan kebijakan pengungkapan terkoordinasi. Halaman meminta warga melaporkan dugaan insiden keamanan, upaya penipuan, atau penyalahgunaan nama kota ke ciberseguridad@rancagua.cl. Tidak ada cakupan, otorisasi pengujian, tenggat pengungkapan, atau pengakuan. Jangan menganggap ada otorisasi untuk menguji."
+    }
+  },
+  {
+    "id": "cl-keeptap-sintelio",
+    "name": "KeepTap / Sintelio",
+    "country_code": "CL",
+    "category": "company",
+    "official_url": "https://keeptap.cl/legal/seguridad",
+    "policy_url": "https://keeptap.cl/legal/seguridad",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "keeptap.cl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary acknowledgment with researcher consent; permission-first: good-faith analysis allowed on own accounts/data but no non-litigation promise",
+      "id": "pengakuan diskresioner dengan persetujuan peneliti; permission-first: analisis iktikad baik diizinkan dengan akun/data sendiri tetapi tanpa janji non-litigasi"
+    }
+  },
+  {
+    "id": "cl-universidad-adolfo-ib-ez-ide-cit-security-txt",
+    "name": "Universidad Adolfo Ibáñez (IDE CIT): security.txt",
+    "country_code": "CL",
+    "category": "passive_channel",
+    "official_url": "https://ide.cit.uai.cl/.well-known/security.txt",
+    "policy_url": "https://ide.cit.uai.cl/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://ide.cit.uai.cl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ide.cit.uai.cl"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel.",
+      "id": "Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel."
+    }
+  },
+  {
+    "id": "cl-universidad-de-chile",
+    "name": "Universidad de Chile",
+    "country_code": "CL",
+    "category": "passive_channel",
+    "official_url": "https://vti.uchile.cl/incidentes/",
+    "policy_url": "https://vti.uchile.cl/incidentes/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vti.uchile.cl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. report form open to anyone; permission first",
+      "id": "Terbuka untuk peneliti internasional. formulir laporan terbuka siapa pun; izin dulu"
+    }
+  }
+]

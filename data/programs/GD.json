@@ -1,0 +1,38 @@
+[
+  {
+    "id": "gd-grenada-national-csirt",
+    "name": "Grenada National CSIRT",
+    "country_code": "GD",
+    "category": "passive_channel",
+    "official_url": "https://csirt.gov.gd/",
+    "policy_url": "https://csirt.gov.gd/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.gov.gd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CSIRT providing incident management, threat intelligence and awareness. The site publishes a contact email and phone ((473) 423-2478) but no VDP, scope, safe harbor or recognition. Passive reporting channel only.",
+      "id": "CSIRT nasional yang menyediakan manajemen insiden, intelijen ancaman, dan edukasi. Situs memuat email dan telepon ((473) 423-2478) tetapi tidak ada VDP, cakupan, safe harbor, atau pengakuan. Hanya kanal pelaporan pasif."
+    }
+  }
+]

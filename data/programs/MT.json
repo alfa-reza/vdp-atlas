@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mt-malta-government-via-govmtcsirt",
+    "name": "Malta Government via govmtCSIRT",
+    "country_code": "MT",
+    "category": "national_government",
+    "official_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
+    "policy_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "maltaschoolgames.gov.mt"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. coordinated publication after remediation, no Hall of Fame; response ≤5 workdays, assessment ≤10 workdays, remediation 90/180/365 days by severity; scope only government systems publishing a security.txt; verify the target domain first; real contact details required (not anonymous)",
+      "id": "Terbuka untuk peneliti internasional. publikasi terkoordinasi setelah remediasi, tanpa Hall of Fame; respons ≤5 hari kerja, asesmen ≤10 hari kerja, remediasi 90/180/365 hari per severity; cakupan hanya sistem pemerintah yang menerbitkan security.txt; verifikasi domain target dulu; detail kontak asli wajib (tidak anonim); safe harbor eksplisit (§8) untuk aktivitas dalam scope"
+    }
+  }
+]

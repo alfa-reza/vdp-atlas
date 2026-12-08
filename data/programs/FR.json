@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "fr-aegirex",
+    "name": "Aegirex",
+    "country_code": "FR",
+    "category": "company",
+    "official_url": "https://www.aegirex.eu/en-gb/securite",
+    "policy_url": "https://www.aegirex.eu/en-gb/securite",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aegirex.eu"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public HoF (no names yet); AGPL; audit locally",
+      "id": "HoF publik (belum ada nama); AGPL; audit lokal"
+    }
+  },
+  {
+    "id": "fr-aix-marseille-universit-dircom-portals",
+    "name": "Aix-Marseille Université (DIRCOM portals)",
+    "country_code": "FR",
+    "category": "university",
+    "official_url": "https://dircom-prod.univ-amu.fr/securite.html",
+    "policy_url": "https://dircom-prod.univ-amu.fr/securite.html",
+    "contact_url": null,
+    "contact_email": "dircom-digital@univ-amu.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dircom-prod.univ-amu.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope (\"adressez-vous au RSSI\"). Report to dircom-digital@univ-amu.fr. \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\", and the page cites art. 47 of loi 2016-1321. No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.",
+      "id": "Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan (\"adressez-vous au RSSI\"). Lapor ke dircom-digital@univ-amu.fr. \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\", dan halaman merujuk Pasal 47 loi 2016-1321. Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04."
+    }
+  },
+  {
+    "id": "fr-ap-hp-paris",
+    "name": "AP-HP Paris",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "official_url": "https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites",
+    "policy_url": "https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aphp.fr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official HoF with 1 entry; evaluation SLA 3 workdays; ⚠️ patient data",
+      "id": "Terbuka untuk peneliti internasional. HoF resmi 1 entri; SLA evaluasi 3 hari kerja; ⚠️ data pasien"
+    }
+  },
+  {
+    "id": "fr-breizh-cyber",
+    "name": "Breizh Cyber",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://breizhcyber.bzh",
+    "policy_url": "https://breizhcyber.bzh",
+    "contact_url": null,
+    "contact_email": "contact@breizhcyber.bzh",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "breizhcyber.bzh"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; Brittany territorial CSIRT whose RFC 2350 lists external attack-surface vulnerability scanning; the most explicit alerting culture in metropolitan France; contact@breizhcyber.bzh; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Bretagne yang RFC 2350-nya mencantumkan pemindaian kerentanan permukaan serangan eksternal; budaya alerting paling eksplisit di Prancis métropole; contact@breizhcyber.bzh; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-caenhackyou-universit-de-caen-normandie",
+    "name": "CaenHackYou: Université de Caen Normandie",
+    "country_code": "FR",
+    "category": "university",
+    "official_url": "https://caenhackyou.fr/security/",
+    "policy_url": "https://caenhackyou.fr/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "caenhackyou.fr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "Open only to students of Université de Caen Normandie reporting from an @etu.unicaen.fr address",
+      "id": "Hanya terbuka bagi mahasiswa Université de Caen Normandie yang melapor dari alamat @etu.unicaen.fr"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"nous autorisons expressément les tests\"; a legal practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward.",
+      "id": "\"nous autorisons expressément les tests\"; arena latihan legal untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang."
+    }
+  },
+  {
+    "id": "fr-centre-cyber-du-pacifique",
+    "name": "Centre Cyber du Pacifique",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://centrecyberpacifique.nc/qui-sommes-nous/",
+    "policy_url": "https://centrecyberpacifique.nc/qui-sommes-nous/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "centrecyberpacifique.nc"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; French territorial CSIRT (with ANSSI), hotline 505300; significant incidents route via CERT-FR; official page requires direct browser verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT teritorial Prancis (bersama ANSSI), hotline 505300; insiden signifikan lewat CERT-FR; halaman resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-cert-sant",
+    "name": "CERT Santé",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://esante.gouv.fr/produits-services/cybersecurite/cert-sante",
+    "policy_url": "https://esante.gouv.fr/produits-services/cybersecurite/cert-sante",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "esante.gouv.fr"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; health-sector CERT; escalation route for serious CHU/hôpital exposures; never access patient data, minimal passive evidence only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CERT sektoral kesehatan; jalur eskalasi untuk paparan serius CHU/hôpital; jangan pernah mengakses data pasien, bukti pasif seminimal mungkin; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-chu-lyon",
+    "name": "CHU Lyon",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "official_url": "https://www.chu-lyon.fr/security-policy.html",
+    "policy_url": "https://www.chu-lyon.fr/security-policy.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "chu-lyon.fr"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. explicitly no bug bounty; ack within 2 weeks; ⚠️ health data; contact email in security.txt (verify live)",
+      "id": "Terbuka untuk peneliti internasional. eksplisit bukan bug bounty; ack dalam 2 minggu; ⚠️ data kesehatan; email kontak di security.txt (verifikasi live)"
+    }
+  },
+  {
+    "id": "fr-csirt-atlantic-accyb",
+    "name": "CSIRT-ATLANTIC / ACCYB",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.accyb.org/fr/FindOutAtlantic",
+    "policy_url": "https://www.accyb.org/fr/FindOutAtlantic",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "accyb.org"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; one door for Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 is stale (PGP key expired 30 Jun 2025); verify current contact before reporting; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; satu pintu untuk Guadeloupe, Guyane, Martinique, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon; ⚠️ RFC 2350 usang (kunci PGP kedaluwarsa 30 Jun 2025); verifikasi kontak terkini sebelum melapor; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-csirt-bourgogne-franche-comt",
+    "name": "CSIRT Bourgogne-Franche-Comté",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.csirt-bfc.fr/transparence/",
+    "policy_url": "https://www.csirt-bfc.fr/transparence/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt-bfc.fr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "written authorization required",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT BFC transparency page for passive reporting requiring prior written authorization.",
+      "id": "Halaman transparansi CSIRT BFC untuk pelaporan pasif yang memerlukan otorisasi tertulis sebelumnya."
+    }
+  },
+  {
+    "id": "fr-csirt-cybercorsica",
+    "name": "CSIRT CyberCorsica",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.cyber.corsica",
+    "policy_url": "https://www.cyber.corsica",
+    "contact_url": null,
+    "contact_email": "contact@cyber.corsica",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber.corsica"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; Corsica territorial CSIRT, operational since Apr 2024, strategy adopted Apr 2026; small island ecosystem still maturing; very low competition; contact@cyber.corsica; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Korsika, operasional sejak Apr 2024, strategi diadopsi Apr 2026; ekosistem pulau kecil masih matang; kompetisi sangat rendah; contact@cyber.corsica; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-csirt-hauts-de-france",
+    "name": "CSIRT Hauts-de-France",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://csirt-hdf.fr",
+    "policy_url": "https://csirt-hdf.fr",
+    "contact_url": null,
+    "contact_email": "urgence-cyber@csirt-hdf.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt-hdf.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; territorial CSIRT with secure BlueFiles deposit; urgence-cyber@csirt-hdf.fr; natural escalation partner for Université de Lille findings; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial dengan deposit aman BlueFiles; urgence-cyber@csirt-hdf.fr; pasangan eskalasi alami untuk temuan Université de Lille; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-csirt-la-r-union-cyber-r-union",
+    "name": "CSIRT La Réunion / Cyber Réunion",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.cyber-reunion.fr/rfc-2350",
+    "policy_url": "https://www.cyber-reunion.fr/rfc-2350",
+    "contact_url": null,
+    "contact_email": "csirt@cyber-reunion.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber-reunion.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; most proactive French territorial CSIRT: continuous attack-surface monitoring of .re domains + RFC 2350/PGP; report Université de La Réunion / CHU Réunion findings through the CSIRT; csirt@cyber-reunion.fr; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Prancis paling proaktif: pemantauan permukaan serangan domain .re berkelanjutan + RFC 2350/PGP; laporkan temuan Université de La Réunion / CHU Réunion melalui CSIRT; csirt@cyber-reunion.fr; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-cyber-occ",
+    "name": "Cyber'Occ",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://cyberocc.com/nos-services/urgence-cyber-occitanie/",
+    "policy_url": "https://cyberocc.com/nos-services/urgence-cyber-occitanie/",
+    "contact_url": null,
+    "contact_email": "urgence@cyberocc.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyberocc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ANSSI-recognized Occitanie territorial CSIRT; urgence@cyberocc.fr; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Occitanie yang diakui ANSSI; urgence@cyberocc.fr; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-cyber-ponse-centre-val-de-loire",
+    "name": "CybeRéponse; Centre-Val de Loire",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.cybereponse.fr",
+    "policy_url": "https://www.cybereponse.fr",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cybereponse.fr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; regional CSIRT (GIP RECIA) for PME/collectivités; regional escalation route for the Bourges area; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT regional (GIP RECIA) untuk PME/collectivités; jalur eskalasi regional untuk kawasan Bourges; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-d-partement-de-la-gironde",
+    "name": "Département de la Gironde",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "official_url": "https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites",
+    "policy_url": "https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites",
+    "contact_url": null,
+    "contact_email": "vulnerabilites@gironde.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gironde.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy updated 2026-07-02. Everyone is encouraged to report, including researchers, partners, CSIRT/CERT, residents and staff; vulnerabilites@gironde.fr, OpenPGP supported. \"Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique\"; an effort commitment, not an absolute waiver. Reports and resulting implementations are accepted without compensation.",
+      "id": "Kebijakan diperbarui 2026-07-02. Semua pihak didorong melapor, termasuk peneliti, mitra, CSIRT/CERT, warga dan pegawai; vulnerabilites@gironde.fr, OpenPGP didukung. \"Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique\"; komitmen upaya, bukan pembebasan mutlak. Laporan dan implementasi hasilnya diterima tanpa kompensasi."
+    }
+  },
+  {
+    "id": "fr-france-anssi-cert-fr",
+    "name": "France; ANSSI/CERT-FR",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://cert.ssi.gouv.fr/contact/",
+    "policy_url": "https://cert.ssi.gouv.fr/contact/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.ssi.gouv.fr"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "good-faith disclosure to ANSSI only is legally protected; not a general hacking authorization",
+      "id": "transmisi beritikad baik hanya ke ANSSI dilindungi hukum; bukan otorisasi hacking umum"
+    }
+  },
+  {
+    "id": "fr-grand-est-cybers-curit",
+    "name": "Grand Est Cybersécurité",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.cybersecurite.grandest.fr",
+    "policy_url": "https://www.cybersecurite.grandest.fr",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cybersecurite.grandest.fr"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; Grand Est territorial CSIRT (Région Grand Est), RFC 2350 published, 24/7 web hotline; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Grand Est (Région Grand Est), RFC 2350 terpublikasi, hotline web 24/7; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-mus-e-du-louvre",
+    "name": "Musée du Louvre",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.louvre.fr/.well-known/security.txt",
+    "policy_url": "https://www.louvre.fr/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.louvre.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "louvre.fr"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact.",
+      "id": "security.txt resmi sudah kedaluwarsa (Expires: 2024-01-01) tetapi masih dipublikasikan. Pedoman meminta waktu remediasi wajar dan melarang DoS/DDoS, pengujian fisik, dan social engineering. Kanal pasif; keandalan kontak rendah."
+    }
+  },
+  {
+    "id": "fr-sipf-dsi-polyn-sie-fran-aise",
+    "name": "SIPF / DSI Polynésie française",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.service-public.pf/dsi/category/securite/",
+    "policy_url": "https://www.service-public.pf/dsi/category/securite/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "service-public.pf"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; territorial IT service with a dedicated security team; a CRC/CSIRT (Clusir Tahiti) is being set up ahead of the 2027 Pacific Games; early-mover window; report .pf passive findings politely in French; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; layanan TI teritorial dengan tim keamanan khusus; CRC/CSIRT (Clusir Tahiti) sedang dibentuk menjelang Jeux du Pacifique 2027; jendela early-mover; laporkan temuan pasif .pf dengan sopan dalam bahasa Prancis; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-universit-bordeaux-montaigne",
+    "name": "Université Bordeaux Montaigne",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://etu.u-bordeaux-montaigne.fr/fr/aide/declarer-un-incident-de-securite-informatique.html",
+    "policy_url": "https://etu.u-bordeaux-montaigne.fr/fr/aide/declarer-un-incident-de-securite-informatique.html",
+    "contact_url": null,
+    "contact_email": "rssi@u-bordeaux-montaigne.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "etu.u-bordeaux-montaigne.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; rssi@u-bordeaux-montaigne.fr for security incidents (incident-phishing@ for phishing); mid-size humanities university; classic rarely-known target; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; rssi@u-bordeaux-montaigne.fr untuk insiden keamanan (incident-phishing@ untuk phishing); universitas humaniora ukuran menengah; target jarang diketahui yang khas; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-universit-de-la-rochelle",
+    "name": "Université de La Rochelle",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://services-numeriques.univ-larochelle.fr/conseil-en-securite-informatique",
+    "policy_url": "https://services-numeriques.univ-larochelle.fr/conseil-en-securite-informatique",
+    "contact_url": null,
+    "contact_email": "rssi@univ-lr.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "services-numeriques.univ-larochelle.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; small-mid Atlantic-coast university; rssi@univ-lr.fr + abuse@univ-lr.fr; smaller web surface, very low competition; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; universitas kecil-menengah pesisir Atlantik; rssi@univ-lr.fr + abuse@univ-lr.fr; permukaan web lebih kecil, kompetisi sangat rendah; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-universit-de-lille",
+    "name": "Université de Lille",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://ssi.univ-lille.fr/plan-et-contact",
+    "policy_url": "https://ssi.univ-lille.fr/plan-et-contact",
+    "contact_url": null,
+    "contact_email": "rssi@univ-lille.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ssi.univ-lille.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; request written acknowledgment; the one French university explicitly routing \"tout visiteur externe\" (any external visitor) incident reports to a named service (copy rssi@univ-lille.fr); large university, very low external-researcher competition; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; minta acknowledgment tertulis; satu-satunya universitas Prancis yang secara eksplisit mengarahkan laporan insiden \"tout visiteur externe\" (setiap pengunjung eksternal) ke layanan bernama (tembusan rssi@univ-lille.fr); universitas besar, kompetisi peneliti eksternal sangat rendah; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-universit-de-lorraine",
+    "name": "Université de Lorraine",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://numerique.univ-lorraine.fr/organisation/securite-des-systemes-dinformation",
+    "policy_url": "https://numerique.univ-lorraine.fr/organisation/securite-des-systemes-dinformation",
+    "contact_url": null,
+    "contact_email": "rssi@univ-lorraine.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "numerique.univ-lorraine.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; mature SSI governance (three named RSSI + per-component CSSI, escalation to CERT-RENATER); rssi@univ-lorraine.fr; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; tata kelola SSI matang (tiga RSSI bernama + CSSI per komponen, eskalasi ke CERT-RENATER); rssi@univ-lorraine.fr; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-universit-de-montpellier",
+    "name": "Université de Montpellier",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://numerique.umontpellier.fr/assistance-aux-usagers/foire-aux-questions/que-faire-si-je-suis-victime-dun-incident-de-securite-avere-comme-la-compromission-dun-serveur-de-services-externes-ou-un-vol-de-donnees/",
+    "policy_url": "https://numerique.umontpellier.fr/assistance-aux-usagers/foire-aux-questions/que-faire-si-je-suis-victime-dun-incident-de-securite-avere-comme-la-compromission-dun-serveur-de-services-externes-ou-un-vol-de-donnees/",
+    "contact_url": null,
+    "contact_email": "contact-rssi@umontpellier.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "numerique.umontpellier.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; official FAQ routes server compromise/data theft to contact-rssi@umontpellier.fr; large research university; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; FAQ resmi mengarahkan kompromi server/pencurian data ke contact-rssi@umontpellier.fr; universitas riset besar; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-universit-de-strasbourg",
+    "name": "Université de Strasbourg",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.unistra.fr/.well-known/policy.txt",
+    "policy_url": "https://www.unistra.fr/.well-known/policy.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unistra.fr"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "anything illegal will be prosecuted",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University of Strasbourg security.txt explicitly warns of prosecution without testing safe harbor.",
+      "id": "Security.txt Universitas Strasbourg secara eksplisit memperingatkan penuntutan tanpa safe harbor pengujian."
+    }
+  },
+  {
+    "id": "fr-universit-gustave-eiffel",
+    "name": "Université Gustave Eiffel",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://nouveaux-arrivants.univ-eiffel.fr/informatique-1",
+    "policy_url": "https://nouveaux-arrivants.univ-eiffel.fr/informatique-1",
+    "contact_url": null,
+    "contact_email": "protectiondesdonneesdpo@univeiffel.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nouveaux-arrivants.univ-eiffel.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; data-compromising incidents must be reported to the RSSI and DPO (named contacts on the official LCS page); use the institutional RSSI address and copy the DPO for personal-data findings; passive-findings channel. The DPO address appears in two variants in snippets (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); confirm live before sending",
+      "id": "tanpa pengakuan yang dijanjikan; insiden yang mengompromikan data wajib dilaporkan ke RSSI dan DPO (kontak bernama di halaman resmi LCS); gunakan alamat RSSI institusional dan tembuskan DPO untuk temuan data pribadi; kanal temuan pasif. Alamat DPO muncul dalam dua varian di snippet (protectiondesdonneesdpo@univeiffel.fr / protectiondesdonnees-dpo@univ-eiffel.fr); konfirmasi live sebelum mengirim"
+    }
+  },
+  {
+    "id": "fr-urgence-cyber-le-de-france",
+    "name": "Urgence Cyber Île-de-France",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "http://urgencecyber.iledefrance.fr",
+    "policy_url": "http://urgencecyber.iledefrance.fr",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "urgencecyber.iledefrance.fr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; Île-de-France territorial CSIRT with PGP + proactive services; densest collectivité ecosystem in France, relatively higher researcher attention; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial Île-de-France dengan PGP + layanan proaktif; ekosistem collectivité terpadat di Prancis, perhatian peneliti relatif lebih tinggi; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-urgence-cyber-r-gion-sud",
+    "name": "Urgence Cyber Région Sud",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.urgencecyber-regionsud.fr",
+    "policy_url": "https://www.urgencecyber-regionsud.fr",
+    "contact_url": null,
+    "contact_email": "contact@urgencecyber-regionsud.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "urgencecyber-regionsud.fr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; PACA territorial CSIRT (Région Sud + ANSSI); contact@urgencecyber-regionsud.fr; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT territorial PACA (Région Sud + ANSSI); contact@urgencecyber-regionsud.fr; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "fr-ville-de-bourges",
+    "name": "Ville de Bourges",
+    "country_code": "FR",
+    "category": "passive_channel",
+    "official_url": "https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0",
+    "policy_url": "https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ville-bourges.fr"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "passive findings only",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.",
+      "id": "Saluran pelaporan keamanan IT Ville de Bourges yang ditujukan untuk temuan pasif tanpa safe harbor."
+    }
+  }
+]

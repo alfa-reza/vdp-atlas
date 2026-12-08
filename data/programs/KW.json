@@ -1,0 +1,117 @@
+[
+  {
+    "id": "kw-alshaya-group",
+    "name": "Alshaya Group",
+    "country_code": "KW",
+    "category": "company",
+    "official_url": "https://www.alshaya.com/kw/en/vdp/",
+    "policy_url": "https://www.alshaya.com/kw/en/vdp/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alshaya.com"
+    ],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kuwait-HQ retail franchise operator. Open scope over 184 owned assets; first response 1 day, triage 3-5 days; 160 reports resolved and 159 hackers thanked (HackerOne page, 2025 update). No participant cap, no AI rules stated. The same VDP page is served under several country locales (e.g. /eg/, /kw/). Additional official link: (program: https://hackerone.com/alshaya)",
+      "id": "Operator waralaba ritel berkantor pusat di Kuwait. Cakupan terbuka atas 184 aset; respons pertama 1 hari, triase 3-5 hari; 160 laporan diselesaikan dan 159 hacker diberi terima kasih. Tanpa batas peserta dan tanpa aturan AI."
+    }
+  },
+  {
+    "id": "kw-gulf-bank",
+    "name": "Gulf Bank",
+    "country_code": "KW",
+    "category": "company",
+    "official_url": "https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/",
+    "policy_url": "https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/",
+    "contact_url": null,
+    "contact_email": "bugbounty@gulfbank.com.kw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "e-gulfbank.com"
+    ],
+    "channels": [
+      "email",
+      "yeswehack"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "discretionary, severity-based; amounts not published",
+      "id": "opsional berdasarkan tingkat keparahan; nominal tidak dipublikasikan"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kuwaiti bank. VDP form for declarations; bug bounty requires YesWeHack account with KYC, then email bugbounty@gulfbank.com.kw with the UserID. Launched July 2025. Eligibility: legal age, first reporter, no current/former staff. No published SLA or scope list in the excerpt; foreign researchers eligible subject to KYC.",
+      "id": "Bank Kuwait. Formulir VDP untuk deklarasi; bug bounty perlu akun YesWeHack dengan KYC, lalu email bugbounty@gulfbank.com.kw beserta UserID. Diluncurkan Juli 2025. Syarat: usia legal, pelapor pertama, bukan staf. SLA/cakupan tidak dipublikasikan; peneliti asing boleh ikut dengan KYC."
+    }
+  },
+  {
+    "id": "kw-kuwait-visa",
+    "name": "Kuwait Visa",
+    "country_code": "KW",
+    "category": "passive_channel",
+    "official_url": "https://kuwaitvisa.moi.gov.kw/.well-known/security.txt",
+    "policy_url": "https://kuwaitvisa.moi.gov.kw/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "kvsupport@moi.gov.kw",
+    "securitytxt_url": "https://kuwaitvisa.moi.gov.kw/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kuwaitvisa.moi.gov.kw"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official visa and portal services contact; security reporting channel for official platform; operational vulnerability contact.",
+      "id": "Kontak layanan visa dan portal resmi; kanal pelaporan keamanan untuk platform resmi; kontak kerentanan operasional."
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "lb-lebanon-cert",
+    "name": "Lebanon CERT",
+    "country_code": "LB",
+    "category": "passive_channel",
+    "official_url": "https://lebanoncert.org/en/contact-us",
+    "policy_url": "https://lebanoncert.org/en/contact-us",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lebanoncert.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact page only; no VDP, scope or SLA. TRA Lebanon describes a national CERT initiative. No national safe harbour. Confirm the organisation's status before sending sensitive data. Passive only.",
+      "id": "Hanya halaman kontak; tanpa VDP, cakupan, atau SLA. TRA Lebanon menyebut inisiatif CERT nasional. Tanpa safe harbor nasional. Pastikan status organisasi sebelum mengirim data sensitif. Pasif saja."
+    }
+  }
+]

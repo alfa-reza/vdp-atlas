@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cr-csirt-cr",
+    "name": "CSIRT-CR",
+    "country_code": "CR",
+    "category": "passive_channel",
+    "official_url": "https://www.micitt.go.cr/micitt-informa/nacional",
+    "policy_url": "https://www.micitt.go.cr/micitt-informa/nacional",
+    "contact_url": null,
+    "contact_email": "csirt@micitt.go.cr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "micitt.go.cr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; csirt@micitt.go.cr, RFC 2350 constituency is public sector / strategic systems",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; csirt@micitt.go.cr, konstituensi RFC 2350 sektor publik / sistem strategis"
+    }
+  },
+  {
+    "id": "cr-ucr",
+    "name": "UCR",
+    "country_code": "CR",
+    "category": "passive_channel",
+    "official_url": "https://ci.ucr.ac.cr/comunicados-ciberseguridad",
+    "policy_url": "https://ci.ucr.ac.cr/comunicados-ciberseguridad",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ci.ucr.ac.cr"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  }
+]

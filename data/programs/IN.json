@@ -1,0 +1,836 @@
+[
+  {
+    "id": "in-amul",
+    "name": "AMUL",
+    "country_code": "IN",
+    "category": "passive_channel",
+    "official_url": "https://amul.com/.well-known/security.txt",
+    "policy_url": "https://amul.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://amul.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amul.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "No policy text or safe harbor statement provided in security.txt contact mechanism.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Passive reporting channel via security.txt contacts without active testing permission.",
+      "id": "Saluran pelaporan pasif melalui kontak security.txt tanpa izin pengujian aktif."
+    }
+  },
+  {
+    "id": "in-cert-kerala-cert-k",
+    "name": "CERT-Kerala (CERT-K)",
+    "country_code": "IN",
+    "category": "passive_channel",
+    "official_url": "https://www.eitd.kerala.gov.in/en/cert-k/",
+    "policy_url": "https://www.eitd.kerala.gov.in/en/cert-k/",
+    "contact_url": null,
+    "contact_email": "secy.itd@kerala.gov.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eitd.kerala.gov.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.",
+      "id": "CERT negara bagian Kerala, berdiri Mei 2010 di bawah Departemen Elektronika & TI. Nomor kontak bagian E&IT dan secy.itd@kerala.gov.in. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah; ini kanal respons/pelaporan insiden."
+    }
+  },
+  {
+    "id": "in-cognoshift-sanad",
+    "name": "CognoShift Sanad",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.cognoshift.in/security",
+    "policy_url": "https://www.cognoshift.in/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cognoshift.in"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against good-faith security research that follows this disclosure programme.",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of fame with token rewards for first 10 reports; SLA 2 workdays for response and 5 workdays for triage.",
+      "id": "Hall of fame dengan reward token untuk 10 laporan pertama; SLA 2 hari kerja untuk respons dan 5 hari kerja untuk triase."
+    }
+  },
+  {
+    "id": "in-csirt-tamil-nadu-csirt-tn",
+    "name": "CSIRT Tamil Nadu (CSIRT TN)",
+    "country_code": "IN",
+    "category": "passive_channel",
+    "official_url": "https://csirt.tn.gov.in/index.html",
+    "policy_url": "https://csirt.tn.gov.in/index.html",
+    "contact_url": null,
+    "contact_email": "info.csatn@tn.gov.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.tn.gov.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.",
+      "id": "CSIRT negara bagian Tamil Nadu dengan pelaporan insiden ke info.csatn@tn.gov.in dan nomor telepon yang dipublikasikan. Formulir pelaporan kerentanan tersedia di https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. Tidak ditemukan safe harbor, Hall of Fame, atau hadiah publik. Entri Tamil Nadu lain (TTFC) sudah ada di direktori."
+    }
+  },
+  {
+    "id": "in-devi-prime-care",
+    "name": "Devi Prime Care",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://deviprimecare.com/vulnerability-report.php",
+    "policy_url": "https://deviprimecare.com/vulnerability-report.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deviprimecare.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We appreciate reports submitted in good faith and do not pursue legal action against individuals who comply with these guidelines.",
+    "recognition": [
+      "discretionary",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy with explicit safe harbor and discretionary Hall of Fame.",
+      "id": "Kebijakan pengungkapan kerentanan dengan safe harbor eksplisit dan Hall of Fame diskresioner."
+    }
+  },
+  {
+    "id": "in-digit-egov-foundation",
+    "name": "DIGIT; eGov Foundation",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md",
+    "policy_url": "https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "We follow responsible disclosure principles. We commit to: Acknowledge your report in the defined SLA, Keep the report confidential until a fix is released, Credit the reporter (with consent) upon fix and disclosure",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security policy for DIGIT core services with private disclosure via GitHub or email.",
+      "id": "Kebijakan keamanan untuk layanan inti DIGIT dengan pengungkapan pribadi melalui GitHub atau email."
+    }
+  },
+  {
+    "id": "in-hrtc-himachal-pradesh",
+    "name": "HRTC Himachal Pradesh",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "official_url": "https://hrtchp.com/security.txt",
+    "policy_url": "https://hrtchp.com/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hrtchp.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "explicitly no monetary compensation; web + mobile booking scope; detailed qualifying list",
+      "id": "eksplisit tanpa kompensasi uang; scope web + aplikasi booking mobile; daftar qualifying rinci"
+    }
+  },
+  {
+    "id": "in-iisc",
+    "name": "IISc",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
+    "policy_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iso.iisc.ac.in"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ack ≤5 workdays; recognition discretionary; request it explicitly; automated-tool findings rejected",
+      "id": "ack ≤5 hari kerja; pengakuan diskresioner; minta eksplisit; temuan tool otomatis ditolak"
+    }
+  },
+  {
+    "id": "in-intucate",
+    "name": "Intucate",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.intucate.com/vdp/",
+    "policy_url": "https://www.intucate.com/vdp/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "intucate.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP published August 2026 offering Hall of Fame and certificate for valid submissions.",
+      "id": "VDP diterbitkan Agustus 2026 menawarkan Hall of Fame dan sertifikat untuk pengiriman yang valid."
+    }
+  },
+  {
+    "id": "in-layers-education",
+    "name": "Layers Education",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://layers.education/responsible-disclosure-policy",
+    "policy_url": "https://layers.education/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "layers.education"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.",
+      "id": "SaaS pendidikan; ruang lingkup *.layers.education dan *.layers.digital, aplikasi resmi dan API terdokumentasi. Scanning otomatis tanpa verifikasi manual dikecualikan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "in-magdox",
+    "name": "MAGDOX",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://magdox.io/responsible-disclosure/",
+    "policy_url": "https://magdox.io/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "magdox.io"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "No legal action for research under this policy",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with explicit safe harbor and hall of fame credit.",
+      "id": "Kebijakan pengungkapan bertanggung jawab dengan safe harbor eksplisit dan kredit hall of fame."
+    }
+  },
+  {
+    "id": "in-mata-sundri-college-for-women-univ-of-delhi",
+    "name": "Mata Sundri College for Women, Univ. of Delhi",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
+    "policy_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mail.mscw.ac.in"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "disciplinary safe-harbour only (weak); no recognition promised",
+      "id": "safe-harbour disipliner saja (lemah); tanpa pengakuan dijanjikan"
+    }
+  },
+  {
+    "id": "in-mjp-maharashtra-jeevan-pradhikaran",
+    "name": "MJP; Maharashtra Jeevan Pradhikaran",
+    "country_code": "IN",
+    "category": "passive_channel",
+    "official_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
+    "policy_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "admin@mjp.gov.in",
+    "securitytxt_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mjp.maharashtra.gov.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "admin@mjp.gov.in; security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target",
+      "id": "admin@mjp.gov.in; security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target"
+    }
+  },
+  {
+    "id": "in-nppa-national-positive-psychology-association",
+    "name": "NPPA; National Positive Psychology Association",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://nppassociation.org/page/responsible-disclosure",
+    "policy_url": "https://nppassociation.org/page/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nppassociation.org"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame empty (\"Be the first\"); confirmation ≤5 workdays; self-made test accounts explicitly allowed; IIT Delhi-based association",
+      "id": "Hall of Fame kosong (\"Be the first\"); konfirmasi ≤5 hari kerja; akun uji buatan sendiri diizinkan eksplisit; asosiasi berbasis IIT Delhi"
+    }
+  },
+  {
+    "id": "in-oziva",
+    "name": "OZiva",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.oziva.com/pages/oziva-responsible-disclosure-program",
+    "policy_url": "https://www.oziva.com/pages/oziva-responsible-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oziva.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "Any disclosure of the vulnerability without prior consent from OZiva will result in disqualification.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure program with Hall of Fame for critical and high findings.",
+      "id": "Program pengungkapan bertanggung jawab dengan Hall of Fame untuk temuan kritikal dan tinggi."
+    }
+  },
+  {
+    "id": "in-pharmeasy",
+    "name": "PharmEasy",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
+    "policy_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pharmeasy.in"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition, Hall of Fame for Critical/High only; scope pharmeasy.in + blog + api only; ⚠️ stop-and-notify immediately on PII/financial data; automated-scanner reports rejected",
+      "id": "pengakuan publik, Hall of Fame hanya Critical/High; scope hanya pharmeasy.in + blog + api; ⚠️ berhenti-dan-lapor segera bila menemukan PII/finansial; laporan scanner otomatis ditolak"
+    }
+  },
+  {
+    "id": "in-pingovo",
+    "name": "Pingovo",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://pingovo.com/responsible-disclosure",
+    "policy_url": "https://pingovo.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pingovo.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Critical ack 24h; scanner-only reports rejected",
+      "id": "ack Critical 24 jam; laporan scanner-saja ditolak"
+    }
+  },
+  {
+    "id": "in-sbte-bihar",
+    "name": "SBTE Bihar",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "official_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
+    "policy_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sbte.bihar.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HI"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official Acknowledgements + Policy pages exist (verify Policy text live before active testing)",
+      "id": "halaman Acknowledgements + Policy resmi ada (verifikasi teks Policy live sebelum uji aktif)"
+    }
+  },
+  {
+    "id": "in-teenfounders",
+    "name": "TeenFounders",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://teenfounders.in/security",
+    "policy_url": "https://teenfounders.in/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "teenfounders.in"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permanent Security Hall of Fame for verified submissions; ⚠️ teen users + camera age-verification; own account only, minimal proof, get written safe-harbor confirmation before active testing; ack 24-48h",
+      "id": "Security Hall of Fame permanen untuk submission terverifikasi; ⚠️ pengguna remaja + verifikasi usia kamera; hanya akun sendiri, bukti minimal, minta konfirmasi safe harbor tertulis sebelum uji aktif; ack 24-48 jam"
+    }
+  },
+  {
+    "id": "in-thyrocare",
+    "name": "Thyrocare",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
+    "policy_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "archive.thyrocare.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition, Hall of Fame for Critical/High only; scope thyrocare.com + thyronxt only; ⚠️ diagnostic patient data; stop-and-notify; confirm archive.-hosted policy still current on main site",
+      "id": "pengakuan publik, Hall of Fame hanya Critical/High; scope hanya thyrocare.com + thyronxt; ⚠️ data diagnostik pasien; berhenti-dan-lapor; konfirmasi kebijakan di subdomain archive. masih berlaku di situs utama"
+    }
+  },
+  {
+    "id": "in-ttfc-tamil-nadu",
+    "name": "TTFC; Tamil Nadu",
+    "country_code": "IN",
+    "category": "passive_channel",
+    "official_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
+    "policy_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "info@q-tether.com",
+    "securitytxt_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ttfc.tn.gov.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "vendor contact info@q-tether.com; entity identity unconfirmed; verify live; passive findings only",
+      "id": "kontak vendor info@q-tether.com; identitas entitas belum terkonfirmasi; verifikasi live; temuan pasif saja"
+    }
+  },
+  {
+    "id": "in-ulhasnagar-municipal-corporation",
+    "name": "Ulhasnagar Municipal Corporation",
+    "country_code": "IN",
+    "category": "passive_channel",
+    "official_url": "https://library.umc.gov.in/.well-known/security.txt",
+    "policy_url": "https://library.umc.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://library.umc.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "library.umc.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security contact",
+      "id": "kontak keamanan"
+    }
+  },
+  {
+    "id": "in-yubi",
+    "name": "Yubi",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.go-yubi.com/responsible-disclosure-policy",
+    "policy_url": "https://www.go-yubi.com/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "go-yubi.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security Hall of Fame (only 2 names); decision ≤72h (silence = rejected); scope go-yubi.com + pool login/API/SSO; scanners/fuzzers banned; include X-CAPL-CVD header on test traffic",
+      "id": "Security Hall of Fame (hanya 2 nama); keputusan ≤72 jam (diam = ditolak); scope go-yubi.com + pool login/API/SSO; scanner/fuzzer dilarang; sertakan header X-CAPL-CVD pada trafik uji"
+    }
+  }
+]

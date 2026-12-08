@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ir-maher-iran-national-cert",
+    "name": "MAHER (Iran National CERT)",
+    "country_code": "IR",
+    "category": "passive_channel",
+    "official_url": "https://cert.ir/",
+    "policy_url": "https://cert.ir/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.ir"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CERT vulnerability reporting channel; incident management and coordination contact; passive reporting mechanism.",
+      "id": "Kanal pelaporan kerentanan CERT nasional; manajemen insiden dan kontak koordinasi; mekanisme pelaporan pasif."
+    }
+  }
+]

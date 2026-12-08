@@ -1,0 +1,219 @@
+[
+  {
+    "id": "sn-221-orvene-labs",
+    "name": "221 / Orvene Labs",
+    "country_code": "SN",
+    "category": "company",
+    "official_url": "https://221.orvlabs.com/en/securite",
+    "policy_url": "https://221.orvlabs.com/en/securite",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "221.orvlabs.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "credit in release notes on request; payment gateway; researcher test mode required (sk_221_pay_test_); start passive/test-mode only",
+      "id": "kredit di release notes atas permintaan; gateway pembayaran; mode test peneliti wajib (sk_221_pay_test_); mulai dari pasif/mode test saja"
+    }
+  },
+  {
+    "id": "sn-csirt-universitaire-du-s-n-gal",
+    "name": "CSIRT Universitaire du Sénégal",
+    "country_code": "SN",
+    "category": "passive_channel",
+    "official_url": "https://csirt-universitaire.sn/",
+    "policy_url": "https://csirt-universitaire.sn/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt-universitaire.sn"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; sector CSIRT for 8 public universities; passive-findings channel for .sn academic systems",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT sektoral untuk 8 universitas negeri; kanal temuan pasif untuk sistem akademik .sn"
+    }
+  },
+  {
+    "id": "sn-cybersen",
+    "name": "CyberSEN",
+    "country_code": "SN",
+    "category": "passive_channel",
+    "official_url": "https://cybersen.net/sn/en/legal-notice/",
+    "policy_url": "https://cybersen.net/sn/en/legal-notice/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cybersen.net"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "reporters kept informed; security.txt + fast ack; passive-findings channel",
+      "id": "pelapor diinformasikan; security.txt + ack cepat; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "sn-digiropay",
+    "name": "Digiropay",
+    "country_code": "SN",
+    "category": "company",
+    "official_url": "https://www.digiropay.com/securite",
+    "policy_url": "https://www.digiropay.com/securite",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "digiropay.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; creator-payments platform; good-faith reports not pursued; very low competition",
+      "id": "tanpa pengakuan yang dijanjikan; platform pembayaran kreator; laporan beritikad baik tidak dituntut; kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "sn-senegal-customs-douanes-security-txt",
+    "name": "Senegal Customs (Douanes) security.txt",
+    "country_code": "SN",
+    "category": "passive_channel",
+    "official_url": "https://douanes.sn/.well-known/security.txt",
+    "policy_url": "https://douanes.sn/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://douanes.sn/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "douanes.sn"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.",
+      "id": "Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit."
+    }
+  },
+  {
+    "id": "sn-sncsirt",
+    "name": "SNCSIRT",
+    "country_code": "SN",
+    "category": "passive_channel",
+    "official_url": "https://stcc-ssi.sn/sncert/",
+    "policy_url": "https://stcc-ssi.sn/sncert/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stcc-ssi.sn"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; national CSIRT (DCSSI); contact email not listed on page; official page requires direct browser verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT nasional (DCSSI); email kontak tidak tercantum di halaman; halaman resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  }
+]

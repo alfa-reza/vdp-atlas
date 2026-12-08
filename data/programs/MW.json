@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mw-mwcert",
+    "name": "mwCERT",
+    "country_code": "MW",
+    "category": "passive_channel",
+    "official_url": "https://www.mwcert.mw/",
+    "policy_url": "https://www.mwcert.mw/",
+    "contact_url": null,
+    "contact_email": "reporting@mwcert.mw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mwcert.mw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; reporting@mwcert.mw, active advisories; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; reporting@mwcert.mw, advisory aktif; kanal temuan pasif"
+    }
+  }
+]

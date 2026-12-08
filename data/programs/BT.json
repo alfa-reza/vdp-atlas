@@ -1,0 +1,79 @@
+[
+  {
+    "id": "bt-govtech-agency-btcirt-vulnerability-disclosure-policy",
+    "name": "GovTech Agency / BtCIRT Vulnerability Disclosure Policy",
+    "country_code": "BT",
+    "category": "national_government",
+    "official_url": "https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt",
+    "policy_url": "https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt",
+    "contact_url": null,
+    "contact_email": "cirt@btcirt.bt",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eb.systems.gov.bt"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "deep research requires registration + BtCIRT approval",
+      "id": "riset mendalam wajib registrasi dan persetujuan BtCIRT"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Conditional eligibility; without written permission only normal browsing/inspection of public information is authorized; deeper research on any government domain requires prior registration and approval from cirt@btcirt.bt. GovTech/BtCIRT VDP applied per government domain (incl. Ministry of Health, moh.gov.bt; its policy page body needs live verification); good-faith policy-compliant researchers will not face legal action; confirm ≤5 workdays; no financial compensation",
+      "id": "⚠️ Kelayakan bersyarat; \"deep research\" (pemindaian/exploitasi) hanya boleh dilakukan peneliti terdaftar dengan persetujuan BtCIRT (cirt@btcirt.bt); tanpa izin tertulis, riset terbatas pada penjelajahan/inspeksi normal dan pelaporan temuan insidental. Policy memberi safe harbor eksplisit bila prosedur dipatuhi (penjelasan, anonimitas atas permintaan); konfirmasi ≤5 hari kerja; tanpa pengakuan dijanjikan; minta pengakuan tertulis. Halaman Kementerian Kesehatan adalah instansiasi per-domain dari VDP yang sama"
+    }
+  },
+  {
+    "id": "bt-zhichar-systems-gov-bt",
+    "name": "zhichar.systems.gov.bt",
+    "country_code": "BT",
+    "category": "passive_channel",
+    "official_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
+    "policy_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@gov.bt",
+    "securitytxt_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zhichar.systems.gov.bt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; government security.txt, security@gov.bt; the only Bhutan government security.txt outside the GovTech VDP; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt pemerintah, security@gov.bt; satu-satunya security.txt pemerintah Bhutan di luar VDP GovTech; kanal temuan pasif"
+    }
+  }
+]

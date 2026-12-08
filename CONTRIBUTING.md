@@ -25,8 +25,8 @@ Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction tem
 | Quoting `safe_harbor_evidence` after reading the live official page | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
 | Verified `do-not-test.json` warnings or country `legal_notes` with primary source URLs | Unreviewed AI-generated bulk PRs without live source quotes |
 
-#### JSON Schema & Minimal Entry Example (`data/programs.json`)
-Each entry in [`data/programs.json`](data/programs.json) is validated against [`schema/programs.schema.json`](schema/programs.schema.json) using [`scripts/validate.py`](scripts/validate.py):
+#### JSON Schema & Minimal Entry Example (`data/programs/<COUNTRY_CODE>.json`)
+Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`, `data/programs/ID.json`, `data/programs/GLOBAL.json`) is validated against [`schema/programs.schema.json`](schema/programs.schema.json) using [`scripts/validate.py`](scripts/validate.py):
 
 ```json
 {

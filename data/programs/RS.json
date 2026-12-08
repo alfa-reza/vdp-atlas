@@ -1,0 +1,40 @@
+[
+  {
+    "id": "rs-srb-cert-govcert-rs",
+    "name": "SRB-CERT + GOVCERT.RS",
+    "country_code": "RS",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.rs/en/cesto-postavljana-pitanja.html",
+    "policy_url": "https://www.cert.rs/en/cesto-postavljana-pitanja.html",
+    "contact_url": null,
+    "contact_email": "info@cert.rs",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.rs"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; \"ICT systems of special importance\" explicitly include local/provincial self-government units; 24/7 incident form + info@cert.rs, GOVCERT.RS cert@gov.rs for gov.rs systems; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; definisi \"sistem ICT berkepentingan khusus\" eksplisit mencakup unit pemerintahan lokal/provinsi otonom; formulir insiden 24/7 + info@cert.rs, GOVCERT.RS cert@gov.rs untuk sistem gov.rs; kanal temuan pasif"
+    }
+  }
+]

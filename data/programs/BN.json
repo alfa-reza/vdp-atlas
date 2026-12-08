@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bn-brucert-cyber-security-brunei",
+    "name": "BruCERT / Cyber Security Brunei",
+    "country_code": "BN",
+    "category": "passive_channel",
+    "official_url": "https://csb.gov.bn/brucert",
+    "policy_url": "https://csb.gov.bn/brucert",
+    "contact_url": null,
+    "contact_email": "cert@brucert.org.bn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csb.gov.bn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; cert@brucert.org.bn; national CERT since 2004 (APCERT/FIRST/OIC-CERT); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; cert@brucert.org.bn; CERT nasional sejak 2004 (APCERT/FIRST/OIC-CERT); kanal temuan pasif"
+    }
+  }
+]

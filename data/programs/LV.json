@@ -1,0 +1,295 @@
+[
+  {
+    "id": "lv-cert-lv-cvd-platform",
+    "name": "CERT.LV CVD Platform",
+    "country_code": "LV",
+    "category": "national_government",
+    "official_url": "https://cvd.cert.lv/registration",
+    "policy_url": "https://cvd.cert.lv/registration",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvd.cert.lv"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "letter"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "LV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CERT coordinated vulnerability disclosure platform; official reporting channel; structured vulnerability management.",
+      "id": "Platform pengungkapan kerentanan terkoordinasi CERT nasional; kanal pelaporan resmi; manajemen kerentanan terstruktur."
+    }
+  },
+  {
+    "id": "lv-j-rmala-city-administration-jkarte",
+    "name": "Jūrmala City Administration (JKARTE)",
+    "country_code": "LV",
+    "category": "subnational_government",
+    "official_url": "https://cvd.cert.lv/programs/view/11",
+    "policy_url": "https://cvd.cert.lv/programs/view/11",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvd.cert.lv"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official cvd.cert.lv program for Jūrmala's public websites, information systems and e-services. Testing is limited to the listed scope (e.g. karte-test.jurmala.lv, karte-admin-test.jurmala.lv). No financial reward offered; rules prohibit public disclosure before remediation, data misuse, DoS and social engineering.",
+      "id": "Program resmi cvd.cert.lv untuk situs web, sistem informasi, dan e-service publik Jūrmala. Pengujian terbatas pada cakupan yang tercantum (mis. karte-test.jurmala.lv, karte-admin-test.jurmala.lv). Tidak ada hadiah finansial; aturan melarang pengungkapan publik sebelum perbaikan, penyalahgunaan data, DoS dan social engineering."
+    }
+  },
+  {
+    "id": "lv-latvijas-banka",
+    "name": "Latvijas Banka",
+    "country_code": "LV",
+    "category": "national_government",
+    "official_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
+    "policy_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bank.lv"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "LV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Central bank security contact; vulnerability reporting channel; operational financial system protection.",
+      "id": "Kontak keamanan bank sentral; kanal pelaporan kerentanan; perlindungan sistem keuangan operasional."
+    }
+  },
+  {
+    "id": "lv-latvijas-universit-te-university-of-latvia",
+    "name": "Latvijas Universitāte (University of Latvia)",
+    "country_code": "LV",
+    "category": "university",
+    "official_url": "https://cvd.cert.lv/programs/view/117",
+    "policy_url": "https://cvd.cert.lv/programs/view/117",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvd.cert.lv"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Registered on CERT.LV's official national CVD platform (cvd.cert.lv). Scope: publicly available LU web resources, public LUIS functionality and e-studies systems. Rules permit identifying and verifying vulnerabilities and non-invasive testing of in-scope resources. Stated: \"Ja pētnieks ir rīkojies atbilstoši šiem noteikumiem, LU neuzskatīs šādas darbības par ļaunprātīgu piekļuvi vai neatļautu sistēmu izmantošanu.\" No bug bounty; public thanks possible with consent.",
+      "id": "Terdaftar di platform CVD nasional resmi CERT.LV (cvd.cert.lv). Cakupan: sumber daya web LU yang publik, fungsi LUIS publik, dan sistem e-studies. Aturan mengizinkan identifikasi dan verifikasi kerentanan serta pengujian non-invasif pada sumber daya dalam cakupan. Dinyatakan: \"Ja pētnieks ir rīkojies atbilstoši šiem noteikumiem, LU neuzskatīs šādas darbības par ļaunprātīgu piekļuvi vai neatļautu sistēmu izmantošanu.\" Tidak ada bug bounty; ucapan terima kasih publik dimungkinkan dengan persetujuan."
+    }
+  },
+  {
+    "id": "lv-liep-ja-city-municipality",
+    "name": "Liepāja City Municipality",
+    "country_code": "LV",
+    "category": "subnational_government",
+    "official_url": "https://cvd.cert.lv/programs/view/18",
+    "policy_url": "https://cvd.cert.lv/programs/view/18",
+    "contact_url": null,
+    "contact_email": "it@liepaja.lv",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvd.cert.lv"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official cvd.cert.lv program. Any registered or unregistered researcher may test only the municipality's listed resources while the program is active. Report via platform or it@liepaja.lv. \"Finansiāla atlīdzība par atrastu ievainojamību netiek piedāvāta.\" Rules forbid access beyond proof, data modification/deletion, DoS and social engineering; testing is authorized but no explicit legal-waiver sentence is shown.",
+      "id": "Program resmi di cvd.cert.lv. Peneliti terdaftar maupun tidak terdaftar boleh menguji hanya sumber daya kotamadya yang tercantum selama program aktif. Lapor via platform atau it@liepaja.lv. \"Finansiāla atlīdzība par atrastu ievainojamību netiek piedāvāta.\" Aturan melarang akses melebihi bukti, modifikasi/penghapusan data, DoS dan social engineering; pengujian diizinkan tetapi tidak ada kalimat pembebasan hukum eksplisit."
+    }
+  },
+  {
+    "id": "lv-lumii-latvian-university-institute-of-mathematics-and-computer-scie",
+    "name": "LUMII (Latvian University Institute of Mathematics and Computer Science)",
+    "country_code": "LV",
+    "category": "university",
+    "official_url": "https://cvd.cert.lv/programs/view/113",
+    "policy_url": "https://cvd.cert.lv/programs/view/113",
+    "contact_url": null,
+    "contact_email": "cert@cert.lv",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvd.cert.lv"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official cvd.cert.lv program; any registered or unregistered researcher may test the listed scope (sigmanet.lv, *.lumii.lv) while active. Reports via platform or cert@cert.lv. No reward or recognition stated; standard prohibitions (no data misuse, DoS, social engineering, public disclosure before remediation).",
+      "id": "Program resmi cvd.cert.lv; peneliti terdaftar maupun tidak terdaftar boleh menguji cakupan yang tercantum (sigmanet.lv, *.lumii.lv) selama aktif. Laporan via platform atau cert@cert.lv. Tidak ada hadiah atau pengakuan yang dinyatakan; larangan standar (penyalahgunaan data, DoS, social engineering, pengungkapan publik sebelum perbaikan)."
+    }
+  },
+  {
+    "id": "lv-nic-lv-lv-registry",
+    "name": "NIC.LV; .lv registry",
+    "country_code": "LV",
+    "category": "company",
+    "official_url": "https://www.nic.lv/en/nic-vulnerability-reporting-procedure",
+    "policy_url": "https://www.nic.lv/en/nic-vulnerability-reporting-procedure",
+    "contact_url": null,
+    "contact_email": "security@nic.lv",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nic.lv"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Domain registry security contact; vulnerability reporting channel; operational infrastructure protection.",
+      "id": "Kontak keamanan registry domain; kanal pelaporan kerentanan; perlindungan infrastruktur operasional."
+    }
+  },
+  {
+    "id": "lv-ropa-i-municipality",
+    "name": "Ropaži Municipality",
+    "country_code": "LV",
+    "category": "subnational_government",
+    "official_url": "https://cvd.cert.lv/programs/view/23",
+    "policy_url": "https://cvd.cert.lv/programs/view/23",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvd.cert.lv"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official cvd.cert.lv program covering ropazi.lv, the \"Ropažu novads\" mobile app, Ulbroka secondary school site and other municipal resources. \"Finansiāla atlīdzība ... šobrīd netiek piedāvāta.\" Positive publicity/support after remediation may be provided on request.",
+      "id": "Program resmi cvd.cert.lv yang mencakup ropazi.lv, aplikasi mobile \"Ropažu novads\", situs sekolah menengah Ulbroka, dan sumber daya kotamadya lain. \"Finansiāla atlīdzība ... šobrīd netiek piedāvāta.\" Publisitas/dukungan positif setelah perbaikan dapat diberikan atas permintaan."
+    }
+  }
+]

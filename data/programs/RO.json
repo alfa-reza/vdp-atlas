@@ -1,0 +1,185 @@
+[
+  {
+    "id": "ro-banca-transilvania",
+    "name": "Banca Transilvania",
+    "country_code": "RO",
+    "category": "company",
+    "official_url": "https://www.bancatransilvania.ro/responsible-disclosure-policy",
+    "policy_url": "https://www.bancatransilvania.ro/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bancatransilvania.ro"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RO"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Largest Romanian bank; scope = services in AS34184 and AS34358; 60-day fix commitment; PGP key 0x6F077A29C359A429. No participant limit.",
+      "id": "Bank terbesar Rumania; ruang lingkup layanan di AS34184 dan AS34358; komitmen perbaikan 60 hari; kunci PGP 0x6F077A29C359A429. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "ro-dnsc",
+    "name": "DNSC",
+    "country_code": "RO",
+    "category": "national_government",
+    "official_url": "https://pnrisc.dnsc.ro",
+    "policy_url": "https://pnrisc.dnsc.ro",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pnrisc.dnsc.ro"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism.",
+      "id": "Kontak Direktorat Nasional Keamanan Siber; kanal koordinasi kerentanan; mekanisme pelaporan operasional."
+    }
+  },
+  {
+    "id": "ro-dsp-bihor-direc-ia-de-s-n-tate-public-bihor",
+    "name": "DSP Bihor; Direcția de Sănătate Publică Bihor",
+    "country_code": "RO",
+    "category": "passive_channel",
+    "official_url": "https://app.dspbihor.gov.ro",
+    "policy_url": "https://app.dspbihor.gov.ro",
+    "contact_url": null,
+    "contact_email": "admin@citymanager.online",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "app.dspbihor.gov.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "unknown; county public-health directorate security.txt pointing to a vendor contact (admin@citymanager.online); verify it is an official channel before sending details; passive-findings channel",
+      "id": "tidak diketahui; security.txt direktorat kesehatan masyarakat kabupaten yang menunjuk kontak vendor (admin@citymanager.online); verifikasi sebagai kanal resmi sebelum mengirim detail; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ro-growee",
+    "name": "Growee",
+    "country_code": "RO",
+    "category": "company",
+    "official_url": "https://growee.ai/trust",
+    "policy_url": "https://growee.ai/trust",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "growee.ai"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discovery credit on request; cross-tenant/RBAC targets; very low competition",
+      "id": "kredit penemuan atas permintaan; target cross-tenant/RBAC; kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "ro-vital-s-a",
+    "name": "VITAL S.A.",
+    "country_code": "RO",
+    "category": "company",
+    "official_url": "https://www.vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati",
+    "policy_url": "https://www.vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vitalmm.ro"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Water and sewerage utility, Baia Mare. Acknowledgment within 7 calendar days, updates every 30 days, 90-day disclosure. Reports may also go to DNSC (anonymity on request). Do NOT test water/SCADA installations or offices. No participant limit.",
+      "id": "Utilitas air dan sanitasi, Baia Mare. Konfirmasi 7 hari kalender, pembaruan tiap 30 hari, pengungkapan 90 hari. Laporan juga bisa ke DNSC (anonim atas permintaan). JANGAN uji instalasi air/SCADA atau kantor. Tanpa batas peserta."
+    }
+  }
+]

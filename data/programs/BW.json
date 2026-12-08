@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bw-botswana-csirt",
+    "name": "Botswana-CSIRT",
+    "country_code": "BW",
+    "category": "passive_channel",
+    "official_url": "https://www.cirt.org.bw/services",
+    "policy_url": "https://www.cirt.org.bw/services",
+    "contact_url": null,
+    "contact_email": "security@cirt.org.bw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cirt.org.bw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; FIRST member; vulnerability monitoring service, security@cirt.org.bw; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; anggota FIRST; layanan pemantauan kerentanan, security@cirt.org.bw; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "bw-kyc-me-co-bw",
+    "name": "KYC.me.co.bw",
+    "country_code": "BW",
+    "category": "passive_channel",
+    "official_url": "https://kyc.me.co.bw/security",
+    "policy_url": "https://kyc.me.co.bw/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kyc.me.co.bw"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; KYC platform; ⚠️ sensitive identity data; passive findings only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; platform KYC; ⚠️ data identitas sensitif; temuan pasif saja; kanal temuan pasif"
+    }
+  }
+]

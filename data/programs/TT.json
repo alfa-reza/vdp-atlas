@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tt-tt-csirt",
+    "name": "TT-CSIRT",
+    "country_code": "TT",
+    "category": "passive_channel",
+    "official_url": "https://ttcsirt.gov.tt/",
+    "policy_url": "https://ttcsirt.gov.tt/",
+    "contact_url": null,
+    "contact_email": "contacts@ttcsirt.gov.tt",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ttcsirt.gov.tt"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; contacts@ttcsirt.gov.tt",
+      "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; contacts@ttcsirt.gov.tt"
+    }
+  }
+]

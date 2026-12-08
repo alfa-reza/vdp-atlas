@@ -1,0 +1,77 @@
+[
+  {
+    "id": "tz-tz-cert",
+    "name": "TZ-CERT",
+    "country_code": "TZ",
+    "category": "passive_channel",
+    "official_url": "https://tzcert.go.tz",
+    "policy_url": "https://tzcert.go.tz",
+    "contact_url": null,
+    "contact_email": "incidents@tzcert.go.tz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tzcert.go.tz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incidents@tzcert.go.tz with \"Report Incident\" feature; passive-findings channel. Also publishes weekly honeypot reports on tzcert.go.tz.",
+      "id": "tanpa pengakuan yang dijanjikan; incidents@tzcert.go.tz dengan fitur \"Report Incident\"; kanal temuan pasif. Juga menerbitkan laporan honeypot mingguan di tzcert.go.tz."
+    }
+  },
+  {
+    "id": "tz-vodacom-tanzania-bug-bounty",
+    "name": "Vodacom Tanzania Bug Bounty",
+    "country_code": "TZ",
+    "category": "company",
+    "official_url": "https://www.vodacom.co.tz/bug-bounty",
+    "policy_url": "https://www.vodacom.co.tz/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vodacom.co.tz"
+    ],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "amounts not published; HackerOne payout",
+      "id": "nominal tidak dipublikasikan (pembayaran HackerOne)"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vodacom Tanzania PLC. Rules prohibit third-party attacks, social engineering, DoS, physical attacks, spam; one vulnerability per report; use own/test accounts or accounts with written consent; no public sharing before agreement. Vodacom may share severity, payout and researcher ID with HackerOne for payouts, so international payout through HackerOne is possible. No participant limit stated.",
+      "id": "Vodacom Tanzania PLC. Rules prohibit third-party attacks, social engineering, DoS, physical attacks, spam; one vulnerability per report; use own/test accounts or accounts with written consent; no public sharing before agreement. Vodacom may share severity, payout and researcher ID with HackerOne for payouts, so international payout through HackerOne is possible. No participant limit stated."
+    }
+  }
+]

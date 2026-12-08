@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mm-mmcert",
+    "name": "mmCERT",
+    "country_code": "MM",
+    "category": "passive_channel",
+    "official_url": "https://www.mmcert.org.mm",
+    "policy_url": "https://www.mmcert.org.mm",
+    "contact_url": null,
+    "contact_email": "incident@mmcert.org.mm",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mmcert.org.mm"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incident@mmcert.org.mm; passive findings only; active testing of Myanmar government systems not recommended; official site requires direct browser verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; incident@mmcert.org.mm; temuan pasif saja; pengujian aktif sistem pemerintah Myanmar tidak direkomendasikan; URL resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "mm-wave-mobile-money",
+    "name": "Wave Mobile Money",
+    "country_code": "MM",
+    "category": "company",
+    "official_url": "https://www.wave.com/en/security/responsible_disclosure/index.html",
+    "policy_url": "https://www.wave.com/en/security/responsible_disclosure/index.html",
+    "contact_url": null,
+    "contact_email": "security@wave.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ave.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no Hall of Fame promised; request written acknowledgment; ack ≤3 workdays; anonymous reports + PGP accepted; security@wave.com; Myanmar context; test strictly inside the written scope, minimal PoC, never touch government systems",
+      "id": "tanpa Hall of Fame yang dijanjikan; minta pengakuan tertulis; akui ≤3 hari kerja; laporan anonim + PGP diterima; security@wave.com; konteks Myanmar; uji ketat di dalam cakupan tertulis, PoC minimal, jangan sentuh sistem pemerintah"
+    }
+  }
+]

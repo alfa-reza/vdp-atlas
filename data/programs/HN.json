@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hn-csirt-unah-universidad-nacional-aut-noma-de-honduras",
+    "name": "CSIRT-UNAH (Universidad Nacional Autónoma de Honduras)",
+    "country_code": "HN",
+    "category": "passive_channel",
+    "official_url": "https://csirt.unah.edu.hn/",
+    "policy_url": "https://csirt.unah.edu.hn/",
+    "contact_url": null,
+    "contact_email": "csirt@unah.edu.hn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.unah.edu.hn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University CSIRT under the Technology Management Directorate. Incidents are reported from the institutional email; the report page (https://csirt.unah.edu.hn/reporte-de-incidente/) offers an alternative path for those without email access. Contact: csirt@unah.edu.hn, +504 2216-3043 ext. 100117. No VDP terms or safe harbor.",
+      "id": "CSIRT universitas di bawah Direktorat Manajemen Teknologi. Insiden dilaporkan dari email institusional; halaman laporan (https://csirt.unah.edu.hn/reporte-de-incidente/) menyediakan jalur alternatif bagi yang tidak punya akses email. Kontak: csirt@unah.edu.hn, +504 2216-3043 ext. 100117. Tidak ada ketentuan VDP atau safe harbor."
+    }
+  }
+]

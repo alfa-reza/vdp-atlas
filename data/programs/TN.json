@@ -1,0 +1,295 @@
+[
+  {
+    "id": "tn-go2-tn",
+    "name": "go2.tn",
+    "country_code": "TN",
+    "category": "passive_channel",
+    "official_url": "https://www.go2.tn/security",
+    "policy_url": "https://www.go2.tn/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "go2.tn"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; contact form only, no direct security email found; URL-shortener surface (open-redirect abuse, link IDOR, preview SSRF)",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; hanya form kontak, email keamanan langsung tidak ditemukan; permukaan pemendek URL (open-redirect abuse, IDOR link, SSRF preview)"
+    }
+  },
+  {
+    "id": "tn-idaraty-vulnerability-disclosure-program",
+    "name": "Idaraty Vulnerability Disclosure Program",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure",
+    "policy_url": "https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "idaraty.tn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tunisian e-government services operator. No automated scanning/testing; no physical tests, social engineering, phishing, DoS or resource exhaustion. Acknowledges reports within 2 business days and keeps reporters informed. No geographic restriction stated.",
+      "id": "Tunisian e-government services operator. No automated scanning/testing; no physical tests, social engineering, phishing, DoS or resource exhaustion. Acknowledges reports within 2 business days and keeps reporters informed. No geographic restriction stated."
+    }
+  },
+  {
+    "id": "tn-jortia",
+    "name": "JORTIA",
+    "country_code": "TN",
+    "category": "passive_channel",
+    "official_url": "https://jortia.tn/cgu",
+    "policy_url": "https://jortia.tn/cgu",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jortia.tn"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing; ⚠️ décret-loi 2022-54 criminalizes unauthorized access",
+      "id": "pengakuan belum terverifikasi; ack 72 jam per snippet indeks; halaman kebijakan dirender JS; verifikasi live sebelum pengujian apa pun; ⚠️ décret-loi 2022-54 mengkriminalisasi akses tanpa otorisasi"
+    }
+  },
+  {
+    "id": "tn-mynthism",
+    "name": "MYNTHISM",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://mynthism.vercel.app/security",
+    "policy_url": "https://mynthism.vercel.app/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mynthism.vercel.app"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public credit with permission after fix; ack 48h; very small/new org (Vercel + Gmail); limited public credit weight",
+      "id": "kredit publik dengan izin setelah perbaikan; ack 48 jam; organisasi sangat kecil/baru (Vercel + Gmail); nilai kredit publik terbatas"
+    }
+  },
+  {
+    "id": "tn-ooredoo-tunisia-security-report",
+    "name": "Ooredoo Tunisia Security Report",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://espaceclient.ooredoo.tn/public/security-report",
+    "policy_url": "https://espaceclient.ooredoo.tn/public/security-report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "espaceclient.ooredoo.tn"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Telecommunications provider security report channel; vulnerability disclosure contact; operational security handling.",
+      "id": "Kanal laporan keamanan penyedia telekomunikasi; kontak pengungkapan kerentanan; penanganan keamanan operasional."
+    }
+  },
+  {
+    "id": "tn-saraf-tn",
+    "name": "Saraf.tn",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://www.saraf.tn/en/responsible-disclosure",
+    "policy_url": "https://www.saraf.tn/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "saraf.tn"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Tunisian digital services platform contact; security reporting channel; operational vulnerability handling.",
+      "id": "Kontak platform layanan digital Tunisia; kanal pelaporan keamanan; penanganan kerentanan operasional."
+    }
+  },
+  {
+    "id": "tn-tuncert-ancs",
+    "name": "tunCERT / ANCS",
+    "country_code": "TN",
+    "category": "passive_channel",
+    "official_url": "https://www.ancs.tn/fr/tuncert",
+    "policy_url": "https://www.ancs.tn/fr/tuncert",
+    "contact_url": null,
+    "contact_email": "incident@ancs.tn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ancs.tn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incident@ancs.tn / assistance@ancs.tn; ⚠️ décret-loi 2022-54; passive findings only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; incident@ancs.tn / assistance@ancs.tn; ⚠️ décret-loi 2022-54; temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "tn-tunicyberlabs-responsible-disclosure",
+    "name": "TuniCyberLabs Responsible Disclosure",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://tunicyberlabs.com/ar/legal/responsible-disclosure",
+    "policy_url": "https://tunicyberlabs.com/ar/legal/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tunicyberlabs.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated.",
+      "id": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated."
+    }
+  }
+]

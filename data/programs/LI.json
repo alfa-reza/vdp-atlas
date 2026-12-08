@@ -1,0 +1,40 @@
+[
+  {
+    "id": "li-llv-liechtenstein-vdp",
+    "name": "LLV Liechtenstein VDP",
+    "country_code": "LI",
+    "category": "subnational_government",
+    "official_url": "https://app.gobugfree.com/public/engagements/llv/llv-vdp",
+    "policy_url": "https://app.gobugfree.com/public/engagements/llv/llv-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "app.gobugfree.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "GObugfree platform terms provide safe harbor for good faith research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Explicitly unpaid; platform recognition; scope includes eID.li.",
+      "id": "Terbuka untuk peneliti internasional. Secara eksplisit tidak dibayar; pengakuan platform; cakupan termasuk eID.li."
+    }
+  }
+]

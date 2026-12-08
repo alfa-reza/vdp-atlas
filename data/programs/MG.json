@@ -1,0 +1,39 @@
+[
+  {
+    "id": "mg-cirt-mg",
+    "name": "CIRT-MG",
+    "country_code": "MG",
+    "category": "national_government",
+    "official_url": "https://www.cirt.gov.mg/rfc2350",
+    "policy_url": "https://www.cirt.gov.mg/rfc2350",
+    "contact_url": null,
+    "contact_email": "incident@cirt.mg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cirt.gov.mg"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 2350 profile (v1.0, Mar 2026) lists a proactive vulnerability-disclosure coordination service between security researchers and publishers/operators; report via https://www.cirt.mg/signaler or incident@cirt.mg; constituency is Madagascar institutions/operators/citizens, no explicit nationality bar for researchers",
+      "id": "profil RFC 2350 (v1.0, Mar 2026) mencantumkan layanan proaktif koordinasi disclosure kerentanan antara peneliti keamanan dan penerbit/operator; lapor via https://www.cirt.mg/signaler atau incident@cirt.mg; konstituensi institusi/operator/warga Madagaskar, tanpa batasan kewarganegaraan eksplisit bagi peneliti"
+    }
+  }
+]

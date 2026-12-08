@@ -1,0 +1,259 @@
+[
+  {
+    "id": "fi-aktia-bank",
+    "name": "Aktia Bank",
+    "country_code": "FI",
+    "category": "company",
+    "official_url": "https://www.aktia.fi/security.txt",
+    "policy_url": "https://www.aktia.fi/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aktia.fi"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish bank/asset manager/insurer. SLA: first response 2 business days, triage 2 business days. Duplicates: first fully reproducible report wins. No participant limit.",
+      "id": "Bank/manajer aset/asuransi Finlandia. SLA: respons pertama 2 hari kerja, triase 2 hari kerja. Duplikat: laporan pertama yang sepenuhnya reproducible menang. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "fi-helsinki",
+    "name": "Helsinki",
+    "country_code": "FI",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kaskotietoturvatilanne@hel.fi",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found",
+      "id": "Terbuka untuk peneliti internasional. contact-only; temuan pasif. csirt@hel.fi yang sebelumnya tercantum tidak terkonfirmasi di hel.fi; alamat resmi situasi keamanan informasi kota adalah kaskotietoturvatilanne@hel.fi (perlindungan data: tietosuoja@hel.fi). https://www.hel.fi/data-breach ditujukan bagi korban kebocoran data, bukan peneliti; tidak ada halaman keamanan peneliti publik"
+    }
+  },
+  {
+    "id": "fi-ncsc-fi-vulnerability-coordination",
+    "name": "NCSC-FI Vulnerability Coordination",
+    "country_code": "FI",
+    "category": "national_government",
+    "official_url": "https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability",
+    "policy_url": "https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability",
+    "contact_url": null,
+    "contact_email": "VulnCoord@traficom.fi",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kyberturvallisuuskeskus.fi"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. formal vulnerability-coordination service (Traficom/NCSC-FI): report here when the service owner has no channel, does not respond, or you want anonymity; NCSC-FI helps find the right contacts and coordinates handling; free e-service \"Report vulnerabilities\"; VulnCoord@traficom.fi (PGP); no safe harbor; stop testing once a vulnerability is confirmed and follow the target organisation's own program",
+      "id": "Terbuka untuk peneliti internasional. layanan koordinasi kerentanan formal (Traficom/NCSC-FI): lapor ke sini bila pemilik layanan tidak punya kanal, tidak merespons, atau Anda ingin anonim; NCSC-FI membantu menemukan kontak yang tepat dan mengoordinasikan penanganan; e-service gratis \"Report vulnerabilities\"; VulnCoord@traficom.fi (PGP); tanpa safe harbor; berhenti menguji begitu kerentanan terkonfirmasi dan ikuti program organisasi target"
+    }
+  },
+  {
+    "id": "fi-tampere-university",
+    "name": "Tampere University",
+    "country_code": "FI",
+    "category": "passive_channel",
+    "official_url": "https://www.tuni.fi/.well-known/security.txt",
+    "policy_url": "https://www.tuni.fi/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "sec-report@tuni.fi",
+    "securitytxt_url": "https://www.tuni.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tuni.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact sec-report@tuni.fi with PGP key; the file's Expires date has passed, so the contact may be stale. No policy or testing permission in the file.",
+      "id": "Kontak sec-report@tuni.fi dengan kunci PGP; tanggal Expires telah lewat, jadi kontak mungkin sudah usang. Tidak ada kebijakan atau izin pengujian di file tersebut."
+    }
+  },
+  {
+    "id": "fi-university-of-helsinki",
+    "name": "University of Helsinki",
+    "country_code": "FI",
+    "category": "passive_channel",
+    "official_url": "https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations",
+    "policy_url": "https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations",
+    "contact_url": null,
+    "contact_email": "tietoturva@helsinki.fi",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "helsinki.fi"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FI"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; outsiders explicitly expected to report security deviations (tietoturva@helsinki.fi)",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan terjanji; kanal temuan pasif; pihak luar eksplisit diharapkan melapor deviasi keamanan (tietoturva@helsinki.fi)"
+    }
+  },
+  {
+    "id": "fi-university-of-turku",
+    "name": "University of Turku",
+    "country_code": "FI",
+    "category": "passive_channel",
+    "official_url": "https://security.utu.fi/",
+    "policy_url": "https://security.utu.fi/",
+    "contact_url": null,
+    "contact_email": "security@utu.fi",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.utu.fi"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Public acknowledgements page (https://security.utu.fi/acknowledgements.html) credits researchers by year (2023-2025), so recognition exists in practice, but no testing rules or legal safe-harbor text are published.",
+      "id": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Halaman ucapan terima kasih publik (https://security.utu.fi/acknowledgements.html) mencantumkan peneliti per tahun (2023-2025), jadi pengakuan ada dalam praktik, tetapi tidak ada aturan pengujian atau teks safe harbor hukum yang dipublikasikan."
+    }
+  },
+  {
+    "id": "fi-verisure",
+    "name": "Verisure",
+    "country_code": "FI",
+    "category": "company",
+    "official_url": "https://www.verisure.fi/responsible-disclosure-policy",
+    "policy_url": "https://www.verisure.fi/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "verisure.fi"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Home-alarm/monitoring company operating in several European countries. No participant limit stated.",
+      "id": "Perusahaan alarm/pemantauan rumah yang beroperasi di beberapa negara Eropa. Tidak ada batas peserta."
+    }
+  }
+]

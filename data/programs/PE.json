@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pe-cnsd",
+    "name": "CNSD",
+    "country_code": "PE",
+    "category": "passive_channel",
+    "official_url": "https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital",
+    "policy_url": "https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital",
+    "contact_url": null,
+    "contact_email": "incidentes@cnsd.gob.pe",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gob.pe"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Center for Digital Security coordination channel; vulnerability reporting contact; operational security coordination.",
+      "id": "Kanal koordinasi Pusat Keamanan Digital Nasional; kontak pelaporan kerentanan; koordinasi keamanan operasional."
+    }
+  },
+  {
+    "id": "pe-elot-lotobola",
+    "name": "ELOT / LotoBola",
+    "country_code": "PE",
+    "category": "company",
+    "official_url": "https://lotobola.com.pe/soporte/politica-divulgacion-responsable",
+    "policy_url": "https://lotobola.com.pe/soporte/politica-divulgacion-responsable",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lotobola.com.pe"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lottery and digital services security contact; vulnerability reporting channel; operational security handling.",
+      "id": "Kontak keamanan layanan lotre dan digital; kanal pelaporan kerentanan; penanganan keamanan operasional."
+    }
+  },
+  {
+    "id": "pe-koana",
+    "name": "Koana",
+    "country_code": "PE",
+    "category": "company",
+    "official_url": "https://www.koana.fit/security",
+    "policy_url": "https://www.koana.fit/security",
+    "contact_url": null,
+    "contact_email": "security@koana.fit",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "koana.fit"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "request written credit; good-faith non-litigation promise; security@koana.fit",
+      "id": "minta kredit tertulis; janji non-litigasi iktikad baik; security@koana.fit"
+    }
+  },
+  {
+    "id": "pe-piloto",
+    "name": "Piloto",
+    "country_code": "PE",
+    "category": "company",
+    "official_url": "https://www.piloto.pe/seguridad",
+    "policy_url": "https://www.piloto.pe/seguridad",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "piloto.pe"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame; response <72h promised, but safe harbor and exact channel unconfirmed in writing; permission-first: confirm both before active testing; clinical data, minimal PoC only",
+      "id": "Hall of Fame; respons <72 jam dijanjikan, tetapi safe harbor dan kanal persis belum terkonfirmasi tertulis; permission-first: konfirmasi keduanya sebelum pengujian aktif; data klinis, PoC minimal saja"
+    }
+  }
+]

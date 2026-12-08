@@ -1,0 +1,39 @@
+[
+  {
+    "id": "me-cirt-me-government-cirt",
+    "name": "CIRT.ME / Government CIRT",
+    "country_code": "ME",
+    "category": "passive_channel",
+    "official_url": "https://www.gov.me/cirt",
+    "policy_url": "https://www.gov.me/cirt",
+    "contact_url": null,
+    "contact_email": "kontakt@cirt.me",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.me"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; public incident form + kontakt@cirt.me; government states 170 systems security-checked in the past year; real responsiveness signal; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; formulir insiden publik + kontakt@cirt.me; pemerintah menyatakan 170 sistem diperiksa keamanannya setahun terakhir; sinyal responsivitas nyata; kanal temuan pasif"
+    }
+  }
+]

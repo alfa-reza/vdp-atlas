@@ -1,0 +1,332 @@
+[
+  {
+    "id": "np-devs-nepal-gurkha-sdoc-security-hall-of-fame",
+    "name": "Devs Nepal / Gurkha SDOC Security Hall of Fame",
+    "country_code": "NP",
+    "category": "national_government",
+    "official_url": "https://gurkha.sdoc.online/security/hall-of-fame",
+    "policy_url": "https://gurkha.sdoc.online/security/hall-of-fame",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gurkha.sdoc.online"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "leaderboard"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. government-backed (OPMCM) VDP welcoming good-faith research from anyone, with explicit safe harbor (\"we will not initiate or recommend any legal action\" for policy-compliant efforts); public Hall of Fame + points leaderboard; scope limited to the pmdevcore.gov.np platform (+ API/agent/Gitea); ack ≤3 workdays, triage ≤7; verify anonymous reporting path live (policy allows anonymous, /report mentions sign-in)",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame publik + leaderboard poin; didukung pemerintah (OPMCM), ±50 submission tertriase Jul 2026; siapa pun (peneliti keamanan, ethical hacker, warga biasa) boleh melaporkan; target adalah aplikasi web pmdevcore.gov.np; safe harbor tertulis (tak ada tuntutan hukum atas riset beritikad baik dalam aturan); verifikasi jalur laporan anonim secara langsung"
+    }
+  },
+  {
+    "id": "np-ip-sewa",
+    "name": "IP Sewa",
+    "country_code": "NP",
+    "category": "passive_channel",
+    "official_url": "https://ipsewa.com/security",
+    "policy_url": "https://ipsewa.com/security",
+    "contact_url": null,
+    "contact_email": "info@ipsewa.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ipsewa.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unconfirmed; legal-tech platform, policy reviewed 20 Nov 2026; read the full page for safe harbor/recognition before active testing; client portal own-account only, payment gateways out of scope; info@ipsewa.com",
+      "id": "pengakuan belum terkonfirmasi; platform legal-tech, kebijakan ditinjau 20 Nov 2026; baca halaman penuh soal safe harbor/pengakuan sebelum pengujian aktif; portal klien hanya akun sendiri, gateway pembayaran di luar cakupan; info@ipsewa.com"
+    }
+  },
+  {
+    "id": "np-madhesh-province",
+    "name": "Madhesh Province",
+    "country_code": "NP",
+    "category": "passive_channel",
+    "official_url": "https://p2.gov.np/.well-known/security.txt",
+    "policy_url": "https://p2.gov.np/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://p2.gov.np/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "p2.gov.np"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "only Nepali province with an official contact; passive findings only",
+      "id": "satu-satunya provinsi Nepal berkontak resmi; temuan pasif saja"
+    }
+  },
+  {
+    "id": "np-nagarik-app-helpdesk",
+    "name": "Nagarik App helpdesk",
+    "country_code": "NP",
+    "category": "passive_channel",
+    "official_url": "https://nagarikapp.gov.np/.well-known/security.txt",
+    "policy_url": "https://nagarikapp.gov.np/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "helpdesk@nagarikapp.gov.np",
+    "securitytxt_url": "https://nagarikapp.gov.np/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nagarikapp.gov.np"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "np-national-cyber-security-center-ncsc-contact-channel",
+    "name": "National Cyber Security Center (NCSC) contact channel",
+    "country_code": "NP",
+    "category": "passive_channel",
+    "official_url": "https://ncsc.gov.np/contact-us/",
+    "policy_url": "https://ncsc.gov.np/contact-us/",
+    "contact_url": null,
+    "contact_email": "info@ncsc.gov.np",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.gov.np"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories.",
+      "id": "NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory."
+    }
+  },
+  {
+    "id": "np-skillshikshya",
+    "name": "SkillShikshya",
+    "country_code": "NP",
+    "category": "company",
+    "official_url": "https://platform.encryptsec.com/programs/skillshikshya",
+    "policy_url": "https://platform.encryptsec.com/programs/skillshikshya",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "platform.encryptsec.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "credit + swag; 0-day median triage; 10 researchers, 3 reports",
+      "id": "kredit + swag; median triase 0 hari; 10 peneliti, 3 laporan"
+    }
+  },
+  {
+    "id": "np-stockyatra",
+    "name": "StockYatra",
+    "country_code": "NP",
+    "category": "company",
+    "official_url": "https://www.stockyatra.com/legal/responsible-disclosure",
+    "policy_url": "https://www.stockyatra.com/legal/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@stockyatra.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stockyatra.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unconfirmed; policy v1.0 (Aug 2026) with a dedicated Safe Harbour chapter; paper-trading simulator; no real money at stake, safest practice target at check time; security@stockyatra.com",
+      "id": "pengakuan belum terkonfirmasi; kebijakan v1.0 (Agu 2026) dengan bab Safe Harbour tersendiri; simulator paper-trading; tanpa uang riil, target latihan paling aman saat pengecekan; security@stockyatra.com"
+    }
+  },
+  {
+    "id": "np-techpsc",
+    "name": "TechPSC",
+    "country_code": "NP",
+    "category": "company",
+    "official_url": "https://techpsc.com/hall-of-fame/",
+    "policy_url": "https://techpsc.com/hall-of-fame/",
+    "contact_url": null,
+    "contact_email": "official@techpsc.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "techpsc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame with only 3 names (2026); \"recognition, not bounty\"; scope: Android app com.techpsc.nepal + web; get written safe-harbor confirmation before active testing; official@techpsc.com",
+      "id": "Hall of Fame baru 3 nama (2026); \"recognition, not bounty\"; cakupan: aplikasi Android com.techpsc.nepal + web; minta konfirmasi safe harbor tertulis sebelum pengujian aktif; official@techpsc.com"
+    }
+  },
+  {
+    "id": "np-yatra-for-fun",
+    "name": "Yatra For Fun",
+    "country_code": "NP",
+    "category": "company",
+    "official_url": "https://yatraforfun.com/security",
+    "policy_url": "https://yatraforfun.com/security",
+    "contact_url": null,
+    "contact_email": "security@yatraforfun.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yatraforfun.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unconfirmed; ask for credit when reporting; safe harbour grounded in ISO 29147/30111; ack ≤24h, 24×7 inbox; security@yatraforfun.com",
+      "id": "pengakuan belum terkonfirmasi; minta kredit saat melapor; safe harbour berlandaskan ISO 29147/30111; akui ≤24 jam, inbox 24×7; security@yatraforfun.com"
+    }
+  }
+]

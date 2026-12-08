@@ -1,0 +1,75 @@
+[
+  {
+    "id": "ee-cert-ee-ria",
+    "name": "CERT-EE / RIA",
+    "country_code": "EE",
+    "category": "national_government",
+    "official_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
+    "policy_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
+    "contact_url": null,
+    "contact_email": "cert@cert.ee",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ria.ee"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (NIS2, ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/researcher protection) live before active testing",
+      "id": "Terbuka untuk peneliti internasional. CERT-EE (di bawah RIA) adalah koordinator CVD nasional terdesignasi Estonia (NIS2, daftar ENISA Sep 2026) dan CSIRT .ee; cert@cert.ee 24/7 (PGP); verifikasi halaman kebijakan CVD publik terperinci (scope/tenggat/perlindungan peneliti) secara langsung sebelum uji aktif"
+    }
+  },
+  {
+    "id": "ee-omnios-vultax",
+    "name": "OmniOS / VulTax",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://bugbounty.fyi/programs/vultax-com",
+    "policy_url": "https://bugbounty.fyi/programs/vultax-com",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.fyi"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Full safe harbor (bugbounty.fyi): If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VulTax bug bounty program featuring explicit safe harbor terms and researcher thanks.",
+      "id": "Program bug bounty VulTax yang menampilkan ketentuan safe harbor eksplisit dan ucapan terima kasih."
+    }
+  }
+]

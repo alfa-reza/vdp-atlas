@@ -1,0 +1,76 @@
+[
+  {
+    "id": "sy-cybersyria",
+    "name": "CyberSyria",
+    "country_code": "SY",
+    "category": "company",
+    "official_url": "https://cybersyria.org/en/security/",
+    "policy_url": "https://cybersyria.org/en/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cybersyria.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Civil-society organization, not a government body. Scope: cybersyria.org and subdomains, its own infrastructure, and provider misconfigurations belonging to it. Third-party services, DoS, social engineering and raw scanner output are excluded. No SLA stated. No participant limit. No AI rules stated.",
+      "id": "Organisasi masyarakat sipil, bukan lembaga pemerintah. Cakupan: cybersyria.org dan subdomain, infrastruktur sendiri, serta salah konfigurasi penyedia miliknya. Layanan pihak ketiga, DoS, rekayasa sosial dan keluaran scanner mentah dikecualikan. Tanpa SLA. Tanpa batas peserta. Belum ada aturan AI."
+    }
+  },
+  {
+    "id": "sy-nans-information-security-center",
+    "name": "NANS Information Security Center",
+    "country_code": "SY",
+    "category": "passive_channel",
+    "official_url": "https://www.nans.gov.sy/en/department/information_security_center",
+    "policy_url": "https://www.nans.gov.sy/en/department/information_security_center",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nans.gov.sy"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Syrian government network agency; it sells security scanning/pen-testing services and runs an incident centre, not a VDP. No disclosure policy or safe harbour. Wartime and legal-risk caution: contact only, never test. CyberSyria is the only Syrian entry with a written policy.",
+      "id": "Badan jaringan pemerintah Suriah; menjual layanan pemindaian/uji penetrasi dan menjalankan pusat insiden, bukan VDP. Tanpa kebijakan pengungkapan atau safe harbor. Waspada perang dan risiko hukum: hanya kontak, jangan menguji. CyberSyria satu-satunya entri Suriah dengan kebijakan tertulis."
+    }
+  }
+]

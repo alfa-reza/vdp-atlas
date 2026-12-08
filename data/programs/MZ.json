@@ -1,0 +1,146 @@
+[
+  {
+    "id": "mz-csirt-gov",
+    "name": "CSIRT.GOV",
+    "country_code": "MZ",
+    "category": "passive_channel",
+    "official_url": "https://csirt.gov.mz",
+    "policy_url": "https://csirt.gov.mz",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.gov.mz"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact.",
+      "id": "Kanal pelaporan CSIRT pemerintah; kontak respons insiden siber nasional; kontak operasional aman."
+    }
+  },
+  {
+    "id": "mz-inhaca-municipality",
+    "name": "Inhaca Municipality",
+    "country_code": "MZ",
+    "category": "passive_channel",
+    "official_url": "https://cminsaca.gov.mz/.well-known/security.txt",
+    "policy_url": "https://cminsaca.gov.mz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://cminsaca.gov.mz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cminsaca.gov.mz"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; municipal security.txt with Gmail contact (verify live); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt munisipal berkontak Gmail (verifikasi live); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "mz-ncsirt-mz-intic",
+    "name": "nCSIRT.Mz / INTIC",
+    "country_code": "MZ",
+    "category": "passive_channel",
+    "official_url": "http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf",
+    "policy_url": "http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf",
+    "contact_url": null,
+    "contact_email": "reportar@csirt.mz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsirt.mz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "national CSIRT (INTIC) RFC 2350 profile: incident coordination for state entities/critical infrastructure, incident notifications to reportar@csirt.mz; \"Vulnerável\" is only an incident type; no vulnerability-disclosure coordination service or safe harbor; passive-findings channel",
+      "id": "profil RFC 2350 CSIRT nasional (INTIC): koordinasi respons insiden untuk entitas negara/infrastruktur kritis, notifikasi insiden ke reportar@csirt.mz; \"Vulnerável\" hanya salah satu tipe insiden; tanpa layanan koordinasi disclosure kerentanan atau safe harbor; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "mz-pemba-municipality",
+    "name": "Pemba Municipality",
+    "country_code": "MZ",
+    "category": "passive_channel",
+    "official_url": "https://cmcpemba.gov.mz/.well-known/security.txt",
+    "policy_url": "https://cmcpemba.gov.mz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://cmcpemba.gov.mz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cmcpemba.gov.mz"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; municipal security.txt with Gmail contact (aggregator-sourced, verify live); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; security.txt munisipal berkontak Gmail (sumber agregator, verifikasi live); kanal temuan pasif"
+    }
+  }
+]

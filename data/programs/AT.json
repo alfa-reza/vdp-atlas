@@ -1,0 +1,295 @@
+[
+  {
+    "id": "at-bb-group",
+    "name": "ÖBB Group",
+    "country_code": "AT",
+    "category": "company",
+    "official_url": "https://konzern.oebb.at/en/contact/informationssicherheit",
+    "policy_url": "https://konzern.oebb.at/en/contact/informationssicherheit",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "konzern.oebb.at"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian Federal Railways group. The page is the Security Operations Center reporting channel and asks that it be used only for security vulnerabilities/incidents, not customer service. No participant limit stated.",
+      "id": "Grup kereta api federal Austria. Halaman adalah kanal Security Operations Center; hanya untuk kerentanan/insiden keamanan, bukan layanan pelanggan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "at-land-nieder-sterreich",
+    "name": "Land Niederösterreich",
+    "country_code": "AT",
+    "category": "passive_channel",
+    "official_url": "https://noel.gv.at/.well-known/security.txt",
+    "policy_url": "https://noel.gv.at/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://noel.gv.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "noel.gv.at"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "contact-only; ⚠️ \"low-effort reports such as AI slop might be ignored\"; manual verification + visual PoC required",
+      "id": "contact-only; ⚠️ \"laporan usaha rendah seperti AI slop bisa diabaikan\"; verifikasi manual + PoC visual wajib"
+    }
+  },
+  {
+    "id": "at-land-ober-sterreich",
+    "name": "Land Oberösterreich",
+    "country_code": "AT",
+    "category": "passive_channel",
+    "official_url": "https://ooe.gv.at/.well-known/security.txt",
+    "policy_url": "https://ooe.gv.at/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "Security@ooe.gv.at",
+    "securitytxt_url": "https://ooe.gv.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ooe.gv.at"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security@ooe.gv.at; contact-only; passive findings",
+      "id": "Security@ooe.gv.at; contact-only; temuan pasif"
+    }
+  },
+  {
+    "id": "at-land-tirol",
+    "name": "Land Tirol",
+    "country_code": "AT",
+    "category": "passive_channel",
+    "official_url": "https://tirol.gv.at/.well-known/security.txt",
+    "policy_url": "https://tirol.gv.at/.well-known/security.txt",
+    "contact_url": "https://www.dvt.at/kontakt/",
+    "contact_email": null,
+    "securitytxt_url": "https://tirol.gv.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tirol.gv.at"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "via DVT; contact-only; passive findings",
+      "id": "via DVT; contact-only; temuan pasif"
+    }
+  },
+  {
+    "id": "at-oesd-sterreichische-staatsdruckerei",
+    "name": "OeSD; Österreichische Staatsdruckerei",
+    "country_code": "AT",
+    "category": "company",
+    "official_url": "https://www.staatsdruckerei.at/responsible-vulnerability/",
+    "policy_url": "https://www.staatsdruckerei.at/responsible-vulnerability/",
+    "contact_url": null,
+    "contact_email": "csirt@staatsdruckerei.at",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "staatsdruckerei.at"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition + symbolic gifts for qualified reports, no financial bounty; state printing house (identity documents); online services with a security.txt only, physical ID products out of scope; csirt@staatsdruckerei.at; first email must not include reproduction details; a secure channel is set up after",
+      "id": "pengakuan + hadiah simbolis untuk laporan berkualitas, tanpa bounty finansial; percetakan negara (dokumen identitas); hanya layanan online ber-security.txt, produk ID fisik di luar cakupan; csirt@staatsdruckerei.at; email pertama tidak boleh memuat detail reproduksi; kanal aman dibangun setelahnya"
+    }
+  },
+  {
+    "id": "at-sparkasse-austria",
+    "name": "Sparkasse Austria",
+    "country_code": "AT",
+    "category": "company",
+    "official_url": "https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability",
+    "policy_url": "https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sparkasse.at"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not take legal action against you",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sparkasse Austria responsible disclosure policy with explicit safe harbor assurance.",
+      "id": "Kebijakan pengungkapan bertanggung jawab Sparkasse Austria dengan jaminan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "at-ustp-st-p-lten",
+    "name": "USTP St. Pölten",
+    "country_code": "AT",
+    "category": "subnational_government",
+    "official_url": "https://www.ustp.at/en/security-disclosure-policy",
+    "policy_url": "https://www.ustp.at/en/security-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ustp.at"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ policy explicitly not a binding legal waiver; new program",
+      "id": "⚠️ kebijakan eksplisit bukan jaminan hukum mengikat; program baru"
+    }
+  },
+  {
+    "id": "at-vienna-wiencert",
+    "name": "Vienna / WienCERT",
+    "country_code": "AT",
+    "category": "passive_channel",
+    "official_url": "https://digitales.wien.gv.at/en/wiencert/",
+    "policy_url": "https://digitales.wien.gv.at/en/wiencert/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "digitales.wien.gv.at"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "city CERT contact (PGP published); no policy text",
+      "id": "kontak CERT kota (PGP diterbitkan); tanpa teks kebijakan"
+    }
+  }
+]

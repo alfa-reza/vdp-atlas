@@ -1,0 +1,76 @@
+[
+  {
+    "id": "lu-govcert-lu",
+    "name": "GOVCERT.LU",
+    "country_code": "LU",
+    "category": "national_government",
+    "official_url": "https://govcert.lu/report/",
+    "policy_url": "https://govcert.lu/report/",
+    "contact_url": null,
+    "contact_email": "soc@govcert.etat.lu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "govcert.lu"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. national CVD contact under Responsible Disclosure Policy POL-226: report via the Report Assistant (anonymous possible) or PGP email to soc@govcert.etat.lu; opt-in Hall of Fame after fix or 90-day grace period; no written safe harbor; ⚠️ precedent CVE-2025-43928: a responsible reporter was criminally investigated in Luxembourg (later closed), so test minimally and report promptly",
+      "id": "Terbuka untuk peneliti internasional. kontak CVD nasional di bawah Responsible Disclosure Policy POL-226: lapor via Report Assistant (anonim bisa) atau email PGP ke soc@govcert.etat.lu; Hall of Fame opt-in setelah perbaikan atau masa tenggang 90 hari; tanpa safe harbor tertulis; ⚠️ preseden CVE-2025-43928: pelapor bertanggung jawab sempat diselidiki pidana di Luksemburg (kemudian ditutup), jadi uji seminimal mungkin dan segera lapor"
+    }
+  },
+  {
+    "id": "lu-restena-csirt",
+    "name": "Restena-CSIRT",
+    "country_code": "LU",
+    "category": "passive_channel",
+    "official_url": "https://restena.lu/en/project/lucyse4re",
+    "policy_url": "https://restena.lu/en/project/lucyse4re",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "restena.lu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; research/education NREN CSIRT (incl. University of Luxembourg community); coordination channel, not a university VDP",
+      "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT NREN riset/pendidikan (termasuk komunitas University of Luxembourg); kanal koordinasi, bukan VDP universitas"
+    }
+  }
+]

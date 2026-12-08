@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ps-palestine-monetary-authority-pma",
+    "name": "Palestine Monetary Authority (PMA)",
+    "country_code": "PS",
+    "category": "passive_channel",
+    "official_url": "https://www.pma.ps/news/--ml6bbpwu",
+    "policy_url": "https://www.pma.ps/news/--ml6bbpwu",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pma.ps"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regulator. In October 2025 it formed a banking-sector cybersecurity monitoring/response advisory team toward a national CSIRT; 2022 instructions require banks and payment firms to report incidents. No public VDP. No national CERT is listed by FIRST. Passive only; do not test bank infrastructure.",
+      "id": "Regulator. Oktober 2025 membentuk tim penasihat pemantauan/respons keamanan siber sektor perbankan menuju CSIRT nasional; instruksi 2022 mewajibkan bank dan perusahaan pembayaran melaporkan insiden. Tanpa VDP publik. FIRST tidak mencantumkan CERT nasional. Pasif saja; jangan menguji infrastruktur bank."
+    }
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "tg-cert-tg-ancy",
+    "name": "CERT.tg / ANCy",
+    "country_code": "TG",
+    "category": "passive_channel",
+    "official_url": "https://ancy.gouv.tg",
+    "policy_url": "https://ancy.gouv.tg",
+    "contact_url": null,
+    "contact_email": "incidents@cert.tg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ancy.gouv.tg"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incidents@cert.tg, FIRST member; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; incidents@cert.tg, anggota FIRST; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "tg-togo-ministries-security-txt-cluster",
+    "name": "Togo ministries security.txt cluster",
+    "country_code": "TG",
+    "category": "passive_channel",
+    "official_url": "https://numerique.gouv.tg/.well-known/security.txt",
+    "policy_url": "https://numerique.gouv.tg/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://numerique.gouv.tg/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "numerique.gouv.tg"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; shared contact across ministries; policy page still under construction; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kontak bersama lintas kementerian; halaman policy masih dalam pembangunan; kanal temuan pasif"
+    }
+  }
+]

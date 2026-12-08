@@ -1,0 +1,231 @@
+[
+  {
+    "id": "cz-charles-university-prague",
+    "name": "Charles University Prague",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://cuni.cz/.well-known/security.txt",
+    "policy_url": "https://cuni.cz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "abuse@cuni.cz",
+    "securitytxt_url": "https://cuni.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cuni.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "researcher recognition evidenced (security.txt program); passive-findings channel; ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; abuse@cuni.cz; official policy page unverified",
+      "id": "pengakuan peneliti terbukti (program security.txt); kanal temuan pasif; ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; abuse@cuni.cz; halaman kebijakan resmi belum terverifikasi"
+    }
+  },
+  {
+    "id": "cz-kiwi-com",
+    "name": "Kiwi.com",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.kiwi.com/.well-known/security.txt",
+    "policy_url": "https://www.kiwi.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.kiwi.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kiwi.com"
+    ],
+    "channels": [
+      "hackerone",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "HackerOne bug bounty; amounts not verified",
+      "id": "bug bounty HackerOne; nominal belum terverifikasi"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)",
+      "id": "Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "cz-masaryk-university",
+    "name": "Masaryk University",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://it.muni.cz/en/services/security-incidents-reporting",
+    "policy_url": "https://it.muni.cz/en/services/security-incidents-reporting",
+    "contact_url": null,
+    "contact_email": "csirt@muni.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "it.muni.cz"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "practically community-limited; confirm foreign eligibility",
+      "id": "praktis terbatas komunitas; konfirmasi kelayakan asing"
+    }
+  },
+  {
+    "id": "cz-npi-mojeedu-national-pedagogical-institute-of-the-czech-republic",
+    "name": "NPI / mojeedu (National Pedagogical Institute of the Czech Republic)",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://www.npi.cz/.well-known/security.txt",
+    "policy_url": "https://www.npi.cz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@npi.cz",
+    "securitytxt_url": "https://www.npi.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "npi.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 file: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Contact security@npi.cz; expires 2027-06-11. No policy or testing permission.",
+      "id": "File RFC 9116: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Kontak security@npi.cz; berlaku hingga 2027-06-11. Tidak ada kebijakan atau izin pengujian."
+    }
+  },
+  {
+    "id": "cz-statut-rn-m-sto-brno",
+    "name": "Statutární město Brno",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://www.brno.cz/.well-known/security.txt",
+    "policy_url": "https://www.brno.cz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "kybez@brno.cz",
+    "securitytxt_url": "https://www.brno.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brno.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.",
+      "id": "Kontak kybez@brno.cz (unit keamanan siber kota); file sudah kedaluwarsa, jadi kontak bersifat best-effort. Tidak ada kebijakan atau izin pengujian."
+    }
+  },
+  {
+    "id": "cz-v-clav-havel-airport-prague-leti-t-praha",
+    "name": "Václav Havel Airport Prague / Letiště Praha",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.prg.aero/en/vulnerability-disclosure-policy",
+    "policy_url": "https://www.prg.aero/en/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prg.aero"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.",
+      "id": "Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta."
+    }
+  }
+]

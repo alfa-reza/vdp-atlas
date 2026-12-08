@@ -1,0 +1,38 @@
+[
+  {
+    "id": "lr-global-it-firm",
+    "name": "Global IT Firm",
+    "country_code": "LR",
+    "category": "company",
+    "official_url": "https://www.globalitfirm.net/security.html",
+    "policy_url": "https://www.globalitfirm.net/security.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "globalitfirm.net"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": true,
+    "notes": {
+      "en": "credit on request; research deemed authorized, will state authorization to third parties; ack 5 workdays",
+      "id": "kredit atas permintaan; penelitian dianggap terotorisasi, bersedia menyatakan otorisasi ke pihak ketiga; ack 5 hari kerja"
+    }
+  }
+]

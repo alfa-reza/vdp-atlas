@@ -1,0 +1,184 @@
+[
+  {
+    "id": "ug-cert-ug-cc-nita-u",
+    "name": "CERT.UG/CC (NITA-U)",
+    "country_code": "UG",
+    "category": "passive_channel",
+    "official_url": "https://cert.ug/",
+    "policy_url": "https://cert.ug/",
+    "contact_url": null,
+    "contact_email": "servicedesk@gou.go.ug",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.ug"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; national CERT under NITA-U (also info@nita.go.ug). Identity note: distinct from UCC CERT below; this entry previously merged the two",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; CERT nasional di bawah NITA-U (juga info@nita.go.ug). Catatan identitas: berbeda dari UCC CERT di bawah; entri ini sebelumnya menggabungkan keduanya"
+    }
+  },
+  {
+    "id": "ug-makerere-university-dicts",
+    "name": "Makerere University DICTS",
+    "country_code": "UG",
+    "category": "passive_channel",
+    "official_url": "https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university",
+    "policy_url": "https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university",
+    "contact_url": null,
+    "contact_email": "ictsupport@mak.ac.ug",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dicts.mak.ac.ug"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; verified incident channel ictsupport@mak.ac.ug; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kanal insiden terverifikasi ictsupport@mak.ac.ug; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ug-renu-cert-uganda",
+    "name": "RENU-CERT (Uganda)",
+    "country_code": "UG",
+    "category": "passive_channel",
+    "official_url": "https://cert.renu.ac.ug/about/",
+    "policy_url": "https://cert.renu.ac.ug/about/",
+    "contact_url": null,
+    "contact_email": "cert@renu.ac.ug",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.renu.ac.ug"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "education-network coordination channel (not open testing); constituency = RENU member institutions; RFC 2350 at https://cert.renu.ac.ug/csirt-character/ (also info@renu.ac.ug); strongest track record of this group; passive-findings channel",
+      "id": "kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); konstituensi institusi anggota RENU; RFC 2350 di https://cert.renu.ac.ug/csirt-character/ (juga info@renu.ac.ug); rekam jejak terkuat di grup ini; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ug-ucc-cert",
+    "name": "UCC CERT",
+    "country_code": "UG",
+    "category": "passive_channel",
+    "official_url": "https://www.ug-cert.ug/",
+    "policy_url": "https://www.ug-cert.ug/",
+    "contact_url": null,
+    "contact_email": "info@ug-cert.ug",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ug-cert.ug"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; Uganda Communications Commission CERT; distinct from CERT.UG/CC (NITA-U) above",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; CERT Uganda Communications Commission; berbeda dari CERT.UG/CC (NITA-U) di atas"
+    }
+  },
+  {
+    "id": "ug-wifii-liky-corporation",
+    "name": "Wifii / Liky Corporation",
+    "country_code": "UG",
+    "category": "company",
+    "official_url": "https://www.likycorporation.com/legal/security",
+    "policy_url": "https://www.likycorporation.com/legal/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "likycorporation.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ack within 24 work hours claimed; verify full policy + scope live before active testing",
+      "id": "tanpa pengakuan yang dijanjikan; klaim ack 24 jam kerja; verifikasi kebijakan penuh + scope secara live sebelum pengujian aktif"
+    }
+  }
+]

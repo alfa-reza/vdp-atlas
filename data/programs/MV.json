@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mv-maldives-ncsa",
+    "name": "Maldives; NCSA",
+    "country_code": "MV",
+    "category": "national_government",
+    "official_url": "https://hub.ncsa.gov.mv/resources/bug-bounty-program",
+    "policy_url": "https://hub.ncsa.gov.mv/resources/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hub.ncsa.gov.mv"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "non-commercial program inviting vulnerability reports on NCSA/national digital systems (CVSS v3.1 scoring); verifiable official certificate after identity verification, explicitly no monetary reward; only safe verification without impact is tolerated; exploitation, exfiltration, or intrusive testing can lead to disqualification and legal action",
+      "id": "sertifikat resmi terverifikasi untuk disclosure valid (skala CVSS v3.1); verifikasi aman saja; tanpa eksploitasi, exfiltration, atau modifikasi; scope situs pemerintah Maladewa terverifikasi"
+    }
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ae-alabrish-technologies",
+    "name": "ALAbrish Technologies",
+    "country_code": "AE",
+    "category": "company",
+    "official_url": "https://www.alabrishtechnologies.ae/responsible-disclosure",
+    "policy_url": "https://www.alabrishtechnologies.ae/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alabrishtechnologies.ae"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy in good faith, we will not pursue legal action against you, we will not ask your internet provider to identify you.",
+    "recognition": [
+      "letter",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure program with public credit.",
+      "id": "Program pengungkapan bertanggung jawab dengan kredit publik."
+    }
+  },
+  {
+    "id": "ae-mowazaf",
+    "name": "Mowazaf",
+    "country_code": "AE",
+    "category": "company",
+    "official_url": "https://mowazaf.com/security/disclosure/",
+    "policy_url": "https://mowazaf.com/security/disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mowazaf.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public credit after fix (on request); own test companies only",
+      "id": "kredit publik setelah perbaikan (atas permintaan); perusahaan uji sendiri saja"
+    }
+  },
+  {
+    "id": "ae-novalink",
+    "name": "NovaLink",
+    "country_code": "AE",
+    "category": "company",
+    "official_url": "https://novalink.technology",
+    "policy_url": "https://novalink.technology",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "novalink.technology"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)",
+      "id": "HoF publik + surat rekomendasi LinkedIn + koordinasi CVE; bounty berbayar direncanakan Q1 2027"
+    }
+  },
+  {
+    "id": "ae-uae-cyber-security-council-vdp",
+    "name": "UAE Cyber Security Council VDP",
+    "country_code": "AE",
+    "category": "subnational_government",
+    "official_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
+    "policy_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "u.ae"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "tester/entity registration platform; non-monetary rewards",
+      "id": "platform registrasi tester/entitas; reward non-moneter"
+    }
+  }
+]

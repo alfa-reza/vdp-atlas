@@ -1,0 +1,111 @@
+[
+  {
+    "id": "il-7it-solutions",
+    "name": "7IT Solutions",
+    "country_code": "IL",
+    "category": "company",
+    "official_url": "https://7it.co.il/security/",
+    "policy_url": "https://7it.co.il/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "7it.co.il"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "named thanks after fix; short reports accepted",
+      "id": "terima kasih bernama setelah perbaikan; laporan singkat diterima"
+    }
+  },
+  {
+    "id": "il-incd-cvd-cna",
+    "name": "INCD CVD/CNA",
+    "country_code": "IL",
+    "category": "national_government",
+    "official_url": "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
+    "policy_url": "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "govforms.gov.il"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.",
+      "id": "Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan."
+    }
+  },
+  {
+    "id": "il-israel-tel-aviv-yafo-jerusalem-via-incd-119",
+    "name": "Israel; Tel Aviv-Yafo & Jerusalem via INCD 119",
+    "country_code": "IL",
+    "category": "passive_channel",
+    "official_url": "https://www.gov.il/he/service/cyber-event-report",
+    "policy_url": "https://www.gov.il/he/service/cyber-event-report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.il"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "HE"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope",
+      "id": "24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il"
+    }
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "cy-cyprus-municipalities-via-csirt-cy",
+    "name": "Cyprus; municipalities via CSIRT-CY",
+    "country_code": "CY",
+    "category": "passive_channel",
+    "official_url": "https://csirt.cy/en/contact-us",
+    "policy_url": "https://csirt.cy/en/contact-us",
+    "contact_url": null,
+    "contact_email": "info@csirt.cy",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.cy"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "No public VDP or safe harbor policy published for researchers.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "info@csirt.cy; publishes CVE advisories as realistic credit route.",
+      "id": "info@csirt.cy; menerbitkan penasihat CVE sebagai jalur kredit yang realistis."
+    }
+  },
+  {
+    "id": "cy-university-of-cyprus-ucy",
+    "name": "University of Cyprus / UCY",
+    "country_code": "CY",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@ucy.ac.cy",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "proven personal thanks + next-day call + ~2-week fix (2024); passive-findings channel; permission-first; no dedicated security channel found (webmaster@ucy.ac.cy / dpo@ucy.ac.cy partially verified)",
+      "id": "terima kasih personal terbukti + ditelepon keesokan hari + perbaikan ±2 minggu (2024); kanal temuan pasif; izin-dulu; kanal keamanan khusus belum ditemukan (webmaster@ucy.ac.cy / dpo@ucy.ac.cy terverifikasi sebagian)"
+    }
+  }
+]

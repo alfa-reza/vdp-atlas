@@ -1,0 +1,629 @@
+[
+  {
+    "id": "ma-carcs",
+    "name": "CARCS",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://carcs.gov.ma/.well-known/security.txt",
+    "policy_url": "https://carcs.gov.ma/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@safe-hosting.net",
+    "securitytxt_url": "https://carcs.gov.ma/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "carcs.gov.ma"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; one of only 3 Moroccan gov sites (of 195) with its own security.txt; contact is the hosting vendor (security@safe-hosting.net); institution identity unconfirmed (presumed regional agriculture chamber); passive findings only",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; satu dari hanya 3 situs pemerintah Maroko (dari 195) dengan security.txt sendiri; kontaknya vendor hosting (security@safe-hosting.net); identitas institusi belum terkonfirmasi (dugaan kamar pertanian regional); temuan pasif saja"
+    }
+  },
+  {
+    "id": "ma-cert-bam-bank-al-maghrib",
+    "name": "CERT-BAM (Bank Al-Maghrib)",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://www.bkam.ma/fr/Cert-bam",
+    "policy_url": "https://www.bkam.ma/fr/Cert-bam",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bkam.ma"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Central-bank CERT with PGP key (0xF4A63015). Incident reporting only; no public VDP, scope, recognition or SLA. maCERT (already catalogued) is the national channel.",
+      "id": "CERT bank sentral dengan kunci PGP (0xF4A63015). Hanya pelaporan insiden; tanpa VDP publik, cakupan, pengakuan, atau SLA. maCERT (sudah terkatalog) adalah saluran nasional."
+    }
+  },
+  {
+    "id": "ma-datasouv-ma",
+    "name": "datasouv.ma",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://datasouv.ma/.well-known/security.txt",
+    "policy_url": "https://datasouv.ma/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://datasouv.ma/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "datasouv.ma"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt points its Policy field to a privacy-policy anchor (`#securite-divulgation-responsable`). No standalone VDP text, scope or SLA observed. Passive only.",
+      "id": "security.txt mengarahkan kolom Policy ke bagian kebijakan privasi (`#securite-divulgation-responsable`). Tidak ada teks VDP mandiri, cakupan, atau SLA. Pasif saja."
+    }
+  },
+  {
+    "id": "ma-delaware-morocco",
+    "name": "delaware Morocco",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://www.delaware.pro/en-ma/responsible-disclosure",
+    "policy_url": "https://www.delaware.pro/en-ma/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "delaware.pro"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "finder name published; response in 5 workdays with evaluation + ETA; PGP available; IT-consulting group's Morocco entity (not Delaware, USA)",
+      "id": "nama penemu dipublikasikan; respons 5 hari kerja berisi evaluasi + perkiraan resolusi; PGP tersedia; entitas Maroko grup konsultan IT (bukan Delaware, AS)"
+    }
+  },
+  {
+    "id": "ma-edu-cert-marwan",
+    "name": "EDU-CERT / MARWAN",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "http://www.educert.ma/",
+    "policy_url": "http://www.educert.ma/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "educert.ma"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; academic CSIRT for MARWAN institutions; email/PGP not yet obtained; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT akademik untuk institusi MARWAN; email/PGP belum didapat; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ma-envoisms-ma",
+    "name": "EnvoiSMS.ma",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://envoisms.ma/en/security/",
+    "policy_url": "https://envoisms.ma/en/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "envoisms.ma"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; ack 24 working hours; CPaaS SMS/OTP/WhatsApp API surface; confirm safe harbor in the live security.txt Policy before active testing",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; ack 24 jam kerja; permukaan API CPaaS SMS/OTP/WhatsApp; konfirmasi safe harbor di Policy security.txt live sebelum uji aktif"
+    }
+  },
+  {
+    "id": "ma-harch-atelier",
+    "name": "Harch Atelier",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://atelier.harchcorp.com/atelier/trust",
+    "policy_url": "https://atelier.harchcorp.com/atelier/trust",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "atelier.harchcorp.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ack 24 work hours, critical first response 4 hours; confirm security email + authorization in writing before active testing",
+      "id": "tanpa pengakuan yang dijanjikan; ack 24 jam kerja, respons awal kritis 4 jam; konfirmasi email keamanan + otorisasi tertulis sebelum pengujian aktif"
+    }
+  },
+  {
+    "id": "ma-hisab-ma",
+    "name": "Hisab.ma",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://hisab.ma/en/security",
+    "policy_url": "https://hisab.ma/en/security",
+    "contact_url": null,
+    "contact_email": "contact@hisab.ma",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hisab.ma"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; founder reads and answers reports personally (contact@hisab.ma); e-invoicing platform; start with passive findings",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; founder membaca dan membalas laporan sendiri (contact@hisab.ma); platform e-invoicing; mulai dari temuan pasif"
+    }
+  },
+  {
+    "id": "ma-karizma-conseil-karizma-one",
+    "name": "Karizma Conseil / Karizma One",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://www.karizma.ma/centre-de-confiance",
+    "policy_url": "https://www.karizma.ma/centre-de-confiance",
+    "contact_url": null,
+    "contact_email": "support@karizma.ma",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "karizma.ma"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ack + updates until fix (no HoF promised); ERP/Odoo scope (auth, per-record access, API); report to support@karizma.ma with subject [SECURITE]",
+      "id": "ack + update sampai perbaikan (tanpa HoF yang dijanjikan); scope ERP/Odoo (auth, akses per-record, API); lapor ke support@karizma.ma subjek [SECURITE]"
+    }
+  },
+  {
+    "id": "ma-kfc-kfc-ma",
+    "name": "KFC (kfc.ma)",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://www.kfc.ma/security",
+    "policy_url": "https://www.kfc.ma/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kfc.ma"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The page describes an async decision/engineering product, not the restaurant chain. 72-hour acknowledgement target; no scope, SLA or legal protection. RFC 9116 contact details referenced. Passive only.",
+      "id": "Halaman ini menjelaskan produk pengambilan keputusan/engineering asinkron, bukan jaringan restoran. Target konfirmasi 72 jam; tanpa cakupan, SLA, atau perlindungan hukum. Detail kontak RFC 9116 dirujuk. Pasif saja."
+    }
+  },
+  {
+    "id": "ma-macert-dgssi",
+    "name": "maCERT / DGSSI",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://www.dgssi.gov.ma/",
+    "policy_url": "https://www.dgssi.gov.ma/",
+    "contact_url": null,
+    "contact_email": "contact-macert@dgssi.gov.ma",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dgssi.gov.ma"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; contact-macert@dgssi.gov.ma; active CVE bulletins; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; contact-macert@dgssi.gov.ma; buletin CVE aktif; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "ma-path-cin-mas-maroc",
+    "name": "Pathé Cinémas Maroc",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://www.pathe.ma/fr/info/cvd",
+    "policy_url": "https://www.pathe.ma/fr/info/cvd",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pathe.ma"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group CVD shared across pathe.ma, s./c.pathe.ma and the common mobile apps, alongside France, Netherlands, Belgium, Switzerland, Senegal, Tunisia and Côte d'Ivoire. Response within 5 business days. No participant cap. No AI rules stated.",
+      "id": "CVD grup Pathé yang dipakai bersama untuk pathe.ma, s./c.pathe.ma dan aplikasi mobile umum, bersama Prancis, Belanda, Belgia, Swiss, Senegal, Tunisia dan Pantai Gading. Respons dalam 5 hari kerja. Tanpa batas peserta. Belum ada aturan AI."
+    }
+  },
+  {
+    "id": "ma-sahha-ma",
+    "name": "Sahha.ma",
+    "country_code": "MA",
+    "category": "passive_channel",
+    "official_url": "https://sahha.ma/en/securite",
+    "policy_url": "https://sahha.ma/en/securite",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sahha.ma"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; ack 48h, asks 90 days before disclosure; scope *.sahha.ma; ⚠️ health data; own account only, never touch other patients' data",
+      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; ack 48 jam, minta 90 hari sebelum disclosure; scope *.sahha.ma; ⚠️ data kesehatan; akun sendiri saja, jangan sentuh data pasien lain"
+    }
+  },
+  {
+    "id": "ma-sentinel-studio",
+    "name": "Sentinel Studio",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://www.sentinelstudio.ma/security-policy",
+    "policy_url": "https://www.sentinelstudio.ma/security-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sentinelstudio.ma"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security Acknowledgments for every valid report; ack 48h",
+      "id": "Security Acknowledgments untuk setiap laporan valid; ack 48 jam"
+    }
+  },
+  {
+    "id": "ma-sisal-jeux-maroc",
+    "name": "Sisal Jeux Maroc",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://www.coteetsport.ma/politique-divulgation-responsable",
+    "policy_url": "https://www.coteetsport.ma/politique-divulgation-responsable",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coteetsport.ma"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "minimum age 18",
+      "id": "usia minimum 18 tahun"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Manual testing preferred; automated tooling limited to 5 req/s. Broad web vulnerability classes in scope; DoS, social engineering and third-party services excluded. Initial response in \"a few business days\"; no fix SLA published. No foreign-researcher limit. No AI rules stated.",
+      "id": "Pengujian manual diutamakan; alat otomatis dibatasi 5 req/detik. Kelas kerentanan web yang luas masuk cakupan; DoS, rekayasa sosial dan layanan pihak ketiga dikecualikan. Respons awal \"beberapa hari kerja\"; SLA perbaikan tidak dipublikasikan. Tanpa batas peneliti asing. Belum ada aturan AI."
+    }
+  },
+  {
+    "id": "ma-skyline-is",
+    "name": "Skyline IS",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://www.skylineis.com/en/security",
+    "policy_url": "https://www.skylineis.com/en/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skylineis.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public thanks with permission; explicitly no monetary reward; ack ≤3 workdays; AI/automated tools under same scope rules, no unbounded autonomous pentesting",
+      "id": "terima kasih publik dengan izin; eksplisit tanpa reward uang; ack ≤3 hari kerja; alat AI/otomatis tunduk aturan scope yang sama, tanpa pentest otonom tak terbatas"
+    }
+  },
+  {
+    "id": "ma-webnox-gestion-cloud",
+    "name": "Webnox Gestion Cloud",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://www.webnox-gestion.com/mentions-legales",
+    "policy_url": "https://www.webnox-gestion.com/mentions-legales",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ebnox-gestion.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; ack 48 working hours; small SaaS (invoicing/stock/CRM) with broad IDOR/business-logic surface; disclosure clause is section 9 of the legal notice",
+      "id": "tanpa pengakuan yang dijanjikan; ack 48 jam kerja; SaaS kecil (faktur/stok/CRM) dengan permukaan IDOR/logika bisnis luas; klausul disclosure ada di bagian 9 mentions légales"
+    }
+  }
+]

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "sd-nile-health-sudan",
+    "name": "Nile Health (Sudan)",
+    "country_code": "SD",
+    "category": "passive_channel",
+    "official_url": "https://nilehealth.gov.sd/.well-known/security.txt",
+    "policy_url": "https://nilehealth.gov.sd/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://nilehealth.gov.sd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nilehealth.gov.sd"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Government domain security.txt; conflict context applies; passive findings only, never active testing.",
+      "id": "security.txt pemerintah; konteks konflik berlaku; hanya temuan pasif, dilarang menguji aktif."
+    }
+  },
+  {
+    "id": "sd-nile-planning-sudan",
+    "name": "Nile Planning (Sudan)",
+    "country_code": "SD",
+    "category": "passive_channel",
+    "official_url": "https://nileplaning.gov.sd/.well-known/security.txt",
+    "policy_url": "https://nileplaning.gov.sd/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://nileplaning.gov.sd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nileplaning.gov.sd"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Government domain security.txt; conflict context applies; passive findings only, never active testing.",
+      "id": "security.txt pemerintah; konteks konflik berlaku; hanya temuan pasif, dilarang menguji aktif."
+    }
+  },
+  {
+    "id": "sd-sca-sudanese-cybersecurity-authority",
+    "name": "SCA; Sudanese Cybersecurity Authority",
+    "country_code": "SD",
+    "category": "national_government",
+    "official_url": "https://sca.gov.sd/ar/report-vulnerability",
+    "policy_url": "https://sca.gov.sd/ar/report-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sca.gov.sd"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Not clearly open to foreign researchers; the report form requires a name matching an ID card plus a mobile number (no explicit foreign ban found). Dedicated vulnerability-report form (URL/IP, severity, impact, reproduction steps) handled confidentially; ⚠️ civil war; no active testing",
+      "id": "⚠️ Tidak jelas terbuka untuk peneliti asing; formulir laporan meminta nama sesuai kartu identitas plus nomor ponsel (larangan eksplisit bagi asing tidak ditemukan). Formulir khusus laporan kerentanan (URL/IP, tingkat keparahan, dampak, langkah reproduksi) yang ditangani dengan kerahasiaan penuh; ⚠️ perang saudara; tanpa pengujian aktif"
+    }
+  },
+  {
+    "id": "sd-sudan-cert",
+    "name": "Sudan-CERT",
+    "country_code": "SD",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.sd",
+    "policy_url": "https://www.cert.sd",
+    "contact_url": null,
+    "contact_email": "incident@cert.sd",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.sd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; FIRST member (host TPRA), incident@cert.sd; wartime operational status uncertain; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; anggota FIRST (host TPRA), incident@cert.sd; status operasional masa perang tidak pasti; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "sd-sudan-consulate-aswan",
+    "name": "Sudan Consulate Aswan",
+    "country_code": "SD",
+    "category": "passive_channel",
+    "official_url": "https://sudanconsulate-aswan.gov.sd/.well-known/security.txt",
+    "policy_url": "https://sudanconsulate-aswan.gov.sd/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://sudanconsulate-aswan.gov.sd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sudanconsulate-aswan.gov.sd"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Consulate security.txt; conflict context applies; passive findings only, never active testing.",
+      "id": "security.txt pemerintah; konteks konflik berlaku; hanya temuan pasif, dilarang menguji aktif."
+    }
+  }
+]

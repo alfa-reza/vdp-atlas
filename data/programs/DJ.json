@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dj-dj-cert-incident-declaration",
+    "name": "DJ-CERT Incident Declaration",
+    "country_code": "DJ",
+    "category": "passive_channel",
+    "official_url": "https://cert.gouv.dj/Declaration/",
+    "policy_url": "https://cert.gouv.dj/Declaration/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gouv.dj"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Government CERT of Djibouti under the National Cybersecurity Authority, Presidency. Encourages public bodies and critical infrastructure to declare incidents immediately (malware, phishing, DoS/DDoS, unauthorised access, data disclosure, ransomware). Phone +253 21 44 44 00. No VDP policy, scope, recognition or safe harbor is published; foreign-researcher eligibility is not stated.",
+      "id": "Government CERT of Djibouti under the National Cybersecurity Authority, Presidency. Encourages public bodies and critical infrastructure to declare incidents immediately (malware, phishing, DoS/DDoS, unauthorised access, data disclosure, ransomware). Phone +253 21 44 44 00. No VDP policy, scope, recognition or safe harbor is published; foreign-researcher eligibility is not stated."
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bf-anssi-bf-cirt-bf",
+    "name": "ANSSI-BF / CIRT.BF",
+    "country_code": "BF",
+    "category": "passive_channel",
+    "official_url": "https://anssi.bf/",
+    "policy_url": "https://anssi.bf/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anssi.bf"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; CSIRT/SOC operational since Apr 2025; incident emails from AFRINIC records, verify on official site; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; CSIRT/SOC operasional sejak Apr 2025; email insiden dari catatan AFRINIC, verifikasi di situs resmi; kanal temuan pasif"
+    }
+  }
+]

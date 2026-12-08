@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sl-nc3-sl-csirt",
+    "name": "NC3 / SL-CSIRT",
+    "country_code": "SL",
+    "category": "passive_channel",
+    "official_url": "https://www.nccc.gov.sl",
+    "policy_url": "https://www.nccc.gov.sl",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nccc.gov.sl"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; verify reporting email on official page (two variants in press); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; verifikasi email pelaporan di halaman resmi (dua varian di pers); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "sl-wangov",
+    "name": "WanGov",
+    "country_code": "SL",
+    "category": "passive_channel",
+    "official_url": "https://citizens.wan.gov.sl/.well-known/security.txt",
+    "policy_url": "https://citizens.wan.gov.sl/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://citizens.wan.gov.sl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "citizens.wan.gov.sl"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "acknowledgments page exists, activity unverified; government services portal; open the policy page directly in a browser before acting; do not test actively until safe harbor is confirmed; passive-findings channel",
+      "id": "halaman acknowledgments ada, aktivitas belum terverifikasi; portal layanan pemerintah; buka halaman kebijakan langsung di browser sebelum bertindak; jangan uji aktif sebelum safe harbor dipastikan; kanal temuan pasif"
+    }
+  }
+]

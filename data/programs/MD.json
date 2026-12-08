@@ -1,0 +1,43 @@
+[
+  {
+    "id": "md-ncsc-md-asc",
+    "name": "NCSC-MD / ASC",
+    "country_code": "MD",
+    "category": "national_government",
+    "official_url": "https://asc.gov.md",
+    "policy_url": "https://asc.gov.md",
+    "contact_url": null,
+    "contact_email": "csirt@asc.gov.md",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "asc.gov.md"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "registered-researcher route requires registration, certification, and authorized testing only",
+      "id": "jalur peneliti terdaftar wajib registrasi, sertifikasi, dan izin resmi"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National cybersecurity center reporting contact; vulnerability coordination channel; operational security reporting.",
+      "id": "Kontak pelaporan pusat keamanan siber nasional; kanal koordinasi kerentanan; pelaporan keamanan operasional."
+    }
+  }
+]

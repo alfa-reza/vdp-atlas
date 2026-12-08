@@ -1,0 +1,40 @@
+[
+  {
+    "id": "mo-mocert",
+    "name": "MOCERT",
+    "country_code": "MO",
+    "category": "passive_channel",
+    "official_url": "https://www.mocert.org/",
+    "policy_url": "https://www.mocert.org/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mocert.org"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; mocert.org; community CERT (APCERT/FIRST), accepts phishing/malware reports; verify live site before sending; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; mocert.org; CERT komunitas (APCERT/FIRST), menerima laporan phishing/malware; verifikasi situs live sebelum mengirim; kanal temuan pasif"
+    }
+  }
+]

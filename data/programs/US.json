@@ -1,0 +1,3105 @@
+[
+  {
+    "id": "us-4leggedit",
+    "name": "4leggedIT",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.4leggedit.com/vulnerability-disclosure-policy",
+    "policy_url": "https://www.4leggedit.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "4leggedit.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "detailed Hall of Fame (finding + corrective-action narratives; good-faith non-vuln testing credited as Security Contributions); ack target ≤3 workdays, triage ≤7; high report volume; header-class findings exhausted, go deeper; take exact report email from live page",
+      "id": "Hall of Fame rinci (narasi temuan + tindakan korektif; pengujian baik non-kerentanan dikreditkan sebagai Security Contributions); target ack ≤3 hari kerja, triase ≤7; volume laporan tinggi; temuan kelas header habis, gali lebih dalam; ambil email laporan persis dari halaman live"
+    }
+  },
+  {
+    "id": "us-achieva-credit-union",
+    "name": "Achieva Credit Union",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf",
+    "policy_url": "https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "achievacu.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Florida credit union; scope = www.achievacu.com. Strict data-handling rules (stop testing when PII/PHI is encountered). No participant limit. Official intake link: https://www.achievacu.com/Home/VulnerabilityDisclosure",
+      "id": "Credit union Florida; ruang lingkup www.achievacu.com. Aturan data ketat (hentikan pengujian saat menemukan PII/PHI). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-amtrust-financial-services",
+    "name": "AmTrust Financial Services",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.amtrustfinancial.com/CMSPages/GetFile.aspx?guid=959245bc-4e7b-8403-79f6468ec672",
+    "policy_url": "https://www.amtrustfinancial.com/CMSPages/GetFile.aspx?guid=959245bc-4e7b-8403-79f6468ec672",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "amtrustfinancial.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "AmTrust will not recommend or pursue legal action directly related to your research of the security vulnerability (verified on updated PDF amtrustfinancial.com/AmtrustFinancial/files/95/959245bc-4b85-4e7b-8403-79f6468ec672.pdf).",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Hall of Fame; test accounts only; confirm scope assets by email first. Note original GetFile.aspx URL returns 404; active PDF is under AmtrustFinancial/files/95/.",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame; akun uji saja; konfirmasi aset cakupan melalui email terlebih dahulu. Catatan: URL GetFile.aspx lama mengembalikan 404; PDF aktif ada di AmtrustFinancial/files/95/."
+    }
+  },
+  {
+    "id": "us-anne-arundel-county",
+    "name": "Anne Arundel County",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.aacounty.org/oit/vulnerability-disclosure-program",
+    "policy_url": "https://www.aacounty.org/oit/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aacounty.org"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne credit; wildcard *.aacounty.org scope, federal-template safe harbor; SLA on HackerOne portal needs live check",
+      "id": "Terbuka untuk peneliti internasional. kredit HackerOne; scope wildcard *.aacounty.org, safe harbor template federal; SLA portal HackerOne perlu cek live"
+    }
+  },
+  {
+    "id": "us-blackboard",
+    "name": "Blackboard",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.blackboard.com/trust-center/submit-a-vulnerability",
+    "policy_url": "https://www.blackboard.com/trust-center/submit-a-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "blackboard.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "EdTech/LMS vendor. Anonymous submissions accepted but no updates/recognition without contact details. Reproducible vulnerabilities with PoC only; scanner output rejected. No participant limit.",
+      "id": "Vendor EdTech/LMS. Kiriman anonim diterima tetapi tanpa pembaruan/pengakuan bila tanpa kontak. Hanya kerentanan reproducible dengan PoC; hasil scanner ditolak. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-boeing",
+    "name": "Boeing",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.boeing.com/vulnerabilitydisclosure",
+    "policy_url": "https://www.boeing.com/vulnerabilitydisclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boeing.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security Hall of Fame (6 entries, discretionary); ack ≤3 workdays; aerospace scope highly sensitive; passive findings only; verify full report email live; large-company backup",
+      "id": "Security Hall of Fame (6 entri, diskresioner); ack ≤3 hari kerja; scope kedirgantaraan sangat sensitif; temuan pasif saja; verifikasi email laporan lengkap secara live; cadangan perusahaan besar"
+    }
+  },
+  {
+    "id": "us-booksy",
+    "name": "Booksy",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://booksy.com/es-gb/p/security",
+    "policy_url": "https://booksy.com/es-gb/p/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "booksy.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Intigriti program brief (app.intigriti.com/programs/booksy/booksyvdp/detail) lacks the 'Safe harbour for researchers is applied' badge and holds researchers liable for unauthorized disclosure of Confidential Information.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Hall of Fame for impactful vulnerabilities; report via Intigriti; lacks program-level Safe harbour badge.",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame untuk kerentanan berdampak tinggi; laporkan melalui Intigriti; tidak memiliki lencana Safe harbour tingkat program."
+    }
+  },
+  {
+    "id": "us-brevard-county-supervisor-of-elections",
+    "name": "Brevard County Supervisor of Elections",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://votebrevard.gov/.well-known/security.txt",
+    "policy_url": "https://votebrevard.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://votebrevard.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "votebrevard.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; votebrevard.gov security.txt; election systems, passive findings only",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt votebrevard.gov; sistem pemilu, temuan pasif saja"
+    }
+  },
+  {
+    "id": "us-california-cdt",
+    "name": "California CDT",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://bugcrowd.com/engagements/cdt-vdp-pro",
+    "policy_url": "https://bugcrowd.com/engagements/cdt-vdp-pro",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized... and CDT will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "State technology agency VDP on Bugcrowd.",
+      "id": "VDP badan teknologi negara bagian di Bugcrowd."
+    }
+  },
+  {
+    "id": "us-california-lottery",
+    "name": "California Lottery",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1",
+    "policy_url": "https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "static.www.calottery.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Good Faith Security Research conducted consistent with this policy is considered authorized.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Explicitly unpaid; anonymous allowed; full safe harbor included.",
+      "id": "Terbuka untuk peneliti internasional. Secara eksplisit tidak dibayar; anonim diizinkan; safe harbor penuh disertakan."
+    }
+  },
+  {
+    "id": "us-cedars-sinai",
+    "name": "Cedars-Sinai",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://hackerone.com/cedars-sinai",
+    "policy_url": "https://hackerone.com/cedars-sinai",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne profile credit only; first response 1 day / triage 2 days; Indonesia eligible (only sanctioned countries excluded); health data; minimal PoC, never access real patient data; read exact safe-harbor text live",
+      "id": "Terbuka untuk peneliti internasional. hanya kredit profil HackerOne; respons pertama 1 hari / triase 2 hari; Indonesia eligible (hanya negara sanksi dikecualikan); data kesehatan; PoC minimal, jangan akses data pasien nyata; baca teks safe harbor persis live"
+    }
+  },
+  {
+    "id": "us-champaign-county",
+    "name": "Champaign County",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://champaigncountyil.gov/.well-known/security.txt",
+    "policy_url": "https://champaigncountyil.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://champaigncountyil.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "champaigncountyil.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; champaigncountyil.gov security.txt; read live before use",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt champaigncountyil.gov; baca live sebelum memakai"
+    }
+  },
+  {
+    "id": "us-cigna-healthcare",
+    "name": "Cigna Healthcare",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.cigna.com/legal/members/responsible-vulnerability-disclosure",
+    "policy_url": "https://www.cigna.com/legal/members/responsible-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cigna.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Health insurer; only applications built by Cigna and affiliates are in scope; PGP key published; acknowledgement within 7 business days. No participant limit.",
+      "id": "Asuransi kesehatan; hanya aplikasi buatan Cigna dan afiliasinya; kunci PGP tersedia; konfirmasi 7 hari kerja. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-city-of-o-fallon",
+    "name": "City of O'Fallon",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.ofallon.org/665/Computer-System-Vulnerability-Disclosure",
+    "policy_url": "https://www.ofallon.org/665/Computer-System-Vulnerability-Disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ofallon.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. written acknowledgment on request, no HoF; small city, 18 in-scope domains, ack ≤3 workdays, anonymous reports accepted",
+      "id": "Terbuka untuk peneliti internasional. pengakuan tertulis atas permintaan, tanpa HoF; kota kecil, 18 domain in-scope, ack ≤3 hari kerja, laporan anonim diterima"
+    }
+  },
+  {
+    "id": "us-commonspirit-health",
+    "name": "CommonSpirit Health",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.commonspirit.org/legal-and-privacy-notices/responsible-disclosure-program-policy",
+    "policy_url": "https://www.commonspirit.org/legal-and-privacy-notices/responsible-disclosure-program-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "commonspirit.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Non-profit Catholic health system; acknowledgement within 5 business days; strict PHI handling (stop research and delete data if patient data is encountered). No participant limit.",
+      "id": "Sistem kesehatan Katolik nirlaba; konfirmasi 5 hari kerja; penanganan PHI ketat (hentikan riset dan hapus data bila menemukan data pasien). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-coursewise",
+    "name": "CourseWise",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://coursewise.pages.dev/legal/responsible-disclosure/",
+    "policy_url": "https://coursewise.pages.dev/legal/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coursewise.pages.dev"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Good faith research conducted under this policy is authorized.",
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame plus swag and written commendation letter; FERPA education data considerations apply.",
+      "id": "Hall of Fame ditambah cendera mata dan surat penghargaan tertulis; pertimbangan data pendidikan FERPA berlaku."
+    }
+  },
+  {
+    "id": "us-crestline-federal-credit-union",
+    "name": "Crestline Federal Credit Union",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.crestlinefcun.com/report-a-vulnerability",
+    "policy_url": "https://www.crestlinefcun.com/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "crestlinefcun.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Small US credit union. Report must be complete and confidential; no DoS or data disruption. No participant limit.",
+      "id": "Credit union kecil AS. Laporan harus lengkap dan rahasia; tanpa DoS atau gangguan data. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-cuyahoga-county-vulnerability-disclosure-policy",
+    "name": "Cuyahoga County Vulnerability Disclosure Policy",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://cuyahogacounty.gov/information-technology/security/disclosure",
+    "policy_url": "https://cuyahogacounty.gov/information-technology/security/disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cuyahogacounty.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit CFAA authorization, DMCA exemption and no legal action for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90-120 days. The published email is misspelled \"secruity@\" on the official page.",
+      "id": "Cakupan *.cuyahogacounty.us dan *.cuyahogacounty.gov; pengecualian efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (cakupan diperbarui 5/12/2026). Otorisasi CFAA eksplisit, pengecualian DMCA, dan tidak ada tindakan hukum untuk riset iktikad baik. County mengakui pelapor pertama kerentanan unik bila laporan memicu perubahan kode/konfigurasi. Tidak ada bug bounty. Laporan anonim diperbolehkan; konfirmasi 3 hari kerja; pengungkapan terkoordinasi 90-120 hari. Email resmi salah ketik \"secruity@\" di halaman resmi."
+    }
+  },
+  {
+    "id": "us-dc-octo",
+    "name": "DC OCTO",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://octo.dc.gov/publication/responsible-disclosure-policy",
+    "policy_url": "https://octo.dc.gov/publication/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "octo.dc.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. written acknowledgment on request, no HoF; district-wide responsible disclosure, ack ≤3 workdays; summary page is weaker than the formal 2021 policy; start conservative and request written confirmation",
+      "id": "Terbuka untuk peneliti internasional. pengakuan tertulis atas permintaan, tanpa HoF; divulgación bertanggung jawab distrik-wide, ack ≤3 hari kerja; halaman ringkas lebih lemah dari kebijakan formal 2021; mulai konservatif dan minta konfirmasi tertulis"
+    }
+  },
+  {
+    "id": "us-delaware",
+    "name": "Delaware",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://delaware.gov/freedom-of-information-act/PORTAL_GUIDES_DOMAIN/responsible-disclosure/",
+    "policy_url": "https://delaware.gov/freedom-of-information-act/PORTAL_GUIDES_DOMAIN/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "delaware.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no response-time commitment; automated scanning banned",
+      "id": "Terbuka untuk peneliti internasional. tanpa komitmen respons; pemindaian otomatis dilarang"
+    }
+  },
+  {
+    "id": "us-douglas-county",
+    "name": "Douglas County",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://douglascountyor.gov/.well-known/security.txt",
+    "policy_url": "https://douglascountyor.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://douglascountyor.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "douglascountyor.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; douglascountyor.gov security.txt; read live before use",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt douglascountyor.gov; baca live sebelum memakai"
+    }
+  },
+  {
+    "id": "us-drexel-university",
+    "name": "Drexel University",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://drexel.edu/it/security/services-processes/bug-bounty/",
+    "policy_url": "https://drexel.edu/it/security/services-processes/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "drexel.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CISO letter + HoF for validated high-risk findings; XSS/clickjacking no longer credited",
+      "id": "surat CISO + HoF temuan high-risk tervalidasi; XSS/clickjacking tidak lagi dikreditkan"
+    }
+  },
+  {
+    "id": "us-duke-university",
+    "name": "Duke University",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://security.duke.edu/policies/responsible-disclosure/",
+    "policy_url": "https://security.duke.edu/policies/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.duke.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "written permission required for scanning",
+      "id": "izin tertulis wajib untuk scanning"
+    }
+  },
+  {
+    "id": "us-elementk12",
+    "name": "ElementK12",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://www.elementk12.com/security",
+    "policy_url": "https://www.elementk12.com/security",
+    "contact_url": null,
+    "contact_email": "security@elementk12.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elementk12.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; permission-first; passive findings only; K-12 edtech vendor, security@elementk12.com",
+      "id": "tanpa pengakuan dijanjikan; minta izin terlebih dahulu; hanya temuan pasif; vendor edtech K-12, security@elementk12.com"
+    }
+  },
+  {
+    "id": "us-fairfax-county-public-schools-vulnerability-disclosure-program",
+    "name": "Fairfax County Public Schools Vulnerability Disclosure Program",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.fcps.edu/vulnerability-disclosure-program",
+    "policy_url": "https://www.fcps.edu/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fcps.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope is all public-facing, internet-accessible FCPS systems and services, including FCPS.edu and fcpsschools.net. Reports must reach the FCPS IT Security Office within 72 hours of discovery. Compliance makes activity \"authorized\" and FCPS will not initiate or recommend law-enforcement or civil action. No testing on FCPS-provided networks. Public disclosure only with prior written approval. Acknowledgement within three business days; reporter identity is not shared without permission. No reward or hall of fame is documented.",
+      "id": "Cakupan seluruh sistem/layanan FCPS yang dapat diakses publik via internet, termasuk FCPS.edu dan fcpsschools.net. Laporan harus sampai ke FCPS IT Security Office dalam 72 jam. Kepatuhan membuat aktivitas \"authorized\" dan FCPS tidak akan memprakarsai/merekomendasikan tindakan hukum. Dilarang menguji dari jaringan FCPS. Pengungkapan publik hanya dengan izin tertulis. Konfirmasi tiga hari kerja; identitas pelapor tidak dibagikan tanpa izin. Tidak ada hadiah atau hall of fame."
+    }
+  },
+  {
+    "id": "us-georgia-tech",
+    "name": "Georgia Tech",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://policylibrary.gatech.edu/book/export/html/1939",
+    "policy_url": "https://policylibrary.gatech.edu/book/export/html/1939",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "policylibrary.gatech.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first; no recognition promised",
+      "id": "izin dulu; tanpa pengakuan dijanjikan"
+    }
+  },
+  {
+    "id": "us-give-align",
+    "name": "GIVE→ALIGN",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.givealign.com/security/vdp",
+    "policy_url": "https://www.givealign.com/security/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "givealign.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame fully discretionary, explicitly not guaranteed (currently empty); ack 3 workdays; negotiate written recognition upfront; ⚠️ donor/payment-ledger data; proof-minimal only",
+      "id": "Hall of Fame diskresi penuh, eksplisit tidak dijamin (saat ini kosong); ack 3 hari kerja; negosiasikan pengakuan tertulis sejak awal; ⚠️ data donor/ledger pembayaran; bukti minimal saja"
+    }
+  },
+  {
+    "id": "us-guardian-life",
+    "name": "Guardian Life",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt",
+    "policy_url": "https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "guardianlife.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition if mutually agreed (negotiate on acceptance); ack ≤5 workdays; reports welcome from everyone; unauthenticated surface realistic for foreign researchers",
+      "id": "pengakuan publik bila disepakati bersama (negosiasikan saat diterima); ack ≤5 hari kerja; laporan diterima dari siapa pun; permukaan unauthenticated realistis untuk peneliti asing"
+    }
+  },
+  {
+    "id": "us-humble-texas",
+    "name": "Humble, Texas",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://www.cityofhumbletx.gov/report-a-security-vulnerability/",
+    "policy_url": "https://www.cityofhumbletx.gov/report-a-security-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cityofhumbletx.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "No explicit safe harbor legal waiver or non-prosecution pledge provided.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Passive reporting channel without explicit testing authorization.",
+      "id": "Terbuka untuk peneliti internasional. Saluran pelaporan pasif tanpa izin pengujian eksplisit."
+    }
+  },
+  {
+    "id": "us-idaho-secretary-of-state",
+    "name": "Idaho Secretary of State",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://sos.idaho.gov/vulnerability-disclosure-policy/",
+    "policy_url": "https://sos.idaho.gov/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sos.idaho.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. ack ≤1 day, validation ≤5 days",
+      "id": "Terbuka untuk peneliti internasional. ack ≤1 hari, validasi ≤5 hari"
+    }
+  },
+  {
+    "id": "us-instructure-canvas",
+    "name": "Instructure / Canvas",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.instructure.com/trust-center/vulnerability-disclosure",
+    "policy_url": "https://www.instructure.com/trust-center/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@instructure.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "instructure.com"
+    ],
+    "channels": [
+      "bugcrowd",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bugcrowd bug bounty; amounts not verified here",
+      "id": "bug bounty Bugcrowd; nominal belum terverifikasi"
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "LMS vendor behind Canvas. Researchers must email security@instructure.com with their Bugcrowd username to be added to the research team. Secondary paid target; payout requires Bugcrowd account and tax/payment details (payout abroad may apply). No participant limit stated.",
+      "id": "Vendor LMS Canvas. Peneliti harus mengirim email ke security@instructure.com dengan username Bugcrowd untuk ditambahkan ke tim riset. Target berbayar sekunder; pembayaran butuh akun Bugcrowd dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-iowa-secretary-of-state",
+    "name": "Iowa Secretary of State",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://sos.iowa.gov/vulnerabilitydisclosureprogram.html",
+    "policy_url": "https://sos.iowa.gov/vulnerabilitydisclosureprogram.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sos.iowa.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (IOWA_SOS_VDP_Policy.pdf).",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "State secretary of state VDP with safe harbor.",
+      "id": "VDP sekretaris negara bagian dengan safe harbor."
+    }
+  },
+  {
+    "id": "us-ironwood",
+    "name": "Ironwood",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://ironwoodmi.gov/.well-known/security.txt",
+    "policy_url": "https://ironwoodmi.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "ironwood@ironwoodmi.gov",
+    "securitytxt_url": "https://ironwoodmi.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ironwoodmi.gov"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; ironwoodmi.gov security.txt; read live before use",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt ironwoodmi.gov; baca live sebelum memakai"
+    }
+  },
+  {
+    "id": "us-library-of-congress",
+    "name": "Library of Congress",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/",
+    "policy_url": "https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "loc.gov"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope = *.loc.gov and many related .gov properties (Congress.gov, Copyright.gov, etc.); bioguide.congress.gov excluded; 90-day coordination; receipt confirmed within one business day. No participant limit.",
+      "id": "Ruang lingkup *.loc.gov dan banyak properti .gov terkait (Congress.gov, Copyright.gov, dll.); bioguide.congress.gov dikecualikan; koordinasi 90 hari; konfirmasi penerimaan satu hari kerja. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-lmcu-lake-michigan-credit-union",
+    "name": "LMCU; Lake Michigan Credit Union",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.lmcu.org/learn/security-center/responsible-disclosure/",
+    "policy_url": "https://www.lmcu.org/learn/security-center/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lmcu.org"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "leaderboard"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne reputation only; public disclosure may be refused; limited public credit; read the binding HackerOne safe-harbor text live before active testing",
+      "id": "Terbuka untuk peneliti internasional. hanya reputasi HackerOne; divulgación publik dapat ditolak; kredit publik terbatas; baca teks safe harbor HackerOne yang mengikat live sebelum pengujian aktif"
+    }
+  },
+  {
+    "id": "us-los-angeles",
+    "name": "Los Angeles",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://hackerone.com/city_of_los_angeles_vdp/policy_scopes",
+    "policy_url": "https://hackerone.com/city_of_los_angeles_vdp/policy_scopes",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. 299 hackers thanked; discussing findings outside the program banned without permission",
+      "id": "Terbuka untuk peneliti internasional. 299 hackers thanked; membahas temuan di luar program dilarang tanpa izin"
+    }
+  },
+  {
+    "id": "us-maryland",
+    "name": "Maryland",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx",
+    "policy_url": "https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "doit.maryland.gov"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If DoIT and OSM determine that research is conducted in good faith, it will consider that security research to be authorized... and will not recommend legal action related to the security research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "State government VDP hosted on Bugcrowd.",
+      "id": "VDP pemerintah negara bagian di Bugcrowd."
+    }
+  },
+  {
+    "id": "us-mayo-clinic",
+    "name": "Mayo Clinic",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mayoclinic.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Large US hospital system; scope = any Mayo-owned application, website, subdomain, software or device. Automated scanner output, best-practice reports and DoS are out of scope. 90-day-style coordinated disclosure before publication. No participant limit.",
+      "id": "Sistem rumah sakit besar AS; ruang lingkup semua aplikasi, situs, subdomain, perangkat lunak atau perangkat milik Mayo. Hasil scanner otomatis, laporan best-practice dan DoS di luar lingkup. Pengungkapan terkoordinasi sebelum publikasi. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-mbta-massachusetts-bay-transportation-authority",
+    "name": "MBTA; Massachusetts Bay Transportation Authority",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.mbta.com/policies/vulnerability-disclosure-policy",
+    "policy_url": "https://www.mbta.com/policies/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mbta.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Explicit public credit after validation/fix; response within 5 workdays.",
+      "id": "Terbuka untuk peneliti internasional. Kredit publik eksplisit setelah validasi/perbaikan; respons dalam 5 hari kerja."
+    }
+  },
+  {
+    "id": "us-medina-county-board-of-elections",
+    "name": "Medina County Board of Elections",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf",
+    "policy_url": "https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boe.ohio.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. EI-ISAC process credit, no HoF; same EI-ISAC pattern as Wayne County; voter data caution",
+      "id": "Terbuka untuk peneliti internasional. kredit proses EI-ISAC, tanpa HoF; pola EI-ISAC sama seperti Wayne County; kehati-hatian data pemilih"
+    }
+  },
+  {
+    "id": "us-minnesota-secretary-of-state",
+    "name": "Minnesota Secretary of State",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/",
+    "policy_url": "https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sos.mn.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. ack ≤7 days, 120-day remediation; election/business scope",
+      "id": "Terbuka untuk peneliti internasional. ack ≤7 hari, remediasi 120 hari; scope pemilu/bisnis"
+    }
+  },
+  {
+    "id": "us-musl-powerball",
+    "name": "MUSL Powerball",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.powerball.com/vulnerability-disclosure-policy",
+    "policy_url": "https://www.powerball.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "powerball.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized... and MUSL will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Corporate VDP for lotteries with safe harbor.",
+      "id": "VDP perusahaan untuk lotere dengan safe harbor."
+    }
+  },
+  {
+    "id": "us-nashville-davidson-metro-government",
+    "name": "Nashville-Davidson Metro Government",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.nashville.gov/sites/default/files/2021-11/ISM-19-Vulnerability-Disclosure-Policy.pdf?ct=1636139300",
+    "policy_url": "https://www.nashville.gov/sites/default/files/2021-11/ISM-19-Vulnerability-Disclosure-Policy.pdf?ct=1636139300",
+    "contact_url": null,
+    "contact_email": "metroitshelpdesk@nashville.gov",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nashville.gov"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not recommend or pursue legal action against you related to your research.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. metroitshelpdesk@nashville.gov; acknowledgment within 5 workdays.",
+      "id": "Terbuka untuk peneliti internasional. metroitshelpdesk@nashville.gov; konfirmasi dalam 5 hari kerja."
+    }
+  },
+  {
+    "id": "us-ncua-national-credit-union-administration",
+    "name": "NCUA; National Credit Union Administration",
+    "country_code": "US",
+    "category": "national_government",
+    "official_url": "https://bugcrowd.com/engagements/ncua-vdp",
+    "policy_url": "https://bugcrowd.com/engagements/ncua-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Bugcrowd VDP verified active (submissions accepted Jul-Nov 2026); good-faith research deemed authorized, NCUA will not recommend/pursue legal action; ack ≤7 workdays; scope *.ncua.gov + *.mycreditunion.gov; coordinated advisory on patch (credit not explicitly promised)",
+      "id": "Terbuka untuk peneliti internasional. VDP Bugcrowd terverifikasi aktif (laporan Jul-Nov 2026 tertriase); ack ≤7 hari kerja; scope *.ncua.gov + *.mycreditunion.gov; tanpa Hall of Fame publik di halaman engagement saat ini (pengakuan via profil Bugcrowd/advisory terkoordinasi)"
+    }
+  },
+  {
+    "id": "us-new-hampshire-secretary-of-state-vdp",
+    "name": "New Hampshire Secretary of State VDP",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://sos.nh.gov/",
+    "policy_url": "https://sos.nh.gov/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sos.nh.gov"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. the official NH Secretary of State homepage links a \"Vulnerability Disclosure Program\" (Happening Now section); statutory basis HB 626 / RSA 652:23 II (effective 15 Jul 2025) requires the SOS to run a public vulnerability-disclosure program for election IT systems (incl. the voter-registration database) following CISA guidance, overseen by the RSA 21-R:16 cybersecurity advisory committee. Open the homepage in a browser to locate the direct VDP URL before any testing; recognition unverified",
+      "id": "Terbuka untuk peneliti internasional. beranda resmi NH Secretary of State menautkan \"Vulnerability Disclosure Program\" (bagian Happening Now); dasar hukum HB 626 / RSA 652:23 II (efektif 15 Jul 2025) mewajibkan SOS menjalankan program pengungkapan kerentanan publik untuk sistem TI pemilu (termasuk basis data registrasi pemilih) mengikuti panduan CISA, dengan pengawasan komite penasihat siber RSA 21-R:16. Buka beranda di browser untuk menemukan URL VDP langsung sebelum pengujian apa pun; pengakuan belum terverifikasi"
+    }
+  },
+  {
+    "id": "us-new-york-city",
+    "name": "New York City",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://nyc.responsibledisclosure.com/hc/en-us",
+    "policy_url": "https://nyc.responsibledisclosure.com/hc/en-us",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nyc.responsibledisclosure.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Synack Terms of Service state: if we conclude, in our sole discretion, that a security vulnerability submitted through the Site complies with the Terms of Use and ROE, Synack will not bring a private action against you or refer the matter for public inquiry; sensitive data laws supersede VDP protections.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal VDP hosted on Synack ResponsibleDisclosure.com with conditional Synack Terms of Service non-action clause and Hall of Fame.",
+      "id": "VDP munisipal di Synack ResponsibleDisclosure.com dengan klausul non-tindakan bersyarat dalam Ketentuan Layanan Synack dan Hall of Fame."
+    }
+  },
+  {
+    "id": "us-new-york-state-its-vdp",
+    "name": "New York State ITS VDP",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://its.ny.gov/vulnerability-disclosure",
+    "policy_url": "https://its.ny.gov/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "its.ny.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Section 4.6: ITS will not recommend any law enforcement or civil actions related to such activities, and will take steps to make known its view that the researcher's activities were conducted pursuant to and in compliance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Statewide VDP with explicit safe harbor provisions.",
+      "id": "VDP seluruh negara bagian dengan ketentuan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "us-newcastle-municipal-services-commission",
+    "name": "Newcastle Municipal Services Commission",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/",
+    "policy_url": "https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "newcastlemsc.delaware.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. written acknowledgment on request, no HoF; municipal electric/water utility with full written VDP (v1.0 Jun 2025), ack ≤3 workdays; web/payment portal only; never touch OT",
+      "id": "Terbuka untuk peneliti internasional. pengakuan tertulis atas permintaan, tanpa HoF; utilitas listrik/air kota dengan VDP tertulis penuh (v1.0 Jun 2025), ack ≤3 hari kerja; hanya web/portal pembayaran; jangan sentuh OT"
+    }
+  },
+  {
+    "id": "us-njccic-vdp-new-jersey",
+    "name": "NJCCIC VDP; New Jersey",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.cyber.nj.gov/report/vulnerability-disclosure",
+    "policy_url": "https://www.cyber.nj.gov/report/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber.nj.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Acknowledgements page, 7 names; very low competition; confirm safe-harbor text live",
+      "id": "Terbuka untuk peneliti internasional. halaman Acknowledgements, 7 nama; kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "us-north-carolina-statewide-vdp-standard",
+    "name": "North Carolina statewide VDP standard",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://it.nc.gov/documents/digital-accessibility-usability-standard/open",
+    "policy_url": "https://it.nc.gov/documents/digital-accessibility-usability-standard/open",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "it.nc.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; 2025 standard requires every state agency to run a VDP that will not pursue legal action for good-faith compliance; find and confirm the target agency's own disclosure first (permission-first)",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; standar 2025 mewajibkan tiap agensi negara bagian menjalankan VDP yang tidak menuntut iktikad baik; temukan dan konfirmasi kebijakan pengungkapan agensi target dulu (permission-first)"
+    }
+  },
+  {
+    "id": "us-ocean-county-board-of-social-services",
+    "name": "Ocean County Board of Social Services",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://ocbssnj.gov/.well-known/security.txt",
+    "policy_url": "https://ocbssnj.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "domainsecurity@ocbssnj.gov",
+    "securitytxt_url": "https://ocbssnj.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ocbssnj.gov"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; ocbssnj.gov security.txt; sensitive social-services data, passive findings only",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt ocbssnj.gov; data layanan sosial sensitif, temuan pasif saja"
+    }
+  },
+  {
+    "id": "us-ohio-attorney-general",
+    "name": "Ohio Attorney General",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://bugbounty.fyi/programs/ohio-attorney-general-s-office-vulnerability-disclosure-engagement",
+    "policy_url": "https://bugbounty.fyi/programs/ohio-attorney-general-s-office-vulnerability-disclosure-engagement",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.fyi"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (Bugcrowd via bugbounty.fyi).",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "State attorney general VDP on platform.",
+      "id": "VDP jaksa agung negara bagian di platform."
+    }
+  },
+  {
+    "id": "us-ohio-secretary-of-state",
+    "name": "Ohio Secretary of State",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.ohiosos.gov/vulnerability-disclosure",
+    "policy_url": "https://www.ohiosos.gov/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ohiosos.gov"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, the Ohio Secretary of State's Office will consider your research authorized under this policy... and will not initiate or recommend legal action related to your research.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "State Secretary of State VDP hosted directly on ohiosos.gov with explicit safe harbor.",
+      "id": "VDP sekretaris negara bagian yang dihosting langsung di ohiosos.gov dengan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "us-pg-e-pacific-gas-and-electric-company-vulnerability-disclosure-poli",
+    "name": "PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html",
+    "policy_url": "https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pge.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization.",
+      "id": "Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization."
+    }
+  },
+  {
+    "id": "us-pierce",
+    "name": "Pierce",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://piercecolo.gov/.well-known/security.txt",
+    "policy_url": "https://piercecolo.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://piercecolo.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "piercecolo.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; piercecolo.gov security.txt; read live before use",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt piercecolo.gov; baca live sebelum memakai"
+    }
+  },
+  {
+    "id": "us-pjm-interconnection-vulnerability-disclosure-policy",
+    "name": "PJM Interconnection Vulnerability Disclosure Policy",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.pjm.com/VDP/securityVDP-policy.pdf",
+    "policy_url": "https://www.pjm.com/VDP/securityVDP-policy.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pjm.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Good-faith research is authorized under the CFAA; PJM will not recommend or pursue legal action. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.",
+      "id": "Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Riset iktikad baik diotorisasi di bawah CFAA; PJM tidak akan merekomendasikan/menempuh tindakan hukum. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran."
+    }
+  },
+  {
+    "id": "us-rogue-credit-union",
+    "name": "Rogue Credit Union",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.roguecu.org/.well-known/security.txt",
+    "policy_url": "https://www.roguecu.org/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.roguecu.org/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "roguecu.org"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Compliance with this policy is considered authorized conduct.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Hall of Fame; unauthenticated scope only; online banking out of scope.",
+      "id": "Terbuka untuk peneliti internasional. Hall of Fame; cakupan tanpa otentikasi saja; perbankan online di luar cakupan."
+    }
+  },
+  {
+    "id": "us-seattle",
+    "name": "Seattle",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.seattle.gov/tech/data-privacy/information-security",
+    "policy_url": "https://www.seattle.gov/tech/data-privacy/information-security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "seattle.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. ack ≤3 workdays; scope *.seattle.gov",
+      "id": "Terbuka untuk peneliti internasional. ack ≤3 hari kerja; scope *.seattle.gov"
+    }
+  },
+  {
+    "id": "us-seenra",
+    "name": "Seenra",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://seenra.com/trust",
+    "policy_url": "https://seenra.com/trust",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "seenra.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF + swag (no names yet); confirm asset scope first",
+      "id": "HoF + swag (belum ada nama); konfirmasi scope aset dulu"
+    }
+  },
+  {
+    "id": "us-seton-hall-university",
+    "name": "Seton Hall University",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://www.shu.edu/university-relations/disclosure-guidelines.html",
+    "policy_url": "https://www.shu.edu/university-relations/disclosure-guidelines.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shu.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. external researchers explicitly covered",
+      "id": "Terbuka untuk peneliti internasional. peneliti eksternal eksplisit tercakup"
+    }
+  },
+  {
+    "id": "us-skillmonster",
+    "name": "SkillMonster",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://skillmonster.us/security",
+    "policy_url": "https://skillmonster.us/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skillmonster.us"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame only for significant findings; ⚠️ COPPA/child data; passive findings only until written safe harbor confirmed; low priority",
+      "id": "Hall of Fame hanya untuk temuan signifikan; ⚠️ data anak COPPA; temuan pasif saja sampai safe harbor tertulis terkonfirmasi; prioritas rendah"
+    }
+  },
+  {
+    "id": "us-smithsonian-institution",
+    "name": "Smithsonian Institution",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://www.si.edu/vulnerability-disclosure-policy",
+    "policy_url": "https://www.si.edu/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "si.edu"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope *.si.edu; report within 72 hours of discovery; 100-day disclosure wait; anonymous reports accepted; acknowledgement within 5 business days. No participant limit.",
+      "id": "Ruang lingkup *.si.edu; lapor dalam 72 jam; tunggu 100 hari sebelum publikasi; laporan anonim diterima; konfirmasi 5 hari kerja. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "us-sonoma-county-california",
+    "name": "Sonoma County, California",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity",
+    "policy_url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sonomacounty.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. security.txt channel (partially verified; confirm live)",
+      "id": "Terbuka untuk peneliti internasional. kanal security.txt (terverifikasi sebagian; konfirmasi live)"
+    }
+  },
+  {
+    "id": "us-south-carolina-election-commission",
+    "name": "South Carolina Election Commission",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://scvotes.gov/resources/vulnerability-disclosure-program/",
+    "policy_url": "https://scvotes.gov/resources/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scvotes.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized... and S.C. State Election Commission will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Election commission VDP coordinated via EI-ISAC.",
+      "id": "VDP komisi pemilihan yang dikoordinasikan melalui EI-ISAC."
+    }
+  },
+  {
+    "id": "us-sproutready",
+    "name": "SproutReady",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.sproutready.org/trust/vulnerability-disclosure",
+    "policy_url": "https://www.sproutready.org/trust/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sproutready.org"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no HoF mentioned; K-12 edtech vendor; good-faith reports \"will not be pursued\", ack ≤3 workdays; student data caution",
+      "id": "tanpa HoF disebut; vendor edtech K-12; laporan iktikad baik \"will not be pursued\", ack ≤3 hari kerja; kehati-hatian data siswa"
+    }
+  },
+  {
+    "id": "us-stanford-university",
+    "name": "Stanford University",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://hackerone.com/stanford-university",
+    "policy_url": "https://hackerone.com/stanford-university",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP now without reward",
+      "id": "VDP kini tanpa reward"
+    }
+  },
+  {
+    "id": "us-stutsman-county",
+    "name": "Stutsman County",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://stutsmancounty.gov/.well-known/security.txt",
+    "policy_url": "https://stutsmancounty.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://stutsmancounty.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stutsmancounty.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt stutsmancounty.gov; baca Contact/Expires/Policy live sebelum memakai"
+    }
+  },
+  {
+    "id": "us-tennessee-valley-authority",
+    "name": "Tennessee Valley Authority",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://hackerone.com/tennessee-valley-authority?type=team",
+    "policy_url": "https://hackerone.com/tennessee-valley-authority?type=team",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not bring a legal action against you for good faith research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne; acknowledgment within 3 workdays; critical infrastructure.",
+      "id": "Terbuka untuk peneliti internasional. HackerOne; konfirmasi dalam 3 hari kerja; infrastruktur kritis."
+    }
+  },
+  {
+    "id": "us-texas-a-m-system",
+    "name": "Texas A&M System",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.cyber.tamus.edu/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.cyber.tamus.edu/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber.tamus.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this program policy during your security research, we will consider your research to be authorized and we will work with you to understand and resolve the issue quickly. Should legal action be initiated by a third party against you for activities that were conducted in accordance with this program policy, we will make this authorization known.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Explicitly no financial bounty or certificates offered; explicit research authorization and third-party defense statement included.",
+      "id": "Secara eksplisit tidak ada hadiah uang atau sertifikat; otorisasi riset eksplisit dan pernyataan pembelaan pihak ketiga disertakan."
+    }
+  },
+  {
+    "id": "us-town-of-hampden-maine",
+    "name": "Town of Hampden, Maine",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.hampdenmaine.gov/security",
+    "policy_url": "https://www.hampdenmaine.gov/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hampdenmaine.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We consider good faith security research conducted under this policy to be authorized.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Small municipal site; acknowledgment within 3 to 5 workdays.",
+      "id": "Terbuka untuk peneliti internasional. Situs kota kecil; konfirmasi dalam 3 sampai 5 hari kerja."
+    }
+  },
+  {
+    "id": "us-town-of-islip",
+    "name": "Town of Islip",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://islipny.gov/.well-known/security.txt",
+    "policy_url": "https://islipny.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://islipny.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "islipny.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; islipny.gov security.txt; read live before use",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt islipny.gov; baca live sebelum memakai"
+    }
+  },
+  {
+    "id": "us-trumbull-county-board-of-elections",
+    "name": "Trumbull County Board of Elections",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://boe.co.trumbull.oh.gov/pdfs/Trumbull%20Board%20of%20Elections%20VDP%20policy.pdf",
+    "policy_url": "https://boe.co.trumbull.oh.gov/pdfs/Trumbull%20Board%20of%20Elections%20VDP%20policy.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boe.co.trumbull.oh.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy, we will consider your research authorized.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. EI-ISAC aligned; acknowledgment within 1 workday.",
+      "id": "Terbuka untuk peneliti internasional. Selaras dengan EI-ISAC; konfirmasi dalam 1 hari kerja."
+    }
+  },
+  {
+    "id": "us-tuscarawas-county-board-of-elections",
+    "name": "Tuscarawas County Board of Elections",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf",
+    "policy_url": "https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boe.ohio.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no HoF; scope clear (voting machines/pollbooks/voter registration explicitly out of scope); full authorization text must be read live in the PDF before active testing",
+      "id": "Terbuka untuk peneliti internasional. tanpa HoF; scope jelas (mesin voting/pollbook/registrasi pemilih eksplisit out-of-scope); teks otorisasi penuh wajib dibaca live di PDF sebelum pengujian aktif"
+    }
+  },
+  {
+    "id": "us-txdmv",
+    "name": "TxDMV",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://www.txdmv.gov/about-us",
+    "policy_url": "https://www.txdmv.gov/about-us",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "txdmv.gov"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; open the live page in a browser to obtain the Security Office email",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; buka halaman resmi di browser untuk mendapatkan email Security Office"
+    }
+  },
+  {
+    "id": "us-u-s-national-park-service-nps",
+    "name": "U.S. National Park Service / NPS",
+    "country_code": "US",
+    "category": "national_government",
+    "official_url": "https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm",
+    "policy_url": "https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nps.gov"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. official VDP: \"You MAY test internet-accessible NPS information systems\" (*.nps.gov); reports via Bugcrowd (anonymous allowed); good-faith research deemed authorized and NPS will state that authorization if a third party sues; ack ≤3 workdays, 90-day embargo; no payment; ⚠️ creating test accounts banned; unauthenticated testing only; stop and report immediately on nonpublic-data exposure",
+      "id": "Terbuka untuk peneliti internasional. kebijakan mengizinkan pengujian beritikad baik atas *.nps.gov (\"Anda BOLEH menguji…\"); laporan via Bugcrowd (laporan anonim diperbolehkan); tanpa pengakuan terjanji (konfirmasi kredit profil Bugcrowd); ack ≤3 hari kerja; ⚠️ pembuatan akun uji dilarang; hanya pengujian unauthenticated di *.nps.gov; berhenti dan lapor segera bila menemukan paparan data nonpublik"
+    }
+  },
+  {
+    "id": "us-ummc",
+    "name": "UMMC",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html",
+    "policy_url": "https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "umc.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "acknowledgment + possible coordinated summary; healthcare; extra care with patient data",
+      "id": "acknowledgment + kemungkinan ringkasan terkoordinasi; kesehatan; ekstra hati-hati data pasien"
+    }
+  },
+  {
+    "id": "us-university-of-illinois",
+    "name": "University of Illinois",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/",
+    "policy_url": "https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "techservices.illinois.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "proven external public credit; stop after first finding",
+      "id": "kredit publik eksternal terbukti; berhenti setelah temuan pertama"
+    }
+  },
+  {
+    "id": "us-university-of-nebraska-vulnerability-disclosure-program",
+    "name": "University of Nebraska Vulnerability Disclosure Program",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/",
+    "policy_url": "https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nebraska.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited.",
+      "id": "Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited."
+    }
+  },
+  {
+    "id": "us-unlv",
+    "name": "UNLV",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "http://it.unlv.edu/cybersecurity/vulnerability-disclosure",
+    "policy_url": "http://it.unlv.edu/cybersecurity/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "it.unlv.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned",
+      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental; pemindaian aktif atau pentest dilarang"
+    }
+  },
+  {
+    "id": "us-usa-cisa-cvd-program",
+    "name": "USA; CISA CVD Program",
+    "country_code": "US",
+    "category": "national_government",
+    "official_url": "https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program",
+    "policy_url": "https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cisa.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. federal CVD coordination program (reports via the VINCE platform): CISA triages, mediates researcher-supplier communication, and publishes CVE records/advisories/CSAF as Top Level Root and CNA of Last Resort; critical-infrastructure scope (OT/ICS, IoT, medical devices, open source, AI, IT); this is a coordination route, not a VDP for CISA's own assets",
+      "id": "Terbuka untuk peneliti internasional. lapor via VINCE; scope infrastruktur kritis (ICS/OT) dan vendor; pengakuan CVE/advisory; uji produk sendiri, bukan menguji operator infrastruktur kritis"
+    }
+  },
+  {
+    "id": "us-usa-department-of-defense-vdp",
+    "name": "USA; Department of Defense VDP",
+    "country_code": "US",
+    "category": "national_government",
+    "official_url": "https://hackerone.com/deptofdefense",
+    "policy_url": "https://hackerone.com/deptofdefense",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne VDP for publicly accessible DoD information systems; DoD will not initiate or recommend law-enforcement/civil action against policy-compliant researchers (the policy is not a general access authorization); ack ≤1 workday; public disclosure only with written DoD permission",
+      "id": "Terbuka untuk peneliti internasional. disclosure publik hanya dengan izin tertulis DoD; scope situs publik DoD, safe harbor beritikad baik"
+    }
+  },
+  {
+    "id": "us-usa-gsa-vdp",
+    "name": "USA; GSA VDP",
+    "country_code": "US",
+    "category": "national_government",
+    "official_url": "https://hackerone.com/gsa_vdp",
+    "policy_url": "https://hackerone.com/gsa_vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. HackerOne VDP under BOD 20-01; GSA will not initiate or recommend law-enforcement/civil action for policy-compliant research; ack ≤2 workdays, patch commitment ≤90 days, 90-day confidentiality",
+      "id": "Terbuka untuk peneliti internasional. VDP HackerOne sesuai BOD 20-01, scope *.gsa.gov; kerahasiaan 90 hari"
+    }
+  },
+  {
+    "id": "us-usa-nasa-vdp",
+    "name": "USA; NASA VDP",
+    "country_code": "US",
+    "category": "national_government",
+    "official_url": "https://bugcrowd.com/engagements/nasa-vdp",
+    "policy_url": "https://bugcrowd.com/engagements/nasa-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "bugcrowd",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. Bugcrowd VDP for internet-accessible NASA-managed systems; explicit Authorization + Safe Harbor (good-faith in-scope research deemed authorized under the CFAA, DMCA/ToS exempt); ack ≤3 workdays, 90-day confidentiality; public disclosure only with explicit NASA permission; no compensation beyond gratitude",
+      "id": "Terbuka untuk peneliti internasional. safe harbor beritikad baik (NASA tidak akan mengejar penuntutan CFAA/DMCA atas aktivitas dalam scope yang mematuhi aturan); terima kasih di halaman acknowledgments NASA"
+    }
+  },
+  {
+    "id": "us-ut-austin",
+    "name": "UT Austin",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://security.utexas.edu/hall-of-fame",
+    "policy_url": "https://security.utexas.edu/hall-of-fame",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.utexas.edu"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": "No explicit safe harbor legal clause published on the Hall of Fame page.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Very active Hall of Fame since 2021; contact security before testing.",
+      "id": "Hall of Fame yang sangat aktif sejak 2021; hubungi tim keamanan sebelum melakukan pengujian."
+    }
+  },
+  {
+    "id": "us-wayne-county-board-of-elections",
+    "name": "Wayne County Board of Elections",
+    "country_code": "US",
+    "category": "subnational_government",
+    "official_url": "https://www.waynecountyoh.gov/vulnerability/",
+    "policy_url": "https://www.waynecountyoh.gov/vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aynecountyoh.gov"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. EI-ISAC process credit, no HoF; ack ≤1 workday, validation ≤5 workdays, pseudonyms allowed; voter data; minimal PoC only",
+      "id": "Terbuka untuk peneliti internasional. kredit proses EI-ISAC, tanpa HoF; ack ≤1 hari kerja, validasi ≤5 hari kerja, pseudonim boleh; data pemilih; PoC minimal saja"
+    }
+  },
+  {
+    "id": "us-zero-waste-sonoma",
+    "name": "Zero Waste Sonoma",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://zerowastesonoma.gov/.well-known/security.txt",
+    "policy_url": "https://zerowastesonoma.gov/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://zerowastesonoma.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zerowastesonoma.gov"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. no recognition promised; passive-findings channel; zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry",
+      "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; security.txt zerowastesonoma.gov; periksa tumpang tindih scope dengan entri Sonoma County eksisting"
+    }
+  }
+]

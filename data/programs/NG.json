@@ -1,0 +1,255 @@
+[
+  {
+    "id": "ng-aaua",
+    "name": "AAUA",
+    "country_code": "NG",
+    "category": "company",
+    "official_url": "https://aaua.edu.ng/newupload/security/",
+    "policy_url": "https://aaua.edu.ng/newupload/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aaua.edu.ng"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "very new program (Oct-Nov 2026); check the official page live for the exact email",
+      "id": "program sangat baru (Okt-Nov 2026); cek halaman resmi live untuk email persis"
+    }
+  },
+  {
+    "id": "ng-ceva-efl-nigeria-responsible-disclosure",
+    "name": "CEVA EFL Nigeria Responsible Disclosure",
+    "country_code": "NG",
+    "category": "passive_channel",
+    "official_url": "https://efl.ng/en-ng/responsible-disclosure",
+    "policy_url": "https://efl.ng/en-ng/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "efl.ng"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated.",
+      "id": "Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated."
+    }
+  },
+  {
+    "id": "ng-covenant-university",
+    "name": "Covenant University",
+    "country_code": "NG",
+    "category": "passive_channel",
+    "official_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
+    "policy_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "covenantuniversity.edu.ng"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "permission first",
+      "id": "izin dulu"
+    }
+  },
+  {
+    "id": "ng-devwalls-security",
+    "name": "Devwalls Security",
+    "country_code": "NG",
+    "category": "company",
+    "official_url": "https://www.devwalls.com.ng/disclosure",
+    "policy_url": "https://www.devwalls.com.ng/disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "devwalls.com.ng"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, provided you adhere to the ground rules below.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Digital services platform security contact; vulnerability reporting channel; operational security coordination.",
+      "id": "Kontak keamanan platform layanan digital; kanal pelaporan kerentanan; koordinasi keamanan operasional."
+    }
+  },
+  {
+    "id": "ng-jumia-group-security-vulnerability-disclosure",
+    "name": "Jumia Group Security Vulnerability Disclosure",
+    "country_code": "NG",
+    "category": "company",
+    "official_url": "https://group.jumia.com/security",
+    "policy_url": "https://group.jumia.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "group.jumia.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated.",
+      "id": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated."
+    }
+  },
+  {
+    "id": "ng-moniepoint-vulnerability-disclosure-policy",
+    "name": "Moniepoint Vulnerability Disclosure Policy",
+    "country_code": "NG",
+    "category": "company",
+    "official_url": "https://moniepoint.com/report-a-vulnerability",
+    "policy_url": "https://moniepoint.com/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moniepoint.com"
+    ],
+    "channels": [
+      "hackerone"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated.",
+      "id": "Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated."
+    }
+  },
+  {
+    "id": "ng-ngcert-vulnerability-report",
+    "name": "ngCERT Vulnerability Report",
+    "country_code": "NG",
+    "category": "passive_channel",
+    "official_url": "https://cert.gov.ng/vulnerability-report/individual",
+    "policy_url": "https://cert.gov.ng/vulnerability-report/individual",
+    "contact_url": null,
+    "contact_email": "info@cert.gov.ng",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gov.ng"
+    ],
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)",
+      "id": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499."
+    }
+  }
+]

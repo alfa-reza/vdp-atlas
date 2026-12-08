@@ -1,0 +1,189 @@
+[
+  {
+    "id": "uz-birinchi-shop",
+    "name": "Birinchi Shop",
+    "country_code": "UZ",
+    "category": "company",
+    "official_url": "https://birinchishop.uz/en/vulnerability-disclosure",
+    "policy_url": "https://birinchishop.uz/en/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "birinchishop.uz"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU",
+      "UZ"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no Hall of Fame promised; the written SLA response is the evidence; ack ≤3 days, assessment ≤10 days; scope: web, /api/v1, MCP server, OAuth, Android app, Telegram bot (@birinchishop_support); explicitly no paid bounty; ⚠️ never place real orders (the call center phones real people)",
+      "id": "tanpa Hall of Fame yang dijanjikan; respons SLA tertulis adalah buktinya; akui ≤3 hari, penilaian ≤10 hari; cakupan: web, /api/v1, server MCP, OAuth, aplikasi Android, bot Telegram (@birinchishop_support); eksplisit tanpa bounty berbayar; ⚠️ jangan pernah membuat pesanan sungguhan (call center menelepon orang asli)"
+    }
+  },
+  {
+    "id": "uz-cdctf-uz",
+    "name": "cdCTF.uz",
+    "country_code": "UZ",
+    "category": "company",
+    "official_url": "https://www.cdctf.uz/security",
+    "policy_url": "https://www.cdctf.uz/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cdctf.uz"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "UZ"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unconfirmed; strongest private safe harbor in the region (good-faith in-scope research \"will NOT be subjected to legal prosecution under Criminal Code Article 278\"); triage 24-48h; reward unconfirmed; confirm before testing (if paid, move to paid secondary)",
+      "id": "pengakuan belum terkonfirmasi; safe harbor swasta terkuat kawasan (riset beritikad baik dalam cakupan \"will NOT be subjected to legal prosecution under Criminal Code Article 278\"); triase 24-48 jam; reward belum terkonfirmasi; konfirmasi sebelum menguji (bila berbayar, pindahkan ke sekunder berbayar)"
+    }
+  },
+  {
+    "id": "uz-eywa-responsible-disclosure-policy-alcyone-technologies",
+    "name": "EYWA Responsible Disclosure Policy (Alcyone Technologies)",
+    "country_code": "UZ",
+    "category": "company",
+    "official_url": "https://eywa.uz/legal/responsible-disclosure",
+    "policy_url": "https://eywa.uz/legal/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@eywa.uz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eywa.uz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter",
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "IS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy edition 2026-04-01. Scope: eywa.uz and owned subdomains, web app, public APIs, mobile and Telegram clients, inference infrastructure; third-party integrations and customer systems excluded. Reports to security@eywa.uz. Safe harbor in section 8: no civil or other legal action for good-faith compliance, with exclusions for illegal acts, excess personal-data handling, extortion, DoS and premature public disclosure. Discretionary rewards only until a public bounty launches.",
+      "id": "Edisi kebijakan 2026-04-01. Cakupan: eywa.uz dan subdomain miliknya, aplikasi web, API publik, klien seluler dan Telegram, infrastruktur inferensi; integrasi pihak ketiga dan sistem pelanggan dikecualikan. Laporan ke security@eywa.uz. Safe harbor di bagian 8: tidak ada gugatan perdata atau tindakan hukum lain bagi kepatuhan beriktikad baik, dengan pengecualian tindakan ilegal, penanganan data pribadi berlebihan, pemerasan, DoS, dan pengungkapan publik dini. Hadiah hanya diskresioner sampai bounty publik diluncurkan."
+    }
+  },
+  {
+    "id": "uz-turan-security-turansec-cna-vulnerability-disclosure-policy",
+    "name": "Turan Security (TuranSec) CNA Vulnerability Disclosure Policy",
+    "country_code": "UZ",
+    "category": "company",
+    "official_url": "https://cve.turansec.uz/disclosure",
+    "policy_url": "https://cve.turansec.uz/disclosure",
+    "contact_url": null,
+    "contact_email": "security@turansec.uz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cve.turansec.uz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Research CNA operating under the CVE Program (CNA Rules v4.1). Reports to security@turansec.uz or the form https://cve.turansec.uz/submit; PGP key published. Scope is limited to vulnerabilities from TuranSec's own independent research. Assigns CVE IDs and publishes advisories at https://cve.turansec.uz/cve. No reward or safe-harbor statement was found.",
+      "id": "CNA riset di bawah CVE Program (CNA Rules v4.1). Laporan ke security@turansec.uz atau formulir https://cve.turansec.uz/submit; kunci PGP dipublikasikan. Cakupan terbatas pada kerentanan dari riset independen TuranSec sendiri. Memberi ID CVE dan menerbitkan advisory di https://cve.turansec.uz/cve. Tidak ditemukan hadiah atau pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "uz-uzcert",
+    "name": "UZCERT",
+    "country_code": "UZ",
+    "category": "passive_channel",
+    "official_url": "https://uzcert.uz/",
+    "policy_url": "https://uzcert.uz/",
+    "contact_url": null,
+    "contact_email": "info@uzcert.uz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uzcert.uz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; info@uzcert.uz; sits under the State Security Service (DXX); passive findings only, legal caution; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; info@uzcert.uz; berada di bawah Dinas Keamanan Negara (DXX); temuan pasif saja, kehati-hatian hukum wajib; kanal temuan pasif"
+    }
+  }
+]

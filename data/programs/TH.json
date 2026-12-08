@@ -1,0 +1,334 @@
+[
+  {
+    "id": "th-ais",
+    "name": "AIS",
+    "country_code": "TH",
+    "category": "company",
+    "official_url": "https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf",
+    "policy_url": "https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf",
+    "contact_url": null,
+    "contact_email": "vulnerability@ais.co.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ais.th"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "vague recognition promise (\"recognize your generosity\"); request a written acknowledgment; official CVD of Thailand's largest operator; vulnerability scanners explicitly banned; manual, minimal testing only; PGP requested; named reports only (no anonymity); vulnerability@ais.co.th",
+      "id": "janji pengakuan samar (\"recognize your generosity\"); minta pengakuan tertulis; CVD resmi operator terbesar Thailand; pemindai kerentanan eksplisit dilarang; pengujian manual minimal saja; PGP diminta; laporan wajib bernama (tidak anonim); vulnerability@ais.co.th"
+    }
+  },
+  {
+    "id": "th-dot-knowledge",
+    "name": "DOT Knowledge",
+    "country_code": "TH",
+    "category": "passive_channel",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@dot.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; security.txt contact security@dot.go.th (aggregator-sourced; verify live); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kontak security.txt security@dot.go.th (sumber agregator; verifikasi live); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "th-nabc-national-agricultural-big-data-center",
+    "name": "NABC; National Agricultural Big Data Center",
+    "country_code": "TH",
+    "category": "passive_channel",
+    "official_url": "https://nabc.go.th/privacy-policy",
+    "policy_url": "https://nabc.go.th/privacy-policy",
+    "contact_url": null,
+    "contact_email": "nabc@oae.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nabc.go.th"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; kebijakan privasi secara eksplisit menginstruksikan laporan kerentanan ke nabc@oae.go.th; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "th-phitsanulok-municipality",
+    "name": "Phitsanulok Municipality",
+    "country_code": "TH",
+    "category": "passive_channel",
+    "official_url": "https://phsmun.go.th/.well-known/security.txt",
+    "policy_url": "https://phsmun.go.th/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "webmaster@phsmun.go.th",
+    "securitytxt_url": "https://phsmun.go.th/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "phsmun.go.th"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "webmaster@phsmun.go.th; passive findings only",
+      "id": "webmaster@phsmun.go.th; temuan pasif saja"
+    }
+  },
+  {
+    "id": "th-scb-vulnerability-exposure-program",
+    "name": "SCB Vulnerability Exposure Program",
+    "country_code": "TH",
+    "category": "company",
+    "official_url": "https://www.scb.co.th/en/about-us/scb-vulnerability-exposure",
+    "policy_url": "https://www.scb.co.th/en/about-us/scb-vulnerability-exposure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "scb.co.th"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "amount not published; per SCBX Group Bug Bounty Program guidelines",
+      "id": "nominal tidak dipublikasikan sesuai panduan SCBX Group Bug Bounty"
+    },
+    "languages": [
+      "EN",
+      "TH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Covers all SCB products and services and third-party components; excludes phishing, social engineering, physical security and DoS. Reports are made through the form on the Vulnerability Disclosure Policy platform. Only new, valid reports are rewarded, and one reward per vulnerability across SCBX Group. No explicit legal safe-harbor clause or public HoF is stated on the page.",
+      "id": "Mencakup seluruh produk dan layanan SCB serta komponen pihak ketiga; tidak termasuk phishing, social engineering, keamanan fisik, dan DoS. Laporan melalui formulir pada platform Vulnerability Disclosure Policy. Hanya laporan baru yang valid yang diberi hadiah, dan satu hadiah per kerentanan di seluruh SCBX Group. Tidak ada klausul safe harbor hukum eksplisit atau Hall of Fame publik di halaman tersebut."
+    }
+  },
+  {
+    "id": "th-thaicert-ncert-incident-coordination",
+    "name": "ThaiCERT (NCERT) incident coordination",
+    "country_code": "TH",
+    "category": "passive_channel",
+    "official_url": "https://www.thaicert.or.th/en/support-coordination-activities/",
+    "policy_url": "https://www.thaicert.or.th/en/support-coordination-activities/",
+    "contact_url": null,
+    "contact_email": "thaicert@ncsa.or.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thaicert.or.th"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CERT under NCSA. Contact thaicert@ncsa.or.th, hotline 0-2114-3531, LINE official and THCert HelpDesk app. Handles incident reports and coordination. No VDP terms, safe harbor, HoF or reward are published.",
+      "id": "CERT nasional di bawah NCSA. Kontak thaicert@ncsa.or.th, hotline 0-2114-3531, LINE resmi, dan aplikasi THCert HelpDesk. Menangani laporan insiden dan koordinasi. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "th-trang-city",
+    "name": "Trang City",
+    "country_code": "TH",
+    "category": "passive_channel",
+    "official_url": "https://trangcity.go.th/.well-known/security.txt",
+    "policy_url": "https://trangcity.go.th/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://trangcity.go.th/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trangcity.go.th"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "personal Gmail contact; passive findings only",
+      "id": "kontak Gmail pribadi; temuan pasif saja"
+    }
+  },
+  {
+    "id": "th-uob-thailand",
+    "name": "UOB Thailand",
+    "country_code": "TH",
+    "category": "passive_channel",
+    "official_url": "https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en",
+    "policy_url": "https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uob.co.th"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TH"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition; ⚠️ weak class: reporters waive any incentive expectation and assign all rights in the vulnerability; passive findings only in practice",
+      "id": "tanpa pengakuan; ⚠️ kelas lemah: pelapor melepaskan ekspektasi insentif apa pun dan mengalihkan seluruh hak atas kerentanan; dalam praktik hanya temuan pasif"
+    }
+  },
+  {
+    "id": "th-uthai-thani-city",
+    "name": "Uthai Thani City",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "official_url": "https://www.uthaicity.go.th/.well-known/security.txt",
+    "policy_url": "https://www.uthaicity.go.th/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@uthaicity.go.th",
+    "securitytxt_url": "https://www.uthaicity.go.th/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uthaicity.go.th"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "explicit responsible-disclosure policy + SLA (first contact 3 workdays, fix/roadmap 30 days); security@uthaicity.go.th; no HoF; request a written reply",
+      "id": "kebijakan responsible disclosure eksplisit + SLA (kontak pertama 3 hari kerja, perbaikan/roadmap 30 hari); security@uthaicity.go.th; tanpa HoF; minta balasan tertulis"
+    }
+  }
+]

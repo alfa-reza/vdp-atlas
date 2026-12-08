@@ -1,0 +1,75 @@
+[
+  {
+    "id": "cm-cirt-cm-antic",
+    "name": "CIRT/cm; ANTIC",
+    "country_code": "CM",
+    "category": "passive_channel",
+    "official_url": "https://cirt.cm/report-incident/",
+    "policy_url": "https://cirt.cm/report-incident/",
+    "contact_url": null,
+    "contact_email": "alerts@cirt.cm",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cirt.cm"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; 24/7, alerts@cirt.cm; also does digital forensics; passive findings only; report-incident page requires direct browser verification; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; 24/7, alerts@cirt.cm; juga melakukan forensik digital; temuan pasif saja; halaman pelaporan insiden perlu diverifikasi langsung di browser; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "cm-otopcy",
+    "name": "Otopcy",
+    "country_code": "CM",
+    "category": "passive_channel",
+    "official_url": "https://otopcy.com/fr/legal/mentions-legales",
+    "policy_url": "https://otopcy.com/fr/legal/mentions-legales",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "otopcy.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "thanks to good-faith reporters; ack 2 workdays; confirm exact email live (Cloudflare-masked); passive-findings channel",
+      "id": "terima kasih untuk pelapor beritikad baik; ack 2 hari kerja; konfirmasi email pasti secara live (ter-mask Cloudflare); kanal temuan pasif"
+    }
+  }
+]

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "eg-afdei-arab-unified-market",
+    "name": "AFDEI / Arab Unified Market",
+    "country_code": "EG",
+    "category": "company",
+    "official_url": "https://afdei.org/en/market/legal/security",
+    "policy_url": "https://afdei.org/en/market/legal/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "afdei.org"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still \"operational draft v0.9\"; confirm final go-live before testing; scanner output without working PoC out of scope; national regulatory standards apply",
+      "id": "halaman pengakuan publik dijanjikan; ack <=72 jam, triase <=7 hari, disclosure terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih \"operational draft v0.9\"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar scope; standar regulasi nasional berlaku"
+    }
+  },
+  {
+    "id": "eg-al-azab-construction",
+    "name": "Al-Azab Construction",
+    "country_code": "EG",
+    "category": "company",
+    "official_url": "https://alazab.com/security",
+    "policy_url": "https://alazab.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alazab.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "contribution acknowledged at fix time on request; ack 48 work hours, 90-day disclosure window; scope incl. ERP + APIs; construction sector rarely hunted",
+      "id": "kontribusi diakui saat perbaikan atas permintaan; ack 48 jam kerja, jendela disclosure 90 hari; scope termasuk ERP + API; sektor konstruksi jarang disentuh peneliti"
+    }
+  },
+  {
+    "id": "eg-alzayat-international-law-firm",
+    "name": "AlZayat International Law Firm",
+    "country_code": "EG",
+    "category": "company",
+    "official_url": "https://alzayatfirm.com/security-policy/",
+    "policy_url": "https://alzayatfirm.com/security-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alzayatfirm.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security Hall of Fame; ack ≤5 workdays; weak wording (\"does not grant permission to probe beyond what is necessary\"); passive/minimal-PoC findings + written confirmation first; HoF contents unverified",
+      "id": "Security Hall of Fame; ack ≤5 hari kerja; redaksi lemah (\"does not grant permission to probe beyond what is necessary\"); temuan pasif/minimal-PoC + konfirmasi tertulis dulu; isi HoF belum terverifikasi"
+    }
+  },
+  {
+    "id": "eg-eg-cert",
+    "name": "EG-CERT",
+    "country_code": "EG",
+    "category": "passive_channel",
+    "official_url": "https://egcert.eg",
+    "policy_url": "https://egcert.eg",
+    "contact_url": null,
+    "contact_email": "incident@egcert.eg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "egcert.eg"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; incident@egcert.eg, 24h critical-infrastructure support, FIRST member since 2012; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; incident@egcert.eg, dukungan infrastruktur kritis 24 jam, anggota FIRST sejak 2012; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "eg-my-app-solutions-mas",
+    "name": "My App Solutions / MAS",
+    "country_code": "EG",
+    "category": "company",
+    "official_url": "https://myappmas.com/en/responsible-disclosure",
+    "policy_url": "https://myappmas.com/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "myappmas.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public credit after fix if desired; explicitly no paid bounty; policy updated 21 Nov 2026 (days old at research time); small site + API scope",
+      "id": "kredit publik setelah perbaikan bila diinginkan; eksplisit tanpa bounty berbayar; kebijakan diperbarui 21 Nov 2026 (berumur hitungan hari saat riset); scope situs + API kecil"
+    }
+  },
+  {
+    "id": "eg-nezam-nomeda",
+    "name": "Nezam / Nomeda",
+    "country_code": "EG",
+    "category": "company",
+    "official_url": "https://nezam.nomeda.tech/security",
+    "policy_url": "https://nezam.nomeda.tech/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nezam.nomeda.tech"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; initial assessment ≤30 days; confirm scope + acceptable-use safe-harbor controls by email first",
+      "id": "tanpa pengakuan yang dijanjikan; penilaian awal ≤30 hari; konfirmasi scope + kontrol safe harbor acceptable-use via email dulu"
+    }
+  },
+  {
+    "id": "eg-nomakkin",
+    "name": "Nomakkin",
+    "country_code": "EG",
+    "category": "company",
+    "official_url": "https://nomakkin.com/security",
+    "policy_url": "https://nomakkin.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nomakkin.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary recognition; risk-intelligence platform; no security contact email on policy page; find via site contact first",
+      "id": "pengakuan diskresioner; platform intelijen risiko; tanpa email kontak keamanan di halaman kebijakan; cari via kontak situs dulu"
+    }
+  },
+  {
+    "id": "eg-onebank",
+    "name": "onebank",
+    "country_code": "EG",
+    "category": "passive_channel",
+    "official_url": "https://onebank.eg/.well-known/security.txt",
+    "policy_url": "https://onebank.eg/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://onebank.eg/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "onebank.eg"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; only valid bank security.txt among 37 CBE banks (Nov 2026 scan), no Policy field; ⚠️ banking; passive findings only; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt bank valid dari 37 bank CBE (scan Nov 2026), tanpa field Policy; ⚠️ perbankan; temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "eg-tanta-university-security-txt",
+    "name": "Tanta University security.txt",
+    "country_code": "EG",
+    "category": "passive_channel",
+    "official_url": "https://tanta.edu.eg/.well-known/security.txt",
+    "policy_url": "https://tanta.edu.eg/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://tanta.edu.eg/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tanta.edu.eg"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel.",
+      "id": "University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel."
+    }
+  }
+]

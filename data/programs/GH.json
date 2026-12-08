@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gh-cert-gh-incident-reporting",
+    "name": "CERT-GH Incident Reporting",
+    "country_code": "GH",
+    "category": "passive_channel",
+    "official_url": "https://www.csa.gov.gh/report",
+    "policy_url": "https://www.csa.gov.gh/report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csa.gov.gh"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated.",
+      "id": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated."
+    }
+  },
+  {
+    "id": "gh-knust-csirt",
+    "name": "KNUST CSIRT",
+    "country_code": "GH",
+    "category": "passive_channel",
+    "official_url": "https://istad.knust.edu.gh/csirt/",
+    "policy_url": "https://istad.knust.edu.gh/csirt/",
+    "contact_url": null,
+    "contact_email": "csirt@knust.edu.gh",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "istad.knust.edu.gh"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; csirt@knust.edu.gh verified; on-site systems only; ⚠️ Ghana sector sensitive after Nov-Dec 2026 university portal attack; passive only",
+      "id": "tanpa pengakuan terjanji; kanal temuan pasif; csirt@knust.edu.gh terverifikasi; hanya sistem on-site; ⚠️ sektor Ghana sensitif pasca-serangan portal universitas Nov-Des 2026; pasif saja"
+    }
+  }
+]

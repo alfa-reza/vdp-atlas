@@ -1,0 +1,297 @@
+[
+  {
+    "id": "se-city-of-stockholm",
+    "name": "City of Stockholm",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "official_url": "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
+    "policy_url": "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
+    "contact_url": null,
+    "contact_email": "security@stockholm.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "start.stockholm"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official \"Rapportera säkerhetsbrister\" page (updated 2025-11-13): written commitment to take no legal action for good-faith reporting without damage; anonymous reports accepted; scope = city websites; no HoF",
+      "id": "halaman resmi \"Rapportera säkerhetsbrister\" (diperbarui 2025-11-13): komitmen tertulis tidak mengambil tindakan hukum untuk pelaporan itikad baik tanpa kerusakan; laporan anonim diterima; scope situs web kota; tanpa HoF"
+    }
+  },
+  {
+    "id": "se-g-teborgs-stad",
+    "name": "Göteborgs Stad",
+    "country_code": "SE",
+    "category": "passive_channel",
+    "official_url": "https://goteborg.se/.well-known/security.txt",
+    "policy_url": "https://goteborg.se/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "it-sak-soc@intraservice.goteborg.se",
+    "securitytxt_url": "https://goteborg.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "goteborg.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.",
+      "id": "Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut."
+    }
+  },
+  {
+    "id": "se-kth-royal-institute-of-technology",
+    "name": "KTH Royal Institute of Technology",
+    "country_code": "SE",
+    "category": "passive_channel",
+    "official_url": "https://www.kth.se/.well-known/security.txt",
+    "policy_url": "https://www.kth.se/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "abuse@kth.se",
+    "securitytxt_url": "https://www.kth.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kth.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt contact abuse@kth.se (expires 31 Dec 2026)",
+      "id": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)"
+    }
+  },
+  {
+    "id": "se-lund-university",
+    "name": "Lund University",
+    "country_code": "SE",
+    "category": "passive_channel",
+    "official_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
+    "policy_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "abuse@lu.se",
+    "securitytxt_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lunduniversity.lu.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)",
+      "id": "tanpa pengakuan terjanji; kanal temuan pasif; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)"
+    }
+  },
+  {
+    "id": "se-swedavia",
+    "name": "Swedavia",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
+    "policy_url": "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "intigriti"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Open to international researchers. launched Jul 2026, near-zero traffic",
+      "id": "Terbuka untuk peneliti internasional. meluncur Jul 2026, nyaris tanpa trafik"
+    }
+  },
+  {
+    "id": "se-t-by-kommun",
+    "name": "Täby kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "official_url": "https://www.taby.se/sakerhetsbrist",
+    "policy_url": "https://www.taby.se/sakerhetsbrist",
+    "contact_url": null,
+    "contact_email": "cyberincident@taby.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "taby.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Municipal responsible-reporting page: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered.",
+      "id": "Halaman pelaporan bertanggung jawab milik kotamadya: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan."
+    }
+  },
+  {
+    "id": "se-trustly",
+    "name": "Trustly",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.trustly.com/security/disclosure",
+    "policy_url": "https://www.trustly.com/security/disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trustly.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Responsible disclosure policy for reporting security issues.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with hall of fame recognition.",
+      "id": "Kebijakan pengungkapan bertanggung jawab dengan pengakuan hall of fame."
+    }
+  },
+  {
+    "id": "se-vattenfall",
+    "name": "Vattenfall",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://group.vattenfall.com/site-assets/privacy-policy---general",
+    "policy_url": "https://group.vattenfall.com/site-assets/privacy-policy---general",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "group.vattenfall.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form",
+      "id": "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
+    }
+  }
+]

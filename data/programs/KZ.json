@@ -1,0 +1,152 @@
+[
+  {
+    "id": "kz-freedom-bank-kazakhstan-vulnerability-reporting-policy",
+    "name": "Freedom Bank Kazakhstan Vulnerability Reporting Policy",
+    "country_code": "KZ",
+    "category": "company",
+    "official_url": "https://bankffin.kz/en/vulnerability-reporting-policy",
+    "policy_url": "https://bankffin.kz/en/vulnerability-reporting-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankffin.kz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "NO"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.",
+      "id": "Kanal pelaporan kerentanan lembaga keuangan; kontak keamanan dan pedoman pengungkapan terkoordinasi; penanganan kerentanan operasional."
+    }
+  },
+  {
+    "id": "kz-kazakhstan-invest-gov-kz-cluster",
+    "name": "Kazakhstan invest.gov.kz cluster",
+    "country_code": "KZ",
+    "category": "passive_channel",
+    "official_url": "https://invest.gov.kz/.well-known/security.txt",
+    "policy_url": "https://invest.gov.kz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "security@kazinsys.kz",
+    "securitytxt_url": "https://invest.gov.kz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "invest.gov.kz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; security.txt cluster on government investment sites, security@kazinsys.kz; passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; klaster security.txt situs investasi pemerintah, security@kazinsys.kz; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "kz-kz-cert",
+    "name": "KZ-CERT",
+    "country_code": "KZ",
+    "category": "passive_channel",
+    "official_url": "https://www.cert.gov.kz/",
+    "policy_url": "https://www.cert.gov.kz/",
+    "contact_url": null,
+    "contact_email": "team@cert.gov.kz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gov.kz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; team@cert.gov.kz, Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID); passive-findings channel",
+      "id": "tanpa pengakuan yang dijanjikan; team@cert.gov.kz, Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "kz-tumar-one-bug-bounty-platform-bugbounty-kz-bugbounty-kg",
+    "name": "Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)",
+    "country_code": "KZ",
+    "category": "company",
+    "official_url": "https://tumar.one/",
+    "policy_url": "https://tumar.one/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tumar.one"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "per program; platform quotes an average payout of USD 1,840 over the last 30 days",
+      "id": "per program; platform quotes an average payout of USD 1,840 over the last 30 days"
+    },
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; \"wall of fame\" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed.",
+      "id": "Sekunder, platform berbayar (bukan VDP tanpa hadiah). Dioperasikan KazHackStan LLP, Astana; platform yang sama menjalankan bugbounty.kz dan bugbounty.kg (Kyrgyzstan). Program publik diiklankan untuk Kaspi, eGov, MBank, Kcell, dan lainnya; \"wall of fame\" untuk 10 teratas tiap musim. Program bersifat kontraktual sehingga pengujian diotorisasi, tetapi tidak ditemukan pernyataan safe harbor publik pada kutipan public offer yang saya baca. Peneliti seluruh dunia dituju."
+    }
+  }
+]

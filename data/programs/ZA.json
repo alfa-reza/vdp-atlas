@@ -1,0 +1,475 @@
+[
+  {
+    "id": "za-capitec-vulnerability-disclosure-policy",
+    "name": "Capitec Vulnerability Disclosure Policy",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf",
+    "policy_url": "https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "capitecbank.co.za"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated.",
+      "id": "Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated."
+    }
+  },
+  {
+    "id": "za-cshub-csirt-report-an-incident",
+    "name": "CSHUB-CSIRT Report an Incident",
+    "country_code": "ZA",
+    "category": "passive_channel",
+    "official_url": "https://www.cybersecurityhub.gov.za/report-an-incident",
+    "policy_url": "https://www.cybersecurityhub.gov.za/report-an-incident",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cybersecurityhub.gov.za"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "South Africa's national CSIRT (Cybersecurity Hub, mandated by the National Cybersecurity Policy Framework). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel.",
+      "id": "South Africa's national CSIRT (Cybersecurity Hub, mandated by the National Cybersecurity Policy Framework). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel."
+    }
+  },
+  {
+    "id": "za-electrum",
+    "name": "Electrum",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "http://electrum.co.za/policies/vulnerability-disclosure",
+    "policy_url": "http://electrum.co.za/policies/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "electrum.co.za"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "recognition unstated; request credit explicitly (full policy PDF unread); public payment-tech surface; customer-device testing needs customer permission; very low competition",
+      "id": "pengakuan tidak dinyatakan; minta kredit eksplisit (PDF kebijakan penuh belum dibaca); permukaan teknologi pembayaran publik; pengujian perangkat pelanggan butuh izin pelanggan; kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "za-kief-skole",
+    "name": "Kief Skole",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://app.kiefskole.co.za/responsible-disclosure",
+    "policy_url": "https://app.kiefskole.co.za/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "app.kiefskole.co.za"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HoF + letter of appreciation + premium account; ⚠️ child data (POPIA); stop at minimal proof",
+      "id": "HoF + surat apresiasi + akun premium; ⚠️ data anak (POPIA); berhenti di bukti minimal"
+    }
+  },
+  {
+    "id": "za-multichoice-responsible-disclosure-policy",
+    "name": "MultiChoice Responsible Disclosure Policy",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/",
+    "policy_url": "https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dstv.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DStv/MultiChoice (pan-African broadcaster, South African HQ). Only own accounts may be tested; no DoS, malware or third-party services. MultiChoice commits to acknowledge, give an estimated resolution timetable and notify when fixed. No participant limit stated.",
+      "id": "DStv/MultiChoice (pan-African broadcaster, South African HQ). Only own accounts may be tested; no DoS, malware or third-party services. MultiChoice commits to acknowledge, give an estimated resolution timetable and notify when fixed. No participant limit stated."
+    }
+  },
+  {
+    "id": "za-naspers-responsible-disclosure",
+    "name": "Naspers Responsible Disclosure",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://www.naspers.com/site-services/security",
+    "policy_url": "https://www.naspers.com/site-services/security",
+    "contact_url": null,
+    "contact_email": "cyber@naspers.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "naspers.com"
+    ],
+    "channels": [
+      "bugcrowd",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Media/tech group. Security contacts listed for subsidiaries: Prosus, Takealot, Superbalist, Mr D, Media24, Property24, Autotrader. Reports via Bugcrowd disclosure form or cyber@naspers.com. No geographic restriction stated.",
+      "id": "Media/tech group. Security contacts listed for subsidiaries: Prosus, Takealot, Superbalist, Mr D, Media24, Property24, Autotrader. Reports via Bugcrowd disclosure form or cyber@naspers.com. No geographic restriction stated."
+    }
+  },
+  {
+    "id": "za-ndlambe-local-municipality",
+    "name": "Ndlambe Local Municipality",
+    "country_code": "ZA",
+    "category": "passive_channel",
+    "official_url": "https://ndlambe.gov.za/.well-known/security.txt",
+    "policy_url": "https://ndlambe.gov.za/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://ndlambe.gov.za/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ndlambe.gov.za"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security contact",
+      "id": "kontak keamanan"
+    }
+  },
+  {
+    "id": "za-paystack",
+    "name": "Paystack",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://paystack.com/vulnerability-disclosure",
+    "policy_url": "https://paystack.com/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "paystack.com"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Paystack runs a public vulnerability disclosure program through HackerOne. Valid and in-scope reports might be eligible for rewards.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public VDP hosted on HackerOne with clear terms.",
+      "id": "VDP publik di HackerOne dengan ketentuan yang jelas."
+    }
+  },
+  {
+    "id": "za-sanren-csirt-tenet-south-africa",
+    "name": "SANReN CSIRT / TENET (South Africa)",
+    "country_code": "ZA",
+    "category": "passive_channel",
+    "official_url": "https://csirt.sanren.ac.za/",
+    "policy_url": "https://csirt.sanren.ac.za/",
+    "contact_url": null,
+    "contact_email": "csirt@sanren.ac.za",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.sanren.ac.za"
+    ],
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "education-network coordination channel (not open testing); RFC 2350 at https://csirt.ac.za/rfc_2350/ (charter v2.4, updated 2026-04-20); csirt@sanren.ac.za for proactive matters, csirt@tenet.ac.za for incident response; the previously noted expired-2024 security.txt is superseded by the active CSIRT site; passive-findings channel",
+      "id": "kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); RFC 2350 di https://csirt.ac.za/rfc_2350/ (charter v2.4, diperbarui 2026-04-20); csirt@sanren.ac.za untuk urusan proaktif, csirt@tenet.ac.za untuk respons insiden; security.txt kedaluwarsa 2024 yang sebelumnya dicatat sudah tergantikan situs CSIRT yang aktif; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "za-skillsyms",
+    "name": "skillSYMS",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://skillsyms.com/legal/security",
+    "policy_url": "https://skillsyms.com/legal/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skillsyms.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame + letter of appreciation on request; ack 24h",
+      "id": "Hall of Fame + surat apresiasi atas permintaan; ack 24 jam"
+    }
+  },
+  {
+    "id": "za-small-enterprise-foundation",
+    "name": "Small Enterprise Foundation",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://security.sef.co.za",
+    "policy_url": "https://security.sef.co.za",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "security.sef.co.za"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public Security Hall of Fame (still empty); microfinance NGO; verify report channel, safe harbor, scope + SLA on program page before active testing",
+      "id": "Security Hall of Fame publik (masih kosong); NGO microfinance; verifikasi kanal laporan, safe harbor, scope + SLA di halaman program sebelum pengujian aktif"
+    }
+  },
+  {
+    "id": "za-uct-csirt-university-of-cape-town",
+    "name": "UCT CSIRT; University of Cape Town",
+    "country_code": "ZA",
+    "category": "passive_channel",
+    "official_url": "https://csirt.uct.ac.za/report-incident",
+    "policy_url": "https://csirt.uct.ac.za/report-incident",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.uct.ac.za"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "no recognition promised; passive-findings channel; FIRST-member campus CSIRT (PGP published); constituency staff/students/approved affiliates; permission-first",
+      "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT kampus anggota FIRST (PGP terbit); konstituensi staf/mahasiswa/afiliasi disetujui; izin-dulu"
+    }
+  },
+  {
+    "id": "za-walter-sisulu-university-brandshop-responsible-disclosure",
+    "name": "Walter Sisulu University BrandShop Responsible Disclosure",
+    "country_code": "ZA",
+    "category": "university",
+    "official_url": "https://brandshop.wsu.ac.za/ecommerce/public/docs/page.php?slug=responsible-disclosure",
+    "policy_url": "https://brandshop.wsu.ac.za/ecommerce/public/docs/page.php?slug=responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brandshop.wsu.ac.za"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated.",
+      "id": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated."
+    }
+  }
+]
