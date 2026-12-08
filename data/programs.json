@@ -21536,7 +21536,7 @@
     "id": "id-amikom-yogyakarta",
     "name": "AMIKOM Yogyakarta",
     "country_code": "ID",
-    "category": "company",
+    "category": "university",
     "official_url": "https://csirt.amikom.ac.id/",
     "policy_url": "https://csirt.amikom.ac.id/",
     "contact_url": null,
@@ -21548,7 +21548,7 @@
       "csirt.amikom.ac.id"
     ],
     "channels": [
-      "email"
+      "portal"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -21562,14 +21562,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "certificate proven (Apr 2024); 194 registered websites; confirm specific report address",
-      "id": "sertifikat terbukti (Apr 2024); 194 website terdaftar; konfirmasi alamat aduan spesifik"
+      "en": "CSIRT team page confirms incident reports are accepted for the university environment (Aduan Siber). No safe harbor text or public report email found on the homepage; certificate evidenced Apr 2024 in prior record.",
+      "id": "Halaman tim CSIRT mengonfirmasi penerimaan laporan insiden di lingkungan universitas (Aduan Siber). Tidak ditemukan teks safe harbor atau email laporan publik di beranda; sertifikat terbukti Apr 2024 pada catatan sebelumnya."
     }
   },
   {
@@ -21580,36 +21580,38 @@
     "official_url": "https://teacher.aviclass.com/security",
     "policy_url": "https://teacher.aviclass.com/security",
     "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
+    "contact_email": "security@aviclass.com",
+    "securitytxt_url": "https://teacher.aviclass.com/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
       "teacher.aviclass.com"
     ],
     "channels": [
-      "portal"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you make a good faith effort to follow this policy, we will consider your research authorised and will not take legal action against you in relation to it.",
     "recognition": [
-      "none"
+      "thanks"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
+      "EN",
       "ID"
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Security and disclosure policy for educator portal with explicit safe harbor.",
-      "id": "Kebijakan keamanan dan pengungkapan untuk portal pendidik dengan safe harbor eksplisit."
+      "en": "Explicit safe harbor for good-faith research. Acknowledgment within 3 business days, initial assessment within 10 business days, 90-day coordinated disclosure. No monetary rewards; valid reports acknowledged with reporter permission.",
+      "id": "Safe harbor eksplisit untuk riset beritikad baik. Konfirmasi dalam 3 hari kerja, penilaian awal dalam 10 hari kerja, pengungkapan terkoordinasi 90 hari. Tanpa imbalan uang; laporan valid diakui dengan izin pelapor."
     }
   },
   {
@@ -21619,7 +21621,7 @@
     "category": "subnational_government",
     "official_url": "https://csirt.baliprov.go.id/",
     "policy_url": "https://csirt.baliprov.go.id/",
-    "contact_url": null,
+    "contact_url": "https://aduancsirt.baliprov.go.id/",
     "contact_email": "csirt@baliprov.go.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -21628,6 +21630,7 @@
       "csirt.baliprov.go.id"
     ],
     "channels": [
+      "form",
       "email"
     ],
     "safe_harbor": "none",
@@ -21640,20 +21643,16 @@
     "languages": [
       "ID"
     ],
-    "restriction": {
-      "type": "id_required",
-      "en": "national ID required",
-      "id": "wajib KTP / NIK"
-    },
+    "restriction": null,
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "certificate promised + proven (Sep 2026); csirt@baliprov.go.id; KTP requirement is for incidents",
-      "id": "sertifikat dijanjikan + terbukti (Sep 2026); csirt@baliprov.go.id; syarat KTP untuk insiden"
+      "en": "Homepage invites vulnerability and incident reports; valid first reports receive an appreciation certificate (\"Laporan yang dinyatakan valid dan belum pernah terlaporkan, akan mendapatkan sertifikat apresiasi\"). Reports go through aduancsirt.baliprov.go.id or csirt@baliprov.go.id. Public ticket and account forms ask for email, name, and optional phone; no KTP/NIK field found on the public forms (checked 2026-12-08).",
+      "id": "Beranda mengundang laporan kerentanan dan insiden; laporan valid pertama mendapat sertifikat apresiasi (\"Laporan yang dinyatakan valid dan belum pernah terlaporkan, akan mendapatkan sertifikat apresiasi\"). Laporan melalui aduancsirt.baliprov.go.id atau csirt@baliprov.go.id. Formulir tiket dan akun publik meminta email, nama, dan telepon opsional; tidak ditemukan kolom KTP/NIK pada formulir publik (dicek 2026-12-08)."
     }
   },
   {
@@ -21938,14 +21937,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "certificate evidenced (issued 1 Dec 2026)",
-      "id": "sertifikat terbukti (diterbitkan 1 Des 2026)"
+      "en": "Ticket portal is active; a valid email address is required to submit a ticket. Certificate evidenced in practice (issued 1 Dec 2026); no Hall of Fame or certificate promise on the portal itself.",
+      "id": "Portal tiket aktif; alamat email valid wajib untuk mengirim tiket. Sertifikat terbukti dalam praktik (diterbitkan 1 Des 2026); tidak ada janji Hall of Fame atau sertifikat di portal itu sendiri."
     }
   },
   {
@@ -22020,14 +22019,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "needs_live_check",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Unpaid vulnerability disclosure program with explicit safe harbor and strict confidentiality terms.",
-      "id": "Program pengungkapan kerentanan tanpa bayaran dengan safe harbor eksplisit dan ketentuan kerahasiaan yang ketat."
+      "en": "Unpaid VDP with explicit safe harbor and strict confidentiality terms (policy text read from a Feb 2026 copy). Live check on 2026-12-08 returned 503 Service Temporarily Unavailable, so current availability needs a fresh live check.",
+      "id": "VDP tanpa bayaran dengan safe harbor eksplisit dan ketentuan kerahasiaan ketat (teks kebijakan dibaca dari salinan Feb 2026). Cek langsung 2026-12-08 menghasilkan 503 Service Temporarily Unavailable, sehingga ketersediaan saat ini perlu cek langsung ulang."
     }
   },
   {
@@ -22074,7 +22073,7 @@
     "id": "id-iib-darmajaya-dcsc",
     "name": "IIB Darmajaya / DCSC",
     "country_code": "ID",
-    "category": "company",
+    "category": "university",
     "official_url": "https://cysec.darmajaya.ac.id/lapor",
     "policy_url": "https://cysec.darmajaya.ac.id/lapor",
     "contact_url": null,
@@ -22100,16 +22099,20 @@
       "ID",
       "EN"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "other",
+      "en": "reporter account registration required",
+      "id": "wajib daftar akun pelapor"
+    },
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "verifiable-ID certificate + Hall of Fame; explicit disclosure portal; confirm reporting email/rules live",
-      "id": "sertifikat ber-ID verifikasi + Hall of Fame; portal disclosure eksplisit; konfirmasi email/aturan laporan live"
+      "en": "Responsible disclosure portal for *.darmajaya.ac.id services (LMS, SIAKAD). Valid reports receive an official e-certificate with verification ID and Hall of Fame listing. Critical internal reports answered in 1-6 hours; regular review within 1 working day. No legal safe harbor waiver text; account registration required to report.",
+      "id": "Portal pengungkapan bertanggung jawab untuk layanan *.darmajaya.ac.id (LMS, SIAKAD). Laporan valid menerima e-sertifikat resmi ber-ID verifikasi dan pencatatan Hall of Fame. Laporan kritis internal direspons 1-6 jam; penelaahan reguler maksimal 1 hari kerja. Tidak ada teks pelepasan hukum safe harbor; wajib daftar akun untuk melapor."
     }
   },
   {
@@ -22200,7 +22203,7 @@
     "official_url": "https://vvip-program.bssn.go.id",
     "policy_url": "https://vvip-program.bssn.go.id",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "vvip-program@bssn.go.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -22210,26 +22213,31 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Program ini diselenggarakan secara resmi oleh BSSN. Pengujian keamanan hanya dilakukan terhadap target yang telah ditentukan dan disetujui serta wajib mengikuti ruang lingkup dan ketentuan pengujian yang berlaku.",
     "recognition": [
-      "certificate"
+      "certificate",
+      "leaderboard"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
       "ID"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "other",
+      "en": "registration and identity verification required; testing only on approved program targets under confidentiality terms",
+      "id": "wajib registrasi dan verifikasi identitas; pengujian hanya pada target program yang disetujui dengan ketentuan kerahasiaan"
+    },
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "certificate; cohort-based with rotating partners; Nov-Dec 2026 edition: Kota Bontang + Universitas Bhayangkara Jakarta Raya + IPB",
-      "id": "sertifikat; kohort berkala mitra bergilir; edisi Nov-Des 2026: Kota Bontang + Universitas Bhayangkara Jakarta Raya + IPB"
+      "en": "Voluntary Vulnerability Identification and Protection Program run officially by BSSN for public-sector electronic systems. Free registration (nickname, email, password, account type) followed by identity verification; no KTP, NIK, or citizenship requirement stated on the public pages. Testing only on approved in-scope targets after authorization. Digital certificate, contribution record, and Hacker Baik recognition; reports submitted through the platform after login.",
+      "id": "Voluntary Vulnerability Identification and Protection Program yang diselenggarakan resmi oleh BSSN untuk sistem elektronik lingkup publik. Registrasi gratis (nickname, email, password, tipe akun) dilanjutkan verifikasi identitas; tidak ada syarat KTP, NIK, atau kewarganegaraan pada halaman publik. Pengujian hanya pada target dalam cakupan yang disetujui setelah otorisasi. Sertifikat digital, pencatatan kontribusi, dan pengakuan Hacker Baik; laporan dikirim melalui platform setelah login."
     }
   },
   {
@@ -22365,7 +22373,7 @@
     "category": "passive_channel",
     "official_url": "https://csirt.komdigi.go.id/page/layanan",
     "policy_url": "https://csirt.komdigi.go.id/page/layanan",
-    "contact_url": null,
+    "contact_url": "https://csirt.komdigi.go.id/page/layanan",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -22388,14 +22396,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "CSIRT incident hotline for the public, institutions, and industry (services page: incident complaints, threat analysis, consultation, training); no vulnerability-disclosure policy, testing permission, or researcher recognition; passive findings only",
-      "id": "hotline aduan insiden CSIRT untuk masyarakat, instansi, dan industri (halaman layanan: aduan insiden, analisis ancaman, konsultasi, pelatihan); tanpa kebijakan vulnerability disclosure, izin pengujian, atau pengakuan peneliti; temuan pasif saja"
+      "en": "Services page confirms a public incident hotline for the public, institutions, and industry. No Hall of Fame or certificate promised on the CSIRT site; internal ministry constituency with public incident intake.",
+      "id": "Halaman layanan mengonfirmasi hotline aduan insiden untuk masyarakat, instansi, dan industri. Tidak ada janji Hall of Fame atau sertifikat di situs CSIRT; konstituensi internal kementerian dengan penerimaan laporan insiden publik."
     }
   },
   {
@@ -22595,14 +22603,14 @@
       "id": "konstituensi internal Kemensetneg"
     },
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "BSSN-registered CSIRT (STR 012/CSIRT.01.01/BSSN/11/2020); incident reports to csirt@setneg.go.id; no public RFC 2350 profile document found (the former entry URL was a 2020 launch news article); official profile URL needs live check; passive-findings channel",
-      "id": "CSIRT terdaftar BSSN (STR 012/CSIRT.01.01/BSSN/11/2020); laporan insiden ke csirt@setneg.go.id; dokumen profil RFC 2350 publik tidak ditemukan (URL entri lama adalah berita launching 2020); URL profil resmi perlu cek langsung; kanal temuan pasif"
+      "en": "Official Kemensetneg article confirms Setneg-CSIRT (BSSN registration STR 012/CSIRT.01.01/BSSN/11/2020). Incident reports go to csirt@setneg.go.id; constituency is internal Kemensetneg.",
+      "id": "Artikel resmi Kemensetneg mengonfirmasi Setneg-CSIRT (registrasi BSSN STR 012/CSIRT.01.01/BSSN/11/2020). Laporan insiden ke csirt@setneg.go.id; konstituensi internal Kemensetneg."
     }
   },
   {
@@ -22757,13 +22765,13 @@
     "restriction": null,
     "verification": {
       "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "certificate evidenced in practice",
-      "id": "sertifikat terbukti dalam praktik"
+      "en": "Provincial CSIRT established by Sekda decree 41/2020, serving Jakarta government agencies. Certificate evidenced in practice; no Hall of Fame promise found in the team profile text. Site unreachable on 2026-12-08 (connection reset and bot check), so the reporting channel needs a fresh live check.",
+      "id": "CSIRT provinsi yang ditetapkan dengan Keputusan Sekda 41/2020, melayani perangkat daerah DKI Jakarta. Sertifikat terbukti dalam praktik; tidak ditemukan janji Hall of Fame pada teks profil tim. Situs tidak terjangkau pada 2026-12-08 (koneksi terputus dan pemeriksaan bot), sehingga kanal pelaporan perlu cek langsung ulang."
     }
   },
   {
@@ -22795,16 +22803,20 @@
     "languages": [
       "ID"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "id_required",
+      "en": "incident reports must attach a photo/scan of an ID card; vulnerability handling only for electronic system owners",
+      "id": "laporan insiden wajib melampirkan foto/scan kartu identitas; penanganan kerawanan hanya untuk pemilik sistem elektronik"
+    },
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "official RFC 2350 (v1.0, 17 Jan 2020): vulnerability handling applies only to electronic-system owners; constituency = Central Java provincial agencies; no safe harbor or testing permission for outside researchers; passive findings only, ask permission first. (The LaporGub reference is a general public-complaint service, not a vulnerability channel.)",
-      "id": "RFC 2350 resmi (v1.0, 17 Jan 2020): penanganan kerawanan hanya untuk pemilik sistem elektronik; konstituen = OPD Provinsi Jawa Tengah; tanpa safe harbor atau izin pengujian untuk peneliti luar; temuan pasif saja, minta izin dulu. (Rujukan LaporGub adalah layanan pengaduan publik umum, bukan kanal kerentanan.)"
+      "en": "Official RFC 2350 v1.0 (17 Jan 2020) read live on the CSIRT site. Contact csirt@jatengprov.go.id with PGP available. Passive CSIRT: vulnerability handling applies only when the reporter owns the electronic system; incident reports require an ID card photo/scan.",
+      "id": "RFC 2350 resmi v1.0 (17 Jan 2020) dibaca langsung di situs CSIRT. Kontak csirt@jatengprov.go.id dengan PGP tersedia. CSIRT pasif: penanganan kerawanan hanya bila pelapor adalah pemilik sistem elektronik; laporan insiden wajib foto/scan kartu identitas."
     }
   },
   {
@@ -22815,7 +22827,7 @@
     "official_url": "https://csirt.jatimprov.go.id/bounty",
     "policy_url": "https://csirt.jatimprov.go.id/bounty",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "csirt@jatimprov.go.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -22823,10 +22835,11 @@
       "csirt.jatimprov.go.id"
     ],
     "channels": [
-      "portal"
+      "portal",
+      "email"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Program Bug Bounty JatimProv-CSIRT mengundang peneliti keamanan untuk menemukan dan melaporkan celah keamanan pada aset digital Pemerintah Provinsi Jawa Timur.",
     "recognition": [
       "certificate",
       "leaderboard"
@@ -22838,14 +22851,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "certificate + points + leaderboard (4 hunters); anonymous mode; scope *.jatimprov.go.id, PoC required; the program page does not state foreign eligibility (registration asks only for an email); ⚠️ the T&C refer assessment/reward details to an \"SOP Bounty\" document that is not publicly published (archive link returns 404); check live for any money tier before assuming points have cash value",
-      "id": "sertifikat + poin + leaderboard (4 hunter); mode anonim; scope *.jatimprov.go.id, PoC wajib; halaman program tidak menyatakan kelayakan asing (registrasi hanya meminta email); ⚠️ S&K merujuk rincian penilaian/imbalan ke dokumen \"SOP Bounty\" yang tidak terpublikasi terbuka (tautan arsip 404); cek langsung untuk tier uang sebelum mengasumsikan poin bernilai uang"
+      "en": "Active bug bounty for *.jatimprov.go.id. Proof of concept required; no destructive testing; anonymous reporting available. Rewards are certificate, points, and leaderboard recognition; program FAQ states there is no money prize (\"Apakah ada hadiah uang? Tidak.\"). Hunter registration asks for full name, email, password, and an optional public handle; no NIK/KTP field and no AI-use rule published on the program, registration, or leaderboard pages. Reports also accepted by email with subject [BOUNTY].",
+      "id": "Bug bounty aktif untuk *.jatimprov.go.id. Bukti reproduksi (PoC) wajib; dilarang pengujian destruktif; mode anonim tersedia. Apresiasi berupa sertifikat, poin, dan leaderboard; FAQ program menyatakan tidak ada hadiah uang (\"Apakah ada hadiah uang? Tidak.\"). Registrasi hunter meminta nama lengkap, email, password, dan handle publik opsional; tidak ada kolom NIK/KTP dan tidak ada aturan penggunaan AI di halaman program, registrasi, maupun leaderboard. Laporan juga diterima via email dengan subjek [BOUNTY]."
     }
   },
   {
@@ -23223,9 +23236,9 @@
     "country_code": "ID",
     "category": "subnational_government",
     "official_url": "https://csirt.majalengkakab.go.id/lapor",
-    "policy_url": "https://csirt.majalengkakab.go.id/lapor",
-    "contact_url": null,
-    "contact_email": null,
+    "policy_url": "https://csirt.majalengkakab.go.id/kebijakan/pengungkapan-kerentanan",
+    "contact_url": "https://csirt.majalengkakab.go.id/lapor/kerentanan",
+    "contact_email": "csirt@majalengkakab.go.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -23233,12 +23246,14 @@
       "csirt.majalengkakab.go.id"
     ],
     "channels": [
-      "form"
+      "form",
+      "email"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": "Incident and vulnerability reporting form without explicit legal safe harbor text on the landing page.",
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Tidak menempuh langkah hukum terhadap pelapor yang bertindak dengan itikad baik dan mematuhi kebijakan ini, sebatas kewenangan Pemerintah Kabupaten Majalengka.",
     "recognition": [
-      "none"
+      "certificate",
+      "hall_of_fame"
     ],
     "reward": "none",
     "reward_details": null,
@@ -23247,14 +23262,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "CSIRT reporting portal for district government systems.",
-      "id": "Portal pelaporan CSIRT untuk sistem pemerintahan kabupaten."
+      "en": "Disclosure policy (updated 27 Oct 2026) with explicit safe harbor within regency authority. Reports via PGP-encrypted form or PGP email; no KTP copy requested. Certificate and appreciation-page listing for verified findings; no financial reward. Coordinated disclosure up to 90 days.",
+      "id": "Kebijakan pengungkapan (diperbarui 27 Okt 2026) dengan safe harbor eksplisit sebatas kewenangan kabupaten. Laporan via formulir terenkripsi PGP atau email PGP; tidak meminta salinan KTP. Sertifikat dan pencatatan di halaman apresiasi untuk temuan terverifikasi; tanpa imbalan finansial. Pengungkapan terkoordinasi maksimal 90 hari."
     }
   },
   {
@@ -23265,7 +23280,7 @@
     "official_url": "https://modalku.co.id/vdp",
     "policy_url": "https://modalku.co.id/vdp",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "bugbounty@modalku.co.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -23273,10 +23288,10 @@
       "modalku.co.id"
     ],
     "channels": [
-      "portal"
+      "email"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": "Policy sets rules of engagement and email submission but lacks an explicit legal safe harbor waiver statement.",
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Pelanggan, pengguna, peneliti, mitra, dan orang lain yang berinteraksi dengan produk dan layanan Modalku dianjurkan untuk melaporkan kerentanan dan kesalahan yang teridentifikasi berdasarkan rincian yang diberikan di halaman ini.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -23288,14 +23303,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Regulated fintech VDP with Hall of Fame listing and email reporting channel.",
-      "id": "VDP fintech teregulasi dengan daftar Hall of Fame dan saluran pelaporan email."
+      "en": "VDP invites reports by email to bugbounty@modalku.co.id under published rules of engagement; no explicit legal waiver. Hall of Fame lists reporters from 2024 and 2026. Automated scanner reports without manual validation are out of scope.",
+      "id": "VDP mengundang laporan via email ke bugbounty@modalku.co.id dengan aturan keterlibatan yang dipublikasikan; tanpa pelepasan hukum eksplisit. Hall of Fame mencantumkan pelapor 2024 dan 2026. Laporan pemindai otomatis tanpa validasi manual di luar cakupan."
     }
   },
   {
@@ -23686,7 +23701,7 @@
       "sawahcyber.id"
     ],
     "channels": [
-      "portal"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy.",
@@ -23700,14 +23715,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Vulnerability disclosure policy with clear safe harbor and Hall of Fame section.",
-      "id": "Kebijakan pengungkapan kerentanan dengan safe harbor yang jelas dan bagian Hall of Fame."
+      "en": "Explicit safe harbor: authorized under applicable anti-hacking laws, no legal action for accidental good-faith violations. Minimum 30 days before public disclosure. Hall of Fame section exists and is currently empty.",
+      "id": "Safe harbor eksplisit: terotorisasi menurut hukum anti-peretasan yang berlaku, tanpa tindakan hukum untuk pelanggaran tidak sengaja beritikad baik. Minimal 30 hari sebelum pengungkapan publik. Bagian Hall of Fame ada dan saat ini kosong."
     }
   },
   {
@@ -23974,26 +23989,26 @@
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "none"
+      "hall_of_fame"
     ],
     "reward": "paid",
     "reward_details": {
-      "en": "points-based bounty; top-3 appreciation",
-      "id": "bounty berbasis poin; apresiasi 3 besar"
+      "en": "Rank 1: Rp6,000,000 before tax; winners decided by Hall of Fame ranking",
+      "id": "Peringkat 1: Rp6.000.000 belum termasuk pajak; pemenang ditentukan dari peringkat Hall of Fame"
     },
     "languages": [
       "ID"
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "2026 edition runs 5-30 October 2026; scope *.tangerangselatankota.go.id web apps and APIs. Points-based ranking; top 3 are recognized by points, severity and submission time. Extensive out-of-scope list (DoS, self-XSS, missing headers, DMARC/SPF, TLS best practice, non-web services, etc.). Publication is prohibited without approval and the page warns of legal action for unauthorized publication. No explicit legal-immunity clause was found.",
-      "id": "Edisi 2026 berlangsung 5-30 Oktober 2026; cakupan aplikasi web dan API *.tangerangselatankota.go.id. Peringkat berbasis poin; 3 teratas diakui berdasarkan poin, severity, dan waktu pengiriman. Daftar out-of-scope panjang (DoS, self-XSS, header hilang, DMARC/SPF, TLS best practice, layanan non-web, dll.). Publikasi dilarang tanpa persetujuan dan halaman memperingatkan tindakan hukum untuk publikasi tanpa izin. Tidak ditemukan klausul kekebalan hukum eksplisit."
+      "en": "2026 edition scored reports submitted 5-30 October 2026; scope *.tangerangselatankota.go.id web apps and APIs. Email-only reporting with detailed PoC. Publication requires organizer consent; unauthorized publication may face legal action. Rank 1 prize Rp6,000,000 before tax confirmed on the program page; rank 2-3 amounts could not be read on 2026-12-08 because the live page sits behind a bot check.",
+      "id": "Edisi 2026 menilai laporan yang dikirim 5-30 Oktober 2026; cakupan aplikasi web dan API *.tangerangselatankota.go.id. Pelaporan hanya via email dengan PoC rinci. Publikasi wajib persetujuan penyelenggara; publikasi tanpa persetujuan dapat berhadapan dengan tindakan hukum. Hadiah peringkat 1 Rp6.000.000 belum termasuk pajak terkonfirmasi di halaman program; nominal peringkat 2-3 tidak terbaca pada 2026-12-08 karena halaman langsung terhalang pemeriksaan bot."
     }
   },
   {
@@ -24272,13 +24287,13 @@
     "restriction": null,
     "verification": {
       "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "the official article (15 Feb 2023) announces a CSIRT formed with BSSN and incident reporting via csirt.ubpkarawang.ac.id, but that portal is unconfirmed live and the ACAD-CSIRT directory records UBP Karawang as \"TTIS in formation; no CSIRT portal yet\". Certificate proven in practice. Verify the portal live before listing it as a channel; ask permission first",
-      "id": "artikel resmi (15 Feb 2023) mengumumkan CSIRT dibentuk bersama BSSN dan pelaporan insiden via csirt.ubpkarawang.ac.id, tetapi portal itu belum terkonfirmasi hidup dan direktori ACAD-CSIRT mencatat UBP Karawang \"Proses Pembentukan TTIS; belum memiliki portal CSIRT\". Sertifikat terbukti dalam praktik. Verifikasi portal secara langsung sebelum dicantumkan sebagai kanal; minta izin dulu"
+      "en": "Official university article (15 Feb 2023) announces a CSIRT formed with BSSN and incident reporting via csirt.ubpkarawang.ac.id, but that subdomain does not resolve on 2026-12-08 (NXDOMAIN), so the live reporting channel needs re-verification.",
+      "id": "Artikel resmi universitas (15 Feb 2023) mengumumkan CSIRT yang dibentuk bersama BSSN dan pelaporan insiden via csirt.ubpkarawang.ac.id, tetapi subdomain tersebut tidak ter-resolve pada 2026-12-08 (NXDOMAIN), sehingga kanal pelaporan langsung perlu diverifikasi ulang."
     }
   },
   {
@@ -24368,8 +24383,8 @@
     "category": "passive_channel",
     "official_url": "https://csirt.umy.ac.id",
     "policy_url": "https://csirt.umy.ac.id",
-    "contact_url": null,
-    "contact_email": null,
+    "contact_url": "https://csirt.umy.ac.id/pengaduan/",
+    "contact_email": "csirt@umy.ac.id",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -24377,30 +24392,32 @@
       "csirt.umy.ac.id"
     ],
     "channels": [
-      "cert",
-      "email",
-      "portal"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "thanks"
+      "none"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
       "ID"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "other",
+      "en": "services for the UMY constituency",
+      "id": "layanan untuk konstituensi UMY"
+    },
     "verification": {
-      "status": "needs_live_check",
-      "last_checked": "2026-12-07"
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "CSIRT inaugurated early Jan 2026, BSSN registration (STR) handed over 12 Feb 2026 (official article: https://www.umy.ac.id/umy-kantongi-str-csirt-untuk-ketahanan-siber-kampus/); incident handling + security warnings; appreciation is given to vulnerability reporters; open the portal live to check for official email/WhatsApp contacts and any public reporting policy; no testing permission stated; passive findings only",
-      "id": "CSIRT disahkan awal Jan 2026, STR BSSN diserahkan 12 Feb 2026 (artikel resmi: https://www.umy.ac.id/umy-kantongi-str-csirt-untuk-ketahanan-siber-kampus/); layanan penanganan insiden + peringatan keamanan; apresiasi diberikan kepada pelapor kerentanan; buka portal secara langsung untuk mengecek kontak email/WhatsApp resmi dan kebijakan pelaporan publik; tanpa izin pengujian tertulis; temuan pasif saja"
+      "en": "Passive university CSIRT. Reporting via email csirt@umy.ac.id, phone +62 274 387656 ext. 164, or WhatsApp chat. No vulnerability disclosure policy, safe harbor text, or reporter recognition found on the site; services target incidents within the UMY constituency.",
+      "id": "CSIRT universitas pasif. Pelaporan via email csirt@umy.ac.id, telepon +62 274 387656 ekstensi 164, atau chat WhatsApp. Tidak ditemukan kebijakan pengungkapan kerentanan, teks safe harbor, atau pengakuan pelapor di situs; layanan ditujukan untuk insiden pada konstituensi UMY."
     }
   },
   {
@@ -24501,8 +24518,8 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": "Restricted scope guidelines; passive or limited reporting.",
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -24513,14 +24530,14 @@
     ],
     "restriction": null,
     "verification": {
-      "status": "ai_checked",
-      "last_checked": "2026-12-07"
+      "status": "needs_live_check",
+      "last_checked": "2026-12-08"
     },
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Our Heroes Hall of Fame page.",
-      "id": "Halaman Hall of Fame Our Heroes."
+      "en": "CSIRT site unreachable on 2026-12-08: expired TLS certificate on HTTPS and a suspended-account page over HTTP, so the Our Heroes Hall of Fame and reporting channel could not be re-verified.",
+      "id": "Situs CSIRT tidak terjangkau pada 2026-12-08: sertifikat TLS kedaluwarsa di HTTPS dan halaman akun tersuspensi di HTTP, sehingga Hall of Fame Our Heroes dan kanal pelaporan tidak dapat diverifikasi ulang."
     }
   },
   {
@@ -48428,6 +48445,130 @@
     "notes": {
       "en": "⚠️ No testing authorization; written permission first / channel not yet active. no recognition promised; page expressly grants no testing authorization; passive-findings channel",
       "id": "⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. tanpa pengakuan yang dijanjikan; halaman secara eksplisit tidak memberi otorisasi pengujian; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "id-indonesia-pu-csirt",
+    "name": "PU-CSIRT (Kementerian Pekerjaan Umum)",
+    "country_code": "ID",
+    "category": "passive_channel",
+    "official_url": "https://csirt.pu.go.id/",
+    "policy_url": "https://csirt.pu.go.id/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.pu.go.id"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "verification": {
+      "status": "needs_live_check",
+      "last_checked": "2026-12-08"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official CSIRT portal of the Ministry of Public Works publishing security advisories and awareness articles. Live access returned 403 on 2026-12-08, so the reporting channel and contact details still need a live check.",
+      "id": "Portal CSIRT resmi Kementerian Pekerjaan Umum yang mempublikasikan imbauan dan artikel kesadaran keamanan. Akses langsung menghasilkan 403 pada 2026-12-08, sehingga kanal pelaporan dan detail kontak masih perlu cek langsung."
+    }
+  },
+  {
+    "id": "id-indonesia-kemenkeu-csirt",
+    "name": "Kemenkeu-CSIRT (Kementerian Keuangan)",
+    "country_code": "ID",
+    "category": "passive_channel",
+    "official_url": "https://csirt.kemenkeu.go.id/",
+    "policy_url": "https://csirt.kemenkeu.go.id/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.kemenkeu.go.id"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "verification": {
+      "status": "needs_live_check",
+      "last_checked": "2026-12-08"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official CSIRT portal of the Ministry of Finance publishing threat news and security guidance for ministry units. Live access timed out on 2026-12-08, so the reporting channel and contact details still need a live check.",
+      "id": "Portal CSIRT resmi Kementerian Keuangan yang mempublikasikan berita ancaman dan panduan keamanan untuk unit kementerian. Akses langsung timeout pada 2026-12-08, sehingga kanal pelaporan dan detail kontak masih perlu cek langsung."
+    }
+  },
+  {
+    "id": "id-zeroguard-id",
+    "name": "ZeroGuard.ID",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.zeroguard.id/disclosure",
+    "policy_url": "https://www.zeroguard.id/disclosure",
+    "contact_url": "https://www.zeroguard.id/disclosure",
+    "contact_email": null,
+    "securitytxt_url": "https://www.zeroguard.id/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.zeroguard.id/disclosure",
+    "domains": [
+      "zeroguard.id"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow this policy, ZeroGuard.ID will not pursue legal action, will treat your research as authorised access, and will work with you on disclosure timing.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "No guaranteed monetary reward; a discretionary token of thanks may be offered for high-impact findings.",
+      "id": "Tanpa imbalan uang yang dijamin; token apresiasi diskresioner dapat ditawarkan untuk temuan berdampak tinggi."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "verification": {
+      "status": "human_verified",
+      "last_checked": "2026-12-08"
+    },
+    "source": "worldwide-vdp",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated disclosure program for the mitigation edge, dashboard, and API. First human response within 72 hours (24 hours for critical), 90-day coordinated disclosure, manual validation required. Anonymous reporting allowed; PGP fingerprint published on the policy page and security.txt.",
+      "id": "Program pengungkapan terkoordinasi untuk edge mitigasi, dasbor, dan API. Respons manusia pertama dalam 72 jam (24 jam untuk kritis), pengungkapan terkoordinasi 90 hari, validasi manual wajib. Pelaporan anonim diperbolehkan; sidik jari PGP dipublikasikan di halaman kebijakan dan security.txt."
     }
   }
 ]

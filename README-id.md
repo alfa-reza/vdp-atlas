@@ -6,7 +6,7 @@
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-1194-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-702-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-349-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-1197-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-703-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-351-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,14 +16,14 @@
 > **Bukan nasihat hukum dan bukan izin menguji.** Selalu baca kebijakan resmi di situs target dan patuhi hukum setempat (termasuk UU ITE di Indonesia) sebelum menguji sistem apa pun.
 
 > [!NOTE]
-> Per **2026-12-08**, direktori ini menghimpun **1.194 entri** (**702 VDP & bug bounty aktif** dan **492 kontak pelaporan pasif**). Sebanyak **870** entri telah diperiksa terhadap halaman resmi dengan audit AI + QA, sedangkan **324** entri masih memerlukan pengecekan langsung di browser; PR verifikasi manusia sangat diterima.
+> Per **2026-12-08**, direktori ini menghimpun **1.197 entri** (**703 VDP & bug bounty aktif** dan **494 kontak pelaporan pasif**). Sebanyak **861** entri telah diperiksa terhadap halaman resmi dengan audit AI + QA, sedangkan **320** entri masih memerlukan pengecekan langsung di browser; PR verifikasi manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan database SQLite dihasilkan secara otomatis.
 
 ## Navigasi Cepat
 
 | Kebutuhan | Tautan |
 |---|---|
-| Mulai dari target aman di Indonesia | [Direktori Indonesia (39 VDP, 40 pasif)](directory/id/Indonesia.md) |
+| Mulai dari target aman di Indonesia | [Direktori Indonesia (40 VDP, 42 pasif)](directory/id/Indonesia.md) |
 | Pahami arti label & etika pengujian aman | [Panduan Peneliti & Etika Pengujian](GUIDE-id.md) |
 | Hindari target terlarang atau berisiko tinggi (39) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |
 | Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/id/global.md) |
@@ -59,7 +59,7 @@ Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 
 | Negara / Cakupan | VDP & Bounty Aktif | Kontak Pasif |
 |---|---:|---:|
-| [Indonesia](directory/id/Indonesia.md) | 39 | 40 |
+| [Indonesia](directory/id/Indonesia.md) | 40 | 42 |
 | [Program Global & Lintas Negara](directory/id/global.md) | 111 | 8 |
 | [Belanda](directory/id/Netherlands.md) | 87 | 7 |
 | [Amerika Serikat](directory/id/United-States.md) | 69 | 17 |
@@ -102,7 +102,7 @@ Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Georgia](directory/id/Georgia.md) | 1 | 1 |
 | [Guinea](directory/id/Guinea.md) | 1 | 1 |
 | [India](directory/id/India.md) | 17 | 6 |
-| [Indonesia](directory/id/Indonesia.md) | 39 | 40 |
+| [Indonesia](directory/id/Indonesia.md) | 40 | 42 |
 | [Inggris](directory/id/United-Kingdom.md) | 41 | 25 |
 | [Irak](directory/id/Iraq.md) | 3 | 4 |
 | [Irlandia](directory/id/Ireland.md) | 1 | 1 |
