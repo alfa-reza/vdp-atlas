@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**CERT.PT / CNCS**](http://www.cncs.gov.pt/docs/1782487642.pdf) · `cert@cert.pt` · **Safe harbor:** Eksplisit · PT
-  Terbuka untuk peneliti internasional. CERT.PT adalah koordinator CVD nasional Portugal (Instrução Técnica 01/2026, di bawah DL 125/2025 art. 38): menerima notifikasi kerentanan dari siapa pun, perantara tepercaya dengan vendor/entitas, anonimitas atas permintaan, ack ≤72 jam, disclosure publik setelah 90 hari (software) / 180 hari (hardware); safe harbor statutori (art. 8.º-A Lei do Cibercrime) melindungi riset keamanan kepentingan publik yang mengikuti instruksi teknis CNCS.
+  Terbuka untuk peneliti internasional. CERT.PT adalah koordinator CVD nasional Portugal: menerima notifikasi kerentanan dari siapa pun, perantara tepercaya dengan vendor/entitas, anonimitas atas permintaan, konfirmasi ≤72 jam, pengungkapan publik setelah 90 hari (software) / 180 hari (hardware); kebijakan publik menyatakan ketentuan safe harbor.
 
 ## Pemerintah daerah (1)
 

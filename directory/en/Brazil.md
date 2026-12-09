@@ -4,11 +4,6 @@
 
 **9 active VDPs/bounties** · **31 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (6)](#companies--platforms-6) · [Passive reporting channels (31)](#passive-reporting-channels-31)
 
-## Legal Context
-
-> [!NOTE]
-> - **Brazil:** Article 154-A of the Brazilian Penal Code (penalties increased by Lei 14.155/2021 to 1-4 years imprisonment, or 2-5 years aggravated) criminalizes unauthorized invasion of computing devices, making explicit VDP safe harbor vital. ([Primary source](http://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14155.htm), checked 2026-12-08)
-
 ## Subnational governments (3)
 
 - [**Afya**](https://security.afya.com.br/vdp/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT/EN
@@ -29,7 +24,7 @@
   HackerOne VDP for Banco Inter featuring platform safe harbor and researcher thanks.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "Gold Standard Safe Harbor; Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
+  - **Safe harbor quote:** "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
 
   </details>
 

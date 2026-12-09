@@ -18,7 +18,7 @@
       "email"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No public VDP or safe harbor policy published for researchers.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],

@@ -15,7 +15,7 @@
   Hall of Fame for substantial contributors; sibling of Modalku Indonesia.
 
 - [**idataraya**](https://idataraya.com/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  Discretionary recognition only; conditional safe harbor binds idataraya only, not third parties/law enforcement; ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live.
+  Discretionary recognition only; partial safe harbor stated in policy (read live policy for scope and third-party terms); ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live.
 
 - [**Lumos / SRKK**](https://www.prismlumos.com/responsible-disclosure.html) · `security@srkk.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. Security acknowledgements "planned for GA"; first-name opportunity; AI-safety vulnerability classes explicitly in scope (prompt injection, output-validation bypass, Atlas grounding bypass); explicitly not a paid bounty; anonymous reports accepted (no credit)

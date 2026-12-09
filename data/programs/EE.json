@@ -32,8 +32,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (NIS2, ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/researcher protection) live before active testing",
-      "id": "Terbuka untuk peneliti internasional. CERT-EE (di bawah RIA) adalah koordinator CVD nasional terdesignasi Estonia (NIS2, daftar ENISA Sep 2026) dan CSIRT .ee; cert@cert.ee 24/7 (PGP); verifikasi halaman kebijakan CVD publik terperinci (scope/tenggat/perlindungan peneliti) secara langsung sebelum uji aktif"
+      "en": "Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/safe harbor) live before active testing.",
+      "id": "Terbuka untuk peneliti internasional. CERT-EE (di bawah RIA) adalah koordinator CVD nasional terdesignasi Estonia (daftar ENISA Sep 2026) dan CSIRT .ee; cert@cert.ee 24/7 (PGP); verifikasi halaman kebijakan CVD publik terperinci (cakupan/tenggat/safe harbor) secara langsung sebelum uji aktif."
     }
   },
   {
@@ -55,7 +55,7 @@
       "unknown"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Full safe harbor (bugbounty.fyi): If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks.",
+    "safe_harbor_evidence": "If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks.",
     "recognition": [
       "thanks"
     ],

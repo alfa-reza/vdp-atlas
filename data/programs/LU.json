@@ -32,8 +32,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. national CVD contact under Responsible Disclosure Policy POL-226: report via the Report Assistant (anonymous possible) or PGP email to soc@govcert.etat.lu; opt-in Hall of Fame after fix or 90-day grace period; no written safe harbor; ⚠️ precedent CVE-2025-43928: a responsible reporter was criminally investigated in Luxembourg (later closed), so test minimally and report promptly",
-      "id": "Terbuka untuk peneliti internasional. kontak CVD nasional di bawah Responsible Disclosure Policy POL-226: lapor via Report Assistant (anonim bisa) atau email PGP ke soc@govcert.etat.lu; Hall of Fame opt-in setelah perbaikan atau masa tenggang 90 hari; tanpa safe harbor tertulis; ⚠️ preseden CVE-2025-43928: pelapor bertanggung jawab sempat diselidiki pidana di Luksemburg (kemudian ditutup), jadi uji seminimal mungkin dan segera lapor"
+      "en": "Open to international researchers. National CVD contact under Responsible Disclosure Policy POL-226: report via the Report Assistant (anonymous possible) or PGP email to soc@govcert.etat.lu; opt-in Hall of Fame after fix or 90-day grace period; no safe harbor stated; read live policy before testing.",
+      "id": "Terbuka untuk peneliti internasional. Kontak CVD nasional di bawah Responsible Disclosure Policy POL-226: lapor via Report Assistant (anonim bisa) atau email PGP ke soc@govcert.etat.lu; Hall of Fame opt-in setelah perbaikan atau masa tenggang 90 hari; tanpa safe harbor tertulis; baca kebijakan resmi langsung sebelum menguji."
     }
   },
   {

@@ -25,7 +25,7 @@
     "country_code": "IN",
     "category": "policy_conflict",
     "summary_en": "Recognition list exists without safe harbor provisions and with restrictive terms regarding exploit actions.",
-    "summary_id": "Daftar pengakuan ada tanpa ketentuan pelindungan hukum dan dengan ketentuan ketat terkait tindakan eksploitasi.",
+    "summary_id": "Daftar pengakuan tersedia tanpa ketentuan safe harbor dan dengan batasan ketat terkait tindakan eksploitasi.",
     "source_url": "https://www.bajajlifeinsurance.com/Responsible-disclosure-Security-bugs.html",
     "last_checked": "2026-12-08"
   },
@@ -45,18 +45,8 @@
     "country_code": "ID",
     "category": "policy_conflict",
     "summary_en": "Program terms lack formal safe harbor and impose strict confidentiality and artifact destruction requirements.",
-    "summary_id": "Ketentuan program tidak memiliki pelindungan hukum formal dan memberlakukan persyaratan kerahasiaan serta pemusnahan artifak yang ketat.",
+    "summary_id": "Ketentuan program tidak mencantumkan safe harbor dan memberlakukan persyaratan kerahasiaan serta pemusnahan artifak yang ketat.",
     "source_url": "https://www.bukuwarung.com/vulnerability-disclosure-program/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "global-cert-tm",
-    "entity": "CERT-TM",
-    "country_code": "GLOBAL",
-    "category": "closed_channel",
-    "summary_en": "Turkmenistan CERT does not publish public researcher reporting channels or safe harbor frameworks.",
-    "summary_id": "CERT Turkmenistan tidak mempublikasikan saluran pelaporan peneliti publik atau kerangka kerja safe harbor.",
-    "source_url": "https://court.gov.tm/media/laws/pdf/tm/171-VI_-_Kiberhowpsuzlyk_hakynda.pdf",
     "last_checked": "2026-12-08"
   },
   {
@@ -84,8 +74,8 @@
     "entity": "CinetPay",
     "country_code": "CI",
     "category": "active_incident",
-    "summary_en": "Entity lacks a public VDP and is currently involved in post-incident legal proceedings.",
-    "summary_id": "Entitas tidak memiliki VDP publik dan saat ini terlibat dalam proses hukum pasca-insiden.",
+    "summary_en": "Entity does not publish a public VDP and recently experienced an active cyberattack incident.",
+    "summary_id": "Entitas tidak mempublikasikan VDP publik dan baru mengalami insiden serangan siber aktif.",
     "source_url": "https://www.aip.ci/cote-divoire-aip-fintech-le-pdg-de-cinetpay-sexprime-pour-la-premiere-fois-sur-une-cyberattaque/",
     "last_checked": "2026-12-08"
   },
@@ -95,7 +85,7 @@
     "country_code": "AU",
     "category": "policy_conflict",
     "summary_en": "Recognition register exists without providing explicit safe harbor or authorization for active hacking.",
-    "summary_id": "Daftar pengakuan ada tanpa memberikan pelindungan hukum eksplisit atau izin untuk peretasan aktif.",
+    "summary_id": "Daftar pengakuan tersedia tanpa memberikan safe harbor eksplisit atau izin untuk pengujian aktif.",
     "source_url": "https://www.cricket.com.au/vulnerability-disclosure-program",
     "last_checked": "2026-12-08"
   },
@@ -104,8 +94,8 @@
     "entity": "CSI3 Forensic Police",
     "country_code": "TH",
     "category": "testing_prohibited",
-    "summary_en": "Law enforcement digital forensic units in Thailand involve sensitive legal considerations and active testing is discouraged.",
-    "summary_id": "Unit forensik digital penegak hukum di Thailand melibatkan pertimbangan hukum yang sensitif dan pengujian aktif tidak disarankan.",
+    "summary_en": "CSI3 Forensic Police publishes a security.txt contact without a public vulnerability disclosure policy or testing authorization.",
+    "summary_id": "CSI3 Forensic Police hanya mempublikasikan kontak security.txt tanpa kebijakan pengungkapan kerentanan publik atau izin pengujian.",
     "source_url": "https://csi3.forensic.police.go.th/.well-known/security.txt",
     "last_checked": "2026-12-08"
   },
@@ -124,8 +114,8 @@
     "entity": "Desjardins",
     "country_code": "CA",
     "category": "policy_conflict",
-    "summary_en": "Official reporting terms caution that unauthorized testing investigations may be treated as legal offenses.",
-    "summary_id": "Ketentuan pelaporan resmi memperingatkan bahwa investigasi pengujian tanpa izin dapat diperlakukan sebagai pelanggaran hukum.",
+    "summary_en": "Desjardins provides a vulnerability reporting page without safe harbor and cautions against unauthorized testing.",
+    "summary_id": "Desjardins menyediakan halaman pelaporan kerentanan tanpa safe harbor dan melarang pengujian tanpa izin.",
     "source_url": "https://www.desjardins.com/en/security/report-potential-vulnerability.html",
     "last_checked": "2026-12-08"
   },
@@ -144,8 +134,8 @@
     "entity": "Dubai Municipality",
     "country_code": "AE",
     "category": "no_safe_harbor",
-    "summary_en": "Dubai Municipality website terms require compliance with UAE laws and do not establish a public VDP or safe harbor; unauthorized testing is prohibited.",
-    "summary_id": "Ketentuan situs web Dubai Municipality mewajibkan kepatuhan terhadap hukum UEA serta tidak menyediakan VDP publik atau safe harbor; pengujian tanpa izin dilarang.",
+    "summary_en": "Dubai Municipality website terms do not establish a public VDP or safe harbor, and unauthorized testing is prohibited.",
+    "summary_id": "Ketentuan situs web Dubai Municipality tidak menyediakan VDP publik atau safe harbor, dan pengujian tanpa izin dilarang.",
     "source_url": "https://www.dm.gov.ae/website-policies/terms-and-conditions/",
     "last_checked": "2026-12-08"
   },
@@ -154,8 +144,8 @@
     "entity": "DuckDuckGo",
     "country_code": "GLOBAL",
     "category": "no_safe_harbor",
-    "summary_en": "DuckDuckGo operates a vulnerability disclosure program on HackerOne that does not include a stated safe harbor commitment; active testing lacks explicit legal safe harbor protection.",
-    "summary_id": "DuckDuckGo mengoperasikan program pengungkapan kerentanan di HackerOne yang tidak menyertakan komitmen safe harbor tertulis; pengujian aktif tidak memiliki perlindungan safe harbor hukum yang eksplisit.",
+    "summary_en": "DuckDuckGo operates a vulnerability disclosure program on HackerOne without a stated safe harbor commitment.",
+    "summary_id": "DuckDuckGo mengoperasikan program pengungkapan kerentanan di HackerOne tanpa komitmen safe harbor tertulis.",
     "source_url": "https://hackerone.com/duckduckgo",
     "last_checked": "2026-12-08"
   },
@@ -194,8 +184,8 @@
     "entity": "GovTech Singapore",
     "country_code": "SG",
     "category": "testing_prohibited",
-    "summary_en": "Singapore GovTech permits observe and report channels only. Active testing is prohibited and legal immunity is not provided.",
-    "summary_id": "GovTech Singapura hanya mengizinkan saluran pengamatan dan pelaporan. Pengujian aktif dilarang dan kekebalan hukum tidak disediakan.",
+    "summary_en": "Singapore GovTech permits observe-and-report submissions only and explicitly prohibits active testing, without safe harbor.",
+    "summary_id": "GovTech Singapura hanya mengizinkan pelaporan pengamatan pasif dan secara eksplisit melarang pengujian aktif, tanpa safe harbor.",
     "source_url": "https://www.tech.gov.sg/report-vulnerability/",
     "last_checked": "2026-12-08"
   },
@@ -244,8 +234,8 @@
     "entity": "Junta Central Electoral",
     "country_code": "DO",
     "category": "policy_conflict",
-    "summary_en": "In a November 10, 2026 official communique, Junta Central Electoral stated that it reserves the right to take legal action regarding unauthorized external security audits of national identity systems; active testing is not authorized.",
-    "summary_id": "Dalam komunike resmi tanggal 10 November 2026, Junta Central Electoral menyatakan berhak mengambil tindakan hukum terkait audit keamanan eksternal tanpa izin terhadap sistem identitas nasional; pengujian aktif tidak diizinkan.",
+    "summary_en": "In a November 10, 2026 official communique, Junta Central Electoral stated that external security audits of national identity systems are not authorized.",
+    "summary_id": "Dalam komunike resmi tanggal 10 November 2026, Junta Central Electoral menyatakan bahwa audit keamanan eksternal terhadap sistem identitas nasional tidak diizinkan.",
     "source_url": "https://proceso.com.do/wp-content/uploads/2026/11/Comunicado-JCE-10-11-26.pdf",
     "last_checked": "2026-12-08"
   },
@@ -274,8 +264,8 @@
     "entity": "OIKN-CSIRT",
     "country_code": "ID",
     "category": "testing_prohibited",
-    "summary_en": "OIKN CSIRT requires prior written permission for security testing, and unauthorized testing is subject to national cyber laws.",
-    "summary_id": "OIKN CSIRT mengharuskan izin tertulis sebelumnya untuk pengujian keamanan, dan pengujian tanpa izin tunduk pada undang-undang siber nasional.",
+    "summary_en": "OIKN CSIRT requires prior written permission or a cooperation agreement before any security testing.",
+    "summary_id": "OIKN CSIRT mewajibkan izin tertulis atau perjanjian kerja sama sebelumnya untuk pengujian keamanan.",
     "source_url": "https://csirt.ikn.go.id/file",
     "last_checked": "2026-12-08"
   },

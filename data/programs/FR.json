@@ -67,8 +67,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope (\"adressez-vous au RSSI\"). Report to dircom-digital@univ-amu.fr. \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\", and the page cites art. 47 of loi 2016-1321. No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.",
-      "id": "Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan (\"adressez-vous au RSSI\"). Lapor ke dircom-digital@univ-amu.fr. \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\", dan halaman merujuk Pasal 47 loi 2016-1321. Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04."
+      "en": "Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope (\"adressez-vous au RSSI\"). Report to dircom-digital@univ-amu.fr. Policy states \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\". No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.",
+      "id": "Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan (\"adressez-vous au RSSI\"). Lapor ke dircom-digital@univ-amu.fr. Kebijakan menyatakan \"Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent\". Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04."
     }
   },
   {
@@ -180,8 +180,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "\"nous autorisons expressément les tests\"; a legal practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward.",
-      "id": "\"nous autorisons expressément les tests\"; arena latihan legal untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang."
+      "en": "\"nous autorisons expressément les tests\"; a practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward.",
+      "id": "\"nous autorisons expressément les tests\"; arena latihan untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang."
     }
   },
   {
@@ -347,7 +347,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "written authorization required",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -612,8 +612,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "good-faith disclosure to ANSSI only is legally protected; not a general hacking authorization",
-      "id": "transmisi beritikad baik hanya ke ANSSI dilindungi hukum; bukan otorisasi hacking umum"
+      "en": "National coordination channel for vulnerability reports to ANSSI; passive-findings channel, not a general testing authorization.",
+      "id": "Kanal koordinasi nasional untuk laporan kerentanan ke ANSSI; kanal temuan pasif, bukan otorisasi pengujian umum."
     }
   },
   {
@@ -924,7 +924,7 @@
       "security_txt"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "anything illegal will be prosecuted",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -1068,7 +1068,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "passive findings only",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],

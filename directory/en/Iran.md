@@ -4,11 +4,6 @@
 
 **0 active VDPs/bounties** · **1 passive channels** · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
-## Legal Context
-
-> [!NOTE]
-> - **Iran:** Iran's Computer Crimes Law (2009) strictly criminalizes unauthorized access, data interception, and interference with essential public services (3-10 years), while comprehensive international sanctions (e.g., US OFAC 31 CFR Part 560) restrict interactions and cross-border payments. ([Primary source](https://www.cybersecuritydatabase.org/en/documents/ir-computer-crimes-law-2009/), checked 2026-12-08)
-
 ## Passive reporting channels (1)
 
 > [!WARNING]

@@ -4,18 +4,6 @@
 
 **111 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (110)](#companies--platforms-110) · [Passive reporting channels (8)](#passive-reporting-channels-8)
 
-## Legal Context
-
-> [!NOTE]
-> - **Balkans and Eastern Europe:** Countries across Eastern Europe and the Balkans party to the Budapest Convention criminalize unauthorized computer access and typically lack specific ethical hacking safe harbor legislation. ([Primary source](https://www.coe.int/en/web/cybercrime/the-budapest-convention), checked 2026-12-08)
-> - **San Marino:** San Marino penalizes unauthorized access to protected systems under Article 182-bis and lacks an established public vulnerability disclosure framework. ([Primary source](https://www.consigliograndeegenerale.sm/on-line/documento17134228.html), checked 2026-12-08)
-> - **Tajikistan:** Tajikistan criminalizes illegal access to computer systems under Article 298 of the Criminal Code and lacks published public vulnerability disclosure programs or official researcher channels. ([Primary source](https://www.coe.int/en/web/octopus/-/tajikist-1), checked 2026-12-08)
-> - **Global:** Corporate vulnerability disclosure safe harbor terms do not override national cybercrime legislation outside the defined scope of a program. ([Primary source](https://nacta.gov.pk/wp-content/uploads/2017/08/Prevention-of-Electronic-Crimes-Act-2016.pdf), checked 2026-12-08)
-> - **Cuba Targets:** National legal frameworks categorize unauthorized scanning and testing as security incidents carrying high risk. ([Primary source](https://www.gacetaoficial.gob.cu/es/resolucion-105-de-2021-de-ministerio-de-comunicaciones), checked 2026-12-08)
-> - **Puerto Rico Targets:** United States federal computer crime statutes apply in the absence of public VDP frameworks. ([Primary source](https://uscode.house.gov/us/usc/t18/s1030/), checked 2026-12-08)
-> - **Guatemala Targets:** National legislation protects security research only when predefined by formal written contract or legal convenio. ([Primary source](https://www.congreso.gob.gt/noticias_congreso/17514/2026/4), checked 2026-12-08)
-> - **CERT.ao:** CERT.ao operates under Angola's National Cybersecurity Centre framework established by Presidential Decree 263/25, governing authorized incident reporting. ([Primary source](https://lex.ao/docs/presidente-da-republica/2025/decreto-presidencial-n-o-263-25-de-10-de-dezembro/), checked 2026-12-08)
-
 ## National government (1)
 
 - [**European Commission VDP**](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/EU

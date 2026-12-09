@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**CERT.PT / CNCS**](http://www.cncs.gov.pt/docs/1782487642.pdf) · `cert@cert.pt` · **Safe harbor:** Explicit · PT
-  Open to international researchers. CERT.PT is Portugal's national CVD coordinator (Instrução Técnica 01/2026, under DL 125/2025 art. 38): accepts vulnerability notifications from anyone, acts as trusted intermediary with vendors/entities, anonymity on request, ack ≤72h, public disclosure after 90 days (software) / 180 days (hardware); statutory safe harbor (art. 8.º-A Lei do Cibercrime) protects public-interest security research that follows the CNCS technical instruction.
+  Open to international researchers. CERT.PT is Portugal's national CVD coordinator: accepts vulnerability notifications from anyone, acts as trusted intermediary with vendors/entities, anonymity on request, ack ≤72h, public disclosure after 90 days (software) / 180 days (hardware); public policy states safe harbor terms.
 
 ## Subnational governments (1)
 

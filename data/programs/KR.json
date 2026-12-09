@@ -19,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Official KISA vulnerability-report reward program.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -59,7 +59,7 @@
       "email"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Annual bug bounty competition for university members only.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],

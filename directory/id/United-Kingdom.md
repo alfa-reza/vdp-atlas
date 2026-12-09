@@ -4,11 +4,6 @@
 
 **41 VDP & bounty aktif** · **25 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (27)](#pemerintah-daerah-27) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (25)](#kontak-pelaporan-pasif-25)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **United Kingdom:** Computer Misuse Act 1990 mengkriminalisasi akses dan modifikasi komputer tanpa izin tanpa pengecualian undang-undang bagi riset keamanan iktikad baik; peneliti bergantung pada otorisasi VDP eksplisit dan diskresi penuntutan. ([Sumber resmi](https://www.legislation.gov.uk/ukpga/1990/18/contents), dicek 2026-12-08)
-
 ## Pemerintah pusat (2)
 
 - [**GC3 / NCSC Government Vulnerability Reporting Service**](https://vulnerability-reporting.service.security.gov.uk/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
@@ -64,7 +59,7 @@
   </details>
 
 - [**North Lincolnshire Council**](https://www.northlincs.gov.uk/site/vulnerability-reporting/) · **Safe harbor:** Parsial · EN
-  VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Bagian "Legalities" menyatakan kebijakan sesuai praktik baik tetapi "does not give you permission to act in any manner that is inconsistent with the law"; tidak ada janji tegas tanpa tindakan hukum. Pemindaian destruktif, gangguan, social engineering dan tuntutan kompensasi dilarang.
+  VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Kebijakan tidak memberikan janji eksplisit safe harbor. Pemindaian destruktif, gangguan, social engineering, dan tuntutan kompensasi dilarang.
 
 - [**North York Moors National Park Authority**](https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Disclosure terkoordinasi setelah perbaikan; kebijakan pola NCSC sendiri; kontak security.txt persis belum terambil; cek /.well-known/security.txt langsung sebelum melapor.
@@ -194,7 +189,7 @@
 - [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 - [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif.
 - [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live.
-- [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang (tanpa izin di bawah Computer Misuse Act 1990); hanya temuan pasif/insidental. Pengakuan profil HackerOne.
+- [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Pengakuan profil HackerOne.
 - [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 - [**Sheffield City Council**](https://www.sheffield.gov.uk/.well-known/security.txt) (`security@sheffield.gov.uk`, EN) - Terbuka untuk peneliti internasional. Website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC.
 - [**Somerset Council**](https://www.somerset.gov.uk/.well-known/security.txt) (`cybersecurity@somerset.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.

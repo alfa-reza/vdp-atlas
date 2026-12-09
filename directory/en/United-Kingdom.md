@@ -4,11 +4,6 @@
 
 **41 active VDPs/bounties** · **25 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (27)](#subnational-governments-27) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (25)](#passive-reporting-channels-25)
 
-## Legal Context
-
-> [!NOTE]
-> - **United Kingdom:** The Computer Misuse Act 1990 criminalizes unauthorized access and computer modification with no statutory good-faith security research exemption; researchers rely on explicit VDP authorization and prosecutorial discretion. ([Primary source](https://www.legislation.gov.uk/ukpga/1990/18/contents), checked 2026-12-08)
-
 ## National government (2)
 
 - [**GC3 / NCSC Government Vulnerability Reporting Service**](https://vulnerability-reporting.service.security.gov.uk/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
@@ -64,7 +59,7 @@
   </details>
 
 - [**North Lincolnshire Council**](https://www.northlincs.gov.uk/site/vulnerability-reporting/) · **Safe harbor:** Partial · EN
-  VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. The "Legalities" section says the policy is compatible with good practice but "does not give you permission to act in any manner that is inconsistent with the law"; no express no-legal-action promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.
+  VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. Policy states it does not grant permission for unlawful acts and contains no explicit safe harbor promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.
 
 - [**North York Moors National Park Authority**](https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy) · **Safe harbor:** None · EN
   Open to international researchers. Coordinated disclosure after fix; own NCSC-style policy; exact security.txt contact not yet retrieved; check /.well-known/security.txt live before reporting.
@@ -194,7 +189,7 @@
 - [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive.
 - [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt.
-- [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Open to international researchers. ⚠️ Testing prohibited (no authorization under the Computer Misuse Act 1990); passive/incidental findings only. HackerOne profile recognition.
+- [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition.
 - [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**Sheffield City Council**](https://www.sheffield.gov.uk/.well-known/security.txt) (`security@sheffield.gov.uk`, EN) - Open to international researchers. Website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline.
 - [**Somerset Council**](https://www.somerset.gov.uk/.well-known/security.txt) (`cybersecurity@somerset.gov.uk`, EN) - Open to international researchers. NCSC baseline.

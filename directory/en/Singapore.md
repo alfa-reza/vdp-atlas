@@ -25,9 +25,9 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation (Computer Misuse Act warning); no response guarantee; passive reporting channel only.
-- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Observe-and-report only: testing/exploiting is prohibited and no legal immunity is provided; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting.
-- [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Testing prohibited (Computer Misuse Act warning); passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice.
+- [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation; no response guarantee; passive reporting channel only.
+- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting.
+- [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Testing prohibited; passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

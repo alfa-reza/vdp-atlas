@@ -31,8 +31,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation (Computer Misuse Act warning); no response guarantee; passive reporting channel only.",
-      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi (peringatan Computer Misuse Act); tanpa jaminan respons; hanya kanal pelaporan pasif."
+      "en": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation; no response guarantee; passive reporting channel only.",
+      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif."
     }
   },
   {
@@ -54,7 +54,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Responsible disclosure guidelines with good faith principles but without an explicit legal safe harbor waiver statement.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
@@ -103,8 +103,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ Testing prohibited (Computer Misuse Act warning); passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice",
-      "id": "⚠️ Pengujian dilarang (peringatan Computer Misuse Act); hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice"
+      "en": "⚠️ Testing prohibited; passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice.",
+      "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice."
     }
   },
   {
@@ -127,7 +127,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Program terms and HackerOne platform rules govern participation for staff and students.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -183,8 +183,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no legal immunity is provided; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting",
-      "id": "⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang tanpa imunitas hukum; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak"
+      "en": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting.",
+      "id": "⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak."
     }
   },
   {
@@ -207,7 +207,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Challenge terms govern student participation.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],

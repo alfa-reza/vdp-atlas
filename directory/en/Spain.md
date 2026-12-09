@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**INCIBE-CERT CVD**](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · EN/ES
-  ⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor (reporting does not exempt anyone from applicable law)
+  ⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor stated.
 
 ## Subnational governments (4)
 

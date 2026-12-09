@@ -10,7 +10,7 @@
   HackerOne VDP Aegean Airlines yang menampilkan platform safe harbor dan ucapan terima kasih.
   <details><summary>Kutipan safe harbor</summary>
 
-  - **Kutipan safe harbor:** "Gold Standard Safe Harbor: Adheres to Gold Standard Safe Harbor (HackerOne)."
+  - **Kutipan safe harbor:** "Adheres to Gold Standard Safe Harbor (HackerOne)."
 
   </details>
 

@@ -4,11 +4,6 @@
 
 **87 active VDPs/bounties** · **7 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (48)](#subnational-governments-48) · [Companies & platforms (14)](#companies--platforms-14) · [Universities & institutions (23)](#universities--institutions-23) · [Passive reporting channels (7)](#passive-reporting-channels-7)
 
-## Legal Context
-
-> [!NOTE]
-> - **Netherlands:** NCSC CVD guidelines encourage organizations to publish clear testing rules and non-reporting commitments, while the Dutch Public Prosecution Service (OM) weighs proportionality and good faith rather than granting a blanket statutory exemption. ([Primary source](https://www.ncsc.nl/cvd-beleid/in-vijf-stappen-naar-cvd-beleid), checked 2026-12-08)
-
 ## National government (2)
 
 - [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN/NL
@@ -41,7 +36,7 @@
   Official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 7 days.
 
 - [**Drenthe Province**](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Swag / points · NL
-  ⚠️ official "Melding vermoeden kwetsbaarheid" page exists, but its safe-harbor wording is defective; it literally states legal consequences WILL in principle be attached to a report (the word "geen"/"no" appears missing) and warns that even the slightest suspicion should stop further searching because of computer-trespass liability (Art. 138ab Dutch Penal Code). Treat as passive-only until the province clarifies the wording; do not actively test. A fitting token of appreciation is offered; name mention on consent; contact back ≤48 office hours.
+  ⚠️ Official "Melding vermoeden kwetsbaarheid" page exists, but its safe-harbor wording appears defective/unclear (read the live page directly before acting); treat as passive-only until clarified. A fitting token of appreciation is offered; name mention on consent; contact back ≤48 office hours.
 
 - [**Emmen**](https://gemeente.emmen.nl/coordinated-vulnerability-disclosure) · `gemeente@emmen.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
   Official CVD page; explicit safe harbor; name mention on consent (no Hall of Fame promised); ack 1 day, assessment 3 days.
@@ -221,16 +216,16 @@
   Official responsible-disclosure policy (NL: https://www.avans.nl/over-avans/responsible-disclosure); refrains from legal action for compliant reports; finder named on request; contact ≤5 workdays; no sharing of information within 3 months after the report.
 
 - [**Erasmus University Rotterdam**](https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure) · `cert@eur.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · EN/NL
-  Official responsible-disclosure page: explicit commitment to take no legal action (Dutch Public Prosecution Service caveat); gift rewards; contributor naming; assessment ≤3 days.
+  Official responsible-disclosure page: explicit safe harbor stated in policy; gift rewards; contributor naming; assessment ≤3 days.
 
 - [**Fontys**](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Wall of Fame since 2018; reply ≤5 workdays.
 
 - [**HAN UAS**](https://www.han.nl/contact/responsible-disclosure/) · `cert@han.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · EN/NL
-  Official responsible-disclosure page; explicit safe harbor (Public Prosecution Service retains its own right to prosecute); discretionary reward based on severity/risk/quality; finder named on request; response 5 workdays; automated scanning is not invited; confirm exact wording directly in a browser.
+  Official responsible-disclosure page; explicit safe harbor stated in policy; discretionary reward based on severity/risk/quality; finder named on request; response 5 workdays; automated scanning is not invited; confirm exact wording directly in a browser.
 
 - [**Hogeschool Rotterdam**](https://www.hogeschoolrotterdam.nl/footer-pages/security/) · `cert@hr.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · NL
-  Official security page: commitment to take no legal steps (Public Prosecution Service caveat); discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays.
+  Official security page: explicit safe harbor stated in policy; discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays.
 
 - [**Inholland UAS**](https://www.inholland.nl/inhollandcom/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN/NL
   Official responsible-disclosure page (NL: https://www.inholland.nl/responsible-disclosure/); Wall of Fame (±31 names); discretionary token rewards; response 5 workdays; confirm safe-harbor wording directly in a browser.
@@ -241,7 +236,7 @@
   </details>
 
 - [**Leiden University**](https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents) · `abuse@leidenuniv.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/NL
-  Official staff page "Report vulnerabilities in the systems" with downloadable policy (EN PDF: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); conditional safe harbor (no legal action unless obliged by law); finder may be named in coverage; response 5 days; the leidenuniv.nl security.txt is reported expired; the staff page and policy PDF remain live.
+  Official staff page "Report vulnerabilities in the systems" with downloadable policy (EN PDF: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); conditional safe harbor stated in policy; finder may be named in coverage; response 5 days; the leidenuniv.nl security.txt is reported expired; the staff page and policy PDF remain live.
 
 - [**Radboud University**](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Finder naming in public info; contact CERT before active scanning.
@@ -256,7 +251,7 @@
   Disclosure-publication mention; XSS explicitly accepted.
 
 - [**TU Delft**](https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities) · `abuse@tudelft.nl` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
-  Official responsible-disclosure page; no legal action for compliant reports (the Public Prosecution Service retains its own right to prosecute); Hall of Fame after a valid, serious report; very busy HoF (115+ entries), competitive; response ≤3 workdays; not an invitation for active scanning; detailed out-of-scope list (404s, clickjacking, SPF/DKIM/DMARC, outdated versions without PoC); "beg bounty" reports are not processed.
+  Official responsible-disclosure page; explicit safe harbor stated in policy; Hall of Fame after a valid, serious report; very busy HoF (115+ entries), competitive; response ≤3 workdays; not an invitation for active scanning; detailed out-of-scope list (404s, clickjacking, SPF/DKIM/DMARC, outdated versions without PoC); "beg bounty" reports are not processed.
 
 - [**TU/e Eindhoven**](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF with profile links; 5-7 workday response; 6 reporters/10 reports in 2026.
@@ -277,7 +272,7 @@
   Amsterdam museum. Detailed report template requested (URL, type, steps, risk). No malware, no data copying/altering/deleting. No participant limit.
 
 - [**VU Amsterdam**](https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN/NL
-  Coordinated vulnerability disclosure policy with prosecutor caveat and Hall of Fame.
+  Coordinated vulnerability disclosure policy with partial safe harbor stated on page and Hall of Fame.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Heb je je aan onderstaande voorwaarden gehouden, dan ondernemen wij geen juridische stappen tegen je. Het Openbaar Ministerie heeft echter altijd het recht om zelf te beslissen of het je strafrechtelijk vervolgt."

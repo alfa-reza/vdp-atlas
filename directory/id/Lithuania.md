@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**NKSC / CERT-LT**](https://www.nksc.lt/pranesti-spraga.html) · `cert@nksc.lt` · **Safe harbor:** Eksplisit · EN/LT
-  Terbuka untuk peneliti internasional. Lituania melegalkan responsible disclosure (UU Keamanan Siber KSĮ): cari celah secara sah, laporkan ke NKSC dan organisasi terdampak ≤24 jam sejak pencarian dimulai, disclosure publik hanya setelah 90 hari; lapor via formulir responsible disclosure atau cert@nksc.lt (PGP); utamakan metode manual/pasif, berhenti begitu celah terkonfirmasi.
+  Terbuka untuk peneliti internasional. Kanal CVD nasional: laporkan kerentanan ke NKSC dan organisasi terdampak dalam 24 jam, pengungkapan publik hanya setelah 90 hari; lapor via formulir atau cert@nksc.lt (PGP); utamakan metode manual/pasif, berhenti begitu celah terkonfirmasi.
 
 ## Kontak pelaporan pasif (2)
 

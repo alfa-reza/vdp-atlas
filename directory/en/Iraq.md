@@ -7,7 +7,7 @@
 ## Companies & platforms (3)
 
 - [**Earthlink Iraq**](https://earthlink.iq/en/bug-bounty-program/) · **Safe harbor:** None · **Reward:** Paid bounty ($250-$2,000 by CVSS; discretionary) · EN/IS
-  Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, "any vulnerability affecting users/servers"; DDoS excluded. No SLA and no written legal protection; the bounty exists but active testing carries legal risk.
+  Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, "any vulnerability affecting users/servers"; DDoS excluded. No SLA and no safe harbor stated.
 
 - [**Iraq Bug Bounty (platform VDP)**](https://iraqbugbounty.com/programs/ce0129ca-cdc8-4cc7-83e6-cc063cbcd5e7) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · EN
   Public Hall of Fame + personal appreciation letter; full written safe harbor; response ≤48h, triage ≤5 workdays; very early platform (homepage stats still placeholder) = very low competition; manual-first; high-volume scanners banned, scanner reports without verified PoC out of scope.

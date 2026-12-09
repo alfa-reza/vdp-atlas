@@ -18,7 +18,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "no safe harbor",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -164,7 +164,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "no safe harbor",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -200,7 +200,7 @@
       "security_txt"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "no safe harbor",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -436,8 +436,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. BSI CVD guideline for German government systems: BSI promises not to pursue criminal charges for policy-compliant research; PoC + CWE + CVSS required (raw automated-scan reports invalid); feedback on every report, Hall of Fame/acknowledgment on request; vulnerability@bsi.bund.de",
-      "id": "Terbuka untuk peneliti internasional. formulir CVD terenkripsi; BSI adalah koordinator CVD nasional Jerman (NIS2UmsuCG §3(3)) dan bertindak sebagai perantara tepercaya; safe harbor tertulis (CVD di bawah proses BSI bukan tindak pidana §202a StGB; riset beritikad baik tidak dilaporkan ke penegak hukum); nama/alias diterbitkan di acknowledgement page setelah CVD selesai"
+      "en": "Open to international researchers. BSI CVD guideline for German government systems: encrypted CVD form; BSI acts as national CVD coordinator and trusted intermediary; explicit safe harbor stated in policy; PoC + CWE + CVSS required (raw automated-scan reports invalid); feedback on every report, Hall of Fame/acknowledgment on request; vulnerability@bsi.bund.de.",
+      "id": "Terbuka untuk peneliti internasional. Pedoman CVD BSI untuk sistem pemerintah Jerman: formulir CVD terenkripsi; BSI bertindak sebagai koordinator CVD nasional dan perantara tepercaya; safe harbor eksplisit tertulis di kebijakan; PoC + CWE + CVSS wajib (laporan pemindai otomatis mentah tidak valid); umpan balik tiap laporan, Hall of Fame/pengakuan atas permintaan; vulnerability@bsi.bund.de."
     }
   },
   {
@@ -546,8 +546,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "thank-you on request, no Hall of Fame; official CVD guideline, explicitly unpaid (public-budget rules); promises no criminal steps for good-faith reports but states this is not a legal guarantee; it-sicherheit@mkk.de",
-      "id": "ucapan terima kasih atas permintaan, tanpa Hall of Fame; pedoman CVD resmi, eksplisit tanpa reward (aturan anggaran publik); menjanjikan tidak ada langkah pidana untuk laporan itikad baik tetapi menyatakan ini bukan jaminan hukum; it-sicherheit@mkk.de"
+      "en": "Thank-you on request, no Hall of Fame; official CVD guideline, explicitly unpaid; policy includes non-action wording for good-faith reports while stating it is not a binding guarantee; it-sicherheit@mkk.de.",
+      "id": "Ucapan terima kasih atas permintaan, tanpa Hall of Fame; pedoman CVD resmi, eksplisit tanpa imbalan; kebijakan mencantumkan komitmen untuk laporan iktikad baik namun menyatakan bukan jaminan mengikat; it-sicherheit@mkk.de."
     }
   },
   {

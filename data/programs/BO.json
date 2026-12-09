@@ -32,8 +32,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. official \"Muro de la Fama\" vulnerability mechanism (CGII/AGETIC): the form accepts a \"Vulnerabilidades\" category from external reporters, PoC/verification mechanism required, CGII validates reports and awards points per vulnerability type with a public ranking (alias, avatar, total points/reports); open to all interested persons; ⚠️ no written safe-harbor/non-prosecution clause; keep testing minimal, ethical, and lawful",
-      "id": "Terbuka untuk peneliti internasional. mekanisme kerentanan resmi \"Muro de la Fama\" (CGII/AGETIC): formulir menerima kategori \"Vulnerabilidades\" dari pelapor eksternal, PoC/mekanisme verifikasi wajib, CGII memvalidasi laporan dan memberi poin per tipe kerentanan dengan ranking publik (alias, avatar, total poin/laporan); terbuka bagi semua orang yang berminat; ⚠️ tanpa klausul safe harbor/non-penuntutan tertulis; jaga pengujian seminimal mungkin, etis, dan sah"
+      "en": "Open to international researchers. Official \"Muro de la Fama\" vulnerability mechanism (CGII/AGETIC): the form accepts a \"Vulnerabilidades\" category from external reporters, PoC/verification mechanism required, CGII validates reports and awards points per vulnerability type with a public ranking (alias, avatar, total points/reports); open to all interested persons; no explicit safe harbor stated.",
+      "id": "Terbuka untuk peneliti internasional. Mekanisme kerentanan resmi \"Muro de la Fama\" (CGII/AGETIC): formulir menerima kategori \"Vulnerabilidades\" dari pelapor eksternal, PoC/mekanisme verifikasi wajib, CGII memvalidasi laporan dan memberi poin per tipe kerentanan dengan ranking publik (alias, avatar, total poin/laporan); terbuka bagi semua orang yang berminat; tanpa safe harbor eksplisit tertulis."
     }
   },
   {
@@ -55,7 +55,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No safe harbor or non-prosecution clause found on official scope or home pages.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame",
       "letter"

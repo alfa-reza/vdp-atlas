@@ -15,7 +15,7 @@
   Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia.
 
 - [**idataraya**](https://idataraya.com/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
-  Pengakuan hanya diskresioner; safe harbor bersyarat hanya mengikat idataraya, bukan pihak ketiga/penegak hukum; akui ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan live.
+  Pengakuan hanya diskresioner; safe harbor bersyarat tertulis di kebijakan (baca kebijakan langsung untuk cakupan dan ketentuan pihak ketiga); konfirmasi ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan langsung.
 
 - [**Lumos / SRKK**](https://www.prismlumos.com/responsible-disclosure.html) · `security@srkk.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Security acknowledgements "planned for GA"; peluang nama pertama; kelas kerentanan keamanan AI eksplisit dalam cakupan (prompt injection, output-validation bypass, Atlas grounding bypass); eksplisit bukan bounty berbayar; laporan anonim diterima (tanpa kredit)

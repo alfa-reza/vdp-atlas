@@ -51,7 +51,7 @@
   Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta.
 
 - [**Vidéotron**](https://corpo.videotron.com/securite/vulnerabilite-web) · `declarationresponsable@videotron.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · FR
-  Ack untuk tiap laporan; minta kredit tertulis; safe harbor penuh dan irrevocable (terotorisasi menurut Criminal Code 429(2)/342.1), PGP diminta tetapi kunci belum tercantum.
+  Konfirmasi untuk tiap laporan; minta kredit tertulis; safe harbor eksplisit tertulis di kebijakan, PGP diminta tetapi kunci belum tercantum.
 
 ## Kontak pelaporan pasif (6)
 

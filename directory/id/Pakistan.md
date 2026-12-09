@@ -18,20 +18,20 @@
   Secara eksplisit bukan bug bounty; tanpa hadiah atau kompensasi. Peneliti pertama yang melaporkan kerentanan terkonfirmasi dicantumkan di Hall of Fame kecuali anonim. Janji tidak menempuh tindakan hukum bagi kepatuhan beriktikad baik. Laporan melalui email (lihat halaman resmi untuk alamat kontak); tersedia kunci PGP. Komitmen kerahasiaan 90 hari.
 
 - [**OTS Pakistan**](https://otspk.com/vulnerability-disclosure-policy/) · `info@otspk.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi, Ucapan terima kasih · EN
-  Pengakuan publik + surat apresiasi + Hall of Fame mendatang; safe harbor eksplisit ("guarantee legal protection… authorized access under the law"); akui ≤5 hari kerja; PECA; patuhi cakupan secara ketat.
+  Pengakuan publik + surat apresiasi + Hall of Fame mendatang; safe harbor eksplisit tertulis di kebijakan; konfirmasi ≤5 hari kerja; patuhi cakupan secara ketat.
 
 - [**Pak-LLM Coder**](https://coder.pak-llm.com/security) · `security@pak-llm.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
-  Security Hall of Fame; minta konfirmasi anti-penuntutan tertulis sebelum pengujian aktif (PECA); platform AI coding (permukaan sandbox WASM)
+  Security Hall of Fame; minta izin tertulis sebelum pengujian aktif; platform AI coding (permukaan sandbox WASM)
 
 - [**Scatter Instruments**](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) · `contact@scatterinstruments.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
-  Security Researcher Hall of Fame; akui 2-3 hari kerja; eksplisit tanpa bounty uang; eksportir instrumen kecil Sialkot, kompetisi sangat rendah; kehati-hatian PECA.
+  Security Researcher Hall of Fame; konfirmasi 2-3 hari kerja; eksplisit tanpa bounty uang; eksportir instrumen kecil Sialkot, kompetisi sangat rendah.
 
 ## Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**NCCIA**](https://nccia.gov.pk/.well-known/security.txt) (`admin@nccia.gov.pk`) - Kontak security.txt admin@nccia.gov.pk; lembaga penegak hukum kejahatan siber; temuan pasif saja, jangan pernah menguji aktif.
+- [**NCCIA**](https://nccia.gov.pk/.well-known/security.txt) (`admin@nccia.gov.pk`) - Kontak security.txt admin@nccia.gov.pk; lembaga siber pemerintah; temuan pasif saja, jangan pernah menguji aktif.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

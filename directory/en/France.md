@@ -4,11 +4,6 @@
 
 **6 active VDPs/bounties** · **24 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (24)](#passive-reporting-channels-24)
 
-## Legal Context
-
-> [!NOTE]
-> - **France:** Code penal Art. 323-1 penalizes fraudulent access to automated data systems (3-7 years imprisonment), while Code de la defense Art. L2321-4 shields good-faith whistleblowers who report vulnerabilities solely to ANSSI from Art. 40 CPP reporting obligations and protects their identity, without authorizing general testing. ([Primary source](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033206854), checked 2026-12-08)
-
 ## Subnational governments (3)
 
 - [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** None · **Recognition:** Hall of Fame · FR/EN
@@ -28,17 +23,17 @@
 ## Universities & institutions (2)
 
 - [**Aix-Marseille Université (DIRCOM portals)**](https://dircom-prod.univ-amu.fr/securite.html) · `dircom-digital@univ-amu.fr` · **Safe harbor:** Explicit · **Recognition:** Letter · EN
-  Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope ("adressez-vous au RSSI"). Report to dircom-digital@univ-amu.fr. "Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent", and the page cites art. 47 of loi 2016-1321. No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.
+  Scope limited to DIRCOM digital tools: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) and their modules; other AMU services are out of scope ("adressez-vous au RSSI"). Report to dircom-digital@univ-amu.fr. Policy states "Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent". No financial reward; name in acknowledgements at fix publication with consent. Policy dated 2026-09-04.
 
 - [**CaenHackYou: Université de Caen Normandie**](https://caenhackyou.fr/security/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
-  "nous autorisons expressément les tests"; a legal practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward. **Restriction:** Open only to students of Université de Caen Normandie reporting from an @etu.unicaen.fr address.
+  "nous autorisons expressément les tests"; a practice ground for students, with defined rules (no third-party data access, no DoS, no social engineering, no persistence). Public Hall of Fame credit with consent; no monetary reward. **Restriction:** Open only to students of Université de Caen Normandie reporting from an @etu.unicaen.fr address.
 
 ## Passive reporting channels (24)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**ANSSI/CERT-FR**](https://cert.ssi.gouv.fr/contact/) (FR) - Good-faith disclosure to ANSSI only is legally protected; not a general hacking authorization.
+- [**ANSSI/CERT-FR**](https://cert.ssi.gouv.fr/contact/) (FR) - National coordination channel for vulnerability reports to ANSSI; not a general testing authorization.
 - [**Breizh Cyber**](https://breizhcyber.bzh) (`contact@breizhcyber.bzh`, FR) - Brittany territorial CSIRT whose RFC 2350 lists external attack-surface vulnerability scanning; the most explicit alerting culture in metropolitan France.
 - [**Centre Cyber du Pacifique**](https://centrecyberpacifique.nc/qui-sommes-nous/) (FR) - French territorial CSIRT (with ANSSI), hotline 505300; significant incidents route via CERT-FR; official page requires direct browser verification.
 - [**CERT Santé**](https://esante.gouv.fr/produits-services/cybersecurite/cert-sante) (FR) - Health-sector CERT; escalation route for serious CHU/hôpital exposures; never access patient data, minimal passive evidence only.

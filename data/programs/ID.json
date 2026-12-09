@@ -1337,8 +1337,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": true,
     "notes": {
-      "en": "Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is granted only to registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. The platform cites national security regulations and standardized guidelines. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.",
-      "id": "Cakupan *.madiunkab.go.id. Peneliti wajib mendaftar dan mengikuti RoE/T&C; safe harbor hanya diberikan kepada akun terdaftar yang melakukan pengujian etis dan non-destruktif. Rekognisi: poin reputasi, Hall of Fame, dan sertifikat bertanda tangan digital. Platform merujuk peraturan keamanan nasional dan pedoman terstandar. Dasbor menampilkan 5 laporan terdokumentasi, 3 selesai, 9 peneliti terverifikasi. Tidak ada hadiah uang dan tidak ditemukan kebijakan berbahasa Inggris."
+      "en": "Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is stated for registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.",
+      "id": "Cakupan *.madiunkab.go.id. Peneliti wajib mendaftar dan mengikuti RoE/T&C; safe harbor dinyatakan untuk akun terdaftar yang melakukan pengujian etis dan non-destruktif. Rekognisi: poin reputasi, Hall of Fame, dan sertifikat bertanda tangan digital. Dasbor menampilkan 5 laporan terdokumentasi, 3 selesai, 9 peneliti terverifikasi. Tidak ada hadiah uang dan tidak ditemukan kebijakan berbahasa Inggris."
     }
   },
   {
@@ -1966,7 +1966,7 @@
       "security_txt"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Policy page returned 404; safe harbor unverifiable from security.txt alone.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -2312,8 +2312,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Provincial CSIRT established by regional decree, serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.",
-      "id": "CSIRT Provinsi yang dibentuk berdasarkan keputusan regional, melayani instansi pemerintah Jakarta dan infrastruktur publik. Kanal pelaporan kerentanan pasif; tanpa kebijakan pengungkapan kerentanan, program bug bounty, atau safe harbor yang dipublikasikan."
+      "en": "Provincial CSIRT serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.",
+      "id": "CSIRT Provinsi yang melayani instansi pemerintah Jakarta dan infrastruktur publik. Kanal pelaporan kerentanan pasif; tanpa kebijakan pengungkapan kerentanan, program bug bounty, atau safe harbor yang dipublikasikan."
     }
   },
   {
@@ -2466,8 +2466,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Bug bounty with explicit safe harbor (authorized access under Indonesian law, no civil or criminal action for compliant research). Scope *.julo.co.id production plus mobile apps. First response target 2 working days. Reports via Redstorm when listed, otherwise security@julo.co.id. Automated scanner results do not qualify.",
-      "id": "Bug bounty dengan safe harbor eksplisit (akses terotorisasi menurut hukum Indonesia, tanpa tindakan perdata atau pidana untuk riset yang patuh). Cakupan produksi *.julo.co.id dan aplikasi mobile. Target respons pertama 2 hari kerja. Laporan via Redstorm bila terdaftar, selain itu security@julo.co.id. Hasil pemindai otomatis tidak memenuhi syarat."
+      "en": "Bug bounty with explicit safe harbor stated in policy. Scope *.julo.co.id production plus mobile apps. First response target 2 working days. Reports via Redstorm when listed, otherwise security@julo.co.id. Automated scanner results do not qualify.",
+      "id": "Bug bounty dengan safe harbor eksplisit tertulis di kebijakan. Cakupan produksi *.julo.co.id dan aplikasi mobile. Target respons pertama 2 hari kerja. Laporan via Redstorm bila terdaftar, selain itu security@julo.co.id. Hasil pemindai otomatis tidak memenuhi syarat."
     }
   },
   {
@@ -2707,7 +2707,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Panitia berhak untuk melakukan pembatalan status kepesertaan Peserta jika terbukti melanggar Persyaratan Peserta atau Undang-Undang yang berlaku.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "certificate"
     ],
@@ -3861,8 +3861,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Explicit safe harbor: authorized under applicable anti-hacking laws, no legal action for accidental good-faith violations. Minimum 30 days before public disclosure. Hall of Fame section exists and is currently empty.",
-      "id": "Safe harbor eksplisit: terotorisasi menurut hukum anti-peretasan yang berlaku, tanpa tindakan hukum untuk pelanggaran tidak sengaja beritikad baik. Minimal 30 hari sebelum pengungkapan publik. Bagian Hall of Fame ada dan saat ini kosong."
+      "en": "Explicit safe harbor stated in policy. Minimum 30 days before public disclosure. Hall of Fame section exists and is currently empty.",
+      "id": "Safe harbor eksplisit tertulis di kebijakan. Minimal 30 hari sebelum pengungkapan publik. Bagian Hall of Fame ada dan saat ini kosong."
     }
   },
   {
@@ -4154,8 +4154,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (Service Standard Decree No. 013/2023; contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first",
-      "id": "tidak ada halaman CSIRT atau security.txt. Halaman resmi Diskominfo SP memuat layanan keamanan informasi (SK Standar Pelayanan No. 013/2023; kontak diskominfosp@surakarta.go.id), dan email CSIRT terbukti aktif dari sertifikat apresiasi (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), meski belum tercantum di halaman resmi. Minta izin dulu"
+      "en": "No CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first.",
+      "id": "Tidak ada halaman CSIRT atau security.txt. Halaman resmi Diskominfo SP memuat layanan keamanan informasi (kontak diskominfosp@surakarta.go.id), dan email CSIRT terbukti aktif dari sertifikat apresiasi (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), meski belum tercantum di halaman resmi. Minta izin dulu."
     }
   },
   {
@@ -4942,8 +4942,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Coordinated vulnerability disclosure with explicit safe harbor aligned to Rector Regulation No. 4 of 2026. Scope *.unila.ac.id web apps, official academic systems, and public APIs. Report acknowledgment within 2x24 hours; appreciation at ticket closure.",
-      "id": "Pengungkapan kerentanan terkoordinasi dengan safe harbor eksplisit selaras Peraturan Rektor No. 4 Tahun 2026. Cakupan aplikasi web *.unila.ac.id, sistem akademik resmi, dan API publik. Konfirmasi laporan maksimal 2x24 jam; apresiasi saat tiket ditutup."
+      "en": "Coordinated vulnerability disclosure with explicit safe harbor stated on the policy page. Scope *.unila.ac.id web apps, official academic systems, and public APIs. Report acknowledgment within 2x24 hours; appreciation at ticket closure.",
+      "id": "Pengungkapan kerentanan terkoordinasi dengan safe harbor eksplisit tertulis di halaman kebijakan. Cakupan aplikasi web *.unila.ac.id, sistem akademik resmi, dan API publik. Konfirmasi laporan maksimal 2x24 jam; apresiasi saat tiket ditutup."
     }
   },
   {
@@ -4965,7 +4965,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Incident response and vulnerability handling contact channel without a formal VDP safe harbor agreement.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],

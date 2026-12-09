@@ -13,7 +13,7 @@
   Recognition unstated; request credit explicitly (full policy PDF unread); public payment-tech surface; customer-device testing needs customer permission; very low competition.
 
 - [**Kief Skole**](https://app.kiefskole.co.za/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · **Reward:** Swag / points · EN
-  HoF + letter of appreciation + premium account; ⚠️ child data (POPIA); stop at minimal proof.
+  HoF + letter of appreciation + premium account; ⚠️ child data; stop at minimal proof.
 
 - [**MultiChoice Responsible Disclosure Policy**](https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/) · **Safe harbor:** Explicit · EN
   DStv/MultiChoice (pan-African broadcaster, South African HQ). Only own accounts may be tested; no DoS, malware or third-party services. MultiChoice commits to acknowledge, give an estimated resolution timetable and notify when fixed. No participant limit stated.
@@ -45,7 +45,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CSHUB-CSIRT Report an Incident**](https://www.cybersecurityhub.gov.za/report-an-incident) (EN) - South Africa's national CSIRT (Cybersecurity Hub, mandated by the National Cybersecurity Policy Framework). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel.
+- [**CSHUB-CSIRT Report an Incident**](https://www.cybersecurityhub.gov.za/report-an-incident) (EN) - South Africa's national CSIRT (Cybersecurity Hub). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel.
 - [**Ndlambe Local Municipality**](https://ndlambe.gov.za/.well-known/security.txt) (EN) - Security contact.
 - [**SANReN CSIRT / TENET (South Africa)**](https://csirt.sanren.ac.za/) (`csirt@sanren.ac.za`, EN) - Education-network coordination channel (not open testing); RFC 2350 at https://csirt.ac.za/rfc_2350/ (charter v2.4, updated 2026-04-20); csirt@sanren.ac.za for proactive matters, csirt@tenet.ac.za for incident response; the previously noted expired-2024 security.txt is superseded by the active CSIRT site.
 - [**UCT CSIRT - University of Cape Town**](https://csirt.uct.ac.za/report-incident) (EN) - FIRST-member campus CSIRT (PGP published); constituency staff/students/approved affiliates; permission-first.

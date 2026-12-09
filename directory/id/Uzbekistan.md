@@ -10,7 +10,7 @@
   Tanpa Hall of Fame yang dijanjikan; respons SLA tertulis adalah buktinya; akui ≤3 hari, penilaian ≤10 hari; cakupan: web, /api/v1, server MCP, OAuth, aplikasi Android, bot Telegram (@birinchishop_support); eksplisit tanpa bounty berbayar; ⚠️ jangan pernah membuat pesanan sungguhan (call center menelepon orang asli)
 
 - [**cdCTF.uz**](https://www.cdctf.uz/security) · **Safe harbor:** Eksplisit · EN/UZ
-  Pengakuan belum terkonfirmasi; safe harbor swasta terkuat kawasan (riset beritikad baik dalam cakupan "will NOT be subjected to legal prosecution under Criminal Code Article 278"); triase 24-48 jam; reward belum terkonfirmasi; konfirmasi sebelum menguji (bila berbayar, pindahkan ke sekunder berbayar)
+  Pengakuan belum terkonfirmasi; safe harbor eksplisit tertulis di kebijakan; triase 24-48 jam; imbalan belum terkonfirmasi; konfirmasi sebelum menguji.
 
 - [**EYWA Responsible Disclosure Policy (Alcyone Technologies)**](https://eywa.uz/legal/responsible-disclosure) · `security@eywa.uz` · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi, Ucapan terima kasih · **Imbalan:** Imbalan opsional · RU/IS/EN
   Edisi kebijakan 2026-04-01. Cakupan: eywa.uz dan subdomain miliknya, aplikasi web, API publik, klien seluler dan Telegram, infrastruktur inferensi; integrasi pihak ketiga dan sistem pelanggan dikecualikan. Laporan ke security@eywa.uz. Safe harbor di bagian 8: tidak ada gugatan perdata atau tindakan hukum lain bagi kepatuhan beriktikad baik, dengan pengecualian tindakan ilegal, penanganan data pribadi berlebihan, pemerasan, DoS, dan pengungkapan publik dini. Hadiah hanya diskresioner sampai bounty publik diluncurkan.
@@ -23,7 +23,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**UZCERT**](https://uzcert.uz/) (`info@uzcert.uz`) - Berada di bawah Dinas Keamanan Negara (DXX); temuan pasif saja, kehati-hatian hukum wajib.
+- [**UZCERT**](https://uzcert.uz/) (`info@uzcert.uz`) - Kanal temuan pasif saja.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

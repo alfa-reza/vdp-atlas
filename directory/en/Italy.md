@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**CSIRT Italia / ACN**](https://www.csirt.gov.it) · `info@csirt.gov.it` · **Safe harbor:** None · IT
-  Open to international researchers. National CVD policy adopted by ACN (Oct 2026, NIS2 d.lgs. 138/2024): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor; unauthorized access remains a criminal offence in Italy, test only what you may lawfully test; platform URL on csirt.gov.it needs live check.
+  Open to international researchers. National CVD policy adopted by ACN (Oct 2026): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor stated; platform URL on csirt.gov.it needs live check.
 
 ## Subnational governments (2)
 

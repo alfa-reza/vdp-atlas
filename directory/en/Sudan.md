@@ -4,11 +4,6 @@
 
 **1 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
-## Legal Context
-
-> [!NOTE]
-> - **Sudan:** Sudan's Combating Cybercrimes Act 2018 (amended by Law No. 14 of 2020 raising penalties to 5-15+ years imprisonment) imposes harsh penalties for unauthorized access, compounded by severe risks from ongoing armed conflict and infrastructure instability. ([Primary source](https://redress.org/wp-content/uploads/2020/07/2-Sudan-Amendments-July-2020-English-REDRESS-translation.pdf), checked 2026-12-08)
-
 ## National government (1)
 
 - [**SCA - Sudanese Cybersecurity Authority**](https://sca.gov.sd/ar/report-vulnerability) · **Safe harbor:** Partial · AR/EN

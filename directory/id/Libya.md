@@ -4,11 +4,6 @@
 
 **1 VDP & bounty aktif** · **1 kontak pasif** · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **Libya Targets:** Undang-Undang Libya No. 5 Tahun 2022 menghukum akses digital tanpa izin dan pelanggaran siber dengan hukuman penjara serta denda, dan tidak ada kontak CERT nasional primer atau safe harbor. ([Sumber resmi](https://lawsociety.ly/en/legislation/law-no-5-of-2022-regarding-combating-cybercrimes/), dicek 2026-12-08)
-
 ## Perusahaan & platform (1)
 
 - [**OTIT**](https://otit.ly/ar/responsible-disclosure/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · AR/EN

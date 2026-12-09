@@ -69,8 +69,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. CERT.PT is Portugal's national CVD coordinator (Instrução Técnica 01/2026, under DL 125/2025 art. 38): accepts vulnerability notifications from anyone, acts as trusted intermediary with vendors/entities, anonymity on request, ack ≤72h, public disclosure after 90 days (software) / 180 days (hardware); statutory safe harbor (art. 8.º-A Lei do Cibercrime) protects public-interest security research that follows the CNCS technical instruction; cert@cert.pt",
-      "id": "Terbuka untuk peneliti internasional. CERT.PT adalah koordinator CVD nasional Portugal (Instrução Técnica 01/2026, di bawah DL 125/2025 art. 38): menerima notifikasi kerentanan dari siapa pun, perantara tepercaya dengan vendor/entitas, anonimitas atas permintaan, ack ≤72 jam, disclosure publik setelah 90 hari (software) / 180 hari (hardware); safe harbor statutori (art. 8.º-A Lei do Cibercrime) melindungi riset keamanan kepentingan publik yang mengikuti instruksi teknis CNCS; cert@cert.pt"
+      "en": "Open to international researchers. CERT.PT is Portugal's national CVD coordinator: accepts vulnerability notifications from anyone, acts as trusted intermediary with vendors/entities, anonymity on request, ack ≤72h, public disclosure after 90 days (software) / 180 days (hardware); public policy states safe harbor terms; cert@cert.pt.",
+      "id": "Terbuka untuk peneliti internasional. CERT.PT adalah koordinator CVD nasional Portugal: menerima notifikasi kerentanan dari siapa pun, perantara tepercaya dengan vendor/entitas, anonimitas atas permintaan, konfirmasi ≤72 jam, pengungkapan publik setelah 90 hari (software) / 180 hari (hardware); kebijakan publik menyatakan ketentuan safe harbor; cert@cert.pt."
     }
   },
   {

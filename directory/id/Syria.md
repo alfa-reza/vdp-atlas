@@ -14,7 +14,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**NANS Information Security Center**](https://www.nans.gov.sy/en/department/information_security_center) (AR/EN) - Badan jaringan pemerintah Suriah; menjual layanan pemindaian/uji penetrasi dan menjalankan pusat insiden, bukan VDP. Tanpa kebijakan pengungkapan atau safe harbor. Waspada perang dan risiko hukum: hanya kontak, jangan menguji. CyberSyria satu-satunya entri Suriah dengan kebijakan tertulis.
+- [**NANS Information Security Center**](https://www.nans.gov.sy/en/department/information_security_center) (AR/EN) - Badan jaringan pemerintah Suriah; menjual layanan pemindaian/uji penetrasi dan menjalankan pusat insiden, bukan VDP. Tanpa kebijakan pengungkapan atau safe harbor. Hanya kontak, jangan menguji.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

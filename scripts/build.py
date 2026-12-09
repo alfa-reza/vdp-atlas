@@ -426,17 +426,15 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
         cc = c["country_code"]
         progs = by_country.get(cc, [])
         is_global = (cc == "GLOBAL")
-        for lang, cats, back_lbl, back_path, guide_path, legal_hdr, passive_warn, empty_msg, notice in (
+        for lang, cats, back_lbl, back_path, guide_path, passive_warn, empty_msg, notice in (
             (
                 "en", CATEGORIES_EN, "Back to Home", "../../README.md", "../../GUIDE.md",
-                "## Legal Context",
                 "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
                 "No programs or reporting channels currently listed.",
                 "\n\n---\n*Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*\n",
             ),
             (
                 "id", CATEGORIES_ID, "Kembali ke Beranda", "../../README-id.md", "../../GUIDE-id.md",
-                "## Konteks Hukum",
                 "> [!WARNING]\n> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.",
                 "Belum ada program atau kontak pelaporan yang tercatat.",
                 "\n\n---\n*Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
@@ -464,17 +462,6 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     jumps.append(f"[{clbl} ({cnt})](#{anchor_id(hdr)})")
             out.append(stat_lbl + (" · " + " · ".join(jumps) if jumps else ""))
             out.append("")
-
-            lns = c.get("legal_notes", [])
-            if lns:
-                out.append(legal_hdr)
-                out.append("")
-                out.append("> [!NOTE]")
-                for ln in lns:
-                    src_lbl = "Sumber resmi" if lang == "id" else "Primary source"
-                    chk_lbl = "dicek" if lang == "id" else "checked"
-                    out.append(f"> - **{ln['law_name']}:** {ln[f'summary_{lang}']} ([{src_lbl}]({ln['source_url']}), {chk_lbl} {ln['last_checked']})")
-                out.append("")
 
             if not progs:
                 out.append(empty_msg)

@@ -25,9 +25,9 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi (peringatan Computer Misuse Act); tanpa jaminan respons; hanya kanal pelaporan pasif.
-- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang tanpa imunitas hukum; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
-- [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Pengujian dilarang (peringatan Computer Misuse Act); hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
+- [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif.
+- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
+- [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

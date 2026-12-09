@@ -7,7 +7,7 @@
 ## Subnational governments (1)
 
 - [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · **Safe harbor:** None · EN
-  ⚠️ policy explicitly not a binding legal waiver; new program.
+  ⚠️ Policy states it is not a binding waiver; new program.
 
 ## Companies & platforms (3)
 

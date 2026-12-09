@@ -4,11 +4,6 @@
 
 **69 active VDPs/bounties** · **17 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (33)](#subnational-governments-33) · [Companies & platforms (22)](#companies--platforms-22) · [Universities & institutions (8)](#universities--institutions-8) · [Passive reporting channels (17)](#passive-reporting-channels-17)
 
-## Legal Context
-
-> [!NOTE]
-> - **United States:** The Computer Fraud and Abuse Act criminalizes unauthorized access, while DOJ Justice Manual 9-48.000 (May 2022) directs federal prosecutors to decline prosecution for good-faith security research, though it is internal charging guidance rather than a binding legal defense. ([Primary source](https://www.justice.gov/jm/jm-9-48000-computer-fraud), checked 2026-12-08)
-
 ## National government (6)
 
 - [**CISA CVD Program**](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) · **Safe harbor:** None · **Recognition:** CVE credit · EN
@@ -18,10 +13,10 @@
   Open to international researchers. HackerOne VDP for publicly accessible DoD information systems; DoD will not initiate or recommend law-enforcement/civil action against policy-compliant researchers (the policy is not a general access authorization); ack ≤1 workday; public disclosure only with written DoD permission.
 
 - [**GSA VDP**](https://hackerone.com/gsa_vdp) · **Safe harbor:** Explicit · EN
-  Open to international researchers. HackerOne VDP under BOD 20-01; GSA will not initiate or recommend law-enforcement/civil action for policy-compliant research; ack ≤2 workdays, patch commitment ≤90 days, 90-day confidentiality.
+  Open to international researchers. HackerOne VDP for GSA systems; explicit safe harbor stated in policy; ack ≤2 workdays, patch commitment ≤90 days, 90-day confidentiality.
 
 - [**NASA VDP**](https://bugcrowd.com/engagements/nasa-vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  Open to international researchers. Bugcrowd VDP for internet-accessible NASA-managed systems; explicit Authorization + Safe Harbor (good-faith in-scope research deemed authorized under the CFAA, DMCA/ToS exempt); ack ≤3 workdays, 90-day confidentiality; public disclosure only with explicit NASA permission; no compensation beyond gratitude.
+  Open to international researchers. Bugcrowd VDP for internet-accessible NASA-managed systems; explicit safe harbor stated in policy; ack ≤3 workdays, 90-day confidentiality; public disclosure only with explicit NASA permission; no compensation beyond gratitude.
 
 - [**NCUA - National Credit Union Administration**](https://bugcrowd.com/engagements/ncua-vdp) · **Safe harbor:** Explicit · EN
   Open to international researchers. Bugcrowd VDP verified active (submissions accepted Jul-Nov 2026); good-faith research deemed authorized, NCUA will not recommend/pursue legal action; ack ≤7 workdays; scope *.ncua.gov + *.mycreditunion.gov; coordinated advisory on patch (credit not explicitly promised)
@@ -54,7 +49,7 @@
   Open to international researchers. Written acknowledgment on request, no HoF; small city, 18 in-scope domains, ack ≤3 workdays, anonymous reports accepted.
 
 - [**Cuyahoga County Vulnerability Disclosure Policy**](https://cuyahogacounty.gov/information-technology/security/disclosure) · **Safe harbor:** Explicit · **Recognition:** Letter · EN
-  Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit CFAA authorization, DMCA exemption and no legal action for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90-120 days. The published email is misspelled "secruity@" on the official page.
+  Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit safe harbor stated in policy for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90-120 days. The published email is misspelled "secruity@" on the official page.
 
 - [**DC OCTO**](https://octo.dc.gov/publication/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Letter · EN
   Open to international researchers. Written acknowledgment on request, no HoF; district-wide responsible disclosure, ack ≤3 workdays; summary page is weaker than the formal 2021 policy; start conservative and request written confirmation.
@@ -72,7 +67,7 @@
   State secretary of state VDP with safe harbor.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (IOWA_SOS_VDP_Policy.pdf)."
+  - **Safe harbor quote:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
 
   </details>
 
@@ -118,7 +113,7 @@
   </details>
 
 - [**New Hampshire Secretary of State VDP**](https://sos.nh.gov/) · **Safe harbor:** None · EN
-  Open to international researchers. The official NH Secretary of State homepage links a "Vulnerability Disclosure Program" (Happening Now section); statutory basis HB 626 / RSA 652:23 II (effective 15 Jul 2025) requires the SOS to run a public vulnerability-disclosure program for election IT systems (incl. the voter-registration database) following CISA guidance, overseen by the RSA 21-R:16 cybersecurity advisory committee. Open the homepage in a browser to locate the direct VDP URL before any testing; recognition unverified.
+  Open to international researchers. The official NH Secretary of State homepage links a "Vulnerability Disclosure Program" (Happening Now section) covering election IT systems (incl. the voter-registration database). Open the homepage in a browser to locate the direct VDP URL and read its live policy before any testing; recognition unverified.
 
 - [**New York City**](https://nyc.responsibledisclosure.com/hc/en-us) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Municipal VDP hosted on Synack ResponsibleDisclosure.com with conditional Synack Terms of Service non-action clause and Hall of Fame.
@@ -146,7 +141,7 @@
   State attorney general VDP on platform.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (Bugcrowd via bugbounty.fyi)."
+  - **Safe harbor quote:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
 
   </details>
 
@@ -222,7 +217,7 @@
   Open to international researchers. Hall of Fame; test accounts only; confirm scope assets by email first. Note original GetFile.aspx URL returns 404; active PDF is under AmtrustFinancial/files/95/.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "AmTrust will not recommend or pursue legal action directly related to your research of the security vulnerability (verified on updated PDF amtrustfinancial.com/AmtrustFinancial/files/95/959245bc-4b85-4e7b-8403-79f6468ec672.pdf)."
+  - **Safe harbor quote:** "AmTrust will not recommend or pursue legal action directly related to your research of the security vulnerability."
 
   </details>
 
@@ -236,7 +231,7 @@
   Open to international researchers. Hall of Fame for impactful vulnerabilities; report via Intigriti; lacks program-level Safe harbour badge.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "Intigriti program brief (app.intigriti.com/programs/booksy/booksyvdp/detail) lacks the 'Safe harbour for researchers is applied' badge and holds researchers liable for unauthorized disclosure of Confidential Information."
+  - **Safe harbor quote:** "Intigriti program brief does not display the 'Safe harbour for researchers is applied' badge; confidentiality terms apply."
 
   </details>
 
@@ -250,7 +245,7 @@
   Non-profit Catholic health system; acknowledgement within 5 business days; strict PHI handling (stop research and delete data if patient data is encountered). No participant limit.
 
 - [**CourseWise**](https://coursewise.pages.dev/legal/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · **Reward:** Swag / points · EN
-  Hall of Fame plus swag and written commendation letter; FERPA education data considerations apply.
+  Hall of Fame plus swag and written commendation letter; student/education data platform.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Good faith research conducted under this policy is authorized."
@@ -279,7 +274,7 @@
   Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization.
 
 - [**PJM Interconnection Vulnerability Disclosure Policy**](https://www.pjm.com/VDP/securityVDP-policy.pdf) · **Safe harbor:** Explicit · EN
-  Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Good-faith research is authorized under the CFAA; PJM will not recommend or pursue legal action. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.
+  Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Explicit safe harbor stated in policy for good-faith research. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.
 
 - [**Rogue Credit Union**](https://www.roguecu.org/.well-known/security.txt) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Open to international researchers. Hall of Fame; unauthenticated scope only; online banking out of scope.

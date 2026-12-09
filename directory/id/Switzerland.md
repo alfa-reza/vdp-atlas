@@ -27,7 +27,7 @@
   Terbuka untuk peneliti internasional. Tanpa kredit yang dijanjikan; minta secara eksplisit; VDP resmi untuk semua aset digital kanton, embargo publikasi 90 hari; uji sangat konservatif, tanpa klausul non-penuntutan.
 
 - [**City of Zürich**](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
-  VDP munisipal yang diselaraskan dengan perlindungan hukum Swiss.
+  VDP munisipal dengan safe harbor eksplisit tertulis di kebijakan.
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "We will not take civil action or file a complaint with law enforcement authorities against participants for accidental, good faith violations of this policy."
@@ -61,7 +61,7 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE) - Terbuka untuk peneliti internasional. security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai.
-- [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Terbuka untuk peneliti internasional. Apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan safe harbor hukum bagi peserta beritikad baik: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
+- [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Terbuka untuk peneliti internasional. Apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan ketentuan safe harbor: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

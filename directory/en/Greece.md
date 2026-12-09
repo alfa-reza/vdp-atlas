@@ -10,7 +10,7 @@
   Aegean Airlines HackerOne VDP featuring platform safe harbor and researcher thanks.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "Gold Standard Safe Harbor: Adheres to Gold Standard Safe Harbor (HackerOne)."
+  - **Safe harbor quote:** "Adheres to Gold Standard Safe Harbor (HackerOne)."
 
   </details>
 

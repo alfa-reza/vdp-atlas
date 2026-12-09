@@ -51,7 +51,7 @@
   LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.
 
 - [**Vidéotron**](https://corpo.videotron.com/securite/vulnerabilite-web) · `declarationresponsable@videotron.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · FR
-  Acknowledgment for every report; request written credit; full, irrevocable safe harbor (authorized under Criminal Code 429(2)/342.1), PGP requested but key not listed.
+  Acknowledgment for every report; request written credit; explicit safe harbor stated in policy, PGP requested but key not listed.
 
 ## Passive reporting channels (6)
 

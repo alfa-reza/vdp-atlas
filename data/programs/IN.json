@@ -18,7 +18,7 @@
       "security_txt"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No policy text or safe harbor statement provided in security.txt contact mechanism.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -199,7 +199,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "We follow responsible disclosure principles. We commit to: Acknowledge your report in the defined SLA, Keep the report confidential until a fix is released, Credit the reporter (with consent) upon fix and disclosure",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
@@ -526,7 +526,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Any disclosure of the vulnerability without prior consent from OZiva will result in disqualification.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],

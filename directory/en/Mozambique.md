@@ -4,11 +4,6 @@
 
 **0 active VDPs/bounties** · **4 passive channels** · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
-## Legal Context
-
-> [!NOTE]
-> - **Mozambique:** Mozambique's Lei n. 13/2026 (Cybersecurity Law, 1 July 2026) establishes the national cybersecurity system and nCSIRT.MZ for coordinated incident and vulnerability handling, alongside Lei n. 14/2026 (Cybercrimes Law). ([Primary source](https://ncsirt.mz/wp-content/uploads/2026/09/A-LEI-No-13-2026-SEGURANCA-CIBERNETICA-BR_123_I_SERIE__2026.pdf), checked 2026-12-08)
-
 ## Passive reporting channels (4)
 
 > [!WARNING]

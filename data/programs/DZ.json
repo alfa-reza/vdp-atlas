@@ -69,8 +69,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Restaurant SaaS. Scope: alcess.com and operated subdomains, Android app, POS API. Providers and restaurant-published content excluded. Acknowledgement 3 business days, first assessment 10 business days, 90-day embargo. No participant cap. Algeria has no statutory safe harbour.",
-      "id": "SaaS restoran. Cakupan: alcess.com dan subdomain yang dioperasikan, aplikasi Android, API kasir. Penyedia layanan dan konten restoran dikecualikan. Konfirmasi 3 hari kerja, penilaian awal 10 hari kerja, embargo 90 hari. Tanpa batas peserta. Aljazair belum punya safe harbor statutori."
+      "en": "Restaurant SaaS. Scope: alcess.com and operated subdomains, Android app, POS API. Providers and restaurant-published content excluded. Acknowledgement 3 business days, first assessment 10 business days, 90-day embargo. No participant cap.",
+      "id": "SaaS restoran. Cakupan: alcess.com dan subdomain yang dioperasikan, aplikasi Android, API kasir. Penyedia layanan dan konten restoran dikecualikan. Konfirmasi 3 hari kerja, penilaian awal 10 hari kerja, embargo 90 hari. Tanpa batas peserta."
     }
   },
   {
@@ -143,8 +143,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; passive-findings channel; national incident-response team, not a researcher VDP; public reporting email unverified; extraterritorial reach for state-target attacks; passive findings only",
-      "id": "tanpa pengakuan yang dijanjikan; kanal temuan pasif; tim respons insiden nasional, bukan VDP peneliti; email pelaporan publik belum terverifikasi; yurisdiksi ekstrateritorial untuk serangan ke target negara; temuan pasif saja"
+      "en": "No recognition promised; passive-findings channel; national incident-response team, not a researcher VDP; public reporting email unverified; passive findings only.",
+      "id": "Tanpa pengakuan yang dijanjikan; kanal temuan pasif; tim respons insiden nasional, bukan VDP peneliti; email pelaporan publik belum terverifikasi; temuan pasif saja."
     }
   },
   {

@@ -24,7 +24,7 @@
 | Purpose | Link |
 |---|---|
 | Learn what labels mean and safe testing rules | [Researcher Guide & Safety Rules](GUIDE.md) |
-| Avoid prohibited, broken, or high-risk targets (39) | [Do-Not-Test Warnings](directory/do-not-test.md) |
+| Avoid prohibited, broken, or high-risk targets (38) | [Do-Not-Test Warnings](directory/do-not-test.md) |
 | Browse global & open-source targets | [Global & Multi-Country Programs](directory/en/global.md) |
 | Contribute or verify a program via GitHub | [Contribute / Verify a Program](CONTRIBUTING.md) |
 | Download JSON / SQLite for scripts & websites | [Data & Automation](#dataset--automation) |

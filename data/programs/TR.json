@@ -33,8 +33,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated. Local cybersecurity framework caveat as above.",
-      "id": "Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tidak ada batas peserta. Catatan kerangka kerja siber lokal."
+      "en": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated.",
+      "id": "Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tanpa batas peserta."
     }
   },
   {
@@ -106,8 +106,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap. Local cybersecurity framework caveat: authorisation is contractual; coordinate via national coordination center.",
-      "id": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta. Catatan kerangka siber lokal: otorisasi bersifat kontraktual; koordinasi lewat pusat koordinasi nasional."
+      "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap.",
+      "id": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta."
     }
   },
   {
@@ -143,8 +143,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; harmonized reporting for actively exploited issues. No participant limit. Local cybersecurity framework caveat.",
-      "id": "PSIRT elektronik industri. Cakupan: firmware/perangkat lunak produk yang didukung, aplikasi mobile, portal web, API, backend cloud, infrastruktur pembaruan/tanda tangan. Konfirmasi 3 hari kerja; triase/perbaikan berbasis risiko; pelaporan terharmonisasi untuk eksploitasi aktif. Tanpa batas peserta. Catatan kerangka siber lokal."
+      "en": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; harmonized reporting for actively exploited issues. No participant limit.",
+      "id": "PSIRT elektronik industri. Cakupan: firmware/perangkat lunak produk yang didukung, aplikasi mobile, portal web, API, backend cloud, infrastruktur pembaruan/tanda tangan. Konfirmasi 3 hari kerja; triase/perbaikan berbasis risiko; pelaporan terharmonisasi untuk eksploitasi aktif. Tanpa batas peserta."
     }
   },
   {
@@ -179,8 +179,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only (see country legal notes on Law No. 7545 Art. 16 and TCK Art. 243); do not test.",
-      "id": "Pemeriksaan IBB dan sejumlah pemda besar tidak menemukan VDP maupun security.txt resmi, hanya kebijakan keamanan informasi umum. Pelaporan pasif lewat USOM saja (lihat catatan hukum negara terkait UU No. 7545 Pasal 16 dan TCK Pasal 243); jangan menguji."
+      "en": "Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only; do not test.",
+      "id": "Pemeriksaan IBB dan sejumlah pemda besar tidak menemukan VDP maupun security.txt resmi, hanya kebijakan keamanan informasi umum. Pelaporan pasif lewat USOM saja; jangan menguji."
     }
   },
   {
@@ -215,8 +215,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no legal protection statement. Passive per the no-safe-harbour rule. Local cybersecurity framework caveat applies.",
-      "id": "Operator lotre nasional. Konfirmasi 3 hari kerja. Tanpa daftar cakupan, SLA perbaikan, atau pernyataan perlindungan hukum. Pasif sesuai aturan tanpa safe harbor. Catatan kerangka siber lokal berlaku."
+      "en": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no safe harbor stated. Passive reporting channel only.",
+      "id": "Operator lotre nasional. Konfirmasi 3 hari kerja. Tanpa daftar cakupan, SLA perbaikan, atau safe harbor tertulis. Hanya kanal pelaporan pasif."
     }
   },
   {
@@ -330,8 +330,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS com.teknoborsa.app, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated. Local cybersecurity framework caveat: policy cites system access rules; coordinate via national coordination center to stay passive.",
-      "id": "Marketplace elektronik B2B. Cakupan: teknoborsa.com dan subdomain, api/app mobile web, Android/iOS com.teknoborsa.app, admin (hanya akun sendiri). Respons pertama 24 jam, triase 7 hari, remediasi 7-90 hari berdasar CVSS, embargo 90+30 hari. Tidak ada batas peneliti asing. Belum ada aturan AI. Catatan kerangka siber lokal: kebijakan merujuk aturan akses sistem; koordinasi lewat pusat koordinasi nasional agar tetap pasif."
+      "en": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS com.teknoborsa.app, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated.",
+      "id": "Marketplace elektronik B2B. Cakupan: teknoborsa.com dan subdomain, api/app mobile web, Android/iOS com.teknoborsa.app, admin (hanya akun sendiri). Respons pertama 24 jam, triase 7 hari, remediasi 7-90 hari berdasar CVSS, embargo 90+30 hari. Tidak ada batas peneliti asing. Belum ada aturan AI."
     }
   },
   {
@@ -368,8 +368,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Operated by DSM Grup for Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek and their mobile apps. First response 2 days, triage 2 days, bounty 14 days; fast payment and >90% response efficiency. Private-program rule: no public discussion without consent. No participant cap. Local cybersecurity framework caveat applies.",
-      "id": "Dijalankan DSM Grup untuk Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek dan aplikasi mobile-nya. Respons pertama 2 hari, triase 2 hari, bounty 14 hari; pembayaran cepat dan efisiensi respons >90%. Aturan program privat: tanpa diskusi publik tanpa izin. Tanpa batas peserta. Catatan kerangka siber lokal berlaku."
+      "en": "Operated by DSM Grup for Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek and their mobile apps. First response 2 days, triage 2 days, bounty 14 days; fast payment and >90% response efficiency. Private-program rule: no public discussion without consent. No participant cap.",
+      "id": "Dijalankan DSM Grup untuk Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek dan aplikasi mobile-nya. Respons pertama 2 hari, triase 2 hari, bounty 14 hari; pembayaran cepat dan efisiensi respons >90%. Aturan program privat: tanpa diskusi publik tanpa izin. Tanpa batas peserta."
     }
   },
   {
@@ -404,8 +404,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi (Law No. 7545, 19 Mar 2025). See country legal notes for Art. 16(6) vs TCK Art. 243; passive findings only; TESKI/SASKI are vendor Nextcloud instances.",
-      "id": "trcert@usom.gov.tr; formulir https://www.usom.gov.tr/ihbar-bildir.html; fungsi USOM berada di bawah Siber Guvenlik Baskanligi (UU No. 7545, 19 Mar 2025). Lihat catatan hukum negara terkait Pasal 16(6) vs TCK Pasal 243; hanya temuan pasif; TESKI/SASKI adalah instans vendor Nextcloud."
+      "en": "trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances.",
+      "id": "trcert@usom.gov.tr; formulir https://www.usom.gov.tr/ihbar-bildir.html; fungsi USOM berada di bawah Siber Guvenlik Baskanligi; hanya temuan pasif; TESKI/SASKI adalah instans vendor Nextcloud."
     }
   },
   {

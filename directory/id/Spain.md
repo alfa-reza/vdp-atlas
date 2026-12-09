@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**INCIBE-CERT CVD**](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · EN/ES
-  ⚠️ Scope Spanyol; kebijakan mencakup organisasi dan peneliti Spanyol serta produk ICS/IT/IoT Spanyol; peneliti asing tidak dibahas eksplisit, tanpa safe harbor. CNA (Root CNA untuk ICS Spanyol) dengan penetapan CVE dan Hall of Fame program CVE; koordinasi produk, bukan izin menguji situs pemerintah; incidents@incibe-cert.es.
+  ⚠️ Scope Spanyol; kebijakan mencakup organisasi dan peneliti Spanyol serta produk ICS/IT/IoT Spanyol; peneliti asing tidak dibahas eksplisit, tanpa safe harbor tertulis. CNA (Root CNA untuk ICS Spanyol) dengan penetapan CVE dan Hall of Fame program CVE; koordinasi produk, bukan izin menguji situs pemerintah; incidents@incibe-cert.es.
 
 ## Pemerintah daerah (4)
 

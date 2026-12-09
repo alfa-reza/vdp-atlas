@@ -54,7 +54,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No official VDP policy page found on nadra.gov.pk; periodic university challenges govern.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
@@ -108,8 +108,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; security.txt contact admin@nccia.gov.pk; cybercrime law-enforcement agency; passive findings only, never actively test; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; kontak security.txt admin@nccia.gov.pk; lembaga penegak hukum kejahatan siber; temuan pasif saja, jangan pernah menguji aktif; kanal temuan pasif"
+      "en": "No recognition promised; security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test; passive-findings channel.",
+      "id": "Tanpa pengakuan yang dijanjikan; kontak security.txt admin@nccia.gov.pk; lembaga siber pemerintah; temuan pasif saja, jangan pernah menguji aktif; kanal temuan pasif."
     }
   },
   {
@@ -146,8 +146,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor (\"guarantee legal protection… authorized access under the law\"); ack ≤5 workdays; info@otspk.com; PECA; stay strictly in scope",
-      "id": "pengakuan publik + surat apresiasi + Hall of Fame mendatang; safe harbor eksplisit (\"guarantee legal protection… authorized access under the law\"); akui ≤5 hari kerja; info@otspk.com; PECA; patuhi cakupan secara ketat"
+      "en": "Public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor stated in policy; ack ≤5 workdays; info@otspk.com; stay strictly in scope.",
+      "id": "Pengakuan publik + surat apresiasi + Hall of Fame mendatang; safe harbor eksplisit tertulis di kebijakan; konfirmasi ≤5 hari kerja; info@otspk.com; patuhi cakupan secara ketat."
     }
   },
   {
@@ -182,8 +182,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Security Hall of Fame; request written non-prosecution confirmation before active testing (PECA); AI coding platform (WASM sandbox surface); security@pak-llm.com",
-      "id": "Security Hall of Fame; minta konfirmasi anti-penuntutan tertulis sebelum pengujian aktif (PECA); platform AI coding (permukaan sandbox WASM); security@pak-llm.com"
+      "en": "Security Hall of Fame; request written permission before active testing; AI coding platform (WASM sandbox surface); security@pak-llm.com.",
+      "id": "Security Hall of Fame; minta izin tertulis sebelum pengujian aktif; platform AI coding (permukaan sandbox WASM); security@pak-llm.com."
     }
   },
   {
@@ -255,8 +255,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition; contact@scatterinstruments.com; PECA caution",
-      "id": "Security Researcher Hall of Fame; akui 2-3 hari kerja; eksplisit tanpa bounty uang; eksportir instrumen kecil Sialkot, kompetisi sangat rendah; contact@scatterinstruments.com; kehati-hatian PECA"
+      "en": "Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition; contact@scatterinstruments.com.",
+      "id": "Security Researcher Hall of Fame; konfirmasi 2-3 hari kerja; eksplisit tanpa bounty uang; eksportir instrumen kecil Sialkot, kompetisi sangat rendah; contact@scatterinstruments.com."
     }
   }
 ]

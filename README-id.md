@@ -25,7 +25,7 @@
 |---|---|
 | Mulai dari target aman di Indonesia | [Direktori Indonesia (71 VDP, 76 pasif)](directory/id/Indonesia.md) |
 | Pahami arti label & etika pengujian aman | [Panduan Peneliti & Etika Pengujian](GUIDE-id.md) |
-| Hindari target terlarang atau berisiko tinggi (39) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |
+| Hindari target terlarang atau berisiko tinggi (38) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |
 | Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/id/global.md) |
 | Kontribusi atau verifikasi program via GitHub | [Kontribusi / Verifikasi Program](CONTRIBUTING.md) |
 | Unduh JSON / SQLite untuk skrip & web | [Dataset & Otomasi](#dataset--otomasi) |

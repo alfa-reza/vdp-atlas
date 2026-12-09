@@ -25,7 +25,7 @@
 - [**University of Nueva Caceres**](https://unc.edu.ph/.well-known/security.txt) - security.txt hanya menurut agregator (unc.edu.ph); verifikasi live sebelum melapor.
 - [**UP Diliman**](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) (`dpo.updiliman@up.edu.ph`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan terjanji; kanal insiden privasi terbuka siapa pun (dpo.updiliman@up.edu.ph); pelaporan insiden, bukan VDP kerentanan.
 - [**UP Mindanao**](https://upmin.edu.ph/.well-known/security.txt) - security.txt hanya menurut agregator (upmin.edu.ph); verifikasi live sebelum melapor.
-- [**Valenzuela City security.txt**](https://nocontact.valenzuela.gov.ph/security.txt) (`nocontact@valenzula.gov.ph`, EN/TL) - security.txt pemerintah daerah yang menyambut pengungkapan bertanggung jawab dari peneliti manusia, tetapi secara tegas melarang pemindaian otomatis, berbasis AI, atau skrip tanpa izin tertulis, dengan merujuk RA 10175. Peneliti diminta menghubungi alamat yang tercantum (sesuai tulisan: nocontact@valenzula.gov.ph) sebelum pengujian selain observasi pasif.
+- [**Valenzuela City security.txt**](https://nocontact.valenzuela.gov.ph/security.txt) (`nocontact@valenzula.gov.ph`, EN/TL) - security.txt pemerintah daerah yang menyambut pengungkapan bertanggung jawab dari peneliti manusia, tetapi secara tegas melarang pemindaian otomatis, berbasis AI, atau skrip tanpa izin tertulis. Peneliti diminta menghubungi alamat yang tercantum (sesuai tulisan: nocontact@valenzula.gov.ph) sebelum pengujian selain observasi pasif.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

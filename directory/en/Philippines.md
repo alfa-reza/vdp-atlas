@@ -25,7 +25,7 @@
 - [**University of Nueva Caceres**](https://unc.edu.ph/.well-known/security.txt) - security.txt per aggregator only (unc.edu.ph); verify live before reporting.
 - [**UP Diliman**](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) (`dpo.updiliman@up.edu.ph`, EN) - Open to international researchers. Privacy-incident channel open to anyone (dpo.updiliman@up.edu.ph); incident reporting, not a vuln VDP.
 - [**UP Mindanao**](https://upmin.edu.ph/.well-known/security.txt) - security.txt per aggregator only (upmin.edu.ph); verify live before reporting.
-- [**Valenzuela City security.txt**](https://nocontact.valenzuela.gov.ph/security.txt) (`nocontact@valenzula.gov.ph`, EN/TL) - Local government security.txt that welcomes responsible disclosure from human researchers but explicitly forbids automated, AI-driven or scripted scanning without prior written authorization, citing RA 10175. Researchers are asked to contact the published address (as written: nocontact@valenzula.gov.ph) before any testing beyond passive observation.
+- [**Valenzuela City security.txt**](https://nocontact.valenzuela.gov.ph/security.txt) (`nocontact@valenzula.gov.ph`, EN/TL) - Local government security.txt that welcomes responsible disclosure from human researchers but explicitly forbids automated, AI-driven or scripted scanning without prior written authorization. Researchers are asked to contact the published address (as written: nocontact@valenzula.gov.ph) before any testing beyond passive observation.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

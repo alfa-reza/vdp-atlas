@@ -18,20 +18,20 @@
   Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (see the live page for the contact address); PGP key available. 90-day confidentiality commitment.
 
 - [**OTS Pakistan**](https://otspk.com/vulnerability-disclosure-policy/) · `info@otspk.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter, Thank-you credit · EN
-  Public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor ("guarantee legal protection… authorized access under the law"); ack ≤5 workdays; PECA; stay strictly in scope.
+  Public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor stated in policy; ack ≤5 workdays; stay strictly in scope.
 
 - [**Pak-LLM Coder**](https://coder.pak-llm.com/security) · `security@pak-llm.com` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
-  Security Hall of Fame; request written non-prosecution confirmation before active testing (PECA); AI coding platform (WASM sandbox surface)
+  Security Hall of Fame; request written permission before active testing; AI coding platform (WASM sandbox surface)
 
 - [**Scatter Instruments**](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) · `contact@scatterinstruments.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
-  Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition; PECA caution.
+  Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition.
 
 ## Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**NCCIA**](https://nccia.gov.pk/.well-known/security.txt) (`admin@nccia.gov.pk`) - security.txt contact admin@nccia.gov.pk; cybercrime law-enforcement agency; passive findings only, never actively test.
+- [**NCCIA**](https://nccia.gov.pk/.well-known/security.txt) (`admin@nccia.gov.pk`) - security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

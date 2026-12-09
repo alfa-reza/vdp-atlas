@@ -141,8 +141,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. national CVD policy adopted by ACN (Oct 2026, NIS2 d.lgs. 138/2024): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor; unauthorized access remains a criminal offence in Italy, test only what you may lawfully test; platform URL on csirt.gov.it needs live check; info@csirt.gov.it",
-      "id": "Terbuka untuk peneliti internasional. kebijakan CVD nasional yang diadopsi ACN (Okt 2026, NIS2 d.lgs. 138/2024): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum disclosure publik; tanpa safe harbor; akses tidak sah tetap tindak pidana di Italia, uji hanya yang boleh diuji secara sah; URL platform di csirt.gov.it perlu cek langsung; info@csirt.gov.it"
+      "en": "Open to international researchers. National CVD policy adopted by ACN (Oct 2026): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor stated; platform URL on csirt.gov.it needs live check; info@csirt.gov.it.",
+      "id": "Terbuka untuk peneliti internasional. Kebijakan CVD nasional yang diadopsi ACN (Okt 2026): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum pengungkapan publik; tanpa safe harbor tertulis; URL platform di csirt.gov.it perlu cek langsung; info@csirt.gov.it."
     }
   },
   {

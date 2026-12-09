@@ -4,11 +4,6 @@
 
 **1 active VDPs/bounties** · **1 passive channels** · [Companies & platforms (1)](#companies--platforms-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
-## Legal Context
-
-> [!NOTE]
-> - **Libya Targets:** Libya Law No. 5 of 2022 penalizes unauthorized digital access and cyber offenses with prison sentences and fines, and no primary national CERT contact or safe harbor exists. ([Primary source](https://lawsociety.ly/en/legislation/law-no-5-of-2022-regarding-combating-cybercrimes/), checked 2026-12-08)
-
 ## Companies & platforms (1)
 
 - [**OTIT**](https://otit.ly/ar/responsible-disclosure/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · AR/EN

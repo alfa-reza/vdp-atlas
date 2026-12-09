@@ -4,11 +4,6 @@
 
 **0 VDP & bounty aktif** · **1 kontak pasif** · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **Iran:** UU Kejahatan Komputer Iran (2009) secara ketat mengkriminalisasi akses tidak sah, intersepsi data, dan gangguan layanan publik esensial (3-10 tahun), sementara sanksi internasional menyeluruh (mis. OFAC AS 31 CFR Part 560) membatasi interaksi dan pembayaran lintas batas. ([Sumber resmi](https://www.cybersecuritydatabase.org/en/documents/ir-computer-crimes-law-2009/), dicek 2026-12-08)
-
 ## Kontak pelaporan pasif (1)
 
 > [!WARNING]

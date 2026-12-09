@@ -4,11 +4,6 @@
 
 **9 VDP & bounty aktif** · **31 kontak pasif** · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Kontak pelaporan pasif (31)](#kontak-pelaporan-pasif-31)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **Brazil:** Pasal 154-A KUHP Brasil (hukuman diperberat oleh Lei 14.155/2021 menjadi 1-4 tahun penjara, atau 2-5 tahun jika diperberat) mengkriminalisasi invasi perangkat komputasi tanpa izin, menjadikan safe harbor VDP eksplisit sangat krusial. ([Sumber resmi](http://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14155.htm), dicek 2026-12-08)
-
 ## Pemerintah daerah (3)
 
 - [**Afya**](https://security.afya.com.br/vdp/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · PT/EN
@@ -29,7 +24,7 @@
   HackerOne VDP untuk Banco Inter yang menampilkan platform safe harbor dan ucapan terima kasih kepada peneliti.
   <details><summary>Kutipan safe harbor</summary>
 
-  - **Kutipan safe harbor:** "Gold Standard Safe Harbor; Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
+  - **Kutipan safe harbor:** "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
 
   </details>
 

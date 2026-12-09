@@ -32,8 +32,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; non-governmental centre (Cybersecurity Excellence Center, Sarajevo) acting as a voluntary de facto CSIRT; not an official national CSIRT; Bosnia has no functioning state CERT and no state-level safe harbor; report@csec.ba; use only for already-found passive findings, highest legal risk in the region; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; CSIRT sukarela de facto milik pusat non-pemerintah (Cybersecurity Excellence Center, Sarajevo); bukan CSIRT negara resmi; Bosnia tidak punya CERT negara yang berfungsi dan tidak ada safe harbor tingkat negara; report@csec.ba; hanya untuk temuan pasif yang sudah terlanjur ditemukan, risiko hukum tertinggi di kawasan; kanal temuan pasif"
+      "en": "No recognition promised; non-governmental centre (Cybersecurity Excellence Center, Sarajevo), not a national CSIRT; report@csec.ba; passive-findings channel only.",
+      "id": "Tanpa pengakuan yang dijanjikan; pusat non-pemerintah (Cybersecurity Excellence Center, Sarajevo), bukan CSIRT negara resmi; report@csec.ba; kanal temuan pasif saja."
     }
   }
 ]

@@ -386,7 +386,7 @@
       "portal"
     ],
     "safe_harbor": "unknown",
-    "safe_harbor_evidence": "invite-only portal",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],

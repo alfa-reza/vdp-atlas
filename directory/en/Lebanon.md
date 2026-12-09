@@ -4,11 +4,6 @@
 
 **0 active VDPs/bounties** · **1 passive channels** · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
-## Legal Context
-
-> [!NOTE]
-> - **Lebanon and Palestine Targets:** Electronic crime legislation penalizes unauthorized access in the absence of formal national response teams or public VDPs. ([Primary source](https://www.bdl.gov.lb/CB%20Com/Laws%20And%20Regulations/Laws/Law_81_AR%C2%A72572_1.pdf), checked 2026-12-08)
-
 ## Passive reporting channels (1)
 
 > [!WARNING]

@@ -10,7 +10,7 @@
   Terbuka untuk peneliti internasional. Tanpa Hall of Fame yang dinyatakan; kebijakan CVD 30 Sep 2026 mencakup 7 situs BAMF (laporan DE/EN diterima); balasan ≤3 hari kerja, PGP via security.txt; temuan alat otomatis wajib verifikasi manual; topik migrasi sensitif; PoC minimal, jangan sentuh data pengguna.
 
 - [**BSI/CERT-Bund CVD**](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) · `vulnerability@bsi.bund.de` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/DE
-  Terbuka untuk peneliti internasional. Formulir CVD terenkripsi; BSI adalah koordinator CVD nasional Jerman (NIS2UmsuCG §3(3)) dan bertindak sebagai perantara tepercaya; safe harbor tertulis (CVD di bawah proses BSI bukan tindak pidana §202a StGB; riset beritikad baik tidak dilaporkan ke penegak hukum); nama/alias diterbitkan di acknowledgement page setelah CVD selesai.
+  Terbuka untuk peneliti internasional. Pedoman CVD BSI untuk sistem pemerintah Jerman: formulir CVD terenkripsi; BSI bertindak sebagai koordinator CVD nasional dan perantara tepercaya; safe harbor eksplisit tertulis di kebijakan; PoC + CWE + CVSS wajib (laporan pemindai otomatis mentah tidak valid); umpan balik tiap laporan, Hall of Fame/pengakuan atas permintaan.
 
 ## Pemerintah daerah (14)
 
@@ -27,7 +27,7 @@
   HoF atas permintaan (ambang tinggi); "laporan langsung kami periksa"
 
 - [**Main-Kinzig-Kreis**](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) · `it-sicherheit@mkk.de` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · DE
-  Ucapan terima kasih atas permintaan, tanpa Hall of Fame; pedoman CVD resmi, eksplisit tanpa reward (aturan anggaran publik); menjanjikan tidak ada langkah pidana untuk laporan itikad baik tetapi menyatakan ini bukan jaminan hukum.
+  Ucapan terima kasih atas permintaan, tanpa Hall of Fame; pedoman CVD resmi, eksplisit tanpa imbalan; kebijakan mencantumkan komitmen untuk laporan iktikad baik namun menyatakan bukan jaminan mengikat.
 
 - [**Mainz**](https://mainz.de/cvd-meldung-von-schwachstellen) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE
   HoF nama/alias + referensi; anonim/pseudonim boleh.

@@ -27,7 +27,7 @@
   Open to international researchers. No credit promised; ask explicitly; official VDP for all cantonal digital assets, 90-day publication embargo; test very conservatively, no non-prosecution clause.
 
 - [**City of Zürich**](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  Municipal VDP aligned with Swiss legal protections.
+  Municipal VDP with explicit safe harbor stated in policy.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "We will not take civil action or file a complaint with law enforcement authorities against participants for accidental, good faith violations of this policy."
@@ -61,7 +61,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE) - Open to international researchers. Official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use.
-- [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with a legal safe harbor for good-faith participants: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
+- [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

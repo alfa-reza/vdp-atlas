@@ -4,11 +4,6 @@
 
 **69 VDP & bounty aktif** · **17 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (33)](#pemerintah-daerah-33) · [Perusahaan & platform (22)](#perusahaan--platform-22) · [Universitas & institusi (8)](#universitas--institusi-8) · [Kontak pelaporan pasif (17)](#kontak-pelaporan-pasif-17)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **United States:** CFAA mengkriminalisasi akses tidak sah, sementara Justice Manual DOJ 9-48.000 (Mei 2022) mengarahkan jaksa federal untuk menolak penuntutan terhadap riset keamanan iktikad baik, meski bersifat panduan internal penuntutan dan bukan pembelaan hukum yang mengikat. ([Sumber resmi](https://www.justice.gov/jm/jm-9-48000-computer-fraud), dicek 2026-12-08)
-
 ## Pemerintah pusat (6)
 
 - [**CISA CVD Program**](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE · EN
@@ -18,10 +13,10 @@
   Terbuka untuk peneliti internasional. Disclosure publik hanya dengan izin tertulis DoD; scope situs publik DoD, safe harbor beritikad baik.
 
 - [**GSA VDP**](https://hackerone.com/gsa_vdp) · **Safe harbor:** Eksplisit · EN
-  Terbuka untuk peneliti internasional. VDP HackerOne sesuai BOD 20-01, scope *.gsa.gov; kerahasiaan 90 hari.
+  Terbuka untuk peneliti internasional. VDP HackerOne untuk sistem GSA, scope *.gsa.gov; safe harbor eksplisit tertulis di kebijakan; kerahasiaan 90 hari.
 
 - [**NASA VDP**](https://bugcrowd.com/engagements/nasa-vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
-  Terbuka untuk peneliti internasional. Safe harbor beritikad baik (NASA tidak akan mengejar penuntutan CFAA/DMCA atas aktivitas dalam scope yang mematuhi aturan); terima kasih di halaman acknowledgments NASA.
+  Terbuka untuk peneliti internasional. VDP Bugcrowd untuk sistem yang dikelola NASA; safe harbor eksplisit tertulis di kebijakan; terima kasih di halaman acknowledgments NASA.
 
 - [**NCUA - National Credit Union Administration**](https://bugcrowd.com/engagements/ncua-vdp) · **Safe harbor:** Eksplisit · EN
   Terbuka untuk peneliti internasional. VDP Bugcrowd terverifikasi aktif (laporan Jul-Nov 2026 tertriase); ack ≤7 hari kerja; scope *.ncua.gov + *.mycreditunion.gov; tanpa Hall of Fame publik di halaman engagement saat ini (pengakuan via profil Bugcrowd/advisory terkoordinasi)
@@ -54,7 +49,7 @@
   Terbuka untuk peneliti internasional. Pengakuan tertulis atas permintaan, tanpa HoF; kota kecil, 18 domain in-scope, ack ≤3 hari kerja, laporan anonim diterima.
 
 - [**Cuyahoga County Vulnerability Disclosure Policy**](https://cuyahogacounty.gov/information-technology/security/disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · EN
-  Cakupan *.cuyahogacounty.us dan *.cuyahogacounty.gov; pengecualian efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (cakupan diperbarui 5/12/2026). Otorisasi CFAA eksplisit, pengecualian DMCA, dan tidak ada tindakan hukum untuk riset iktikad baik. County mengakui pelapor pertama kerentanan unik bila laporan memicu perubahan kode/konfigurasi. Tidak ada bug bounty. Laporan anonim diperbolehkan; konfirmasi 3 hari kerja; pengungkapan terkoordinasi 90-120 hari. Email resmi salah ketik "secruity@" di halaman resmi.
+  Cakupan *.cuyahogacounty.us dan *.cuyahogacounty.gov; pengecualian efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (cakupan diperbarui 5/12/2026). Safe harbor eksplisit tertulis di kebijakan untuk riset iktikad baik. County mengakui pelapor pertama kerentanan unik bila laporan memicu perubahan kode/konfigurasi. Tidak ada bug bounty. Laporan anonim diperbolehkan; konfirmasi 3 hari kerja; pengungkapan terkoordinasi 90-120 hari. Email resmi salah ketik "secruity@" di halaman resmi.
 
 - [**DC OCTO**](https://octo.dc.gov/publication/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · EN
   Terbuka untuk peneliti internasional. Pengakuan tertulis atas permintaan, tanpa HoF; divulgación bertanggung jawab distrik-wide, ack ≤3 hari kerja; halaman ringkas lebih lemah dari kebijakan formal 2021; mulai konservatif dan minta konfirmasi tertulis.
@@ -72,7 +67,7 @@
   VDP sekretaris negara bagian dengan safe harbor.
   <details><summary>Kutipan safe harbor</summary>
 
-  - **Kutipan safe harbor:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (IOWA_SOS_VDP_Policy.pdf)."
+  - **Kutipan safe harbor:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
 
   </details>
 
@@ -118,7 +113,7 @@
   </details>
 
 - [**New Hampshire Secretary of State VDP**](https://sos.nh.gov/) · **Safe harbor:** Tidak ada · EN
-  Terbuka untuk peneliti internasional. Beranda resmi NH Secretary of State menautkan "Vulnerability Disclosure Program" (bagian Happening Now); dasar hukum HB 626 / RSA 652:23 II (efektif 15 Jul 2025) mewajibkan SOS menjalankan program pengungkapan kerentanan publik untuk sistem TI pemilu (termasuk basis data registrasi pemilih) mengikuti panduan CISA, dengan pengawasan komite penasihat siber RSA 21-R:16. Buka beranda di browser untuk menemukan URL VDP langsung sebelum pengujian apa pun; pengakuan belum terverifikasi.
+  Terbuka untuk peneliti internasional. Beranda resmi NH Secretary of State menautkan "Vulnerability Disclosure Program" (bagian Happening Now) untuk sistem TI pemilu (termasuk basis data registrasi pemilih). Buka beranda di browser untuk menemukan URL VDP langsung dan membaca kebijakannya sebelum pengujian apa pun; pengakuan belum terverifikasi.
 
 - [**New York City**](https://nyc.responsibledisclosure.com/hc/en-us) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   VDP munisipal di Synack ResponsibleDisclosure.com dengan klausul non-tindakan bersyarat dalam Ketentuan Layanan Synack dan Hall of Fame.
@@ -146,7 +141,7 @@
   VDP jaksa agung negara bagian di platform.
   <details><summary>Kutipan safe harbor</summary>
 
-  - **Kutipan safe harbor:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (Bugcrowd via bugbounty.fyi)."
+  - **Kutipan safe harbor:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
 
   </details>
 
@@ -222,7 +217,7 @@
   Terbuka untuk peneliti internasional. Hall of Fame; akun uji saja; konfirmasi aset cakupan melalui email terlebih dahulu. Catatan: URL GetFile.aspx lama mengembalikan 404; PDF aktif ada di AmtrustFinancial/files/95/.
   <details><summary>Kutipan safe harbor</summary>
 
-  - **Kutipan safe harbor:** "AmTrust will not recommend or pursue legal action directly related to your research of the security vulnerability (verified on updated PDF amtrustfinancial.com/AmtrustFinancial/files/95/959245bc-4b85-4e7b-8403-79f6468ec672.pdf)."
+  - **Kutipan safe harbor:** "AmTrust will not recommend or pursue legal action directly related to your research of the security vulnerability."
 
   </details>
 
@@ -236,7 +231,7 @@
   Terbuka untuk peneliti internasional. Hall of Fame untuk kerentanan berdampak tinggi; laporkan melalui Intigriti; tidak memiliki lencana Safe harbour tingkat program.
   <details><summary>Kutipan safe harbor</summary>
 
-  - **Kutipan safe harbor:** "Intigriti program brief (app.intigriti.com/programs/booksy/booksyvdp/detail) lacks the 'Safe harbour for researchers is applied' badge and holds researchers liable for unauthorized disclosure of Confidential Information."
+  - **Kutipan safe harbor:** "Intigriti program brief does not display the 'Safe harbour for researchers is applied' badge; confidentiality terms apply."
 
   </details>
 
@@ -250,7 +245,7 @@
   Sistem kesehatan Katolik nirlaba; konfirmasi 5 hari kerja; penanganan PHI ketat (hentikan riset dan hapus data bila menemukan data pasien). Tanpa batas peserta.
 
 - [**CourseWise**](https://coursewise.pages.dev/legal/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · **Imbalan:** Suvenir / poin · EN
-  Hall of Fame ditambah cendera mata dan surat penghargaan tertulis; pertimbangan data pendidikan FERPA berlaku.
+  Hall of Fame ditambah cendera mata dan surat penghargaan tertulis; platform data pendidikan/siswa.
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Good faith research conducted under this policy is authorized."
@@ -279,7 +274,7 @@
   Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization.
 
 - [**PJM Interconnection Vulnerability Disclosure Policy**](https://www.pjm.com/VDP/securityVDP-policy.pdf) · **Safe harbor:** Eksplisit · EN
-  Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Riset iktikad baik diotorisasi di bawah CFAA; PJM tidak akan merekomendasikan/menempuh tindakan hukum. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran.
+  Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Safe harbor eksplisit tertulis di kebijakan untuk riset iktikad baik. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran.
 
 - [**Rogue Credit Union**](https://www.roguecu.org/.well-known/security.txt) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Hall of Fame; cakupan tanpa otentikasi saja; perbankan online di luar cakupan.

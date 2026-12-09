@@ -4,11 +4,6 @@
 
 **17 active VDPs/bounties** · **1 passive channels** · [Subnational governments (9)](#subnational-governments-9) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
-## Legal Context
-
-> [!NOTE]
-> - **Belgium:** Belgium's NIS2 Law (26 April 2024, Arts. 22-23, updating the 2023 framework) provides criminal and civil protection for ethical vulnerability reporting on systems subject to Belgian law, provided strict conditions are met including simplified notification within 24 hours and full notification within 72 hours to both the organization and CCB. ([Primary source](https://ccb.belgium.be/cert/vulnerability-reporting-ccb), checked 2026-12-08)
-
 ## Subnational governments (9)
 
 - [**Antwerp city group / Digipolis**](https://www.antwerpen.be/info/responsible-disclosure-policy) · `soc@digipolis.be` · **Safe harbor:** Explicit · NL/EN

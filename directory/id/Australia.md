@@ -41,11 +41,6 @@
 
 - [**RMIT University**](https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   VDP Bugcrowd Universitas RMIT tercatat dengan safe harbor parsial di bugbounty.fyi; ketentuan Bugcrowd langsung perlu diperiksa.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Listed as 'Partial safe harbor' on bugbounty.fyi; live Bugcrowd brief requires direct login/check."
-
-  </details>
 
 - [**South Australia**](https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Kebijakan v1.1 (Nov 2025); tanpa SLA.
@@ -85,7 +80,7 @@
   VDP Bendigo Bank di Bugcrowd dengan Ketentuan Pengungkapan Standar Bugcrowd; tidak memiliki lencana Safe Harbor eksplisit.
   <details><summary>Kutipan safe harbor</summary>
 
-  - **Kutipan safe harbor:** "Bugcrowd brief lacks the Safe harbor badge and refers to Bugcrowd Standard Disclosure Terms and compliance with applicable laws."
+  - **Kutipan safe harbor:** "Bugcrowd Standard Disclosure Terms apply; brief does not display the Safe Harbor badge."
 
   </details>
 

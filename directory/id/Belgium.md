@@ -4,11 +4,6 @@
 
 **17 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **Belgium:** UU NIS2 Belgia (26 April 2024, Pasal 22-23, memperbarui kerangka 2023) memberikan perlindungan pidana dan perdata untuk pelaporan kerentanan etis pada sistem di bawah hukum Belgia, dengan syarat ketat termasuk notifikasi ringkas dalam 24 jam dan lengkap dalam 72 jam kepada organisasi maupun CCB. ([Sumber resmi](https://ccb.belgium.be/cert/vulnerability-reporting-ccb), dicek 2026-12-08)
-
 ## Pemerintah daerah (9)
 
 - [**Antwerp city group / Digipolis**](https://www.antwerpen.be/info/responsible-disclosure-policy) · `soc@digipolis.be` · **Safe harbor:** Eksplisit · NL/EN

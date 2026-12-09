@@ -307,7 +307,7 @@
       "security_txt"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Contact via security.txt for incidental findings.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -451,7 +451,7 @@
       "email"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Contact security team for reporting.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -1300,8 +1300,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. ⚠️ Testing prohibited (no authorization under the Computer Misuse Act 1990); passive/incidental findings only. HackerOne profile recognition",
-      "id": "Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang (tanpa izin di bawah Computer Misuse Act 1990); hanya temuan pasif/insidental. Pengakuan profil HackerOne"
+      "en": "Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition.",
+      "id": "Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Pengakuan profil HackerOne."
     }
   },
   {
@@ -1372,8 +1372,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. The \"Legalities\" section says the policy is compatible with good practice but \"does not give you permission to act in any manner that is inconsistent with the law\"; no express no-legal-action promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.",
-      "id": "VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Bagian \"Legalities\" menyatakan kebijakan sesuai praktik baik tetapi \"does not give you permission to act in any manner that is inconsistent with the law\"; tidak ada janji tegas tanpa tindakan hukum. Pemindaian destruktif, gangguan, social engineering dan tuntutan kompensasi dilarang."
+      "en": "VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. Policy states it does not grant permission for unlawful acts and contains no explicit safe harbor promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.",
+      "id": "VDP dengan respons 5 hari kerja dan target triase 10 hari kerja; tanpa hadiah uang. Kebijakan tidak memberikan janji eksplisit safe harbor. Pemindaian destruktif, gangguan, social engineering, dan tuntutan kompensasi dilarang."
     }
   },
   {

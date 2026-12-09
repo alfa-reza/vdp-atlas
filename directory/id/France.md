@@ -4,11 +4,6 @@
 
 **6 VDP & bounty aktif** · **24 kontak pasif** · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (24)](#kontak-pelaporan-pasif-24)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **France:** Code penal Pasal 323-1 menghukum akses curang ke sistem data otomatis (3-7 tahun penjara), sedangkan Code de la defense Pasal L2321-4 melindungi pelapor iktikad baik yang melapor semata-mata kepada ANSSI dari kewajiban lapor Pasal 40 CPP serta melindungi identitasnya, tanpa mengizinkan pengujian umum. ([Sumber resmi](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033206854), dicek 2026-12-08)
-
 ## Pemerintah daerah (3)
 
 - [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · FR/EN
@@ -28,17 +23,17 @@
 ## Universitas & institusi (2)
 
 - [**Aix-Marseille Université (DIRCOM portals)**](https://dircom-prod.univ-amu.fr/securite.html) · `dircom-digital@univ-amu.fr` · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · EN
-  Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan ("adressez-vous au RSSI"). Lapor ke dircom-digital@univ-amu.fr. "Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent", dan halaman merujuk Pasal 47 loi 2016-1321. Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04.
+  Cakupan terbatas pada alat digital DIRCOM: dircom-prod.univ-amu.fr, news.univ-amu.fr (amUNews), boutique.univ-amu.fr (amUBoutique) dan modulnya; layanan AMU lain di luar cakupan ("adressez-vous au RSSI"). Lapor ke dircom-digital@univ-amu.fr. Kebijakan menyatakan "Nous ne prenons aucune mesure à l'encontre des personnes qui la respectent". Tidak ada hadiah finansial; nama di ucapan terima kasih saat perbaikan dipublikasikan dengan persetujuan. Kebijakan tertanggal 2026-09-04.
 
 - [**CaenHackYou: Université de Caen Normandie**](https://caenhackyou.fr/security/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
-  "nous autorisons expressément les tests"; arena latihan legal untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang. **Batasan:** Hanya terbuka bagi mahasiswa Université de Caen Normandie yang melapor dari alamat @etu.unicaen.fr.
+  "nous autorisons expressément les tests"; arena latihan untuk mahasiswa, dengan aturan jelas (tanpa akses data pihak ketiga, tanpa DoS, tanpa social engineering, tanpa persistensi). Kredit Hall of Fame publik dengan persetujuan; tanpa hadiah uang. **Batasan:** Hanya terbuka bagi mahasiswa Université de Caen Normandie yang melapor dari alamat @etu.unicaen.fr.
 
 ## Kontak pelaporan pasif (24)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**ANSSI/CERT-FR**](https://cert.ssi.gouv.fr/contact/) (FR) - Transmisi beritikad baik hanya ke ANSSI dilindungi hukum; bukan otorisasi hacking umum.
+- [**ANSSI/CERT-FR**](https://cert.ssi.gouv.fr/contact/) (FR) - Kanal koordinasi nasional untuk laporan kerentanan ke ANSSI; bukan otorisasi pengujian umum.
 - [**Breizh Cyber**](https://breizhcyber.bzh) (`contact@breizhcyber.bzh`, FR) - CSIRT territorial Bretagne yang RFC 2350-nya mencantumkan pemindaian kerentanan permukaan serangan eksternal; budaya alerting paling eksplisit di Prancis métropole.
 - [**Centre Cyber du Pacifique**](https://centrecyberpacifique.nc/qui-sommes-nous/) (FR) - CSIRT teritorial Prancis (bersama ANSSI), hotline 505300; insiden signifikan lewat CERT-FR; halaman resmi perlu diverifikasi langsung di browser.
 - [**CERT Santé**](https://esante.gouv.fr/produits-services/cybersecurite/cert-sante) (FR) - CERT sektoral kesehatan; jalur eskalasi untuk paparan serius CHU/hôpital; jangan pernah mengakses data pasien, bukti pasif seminimal mungkin.

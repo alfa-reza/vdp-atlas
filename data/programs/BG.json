@@ -32,8 +32,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "designated national CVD coordinator (NIS2/ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor; public reporting procedure needs live verification; cert@govcert.bg",
-      "id": "koordinator CVD nasional terdesignasi (NIS2/daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg"
+      "en": "Designated national CVD coordinator (ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor stated; public reporting procedure needs live verification; cert@govcert.bg.",
+      "id": "Koordinator CVD nasional terdesignasi (daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg."
     }
   }
 ]

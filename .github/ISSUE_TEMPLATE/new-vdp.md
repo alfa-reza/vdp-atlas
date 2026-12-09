@@ -17,5 +17,5 @@ labels: ["new-program", "status: needs-verification"]
 - **Restriction (if stated):** 
 - **Scope domains (optional):** 
 
-### Official safe-harbor quote (required for `explicit` or `partial`)
-> Paste the exact verbatim sentence(s) from the official program URL confirming safe harbor or authorization.
+### Safe harbor evidence (required for `explicit` or `partial`)
+> Paste a short verbatim sentence from the official program URL that supports the selected status.

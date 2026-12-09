@@ -7,7 +7,7 @@
 ## Pemerintah daerah (1)
 
 - [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · **Safe harbor:** Tidak ada · EN
-  ⚠️ kebijakan eksplisit bukan jaminan hukum mengikat; program baru.
+  ⚠️ Kebijakan menyatakan bukan jaminan mengikat; program baru.
 
 ## Perusahaan & platform (3)
 

@@ -593,7 +593,7 @@
       "form"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "criminal-law warning",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],

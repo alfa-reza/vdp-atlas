@@ -33,8 +33,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. Lithuania legalizes responsible disclosure (Cybersecurity Law KSĮ): search for flaws lawfully, report to NKSC and the affected organisation within 24 hours of starting research, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed",
-      "id": "Terbuka untuk peneliti internasional. Lituania melegalkan responsible disclosure (UU Keamanan Siber KSĮ): cari celah secara sah, laporkan ke NKSC dan organisasi terdampak ≤24 jam sejak pencarian dimulai, disclosure publik hanya setelah 90 hari; lapor via formulir responsible disclosure atau cert@nksc.lt (PGP); utamakan metode manual/pasif, berhenti begitu celah terkonfirmasi"
+      "en": "Open to international researchers. National CVD channel: report vulnerabilities to NKSC and the affected organisation within 24 hours, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed.",
+      "id": "Terbuka untuk peneliti internasional. Kanal CVD nasional: laporkan kerentanan ke NKSC dan organisasi terdampak dalam 24 jam, pengungkapan publik hanya setelah 90 hari; lapor via formulir atau cert@nksc.lt (PGP); utamakan metode manual/pasif, berhenti begitu celah terkonfirmasi."
     }
   },
   {

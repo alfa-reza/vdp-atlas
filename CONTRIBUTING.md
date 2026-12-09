@@ -1,6 +1,6 @@
 # Contributing to Worldwide VDP
 
-Contributions are welcome via **GitHub Issues** (no Git setup needed) or **Pull Requests**. Because **Worldwide VDP** summarizes testing permissions and legal safe-harbor terms, primary source evidence is mandatory.
+Contributions are welcome via **GitHub Issues** (no Git setup needed) or **Pull Requests**. Primary source URLs are mandatory.
 
 ## Ways to Contribute
 
@@ -8,7 +8,7 @@ Contributions are welcome via **GitHub Issues** (no Git setup needed) or **Pull 
 Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction template](.github/ISSUE_TEMPLATE/correction.md) and include:
 1. Organization & country
 2. Live official policy URL (`https://...`)
-3. Direct safe-harbor quote copied verbatim from that page + check date (`YYYY-MM-DD`)
+3. Safe harbor status from that page: **Explicit**, **Partial**, **None**, or **Unknown** + check date (`YYYY-MM-DD`)
 
 ---
 
@@ -20,10 +20,10 @@ Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction tem
 #### Accepted vs Rejected Submissions
 | Accepted | Rejected |
 |---|---|
-| Public VDPs / bug bounties with an active official URL and intake channel | Unverified legal claims, rumors, or subjective/defamatory labels |
+| Public VDPs / bug bounties with an active official URL and intake channel | Unverified claims, rumors, or subjective labels |
 | Official passive CSIRTs or institutional `security.txt` tagged `passive_channel` | Private/invite-only programs without a public policy URL |
-| Quoting `safe_harbor_evidence` after reading the live official page | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
-| Verified `do-not-test.json` warnings or country `legal_notes` with primary source URLs | Unreviewed AI-generated bulk PRs without live source quotes |
+| Setting `safe_harbor` after reading the live official page | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
+| Verified `do-not-test.json` warnings with primary source URLs | Unreviewed AI-generated bulk PRs without live source quotes |
 
 #### JSON Schema & Minimal Entry Example (`data/programs/<COUNTRY_CODE>.json`)
 Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`, `data/programs/ID.json`, `data/programs/GLOBAL.json`) is validated against [`schema/programs.schema.json`](schema/programs.schema.json) using [`scripts/validate.py`](scripts/validate.py):
@@ -44,7 +44,7 @@ Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`
   "domains": ["example.nl"],
   "channels": ["email", "security_txt"],
   "safe_harbor": "explicit",
-  "safe_harbor_evidence": "We will not take legal action if you comply with this policy.",
+  "safe_harbor_evidence": null,
   "recognition": ["thanks"],
   "reward": "none",
   "reward_details": null,
@@ -62,7 +62,11 @@ Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`
 Key enum rules (checked automatically by [`scripts/validate.py`](scripts/validate.py)):
 - **`official_url` vs `contact_email`:** Every program requires a valid `https?://` `official_url`, or `null` when an email-only channel supplies `contact_email`.
 - **`category`:** `national_government`, `subnational_government`, `company`, `university`, `open_source`, `passive_channel`.
-- **`safe_harbor`:** `explicit`, `partial`, `none`, `unknown`.
+- **`safe_harbor`:** use exactly one of four values, based on the live official page:
+  - `explicit`: the page states safe harbor or authorizes good-faith testing.
+  - `partial`: the page grants only conditional or narrow permission.
+  - `none`: the page was read and has no safe harbor statement.
+  - `unknown`: the page was not read, could not be opened, or has no usable evidence.
 - **Bilingual fields (`en` / `id`):** `notes`, `reward_details`, `restriction`, and `do-not-test.json` summaries (`summary_en`, `summary_id`) require both non-empty `en` and `id` strings. If you don't speak Indonesian, put English in `en`, draft `id`, and ask for Indonesian review in your PR. Use plain hyphens (`-`), never Unicode em-dashes (U+2014).
 
 #### Local Validation & Rebuild

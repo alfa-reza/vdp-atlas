@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**CSIRT Italia / ACN**](https://www.csirt.gov.it) · `info@csirt.gov.it` · **Safe harbor:** Tidak ada · IT
-  Terbuka untuk peneliti internasional. Kebijakan CVD nasional yang diadopsi ACN (Okt 2026, NIS2 d.lgs. 138/2024): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum disclosure publik; tanpa safe harbor; akses tidak sah tetap tindak pidana di Italia, uji hanya yang boleh diuji secara sah; URL platform di csirt.gov.it perlu cek langsung.
+  Terbuka untuk peneliti internasional. Kebijakan CVD nasional yang diadopsi ACN (Okt 2026): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum pengungkapan publik; tanpa safe harbor tertulis; URL platform di csirt.gov.it perlu cek langsung.
 
 ## Pemerintah daerah (2)
 

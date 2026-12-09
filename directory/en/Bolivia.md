@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**AGETIC CSIRT**](https://www.cgii.gob.bo/reportar-incidente) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Leaderboard · ES
-  Open to international researchers. Official "Muro de la Fama" vulnerability mechanism (CGII/AGETIC): the form accepts a "Vulnerabilidades" category from external reporters, PoC/verification mechanism required, CGII validates reports and awards points per vulnerability type with a public ranking (alias, avatar, total points/reports); open to all interested persons; ⚠️ no written safe-harbor/non-prosecution clause; keep testing minimal, ethical, and lawful.
+  Open to international researchers. Official "Muro de la Fama" vulnerability mechanism (CGII/AGETIC): the form accepts a "Vulnerabilidades" category from external reporters, PoC/verification mechanism required, CGII validates reports and awards points per vulnerability type with a public ranking (alias, avatar, total points/reports); open to all interested persons; no explicit safe harbor stated.
 
 ## Subnational governments (1)
 

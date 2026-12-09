@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**AGETIC CSIRT**](https://www.cgii.gob.bo/reportar-incidente) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Papan peringkat · ES
-  Terbuka untuk peneliti internasional. Mekanisme kerentanan resmi "Muro de la Fama" (CGII/AGETIC): formulir menerima kategori "Vulnerabilidades" dari pelapor eksternal, PoC/mekanisme verifikasi wajib, CGII memvalidasi laporan dan memberi poin per tipe kerentanan dengan ranking publik (alias, avatar, total poin/laporan); terbuka bagi semua orang yang berminat; ⚠️ tanpa klausul safe harbor/non-penuntutan tertulis; jaga pengujian seminimal mungkin, etis, dan sah.
+  Terbuka untuk peneliti internasional. Mekanisme kerentanan resmi "Muro de la Fama" (CGII/AGETIC): formulir menerima kategori "Vulnerabilidades" dari pelapor eksternal, PoC/mekanisme verifikasi wajib, CGII memvalidasi laporan dan memberi poin per tipe kerentanan dengan ranking publik (alias, avatar, total poin/laporan); terbuka bagi semua orang yang berminat; tanpa safe harbor eksplisit tertulis.
 
 ## Pemerintah daerah (1)
 

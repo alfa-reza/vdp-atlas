@@ -4,18 +4,6 @@
 
 **111 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (110)](#perusahaan--platform-110) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **Balkans and Eastern Europe:** Negara-negara di Eropa Timur dan Balkan yang menjadi pihak dalam Konvensi Budapest mengkriminalisasi akses komputer tanpa izin dan umumnya tidak memiliki undang-undang safe harbor peretasan etis yang spesifik. ([Sumber resmi](https://www.coe.int/en/web/cybercrime/the-budapest-convention), dicek 2026-12-08)
-> - **San Marino:** San Marino menghukum akses tanpa izin ke sistem dilindungi berdasarkan Pasal 182-bis dan tidak memiliki kerangka kerja pengungkapan kerentanan publik yang mapan. ([Sumber resmi](https://www.consigliograndeegenerale.sm/on-line/documento17134228.html), dicek 2026-12-08)
-> - **Tajikistan:** Tajikistan mengkriminalisasi akses ilegal ke sistem komputer berdasarkan Pasal 298 KUHP dan tidak memiliki program pengungkapan kerentanan publik atau saluran peneliti resmi. ([Sumber resmi](https://www.coe.int/en/web/octopus/-/tajikist-1), dicek 2026-12-08)
-> - **Global:** Ketentuan safe harbor pengungkapan kerentanan perusahaan tidak mengesampingkan undang-undang kejahatan siber nasional di luar cakupan program yang ditentukan. ([Sumber resmi](https://nacta.gov.pk/wp-content/uploads/2017/08/Prevention-of-Electronic-Crimes-Act-2016.pdf), dicek 2026-12-08)
-> - **Cuba Targets:** Kerangka hukum nasional mengkategorikan pemindaian dan pengujian tanpa izin sebagai insiden keamanan berisiko tinggi. ([Sumber resmi](https://www.gacetaoficial.gob.cu/es/resolucion-105-de-2021-de-ministerio-de-comunicaciones), dicek 2026-12-08)
-> - **Puerto Rico Targets:** Undang-undang kejahatan komputer federal Amerika Serikat berlaku dengan ketiadaan kerangka kerja VDP publik. ([Sumber resmi](https://uscode.house.gov/us/usc/t18/s1030/), dicek 2026-12-08)
-> - **Guatemala Targets:** Undang-undang nasional melindungi penelitian keamanan hanya jika ditentukan sebelumnya oleh kontrak tertulis formal atau convenio hukum. ([Sumber resmi](https://www.congreso.gob.gt/noticias_congreso/17514/2026/4), dicek 2026-12-08)
-> - **CERT.ao:** CERT.ao beroperasi di bawah kerangka Pusat Keamanan Siber Nasional Angola yang ditetapkan oleh Keputusan Presiden 263/25. ([Sumber resmi](https://lex.ao/docs/presidente-da-republica/2025/decreto-presidencial-n-o-263-25-de-10-de-dezembro/), dicek 2026-12-08)
-
 ## Pemerintah pusat (1)
 
 - [**European Commission VDP**](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/EU

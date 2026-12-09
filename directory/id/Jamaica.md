@@ -9,7 +9,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**JaCIRT**](https://www.cirt.gov.jm/form/report-an-incident) (EN) - Tanpa pengakuan dijanjikan; kerangka divulgación kerentanan nasional sedang dibentuk, perlindungan hukum masih legislasi.
+- [**JaCIRT**](https://www.cirt.gov.jm/form/report-an-incident) (EN) - Tanpa pengakuan dijanjikan; portal pengungkapan kerentanan nasional masih dalam pengembangan, tanpa safe harbor tertulis.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

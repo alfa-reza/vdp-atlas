@@ -13,7 +13,7 @@
   Pengakuan tidak dinyatakan; minta kredit eksplisit (PDF kebijakan penuh belum dibaca); permukaan teknologi pembayaran publik; pengujian perangkat pelanggan butuh izin pelanggan; kompetisi sangat rendah.
 
 - [**Kief Skole**](https://app.kiefskole.co.za/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · **Imbalan:** Suvenir / poin · EN
-  HoF + surat apresiasi + akun premium; ⚠️ data anak (POPIA); berhenti di bukti minimal.
+  HoF + surat apresiasi + akun premium; ⚠️ data anak; berhenti di bukti minimal.
 
 - [**MultiChoice Responsible Disclosure Policy**](https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/) · **Safe harbor:** Eksplisit · EN
   DStv/MultiChoice (pan-African broadcaster, South African HQ). Only own accounts may be tested; no DoS, malware or third-party services. MultiChoice commits to acknowledge, give an estimated resolution timetable and notify when fixed. No participant limit stated.
@@ -45,7 +45,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**CSHUB-CSIRT Report an Incident**](https://www.cybersecurityhub.gov.za/report-an-incident) (EN) - South Africa's national CSIRT (Cybersecurity Hub, mandated by the National Cybersecurity Policy Framework). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel.
+- [**CSHUB-CSIRT Report an Incident**](https://www.cybersecurityhub.gov.za/report-an-incident) (EN) - CSIRT nasional Afrika Selatan (Cybersecurity Hub). Mengoordinasikan insiden untuk konstituen; beberapa tingkat dukungan didefinisikan dalam MOU. Tanpa kebijakan VDP, cakupan, imbalan, atau safe harbor yang dipublikasikan. Kanal pasif.
 - [**Ndlambe Local Municipality**](https://ndlambe.gov.za/.well-known/security.txt) (EN) - Kontak keamanan.
 - [**SANReN CSIRT / TENET (South Africa)**](https://csirt.sanren.ac.za/) (`csirt@sanren.ac.za`, EN) - Kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); RFC 2350 di https://csirt.ac.za/rfc_2350/ (charter v2.4, diperbarui 2026-04-20); csirt@sanren.ac.za untuk urusan proaktif, csirt@tenet.ac.za untuk respons insiden; security.txt kedaluwarsa 2024 yang sebelumnya dicatat sudah tergantikan situs CSIRT yang aktif.
 - [**UCT CSIRT - University of Cape Town**](https://csirt.uct.ac.za/report-incident) (EN) - Tanpa pengakuan terjanji; CSIRT kampus anggota FIRST (PGP terbit); konstituensi staf/mahasiswa/afiliasi disetujui; izin-dulu.

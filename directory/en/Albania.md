@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**AKSK**](https://www.aksk.gov.al) · `info@aksk.gov.al` · **Safe harbor:** None · SQ/EN
-  Open to international researchers. National CVD coordinator under Law 25/2024 (CVD Policy approved by Urdher 317, 3 Nov 2025): accepts vulnerability reports from security researchers, protects reporter anonymity, coordinates with product/system owners, public disclosure only after mitigation; no safe harbor; reporting does not exempt anyone from Albanian law, non-aggressive proof only.
+  Open to international researchers. National CVD coordinator: accepts vulnerability reports, protects reporter anonymity, coordinates with product/system owners, public disclosure only after mitigation; no safe harbor stated; non-aggressive proof only.
 
 ## Passive reporting channels (1)
 

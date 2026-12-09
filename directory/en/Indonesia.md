@@ -4,11 +4,6 @@
 
 **71 active VDPs/bounties** · **76 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (39)](#companies--platforms-39) · [Universities & institutions (6)](#universities--institutions-6) · [Passive reporting channels (76)](#passive-reporting-channels-76)
 
-## Legal Context
-
-> [!NOTE]
-> - **Indonesia:** UU ITE Pasal 30 and 46 penalize intentional unauthorized access to electronic systems with no statutory good-faith research exemption, making written institutional VDP authorization and safe harbor essential. ([Primary source](https://jdih.komdigi.go.id/produk_hukum/view/id/884/t/undang-undang-nomor-1-tahun-2024), checked 2026-12-08)
-
 ## National government (6)
 
 - [**BMKG-CSIRT Vulnerability Disclosure Program**](https://csirt.bmkg.go.id/page/vdp) · `csirt@bmkg.go.id` · **Safe harbor:** Partial · **Recognition:** Certificate · ID
@@ -79,10 +74,10 @@
   Ticket portal is active; a valid email address is required to submit a ticket. Certificate evidenced in practice (issued 1 Dec 2026); no Hall of Fame or certificate promise on the portal itself.
 
 - [**GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)**](https://govhunter.madiunkab.go.id/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · ID
-  Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is granted only to registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. The platform cites national security regulations and standardized guidelines. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.
+  Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is stated for registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.
 
 - [**JakartaProv-CSIRT**](https://csirt.jakarta.go.id/profile) · **Safe harbor:** None · **Recognition:** Certificate · ID
-  Provincial CSIRT established by regional decree, serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.
+  Provincial CSIRT serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.
 
 - [**JatimProv-CSIRT Bounty**](https://csirt.jatimprov.go.id/bounty) · `csirt@jatimprov.go.id` · **Safe harbor:** Partial · **Recognition:** Certificate, Leaderboard · ID
   Active bug bounty for *.jatimprov.go.id. Proof of concept required; no destructive testing; anonymous reporting available. Rewards are certificate, points, and leaderboard recognition; program FAQ states there is no money prize ("Apakah ada hadiah uang? Tidak."). Hunter registration asks for full name, email, password, and an optional public handle; no NIK/KTP field and no AI-use rule published on the program, registration, or leaderboard pages. Reports also accepted by email with subject [BOUNTY].
@@ -236,7 +231,7 @@
   Formal numbered certificates evidenced (Bronze, Jun & Nov 2026); confirm external eligibility by email first.
 
 - [**JULO Bug Bounty**](https://www.julo.co.id/bugs) · `security@julo.co.id` · **Safe harbor:** Explicit · **Recognition:** Certificate · **Reward:** Paid bounty (Monetary reward by severity and impact, decided case by case; Certificate of Appreciation for all valid reports.) · EN
-  Bug bounty with explicit safe harbor (authorized access under Indonesian law, no civil or criminal action for compliant research). Scope *.julo.co.id production plus mobile apps. First response target 2 working days. Reports via Redstorm when listed, otherwise security@julo.co.id. Automated scanner results do not qualify.
+  Bug bounty with explicit safe harbor stated in policy. Scope *.julo.co.id production plus mobile apps. First response target 2 working days. Reports via Redstorm when listed, otherwise security@julo.co.id. Automated scanner results do not qualify.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "JULO will not initiate any civil legal actions, claims, or lawsuits against you."
@@ -288,7 +283,7 @@
   </details>
 
 - [**Sawah Cyber**](https://sawahcyber.id/en/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · ID
-  Explicit safe harbor: authorized under applicable anti-hacking laws, no legal action for accidental good-faith violations. Minimum 30 days before public disclosure. Hall of Fame section exists and is currently empty.
+  Explicit safe harbor stated in policy. Minimum 30 days before public disclosure. Hall of Fame section exists and is currently empty.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy."
@@ -368,7 +363,7 @@
   CSIRT team page confirms incident reports are accepted for the university environment (Aduan Siber). No safe harbor text or public report email found on the homepage; certificate evidenced Apr 2024 in prior record.
 
 - [**CSIRT UNILA (Universitas Lampung)**](https://csirt.unila.ac.id/kebijakan) · `csirt@unila.ac.id` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · ID/EN
-  Coordinated vulnerability disclosure with explicit safe harbor aligned to Rector Regulation No. 4 of 2026. Scope *.unila.ac.id web apps, official academic systems, and public APIs. Report acknowledgment within 2x24 hours; appreciation at ticket closure.
+  Coordinated vulnerability disclosure with explicit safe harbor stated on the policy page. Scope *.unila.ac.id web apps, official academic systems, and public APIs. Report acknowledgment within 2x24 hours; appreciation at ticket closure.
   <details><summary>Policy links</summary>
 
   - **Safe harbor quote:** "kami tidak akan menempuh tindakan hukum atas aktivitas riset keamanan Anda, dan identitas Anda kami rahasiakan"
@@ -454,7 +449,7 @@
 - [**SemarangKab-CSIRT**](https://csirt.semarangkab.go.id/) (`csirt.kominfo@semarangkab.go.id`, ID) - Semarang regency CSIRT ticket portal for incident reporting by regional agencies and villages. Passive channel; no public VDP found.
 - [**Setneg-CSIRT**](https://www.setneg.go.id/baca/index/kemensetneg_dan_ksp_launching_bersama_setneg_csirt_dan_ksp_csirt_1) (`csirt@setneg.go.id`, ID) - Official Kemensetneg article confirms Setneg-CSIRT (BSSN registration STR 012/CSIRT.01.01/BSSN/11/2020). Incident reports go to csirt@setneg.go.id; constituency is internal Kemensetneg. **Restriction:** internal Kemensetneg constituency.
 - [**Surabaya security.txt**](https://surabaya.go.id/.well-known/security.txt) (ID/EN) - Explicitly no bounty/swag.
-- [**Surakarta CSIRT**](https://diskominfosp.surakarta.go.id/?p=9820) (`csirt@surakarta.go.id`, ID) - No CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (Service Standard Decree No. 013/2023; contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first.
+- [**Surakarta CSIRT**](https://diskominfosp.surakarta.go.id/?p=9820) (`csirt@surakarta.go.id`, ID) - No CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first.
 - [**Telkom University**](https://telkomuniversity.ac.id/.well-known/security.txt) (ID) - Appreciation appears granted in practice.
 - [**Telkomsel-CSIRT**](https://www.telkomsel.com/csirt) (`csirt@telkomsel.com`, ID) - Incidental findings only.
 - [**TTIS BIG**](https://big.go.id/en/content/announcement/tim-tanggap-insiden-siber-ttis-badan-informasi-geospasial) (`csirt@big.go.id`, ID)

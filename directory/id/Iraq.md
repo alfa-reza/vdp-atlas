@@ -7,7 +7,7 @@
 ## Perusahaan & platform (3)
 
 - [**Earthlink Iraq**](https://earthlink.iq/en/bug-bounty-program/) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar ($250-$2,000 by CVSS; discretionary) · EN/IS
-  ISP Irak. Cakupan: RCE, SQLi, akses sistem berkas tanpa batas, bypass autentikasi/otorisasi, XSS, CSRF aksi kritis, "kerentanan apa pun yang memengaruhi pengguna/server"; DDoS dikecualikan. Tanpa SLA dan tanpa perlindungan hukum tertulis; ada bounty tetapi pengujian aktif berisiko hukum.
+  ISP Irak. Cakupan: RCE, SQLi, akses sistem berkas tanpa batas, bypass autentikasi/otorisasi, XSS, CSRF aksi kritis, "kerentanan apa pun yang memengaruhi pengguna/server"; DDoS dikecualikan. Tanpa SLA dan tanpa safe harbor tertulis.
 
 - [**Iraq Bug Bounty (platform VDP)**](https://iraqbugbounty.com/programs/ce0129ca-cdc8-4cc7-83e6-cc063cbcd5e7) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   Hall of Fame publik + surat apresiasi personal; safe harbor penuh tertulis; respons ≤48 jam, triase ≤5 hari kerja; platform sangat awal (statistik beranda masih placeholder) = kompetisi sangat rendah; manual-first; scanner bervolume tinggi dilarang, laporan scanner tanpa PoC terverifikasi di luar scope.

@@ -3,1334 +3,978 @@
     "country_code": "AL",
     "slug": "Albania",
     "name_en": "Albania",
-    "name_id": "Albania",
-    "legal_notes": []
+    "name_id": "Albania"
   },
   {
     "country_code": "DZ",
     "slug": "Algeria",
     "name_en": "Algeria",
-    "name_id": "Aljazair",
-    "legal_notes": []
+    "name_id": "Aljazair"
   },
   {
     "country_code": "AD",
     "slug": "Andorra",
     "name_en": "Andorra",
-    "name_id": "Andorra",
-    "legal_notes": []
+    "name_id": "Andorra"
   },
   {
     "country_code": "AG",
     "slug": "Antigua-and-Barbuda",
     "name_en": "Antigua and Barbuda",
-    "name_id": "Antigua dan Barbuda",
-    "legal_notes": []
+    "name_id": "Antigua dan Barbuda"
   },
   {
     "country_code": "AR",
     "slug": "Argentina",
     "name_en": "Argentina",
-    "name_id": "Argentina",
-    "legal_notes": []
+    "name_id": "Argentina"
   },
   {
     "country_code": "AM",
     "slug": "Armenia",
     "name_en": "Armenia",
-    "name_id": "Armenia",
-    "legal_notes": []
+    "name_id": "Armenia"
   },
   {
     "country_code": "AU",
     "slug": "Australia",
     "name_en": "Australia",
-    "name_id": "Australia",
-    "legal_notes": []
+    "name_id": "Australia"
   },
   {
     "country_code": "AT",
     "slug": "Austria",
     "name_en": "Austria",
-    "name_id": "Austria",
-    "legal_notes": []
+    "name_id": "Austria"
   },
   {
     "country_code": "AZ",
     "slug": "Azerbaijan",
     "name_en": "Azerbaijan",
-    "name_id": "Azerbaijan",
-    "legal_notes": []
+    "name_id": "Azerbaijan"
   },
   {
     "country_code": "BS",
     "slug": "Bahamas",
     "name_en": "Bahamas",
-    "name_id": "Bahamas",
-    "legal_notes": []
+    "name_id": "Bahamas"
   },
   {
     "country_code": "BH",
     "slug": "Bahrain",
     "name_en": "Bahrain",
-    "name_id": "Bahrain",
-    "legal_notes": []
+    "name_id": "Bahrain"
   },
   {
     "country_code": "BD",
     "slug": "Bangladesh",
     "name_en": "Bangladesh",
-    "name_id": "Bangladesh",
-    "legal_notes": []
+    "name_id": "Bangladesh"
   },
   {
     "country_code": "BB",
     "slug": "Barbados",
     "name_en": "Barbados",
-    "name_id": "Barbados",
-    "legal_notes": []
+    "name_id": "Barbados"
   },
   {
     "country_code": "BE",
     "slug": "Belgium",
     "name_en": "Belgium",
-    "name_id": "Belgia",
-    "legal_notes": [
-      {
-        "law_name": "Belgium",
-        "summary_en": "Belgium's NIS2 Law (26 April 2024, Arts. 22-23, updating the 2023 framework) provides criminal and civil protection for ethical vulnerability reporting on systems subject to Belgian law, provided strict conditions are met including simplified notification within 24 hours and full notification within 72 hours to both the organization and CCB.",
-        "summary_id": "UU NIS2 Belgia (26 April 2024, Pasal 22-23, memperbarui kerangka 2023) memberikan perlindungan pidana dan perdata untuk pelaporan kerentanan etis pada sistem di bawah hukum Belgia, dengan syarat ketat termasuk notifikasi ringkas dalam 24 jam dan lengkap dalam 72 jam kepada organisasi maupun CCB.",
-        "source_url": "https://ccb.belgium.be/cert/vulnerability-reporting-ccb",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Belgia"
   },
   {
     "country_code": "BZ",
     "slug": "Belize",
     "name_en": "Belize",
-    "name_id": "Belize",
-    "legal_notes": []
+    "name_id": "Belize"
   },
   {
     "country_code": "BJ",
     "slug": "Benin",
     "name_en": "Benin",
-    "name_id": "Benin",
-    "legal_notes": []
+    "name_id": "Benin"
   },
   {
     "country_code": "BT",
     "slug": "Bhutan",
     "name_en": "Bhutan",
-    "name_id": "Bhutan",
-    "legal_notes": []
+    "name_id": "Bhutan"
   },
   {
     "country_code": "BO",
     "slug": "Bolivia",
     "name_en": "Bolivia",
-    "name_id": "Bolivia",
-    "legal_notes": []
+    "name_id": "Bolivia"
   },
   {
     "country_code": "BA",
     "slug": "Bosnia-and-Herzegovina",
     "name_en": "Bosnia and Herzegovina",
-    "name_id": "Bosnia dan Herzegovina",
-    "legal_notes": []
+    "name_id": "Bosnia dan Herzegovina"
   },
   {
     "country_code": "BW",
     "slug": "Botswana",
     "name_en": "Botswana",
-    "name_id": "Botswana",
-    "legal_notes": []
+    "name_id": "Botswana"
   },
   {
     "country_code": "BR",
     "slug": "Brazil",
     "name_en": "Brazil",
-    "name_id": "Brasil",
-    "legal_notes": [
-      {
-        "law_name": "Brazil",
-        "summary_en": "Article 154-A of the Brazilian Penal Code (penalties increased by Lei 14.155/2021 to 1-4 years imprisonment, or 2-5 years aggravated) criminalizes unauthorized invasion of computing devices, making explicit VDP safe harbor vital.",
-        "summary_id": "Pasal 154-A KUHP Brasil (hukuman diperberat oleh Lei 14.155/2021 menjadi 1-4 tahun penjara, atau 2-5 tahun jika diperberat) mengkriminalisasi invasi perangkat komputasi tanpa izin, menjadikan safe harbor VDP eksplisit sangat krusial.",
-        "source_url": "http://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14155.htm",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Brasil"
   },
   {
     "country_code": "BN",
     "slug": "Brunei",
     "name_en": "Brunei",
-    "name_id": "Brunei",
-    "legal_notes": []
+    "name_id": "Brunei"
   },
   {
     "country_code": "BG",
     "slug": "Bulgaria",
     "name_en": "Bulgaria",
-    "name_id": "Bulgaria",
-    "legal_notes": []
+    "name_id": "Bulgaria"
   },
   {
     "country_code": "BF",
     "slug": "Burkina-Faso",
     "name_en": "Burkina Faso",
-    "name_id": "Burkina Faso",
-    "legal_notes": []
+    "name_id": "Burkina Faso"
   },
   {
     "country_code": "CV",
     "slug": "Cabo-Verde",
     "name_en": "Cabo Verde",
-    "name_id": "Tanjung Verde",
-    "legal_notes": []
+    "name_id": "Tanjung Verde"
   },
   {
     "country_code": "KH",
     "slug": "Cambodia",
     "name_en": "Cambodia",
-    "name_id": "Kamboja",
-    "legal_notes": []
+    "name_id": "Kamboja"
   },
   {
     "country_code": "CM",
     "slug": "Cameroon",
     "name_en": "Cameroon",
-    "name_id": "Kamerun",
-    "legal_notes": []
+    "name_id": "Kamerun"
   },
   {
     "country_code": "CA",
     "slug": "Canada",
     "name_en": "Canada",
-    "name_id": "Kanada",
-    "legal_notes": []
+    "name_id": "Kanada"
   },
   {
     "country_code": "TD",
     "slug": "Chad",
     "name_en": "Chad",
-    "name_id": "Chad",
-    "legal_notes": []
+    "name_id": "Chad"
   },
   {
     "country_code": "CL",
     "slug": "Chile",
     "name_en": "Chile",
-    "name_id": "Chili",
-    "legal_notes": []
+    "name_id": "Chili"
   },
   {
     "country_code": "CO",
     "slug": "Colombia",
     "name_en": "Colombia",
-    "name_id": "Kolombia",
-    "legal_notes": []
+    "name_id": "Kolombia"
   },
   {
     "country_code": "CG",
     "slug": "Congo",
     "name_en": "Republic of the Congo",
-    "name_id": "Kongo",
-    "legal_notes": []
+    "name_id": "Kongo"
   },
   {
     "country_code": "CR",
     "slug": "Costa-Rica",
     "name_en": "Costa Rica",
-    "name_id": "Kosta Rika",
-    "legal_notes": []
+    "name_id": "Kosta Rika"
   },
   {
     "country_code": "CI",
     "slug": "Cote-d-Ivoire",
     "name_en": "Côte d'Ivoire",
-    "name_id": "Pantai Gading",
-    "legal_notes": []
+    "name_id": "Pantai Gading"
   },
   {
     "country_code": "HR",
     "slug": "Croatia",
     "name_en": "Croatia",
-    "name_id": "Kroasia",
-    "legal_notes": []
+    "name_id": "Kroasia"
   },
   {
     "country_code": "CW",
     "slug": "Curacao",
     "name_en": "Curaçao",
-    "name_id": "Curaçao",
-    "legal_notes": []
+    "name_id": "Curaçao"
   },
   {
     "country_code": "CY",
     "slug": "Cyprus",
     "name_en": "Cyprus",
-    "name_id": "Siprus",
-    "legal_notes": []
+    "name_id": "Siprus"
   },
   {
     "country_code": "CZ",
     "slug": "Czech-Republic",
     "name_en": "Czech Republic",
-    "name_id": "Ceko",
-    "legal_notes": []
+    "name_id": "Ceko"
   },
   {
     "country_code": "CD",
     "slug": "DR-Congo",
     "name_en": "DR Congo",
-    "name_id": "RD Kongo",
-    "legal_notes": []
+    "name_id": "RD Kongo"
   },
   {
     "country_code": "DK",
     "slug": "Denmark",
     "name_en": "Denmark",
-    "name_id": "Denmark",
-    "legal_notes": []
+    "name_id": "Denmark"
   },
   {
     "country_code": "DJ",
     "slug": "Djibouti",
     "name_en": "Djibouti",
-    "name_id": "Djibouti",
-    "legal_notes": []
+    "name_id": "Djibouti"
   },
   {
     "country_code": "DO",
     "slug": "Dominican-Republic",
     "name_en": "Dominican Republic",
-    "name_id": "Republik Dominika",
-    "legal_notes": []
+    "name_id": "Republik Dominika"
   },
   {
     "country_code": "EC",
     "slug": "Ecuador",
     "name_en": "Ecuador",
-    "name_id": "Ekuador",
-    "legal_notes": []
+    "name_id": "Ekuador"
   },
   {
     "country_code": "EG",
     "slug": "Egypt",
     "name_en": "Egypt",
-    "name_id": "Mesir",
-    "legal_notes": [
-      {
-        "law_name": "Egypt",
-        "summary_en": "Law No. 175 of 2018 strictly criminalizes unauthorized access and information technology offenses with no general good-faith researcher exemption, underscoring the need for verified institutional safe harbor.",
-        "summary_id": "Undang-Undang No. 175 Tahun 2018 secara ketat mengkriminalisasi akses tidak sah dan kejahatan teknologi informasi tanpa pengecualian riset iktikad baik umum, menegaskan pentingnya safe harbor institusional yang terverifikasi.",
-        "source_url": "https://www.loc.gov/item/global-legal-monitor/2018-10-05/egypt-president-ratifies-anti-cybercrime-law/",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Mesir"
   },
   {
     "country_code": "SV",
     "slug": "El-Salvador",
     "name_en": "El Salvador",
-    "name_id": "El Salvador",
-    "legal_notes": []
+    "name_id": "El Salvador"
   },
   {
     "country_code": "EE",
     "slug": "Estonia",
     "name_en": "Estonia",
-    "name_id": "Estonia",
-    "legal_notes": []
+    "name_id": "Estonia"
   },
   {
     "country_code": "SZ",
     "slug": "Eswatini",
     "name_en": "Eswatini",
-    "name_id": "Eswatini",
-    "legal_notes": []
+    "name_id": "Eswatini"
   },
   {
     "country_code": "ET",
     "slug": "Ethiopia",
     "name_en": "Ethiopia",
-    "name_id": "Etiopia",
-    "legal_notes": []
+    "name_id": "Etiopia"
   },
   {
     "country_code": "FJ",
     "slug": "Fiji",
     "name_en": "Fiji",
-    "name_id": "Fiji",
-    "legal_notes": []
+    "name_id": "Fiji"
   },
   {
     "country_code": "FI",
     "slug": "Finland",
     "name_en": "Finland",
-    "name_id": "Finlandia",
-    "legal_notes": []
+    "name_id": "Finlandia"
   },
   {
     "country_code": "FR",
     "slug": "France",
     "name_en": "France",
-    "name_id": "Prancis",
-    "legal_notes": [
-      {
-        "law_name": "France",
-        "summary_en": "Code penal Art. 323-1 penalizes fraudulent access to automated data systems (3-7 years imprisonment), while Code de la defense Art. L2321-4 shields good-faith whistleblowers who report vulnerabilities solely to ANSSI from Art. 40 CPP reporting obligations and protects their identity, without authorizing general testing.",
-        "summary_id": "Code penal Pasal 323-1 menghukum akses curang ke sistem data otomatis (3-7 tahun penjara), sedangkan Code de la defense Pasal L2321-4 melindungi pelapor iktikad baik yang melapor semata-mata kepada ANSSI dari kewajiban lapor Pasal 40 CPP serta melindungi identitasnya, tanpa mengizinkan pengujian umum.",
-        "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033206854",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Prancis"
   },
   {
     "country_code": "GM",
     "slug": "Gambia",
     "name_en": "Gambia",
-    "name_id": "Gambia",
-    "legal_notes": []
+    "name_id": "Gambia"
   },
   {
     "country_code": "GE",
     "slug": "Georgia",
     "name_en": "Georgia",
-    "name_id": "Georgia",
-    "legal_notes": []
+    "name_id": "Georgia"
   },
   {
     "country_code": "DE",
     "slug": "Germany",
     "name_en": "Germany",
-    "name_id": "Jerman",
-    "legal_notes": []
+    "name_id": "Jerman"
   },
   {
     "country_code": "GH",
     "slug": "Ghana",
     "name_en": "Ghana",
-    "name_id": "Ghana",
-    "legal_notes": []
+    "name_id": "Ghana"
   },
   {
     "country_code": "GR",
     "slug": "Greece",
     "name_en": "Greece",
-    "name_id": "Yunani",
-    "legal_notes": []
+    "name_id": "Yunani"
   },
   {
     "country_code": "GD",
     "slug": "Grenada",
     "name_en": "Grenada",
-    "name_id": "Grenada",
-    "legal_notes": []
+    "name_id": "Grenada"
   },
   {
     "country_code": "GN",
     "slug": "Guinea",
     "name_en": "Guinea",
-    "name_id": "Guinea",
-    "legal_notes": []
+    "name_id": "Guinea"
   },
   {
     "country_code": "GY",
     "slug": "Guyana",
     "name_en": "Guyana",
-    "name_id": "Guyana",
-    "legal_notes": []
+    "name_id": "Guyana"
   },
   {
     "country_code": "HN",
     "slug": "Honduras",
     "name_en": "Honduras",
-    "name_id": "Honduras",
-    "legal_notes": []
+    "name_id": "Honduras"
   },
   {
     "country_code": "HK",
     "slug": "Hong-Kong",
     "name_en": "Hong Kong",
-    "name_id": "Hong Kong",
-    "legal_notes": []
+    "name_id": "Hong Kong"
   },
   {
     "country_code": "IS",
     "slug": "Iceland",
     "name_en": "Iceland",
-    "name_id": "Islandia",
-    "legal_notes": []
+    "name_id": "Islandia"
   },
   {
     "country_code": "IN",
     "slug": "India",
     "name_en": "India",
-    "name_id": "India",
-    "legal_notes": []
+    "name_id": "India"
   },
   {
     "country_code": "ID",
     "slug": "Indonesia",
     "name_en": "Indonesia",
-    "name_id": "Indonesia",
-    "legal_notes": [
-      {
-        "law_name": "Indonesia",
-        "summary_en": "UU ITE Pasal 30 and 46 penalize intentional unauthorized access to electronic systems with no statutory good-faith research exemption, making written institutional VDP authorization and safe harbor essential.",
-        "summary_id": "Pasal 30 dan 46 UU ITE menghukum akses tidak sah secara sengaja terhadap sistem elektronik tanpa pengecualian undang-undang untuk riset iktikad baik, sehingga otorisasi tertulis dan safe harbor VDP institusional sangat penting.",
-        "source_url": "https://jdih.komdigi.go.id/produk_hukum/view/id/884/t/undang-undang-nomor-1-tahun-2024",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Indonesia"
   },
   {
     "country_code": "IR",
     "slug": "Iran",
     "name_en": "Iran",
-    "name_id": "Iran",
-    "legal_notes": [
-      {
-        "law_name": "Iran",
-        "summary_en": "Iran's Computer Crimes Law (2009) strictly criminalizes unauthorized access, data interception, and interference with essential public services (3-10 years), while comprehensive international sanctions (e.g., US OFAC 31 CFR Part 560) restrict interactions and cross-border payments.",
-        "summary_id": "UU Kejahatan Komputer Iran (2009) secara ketat mengkriminalisasi akses tidak sah, intersepsi data, dan gangguan layanan publik esensial (3-10 tahun), sementara sanksi internasional menyeluruh (mis. OFAC AS 31 CFR Part 560) membatasi interaksi dan pembayaran lintas batas.",
-        "source_url": "https://www.cybersecuritydatabase.org/en/documents/ir-computer-crimes-law-2009/",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Iran"
   },
   {
     "country_code": "IQ",
     "slug": "Iraq",
     "name_en": "Iraq",
-    "name_id": "Irak",
-    "legal_notes": []
+    "name_id": "Irak"
   },
   {
     "country_code": "IE",
     "slug": "Ireland",
     "name_en": "Ireland",
-    "name_id": "Irlandia",
-    "legal_notes": []
+    "name_id": "Irlandia"
   },
   {
     "country_code": "IL",
     "slug": "Israel",
     "name_en": "Israel",
-    "name_id": "Israel",
-    "legal_notes": []
+    "name_id": "Israel"
   },
   {
     "country_code": "IT",
     "slug": "Italy",
     "name_en": "Italy",
-    "name_id": "Italia",
-    "legal_notes": []
+    "name_id": "Italia"
   },
   {
     "country_code": "JM",
     "slug": "Jamaica",
     "name_en": "Jamaica",
-    "name_id": "Jamaica",
-    "legal_notes": []
+    "name_id": "Jamaica"
   },
   {
     "country_code": "JP",
     "slug": "Japan",
     "name_en": "Japan",
-    "name_id": "Jepang",
-    "legal_notes": []
+    "name_id": "Jepang"
   },
   {
     "country_code": "JO",
     "slug": "Jordan",
     "name_en": "Jordan",
-    "name_id": "Yordania",
-    "legal_notes": []
+    "name_id": "Yordania"
   },
   {
     "country_code": "KZ",
     "slug": "Kazakhstan",
     "name_en": "Kazakhstan",
-    "name_id": "Kazakhstan",
-    "legal_notes": []
+    "name_id": "Kazakhstan"
   },
   {
     "country_code": "KE",
     "slug": "Kenya",
     "name_en": "Kenya",
-    "name_id": "Kenya",
-    "legal_notes": []
+    "name_id": "Kenya"
   },
   {
     "country_code": "KW",
     "slug": "Kuwait",
     "name_en": "Kuwait",
-    "name_id": "Kuwait",
-    "legal_notes": []
+    "name_id": "Kuwait"
   },
   {
     "country_code": "KG",
     "slug": "Kyrgyzstan",
     "name_en": "Kyrgyzstan",
-    "name_id": "Kyrgyzstan",
-    "legal_notes": []
+    "name_id": "Kyrgyzstan"
   },
   {
     "country_code": "LA",
     "slug": "Laos",
     "name_en": "Laos",
-    "name_id": "Laos",
-    "legal_notes": []
+    "name_id": "Laos"
   },
   {
     "country_code": "LV",
     "slug": "Latvia",
     "name_en": "Latvia",
-    "name_id": "Latvia",
-    "legal_notes": []
+    "name_id": "Latvia"
   },
   {
     "country_code": "LB",
     "slug": "Lebanon",
     "name_en": "Lebanon",
-    "name_id": "Lebanon",
-    "legal_notes": [
-      {
-        "law_name": "Lebanon and Palestine Targets",
-        "summary_en": "Electronic crime legislation penalizes unauthorized access in the absence of formal national response teams or public VDPs.",
-        "summary_id": "Undang-undang kejahatan elektronik menghukum akses tanpa izin dengan ketiadaan tim tanggap nasional formal atau VDP publik.",
-        "source_url": "https://www.bdl.gov.lb/CB%20Com/Laws%20And%20Regulations/Laws/Law_81_AR%C2%A72572_1.pdf",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Lebanon"
   },
   {
     "country_code": "LS",
     "slug": "Lesotho",
     "name_en": "Lesotho",
-    "name_id": "Lesotho",
-    "legal_notes": []
+    "name_id": "Lesotho"
   },
   {
     "country_code": "LR",
     "slug": "Liberia",
     "name_en": "Liberia",
-    "name_id": "Liberia",
-    "legal_notes": []
+    "name_id": "Liberia"
   },
   {
     "country_code": "LY",
     "slug": "Libya",
     "name_en": "Libya",
-    "name_id": "Libya",
-    "legal_notes": [
-      {
-        "law_name": "Libya Targets",
-        "summary_en": "Libya Law No. 5 of 2022 penalizes unauthorized digital access and cyber offenses with prison sentences and fines, and no primary national CERT contact or safe harbor exists.",
-        "summary_id": "Undang-Undang Libya No. 5 Tahun 2022 menghukum akses digital tanpa izin dan pelanggaran siber dengan hukuman penjara serta denda, dan tidak ada kontak CERT nasional primer atau safe harbor.",
-        "source_url": "https://lawsociety.ly/en/legislation/law-no-5-of-2022-regarding-combating-cybercrimes/",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Libya"
   },
   {
     "country_code": "LI",
     "slug": "Liechtenstein",
     "name_en": "Liechtenstein",
-    "name_id": "Liechtenstein",
-    "legal_notes": []
+    "name_id": "Liechtenstein"
   },
   {
     "country_code": "LT",
     "slug": "Lithuania",
     "name_en": "Lithuania",
-    "name_id": "Lituania",
-    "legal_notes": []
+    "name_id": "Lituania"
   },
   {
     "country_code": "LU",
     "slug": "Luxembourg",
     "name_en": "Luxembourg",
-    "name_id": "Luksemburg",
-    "legal_notes": [
-      {
-        "law_name": "Luxembourg",
-        "summary_en": "Legal scrutiny in Luxembourg regarding vulnerability disclosure highlights the risk of investigation when testing lacks explicit written authorization or safe harbor protection.",
-        "summary_id": "Pemeriksaan hukum di Luxembourg terkait pengungkapan kerentanan menyoroti risiko investigasi ketika pengujian tidak memiliki izin tertulis atau perlindungan safe harbor yang eksplisit.",
-        "source_url": "https://police.lu/en/legislation/infractions-en-matiere-informatique.html",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Luksemburg"
   },
   {
     "country_code": "MO",
     "slug": "Macau",
     "name_en": "Macau",
-    "name_id": "Macau",
-    "legal_notes": [
-      {
-        "law_name": "Macau",
-        "summary_en": "Macau Cybersecurity Law establishes mandatory incident reporting for critical infrastructure operators rather than public vulnerability bounty channels.",
-        "summary_id": "Undang-Undang Keamanan Siber Makau menetapkan pelaporan insiden wajib bagi operator infrastruktur kritis alih-alih saluran bug bounty kerentanan publik.",
-        "source_url": "https://bo.io.gov.mo/bo/i/2019/25/lei13.asp",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Macau"
   },
   {
     "country_code": "MG",
     "slug": "Madagascar",
     "name_en": "Madagascar",
-    "name_id": "Madagascar",
-    "legal_notes": []
+    "name_id": "Madagascar"
   },
   {
     "country_code": "MW",
     "slug": "Malawi",
     "name_en": "Malawi",
-    "name_id": "Malawi",
-    "legal_notes": []
+    "name_id": "Malawi"
   },
   {
     "country_code": "MY",
     "slug": "Malaysia",
     "name_en": "Malaysia",
-    "name_id": "Malaysia",
-    "legal_notes": []
+    "name_id": "Malaysia"
   },
   {
     "country_code": "MV",
     "slug": "Maldives",
     "name_en": "Maldives",
-    "name_id": "Maladewa",
-    "legal_notes": []
+    "name_id": "Maladewa"
   },
   {
     "country_code": "ML",
     "slug": "Mali",
     "name_en": "Mali",
-    "name_id": "Mali",
-    "legal_notes": []
+    "name_id": "Mali"
   },
   {
     "country_code": "MT",
     "slug": "Malta",
     "name_en": "Malta",
-    "name_id": "Malta",
-    "legal_notes": []
+    "name_id": "Malta"
   },
   {
     "country_code": "MU",
     "slug": "Mauritius",
     "name_en": "Mauritius",
-    "name_id": "Mauritius",
-    "legal_notes": []
+    "name_id": "Mauritius"
   },
   {
     "country_code": "MX",
     "slug": "Mexico",
     "name_en": "Mexico",
-    "name_id": "Meksiko",
-    "legal_notes": []
+    "name_id": "Meksiko"
   },
   {
     "country_code": "MD",
     "slug": "Moldova",
     "name_en": "Moldova",
-    "name_id": "Moldova",
-    "legal_notes": []
+    "name_id": "Moldova"
   },
   {
     "country_code": "MC",
     "slug": "Monaco",
     "name_en": "Monaco",
-    "name_id": "Monaco",
-    "legal_notes": []
+    "name_id": "Monaco"
   },
   {
     "country_code": "MN",
     "slug": "Mongolia",
     "name_en": "Mongolia",
-    "name_id": "Mongolia",
-    "legal_notes": []
+    "name_id": "Mongolia"
   },
   {
     "country_code": "ME",
     "slug": "Montenegro",
     "name_en": "Montenegro",
-    "name_id": "Montenegro",
-    "legal_notes": []
+    "name_id": "Montenegro"
   },
   {
     "country_code": "MA",
     "slug": "Morocco",
     "name_en": "Morocco",
-    "name_id": "Maroko",
-    "legal_notes": []
+    "name_id": "Maroko"
   },
   {
     "country_code": "MZ",
     "slug": "Mozambique",
     "name_en": "Mozambique",
-    "name_id": "Mozambique",
-    "legal_notes": [
-      {
-        "law_name": "Mozambique",
-        "summary_en": "Mozambique's Lei n. 13/2026 (Cybersecurity Law, 1 July 2026) establishes the national cybersecurity system and nCSIRT.MZ for coordinated incident and vulnerability handling, alongside Lei n. 14/2026 (Cybercrimes Law).",
-        "summary_id": "Lei n. 13/2026 Mozambik (UU Keamanan Siber, 1 Juli 2026) membentuk sistem keamanan siber nasional dan nCSIRT.MZ untuk penanganan insiden dan kerentanan terkoordinasi, berdampingan dengan Lei n. 14/2026 (UU Kejahatan Siber).",
-        "source_url": "https://ncsirt.mz/wp-content/uploads/2026/09/A-LEI-No-13-2026-SEGURANCA-CIBERNETICA-BR_123_I_SERIE__2026.pdf",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Mozambique"
   },
   {
     "country_code": "MM",
     "slug": "Myanmar",
     "name_en": "Myanmar",
-    "name_id": "Myanmar",
-    "legal_notes": []
+    "name_id": "Myanmar"
   },
   {
     "country_code": "NA",
     "slug": "Namibia",
     "name_en": "Namibia",
-    "name_id": "Namibia",
-    "legal_notes": []
+    "name_id": "Namibia"
   },
   {
     "country_code": "NP",
     "slug": "Nepal",
     "name_en": "Nepal",
-    "name_id": "Nepal",
-    "legal_notes": []
+    "name_id": "Nepal"
   },
   {
     "country_code": "NL",
     "slug": "Netherlands",
     "name_en": "Netherlands",
-    "name_id": "Belanda",
-    "legal_notes": [
-      {
-        "law_name": "Netherlands",
-        "summary_en": "NCSC CVD guidelines encourage organizations to publish clear testing rules and non-reporting commitments, while the Dutch Public Prosecution Service (OM) weighs proportionality and good faith rather than granting a blanket statutory exemption.",
-        "summary_id": "Pedoman CVD NCSC mendorong organisasi menerbitkan aturan pengujian dan komitmen tidak melapor yang jelas, sementara Kejaksaan Belanda (OM) menilai proporsionalitas dan iktikad baik alih-alih memberikan pengecualian undang-undang menyeluruh.",
-        "source_url": "https://www.ncsc.nl/cvd-beleid/in-vijf-stappen-naar-cvd-beleid",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Belanda"
   },
   {
     "country_code": "NZ",
     "slug": "New-Zealand",
     "name_en": "New Zealand",
-    "name_id": "Selandia Baru",
-    "legal_notes": []
+    "name_id": "Selandia Baru"
   },
   {
     "country_code": "NG",
     "slug": "Nigeria",
     "name_en": "Nigeria",
-    "name_id": "Nigeria",
-    "legal_notes": []
+    "name_id": "Nigeria"
   },
   {
     "country_code": "MK",
     "slug": "North-Macedonia",
     "name_en": "North Macedonia",
-    "name_id": "Makedonia Utara",
-    "legal_notes": []
+    "name_id": "Makedonia Utara"
   },
   {
     "country_code": "NO",
     "slug": "Norway",
     "name_en": "Norway",
-    "name_id": "Norwegia",
-    "legal_notes": []
+    "name_id": "Norwegia"
   },
   {
     "country_code": "OM",
     "slug": "Oman",
     "name_en": "Oman",
-    "name_id": "Oman",
-    "legal_notes": []
+    "name_id": "Oman"
   },
   {
     "country_code": "PK",
     "slug": "Pakistan",
     "name_en": "Pakistan",
-    "name_id": "Pakistan",
-    "legal_notes": []
+    "name_id": "Pakistan"
   },
   {
     "country_code": "PS",
     "slug": "Palestine",
     "name_en": "Palestine",
-    "name_id": "Palestina",
-    "legal_notes": []
+    "name_id": "Palestina"
   },
   {
     "country_code": "PA",
     "slug": "Panama",
     "name_en": "Panama",
-    "name_id": "Panama",
-    "legal_notes": []
+    "name_id": "Panama"
   },
   {
     "country_code": "PG",
     "slug": "Papua-New-Guinea",
     "name_en": "Papua New Guinea",
-    "name_id": "Papua Nugini",
-    "legal_notes": []
+    "name_id": "Papua Nugini"
   },
   {
     "country_code": "PY",
     "slug": "Paraguay",
     "name_en": "Paraguay",
-    "name_id": "Paraguay",
-    "legal_notes": []
+    "name_id": "Paraguay"
   },
   {
     "country_code": "PE",
     "slug": "Peru",
     "name_en": "Peru",
-    "name_id": "Peru",
-    "legal_notes": []
+    "name_id": "Peru"
   },
   {
     "country_code": "PH",
     "slug": "Philippines",
     "name_en": "Philippines",
-    "name_id": "Filipina",
-    "legal_notes": []
+    "name_id": "Filipina"
   },
   {
     "country_code": "PL",
     "slug": "Poland",
     "name_en": "Poland",
-    "name_id": "Polandia",
-    "legal_notes": []
+    "name_id": "Polandia"
   },
   {
     "country_code": "PT",
     "slug": "Portugal",
     "name_en": "Portugal",
-    "name_id": "Portugal",
-    "legal_notes": []
+    "name_id": "Portugal"
   },
   {
     "country_code": "QA",
     "slug": "Qatar",
     "name_en": "Qatar",
-    "name_id": "Qatar",
-    "legal_notes": []
+    "name_id": "Qatar"
   },
   {
     "country_code": "RO",
     "slug": "Romania",
     "name_en": "Romania",
-    "name_id": "Romania",
-    "legal_notes": []
+    "name_id": "Romania"
   },
   {
     "country_code": "RW",
     "slug": "Rwanda",
     "name_en": "Rwanda",
-    "name_id": "Rwanda",
-    "legal_notes": []
+    "name_id": "Rwanda"
   },
   {
     "country_code": "WS",
     "slug": "Samoa",
     "name_en": "Samoa",
-    "name_id": "Samoa",
-    "legal_notes": []
+    "name_id": "Samoa"
   },
   {
     "country_code": "SA",
     "slug": "Saudi-Arabia",
     "name_en": "Saudi Arabia",
-    "name_id": "Arab Saudi",
-    "legal_notes": []
+    "name_id": "Arab Saudi"
   },
   {
     "country_code": "SN",
     "slug": "Senegal",
     "name_en": "Senegal",
-    "name_id": "Senegal",
-    "legal_notes": []
+    "name_id": "Senegal"
   },
   {
     "country_code": "RS",
     "slug": "Serbia",
     "name_en": "Serbia",
-    "name_id": "Serbia",
-    "legal_notes": []
+    "name_id": "Serbia"
   },
   {
     "country_code": "SC",
     "slug": "Seychelles",
     "name_en": "Seychelles",
-    "name_id": "Seychelles",
-    "legal_notes": []
+    "name_id": "Seychelles"
   },
   {
     "country_code": "SL",
     "slug": "Sierra-Leone",
     "name_en": "Sierra Leone",
-    "name_id": "Sierra Leone",
-    "legal_notes": []
+    "name_id": "Sierra Leone"
   },
   {
     "country_code": "SG",
     "slug": "Singapore",
     "name_en": "Singapore",
-    "name_id": "Singapura",
-    "legal_notes": []
+    "name_id": "Singapura"
   },
   {
     "country_code": "SI",
     "slug": "Slovenia",
     "name_en": "Slovenia",
-    "name_id": "Slovenia",
-    "legal_notes": []
+    "name_id": "Slovenia"
   },
   {
     "country_code": "SB",
     "slug": "Solomon-Islands",
     "name_en": "Solomon Islands",
-    "name_id": "Kepulauan Solomon",
-    "legal_notes": []
+    "name_id": "Kepulauan Solomon"
   },
   {
     "country_code": "SO",
     "slug": "Somalia",
     "name_en": "Somalia",
-    "name_id": "Somalia",
-    "legal_notes": []
+    "name_id": "Somalia"
   },
   {
     "country_code": "ZA",
     "slug": "South-Africa",
     "name_en": "South Africa",
-    "name_id": "Afrika Selatan",
-    "legal_notes": []
+    "name_id": "Afrika Selatan"
   },
   {
     "country_code": "KR",
     "slug": "South-Korea",
     "name_en": "South Korea",
-    "name_id": "Korea Selatan",
-    "legal_notes": []
+    "name_id": "Korea Selatan"
   },
   {
     "country_code": "SS",
     "slug": "South-Sudan",
     "name_en": "South Sudan",
-    "name_id": "Sudan Selatan",
-    "legal_notes": []
+    "name_id": "Sudan Selatan"
   },
   {
     "country_code": "ES",
     "slug": "Spain",
     "name_en": "Spain",
-    "name_id": "Spanyol",
-    "legal_notes": []
+    "name_id": "Spanyol"
   },
   {
     "country_code": "LK",
     "slug": "Sri-Lanka",
     "name_en": "Sri Lanka",
-    "name_id": "Sri Lanka",
-    "legal_notes": []
+    "name_id": "Sri Lanka"
   },
   {
     "country_code": "SD",
     "slug": "Sudan",
     "name_en": "Sudan",
-    "name_id": "Sudan",
-    "legal_notes": [
-      {
-        "law_name": "Sudan",
-        "summary_en": "Sudan's Combating Cybercrimes Act 2018 (amended by Law No. 14 of 2020 raising penalties to 5-15+ years imprisonment) imposes harsh penalties for unauthorized access, compounded by severe risks from ongoing armed conflict and infrastructure instability.",
-        "summary_id": "UU Pemberantasan Kejahatan Siber Sudan 2018 (diubah dengan UU No. 14 Tahun 2020 yang menaikkan hukuman menjadi 5-15+ tahun penjara) menjatuhkan hukuman berat atas akses tanpa izin, diperparah oleh risiko serius akibat konflik bersenjata dan ketidakstabilan infrastruktur.",
-        "source_url": "https://redress.org/wp-content/uploads/2020/07/2-Sudan-Amendments-July-2020-English-REDRESS-translation.pdf",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Sudan"
   },
   {
     "country_code": "SR",
     "slug": "Suriname",
     "name_en": "Suriname",
-    "name_id": "Suriname",
-    "legal_notes": []
+    "name_id": "Suriname"
   },
   {
     "country_code": "SE",
     "slug": "Sweden",
     "name_en": "Sweden",
-    "name_id": "Swedia",
-    "legal_notes": []
+    "name_id": "Swedia"
   },
   {
     "country_code": "CH",
     "slug": "Switzerland",
     "name_en": "Switzerland",
-    "name_id": "Swiss",
-    "legal_notes": []
+    "name_id": "Swiss"
   },
   {
     "country_code": "SY",
     "slug": "Syria",
     "name_en": "Syria",
-    "name_id": "Suriah",
-    "legal_notes": []
+    "name_id": "Suriah"
   },
   {
     "country_code": "TW",
     "slug": "Taiwan",
     "name_en": "Taiwan",
-    "name_id": "Taiwan",
-    "legal_notes": []
+    "name_id": "Taiwan"
   },
   {
     "country_code": "TZ",
     "slug": "Tanzania",
     "name_en": "Tanzania",
-    "name_id": "Tanzania",
-    "legal_notes": []
+    "name_id": "Tanzania"
   },
   {
     "country_code": "TH",
     "slug": "Thailand",
     "name_en": "Thailand",
-    "name_id": "Thailand",
-    "legal_notes": []
+    "name_id": "Thailand"
   },
   {
     "country_code": "TL",
     "slug": "Timor-Leste",
     "name_en": "Timor-Leste",
-    "name_id": "Timor-Leste",
-    "legal_notes": []
+    "name_id": "Timor-Leste"
   },
   {
     "country_code": "TG",
     "slug": "Togo",
     "name_en": "Togo",
-    "name_id": "Togo",
-    "legal_notes": []
+    "name_id": "Togo"
   },
   {
     "country_code": "TO",
     "slug": "Tonga",
     "name_en": "Tonga",
-    "name_id": "Tonga",
-    "legal_notes": []
+    "name_id": "Tonga"
   },
   {
     "country_code": "TT",
     "slug": "Trinidad-and-Tobago",
     "name_en": "Trinidad and Tobago",
-    "name_id": "Trinidad dan Tobago",
-    "legal_notes": []
+    "name_id": "Trinidad dan Tobago"
   },
   {
     "country_code": "TN",
     "slug": "Tunisia",
     "name_en": "Tunisia",
-    "name_id": "Tunisia",
-    "legal_notes": [
-      {
-        "law_name": "Tunisia",
-        "summary_en": "Decree-Law No. 2022-54 of 13 September 2022 criminalizes offenses relating to information and communication systems as well as false information, creating legal exposure for unauthorized system access or data handling.",
-        "summary_id": "Dekret-Undang No. 2022-54 tanggal 13 September 2022 mengkriminalisasi pelanggaran terkait sistem informasi dan komunikasi serta informasi palsu, yang menimbulkan risiko hukum untuk akses sistem atau penanganan data tanpa izin.",
-        "source_url": "https://jort.tn/view/journal-officiel/fr/2022/103/decret-loi-2022-54/",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Tunisia"
   },
   {
     "country_code": "TR",
     "slug": "Turkey",
     "name_en": "Turkey",
-    "name_id": "Turki",
-    "legal_notes": [
-      {
-        "law_name": "Turkey",
-        "summary_en": "Law No. 7545 (Siber Guvenlik Kanunu, Official Gazette 19 Mar 2025) Art. 16(6) imposes 8-12 years imprisonment specifically for cyberattacks targeting elements of Turkey's national power in cyberspace (and 10-15 years for disseminating or selling obtained data), distinct from generic unauthorized access under Turkish Penal Code (TCK) Art. 243.",
-        "summary_id": "Undang-Undang No. 7545 (Siber Guvenlik Kanunu, Lembaran Negara 19 Mar 2025) Pasal 16(6) menetapkan pidana penjara 8-12 tahun khusus untuk serangan siber terhadap elemen kekuatan nasional Turki di ruang siber (dan 10-15 tahun untuk penyebaran/penjualan data hasil serangan), terpisah dari akses tidak sah umum dalam KUHP Turki (TCK) Pasal 243.",
-        "source_url": "https://www.resmigazete.gov.tr/eskiler/2025/03/20250319.pdf",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Turki"
   },
   {
     "country_code": "UG",
     "slug": "Uganda",
     "name_en": "Uganda",
-    "name_id": "Uganda",
-    "legal_notes": []
+    "name_id": "Uganda"
   },
   {
     "country_code": "AE",
     "slug": "United-Arab-Emirates",
     "name_en": "United Arab Emirates",
-    "name_id": "Uni Emirat Arab",
-    "legal_notes": []
+    "name_id": "Uni Emirat Arab"
   },
   {
     "country_code": "GB",
     "slug": "United-Kingdom",
     "name_en": "United Kingdom",
-    "name_id": "Inggris",
-    "legal_notes": [
-      {
-        "law_name": "United Kingdom",
-        "summary_en": "The Computer Misuse Act 1990 criminalizes unauthorized access and computer modification with no statutory good-faith security research exemption; researchers rely on explicit VDP authorization and prosecutorial discretion.",
-        "summary_id": "Computer Misuse Act 1990 mengkriminalisasi akses dan modifikasi komputer tanpa izin tanpa pengecualian undang-undang bagi riset keamanan iktikad baik; peneliti bergantung pada otorisasi VDP eksplisit dan diskresi penuntutan.",
-        "source_url": "https://www.legislation.gov.uk/ukpga/1990/18/contents",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Inggris"
   },
   {
     "country_code": "US",
     "slug": "United-States",
     "name_en": "United States",
-    "name_id": "Amerika Serikat",
-    "legal_notes": [
-      {
-        "law_name": "United States",
-        "summary_en": "The Computer Fraud and Abuse Act criminalizes unauthorized access, while DOJ Justice Manual 9-48.000 (May 2022) directs federal prosecutors to decline prosecution for good-faith security research, though it is internal charging guidance rather than a binding legal defense.",
-        "summary_id": "CFAA mengkriminalisasi akses tidak sah, sementara Justice Manual DOJ 9-48.000 (Mei 2022) mengarahkan jaksa federal untuk menolak penuntutan terhadap riset keamanan iktikad baik, meski bersifat panduan internal penuntutan dan bukan pembelaan hukum yang mengikat.",
-        "source_url": "https://www.justice.gov/jm/jm-9-48000-computer-fraud",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Amerika Serikat"
   },
   {
     "country_code": "UY",
     "slug": "Uruguay",
     "name_en": "Uruguay",
-    "name_id": "Uruguay",
-    "legal_notes": []
+    "name_id": "Uruguay"
   },
   {
     "country_code": "UZ",
     "slug": "Uzbekistan",
     "name_en": "Uzbekistan",
-    "name_id": "Uzbekistan",
-    "legal_notes": []
+    "name_id": "Uzbekistan"
   },
   {
     "country_code": "VU",
     "slug": "Vanuatu",
     "name_en": "Vanuatu",
-    "name_id": "Vanuatu",
-    "legal_notes": []
+    "name_id": "Vanuatu"
   },
   {
     "country_code": "VE",
     "slug": "Venezuela",
     "name_en": "Venezuela",
-    "name_id": "Venezuela",
-    "legal_notes": []
+    "name_id": "Venezuela"
   },
   {
     "country_code": "VN",
     "slug": "Vietnam",
     "name_en": "Vietnam",
-    "name_id": "Vietnam",
-    "legal_notes": []
+    "name_id": "Vietnam"
   },
   {
     "country_code": "YE",
     "slug": "Yemen",
     "name_en": "Yemen",
-    "name_id": "Yaman",
-    "legal_notes": []
+    "name_id": "Yaman"
   },
   {
     "country_code": "ZM",
     "slug": "Zambia",
     "name_en": "Zambia",
-    "name_id": "Zambia",
-    "legal_notes": []
+    "name_id": "Zambia"
   },
   {
     "country_code": "ZW",
     "slug": "Zimbabwe",
     "name_en": "Zimbabwe",
-    "name_id": "Zimbabwe",
-    "legal_notes": []
+    "name_id": "Zimbabwe"
   },
   {
     "country_code": "GLOBAL",
     "slug": "global",
     "name_en": "Global & Multi-Country Programs",
-    "name_id": "Program Global & Lintas Negara",
-    "legal_notes": [
-      {
-        "law_name": "Balkans and Eastern Europe",
-        "summary_en": "Countries across Eastern Europe and the Balkans party to the Budapest Convention criminalize unauthorized computer access and typically lack specific ethical hacking safe harbor legislation.",
-        "summary_id": "Negara-negara di Eropa Timur dan Balkan yang menjadi pihak dalam Konvensi Budapest mengkriminalisasi akses komputer tanpa izin dan umumnya tidak memiliki undang-undang safe harbor peretasan etis yang spesifik.",
-        "source_url": "https://www.coe.int/en/web/cybercrime/the-budapest-convention",
-        "last_checked": "2026-12-08"
-      },
-      {
-        "law_name": "San Marino",
-        "summary_en": "San Marino penalizes unauthorized access to protected systems under Article 182-bis and lacks an established public vulnerability disclosure framework.",
-        "summary_id": "San Marino menghukum akses tanpa izin ke sistem dilindungi berdasarkan Pasal 182-bis dan tidak memiliki kerangka kerja pengungkapan kerentanan publik yang mapan.",
-        "source_url": "https://www.consigliograndeegenerale.sm/on-line/documento17134228.html",
-        "last_checked": "2026-12-08"
-      },
-      {
-        "law_name": "Tajikistan",
-        "summary_en": "Tajikistan criminalizes illegal access to computer systems under Article 298 of the Criminal Code and lacks published public vulnerability disclosure programs or official researcher channels.",
-        "summary_id": "Tajikistan mengkriminalisasi akses ilegal ke sistem komputer berdasarkan Pasal 298 KUHP dan tidak memiliki program pengungkapan kerentanan publik atau saluran peneliti resmi.",
-        "source_url": "https://www.coe.int/en/web/octopus/-/tajikist-1",
-        "last_checked": "2026-12-08"
-      },
-      {
-        "law_name": "Global",
-        "summary_en": "Corporate vulnerability disclosure safe harbor terms do not override national cybercrime legislation outside the defined scope of a program.",
-        "summary_id": "Ketentuan safe harbor pengungkapan kerentanan perusahaan tidak mengesampingkan undang-undang kejahatan siber nasional di luar cakupan program yang ditentukan.",
-        "source_url": "https://nacta.gov.pk/wp-content/uploads/2017/08/Prevention-of-Electronic-Crimes-Act-2016.pdf",
-        "last_checked": "2026-12-08"
-      },
-      {
-        "law_name": "Cuba Targets",
-        "summary_en": "National legal frameworks categorize unauthorized scanning and testing as security incidents carrying high risk.",
-        "summary_id": "Kerangka hukum nasional mengkategorikan pemindaian dan pengujian tanpa izin sebagai insiden keamanan berisiko tinggi.",
-        "source_url": "https://www.gacetaoficial.gob.cu/es/resolucion-105-de-2021-de-ministerio-de-comunicaciones",
-        "last_checked": "2026-12-08"
-      },
-      {
-        "law_name": "Puerto Rico Targets",
-        "summary_en": "United States federal computer crime statutes apply in the absence of public VDP frameworks.",
-        "summary_id": "Undang-undang kejahatan komputer federal Amerika Serikat berlaku dengan ketiadaan kerangka kerja VDP publik.",
-        "source_url": "https://uscode.house.gov/us/usc/t18/s1030/",
-        "last_checked": "2026-12-08"
-      },
-      {
-        "law_name": "Guatemala Targets",
-        "summary_en": "National legislation protects security research only when predefined by formal written contract or legal convenio.",
-        "summary_id": "Undang-undang nasional melindungi penelitian keamanan hanya jika ditentukan sebelumnya oleh kontrak tertulis formal atau convenio hukum.",
-        "source_url": "https://www.congreso.gob.gt/noticias_congreso/17514/2026/4",
-        "last_checked": "2026-12-08"
-      },
-      {
-        "law_name": "CERT.ao",
-        "summary_en": "CERT.ao operates under Angola's National Cybersecurity Centre framework established by Presidential Decree 263/25, governing authorized incident reporting.",
-        "summary_id": "CERT.ao beroperasi di bawah kerangka Pusat Keamanan Siber Nasional Angola yang ditetapkan oleh Keputusan Presiden 263/25.",
-        "source_url": "https://lex.ao/docs/presidente-da-republica/2025/decreto-presidencial-n-o-263-25-de-10-de-dezembro/",
-        "last_checked": "2026-12-08"
-      }
-    ]
+    "name_id": "Program Global & Lintas Negara"
   }
 ]

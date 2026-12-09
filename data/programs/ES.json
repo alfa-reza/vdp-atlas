@@ -395,8 +395,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor (reporting does not exempt anyone from applicable law)",
-      "id": "⚠️ Scope Spanyol; kebijakan mencakup organisasi dan peneliti Spanyol serta produk ICS/IT/IoT Spanyol; peneliti asing tidak dibahas eksplisit, tanpa safe harbor. CNA (Root CNA untuk ICS Spanyol) dengan penetapan CVE dan Hall of Fame program CVE; koordinasi produk, bukan izin menguji situs pemerintah; incidents@incibe-cert.es"
+      "en": "⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor stated.",
+      "id": "⚠️ Scope Spanyol; kebijakan mencakup organisasi dan peneliti Spanyol serta produk ICS/IT/IoT Spanyol; peneliti asing tidak dibahas eksplisit, tanpa safe harbor tertulis. CNA (Root CNA untuk ICS Spanyol) dengan penetapan CVE dan Hall of Fame program CVE; koordinasi produk, bukan izin menguji situs pemerintah; incidents@incibe-cert.es."
     }
   },
   {

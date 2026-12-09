@@ -31,8 +31,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still \"operational draft v0.9\"; confirm final go-live before testing; scanner output without working PoC out of scope; national regulatory standards apply",
-      "id": "halaman pengakuan publik dijanjikan; ack <=72 jam, triase <=7 hari, disclosure terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih \"operational draft v0.9\"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar scope; standar regulasi nasional berlaku"
+      "en": "Public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still \"operational draft v0.9\"; confirm final go-live before testing; scanner output without working PoC out of scope.",
+      "id": "Halaman pengakuan publik dijanjikan; ack <=72 jam, triase <=7 hari, pengungkapan terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih \"operational draft v0.9\"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar cakupan."
     }
   },
   {

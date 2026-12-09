@@ -10,7 +10,7 @@
   Kredit atas permintaan ("glad to credit you"); akui ≤5 hari kerja; cakupan sempit (situs/sistem sendiri; sistem klien diteruskan)
 
 - [**VNG Security Response Center / Zalo**](https://vsrc.vng.com.vn/responsible-disclosure/) · `vsrc@vng.com.vn` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/VI
-  HoF lama (halaman Zalo lama; verifikasi ulang live); terotorisasi di bawah Cybersecurity Law Vietnam termasuk anti-circumvention dan pengecualian ToS/AUP; disclosure ≥90 hari; cakupan: seluruh aset digital VNG.
+  HoF lama (halaman Zalo lama; verifikasi ulang langsung); safe harbor eksplisit tertulis di kebijakan; pengungkapan ≥90 hari; cakupan: seluruh aset digital VNG.
 
 ## Kontak pelaporan pasif (3)
 

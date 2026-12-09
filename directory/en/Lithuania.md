@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**NKSC / CERT-LT**](https://www.nksc.lt/pranesti-spraga.html) · `cert@nksc.lt` · **Safe harbor:** Explicit · EN/LT
-  Open to international researchers. Lithuania legalizes responsible disclosure (Cybersecurity Law KSĮ): search for flaws lawfully, report to NKSC and the affected organisation within 24 hours of starting research, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed.
+  Open to international researchers. National CVD channel: report vulnerabilities to NKSC and the affected organisation within 24 hours, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed.
 
 ## Passive reporting channels (2)
 

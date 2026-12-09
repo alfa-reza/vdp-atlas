@@ -7,7 +7,7 @@
 ## National government (1)
 
 - [**CERT-EE / RIA**](https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee) · `cert@cert.ee` · **Safe harbor:** None · EN/ET
-  Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (NIS2, ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/researcher protection) live before active testing.
+  Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/safe harbor) live before active testing.
 
 ## Companies & platforms (1)
 
@@ -15,7 +15,7 @@
   VulTax bug bounty program featuring explicit safe harbor terms and researcher thanks.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "Full safe harbor (bugbounty.fyi): If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks."
+  - **Safe harbor quote:** "If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks."
 
   </details>
 

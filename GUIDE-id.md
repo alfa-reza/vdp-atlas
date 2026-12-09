@@ -2,8 +2,8 @@
 
 [Kembali ke Beranda (ID)](README-id.md) · [English Version](GUIDE.md) · [Direktori Indonesia](directory/id/Indonesia.md) · [Daftar Do-Not-Test](directory/do-not-test-id.md)
 
-> [!CAUTION]
-> **Bukan nasihat hukum dan bukan izin menguji.** Informasi di **Worldwide VDP** hanyalah ringkasan dari halaman publik. Selalu baca **kebijakan resmi terbaru** sebelum menguji sistem apa pun.
+> [!NOTE]
+> Selalu baca **kebijakan resmi terbaru** langsung di situs organisasi sebelum menguji sistem apa pun.
 
 ## Cek Cepat 30 Detik: Bolehkah Target Ini Diuji?
 
@@ -14,31 +14,27 @@ flowchart TD
     B -- Tidak --> C{Hanya kontak pelaporan pasif?}
     C -- Ya --> PASSIVE[Temuan pasif saja: JANGAN memindai aktif]
     C -- Tidak --> D{Safe Harbor = Eksplisit?}
-    D -- Ya --> E{Perlu cek langsung?}
-    E -- Tidak --> GO[Baca scope resmi + hukum lokal, uji sesuai aturan]
-    E -- Ya --> CHECK[Buka halaman resmi di browser dulu sebelum menguji]
-    D -- "Parsial / Tidak ada / Belum diketahui" --> PERM[Minta izin tertulis dulu atau laporkan temuan pasif saja]
+    D -- Ya --> GO[Buka halaman resmi, baca sendiri aturan & scope terbaru, lalu uji sesuai scope]
+    D -- "Parsial / Tidak ada / Belum diketahui" --> PERM[Baca langsung halaman resmi; minta izin tertulis dulu atau laporkan temuan pasif saja]
 ```
 
 > [!WARNING]
-> **Kontak pelaporan pasif (`security.txt` atau email CSIRT tanpa halaman VDP) BUKAN izin pengujian.** Jangan memindai atau mengeksploitasi target tersebut; laporkan hanya kerentanan yang ditemukan secara tidak sengaja, dan selalu cek bagian **Konteks Hukum** di masing-masing file negara pada [`directory/id/`](directory/id/).
+> **Kontak pelaporan pasif (`security.txt` atau email CSIRT tanpa halaman VDP) BUKAN izin pengujian.** Jangan memindai atau mengeksploitasi target tersebut; laporkan hanya kerentanan yang ditemukan secara tidak sengaja.
 
 ---
 
 ## Kamus Label Direktori
 
 ### 1. Status *Safe Harbor*
-| Label | Arti | Apa yang Sebaiknya Dilakukan? |
+| Label | Apa yang Dinyatakan Organisasi Secara Publik | Apa yang Sebaiknya Dilakukan? |
 |---|---|---|
-| **Eksplisit** | Kebijakan resmi menyatakan tidak menuntut hukum atau mengizinkan riset beriktikad baik sesuai aturan | Tetap baca ruang lingkup (*scope*) dan larangan di halaman resmi sebelum mulai |
-| **Parsial** | Izin terbatas/bersyarat (misalnya khusus lingkungan *dev* lokal, atau syarat platform bersyarat) | Uji hanya di batas syarat yang tertulis; jangan berasumsi izin penuh |
-| **Tidak ada** | Tidak ditemukan jaminan tertulis bebas penuntutan hukum | **Jangan pindai aktif.** Kirim temuan pasif saja atau minta izin tertulis terlebih dulu |
-| **Belum diketahui** | Belum bisa dipastikan otomatis dari halaman kebijakan | Perlakukan sebagai **Tidak ada** sampai Anda membaca halaman resminya sendiri |
+| **Eksplisit** | Halaman resmi menyatakan *safe harbor* atau izin pengujian beriktikad baik secara tertulis | Buka halaman resmi, baca sendiri ruang lingkup (*scope*) serta aturannya sebelum mulai |
+| **Parsial** | Halaman resmi menyatakan ketentuan bersyarat atau cakupan terbatas (mis. khusus instans lokal) | Baca syarat langsung di situs program; uji hanya dalam batas yang dinyatakan |
+| **Tidak ada** | Tidak ada pernyataan *safe harbor* di halaman resmi | **Jangan memindai aktif.** Kirim temuan pasif saja atau minta izin tertulis terlebih dulu |
+| **Belum diketahui** | Belum terkonfirmasi dari halaman kebijakan publik yang dapat dibaca | Buka halaman resminya sendiri dan baca seluruh aturannya sebelum bertindak |
 
-### 2. Status Verifikasi & Apresiasi
-- **Entri reguler:** Sudah diperiksa terhadap tautan resmi melalui audit AI + QA; tetap baca halaman asli karena kebijakan bisa berubah sewaktu-waktu.
-- **`Perlu cek langsung`:** Pengecekan otomatis terhalang JS, proteksi bot, *rate limit*, atau halaman bermasalah. Wajib buka dan verifikasi langsung di browser.
-- **Imbalan (`Berbayar` / `Suvenir / poin` / `Imbalan opsional`):** Hadiah yang ditawarkan program bila tersedia; tanpa label imbalan berarti VDP non-hadiah atau kontak pasif.
+### 2. Apresiasi & Metadata
+- **Imbalan (`Berbayar` / `Suvenir / poin` / `Imbalan opsional`):** Hadiah yang ditawarkan program bila dinyatakan secara publik; tanpa label imbalan berarti VDP non-hadiah atau kontak pasif.
 - **Pengakuan:** Kredit publik seperti `Hall of Fame`, `Ucapan terima kasih`, `Surat apresiasi`, `Sertifikat`, `Kredit CVE`, `Papan peringkat`, `Suvenir`, atau `Opsional`.
 - **Bahasa Laporan (`ID`, `EN`, dll.):** Kode bahasa yang diterima dalam laporan, bukan syarat kewarganegaraan pelapor. Pembatasan peserta (mis. wajib KTP/NIK atau khusus mahasiswa) dicantumkan terpisah pada **Batasan**.
 

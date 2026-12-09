@@ -432,8 +432,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "⚠️ official \"Melding vermoeden kwetsbaarheid\" page exists, but its safe-harbor wording is defective; it literally states legal consequences WILL in principle be attached to a report (the word \"geen\"/\"no\" appears missing) and warns that even the slightest suspicion should stop further searching because of computer-trespass liability (Art. 138ab Dutch Penal Code). Treat as passive-only until the province clarifies the wording; do not actively test. A fitting token of appreciation is offered; name mention on consent; contact back ≤48 office hours",
-      "id": "⚠️ halaman resmi \"Melding vermoeden kwetsbaarheid\" ada, tetapi redaksi safe harbor-nya cacat; secara harfiah menyatakan konsekuensi hukum PADA PRINSIPNYA akan dikaitkan dengan laporan (kata \"geen\"/\"tidak ada\" tampaknya hilang) dan memperingatkan agar pada kecurigaan sekecil apa pun berhenti mencari karena tanggung jawab computervredebreuk (Pasal 138ab KUHP Belanda). Perlakukan pasif saja sampai provinsi mengklarifikasi redaksi; jangan uji aktif. Tanda apresiasi yang pantas ditawarkan; nama disebut atas persetujuan; kontak balik ≤48 jam kantor"
+      "en": "⚠️ Official \"Melding vermoeden kwetsbaarheid\" page exists, but its safe-harbor wording appears defective/unclear (read the live page directly before acting); treat as passive-only until clarified. A fitting token of appreciation is offered; name mention on consent; contact back ≤48 office hours.",
+      "id": "⚠️ Halaman resmi \"Melding vermoeden kwetsbaarheid\" ada, tetapi redaksi safe harbor-nya tampak cacat/tidak jelas (baca langsung halaman resminya sebelum bertindak); perlakukan pasif saja sampai diklarifikasi. Tanda apresiasi ditawarkan; nama disebut atas persetujuan; kontak balik ≤48 jam kantor."
     }
   },
   {
@@ -579,8 +579,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "official responsible-disclosure page: explicit commitment to take no legal action (Dutch Public Prosecution Service caveat); gift rewards; contributor naming; assessment ≤3 days",
-      "id": "halaman responsible disclosure resmi: komitmen eksplisit tidak mengambil tindakan hukum (caveat Openbaar Ministerie Belanda); reward gift; penyebutan kontributor; penilaian ≤3 hari"
+      "en": "Official responsible-disclosure page: explicit safe harbor stated in policy; gift rewards; contributor naming; assessment ≤3 days.",
+      "id": "Halaman responsible disclosure resmi: safe harbor eksplisit tertulis di kebijakan; imbalan hadiah; penyebutan kontributor; penilaian ≤3 hari."
     }
   },
   {
@@ -1054,8 +1054,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "official responsible-disclosure page; explicit safe harbor (Public Prosecution Service retains its own right to prosecute); discretionary reward based on severity/risk/quality; finder named on request; response 5 workdays; automated scanning is not invited; confirm exact wording directly in a browser",
-      "id": "halaman responsible disclosure resmi; safe harbor eksplisit (Openbaar Ministerie tetap berhak menuntut sendiri); reward diskresioner berdasarkan keparahan/risiko/kualitas; penemu disebut atas permintaan; respons 5 hari kerja; scan otomatis bukan undangan; konfirmasi redaksi persis langsung di browser"
+      "en": "Official responsible-disclosure page; explicit safe harbor stated in policy; discretionary reward based on severity/risk/quality; finder named on request; response 5 workdays; automated scanning is not invited; confirm exact wording directly in a browser.",
+      "id": "Halaman responsible disclosure resmi; safe harbor eksplisit tertulis di kebijakan; reward diskresioner berdasarkan keparahan/risiko/kualitas; penemu disebut atas permintaan; respons 5 hari kerja; scan otomatis bukan undangan; konfirmasi redaksi persis langsung di browser."
     }
   },
   {
@@ -1127,8 +1127,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "official security page: commitment to take no legal steps (Public Prosecution Service caveat); discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays",
-      "id": "halaman security resmi: komitmen tidak mengambil langkah hukum (caveat Openbaar Ministerie); reward diskresioner per kasus (staf & mahasiswa HR dikecualikan dari reward); penemu disebut atas permintaan; respons ≤5 hari kerja"
+      "en": "Official security page: explicit safe harbor stated in policy; discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays.",
+      "id": "Halaman keamanan resmi: safe harbor eksplisit tertulis di kebijakan; reward diskresioner per kasus (staf & mahasiswa HR dikecualikan dari reward); penemu disebut atas permintaan; respons ≤5 hari kerja."
     }
   },
   {
@@ -1223,7 +1223,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Hall of Fame page acknowledging responsible disclosure reporters without explicit policy safe harbor text on the subpage.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -1346,8 +1346,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "official staff page \"Report vulnerabilities in the systems\" with downloadable policy (EN PDF: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); conditional safe harbor (no legal action unless obliged by law); finder may be named in coverage; response 5 days; the leidenuniv.nl security.txt is reported expired; the staff page and policy PDF remain live",
-      "id": "halaman staf resmi \"Report vulnerabilities in the systems\" dengan kebijakan yang dapat diunduh (PDF EN: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); safe harbor bersyarat (tidak ada tindakan hukum kecuali wajib oleh hukum); penemu bisa disebut di pemberitaan; respons 5 hari; security.txt leidenuniv.nl dilaporkan kedaluwarsa; halaman staf dan PDF kebijakan tetap hidup"
+      "en": "Official staff page \"Report vulnerabilities in the systems\" with downloadable policy (EN PDF: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); conditional safe harbor stated in policy; finder may be named in coverage; response 5 days; the leidenuniv.nl security.txt is reported expired; the staff page and policy PDF remain live.",
+      "id": "Halaman staf resmi \"Report vulnerabilities in the systems\" dengan kebijakan yang dapat diunduh (PDF EN: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); safe harbor bersyarat tertulis di kebijakan; penemu bisa disebut di pemberitaan; respons 5 hari; security.txt leidenuniv.nl dilaporkan kedaluwarsa; halaman staf dan PDF kebijakan tetap hidup."
     }
   },
   {
@@ -1699,7 +1699,7 @@
       "email"
     ],
     "safe_harbor": "unknown",
-    "safe_harbor_evidence": "Official policy URL unverified on main domain; directory listings suggest full safe harbor.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
@@ -2248,7 +2248,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "Tiered Hall of Fame page for coordinated vulnerability disclosure reporters.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -2406,8 +2406,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "official responsible-disclosure page; no legal action for compliant reports (the Public Prosecution Service retains its own right to prosecute); Hall of Fame after a valid, serious report; very busy HoF (115+ entries), competitive; response ≤3 workdays; not an invitation for active scanning; detailed out-of-scope list (404s, clickjacking, SPF/DKIM/DMARC, outdated versions without PoC); \"beg bounty\" reports are not processed",
-      "id": "halaman responsible disclosure resmi; tidak ada tindakan hukum untuk laporan yang patuh (Openbaar Ministerie tetap berhak menuntut sendiri); Hall of Fame setelah laporan valid dan serius; HoF sangat ramai (115+ entri), kompetitif; respons ≤3 hari kerja; bukan undangan scan aktif; daftar out-of-scope rinci (404, clickjacking, SPF/DKIM/DMARC, versi usang tanpa PoC); laporan \"beg bounty\" tidak diproses"
+      "en": "Official responsible-disclosure page; explicit safe harbor stated in policy; Hall of Fame after a valid, serious report; very busy HoF (115+ entries), competitive; response ≤3 workdays; not an invitation for active scanning; detailed out-of-scope list (404s, clickjacking, SPF/DKIM/DMARC, outdated versions without PoC); \"beg bounty\" reports are not processed.",
+      "id": "Halaman responsible disclosure resmi; safe harbor eksplisit tertulis di kebijakan; Hall of Fame setelah laporan valid dan serius; HoF sangat ramai (115+ entri), kompetitif; respons ≤3 hari kerja; bukan undangan scan aktif; daftar out-of-scope rinci (404, clickjacking, SPF/DKIM/DMARC, versi usang tanpa PoC); laporan \"beg bounty\" tidak diproses."
     }
   },
   {
@@ -2916,8 +2916,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Coordinated vulnerability disclosure policy with prosecutor caveat and Hall of Fame.",
-      "id": "Kebijakan pengungkapan kerentanan terkoordinasi dengan catatan jaksa penuntut dan Hall of Fame."
+      "en": "Coordinated vulnerability disclosure policy with partial safe harbor stated on page and Hall of Fame.",
+      "id": "Kebijakan pengungkapan kerentanan terkoordinasi dengan safe harbor parsial tertulis di halaman dan Hall of Fame."
     }
   },
   {

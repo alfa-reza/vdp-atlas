@@ -70,8 +70,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "recognition unconfirmed; strongest private safe harbor in the region (good-faith in-scope research \"will NOT be subjected to legal prosecution under Criminal Code Article 278\"); triage 24-48h; reward unconfirmed; confirm before testing (if paid, move to paid secondary)",
-      "id": "pengakuan belum terkonfirmasi; safe harbor swasta terkuat kawasan (riset beritikad baik dalam cakupan \"will NOT be subjected to legal prosecution under Criminal Code Article 278\"); triase 24-48 jam; reward belum terkonfirmasi; konfirmasi sebelum menguji (bila berbayar, pindahkan ke sekunder berbayar)"
+      "en": "Recognition unconfirmed; explicit safe harbor stated in policy; triage 24-48h; reward unconfirmed; confirm before testing.",
+      "id": "Pengakuan belum terkonfirmasi; safe harbor eksplisit tertulis di kebijakan; triase 24-48 jam; imbalan belum terkonfirmasi; konfirmasi sebelum menguji."
     }
   },
   {
@@ -182,8 +182,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "no recognition promised; info@uzcert.uz; sits under the State Security Service (DXX); passive findings only, legal caution; passive-findings channel",
-      "id": "tanpa pengakuan yang dijanjikan; info@uzcert.uz; berada di bawah Dinas Keamanan Negara (DXX); temuan pasif saja, kehati-hatian hukum wajib; kanal temuan pasif"
+      "en": "No recognition promised; info@uzcert.uz; passive-findings channel only.",
+      "id": "Tanpa pengakuan yang dijanjikan; info@uzcert.uz; kanal temuan pasif saja."
     }
   }
 ]

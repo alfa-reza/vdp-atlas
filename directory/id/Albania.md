@@ -7,7 +7,7 @@
 ## Pemerintah pusat (1)
 
 - [**AKSK**](https://www.aksk.gov.al) · `info@aksk.gov.al` · **Safe harbor:** Tidak ada · SQ/EN
-  Terbuka untuk peneliti internasional. Koordinator CVD nasional di bawah UU 25/2024 (Politika CVD disahkan Urdher 317, 3 Nov 2025): menerima laporan kerentanan dari peneliti keamanan, melindungi anonimitas pelapor, mengoordinasikan dengan pemilik produk/sistem, disclosure publik hanya setelah mitigasi; tanpa safe harbor; pelaporan tidak membebaskan siapa pun dari hukum Albania, bukti non-agresif saja.
+  Terbuka untuk peneliti internasional. Koordinator CVD nasional: menerima laporan kerentanan, melindungi anonimitas pelapor, mengoordinasikan dengan pemilik produk/sistem, pengungkapan publik hanya setelah mitigasi; tanpa safe harbor tertulis; bukti non-agresif saja.
 
 ## Kontak pelaporan pasif (1)
 

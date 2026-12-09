@@ -163,7 +163,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "get written permission before active testing",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],

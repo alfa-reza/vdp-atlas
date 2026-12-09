@@ -14,7 +14,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**NANS Information Security Center**](https://www.nans.gov.sy/en/department/information_security_center) (AR/EN) - Syrian government network agency; it sells security scanning/pen-testing services and runs an incident centre, not a VDP. No disclosure policy or safe harbour. Wartime and legal-risk caution: contact only, never test. CyberSyria is the only Syrian entry with a written policy.
+- [**NANS Information Security Center**](https://www.nans.gov.sy/en/department/information_security_center) (AR/EN) - Syrian government network agency; it sells security scanning/pen-testing services and runs an incident centre, not a VDP. No disclosure policy or safe harbor. Contact only, never test.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

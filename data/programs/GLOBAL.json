@@ -546,7 +546,7 @@
       "form"
     ],
     "safe_harbor": "unknown",
-    "safe_harbor_evidence": "Bugcrowd engagement page requires login to view full brief and safe harbor badge status.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],

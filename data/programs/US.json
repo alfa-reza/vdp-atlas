@@ -90,7 +90,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "AmTrust will not recommend or pursue legal action directly related to your research of the security vulnerability (verified on updated PDF amtrustfinancial.com/AmtrustFinancial/files/95/959245bc-4b85-4e7b-8403-79f6468ec672.pdf).",
+    "safe_harbor_evidence": "AmTrust will not recommend or pursue legal action directly related to your research of the security vulnerability.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -236,7 +236,7 @@
       "portal"
     ],
     "safe_harbor": "partial",
-    "safe_harbor_evidence": "Intigriti program brief (app.intigriti.com/programs/booksy/booksyvdp/detail) lacks the 'Safe harbour for researchers is applied' badge and holds researchers liable for unauthorized disclosure of Confidential Information.",
+    "safe_harbor_evidence": "Intigriti program brief does not display the 'Safe harbour for researchers is applied' badge; confidentiality terms apply.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -572,8 +572,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Hall of Fame plus swag and written commendation letter; FERPA education data considerations apply.",
-      "id": "Hall of Fame ditambah cendera mata dan surat penghargaan tertulis; pertimbangan data pendidikan FERPA berlaku."
+      "en": "Hall of Fame plus swag and written commendation letter; student/education data platform.",
+      "id": "Hall of Fame ditambah cendera mata dan surat penghargaan tertulis; platform data pendidikan/siswa."
     }
   },
   {
@@ -644,8 +644,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit CFAA authorization, DMCA exemption and no legal action for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90-120 days. The published email is misspelled \"secruity@\" on the official page.",
-      "id": "Cakupan *.cuyahogacounty.us dan *.cuyahogacounty.gov; pengecualian efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (cakupan diperbarui 5/12/2026). Otorisasi CFAA eksplisit, pengecualian DMCA, dan tidak ada tindakan hukum untuk riset iktikad baik. County mengakui pelapor pertama kerentanan unik bila laporan memicu perubahan kode/konfigurasi. Tidak ada bug bounty. Laporan anonim diperbolehkan; konfirmasi 3 hari kerja; pengungkapan terkoordinasi 90-120 hari. Email resmi salah ketik \"secruity@\" di halaman resmi."
+      "en": "Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit safe harbor stated in policy for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90-120 days. The published email is misspelled \"secruity@\" on the official page.",
+      "id": "Cakupan *.cuyahogacounty.us dan *.cuyahogacounty.gov; pengecualian efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (cakupan diperbarui 5/12/2026). Safe harbor eksplisit tertulis di kebijakan untuk riset iktikad baik. County mengakui pelapor pertama kerentanan unik bila laporan memicu perubahan kode/konfigurasi. Tidak ada bug bounty. Laporan anonim diperbolehkan; konfirmasi 3 hari kerja; pengungkapan terkoordinasi 90-120 hari. Email resmi salah ketik \"secruity@\" di halaman resmi."
     }
   },
   {
@@ -1028,7 +1028,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No explicit safe harbor legal waiver or non-prosecution pledge provided.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -1140,7 +1140,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (IOWA_SOS_VDP_Policy.pdf).",
+    "safe_harbor_evidence": "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy.",
     "recognition": [
       "thanks"
     ],
@@ -1622,8 +1622,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. the official NH Secretary of State homepage links a \"Vulnerability Disclosure Program\" (Happening Now section); statutory basis HB 626 / RSA 652:23 II (effective 15 Jul 2025) requires the SOS to run a public vulnerability-disclosure program for election IT systems (incl. the voter-registration database) following CISA guidance, overseen by the RSA 21-R:16 cybersecurity advisory committee. Open the homepage in a browser to locate the direct VDP URL before any testing; recognition unverified",
-      "id": "Terbuka untuk peneliti internasional. beranda resmi NH Secretary of State menautkan \"Vulnerability Disclosure Program\" (bagian Happening Now); dasar hukum HB 626 / RSA 652:23 II (efektif 15 Jul 2025) mewajibkan SOS menjalankan program pengungkapan kerentanan publik untuk sistem TI pemilu (termasuk basis data registrasi pemilih) mengikuti panduan CISA, dengan pengawasan komite penasihat siber RSA 21-R:16. Buka beranda di browser untuk menemukan URL VDP langsung sebelum pengujian apa pun; pengakuan belum terverifikasi"
+      "en": "Open to international researchers. The official NH Secretary of State homepage links a \"Vulnerability Disclosure Program\" (Happening Now section) covering election IT systems (incl. the voter-registration database). Open the homepage in a browser to locate the direct VDP URL and read its live policy before any testing; recognition unverified.",
+      "id": "Terbuka untuk peneliti internasional. Beranda resmi NH Secretary of State menautkan \"Vulnerability Disclosure Program\" (bagian Happening Now) untuk sistem TI pemilu (termasuk basis data registrasi pemilih). Buka beranda di browser untuk menemukan URL VDP langsung dan membaca kebijakannya sebelum pengujian apa pun; pengakuan belum terverifikasi."
     }
   },
   {
@@ -1863,7 +1863,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy (Bugcrowd via bugbounty.fyi).",
+    "safe_harbor_evidence": "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy.",
     "recognition": [
       "none"
     ],
@@ -2021,8 +2021,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Good-faith research is authorized under the CFAA; PJM will not recommend or pursue legal action. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.",
-      "id": "Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Riset iktikad baik diotorisasi di bawah CFAA; PJM tidak akan merekomendasikan/menempuh tindakan hukum. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran."
+      "en": "Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Explicit safe harbor stated in policy for good-faith research. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.",
+      "id": "Organisasi transmisi regional sistem tenaga listrik. Cakupan: sistem PJM yang dapat diakses publik, termasuk www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Safe harbor eksplisit tertulis di kebijakan untuk riset iktikad baik. Embargo 180 hari; konfirmasi lima hari kerja; peneliti dapat diakui publik atas permintaan. Tidak ada pembayaran."
     }
   },
   {
@@ -2955,8 +2955,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. HackerOne VDP under BOD 20-01; GSA will not initiate or recommend law-enforcement/civil action for policy-compliant research; ack ≤2 workdays, patch commitment ≤90 days, 90-day confidentiality",
-      "id": "Terbuka untuk peneliti internasional. VDP HackerOne sesuai BOD 20-01, scope *.gsa.gov; kerahasiaan 90 hari"
+      "en": "Open to international researchers. HackerOne VDP for GSA systems; explicit safe harbor stated in policy; ack ≤2 workdays, patch commitment ≤90 days, 90-day confidentiality.",
+      "id": "Terbuka untuk peneliti internasional. VDP HackerOne untuk sistem GSA, scope *.gsa.gov; safe harbor eksplisit tertulis di kebijakan; kerahasiaan 90 hari."
     }
   },
   {
@@ -2990,8 +2990,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Open to international researchers. Bugcrowd VDP for internet-accessible NASA-managed systems; explicit Authorization + Safe Harbor (good-faith in-scope research deemed authorized under the CFAA, DMCA/ToS exempt); ack ≤3 workdays, 90-day confidentiality; public disclosure only with explicit NASA permission; no compensation beyond gratitude",
-      "id": "Terbuka untuk peneliti internasional. safe harbor beritikad baik (NASA tidak akan mengejar penuntutan CFAA/DMCA atas aktivitas dalam scope yang mematuhi aturan); terima kasih di halaman acknowledgments NASA"
+      "en": "Open to international researchers. Bugcrowd VDP for internet-accessible NASA-managed systems; explicit safe harbor stated in policy; ack ≤3 workdays, 90-day confidentiality; public disclosure only with explicit NASA permission; no compensation beyond gratitude.",
+      "id": "Terbuka untuk peneliti internasional. VDP Bugcrowd untuk sistem yang dikelola NASA; safe harbor eksplisit tertulis di kebijakan; terima kasih di halaman acknowledgments NASA."
     }
   },
   {
@@ -3013,7 +3013,7 @@
       "unknown"
     ],
     "safe_harbor": "unknown",
-    "safe_harbor_evidence": "No explicit safe harbor legal clause published on the Hall of Fame page.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],

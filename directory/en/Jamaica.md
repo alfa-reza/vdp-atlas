@@ -9,7 +9,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**JaCIRT**](https://www.cirt.gov.jm/form/report-an-incident) (EN) - National vulnerability-disclosure framework still being formed, legal protection still in legislation.
+- [**JaCIRT**](https://www.cirt.gov.jm/form/report-an-incident) (EN) - National vulnerability-disclosure portal under development, no safe harbor published.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

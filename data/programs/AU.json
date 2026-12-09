@@ -18,7 +18,7 @@
       "email"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "The program does not authorise or endorse anyone to perform penetration testing or hacking against our systems.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -199,7 +199,7 @@
       "portal"
     ],
     "safe_harbor": "partial",
-    "safe_harbor_evidence": "Bugcrowd brief lacks the Safe harbor badge and refers to Bugcrowd Standard Disclosure Terms and compliance with applicable laws.",
+    "safe_harbor_evidence": "Bugcrowd Standard Disclosure Terms apply; brief does not display the Safe Harbor badge.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -380,7 +380,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No formal legal safe harbor statement included in disclosure guidelines.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -704,7 +704,7 @@
       "portal"
     ],
     "safe_harbor": "partial",
-    "safe_harbor_evidence": "Listed as 'Partial safe harbor' on bugbounty.fyi; live Bugcrowd brief requires direct login/check.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -921,7 +921,7 @@
       "email"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No safe harbor or non-prosecution statement published in policy.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],

@@ -4,11 +4,6 @@
 
 **0 VDP & bounty aktif** · **1 kontak pasif** · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **Macau:** Undang-Undang Keamanan Siber Makau menetapkan pelaporan insiden wajib bagi operator infrastruktur kritis alih-alih saluran bug bounty kerentanan publik. ([Sumber resmi](https://bo.io.gov.mo/bo/i/2019/25/lei13.asp), dicek 2026-12-08)
-
 ## Kontak pelaporan pasif (1)
 
 > [!WARNING]

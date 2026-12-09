@@ -447,7 +447,7 @@
       "hackerone"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Gold Standard Safe Harbor; Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you.",
+    "safe_harbor_evidence": "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you.",
     "recognition": [
       "thanks"
     ],
@@ -1093,7 +1093,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "no published policy",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
@@ -1165,7 +1165,7 @@
       "unknown"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "no published policy",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],

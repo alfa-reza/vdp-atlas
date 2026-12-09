@@ -10,7 +10,7 @@
   No Hall of Fame promised; the written SLA response is the evidence; ack ≤3 days, assessment ≤10 days; scope: web, /api/v1, MCP server, OAuth, Android app, Telegram bot (@birinchishop_support); explicitly no paid bounty; ⚠️ never place real orders (the call center phones real people)
 
 - [**cdCTF.uz**](https://www.cdctf.uz/security) · **Safe harbor:** Explicit · EN/UZ
-  Recognition unconfirmed; strongest private safe harbor in the region (good-faith in-scope research "will NOT be subjected to legal prosecution under Criminal Code Article 278"); triage 24-48h; reward unconfirmed; confirm before testing (if paid, move to paid secondary)
+  Recognition unconfirmed; explicit safe harbor stated in policy; triage 24-48h; reward unconfirmed; confirm before testing.
 
 - [**EYWA Responsible Disclosure Policy (Alcyone Technologies)**](https://eywa.uz/legal/responsible-disclosure) · `security@eywa.uz` · **Safe harbor:** Explicit · **Recognition:** Letter, Thank-you credit · **Reward:** Discretionary reward · RU/IS/EN
   Policy edition 2026-04-01. Scope: eywa.uz and owned subdomains, web app, public APIs, mobile and Telegram clients, inference infrastructure; third-party integrations and customer systems excluded. Reports to security@eywa.uz. Safe harbor in section 8: no civil or other legal action for good-faith compliance, with exclusions for illegal acts, excess personal-data handling, extortion, DoS and premature public disclosure. Discretionary rewards only until a public bounty launches.
@@ -23,7 +23,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**UZCERT**](https://uzcert.uz/) (`info@uzcert.uz`) - Sits under the State Security Service (DXX); passive findings only, legal caution.
+- [**UZCERT**](https://uzcert.uz/) (`info@uzcert.uz`) - Passive-findings channel only.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

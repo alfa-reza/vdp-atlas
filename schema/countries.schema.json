@@ -1,31 +1,16 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Worldwide VDP Country Metadata & Legal Context",
+  "title": "Worldwide VDP Country Metadata",
   "type": "array",
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["country_code", "slug", "name_en", "name_id", "legal_notes"],
+    "required": ["country_code", "slug", "name_en", "name_id"],
     "properties": {
       "country_code": { "type": "string", "pattern": "^([A-Z]{2}|GLOBAL)$" },
       "slug": { "type": "string", "minLength": 1 },
       "name_en": { "type": "string", "minLength": 1 },
-      "name_id": { "type": "string", "minLength": 1 },
-      "legal_notes": {
-        "type": "array",
-        "items": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["law_name", "summary_en", "summary_id", "source_url", "last_checked"],
-          "properties": {
-            "law_name": { "type": "string", "minLength": 1 },
-            "summary_en": { "type": "string", "minLength": 1 },
-            "summary_id": { "type": "string", "minLength": 1 },
-            "source_url": { "type": "string", "pattern": "^https?://" },
-            "last_checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
-          }
-        }
-      }
+      "name_id": { "type": "string", "minLength": 1 }
     }
   }
 }

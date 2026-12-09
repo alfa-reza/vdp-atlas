@@ -72,8 +72,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, \"any vulnerability affecting users/servers\"; DDoS excluded. No SLA and no written legal protection; the bounty exists but active testing carries legal risk.",
-      "id": "ISP Irak. Cakupan: RCE, SQLi, akses sistem berkas tanpa batas, bypass autentikasi/otorisasi, XSS, CSRF aksi kritis, \"kerentanan apa pun yang memengaruhi pengguna/server\"; DDoS dikecualikan. Tanpa SLA dan tanpa perlindungan hukum tertulis; ada bounty tetapi pengujian aktif berisiko hukum."
+      "en": "Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, \"any vulnerability affecting users/servers\"; DDoS excluded. No SLA and no safe harbor stated.",
+      "id": "ISP Irak. Cakupan: RCE, SQLi, akses sistem berkas tanpa batas, bypass autentikasi/otorisasi, XSS, CSRF aksi kritis, \"kerentanan apa pun yang memengaruhi pengguna/server\"; DDoS dikecualikan. Tanpa SLA dan tanpa safe harbor tertulis."
     }
   },
   {

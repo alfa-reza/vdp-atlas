@@ -4,11 +4,6 @@
 
 **5 VDP & bounty aktif** · **3 kontak pasif** · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
 
-## Konteks Hukum
-
-> [!NOTE]
-> - **Tunisia:** Dekret-Undang No. 2022-54 tanggal 13 September 2022 mengkriminalisasi pelanggaran terkait sistem informasi dan komunikasi serta informasi palsu, yang menimbulkan risiko hukum untuk akses sistem atau penanganan data tanpa izin. ([Sumber resmi](https://jort.tn/view/journal-officiel/fr/2022/103/decret-loi-2022-54/), dicek 2026-12-08)
-
 ## Perusahaan & platform (5)
 
 - [**Idaraty Vulnerability Disclosure Program**](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) · **Safe harbor:** Eksplisit · FR/EN
@@ -32,8 +27,8 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**go2.tn**](https://www.go2.tn/security) (EN) - Hanya form kontak, email keamanan langsung tidak ditemukan; permukaan pemendek URL (open-redirect abuse, IDOR link, SSRF preview)
-- [**JORTIA**](https://jortia.tn/cgu) (FR/AR) - Pengakuan belum terverifikasi; ack 72 jam per snippet indeks; halaman kebijakan dirender JS; verifikasi live sebelum pengujian apa pun; ⚠️ décret-loi 2022-54 mengkriminalisasi akses tanpa otorisasi.
-- [**tunCERT / ANCS**](https://www.ancs.tn/fr/tuncert) (`incident@ancs.tn`, FR) - incident@ancs.tn / assistance@ancs.tn; ⚠️ décret-loi 2022-54; temuan pasif saja.
+- [**JORTIA**](https://jortia.tn/cgu) (FR/AR) - Pengakuan belum terverifikasi; konfirmasi 72 jam per cuplikan indeks; halaman kebijakan dirender JS; verifikasi langsung sebelum pengujian apa pun.
+- [**tunCERT / ANCS**](https://www.ancs.tn/fr/tuncert) (`incident@ancs.tn`, FR) - incident@ancs.tn / assistance@ancs.tn; temuan pasif saja.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

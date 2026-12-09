@@ -10,7 +10,7 @@
   Open to international researchers. Official CVD guideline (30 Sep 2026) for 7 listed BAMF sites; reports in German or English, PGP-encrypted to the security.txt address, reply ≤3 workdays; automated-tool findings require manual verification; no Hall of Fame stated; sensitive migration topic; minimal PoC, never touch user data.
 
 - [**BSI/CERT-Bund CVD**](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) · `vulnerability@bsi.bund.de` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/DE
-  Open to international researchers. BSI CVD guideline for German government systems: BSI promises not to pursue criminal charges for policy-compliant research; PoC + CWE + CVSS required (raw automated-scan reports invalid); feedback on every report, Hall of Fame/acknowledgment on request.
+  Open to international researchers. BSI CVD guideline for German government systems: encrypted CVD form; BSI acts as national CVD coordinator and trusted intermediary; explicit safe harbor stated in policy; PoC + CWE + CVSS required (raw automated-scan reports invalid); feedback on every report, Hall of Fame/acknowledgment on request.
 
 ## Subnational governments (14)
 
@@ -27,7 +27,7 @@
   HoF on request (high threshold); "we check reports immediately"
 
 - [**Main-Kinzig-Kreis**](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) · `it-sicherheit@mkk.de` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · DE
-  Thank-you on request, no Hall of Fame; official CVD guideline, explicitly unpaid (public-budget rules); promises no criminal steps for good-faith reports but states this is not a legal guarantee.
+  Thank-you on request, no Hall of Fame; official CVD guideline, explicitly unpaid; policy includes non-action wording for good-faith reports while stating it is not a binding guarantee.
 
 - [**Mainz**](https://mainz.de/cvd-meldung-von-schwachstellen) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · DE
   HoF with name/alias + reference; anonymous/pseudonymous allowed.

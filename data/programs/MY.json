@@ -92,7 +92,7 @@
       "portal"
     ],
     "safe_harbor": "none",
-    "safe_harbor_evidence": "No explicit safe harbor legal immunity text published.",
+    "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
     ],
@@ -141,8 +141,8 @@
     "source": "worldwide-vdp",
     "featured_beginner": false,
     "notes": {
-      "en": "discretionary recognition only; conditional safe harbor binds idataraya only, not third parties/law enforcement; ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live",
-      "id": "pengakuan hanya diskresioner; safe harbor bersyarat hanya mengikat idataraya, bukan pihak ketiga/penegak hukum; akui ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan live"
+      "en": "Discretionary recognition only; partial safe harbor stated in policy (read live policy for scope and third-party terms); ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live.",
+      "id": "Pengakuan hanya diskresioner; safe harbor bersyarat tertulis di kebijakan (baca kebijakan langsung untuk cakupan dan ketentuan pihak ketiga); konfirmasi ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan langsung."
     }
   },
   {
