@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Deterministic builder for VDP Atlas: compiles SQLite, human-scannable directory listings, and READMEs."""
+"""Deterministic builder for VDP Atlas: compiles human-scannable directory listings and READMEs."""
 import json
 import pathlib
 import re
-import sqlite3
 import sys
 from collections import defaultdict
 from urllib.parse import urlparse
@@ -159,109 +158,6 @@ def anchor_id(text: str) -> str:
     a = text.lower()
     a = re.sub(r"[^\w\s-]", "", a).strip()
     return re.sub(r"\s", "-", a)
-
-
-def build_sqlite(data_dir: pathlib.Path, out_path: pathlib.Path, programs: list, countries: list, dnt: list) -> None:
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    if out_path.exists():
-        out_path.unlink()
-    conn = sqlite3.connect(str(out_path))
-    cur = conn.cursor()
-
-    cur.executescript("""
-    CREATE TABLE countries (
-        country_code TEXT PRIMARY KEY,
-        slug TEXT NOT NULL,
-        name_en TEXT NOT NULL,
-        name_id TEXT NOT NULL
-    );
-
-    CREATE TABLE programs (
-        id TEXT PRIMARY KEY,
-        name TEXT NOT NULL,
-        country_code TEXT NOT NULL REFERENCES countries(country_code),
-        category TEXT NOT NULL,
-        official_url TEXT,
-        policy_url TEXT,
-        contact_url TEXT,
-        contact_email TEXT,
-        securitytxt_url TEXT,
-        pgp_key_url TEXT,
-        hall_of_fame_url TEXT,
-        domains_json TEXT NOT NULL,
-        channels_json TEXT NOT NULL,
-        safe_harbor TEXT NOT NULL,
-        safe_harbor_evidence TEXT,
-        recognition_json TEXT NOT NULL,
-        reward TEXT NOT NULL,
-        reward_details_en TEXT,
-        reward_details_id TEXT,
-        languages_json TEXT NOT NULL,
-        restriction_type TEXT,
-        restriction_en TEXT,
-        restriction_id TEXT,
-        source TEXT NOT NULL,
-        featured_beginner INTEGER NOT NULL,
-        notes_en TEXT NOT NULL,
-        notes_id TEXT NOT NULL
-    );
-
-    CREATE TABLE do_not_test (
-        id TEXT PRIMARY KEY,
-        entity TEXT NOT NULL,
-        country_code TEXT NOT NULL REFERENCES countries(country_code),
-        category TEXT NOT NULL,
-        summary_en TEXT NOT NULL,
-        summary_id TEXT NOT NULL,
-        source_url TEXT NOT NULL,
-        last_checked TEXT NOT NULL
-    );
-
-    CREATE INDEX idx_programs_country ON programs(country_code);
-    CREATE INDEX idx_programs_safe_harbor ON programs(safe_harbor);
-
-    CREATE INDEX idx_programs_source ON programs(source);
-    CREATE INDEX idx_programs_featured ON programs(featured_beginner);
-    CREATE INDEX idx_dnt_country ON do_not_test(country_code);
-    """)
-
-    for c in countries:
-        cur.execute(
-            "INSERT INTO countries (country_code, slug, name_en, name_id) VALUES (?, ?, ?, ?)",
-            (c["country_code"], c["slug"], c["name_en"], c["name_id"]),
-        )
-
-    for p in programs:
-        rdet = p.get("reward_details") or {}
-        restr = p.get("restriction") or {}
-        cur.execute(
-            """INSERT INTO programs VALUES (
-                ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
-            )""",
-            (
-                p["id"], p["name"], p["country_code"], p["category"],
-                p["official_url"], p.get("policy_url"), p.get("contact_url"), p.get("contact_email"),
-                p.get("securitytxt_url"), p.get("pgp_key_url"), p.get("hall_of_fame_url"),
-                json.dumps(p.get("domains", []), ensure_ascii=False),
-                json.dumps(p["channels"], ensure_ascii=False),
-                p["safe_harbor"], p.get("safe_harbor_evidence"),
-                json.dumps(p["recognition"], ensure_ascii=False),
-                p["reward"], rdet.get("en"), rdet.get("id"),
-                json.dumps(p["languages"], ensure_ascii=False),
-                restr.get("type"), restr.get("en"), restr.get("id"),
-                p["source"], 1 if p.get("featured_beginner") else 0,
-                p["notes"]["en"], p["notes"]["id"],
-            ),
-        )
-
-    for d in dnt:
-        cur.execute(
-            "INSERT INTO do_not_test VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-            (d["id"], d["entity"], d["country_code"], d["category"], d["summary_en"], d["summary_id"], d["source_url"], d["last_checked"]),
-        )
-
-    conn.commit()
-    conn.close()
 
 
 def format_human_recog(rec_list: list, lang: str) -> str:
@@ -537,7 +433,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "> [!NOTE]",
         f"> As of **2026-12-08**, this directory tracks **{fmt_num(total, 'en')} entries** (**{fmt_num(total_vdp, 'en')} active VDPs & bug bounties** and **{fmt_num(total_passive, 'en')} passive reporting channels**). Human review PRs are welcome.",
-        "> **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and SQLite databases are auto-generated.",
+        "> **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.",
         "",
         "## Quick Links",
         "",
@@ -547,7 +443,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         f"| Avoid prohibited, broken, or high-risk targets ({len(dnt)}) | [Do-Not-Test Warnings](directory/do-not-test.md) |",
         "| Browse global & open-source targets | [Global & Multi-Country Programs](directory/en/global.md) |",
         "| Contribute or verify a program via GitHub | [Contribute / Verify a Program](CONTRIBUTING.md) |",
-        "| Download JSON / SQLite for scripts & websites | [Data & Automation](#dataset--automation) |",
+        "| Export JSON / SQLite / CSV / domains locally | [Dataset & Automation](#dataset--automation) |",
         "",
         "## Beginner-Friendly Targets",
         "",
@@ -608,11 +504,10 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "## Dataset & Automation",
         "",
-        "The canonical dataset lives in structured JSON under [`data/`](data/), validated by [`schema/`](schema/) and compiled into [`dist/programs.sqlite`](dist/programs.sqlite) plus [`directory/`](directory/en/global.md):",
+        "Canonical JSON lives in [`data/`](data/). To export locally to `dist/` (JSON, SQLite, CSV, JSONL, or `domains.txt`, with `all`/`en`/`id` language options), run:",
         "",
         "```bash",
-        "python3 scripts/validate.py data",
-        "python3 scripts/build.py .",
+        "python3 scripts/export.py",
         "```",
         "",
         "## Contributing & License",
@@ -646,7 +541,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "> [!NOTE]",
         f"> Per **2026-12-08**, direktori ini menghimpun **{fmt_num(total, 'id')} entri** (**{fmt_num(total_vdp, 'id')} VDP & bug bounty aktif** dan **{fmt_num(total_passive, 'id')} kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.",
-        "> **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan database SQLite dihasilkan secara otomatis.",
+        "> **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.",
         "",
         "## Navigasi Cepat",
         "",
@@ -657,7 +552,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         f"| Hindari target terlarang atau berisiko tinggi ({len(dnt)}) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |",
         "| Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/id/global.md) |",
         "| Kontribusi atau verifikasi program via GitHub | [Kontribusi / Verifikasi Program](CONTRIBUTING.md) |",
-        "| Unduh JSON / SQLite untuk skrip & web | [Dataset & Otomasi](#dataset--otomasi) |",
+        "| Ekspor JSON / SQLite / CSV / domain secara lokal | [Dataset & Otomasi](#dataset--otomasi) |",
         "",
         "## Target Pilihan untuk Pemula",
         "",
@@ -721,11 +616,10 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "## Dataset & Otomasi",
         "",
-        "Sumber utama dikelola dalam format JSON di [`data/`](data/), divalidasi oleh [`schema/`](schema/), lalu dikompilasi ke [`dist/programs.sqlite`](dist/programs.sqlite) serta direktori [`directory/`](directory/id/global.md):",
+        "Data utama tersimpan di [`data/`](data/). Untuk ekspor lokal ke `dist/` (JSON, SQLite, CSV, JSONL, atau `domains.txt` dengan pilihan bahasa `all`/`en`/`id`), jalankan:",
         "",
         "```bash",
-        "python3 scripts/validate.py data",
-        "python3 scripts/build.py .",
+        "python3 scripts/export.py",
         "```",
         "",
         "## Kontribusi & Lisensi",
@@ -745,16 +639,10 @@ def main() -> None:
     countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
 
-    build_sqlite(data_dir, root / "dist" / "programs.sqlite", programs, countries, dnt)
     build_directory(root, programs, countries, dnt)
     build_readmes(root, programs, countries, dnt)
-    
-    # Also write dist/programs.min.json for web/API readiness
-    dist_dir = root / "dist"
-    dist_dir.mkdir(parents=True, exist_ok=True)
-    (dist_dir / "programs.min.json").write_text(json.dumps(programs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
-    print(f"Built SQLite + min.json + {len(countries)*2} country/global listings + do-not-test tables + READMEs for {len(programs)} programs.")
+    print(f"Built {len(countries)*2} country/global listings + do-not-test tables + READMEs for {len(programs)} programs.")
 
 
 if __name__ == "__main__":

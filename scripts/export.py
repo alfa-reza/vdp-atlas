@@ -1,0 +1,487 @@
+#!/usr/bin/env python3
+"""Simple local dataset exporter for VDP Atlas (Python 3 stdlib only).
+
+Exports canonical JSON under `data/` to `dist/` (gitignored):
+  - json    : Full JSON bundle (countries + programs + do_not_test)
+  - sqlite  : SQLite database (tables + indexes + views)
+  - csv     : Excel-friendly CSV (UTF-8 BOM, includes country name)
+  - jsonl   : Newline-delimited JSON (1 program per line, for jq/streaming)
+  - domains : Active target domains only (domains.txt, excludes passive_channel)
+
+Run with no arguments for a 3-step interactive prompt, or pass CLI flags.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime as dt
+import json
+import pathlib
+import sqlite3
+import sys
+from dataclasses import dataclass, field
+from typing import Any
+
+FORMATS = ("json", "sqlite", "csv", "jsonl", "domains")
+
+
+@dataclass
+class Config:
+    root: pathlib.Path = field(default_factory=lambda: pathlib.Path(__file__).resolve().parent.parent)
+    out_dir: pathlib.Path = field(default_factory=lambda: pathlib.Path("dist"))
+    formats: list[str] = field(default_factory=lambda: ["json", "sqlite"])
+    lang: str = "all"  # all | en | id
+    active_only: bool = False
+    countries: list[str] = field(default_factory=list)
+    categories: list[str] = field(default_factory=list)
+    safe_harbor: list[str] = field(default_factory=list)
+    reward: list[str] = field(default_factory=list)
+    search: str = ""
+    compact: bool = False
+
+
+def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]]:
+    data_dir = root / "data"
+    programs: list[dict] = []
+    for pfile in sorted((data_dir / "programs").glob("*.json")):
+        programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
+    countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
+    dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
+    return programs, countries, dnt
+
+
+def filter_programs(programs: list[dict], cfg: Config) -> list[dict]:
+    c_set = {c.upper() for c in cfg.countries}
+    cat_set = set(cfg.categories)
+    sh_set = set(cfg.safe_harbor)
+    rew_set = set(cfg.reward)
+    q = cfg.search.strip().lower()
+
+    out: list[dict] = []
+    for p in programs:
+        if c_set and p["country_code"].upper() not in c_set:
+            continue
+        if cfg.active_only and p["category"] == "passive_channel":
+            continue
+        if cat_set and p["category"] not in cat_set:
+            continue
+        if sh_set and p["safe_harbor"] not in sh_set:
+            continue
+        if rew_set and p["reward"] not in rew_set:
+            continue
+        if q:
+            notes = p.get("notes") or {}
+            hay = " ".join([
+                p.get("id") or "", p.get("name") or "", p.get("official_url") or "",
+                " ".join(p.get("domains") or []), notes.get("en") or "", notes.get("id") or "",
+            ]).lower()
+            if q not in hay:
+                continue
+        out.append(p)
+    return out
+
+
+def filter_related(
+    programs: list[dict], countries: list[dict], dnt: list[dict], cfg: Config
+) -> tuple[list[dict], list[dict]]:
+    if not cfg.countries:
+        return countries, dnt
+    wanted = {c.upper() for c in cfg.countries}
+    used = wanted | {p["country_code"].upper() for p in programs}
+    return (
+        [c for c in countries if c["country_code"].upper() in used],
+        [d for d in dnt if d["country_code"].upper() in wanted],
+    )
+
+
+def _pick(obj: dict | None, lang: str) -> str | None:
+    if not isinstance(obj, dict):
+        return None
+    return obj.get(lang) or obj.get("en")
+
+
+def localize_country(c: dict, lang: str) -> dict:
+    if lang == "all":
+        return dict(c)
+    return {
+        "country_code": c["country_code"],
+        "slug": c["slug"],
+        "name": c.get(f"name_{lang}") or c["name_en"],
+    }
+
+
+def localize_dnt(d: dict, lang: str) -> dict:
+    if lang == "all":
+        return dict(d)
+    return {
+        "id": d["id"],
+        "entity": d["entity"],
+        "country_code": d["country_code"],
+        "category": d["category"],
+        "summary": d.get(f"summary_{lang}") or d["summary_en"],
+        "source_url": d["source_url"],
+        "last_checked": d["last_checked"],
+    }
+
+
+def localize_program(p: dict, lang: str) -> dict:
+    item = dict(p)
+    if lang == "all":
+        return item
+    item["notes"] = _pick(p.get("notes"), lang) or ""
+    item["reward_details"] = _pick(p.get("reward_details"), lang)
+    restr = p.get("restriction")
+    item["restriction"] = (
+        {"type": restr.get("type"), "description": _pick(restr, lang)}
+        if isinstance(restr, dict)
+        else None
+    )
+    return item
+
+
+def _suffix(lang: str) -> str:
+    return "" if lang == "all" else f".{lang}"
+
+
+def export_json(
+    out_dir: pathlib.Path, programs: list[dict], countries: list[dict], dnt: list[dict], cfg: Config
+) -> tuple[pathlib.Path, str]:
+    payload = {
+        "meta": {
+            "exported_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+            "lang": cfg.lang,
+            "total_programs": len(programs),
+            "total_countries": len(countries),
+            "total_do_not_test": len(dnt),
+        },
+        "countries": [localize_country(c, cfg.lang) for c in countries],
+        "programs": [localize_program(p, cfg.lang) for p in programs],
+        "do_not_test": [localize_dnt(d, cfg.lang) for d in dnt],
+    }
+    ext = ".min.json" if cfg.compact else ".json"
+    out_path = out_dir / f"vdp-atlas{_suffix(cfg.lang)}{ext}"
+    text = (
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+        if cfg.compact
+        else json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    )
+    out_path.write_text(text, encoding="utf-8")
+    return out_path, f"{len(programs)} programs (full JSON, lang={cfg.lang})"
+
+
+def export_jsonl(
+    out_dir: pathlib.Path, programs: list[dict], cfg: Config
+) -> tuple[pathlib.Path, str]:
+    out_path = out_dir / f"programs{_suffix(cfg.lang)}.jsonl"
+    with out_path.open("w", encoding="utf-8", newline="\n") as fh:
+        for p in programs:
+            fh.write(json.dumps(localize_program(p, cfg.lang), ensure_ascii=False, separators=(",", ":")) + "\n")
+    return out_path, f"{len(programs)} lines (lang={cfg.lang})"
+
+
+def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: bool = False) -> dict[str, Any]:
+    c = cmap.get(p["country_code"], {})
+    rdet = p.get("reward_details") or {}
+    restr = p.get("restriction") or {}
+    notes = p.get("notes") or {}
+
+    def fmt_arr(val: list | None) -> str:
+        arr = val or []
+        return json.dumps(arr, ensure_ascii=False) if for_sqlite else "; ".join(str(x) for x in arr)
+
+    row: dict[str, Any] = {
+        "id": p["id"],
+        "name": p["name"],
+        "country_code": p["country_code"],
+    }
+    if not for_sqlite:
+        if lang == "all":
+            row["country_name_en"] = c.get("name_en", "")
+            row["country_name_id"] = c.get("name_id", "")
+        else:
+            row["country_name"] = c.get(f"name_{lang}") or c.get("name_en", "")
+
+    row.update({
+        "category": p["category"],
+        "official_url": p.get("official_url") or (None if for_sqlite else ""),
+        "policy_url": p.get("policy_url") or (None if for_sqlite else ""),
+        "contact_url": p.get("contact_url") or (None if for_sqlite else ""),
+        "contact_email": p.get("contact_email") or (None if for_sqlite else ""),
+        "securitytxt_url": p.get("securitytxt_url") or (None if for_sqlite else ""),
+        "pgp_key_url": p.get("pgp_key_url") or (None if for_sqlite else ""),
+        "hall_of_fame_url": p.get("hall_of_fame_url") or (None if for_sqlite else ""),
+        "domains_json" if for_sqlite else "domains": fmt_arr(p.get("domains")),
+        "channels_json" if for_sqlite else "channels": fmt_arr(p.get("channels")),
+        "safe_harbor": p["safe_harbor"],
+        "safe_harbor_evidence": p.get("safe_harbor_evidence") or (None if for_sqlite else ""),
+        "recognition_json" if for_sqlite else "recognition": fmt_arr(p.get("recognition")),
+        "reward": p["reward"],
+    })
+
+    if lang == "all":
+        row["reward_details_en"] = rdet.get("en") or (None if for_sqlite else "")
+        row["reward_details_id"] = rdet.get("id") or (None if for_sqlite else "")
+    else:
+        row["reward_details"] = _pick(rdet, lang) or (None if for_sqlite else "")
+
+    row["languages_json" if for_sqlite else "languages"] = fmt_arr(p.get("languages"))
+    row["restriction_type"] = restr.get("type") or (None if for_sqlite else "")
+    if lang == "all":
+        row["restriction_en"] = restr.get("en") or (None if for_sqlite else "")
+        row["restriction_id"] = restr.get("id") or (None if for_sqlite else "")
+    else:
+        row["restriction"] = _pick(restr, lang) or (None if for_sqlite else "")
+
+    row["source"] = p["source"]
+    row["featured_beginner"] = (1 if p.get("featured_beginner") else 0) if for_sqlite else ("true" if p.get("featured_beginner") else "false")
+
+    if lang == "all":
+        row["notes_en"] = notes.get("en") or ""
+        row["notes_id"] = notes.get("id") or ""
+    else:
+        row["notes"] = _pick(notes, lang) or ""
+    return row
+
+
+def export_csv(
+    out_dir: pathlib.Path, programs: list[dict], cmap: dict[str, dict], cfg: Config
+) -> tuple[pathlib.Path, str]:
+    out_path = out_dir / f"programs{_suffix(cfg.lang)}.csv"
+    rows = [_program_flat_row(p, cmap, cfg.lang, for_sqlite=False) for p in programs]
+    with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
+        if rows:
+            writer = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+            writer.writeheader()
+            writer.writerows(rows)
+    return out_path, f"{len(rows)} rows (Excel UTF-8 CSV, lang={cfg.lang})"
+
+
+def _insert_dicts(cur: sqlite3.Cursor, table: str, rows: list[dict[str, Any]]) -> None:
+    if not rows:
+        return
+    cols = list(rows[0].keys())
+    placeholders = ", ".join("?" for _ in cols)
+    sql = f"INSERT INTO {table} ({', '.join(cols)}) VALUES ({placeholders})"
+    cur.executemany(sql, [[r[c] for c in cols] for r in rows])
+
+
+def export_sqlite(
+    out_dir: pathlib.Path, programs: list[dict], countries: list[dict], dnt: list[dict], cmap: dict[str, dict], cfg: Config
+) -> tuple[pathlib.Path, str]:
+    out_path = out_dir / f"vdp-atlas{_suffix(cfg.lang)}.sqlite"
+    if out_path.exists():
+        out_path.unlink()
+
+    single = cfg.lang != "all"
+    c_cols = "name TEXT NOT NULL" if single else "name_en TEXT NOT NULL, name_id TEXT NOT NULL"
+    p_loc_cols = (
+        "reward_details TEXT, languages_json TEXT NOT NULL, restriction_type TEXT, restriction TEXT, "
+        "source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, notes TEXT NOT NULL"
+        if single
+        else "reward_details_en TEXT, reward_details_id TEXT, languages_json TEXT NOT NULL, "
+             "restriction_type TEXT, restriction_en TEXT, restriction_id TEXT, "
+             "source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, notes_en TEXT NOT NULL, notes_id TEXT NOT NULL"
+    )
+    d_cols = "summary TEXT NOT NULL" if single else "summary_en TEXT NOT NULL, summary_id TEXT NOT NULL"
+    v_country = "c.name AS country_name" if single else "c.name_en AS country_name_en, c.name_id AS country_name_id"
+
+    conn = sqlite3.connect(str(out_path))
+    cur = conn.cursor()
+    cur.executescript(f"""
+        CREATE TABLE export_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+        CREATE TABLE countries (country_code TEXT PRIMARY KEY, slug TEXT NOT NULL, {c_cols});
+        CREATE TABLE programs (
+            id TEXT PRIMARY KEY, name TEXT NOT NULL,
+            country_code TEXT NOT NULL REFERENCES countries(country_code),
+            category TEXT NOT NULL, official_url TEXT, policy_url TEXT, contact_url TEXT,
+            contact_email TEXT, securitytxt_url TEXT, pgp_key_url TEXT, hall_of_fame_url TEXT,
+            domains_json TEXT NOT NULL, channels_json TEXT NOT NULL, safe_harbor TEXT NOT NULL,
+            safe_harbor_evidence TEXT, recognition_json TEXT NOT NULL, reward TEXT NOT NULL,
+            {p_loc_cols}
+        );
+        CREATE TABLE do_not_test (
+            id TEXT PRIMARY KEY, entity TEXT NOT NULL,
+            country_code TEXT NOT NULL REFERENCES countries(country_code),
+            category TEXT NOT NULL, {d_cols}, source_url TEXT NOT NULL, last_checked TEXT NOT NULL
+        );
+        CREATE INDEX idx_programs_country ON programs(country_code);
+        CREATE INDEX idx_programs_category ON programs(category);
+        CREATE INDEX idx_programs_safe_harbor ON programs(safe_harbor);
+        CREATE INDEX idx_programs_reward ON programs(reward);
+        CREATE INDEX idx_dnt_country ON do_not_test(country_code);
+        CREATE VIEW v_programs_enriched AS
+            SELECT p.*, {v_country}, c.slug AS country_slug
+            FROM programs p JOIN countries c ON c.country_code = p.country_code;
+        CREATE VIEW v_active_programs AS
+            SELECT * FROM v_programs_enriched WHERE category != 'passive_channel';
+    """)
+
+    cur.executemany("INSERT INTO export_meta VALUES (?, ?)", [
+        ("exported_at", dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")),
+        ("lang", cfg.lang),
+        ("total_programs", str(len(programs))),
+    ])
+    _insert_dicts(cur, "countries", [localize_country(c, cfg.lang) for c in countries])
+    _insert_dicts(cur, "programs", [_program_flat_row(p, cmap, cfg.lang, for_sqlite=True) for p in programs])
+    _insert_dicts(cur, "do_not_test", [localize_dnt(d, cfg.lang) for d in dnt])
+    conn.commit()
+    conn.close()
+    return out_path, f"{len(programs)} programs (SQLite + views, lang={cfg.lang})"
+
+
+def export_domains(out_dir: pathlib.Path, programs: list[dict]) -> tuple[pathlib.Path, str]:
+    active = [p for p in programs if p["category"] != "passive_channel"]
+    domains = sorted({d.strip().lower() for p in active for d in (p.get("domains") or []) if d.strip()})
+    out_path = out_dir / "domains.txt"
+    out_path.write_text("\n".join(domains) + ("\n" if domains else ""), encoding="utf-8")
+    skipped = len(programs) - len(active)
+    note = f"{len(domains)} active domains" + (f" (skipped {skipped} passive)" if skipped else "")
+    return out_path, note
+
+
+def _ask(label: str, default: str = "") -> str:
+    try:
+        ans = input(f"{label} [{default}]: " if default else f"{label}: ").strip()
+    except (EOFError, KeyboardInterrupt):
+        print("\nCancelled.")
+        sys.exit(130)
+    return ans or default
+
+
+def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Config:
+    active_cnt = sum(1 for p in programs if p["category"] != "passive_channel")
+    print(f"\nVDP Atlas Exporter ({len(programs):,} entries: {active_cnt:,} active | {len(countries)} countries)\n")
+
+    print("1/3 Format (comma-separated, e.g. 1,2 or 'all'):")
+    print("  1) json    - Full JSON (countries + programs + do-not-test)")
+    print("  2) sqlite  - SQLite database")
+    print("  3) csv     - Excel-ready CSV")
+    print("  4) jsonl   - JSON Lines (1 program per line)")
+    print("  5) domains - Active domains list (domains.txt)")
+    fmap = {"1": "json", "2": "sqlite", "3": "csv", "4": "jsonl", "5": "domains"}
+    while True:
+        raw = _ask("Format", "1,2").lower()
+        if raw == "all":
+            cfg.formats = list(FORMATS)
+            break
+        picked = [fmap.get(t, t) for t in (x.strip() for x in raw.split(",")) if t]
+        if picked and all(f in FORMATS for f in picked):
+            cfg.formats = list(dict.fromkeys(picked))
+            break
+        print("  Invalid choice. Use 1-5, format names, or 'all'.")
+
+    print("\n2/3 Language (notes, rewards, restrictions, countries, do-not-test):")
+    print("  1) all (EN + ID)   2) en (English)   3) id (Indonesian)")
+    lmap = {"1": "all", "2": "en", "3": "id", "all": "all", "en": "en", "id": "id"}
+    while True:
+        ans = _ask("Language", "1").lower()
+        if ans in lmap:
+            cfg.lang = lmap[ans]
+            break
+        print("  Enter 1, 2, or 3.")
+
+    print("\n3/3 Filter:")
+    print(f"  1) Active programs only ({active_cnt:,} VDPs & bounties)")
+    print(f"  2) All entries ({len(programs):,}, including passive channels)")
+    print("  3) Explicit safe harbor only")
+    print("  4) Paid bounties only")
+    print("  5) Filter by country / keyword")
+    fchoice = _ask("Filter", "1")
+    if fchoice == "1":
+        cfg.active_only = True
+    elif fchoice == "3":
+        cfg.active_only = True
+        cfg.safe_harbor = ["explicit"]
+    elif fchoice == "4":
+        cfg.active_only = True
+        cfg.reward = ["paid"]
+    elif fchoice == "5":
+        cc = _ask("  Country codes (e.g. ID,SG,GLOBAL; blank = all)", "")
+        if cc:
+            cfg.countries = [x.strip().upper() for x in cc.split(",") if x.strip()]
+        cfg.search = _ask("  Keyword search (blank = none)", "")
+    print()
+    return cfg
+
+
+def parse_args(argv: list[str]) -> tuple[argparse.Namespace, bool]:
+    p = argparse.ArgumentParser(description="Export VDP Atlas dataset locally into dist/.")
+    p.add_argument("--format", dest="formats", default="json,sqlite", help="Comma-separated: json,sqlite,csv,jsonl,domains, or 'all'")
+    p.add_argument("--lang", choices=("all", "en", "id"), default="all", help="Output language (default: all)")
+    p.add_argument("--active-only", action="store_true", help="Exclude passive_channel entries")
+    p.add_argument("--country", default="", help="Filter country codes (e.g. ID,SG,GLOBAL)")
+    p.add_argument("--category", default="", help="Filter categories (comma-separated)")
+    p.add_argument("--safe-harbor", default="", help="Filter safe_harbor: explicit,partial,none,unknown")
+    p.add_argument("--reward", default="", help="Filter reward: paid,token,discretionary,none,unknown")
+    p.add_argument("--search", default="", help="Search text in name, domains, or notes")
+    p.add_argument("--compact", action="store_true", help="Minify JSON output (.min.json)")
+    p.add_argument("--out", default="dist", help="Output directory (default: dist)")
+    p.add_argument("-i", "--interactive", action="store_true", help="Run interactive prompt")
+    args = p.parse_args(argv)
+    return args, (args.interactive or (len(argv) == 0 and sys.stdin.isatty()))
+
+
+def _human_size(n: int) -> str:
+    if n < 1024:
+        return f"{n} B"
+    if n < 1024 * 1024:
+        return f"{n / 1024:.1f} KB"
+    return f"{n / (1024 * 1024):.2f} MB"
+
+
+def main(argv: list[str] | None = None) -> int:
+    raw = sys.argv[1:] if argv is None else argv
+    args, interactive = parse_args(raw)
+    cfg = Config(out_dir=pathlib.Path(args.out))
+    programs, countries, dnt = load_dataset(cfg.root)
+
+    if interactive:
+        cfg = run_wizard(programs, countries, cfg)
+    else:
+        if args.formats.strip().lower() == "all":
+            cfg.formats = list(FORMATS)
+        else:
+            fmts = [x.strip().lower() for x in args.formats.split(",") if x.strip()]
+            bad = [f for f in fmts if f not in FORMATS]
+            if bad:
+                print(f"Unsupported format(s): {', '.join(bad)}", file=sys.stderr)
+                return 2
+            cfg.formats = fmts
+        cfg.lang = args.lang
+        cfg.active_only = args.active_only
+        cfg.countries = [x.strip().upper() for x in args.country.split(",") if x.strip()]
+        cfg.categories = [x.strip() for x in args.category.split(",") if x.strip()]
+        cfg.safe_harbor = [x.strip() for x in args.safe_harbor.split(",") if x.strip()]
+        cfg.reward = [x.strip() for x in args.reward.split(",") if x.strip()]
+        cfg.search = args.search
+        cfg.compact = args.compact
+
+    f_programs = filter_programs(programs, cfg)
+    f_countries, f_dnt = filter_related(f_programs, countries, dnt, cfg)
+    cmap = {c["country_code"]: c for c in countries}
+
+    out_dir = cfg.out_dir if cfg.out_dir.is_absolute() else (cfg.root / cfg.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    results: list[tuple[pathlib.Path, str]] = []
+    for fmt in cfg.formats:
+        if fmt == "json":
+            results.append(export_json(out_dir, f_programs, f_countries, f_dnt, cfg))
+        elif fmt == "sqlite":
+            results.append(export_sqlite(out_dir, f_programs, f_countries, f_dnt, cmap, cfg))
+        elif fmt == "csv":
+            results.append(export_csv(out_dir, f_programs, cmap, cfg))
+        elif fmt == "jsonl":
+            results.append(export_jsonl(out_dir, f_programs, cfg))
+        elif fmt == "domains":
+            results.append(export_domains(out_dir, f_programs))
+
+    print("Exported:")
+    for path, desc in results:
+        rel = path.relative_to(cfg.root) if path.is_relative_to(cfg.root) else path
+        print(f"  - {rel} ({_human_size(path.stat().st_size)}) - {desc}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -17,7 +17,7 @@
 
 > [!NOTE]
 > Per **2026-12-08**, direktori ini menghimpun **2.350 entri** (**1.807 VDP & bug bounty aktif** dan **543 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
-> **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan database SQLite dihasilkan secara otomatis.
+> **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.
 
 ## Navigasi Cepat
 
@@ -28,7 +28,7 @@
 | Hindari target terlarang atau berisiko tinggi (38) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |
 | Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/id/global.md) |
 | Kontribusi atau verifikasi program via GitHub | [Kontribusi / Verifikasi Program](CONTRIBUTING.md) |
-| Unduh JSON / SQLite untuk skrip & web | [Dataset & Otomasi](#dataset--otomasi) |
+| Ekspor JSON / SQLite / CSV / domain secara lokal | [Dataset & Otomasi](#dataset--otomasi) |
 
 ## Target Pilihan untuk Pemula
 
@@ -256,11 +256,10 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 
 ## Dataset & Otomasi
 
-Sumber utama dikelola dalam format JSON di [`data/`](data/), divalidasi oleh [`schema/`](schema/), lalu dikompilasi ke [`dist/programs.sqlite`](dist/programs.sqlite) serta direktori [`directory/`](directory/id/global.md):
+Data utama tersimpan di [`data/`](data/). Untuk ekspor lokal ke `dist/` (JSON, SQLite, CSV, JSONL, atau `domains.txt` dengan pilihan bahasa `all`/`en`/`id`), jalankan:
 
 ```bash
-python3 scripts/validate.py data
-python3 scripts/build.py .
+python3 scripts/export.py
 ```
 
 ## Kontribusi & Lisensi

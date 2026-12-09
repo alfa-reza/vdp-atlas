@@ -15,7 +15,7 @@ Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction tem
 ### Option B: Edit JSON Directly via Pull Request
 
 > [!IMPORTANT]
-> **Never hand-edit** `README.md`, `README-id.md`, `dist/programs.sqlite`, `dist/programs.min.json`, or files under `directory/`. They are auto-generated from [`data/`](data/).
+> **Never hand-edit** `README.md`, `README-id.md`, or files under `directory/`. They are auto-generated from [`data/`](data/).
 
 #### Accepted vs Rejected Submissions
 | Accepted | Rejected |
@@ -69,10 +69,11 @@ Key enum rules (checked automatically by [`scripts/validate.py`](scripts/validat
   - `unknown`: the page was not read, could not be opened, or has no usable evidence.
 - **Bilingual fields (`en` / `id`):** `notes`, `reward_details`, `restriction`, and `do-not-test.json` summaries (`summary_en`, `summary_id`) require both non-empty `en` and `id` strings. If you don't speak Indonesian, put English in `en`, draft `id`, and ask for Indonesian review in your PR. Use plain hyphens (`-`), never Unicode em-dashes (U+2014).
 
-#### Local Validation & Rebuild
+#### Local Validation, Rebuild & Export
 Run Python 3 (stdlib only, zero extra packages required):
 ```bash
 python3 scripts/validate.py data
 python3 scripts/build.py .
+python3 scripts/export.py   # interactive local export to dist/ (gitignored)
 ```
-CI (`.github/workflows/validate.yml`) runs `validate.py` and `build.py` on every PR. **You only need to edit and commit `data/*.json` in your PR**; GitHub Actions automatically rebuilds and commits `README.md`, `README-id.md`, `directory/`, and `dist/` after merge to `main`.
+CI (`.github/workflows/validate.yml`) runs `validate.py` and `build.py` on every PR. **You only need to edit and commit `data/*.json` in your PR**; GitHub Actions automatically rebuilds and commits `README.md`, `README-id.md`, and `directory/` after merge to `main`. Exported datasets in `dist/` are generated locally on demand via `scripts/export.py` and are intentionally ignored by Git.

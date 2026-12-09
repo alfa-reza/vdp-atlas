@@ -17,7 +17,7 @@
 
 > [!NOTE]
 > As of **2026-12-08**, this directory tracks **2,350 entries** (**1,807 active VDPs & bug bounties** and **543 passive reporting channels**). Human review PRs are welcome.
-> **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and SQLite databases are auto-generated.
+> **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
 
@@ -27,7 +27,7 @@
 | Avoid prohibited, broken, or high-risk targets (38) | [Do-Not-Test Warnings](directory/do-not-test.md) |
 | Browse global & open-source targets | [Global & Multi-Country Programs](directory/en/global.md) |
 | Contribute or verify a program via GitHub | [Contribute / Verify a Program](CONTRIBUTING.md) |
-| Download JSON / SQLite for scripts & websites | [Data & Automation](#dataset--automation) |
+| Export JSON / SQLite / CSV / domains locally | [Dataset & Automation](#dataset--automation) |
 
 ## Beginner-Friendly Targets
 
@@ -255,11 +255,10 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 
 ## Dataset & Automation
 
-The canonical dataset lives in structured JSON under [`data/`](data/), validated by [`schema/`](schema/) and compiled into [`dist/programs.sqlite`](dist/programs.sqlite) plus [`directory/`](directory/en/global.md):
+Canonical JSON lives in [`data/`](data/). To export locally to `dist/` (JSON, SQLite, CSV, JSONL, or `domains.txt`, with `all`/`en`/`id` language options), run:
 
 ```bash
-python3 scripts/validate.py data
-python3 scripts/build.py .
+python3 scripts/export.py
 ```
 
 ## Contributing & License
