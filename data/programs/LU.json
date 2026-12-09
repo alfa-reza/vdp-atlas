@@ -72,5 +72,41 @@
       "en": "no recognition promised; passive-findings channel; research/education NREN CSIRT (incl. University of Luxembourg community); coordination channel, not a university VDP",
       "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT NREN riset/pendidikan (termasuk komunitas University of Luxembourg); kanal koordinasi, bukan VDP universitas"
     }
+  },
+  {
+    "id": "lu-circl",
+    "name": "CIRCL",
+    "country_code": "LU",
+    "category": "national_government",
+    "official_url": "https://www.circl.lu/pub/responsible-vulnerability-disclosure/",
+    "policy_url": "https://www.circl.lu/pub/responsible-vulnerability-disclosure/",
+    "contact_url": "https://www.circl.lu/report/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "circl.lu"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Luxembourg national computer security incident response center with a vulnerability disclosure policy.",
+      "id": "Pusat tanggap insiden keamanan komputer nasional Luksemburg dengan kebijakan pengungkapan kerentanan."
+    }
   }
 ]

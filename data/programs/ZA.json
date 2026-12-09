@@ -471,5 +471,41 @@
       "en": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated.",
       "id": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated."
     }
+  },
+  {
+    "id": "za-take-a-lot",
+    "name": "Take A Lot",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://www.takealot.com/help/responsible-disclosure-policy",
+    "policy_url": "https://www.takealot.com/help/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@takealot.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "takealot.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Pengecer e-commerce asal Afrika Selatan dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
   }
 ]

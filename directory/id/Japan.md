@@ -2,14 +2,22 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **14 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Kontak pelaporan pasif (14)](#kontak-pelaporan-pasif-14)
+**4 VDP & bounty aktif** · **14 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Kontak pelaporan pasif (14)](#kontak-pelaporan-pasif-14)
 
 ## Pemerintah pusat (1)
 
 - [**IPA/JPCERT/CC Early Warning Partnership**](https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · JA
   ⚠️ Scope terbatas; hanya produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp; formulir dalam bahasa Jepang, tanpa safe harbor; kredit penemu dalam dokumen countermeasure/advisory (JVN). **Batasan:** scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp.
 
-## Perusahaan & platform (1)
+## Perusahaan & platform (3)
+
+- [**Panasonic**](https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html) · **Safe harbor:** Belum diketahui
+  Panasonic, grup elektronik Jepang yang berbasis di Osaka, menerbitkan kebijakan PSIRT ini.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.panasonic.com/global/corporate/product-security/sec/psirt/inquiry.html
+
+  </details>
 
 - [**SmartHP One**](https://bugbounty.fyi/programs/yamagatan-com) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · JA
   Program pengungkapan security.txt yang dilacak di bugbounty.fyi dengan safe harbor penuh dan kredit.
@@ -18,6 +26,9 @@
   - **Kutipan safe harbor:** "善意の脆弱性調査および本ポリシーに沿ったご報告について、弊社は法的措置を行いません。(Full safe harbor on bugbounty.fyi)."
 
   </details>
+
+- [**The Pokémon Company**](https://www.pokemon.com/us/vulnerability-disclosure-program/) · **Safe harbor:** Belum diketahui
+  Perusahaan Jepang pengelola waralaba Pokémon dengan program pengungkapan kerentanan.
 
 ## Kontak pelaporan pasif (14)
 

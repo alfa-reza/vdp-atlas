@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**9 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
 ## Pemerintah pusat (1)
 
@@ -14,13 +14,16 @@
 - [**HITCON ZeroDay**](https://zeroday.hitcon.org) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ZH
   Perantara tepercaya situs pemerintah termasuk kota; publikasi terbuka + ID ZD-xxxx; kompetisi tinggi.
 
-## Perusahaan & platform (5)
+## Perusahaan & platform (7)
 
 - [**ASUS PSIRT**](https://www.asus.com/security-advisory) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Hall of Fame bulanan aktif (±50 nama/tahun, termasuk peneliti Indonesia); aturan responsible reporting tanpa janji anti-penuntutan tertulis; akui ≤3 hari kerja; kompensasi eksplisit tidak dipertimbangkan; analisis manual + PoC wajib; laporan murni tool dideprioritaskan.
 
 - [**AUO Display Plus**](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame · EN
   Terbuka untuk peneliti internasional. Kredit advisory + CVE + HoF; laporan anonim diterima; kebijakan v1.0 Nov 2026.
+
+- [**HTC**](https://www.htc.com/us/terms/product-security/) · `security@htc.com` · **Safe harbor:** Belum diketahui
+  Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk.
 
 - [**ITE Tech PSIRT**](https://www.ite.com.tw/en/about/vision) · `PSIRT@ite.com.tw` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Advisory produk masih kosong ("TBA"); peluang pelapor pertama; PSIRT Taiwan dengan safe harbor eksplisit, PGP diterbitkan, ISO 29147/30111; verifikasi redaksi kebijakan langsung di browser sebelum melapor.
@@ -30,6 +33,9 @@
 
 - [**MediaTek Product Security**](https://corp.mediatek.com/product-security-bulletin/January-2026) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Halaman Acknowledgements + buletin bulanan mencantumkan sumber laporan (mayoritas External); halaman kebijakan disclosure belum terverifikasi; kompetisi tinggi dan hambatan riset chipset besar; prioritas rendah untuk kredit publik awal.
+
+- [**Synology**](https://www.synology.com/de-de/security/bounty_program#scope_and_reward) · `bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan.
 
 ## Kontak pelaporan pasif (4)
 

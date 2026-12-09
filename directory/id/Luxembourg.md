@@ -2,9 +2,17 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (2)
+
+- [**CIRCL**](https://www.circl.lu/pub/responsible-vulnerability-disclosure/) · **Safe harbor:** Belum diketahui
+  Pusat tanggap insiden keamanan komputer nasional Luksemburg dengan kebijakan pengungkapan kerentanan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.circl.lu/report/
+
+  </details>
 
 - [**GOVCERT.LU**](https://govcert.lu/report/) · `soc@govcert.etat.lu` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Kontak CVD nasional di bawah Responsible Disclosure Policy POL-226: lapor via Report Assistant (anonim bisa) atau email PGP ke soc@govcert.etat.lu; Hall of Fame opt-in setelah perbaikan atau masa tenggang 90 hari; tanpa safe harbor tertulis; baca kebijakan resmi langsung sebelum menguji.

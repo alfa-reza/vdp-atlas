@@ -2,12 +2,24 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **3 kontak pasif** · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**8 VDP & bounty aktif** · **3 kontak pasif** · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
 
-## Perusahaan & platform (2)
+## Perusahaan & platform (6)
+
+- [**Aztech**](https://kylaconnect.com/vulnerability-disclosure-policy/) · `security@aztech.com` · **Safe harbor:** Belum diketahui
+  Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect.
+
+- [**DBS Bank**](https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp) · **Safe harbor:** Belum diketahui · EN/ID
+  DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus.
 
 - [**Ghost**](https://docs.ghost.org/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan.
+
+- [**Payboy**](https://payboy.biz/security) · `security@payboy.biz` · **Safe harbor:** Belum diketahui
+  Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**RedStorm**](https://www.redstorm.io/researcher/programs/rswebapppltf) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar · EN/ID
+  Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty. Penyelenggara: Redstorm Information Security Pte. Ltd. (HQ Singapura, operasi Jakarta). Program mencakup platform web RedStorm sendiri; imbalan P1 IDR 2.000.000 sampai P5 poin menurut halaman program terindeks (pembacaan langsung menunggu bot-wall)
 
 - [**Zinc**](https://www.zinc.sg/disclosure-policy) · **Safe harbor:** Eksplisit · EN
   Scanner otomatis dilarang; akun sendiri saja.

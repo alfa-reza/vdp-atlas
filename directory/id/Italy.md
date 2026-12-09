@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (11)](#kontak-pelaporan-pasif-11)
+**10 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Kontak pelaporan pasif (11)](#kontak-pelaporan-pasif-11)
 
 ## Pemerintah pusat (1)
 
@@ -17,13 +17,22 @@
 - [**Provincia di Benevento**](https://www.provincia.benevento.it/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · EN
   Terbuka untuk peneliti internasional. Eksplisit tanpa bounty; SLA respons 15 hari kerja; tanpa HoF; minta surat terima kasih.
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (7)
+
+- [**Arduino**](https://www.arduino.cc/en/Main/Security) · `security@arduino.cc` · **Safe harbor:** Belum diketahui
+  Perusahaan perangkat keras open source asal Italia yang berkantor pusat di Monza, Italia, dengan halaman keamanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**Clipperz**](https://clipperz.is/security_privacy/responsible_disclosure_policy/) · `security@clipperz.is` · **Safe harbor:** Belum diketahui
+  Pengelola kata sandi daring Italia; domain .is hanyalah hack domain, bukan Islandia.
 
 - [**CSI Piemonte**](https://www.csipiemonte.it/it/responsible-disclosure-policy) · `csirt@csi.it` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Lapor ke csirt@csi.it (PGP tersedia). "If you have followed the instructions above, we will not take any legal action against you concerning the report." Respons dalam 10 hari kerja; kerahasiaan 90 hari; pelaporan dengan nama samaran atau anonim dimungkinkan. Cakupan: proyek yang dikembangkan/dikelola langsung oleh CSI Piemonte di AS2594. "We do not offer bounties for valid submissions."
 
 - [**Doctorsa**](https://doctorsa.com/.well-known/security.txt) · **Safe harbor:** Parsial · **Pengakuan:** Opsional, Ucapan terima kasih · EN/IT
   Platform pemesanan kesehatan kecil asal Italia dengan agen pemesanan LLM/API MCP (findapi.doctorsa.com). Ruang lingkup dan aturan PHI tertulis di security.txt; jangan menyentuh data pasien nyata. Tanpa batas peserta.
+
+- [**Fastweb**](https://www.fastweb.it/corporate/responsible-disclosure/) · `csirt@fastweb.it` · **Safe harbor:** Belum diketahui
+  Penyedia telekomunikasi Italia Fastweb. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
 
 - [**OpenContent - Stanza del Cittadino**](https://www.opencontent.it/responsible-disclosure-policy.html) · `security@opencontent.it` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame untuk pelapor pertama yang terverifikasi; templat non-penuntutan yang sama seperti PagoPA; respons ≤7 hari kerja, embargo 90 hari; platform dipakai banyak comuni; kompetisi diperkirakan terendah saat pengecekan; pastikan bug berasal dari platform, bukan konten satu comune.

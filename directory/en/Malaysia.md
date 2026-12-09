@@ -2,20 +2,28 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **7 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4) · [Passive reporting channels (7)](#passive-reporting-channels-7)
+**6 active VDPs/bounties** · **7 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (7)](#passive-reporting-channels-7)
 
 ## National government (1)
 
 - [**MyCERT Coordinated Vulnerability Disclosure (CVD)**](https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c) · `cvd@cybersecurity.my` · **Safe harbor:** None · EN
   National CERT (CyberSecurity Malaysia) coordinated disclosure. Reports go to cvd@cybersecurity.my with product/vendor details and an optional PGP key. No bounty, no safe-harbor statement and no HoF are published on this page; reporters may opt in or out of being named.
 
-## Companies & platforms (4)
+## Companies & platforms (5)
 
 - [**Funding Societies Malaysia**](https://fundingsocieties.com.my/vdp) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Hall of Fame for substantial contributors; sibling of Modalku Indonesia.
 
 - [**idataraya**](https://idataraya.com/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Discretionary recognition only; partial safe harbor stated in policy (read live policy for scope and third-party terms); ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live.
+
+- [**IntegraXor (SCADA)**](https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/) · **Safe harbor:** Unknown · **Recognition:** Swag · **Reward:** Paid bounty
+  IntegraXor, a SCADA product from Malaysia-based Ecava, publishes a dedicated bug bounty program page.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** http://integraxor.com/support.htm
+
+  </details>
 
 - [**Lumos / SRKK**](https://www.prismlumos.com/responsible-disclosure.html) · `security@srkk.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. Security acknowledgements "planned for GA"; first-name opportunity; AI-safety vulnerability classes explicitly in scope (prompt injection, output-validation bypass, Atlas grounding bypass); explicitly not a paid bounty; anonymous reports accepted (no credit)

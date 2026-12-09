@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Passive reporting channels (5)](#passive-reporting-channels-5)
+**3 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (1)](#companies--platforms-1) · [Passive reporting channels (5)](#passive-reporting-channels-5)
 
 ## National government (1)
 
@@ -16,6 +16,17 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "A UPG compromete-se a não encetar ações legais, civis ou criminais contra qualquer investigador que reporte vulnerabilidades em estrita conformidade com os termos desta política."
+
+  </details>
+
+## Companies & platforms (1)
+
+- [**NOS Comunicações S.A.**](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities) · `sec.rvd@nos.pt` · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN/PT
+  NOS Comunicações, a Portuguese media and telecommunications company, runs a public vulnerability disclosure program. Listed in diodb as partial safe harbor (unverified)
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities/cybersecurity-and-recognition
+  - **Submission URL:** https://www.nos.pt/.well-known/security.txt
 
   </details>
 

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Kontak pelaporan pasif (5)](#kontak-pelaporan-pasif-5)
+**3 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Kontak pelaporan pasif (5)](#kontak-pelaporan-pasif-5)
 
 ## Pemerintah pusat (1)
 
@@ -16,6 +16,17 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "A UPG compromete-se a não encetar ações legais, civis ou criminais contra qualquer investigador que reporte vulnerabilidades em estrita conformidade com os termos desta política."
+
+  </details>
+
+## Perusahaan & platform (1)
+
+- [**NOS Comunicações S.A.**](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities) · `sec.rvd@nos.pt` · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · EN/PT
+  NOS Comunicações, perusahaan media dan telekomunikasi Portugal, menjalankan program pengungkapan kerentanan publik. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities/cybersecurity-and-recognition
+  - **Formulir laporan:** https://www.nos.pt/.well-known/security.txt
 
   </details>
 

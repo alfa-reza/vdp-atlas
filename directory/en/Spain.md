@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **7 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Passive reporting channels (7)](#passive-reporting-channels-7)
+**6 active VDPs/bounties** · **7 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (1)](#companies--platforms-1) · [Passive reporting channels (7)](#passive-reporting-channels-7)
 
 ## National government (1)
 
@@ -37,6 +37,16 @@
 
 - [**Málaga**](https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/) · **Safe harbor:** None · ES
   Thin CVD page.
+
+## Companies & platforms (1)
+
+- [**Athento**](https://athento.zendesk.com/hc/es/articles/360010484720) · **Safe harbor:** Unknown
+  Spanish document management software company headquartered in Madrid with a Zendesk disclosure article.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://athento.zendesk.com/hc/es/articles/360023151053
+
+  </details>
 
 ## Passive reporting channels (7)
 

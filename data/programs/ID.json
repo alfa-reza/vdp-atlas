@@ -5511,5 +5511,42 @@
       "en": "Coordinated disclosure program for the mitigation edge, dashboard, and API. First human response within 72 hours (24 hours for critical), 90-day coordinated disclosure, manual validation required. Anonymous reporting allowed; PGP fingerprint published on the policy page and security.txt.",
       "id": "Program pengungkapan terkoordinasi untuk edge mitigasi, dasbor, dan API. Respons manusia pertama dalam 72 jam (24 jam untuk kritis), pengungkapan terkoordinasi 90 hari, validasi manual wajib. Pelaporan anonim diperbolehkan; sidik jari PGP dipublikasikan di halaman kebijakan dan security.txt."
     }
+  },
+  {
+    "id": "id-kelashack",
+    "name": "KelasHack",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://kelashack.id/vulnerability-disclosure-program",
+    "policy_url": "https://kelashack.id/vulnerability-disclosure-program",
+    "contact_url": "https://kelashack.id/contact-us",
+    "contact_email": "admin@kelashack.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kelashack.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesian security community KelasHack with a vulnerability disclosure program.",
+      "id": "Komunitas keamanan Indonesia KelasHack dengan program pengungkapan kerentanan."
+    }
   }
 ]

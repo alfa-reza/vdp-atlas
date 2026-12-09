@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **6 kontak pasif** · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
+**5 VDP & bounty aktif** · **6 kontak pasif** · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (5)
 
 - [**Arimac Vulnerability Disclosure Policy**](https://arimac.digital/vulnerability-disclosure-policy/) · `soc@arimaclanka.com` · **Safe harbor:** Eksplisit · EN
   Laporan ke soc@arimaclanka.com. Panduan mengecualikan social engineering, pengujian fisik, DoS/DDoS, spam, dan serangan terhadap layanan pihak ketiga. Safe harbor: tidak ada tindakan hukum untuk riset beriktikad baik yang mematuhi kebijakan. Konfirmasi "secepatnya secara wajar"; tanpa Hall of Fame, bounty, atau SLA tetap.
@@ -17,6 +17,9 @@
 
 - [**SriLankan Airlines**](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) · `cybersecurity@srilankan.com` · **Safe harbor:** Parsial · EN
   Tanpa Hall of Fame yang dijanjikan; minta pengakuan tertulis; perlindungan itikad baik selama akses data tetap minimal; data penumpang sensitif; PoC minimal.
+
+- [**SunLicense**](https://docs.sunlicense.com/legal/vulnerability-disclosure) · `hello@sundevs.net` · **Safe harbor:** Belum diketahui · EN
+  Vendor perangkat lunak SunDevs asal Sri Lanka yang menerbitkan kebijakan pengungkapan kerentanan. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)
 
 ## Kontak pelaporan pasif (6)
 

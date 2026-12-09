@@ -2,14 +2,14 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
+**5 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
 
 ## Pemerintah daerah (1)
 
 - [**OsTigerLab**](https://ostigerlab.com/seguridad.php) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Hall of Fame, Surat apresiasi, Ucapan terima kasih · ES
   Kebijakan keamanan resmi dengan SLA respons dan berbagai bentuk pengakuan, tetapi tanpa klausul safe harbor hukum eksplisit.
 
-## Perusahaan & platform (3)
+## Perusahaan & platform (4)
 
 - [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; SaaS penagihan/CRM multi-tenant dengan security.txt; periksa security.txt live untuk SLA/pengakuan.
@@ -19,6 +19,9 @@
 
 - [**Tech del Fuego**](https://www.techdelfuego.com/legal/divulgacion/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES
   Pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja.
+
+- [**Vanthal**](https://vanthal.com/seguridad/divulgacion) · `contacto@vanthal.com` · **Safe harbor:** Belum diketahui · ES/EN
+  Platform manajemen bisnis Argentina untuk UKM dengan halaman pengungkapan berbahasa Spanyol. Terdaftar di diodb sebagai full safe harbor (belum terverifikasi)
 
 ## Kontak pelaporan pasif (10)
 

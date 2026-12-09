@@ -111,5 +111,41 @@
       "en": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first",
       "id": "kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); isnic@isnic.is; temuan pasif/minimal saja, koordinasikan linimasa dulu"
     }
+  },
+  {
+    "id": "is-eve-online",
+    "name": "EVE Online",
+    "country_code": "IS",
+    "category": "company",
+    "official_url": "https://vdp.fenris.com",
+    "policy_url": "https://vdp.fenris.com",
+    "contact_url": null,
+    "contact_email": "security@ccpgames.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eveonline.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online.",
+      "id": "Studio game asal Islandia, CCP Games, menerbitkan kebijakan pengungkapan bertanggung jawab untuk EVE Online."
+    }
   }
 ]

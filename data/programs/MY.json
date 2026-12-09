@@ -437,5 +437,41 @@
       "en": "no recognition promised; ⚠️ weak class: report rights assigned and even disclosing that you reported is banned; response not guaranteed; passive findings only in practice; Bugreport@u.com.my (official URL slug is misleading; page content verified as the VDP)",
       "id": "tanpa pengakuan yang dijanjikan; ⚠️ kelas lemah: hak atas laporan dialihkan dan bahkan mengungkap fakta telah melapor dilarang; respons tidak dijamin; dalam praktik hanya temuan pasif; Bugreport@u.com.my (slug URL resmi menyesatkan; isi halaman terverifikasi sebagai VDP)"
     }
+  },
+  {
+    "id": "my-integraxor-scada",
+    "name": "IntegraXor (SCADA)",
+    "country_code": "MY",
+    "category": "company",
+    "official_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
+    "policy_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
+    "contact_url": "http://integraxor.com/support.htm",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "integraxor.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IntegraXor, a SCADA product from Malaysia-based Ecava, publishes a dedicated bug bounty program page.",
+      "id": "IntegraXor, produk SCADA dari Ecava yang berbasis di Malaysia, menyediakan halaman program bug bounty khusus."
+    }
   }
 ]

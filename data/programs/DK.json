@@ -293,5 +293,41 @@
       "en": "Hall of Fame for first reporter triggering a fix; confirmation ≤72h, patch target ≤90 days; Simulation SaxoInvestor/Trader/OpenAPI in scope; test trading/API flows without real funds; scanner results not accepted",
       "id": "Hall of Fame untuk pelapor pertama pemicu perbaikan; konfirmasi ≤72 jam, target patch ≤90 hari; Simulation SaxoInvestor/Trader/OpenAPI in-scope; uji alur trading/API tanpa dana riil; hasil scanner tidak diterima"
     }
+  },
+  {
+    "id": "dk-danske-bank",
+    "name": "Danske Bank",
+    "country_code": "DK",
+    "category": "company",
+    "official_url": "https://danskebank.com/responsible-disclosure",
+    "policy_url": "https://danskebank.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "soc_itops@danskebank.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "danskebank.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish bank with a responsible disclosure policy.",
+      "id": "Bank asal Denmark dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
   }
 ]

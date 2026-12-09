@@ -650,5 +650,149 @@
       "en": "Intigriti VDP for ZOL with explicit safe harbor and leaderboard recognition.",
       "id": "Intigriti VDP untuk ZOL dengan safe harbor eksplisit dan pengakuan leaderboard."
     }
+  },
+  {
+    "id": "be-council-of-european-national-top-level-domain-regi",
+    "name": "Council of European National Top-Level Domain Registries",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html",
+    "policy_url": "https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "security@centr.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "centr.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CENTR is a Brussels-based association of European country-code TLD registries with a responsible disclosure policy.",
+      "id": "CENTR adalah asosiasi registri domain tingkat atas negara Eropa yang berbasis di Brussel dengan kebijakan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "be-delaware-consulting",
+    "name": "Delaware Consulting",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://www.delawareconsulting.com/en-us/responsible-disclosure",
+    "policy_url": "https://www.delawareconsulting.com/en-us/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "delaware.itsecurity@delaware.pro",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "delawareconsulting.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Delaware Consulting is a Belgian IT consultancy with a responsible disclosure page.",
+      "id": "Delaware Consulting adalah konsultan TI Belgia dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "be-hex-rays",
+    "name": "Hex-Rays",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://hex-rays.com/bug-bounty",
+    "policy_url": "https://hex-rays.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": "bugbounty@hex-rays.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hex-rays.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Belgian software company known for IDA Pro, with a bug bounty page.",
+      "id": "Perusahaan perangkat lunak asal Belgia yang dikenal karena IDA Pro dengan halaman bug bounty."
+    }
+  },
+  {
+    "id": "be-vrt",
+    "name": "VRT",
+    "country_code": "BE",
+    "category": "company",
+    "official_url": "https://www.vrt.be/en/responsible-disclosure-policy-english-version/",
+    "policy_url": "https://www.vrt.be/en/responsible-disclosure-policy-english-version/",
+    "contact_url": null,
+    "contact_email": "InfoSec@vrt.be",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vrt.be"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VRT is the Flemish public broadcaster in Belgium and it runs a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "VRT adalah penyiar publik Flandria di Belgia yang menjalankan kebijakan responsible disclosure."
+    }
   }
 ]

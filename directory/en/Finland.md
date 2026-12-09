@@ -2,17 +2,20 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**3 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**4 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
 ## National government (1)
 
 - [**NCSC-FI Vulnerability Coordination**](https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability) · `VulnCoord@traficom.fi` · **Safe harbor:** None · EN/FI
   Open to international researchers. Formal vulnerability-coordination service (Traficom/NCSC-FI): report here when the service owner has no channel, does not respond, or you want anonymity; NCSC-FI helps find the right contacts and coordinates handling; free e-service "Report vulnerabilities"; no safe harbor; stop testing once a vulnerability is confirmed and follow the target organisation's own program.
 
-## Companies & platforms (2)
+## Companies & platforms (3)
 
 - [**Aktia Bank**](https://www.aktia.fi/security.txt) · **Safe harbor:** Partial · EN/FI
   Finnish bank/asset manager/insurer. SLA: first response 2 business days, triage 2 business days. Duplicates: first fully reproducible report wins. No participant limit.
+
+- [**Aves Netsec**](https://www.avesnetsec.com/security) · `info@avesnetsec.com` · **Safe harbor:** Unknown
+  Finnish cybersecurity company headquartered in Espoo with a security page. Listed in diodb as full safe harbor (unverified)
 
 - [**Verisure**](https://www.verisure.fi/responsible-disclosure-policy) · **Safe harbor:** Explicit · FI/EN
   Home-alarm/monitoring company operating in several European countries. No participant limit stated.

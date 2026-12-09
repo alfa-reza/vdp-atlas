@@ -146,5 +146,185 @@
       "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
       "id": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
     }
+  },
+  {
+    "id": "nz-loans-cashconverters-co-nz",
+    "name": "loans.cashconverters.co.nz",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
+    "policy_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "appdev@cashconverters.co.nz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "loans.cashconverters.co.nz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "New Zealand lending arm of Cash Converters with a security policy.",
+      "id": "Cabang pinjaman Cash Converters di Selandia Baru dengan kebijakan keamanan."
+    }
+  },
+  {
+    "id": "nz-moviexchange",
+    "name": "movieXchange",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://moviexchange.com/responsible-disclosure-policy/",
+    "policy_url": "https://moviexchange.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@movieXchange.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moviexchange.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "New Zealand cinema software company under Vista Group with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Perusahaan perangkat lunak bioskop asal Selandia Baru di bawah Vista Group dengan kebijakan pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "nz-msd-govt-nz",
+    "name": "msd.govt.nz",
+    "country_code": "NZ",
+    "category": "national_government",
+    "official_url": "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
+    "policy_url": "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
+    "contact_url": null,
+    "contact_email": "it_security@msd.govt.nz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "msd.govt.nz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "New Zealand Ministry of Social Development. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Kementerian Pembangunan Sosial Selandia Baru. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "nz-nz-registry",
+    "name": ".nz Registry",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://internetnz.nz/report-a-vulnerability/",
+    "policy_url": "https://internetnz.nz/report-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": "security@internetnz.net.nz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "registry.internetnz.nz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Operator registri kode negara .nz dengan kebijakan pengungkapan kerentanan yang dipublikasikan."
+    }
+  },
+  {
+    "id": "nz-sky-tv",
+    "name": "Sky TV",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://help.sky.co.nz/s/coordinated-vulnerability",
+    "policy_url": "https://help.sky.co.nz/s/coordinated-vulnerability",
+    "contact_url": "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skytv.custhelp.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "New Zealand pay television broadcaster with responsible disclosure guidelines hosted on its customer help site.",
+      "id": "Penyiar televisi berbayar Selandia Baru dengan panduan pengungkapan kerentanan di situs bantuan pelanggan."
+    }
   }
 ]

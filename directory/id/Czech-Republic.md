@@ -2,9 +2,15 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**4 VDP & bounty aktif** · **5 kontak pasif** · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (5)](#kontak-pelaporan-pasif-5)
 
-## Perusahaan & platform (2)
+## Perusahaan & platform (4)
+
+- [**Active24**](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) · `csirt@active24.cz` · **Safe harbor:** Belum diketahui
+  Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan.
+
+- [**CSFD**](https://www.csfd.cz/vyvojari/) · `security@csfd.cz` · **Safe harbor:** Belum diketahui
+  Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti.
 
 - [**Kiwi.com**](https://www.kiwi.com/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (bug bounty HackerOne; nominal belum terverifikasi) · EN
   Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta.
@@ -12,11 +18,12 @@
 - [**Václav Havel Airport Prague / Letiště Praha**](https://www.prg.aero/en/vulnerability-disclosure-policy) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN/CS
   Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta.
 
-## Kontak pelaporan pasif (4)
+## Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**CESNET**](https://csirt.cesnet.cz/en/vulnerability_report) - CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan.
 - [**Charles University Prague**](https://cuni.cz/.well-known/security.txt) (`abuse@cuni.cz`, EN/CS) - Pengakuan peneliti terbukti (program security.txt); ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; halaman kebijakan resmi belum terverifikasi.
 - [**Masaryk University**](https://it.muni.cz/en/services/security-incidents-reporting) (`csirt@muni.cz`, EN/CS) - Praktis terbatas komunitas; konfirmasi kelayakan asing.
 - [**NPI / mojeedu (National Pedagogical Institute of the Czech Republic)**](https://www.npi.cz/.well-known/security.txt) (`security@npi.cz`, EN/CS) - File RFC 9116: "Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below." Kontak security@npi.cz; berlaku hingga 2027-06-11. Tidak ada kebijakan atau izin pengujian.

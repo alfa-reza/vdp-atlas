@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **0 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (2)](#universitas--institusi-2)
+**8 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
 ## Pemerintah pusat (2)
 
@@ -35,6 +35,13 @@
 
 - [**LUMII (Latvian University Institute of Mathematics and Computer Science)**](https://cvd.cert.lv/programs/view/113) · `cert@cert.lv` · **Safe harbor:** Parsial · EN
   Program resmi cvd.cert.lv; peneliti terdaftar maupun tidak terdaftar boleh menguji cakupan yang tercantum (sigmanet.lv, *.lumii.lv) selama aktif. Laporan via platform atau cert@cert.lv. Tidak ada hadiah atau pengakuan yang dinyatakan; larangan standar (penyalahgunaan data, DoS, social engineering, pengungkapan publik sebelum perbaikan)
+
+## Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**mikrotik.com**](https://mikrotik.com/supportsec) - Halaman dukungan MikroTik berfungsi sebagai saluran kontak pasif untuk produsen perangkat jaringan asal Latvia.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

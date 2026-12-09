@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **0 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**5 VDP & bounty aktif** · **0 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (1)
 
@@ -11,6 +11,27 @@
   <details><summary>Tautan kebijakan</summary>
 
   - **Formulir laporan:** https://knvd.krcert.or.kr
+
+  </details>
+
+## Perusahaan & platform (3)
+
+- [**Naver Whale**](http://bugbounty.whale.naver.com) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Naver Whale menjalankan program bug bounty untuk peramban web berbasis Chromium miliknya.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://bugbounty.whale.naver.com/en/
+
+  </details>
+
+- [**Samsung**](https://securityreport.samsung.com) · `security@samsung.com` · **Safe harbor:** Belum diketahui
+  Portal pelaporan kerentanan Samsung Electronics yang mencakup produk dan layanannya.
+
+- [**Samsung SmartTV**](https://samsungtvbounty.com/reportVulnerability) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Program bug bounty Samsung Smart TV dengan situs pelaporan khusus.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://samsungtvbounty.com/ReportBug.aspx
 
   </details>
 

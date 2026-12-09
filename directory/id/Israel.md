@@ -2,17 +2,20 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**3 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
 ## Pemerintah pusat (1)
 
 - [**INCD CVD/CNA**](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN/HE
   Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan.
 
-## Perusahaan & platform (1)
+## Perusahaan & platform (2)
 
 - [**7IT Solutions**](https://7it.co.il/security/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terima kasih bernama setelah perbaikan; laporan singkat diterima.
+
+- [**SolarEdge**](https://www.solaredge.com/us/cyber-security-policy) · `HWBugBounty@solaredge.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras.
 
 ## Kontak pelaporan pasif (1)
 

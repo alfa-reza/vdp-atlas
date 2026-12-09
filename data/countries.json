@@ -366,6 +366,12 @@
     "name_id": "Hong Kong"
   },
   {
+    "country_code": "HU",
+    "slug": "Hungary",
+    "name_en": "Hungary",
+    "name_id": "Hongaria"
+  },
+  {
     "country_code": "IS",
     "slug": "Iceland",
     "name_en": "Iceland",
@@ -720,6 +726,12 @@
     "name_id": "Romania"
   },
   {
+    "country_code": "RU",
+    "slug": "Russia",
+    "name_en": "Russia",
+    "name_id": "Rusia"
+  },
+  {
     "country_code": "RW",
     "slug": "Rwanda",
     "name_en": "Rwanda",
@@ -904,6 +916,12 @@
     "slug": "Uganda",
     "name_en": "Uganda",
     "name_id": "Uganda"
+  },
+  {
+    "country_code": "UA",
+    "slug": "Ukraine",
+    "name_en": "Ukraine",
+    "name_id": "Ukraina"
   },
   {
     "country_code": "AE",

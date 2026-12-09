@@ -148,5 +148,41 @@
       "en": "tester/entity registration platform; non-monetary rewards",
       "id": "platform registrasi tester/entitas; reward non-moneter"
     }
+  },
+  {
+    "id": "ae-majid-al-futtaim",
+    "name": "Majid Al Futtaim",
+    "country_code": "AE",
+    "category": "company",
+    "official_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+    "policy_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+    "contact_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "majidalfuttaim.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Majid Al Futtaim, the Dubai-based retail and leisure group, runs a responsible disclosure policy and offers a bounty.",
+      "id": "Majid Al Futtaim, grup ritel dan gaya hidup asal Dubai, menjalankan kebijakan pengungkapan yang bertanggung jawab dan menawarkan bounty."
+    }
   }
 ]

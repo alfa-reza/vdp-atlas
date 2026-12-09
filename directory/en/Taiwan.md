@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**9 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (7)](#companies--platforms-7) · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
 ## National government (1)
 
@@ -14,13 +14,16 @@
 - [**HITCON ZeroDay**](https://zeroday.hitcon.org) · **Safe harbor:** None · **Recognition:** Thank-you credit · ZH
   Trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition.
 
-## Companies & platforms (5)
+## Companies & platforms (7)
 
 - [**ASUS PSIRT**](https://www.asus.com/security-advisory) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open to international researchers. Active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized.
 
 - [**AUO Display Plus**](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · EN
   Open to international researchers. Advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026.
+
+- [**HTC**](https://www.htc.com/us/terms/product-security/) · `security@htc.com` · **Safe harbor:** Unknown
+  Taiwanese consumer electronics maker with a product security page.
 
 - [**ITE Tech PSIRT**](https://www.ite.com.tw/en/about/vision) · `PSIRT@ite.com.tw` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Product advisories still empty ("TBA"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting.
@@ -30,6 +33,9 @@
 
 - [**MediaTek Product Security**](https://corp.mediatek.com/product-security-bulletin/January-2026) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit.
+
+- [**Synology**](https://www.synology.com/de-de/security/bounty_program#scope_and_reward) · `bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Taiwanese NAS and storage vendor with a security bounty program.
 
 ## Passive reporting channels (4)
 

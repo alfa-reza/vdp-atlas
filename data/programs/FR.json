@@ -1084,5 +1084,77 @@
       "en": "Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.",
       "id": "Saluran pelaporan keamanan IT Ville de Bourges yang ditujukan untuk temuan pasif tanpa safe harbor."
     }
+  },
+  {
+    "id": "fr-etsi",
+    "name": "ETSI",
+    "country_code": "FR",
+    "category": "company",
+    "official_url": "https://www.etsi.org/standards/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.etsi.org/standards/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "ETSI_CVD@etsi.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "etsi.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "European standards institute headquartered in France with a coordinated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Lembaga standar Eropa yang berbasis di Prancis dengan kebijakan pengungkapan kerentanan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "fr-la-fabrique-de-la-cite",
+    "name": "La Fabrique de la Cite",
+    "country_code": "FR",
+    "category": "company",
+    "official_url": "https://www.vinci.com/publi/vinci/cert/index-en.html",
+    "policy_url": "https://www.vinci.com/publi/vinci/cert/index-en.html",
+    "contact_url": null,
+    "contact_email": "cert@vinci.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vinci.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group.",
+      "id": "Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis."
+    }
   }
 ]

@@ -435,5 +435,41 @@
       "en": "no recognition promised; Valencian regional CSIRT; csirtcv@gva.es; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; CSIRT regional Valencia; csirtcv@gva.es; kanal temuan pasif"
     }
+  },
+  {
+    "id": "es-athento",
+    "name": "Athento",
+    "country_code": "ES",
+    "category": "company",
+    "official_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "policy_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "contact_url": "https://athento.zendesk.com/hc/es/articles/360023151053",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "athento.zendesk.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish document management software company headquartered in Madrid with a Zendesk disclosure article.",
+      "id": "Perusahaan perangkat lunak manajemen dokumen asal Spanyol yang berkantor pusat di Madrid dengan artikel pengungkapan di Zendesk."
+    }
   }
 ]

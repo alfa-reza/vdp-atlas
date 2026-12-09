@@ -107,5 +107,41 @@
       "en": "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope",
       "id": "24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il"
     }
+  },
+  {
+    "id": "il-solaredge",
+    "name": "SolarEdge",
+    "country_code": "IL",
+    "category": "company",
+    "official_url": "https://www.solaredge.com/us/cyber-security-policy",
+    "policy_url": "https://www.solaredge.com/us/cyber-security-policy",
+    "contact_url": null,
+    "contact_email": "HWBugBounty@solaredge.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "solaredge.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras."
+    }
   }
 ]

@@ -398,5 +398,77 @@
       "en": "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw",
       "id": "advisory keamanan publik; kredit pelapor belum terkonfirmasi; tanyakan saat melapor; eksplisit tanpa bug bounty/reward; laporan wajib Bahasa Inggris dan didemonstrasikan pada perangkat fisik dengan firmware terbaru (emulasi/analisis statis saja tidak dinilai); security@zyxel.com.tw"
     }
+  },
+  {
+    "id": "tw-htc",
+    "name": "HTC",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://www.htc.com/us/terms/product-security/",
+    "policy_url": "https://www.htc.com/us/terms/product-security/",
+    "contact_url": null,
+    "contact_email": "security@htc.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "htc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Taiwanese consumer electronics maker with a product security page.",
+      "id": "Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk."
+    }
+  },
+  {
+    "id": "tw-synology",
+    "name": "Synology",
+    "country_code": "TW",
+    "category": "company",
+    "official_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "policy_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "contact_url": null,
+    "contact_email": "bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synology.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Taiwanese NAS and storage vendor with a security bounty program.",
+      "id": "Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan."
+    }
   }
 ]

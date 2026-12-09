@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **11 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (4)](#companies--platforms-4) · [Passive reporting channels (11)](#passive-reporting-channels-11)
+**10 active VDPs/bounties** · **11 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (7)](#companies--platforms-7) · [Passive reporting channels (11)](#passive-reporting-channels-11)
 
 ## National government (1)
 
@@ -17,13 +17,22 @@
 - [**Provincia di Benevento**](https://www.provincia.benevento.it/responsible-disclosure-policy) · **Safe harbor:** Explicit · EN
   Open to international researchers. Explicitly no bounties; response SLA 15 workdays; no HoF; ask for a thank-you letter.
 
-## Companies & platforms (4)
+## Companies & platforms (7)
+
+- [**Arduino**](https://www.arduino.cc/en/Main/Security) · `security@arduino.cc` · **Safe harbor:** Unknown
+  Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified)
+
+- [**Clipperz**](https://clipperz.is/security_privacy/responsible_disclosure_policy/) · `security@clipperz.is` · **Safe harbor:** Unknown
+  Italian online password manager; the .is domain is a domain hack, not Iceland. Listed in diodb as partial safe harbor (unverified)
 
 - [**CSI Piemonte**](https://www.csipiemonte.it/it/responsible-disclosure-policy) · `csirt@csi.it` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Report to csirt@csi.it (PGP available). "If you have followed the instructions above, we will not take any legal action against you concerning the report." Response within 10 business days; 90-day confidentiality; pseudonymous or anonymous reporting possible. Scope: projects directly developed or maintained by CSI Piemonte on AS2594. "We do not offer bounties for valid submissions."
 
 - [**Doctorsa**](https://doctorsa.com/.well-known/security.txt) · **Safe harbor:** Partial · **Recognition:** Discretionary, Thank-you credit · EN/IT
   Small Italian health-booking platform with an LLM booking agent/MCP API (findapi.doctorsa.com). Scope and PHI rules written directly in security.txt; do not touch real patient data. No participant limit.
+
+- [**Fastweb**](https://www.fastweb.it/corporate/responsible-disclosure/) · `csirt@fastweb.it` · **Safe harbor:** Unknown
+  Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified)
 
 - [**OpenContent - Stanza del Cittadino**](https://www.opencontent.it/responsible-disclosure-policy.html) · `security@opencontent.it` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame for the first verified reporter; same non-prosecution template as PagoPA; response ≤7 workdays, 90-day embargo; platform used by many comuni; confirm the bug is in the platform, not a single comune's content.

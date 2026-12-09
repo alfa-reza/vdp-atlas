@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**8 active VDPs/bounties** · **0 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (2)](#universities--institutions-2)
+**8 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
 ## National government (2)
 
@@ -35,6 +35,13 @@
 
 - [**LUMII (Latvian University Institute of Mathematics and Computer Science)**](https://cvd.cert.lv/programs/view/113) · `cert@cert.lv` · **Safe harbor:** Partial · EN
   Official cvd.cert.lv program; any registered or unregistered researcher may test the listed scope (sigmanet.lv, *.lumii.lv) while active. Reports via platform or cert@cert.lv. No reward or recognition stated; standard prohibitions (no data misuse, DoS, social engineering, public disclosure before remediation)
+
+## Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**mikrotik.com**](https://mikrotik.com/supportsec) - MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

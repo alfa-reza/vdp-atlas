@@ -2,12 +2,18 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**87 active VDPs/bounties** · **7 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (48)](#subnational-governments-48) · [Companies & platforms (14)](#companies--platforms-14) · [Universities & institutions (23)](#universities--institutions-23) · [Passive reporting channels (7)](#passive-reporting-channels-7)
+**141 active VDPs/bounties** · **8 passive channels** · [National government (4)](#national-government-4) · [Subnational governments (48)](#subnational-governments-48) · [Companies & platforms (65)](#companies--platforms-65) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1) · [Passive reporting channels (8)](#passive-reporting-channels-8)
 
-## National government (2)
+## National government (4)
+
+- [**DeNederlandscheBank**](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) · `cvd@dnb.nl` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Dutch central bank with a responsible disclosure policy.
 
 - [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN/NL
   HoF; best reports may get a letter or Tax Trophy.
+
+- [**Government of Netherlands**](https://www.government.nl/topics/cybercrime/fighting-cybercrime-in-the-netherlands/responsible-disclosure) · `cert@ncsc.nl` · **Safe harbor:** Unknown
+  Dutch government responsible disclosure page on government.nl. Listed in diodb as full safe harbor (unverified)
 
 - [**NCSC-NL CVD**](https://www.ncsc.nl/en/services/report-a-vulnerability) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame · **Reward:** Swag / points · EN
   Annual Wall of Fame; t-shirt to gift certificate for serious findings; possible CVE.
@@ -163,19 +169,130 @@
 - [**Zwolle**](https://www.zwolle.nl/kwetsbaarheid-melden) · `security@zwolle.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · NL/EN
   English page https://www.zwolle.nl/report-vulnerability-cvd; explicit safe harbor; finder named on request; discretionary reward; ack 2 days, assessment 5 days.
 
-## Companies & platforms (14)
+## Companies & platforms (65)
+
+- [**Abn Amro**](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) · `responsible.disclosure@nl.abnamro.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Dutch bank with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Achmea**](https://www.achmea.nl/en/responsibledisclosure) · **Safe harbor:** Unknown · **Recognition:** Swag
+  Dutch insurance group with a responsible disclosure page.
+
+- [**Ahold Delhaize**](https://aholddelhaize.com/security/) · `ad.itsecurity.group@aholddelhaize.com` · **Safe harbor:** Unknown · **Recognition:** Swag · **Reward:** Paid bounty
+  Dutch-Belgian grocery retailer publishing its security and disclosure information.
+
+- [**Air Miles**](https://product.airmiles.nl/nl/responsible-disclosure/) · `security.privacy@airmiles.nl` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Dutch loyalty program with a responsible disclosure page.
 
 - [**Apptimate Academy**](https://apptimate.academy/en/legal/security/download) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame discretionary ("may acknowledge"); policy effective 15 Nov 2026 (very new); ack effort 5 workdays; confirm asset scope in writing first.
 
+- [**ASN Bank**](https://www.asnbank.nl/asn-app-en-asn-online-bankieren/veilig-bankieren/meld-kwetsbaarheden.html) · `responsible-disclosure@devolksbank.nl` · **Safe harbor:** Unknown
+  Dutch retail bank (part of de Volksbank) with a vulnerability disclosure page.
+
+- [**Bitsoffreedom**](https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/) · `security@bof.nl` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Dutch digital rights organization with a coordinated vulnerability disclosure page.
+
+- [**bol.com**](https://www.bol.com/nl/nl/klantenservice/info/bltf133d1a3ec1b165d/meld-een-kwetsbaarheid) · `rd@bol.com` · **Safe harbor:** Unknown
+  bol.com is the leading Dutch e-commerce retailer with a vulnerability reporting page.
+
+- [**Bunq**](https://www.bunq.com/documents/responsible-disclosure-policy) · `responsible-disclosure@bunq.com` · **Safe harbor:** Unknown · **Recognition:** Swag · **Reward:** Paid bounty
+  HQ: Netherlands. Bunq is a European digital neobank operating across multiple countries; listed in diodb as partial safe harbor (unverified)
+
+- [**Canon Europe**](https://canon.a.bigcontent.io/v1/static/canon_vdp_program-policy) · `Product-Security@canon-europe.com` · **Safe harbor:** Unknown
+  Canon Europe is the EMEA arm of Canon and operates from Amstelveen in the Netherlands, where it publishes this VDP policy.
+
+- [**ClubCollect**](https://www.clubcollect.com/en/responsible-disclosure/) · `rd@clubcollect.com` · **Safe harbor:** Unknown
+  ClubCollect is an Amsterdam-based club management and payments platform. Listed in diodb as partial safe harbor (unverified)
+
+- [**Conclusion**](https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report) · `cvd@conclusion.nl` · **Safe harbor:** Unknown · **Recognition:** Swag
+  Dutch IT consultancy with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)
+
+- [**Cybermarqt**](https://cybermarqt.com/responsible-disclosure) · `info@cybermarqt.com` · **Safe harbor:** Unknown
+  Netherlands-based cybersecurity marketplace with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)
+
+- [**Decos**](https://info.decos.com/en/security) · `security@decos.com` · **Safe harbor:** Unknown
+  Decos is a Dutch software company whose security page describes vulnerability reporting.
+
+- [**Eneco Group**](https://www.eneco.com/responsible-disclosure/) · `responsibledisclosure@eneco.com` · **Safe harbor:** Unknown
+  Dutch energy utility Eneco publishes a responsible disclosure policy on its own domain. Listed in diodb as partial safe harbor (unverified)
+
+- [**Forcyd**](https://www.forcyd.com/responsible-disclosure/) · `responsibledisclosure@forcyd.com` · **Safe harbor:** Unknown
+  Forcyd is an Amsterdam-based legal technology and cyber forensics consultancy with a responsible disclosure page.
+
+- [**Fox-IT**](https://www.fox-it.com/en/responsible-disclosure/) · `security-alert@fox-it.com` · **Safe harbor:** Unknown
+  Fox-IT is a Dutch cybersecurity firm with a responsible disclosure policy.
+
+- [**Gamma**](https://www.gamma.nl/klantenservice/veiligheid-privacy/responsible-disclosure) · `security-alert@intergamma.nl` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Dutch home improvement retailer Gamma responsible disclosure page.
+
+- [**Garantibank International**](https://www.garantibank.eu/about-us/security/responsible-disclosure) · `reponsibledisclosure@garantibank.eu` · **Safe harbor:** Unknown
+  GarantiBank International N.V. Trading as Garanti BBVA International, is a bank headquartered in Amsterdam, Netherlands.
+
+- [**Guardian360**](https://www.guardian360.net/coordinated-vulnerability-disclosure/) · `security@guardian360.nl` · **Safe harbor:** Unknown
+  Dutch cybersecurity company with a coordinated vulnerability disclosure page.
+
+- [**Hiltermann Lease**](https://www.xpos.nl/security.html) · `security@xpos.nl` · **Safe harbor:** Unknown
+  Dutch lease company Hiltermann Lease (xpos.nl). Listed in diodb as full safe harbor (unverified)
+
+- [**Hoasted**](https://www.hoasted.com/over-ons/vulnerability-disclosure-policy/) · `security@hostingsecure.com` · **Safe harbor:** Unknown
+  Hoasted is a Dutch web hosting provider in Amsterdam with a dedicated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Holland Controls**](https://holland-controls.com/responsible-disclosure/) · `security@holland-controls.com` · **Safe harbor:** Unknown
+  Holland-Controls is a gas turbine control specialist headquartered in Hengelo, Netherlands, with a responsible disclosure policy.
+
+- [**HostFact**](https://www.hostfact.nl/security/) · `info@hostfact.nl` · **Safe harbor:** Unknown
+  Dutch hosting software vendor HostFact responsible disclosure page. Listed in diodb as full safe harbor (unverified)
+
 - [**HTM**](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Responsible disclosure Hall of Fame listing for public transport operator HTM.
+
+- [**IHC**](https://www.royalihc.com/en/responsible-disclosure-policy) · `ITSecurity@royalihc.com` · **Safe harbor:** Unknown
+  IHC is an Abu Dhabi investment holding company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Independer**](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx) · `beveiliging@independer.nl` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Dutch insurance comparison site Independer responsible disclosure page. Listed in diodb as partial safe harbor (unverified)
+
+- [**Ing**](https://ing.com/pages/security) · `responsible-disclosure@ing.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Dutch multinational bank with a security and vulnerability disclosure page.
+
+- [**keeping.nl**](https://keeping.nl/en/security) · `security@305.nl` · **Safe harbor:** Unknown
+  Dutch company Keeping (305.nl) with a security section in its terms.
+
+- [**Kiwa**](https://www.kiwa.com/en/responsible-disclosure-policy/) · `responsibledisclosure@kiwa.nl` · **Safe harbor:** Unknown
+  Kiwa is a Dutch testing and certification company that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**KNB NL**](https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons) · `responsible-disclosure@knb.nl` · **Safe harbor:** Unknown
+  Dutch organization KNB responsible disclosure page.
+
+- [**KPN**](https://www.kpn.com/algemeen/missie-en-privacy-statement/beveiligingskwetsbaarheid/beveiligingslek-melden.htm) · **Safe harbor:** Unknown
+  Dutch telecommunications provider with a dedicated page for reporting security vulnerabilities.
 
 - [**MMC**](https://www.mmc.nl/disclaimer/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL
   Hall of Fame (1 name in 2026; pseudonyms allowed); response within 2 weeks; ⚠️ hospital/patient data; encrypted-zip password by Dutch phone; propose PGP alternative in first email.
 
+- [**NautaDutilh**](https://www.nautadutilh.com/en/responsible-disclosure) · **Safe harbor:** Unknown
+  NautaDutilh is a Dutch law firm that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**NWB Bank**](https://www.nwbbank.com/en/responsible-disclosure) · `info@nwbbank.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  NWB Bank is a Dutch wholesale bank with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)
+
+- [**NXP**](https://www.nxp.com/support/support/product-security-vulnerability:PSIRT) · `psirt@nxp.com` · **Safe harbor:** Unknown
+  NXP is a Netherlands-headquartered semiconductor company with a PSIRT vulnerability reporting page.
+
+- [**ON2IT**](https://on2it.net/responsible-disclosure/) · `responsibledisclosure@on2it.net` · **Safe harbor:** Unknown
+  Dutch cybersecurity firm ON2IT publishes this responsible disclosure policy without a bounty.
+
 - [**OV-chipkaart / Translink**](https://www.ov-chipkaart.nl/en/responsible-disclocure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Discretionary reward · NL/EN
   Hall of Fame (23 names); first response ≤2 workdays; discretionary "appropriate reward" token for first reporter (no payout table; treat as unpaid + token); station/vehicle equipment out of scope.
+
+- [**Philips**](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html) · `productsecurity@philips.com` · **Safe harbor:** Unknown
+  Philips is a Dutch multinational health technology company with a coordinated disclosure page. Listed in diodb as partial safe harbor (unverified)
+
+- [**Pon Cat**](https://www.pon-cat.com/en-nl/responsible-disclosure) · `rd@pon.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Pon Cat is a Caterpillar equipment dealer in the Netherlands that publishes a responsible disclosure policy.
+
+- [**Pon Holdings**](https://pon.com/en/responsible-disclosures/) · `rd@pon.com` · **Safe harbor:** Unknown
+  Pon Holdings is a Dutch multinational whose subsidiary A-T Controls hosts this responsible disclosure page.
 
 - [**Port of Amsterdam**](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/NL
   Finder naming in public info; response ≤5 workdays; detailed out-of-scope list; scanner output without PoC rejected.
@@ -186,8 +303,25 @@
 - [**Portbase**](https://www.portbase.com/en/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Finder naming in vuln news if desired; policy effective 14 Aug 2026 (very new, quiet); ack ≤3 workdays; Rotterdam-Amsterdam port community platform.
 
+- [**Robeco**](https://www.robeco.com/en-int/responsible-disclosure) · **Safe harbor:** Unknown
+  Netherlands-based asset manager with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.robeco.com/en/responsible-disclosure.html
+
+  </details>
+
 - [**Royal Schiphol Group**](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/NL
   Hall of Fame (2026: 6 names/9 notifications; entries removed after 2 years; screenshot for your records); ack ≤5 workdays, 90-day fix target; stop researching once a flaw is found.
+
+- [**Secura**](https://cybersecurity.bureauveritas.com/hall-of-fame) · `rd@secura.com` · **Safe harbor:** Unknown
+  Dutch cybersecurity firm headquartered in Eindhoven with a responsible disclosure policy.
+
+- [**Signify**](https://www.signify.com/global/product-security) · `lightingproductsecurity@signify.com` · **Safe harbor:** Unknown
+  Dutch lighting company headquartered in the Netherlands with a product security page.
+
+- [**Sqills**](https://www.sqills.com/responsible-disclosure-policy/) · `responsibledisclosure@sqills.com` · **Safe harbor:** Unknown
+  Dutch rail software vendor with a responsible disclosure policy.
 
 - [**Stedin**](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/NL
   Public resolved-vulns list with finder names + LinkedIn/X (60+ entries since 2017; more competitive); response ≤5 workdays; submit via Zerocopter (check platform terms live)
@@ -198,14 +332,44 @@
 - [**Taxi2Airport / Transferz**](https://www.taxi2airport.com/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Finder naming in public info; response ≤10 workdays; policy updated May 2026, monetary rewards discontinued.
 
+- [**The Dutch Security Cluster**](https://www.thehaguesecuritydelta.com/responsible-disclosure) · `joris.denbruinen@thehaguesecuritydelta.com` · **Safe harbor:** Unknown
+  Dutch security cluster organization in The Hague with a responsible disclosure page.
+
+- [**TicketSwap**](https://www.ticketswap.com/content/responsible-disclosure) · `security@ticketswap.com` · **Safe harbor:** Unknown
+  Amsterdam-based ticketing marketplace with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)
+
+- [**TransIP**](https://www.transip.eu/legal-and-security/security) · `security@transip.nl` · **Safe harbor:** Unknown
+  Dutch hosting and cloud provider headquartered in Leiden with a security disclosure page.
+
+- [**VanMoof**](https://www.vanmoof.com/en-NL/responsible-disclosure-policy) · `security@vanmoof.com` · **Safe harbor:** Unknown
+  Dutch e-bike manufacturer with a responsible disclosure policy.
+
+- [**VI Company**](https://www.vicompany.nl/legal/responsible-disclosure) · `support@vicompany.nl` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  VI Company is a Dutch software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Vopak**](https://www.vopak.com/vopak-responsible-disclosure-policy) · `ciso.office@vopak.com` · **Safe harbor:** Unknown
+  Dutch tank storage and logistics company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Voys**](https://www.voys.nl/security-responsible-disclosure/#rd) · `security@wearespindle.com` · **Safe harbor:** Unknown
+  Voys is a Dutch telecom company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
 - [**Waterschap Limburg**](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
   Finder naming in vuln news if desired; ack ≤1 workday (fastest in sector); not an invitation for extensive active scanning; take exact email from live page.
 
 - [**Waterschap Noorderzijlvest**](https://www.noorderzijlvest.nl/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Swag / points · NL
   "appropriate gesture" of thanks (token, no HoF; request written credit); ack ≤3 workdays, assessment ≤7, fix target ≤60 days (software)
 
+- [**Webmethod**](https://www.webmethod.nl/juridisch/responsible-disclosure) · `security-external@webmethod.nl` · **Safe harbor:** Unknown
+  Dutch company Webmethod with a responsible disclosure page.
+
 - [**WebOké**](https://www.weboke.mt/report-a-vulnerability) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · NL/EN
   Public HoF ("No entries yet") + thank-you letter; ack 3 workdays.
+
+- [**Wefact**](https://www.wefact.nl/security/) · `helpdesk@wefact.nl` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Wefact is a Dutch software company with a security page that covers vulnerability reports. Listed in diodb as partial safe harbor (unverified)
+
+- [**Z-Cert**](https://www.z-cert.nl/en/responsible-disclosure-z-cert) · `responsibledisclosure@z-cert.nl` · **Safe harbor:** Unknown
+  Z-Cert is a Dutch healthcare CERT foundation that publishes a responsible disclosure policy.
 
 ## Universities & institutions (23)
 
@@ -288,7 +452,12 @@
 - [**Zuyd**](https://www.zuyd.nl/en/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Annual HoF; ack 1 day, assessment 3 days.
 
-## Passive reporting channels (7)
+## Open-source & infrastructure (1)
+
+- [**Pixelbar**](https://pixelbar.nl/responsibledisclosure/) · `cert@pixelbar.nl` · **Safe harbor:** Unknown
+  Pixelbar is a Dutch hackerspace community that publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
+
+## Passive reporting channels (8)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -296,6 +465,7 @@
 - [**Brabant Water**](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) (NL) - No public recognition promised; ⚠️ misuse may lead to police report; passive findings only; form-only reporting; contact ≤5 workdays.
 - [**Groningen Seaports**](https://www.groningen-seaports.com/responsible-disclosure/) (EN/NL) - Short responsible-disclosure paragraph only; no policy detail, no SLA, no safe-harbor text. Passive channel.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Reporting point for vulnerabilities: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." No testing rules or no-action promise retrieved; treat as a reporting channel.
+- [**Mediawijzer.net**](https://www.mediawijzer.net/) (`info@mediawijzer.net`) - Mediawijzer.net is a Dutch media literacy organization that publishes a responsible disclosure policy for its Media Ukkie Dagen site.
 - [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL) - Pending verification of official responsible disclosure policy URL.
 - [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Safety region; recognition not promised; passive findings fit best.
 - [**Waterschap Hollandse Delta**](https://www.wshd.nl/responsible-disclosure) (EN) - Vulnerabilities are reported through CERT-WM (Computer Emergency Response Team - Watermanagement), the sectoral CERT; the page is a referral, not a standalone testing program.

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **3 passive channels** · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (3)](#companies--platforms-3) · [Passive reporting channels (3)](#passive-reporting-channels-3)
+**10 active VDPs/bounties** · **3 passive channels** · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (8)](#companies--platforms-8) · [Passive reporting channels (3)](#passive-reporting-channels-3)
 
 ## Subnational governments (2)
 
@@ -12,7 +12,22 @@
 - [**Täby kommun**](https://www.taby.se/sakerhetsbrist) · `cyberincident@taby.se` · **Safe harbor:** Explicit · EN/SV
   Municipal responsible-reporting page: "Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet." Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt." Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered.
 
-## Companies & platforms (3)
+## Companies & platforms (8)
+
+- [**Accodeing**](https://accodeing.com/security/policy) · `info@accodeing.com` · **Safe harbor:** Unknown
+  Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
+
+- [**Avanza**](https://www.avanza.se/sakerhet-villkor/sakerhet.html) · `securityreport@avanza.se` · **Safe harbor:** Unknown
+  Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.
+
+- [**BankID**](https://www.bankid.com/en/disclosure) · `responsible-disclosure@bankid.com` · **Safe harbor:** Unknown
+  Swedish electronic identification provider headquartered in Stockholm.
+
+- [**Min Stora Dag**](https://intl.betternow.org/security) · `security@betternow.org` · **Safe harbor:** Unknown
+  BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.
+
+- [**SBAB**](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) · `sirt@sbab.se` · **Safe harbor:** Unknown
+  SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
 
 - [**Swedavia**](https://app.intigriti.com/programs/swedavia/swedaviavdp/detail) · **Safe harbor:** Explicit · EN
   Open to international researchers. Launched Jul 2026, near-zero traffic.

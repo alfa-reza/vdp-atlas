@@ -579,5 +579,77 @@
       "en": "last updated Apr 2023",
       "id": "terakhir diperbarui Apr 2023"
     }
+  },
+  {
+    "id": "jp-panasonic",
+    "name": "Panasonic",
+    "country_code": "JP",
+    "category": "company",
+    "official_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html",
+    "policy_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html",
+    "contact_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/inquiry.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "panasonic.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy.",
+      "id": "Panasonic, grup elektronik Jepang yang berbasis di Osaka, menerbitkan kebijakan PSIRT ini."
+    }
+  },
+  {
+    "id": "jp-the-pok-mon-company",
+    "name": "The Pokémon Company",
+    "country_code": "JP",
+    "category": "company",
+    "official_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
+    "policy_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
+    "contact_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pokemon.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Japanese company managing the Pokémon franchise with a vulnerability disclosure program.",
+      "id": "Perusahaan Jepang pengelola waralaba Pokémon dengan program pengungkapan kerentanan."
+    }
   }
 ]

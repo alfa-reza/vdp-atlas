@@ -2,9 +2,17 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**2 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
-## National government (1)
+## National government (2)
+
+- [**CIRCL**](https://www.circl.lu/pub/responsible-vulnerability-disclosure/) · **Safe harbor:** Unknown
+  Luxembourg national computer security incident response center with a vulnerability disclosure policy.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.circl.lu/report/
+
+  </details>
 
 - [**GOVCERT.LU**](https://govcert.lu/report/) · `soc@govcert.etat.lu` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. National CVD contact under Responsible Disclosure Policy POL-226: report via the Report Assistant (anonymous possible) or PGP email to soc@govcert.etat.lu; opt-in Hall of Fame after fix or 90-day grace period; no safe harbor stated; read live policy before testing.

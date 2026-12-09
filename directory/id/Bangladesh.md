@@ -2,14 +2,14 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**10 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
 ## Pemerintah pusat (1)
 
 - [**NVDP - National Vulnerability Disclosure Program (BCSI)**](https://bcsi.gov.bd/nvdp/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar (likely paid) · EN
   Portal National Vulnerability Disclosure Program hanya dengan undangan, detail halaman langsung belum terverifikasi. **Batasan:** khusus undangan.
 
-## Perusahaan & platform (8)
+## Perusahaan & platform (9)
 
 - [**AIHR BD**](https://aihrbd.com/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · EN
   HoF + kredit advisory; ack 24 jam; permukaan auth/billing/API multi-tenant.
@@ -28,6 +28,9 @@
 
 - [**NUBTK**](https://hackzar.com/programs/nubtk) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF; 5 laporan; accept rate 80%.
+
+- [**Pathao**](https://pathao.com/np/bug-bounty/) · `security@pathao.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty.
 
 - [**ShopUp**](https://shopup.com.bd/web/vulnerability-disclosure-policy) · `security@shopup.org` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Hall of Fame + swag sesekali, eksplisit tanpa uang; konfirmasi safe harbor tertulis dulu (risiko DSA/CSA Bangladesh); akui ≤5 hari kerja; pemindai otomatis dilarang; disclosure publik dilarang.

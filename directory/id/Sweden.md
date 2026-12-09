@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**10 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
 
 ## Pemerintah daerah (2)
 
@@ -12,7 +12,22 @@
 - [**Täby kommun**](https://www.taby.se/sakerhetsbrist) · `cyberincident@taby.se` · **Safe harbor:** Eksplisit · EN/SV
   Halaman pelaporan bertanggung jawab milik kotamadya: "Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet." Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt." Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan.
 
-## Perusahaan & platform (3)
+## Perusahaan & platform (8)
+
+- [**Accodeing**](https://accodeing.com/security/policy) · `info@accodeing.com` · **Safe harbor:** Belum diketahui
+  Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+- [**Avanza**](https://www.avanza.se/sakerhet-villkor/sakerhet.html) · `securityreport@avanza.se` · **Safe harbor:** Belum diketahui
+  Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan.
+
+- [**BankID**](https://www.bankid.com/en/disclosure) · `responsible-disclosure@bankid.com` · **Safe harbor:** Belum diketahui
+  Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm.
+
+- [**Min Stora Dag**](https://intl.betternow.org/security) · `security@betternow.org` · **Safe harbor:** Belum diketahui
+  BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya.
+
+- [**SBAB**](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html) · `sirt@sbab.se` · **Safe harbor:** Belum diketahui
+  SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
 - [**Swedavia**](https://app.intigriti.com/programs/swedavia/swedaviavdp/detail) · **Safe harbor:** Eksplisit · EN
   Terbuka untuk peneliti internasional. Meluncur Jul 2026, nyaris tanpa trafik.

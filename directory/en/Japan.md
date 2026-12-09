@@ -2,14 +2,22 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **14 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1) · [Passive reporting channels (14)](#passive-reporting-channels-14)
+**4 active VDPs/bounties** · **14 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Passive reporting channels (14)](#passive-reporting-channels-14)
 
 ## National government (1)
 
 - [**IPA/JPCERT/CC Early Warning Partnership**](https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html) · **Safe harbor:** None · **Recognition:** Thank-you credit · JA
   ⚠️ Scope is limited to products/software widely used in Japan and web apps mainly accessed from Japan (Japanese-language, .jp domains); formal national CVD coordination (IPA receives reports, JPCERT/CC coordinates with developers, ISO/IEC 29147-aligned); discoverer credit in countermeasure documents/JVN; reporting form in Japanese; no written safe harbor. **Restriction:** scope limited to products/software widely used in Japan and Japanese-language/.jp web apps.
 
-## Companies & platforms (1)
+## Companies & platforms (3)
+
+- [**Panasonic**](https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html) · **Safe harbor:** Unknown
+  Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.panasonic.com/global/corporate/product-security/sec/psirt/inquiry.html
+
+  </details>
 
 - [**SmartHP One**](https://bugbounty.fyi/programs/yamagatan-com) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · JA
   security.txt disclosure program tracked on bugbounty.fyi with full safe harbor and credit.
@@ -18,6 +26,9 @@
   - **Safe harbor quote:** "善意の脆弱性調査および本ポリシーに沿ったご報告について、弊社は法的措置を行いません。(Full safe harbor on bugbounty.fyi)."
 
   </details>
+
+- [**The Pokémon Company**](https://www.pokemon.com/us/vulnerability-disclosure-program/) · **Safe harbor:** Unknown
+  Japanese company managing the Pokémon franchise with a vulnerability disclosure program.
 
 ## Passive reporting channels (14)
 

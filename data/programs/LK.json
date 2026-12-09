@@ -359,5 +359,42 @@
       "en": "no Hall of Fame promised; request written acknowledgment; good-faith protection provided data access stays minimal; cybersecurity@srilankan.com; passenger data sensitive; minimal PoC",
       "id": "tanpa Hall of Fame yang dijanjikan; minta pengakuan tertulis; perlindungan itikad baik selama akses data tetap minimal; cybersecurity@srilankan.com; data penumpang sensitif; PoC minimal"
     }
+  },
+  {
+    "id": "lk-sunlicense",
+    "name": "SunLicense",
+    "country_code": "LK",
+    "category": "company",
+    "official_url": "https://docs.sunlicense.com/legal/vulnerability-disclosure",
+    "policy_url": "https://docs.sunlicense.com/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "hello@sundevs.net",
+    "securitytxt_url": "https://sunlicense.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "docs.sunlicense.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sri Lankan software vendor SunDevs publishing a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Vendor perangkat lunak SunDevs asal Sri Lanka yang menerbitkan kebijakan pengungkapan kerentanan. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
+    }
   }
 ]

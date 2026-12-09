@@ -367,5 +367,116 @@
       "en": "appreciation letter and/or HoF; PoC required",
       "id": "surat apresiasi dan/atau HoF; PoC wajib"
     }
+  },
+  {
+    "id": "no-nrk",
+    "name": "NRK",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "policy_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "IT-Sikkerhetsgruppe@nrk.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "info.nrk.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified).",
+      "id": "Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "no-oslo-bors",
+    "name": "OSLO BORS",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
+    "policy_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": "security@oslobors.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oslobors.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "no-vipps-as",
+    "name": "Vipps AS",
+    "country_code": "NO",
+    "category": "company",
+    "official_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
+    "policy_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
+    "contact_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
+    "contact_email": "responsible-disclosure@vipps.no",
+    "securitytxt_url": "https://vipps.no/.well-known/security.txt",
+    "pgp_key_url": "https://www.vipps.no/sikkerhet/pgp/",
+    "hall_of_fame_url": "https://www.vipps.no/sikkerhet/security-hall-of-fame/",
+    "domains": [
+      "vipps.no"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vipps AS is a Norwegian payment app company with a responsible disclosure policy, hall of fame and PGP key. Listed in diodb as full safe harbor (unverified).",
+      "id": "Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP."
+    }
   }
 ]

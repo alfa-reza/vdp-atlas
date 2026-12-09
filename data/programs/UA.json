@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ua-vkksu",
+    "name": "High Qualification Commission of Judges of Ukraine",
+    "country_code": "UA",
+    "category": "national_government",
+    "official_url": "https://www.vkksu.gov.ua/.well-known/security.txt",
+    "policy_url": "https://www.vkksu.gov.ua/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "webmaster@vkksu.gov.ua",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vkksu.gov.ua"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ukrainian judicial qualification commission publishes an official security policy for vulnerability reports.",
+      "id": "Komisi kualifikasi hakim Ukraina menerbitkan kebijakan keamanan resmi untuk laporan kerentanan."
+    }
+  }
+]

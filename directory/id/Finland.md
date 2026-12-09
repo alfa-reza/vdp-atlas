@@ -2,17 +2,20 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**4 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
 ## Pemerintah pusat (1)
 
 - [**NCSC-FI Vulnerability Coordination**](https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability) · `VulnCoord@traficom.fi` · **Safe harbor:** Tidak ada · EN/FI
   Terbuka untuk peneliti internasional. Layanan koordinasi kerentanan formal (Traficom/NCSC-FI): lapor ke sini bila pemilik layanan tidak punya kanal, tidak merespons, atau Anda ingin anonim; NCSC-FI membantu menemukan kontak yang tepat dan mengoordinasikan penanganan; e-service gratis "Report vulnerabilities"; tanpa safe harbor; berhenti menguji begitu kerentanan terkonfirmasi dan ikuti program organisasi target.
 
-## Perusahaan & platform (2)
+## Perusahaan & platform (3)
 
 - [**Aktia Bank**](https://www.aktia.fi/security.txt) · **Safe harbor:** Parsial · EN/FI
   Bank/manajer aset/asuransi Finlandia. SLA: respons pertama 2 hari kerja, triase 2 hari kerja. Duplikat: laporan pertama yang sepenuhnya reproducible menang. Tanpa batas peserta.
+
+- [**Aves Netsec**](https://www.avesnetsec.com/security) · `info@avesnetsec.com` · **Safe harbor:** Belum diketahui
+  Perusahaan keamanan siber asal Finlandia yang berkantor pusat di Espoo dengan halaman keamanan. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
 - [**Verisure**](https://www.verisure.fi/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · FI/EN
   Perusahaan alarm/pemantauan rumah yang beroperasi di beberapa negara Eropa. Tidak ada batas peserta.

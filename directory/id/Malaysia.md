@@ -2,20 +2,28 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (7)](#kontak-pelaporan-pasif-7)
+**6 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Kontak pelaporan pasif (7)](#kontak-pelaporan-pasif-7)
 
 ## Pemerintah pusat (1)
 
 - [**MyCERT Coordinated Vulnerability Disclosure (CVD)**](https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c) · `cvd@cybersecurity.my` · **Safe harbor:** Tidak ada · EN
   Pengungkapan terkoordinasi oleh CERT nasional (CyberSecurity Malaysia). Laporan ke cvd@cybersecurity.my dengan detail produk/vendor dan PGP opsional. Tidak ada bounty, pernyataan safe harbor, atau Hall of Fame di halaman ini; pelapor dapat memilih dicantumkan namanya atau tidak.
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (5)
 
 - [**Funding Societies Malaysia**](https://fundingsocieties.com.my/vdp) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia.
 
 - [**idataraya**](https://idataraya.com/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan hanya diskresioner; safe harbor bersyarat tertulis di kebijakan (baca kebijakan langsung untuk cakupan dan ketentuan pihak ketiga); konfirmasi ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan langsung.
+
+- [**IntegraXor (SCADA)**](https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/) · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir · **Imbalan:** Berbayar
+  IntegraXor, produk SCADA dari Ecava yang berbasis di Malaysia, menyediakan halaman program bug bounty khusus.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** http://integraxor.com/support.htm
+
+  </details>
 
 - [**Lumos / SRKK**](https://www.prismlumos.com/responsible-disclosure.html) · `security@srkk.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Security acknowledgements "planned for GA"; peluang nama pertama; kelas kerentanan keamanan AI eksplisit dalam cakupan (prompt injection, output-validation bypass, Atlas grounding bypass); eksplisit bukan bounty berbayar; laporan anonim diterima (tanpa kredit)

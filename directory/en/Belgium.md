@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**17 active VDPs/bounties** · **1 passive channels** · [Subnational governments (9)](#subnational-governments-9) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**21 active VDPs/bounties** · **1 passive channels** · [Subnational governments (9)](#subnational-governments-9) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
 ## Subnational governments (9)
 
@@ -33,7 +33,16 @@
 - [**Vlerick Business School**](https://app.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF for all valid reports; safe harbour stated; UAT credentials provided.
 
-## Companies & platforms (7)
+## Companies & platforms (11)
+
+- [**Council of European National Top-Level Domain Registries**](https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html) · `security@centr.org` · **Safe harbor:** Unknown
+  CENTR is a Brussels-based association of European country-code TLD registries with a responsible disclosure policy.
+
+- [**Delaware Consulting**](https://www.delawareconsulting.com/en-us/responsible-disclosure) · `delaware.itsecurity@delaware.pro` · **Safe harbor:** Unknown
+  Delaware Consulting is a Belgian IT consultancy with a responsible disclosure page.
+
+- [**Hex-Rays**](https://hex-rays.com/bug-bounty) · `bugbounty@hex-rays.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Belgian software company known for IDA Pro, with a bug bounty page.
 
 - [**Mobile Vikings**](https://hackerone.com/mobilevikings) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. HoF guaranteed for valid reports; 2-domain scope; automated scanners banned.
@@ -57,6 +66,9 @@
 
 - [**SNCB-NMBS**](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · FR/NL/EN
   Wall of Fame (only 3 names); answer ≤2 weeks; operator runs deeper testing itself; report initial findings only; take exact report email/PGP from live page.
+
+- [**VRT**](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) · `InfoSec@vrt.be` · **Safe harbor:** Unknown
+  VRT is the Flemish public broadcaster in Belgium and it runs a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
 - [**Ziekenhuis Oost-Limburg / ZOL**](https://app.intigriti.com/programs/ziekenhuisoost-limburg/ziekenhuisoostlimburgvdp/detail) · **Safe harbor:** Explicit · **Recognition:** Leaderboard · **Reward:** Discretionary reward · EN/NL
   Intigriti VDP for ZOL with explicit safe harbor and leaderboard recognition.

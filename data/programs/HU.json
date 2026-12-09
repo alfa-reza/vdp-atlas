@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hu-webonic",
+    "name": "webonic.hu",
+    "country_code": "HU",
+    "category": "company",
+    "official_url": "https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/",
+    "policy_url": "https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/",
+    "contact_url": null,
+    "contact_email": "security@websupport.sk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "websupport.sk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Slovak hosting provider WebSupport publishes a vulnerability reporting guide in its knowledge base.",
+      "id": "Penyedia hosting Slovakia WebSupport menerbitkan panduan pelaporan kerentanan di basis pengetahuannya."
+    }
+  }
+]

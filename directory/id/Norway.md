@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**6 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**9 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
 ## Pemerintah daerah (2)
 
@@ -12,13 +12,19 @@
 - [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NO
   Surat apresiasi dan/atau HoF; PoC wajib.
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (7)
 
 - [**itslearning**](https://itslearning.com/privacy-commitment/responsible-disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · EN
   Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta.
 
 - [**Kahoot!**](https://kahoot.com/disclosure-policy.txt) · **Safe harbor:** Eksplisit · EN
   Platform pembelajaran global. Hanya konfigurasi yang dikelola Kahoot yang masuk lingkup; infrastruktur penyedia cloud dikecualikan. Kunci PGP tersedia (security_public_key.txt). Tanpa batas peserta.
+
+- [**NRK**](https://info.nrk.no/hjem/responsible-disclosure-policy/) · `IT-Sikkerhetsgruppe@nrk.no` · **Safe harbor:** Belum diketahui
+  Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
+
+- [**OSLO BORS**](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting) · `security@oslobors.no` · **Safe harbor:** Belum diketahui
+  Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
 - [**Qbee**](https://docs.qbee.io/security/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame, Ucapan terima kasih · **Imbalan:** Suvenir / poin · EN
   VDP komprehensif yang menawarkan safe harbor eksplisit, kredit penasihat, swag, surat rekomendasi, dan ID CVE.
@@ -30,6 +36,14 @@
 
 - [**Signicat**](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail) · **Safe harbor:** Eksplisit · EN
   Terbuka untuk peneliti internasional. Laporan pengubah kode/konfigurasi bisa membuka undangan program berbayar privat.
+
+- [**Vipps AS**](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) · `responsible-disclosure@vipps.no` · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame, Suvenir · EN
+  Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://www.vipps.no/sikkerhet/security-hall-of-fame/
+
+  </details>
 
 ## Kontak pelaporan pasif (4)
 

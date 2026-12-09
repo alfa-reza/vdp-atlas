@@ -2,9 +2,12 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**5 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (5)
+
+- [**Danske Bank**](https://danskebank.com/responsible-disclosure) · `soc_itops@danskebank.com` · **Safe harbor:** Belum diketahui
+  Bank asal Denmark dengan kebijakan pengungkapan yang bertanggung jawab.
 
 - [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** Tidak ada · EN
   Tanpa HoF terjanji; minta kredit tertulis; disclosure terkoordinasi disambut; respons ≤5 hari kerja, triase ≤15; minta izin sebelum uji aktif; scanning intensitas tinggi dilarang.

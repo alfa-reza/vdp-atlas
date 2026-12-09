@@ -2,12 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**87 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (48)](#pemerintah-daerah-48) · [Perusahaan & platform (14)](#perusahaan--platform-14) · [Universitas & institusi (23)](#universitas--institusi-23) · [Kontak pelaporan pasif (7)](#kontak-pelaporan-pasif-7)
+**141 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (48)](#pemerintah-daerah-48) · [Perusahaan & platform (65)](#perusahaan--platform-65) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (4)
+
+- [**DeNederlandscheBank**](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) · `cvd@dnb.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Bank sentral Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
 
 - [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NL
   HoF; laporan terbaik bisa menerima surat atau Trofi Pajak.
+
+- [**Government of Netherlands**](https://www.government.nl/topics/cybercrime/fighting-cybercrime-in-the-netherlands/responsible-disclosure) · `cert@ncsc.nl` · **Safe harbor:** Belum diketahui
+  Halaman pengungkapan yang bertanggung jawab pemerintah Belanda di government.nl. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
 - [**NCSC-NL CVD**](https://www.ncsc.nl/en/services/report-a-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Wall of Fame tahunan; kaos s.d. Gift certificate untuk temuan serius; kemungkinan CVE.
@@ -163,19 +169,130 @@
 - [**Zwolle**](https://www.zwolle.nl/kwetsbaarheid-melden) · `security@zwolle.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · NL/EN
   Halaman Inggris https://www.zwolle.nl/report-vulnerability-cvd; safe harbor eksplisit; penemu disebut atas permintaan; reward diskresioner; ack 2 hari, penilaian 5 hari.
 
-## Perusahaan & platform (14)
+## Perusahaan & platform (65)
+
+- [**Abn Amro**](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) · `responsible.disclosure@nl.abnamro.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Bank Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
+
+- [**Achmea**](https://www.achmea.nl/en/responsibledisclosure) · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir
+  Grup asuransi Belanda dengan halaman pengungkapan yang bertanggung jawab.
+
+- [**Ahold Delhaize**](https://aholddelhaize.com/security/) · `ad.itsecurity.group@aholddelhaize.com` · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir · **Imbalan:** Berbayar
+  Peritel bahan makanan asal Belanda-Belgia yang menerbitkan halaman keamanan dan kebijakan pengungkapan.
+
+- [**Air Miles**](https://product.airmiles.nl/nl/responsible-disclosure/) · `security.privacy@airmiles.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Program loyalitas Belanda dengan halaman pengungkapan yang bertanggung jawab.
 
 - [**Apptimate Academy**](https://apptimate.academy/en/legal/security/download) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame diskresioner ("may acknowledge"); kebijakan efektif 15 Nov 2026 (sangat baru); upaya ack 5 hari kerja; konfirmasi scope aset tertulis dulu.
 
+- [**ASN Bank**](https://www.asnbank.nl/asn-app-en-asn-online-bankieren/veilig-bankieren/meld-kwetsbaarheden.html) · `responsible-disclosure@devolksbank.nl` · **Safe harbor:** Belum diketahui
+  Bank ritel Belanda (bagian dari de Volksbank) dengan halaman pengungkapan kerentanan.
+
+- [**Bitsoffreedom**](https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/) · `security@bof.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Organisasi hak digital Belanda dengan halaman pengungkapan kerentanan terkoordinasi.
+
+- [**bol.com**](https://www.bol.com/nl/nl/klantenservice/info/bltf133d1a3ec1b165d/meld-een-kwetsbaarheid) · `rd@bol.com` · **Safe harbor:** Belum diketahui
+  bol.com adalah pengecer e-commerce terkemuka Belanda dengan halaman pelaporan kerentanan.
+
+- [**Bunq**](https://www.bunq.com/documents/responsible-disclosure-policy) · `responsible-disclosure@bunq.com` · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir · **Imbalan:** Berbayar
+  Bunq (HQ Belanda) adalah neobank digital Eropa yang beroperasi di beberapa negara; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**Canon Europe**](https://canon.a.bigcontent.io/v1/static/canon_vdp_program-policy) · `Product-Security@canon-europe.com` · **Safe harbor:** Belum diketahui
+  Canon Europe adalah cabang Canon untuk EMEA yang beroperasi dari Amstelveen, Belanda, tempat kebijakan VDP ini diterbitkan.
+
+- [**ClubCollect**](https://www.clubcollect.com/en/responsible-disclosure/) · `rd@clubcollect.com` · **Safe harbor:** Belum diketahui
+  ClubCollect adalah platform manajemen klub dan pembayaran yang berbasis di Amsterdam, Belanda.
+
+- [**Conclusion**](https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report) · `cvd@conclusion.nl` · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir
+  Konsultan TI Belanda dengan halaman pengungkapan yang bertanggung jawab.
+
+- [**Cybermarqt**](https://cybermarqt.com/responsible-disclosure) · `info@cybermarqt.com` · **Safe harbor:** Belum diketahui
+  Marketplace keamanan siber asal Belanda dengan halaman pengungkapan yang bertanggung jawab.
+
+- [**Decos**](https://info.decos.com/en/security) · `security@decos.com` · **Safe harbor:** Belum diketahui
+  Decos adalah perusahaan perangkat lunak Belanda yang halaman keamanannya menjelaskan cara melaporkan kerentanan.
+
+- [**Eneco Group**](https://www.eneco.com/responsible-disclosure/) · `responsibledisclosure@eneco.com` · **Safe harbor:** Belum diketahui
+  Eneco, perusahaan energi asal Belanda, menerbitkan kebijakan pengungkapan kerentanan di domainnya sendiri. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
+
+- [**Forcyd**](https://www.forcyd.com/responsible-disclosure/) · `responsibledisclosure@forcyd.com` · **Safe harbor:** Belum diketahui
+  Forcyd adalah konsultan teknologi hukum dan forensik siber yang berbasis di Amsterdam dengan halaman pengungkapan kerentanan.
+
+- [**Fox-IT**](https://www.fox-it.com/en/responsible-disclosure/) · `security-alert@fox-it.com` · **Safe harbor:** Belum diketahui
+  Fox-IT adalah perusahaan keamanan siber Belanda dengan kebijakan pengungkapan kerentanan.
+
+- [**Gamma**](https://www.gamma.nl/klantenservice/veiligheid-privacy/responsible-disclosure) · `security-alert@intergamma.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Halaman pengungkapan yang bertanggung jawab peritel perbaikan rumah Belanda Gamma.
+
+- [**Garantibank International**](https://www.garantibank.eu/about-us/security/responsible-disclosure) · `reponsibledisclosure@garantibank.eu` · **Safe harbor:** Belum diketahui
+  GarantiBank International N.V. Yang beroperasi sebagai Garanti BBVA International, adalah bank yang berkantor pusat di Amsterdam, Belanda.
+
+- [**Guardian360**](https://www.guardian360.net/coordinated-vulnerability-disclosure/) · `security@guardian360.nl` · **Safe harbor:** Belum diketahui
+  Perusahaan keamanan siber asal Belanda dengan halaman pengungkapan kerentanan terkoordinasi.
+
+- [**Hiltermann Lease**](https://www.xpos.nl/security.html) · `security@xpos.nl` · **Safe harbor:** Belum diketahui
+  Perusahaan leasing Belanda Hiltermann Lease (xpos.nl). Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
+
+- [**Hoasted**](https://www.hoasted.com/over-ons/vulnerability-disclosure-policy/) · `security@hostingsecure.com` · **Safe harbor:** Belum diketahui
+  Hoasted adalah penyedia hosting web Belanda di Amsterdam dengan kebijakan pengungkapan kerentanan khusus. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
+
+- [**Holland Controls**](https://holland-controls.com/responsible-disclosure/) · `security@holland-controls.com` · **Safe harbor:** Belum diketahui
+  Holland-Controls adalah spesialis sistem kontrol turbin gas yang berbasis di Hengelo, Belanda, dengan kebijakan pengungkapan yang bertanggung jawab.
+
+- [**HostFact**](https://www.hostfact.nl/security/) · `info@hostfact.nl` · **Safe harbor:** Belum diketahui
+  Halaman pengungkapan yang bertanggung jawab vendor perangkat lunak hosting Belanda HostFact. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
 - [**HTM**](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Daftar Hall of Fame pengungkapan bertanggung jawab untuk operator angkutan umum HTM.
+
+- [**IHC**](https://www.royalihc.com/en/responsible-disclosure-policy) · `ITSecurity@royalihc.com` · **Safe harbor:** Belum diketahui
+  IHC adalah perusahaan induk investasi di Abu Dhabi dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
+
+- [**Independer**](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx) · `beveiliging@independer.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Halaman pengungkapan yang bertanggung jawab situs perbandingan asuransi Belanda Independer. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**Ing**](https://ing.com/pages/security) · `responsible-disclosure@ing.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Bank multinasional Belanda dengan halaman keamanan dan pengungkapan kerentanan.
+
+- [**keeping.nl**](https://keeping.nl/en/security) · `security@305.nl` · **Safe harbor:** Belum diketahui
+  Perusahaan Belanda Keeping (305.nl) dengan bagian keamanan dalam ketentuannya.
+
+- [**Kiwa**](https://www.kiwa.com/en/responsible-disclosure-policy/) · `responsibledisclosure@kiwa.nl` · **Safe harbor:** Belum diketahui
+  Kiwa adalah perusahaan pengujian dan sertifikasi asal Belanda yang menerbitkan kebijakan pengungkapan kerentanan.
+
+- [**KNB NL**](https://www.notaris.nl/page/beveiliging-niet-in-orde-meld-het-ons) · `responsible-disclosure@knb.nl` · **Safe harbor:** Belum diketahui
+  Halaman pengungkapan yang bertanggung jawab organisasi Belanda KNB.
+
+- [**KPN**](https://www.kpn.com/algemeen/missie-en-privacy-statement/beveiligingskwetsbaarheid/beveiligingslek-melden.htm) · **Safe harbor:** Belum diketahui
+  Penyedia telekomunikasi Belanda dengan halaman khusus untuk melaporkan kerentanan keamanan.
 
 - [**MMC**](https://www.mmc.nl/disclaimer/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NL
   Hall of Fame (1 nama pada 2026; pseudonim boleh); respons dalam 2 minggu; ⚠️ data rumah sakit/pasien; password zip terenkripsi via telepon Belanda; usulkan alternatif PGP di email pertama.
 
+- [**NautaDutilh**](https://www.nautadutilh.com/en/responsible-disclosure) · **Safe harbor:** Belum diketahui
+  NautaDutilh adalah firma hukum Belanda yang menerbitkan kebijakan pengungkapan kerentanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
+
+- [**NWB Bank**](https://www.nwbbank.com/en/responsible-disclosure) · `info@nwbbank.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  NWB Bank adalah bank grosir Belanda dengan halaman pengungkapan kerentanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
+
+- [**NXP**](https://www.nxp.com/support/support/product-security-vulnerability:PSIRT) · `psirt@nxp.com` · **Safe harbor:** Belum diketahui
+  NXP adalah perusahaan semikonduktor yang berbasis di Belanda dengan halaman pelaporan kerentanan PSIRT.
+
+- [**ON2IT**](https://on2it.net/responsible-disclosure/) · `responsibledisclosure@on2it.net` · **Safe harbor:** Belum diketahui
+  Perusahaan keamanan siber Belanda ON2IT menerbitkan kebijakan pengungkapan bertanggung jawab ini tanpa hadiah.
+
 - [**OV-chipkaart / Translink**](https://www.ov-chipkaart.nl/en/responsible-disclocure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · NL/EN
   Hall of Fame (23 nama); respons awal ≤2 hari kerja; token "appropriate reward" diskresioner untuk pelapor pertama (tanpa tabel payout; perlakukan tanpa bayaran + token); peralatan stasiun/kendaraan di luar scope.
+
+- [**Philips**](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html) · `productsecurity@philips.com` · **Safe harbor:** Belum diketahui
+  Philips adalah perusahaan teknologi kesehatan multinasional Belanda dengan halaman pengungkapan terkoordinasi; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**Pon Cat**](https://www.pon-cat.com/en-nl/responsible-disclosure) · `rd@pon.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Pon Cat adalah dealer peralatan Caterpillar di Belanda yang menerbitkan kebijakan pengungkapan bertanggung jawab.
+
+- [**Pon Holdings**](https://pon.com/en/responsible-disclosures/) · `rd@pon.com` · **Safe harbor:** Belum diketahui
+  Pon Holdings adalah perusahaan multinasional Belanda yang anak perusahaannya, A-T Controls, mengelola halaman pengungkapan bertanggung jawab ini.
 
 - [**Port of Amsterdam**](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/NL
   Penyebutan penemu dalam info publik; respons ≤5 hari kerja; daftar out-of-scope rinci; output scanner tanpa PoC ditolak.
@@ -186,8 +303,25 @@
 - [**Portbase**](https://www.portbase.com/en/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Penyebutan penemu dalam pemberitaan bila diinginkan; kebijakan efektif 14 Agu 2026 (sangat baru, sepi); ack ≤3 hari kerja; platform komunitas pelabuhan Rotterdam-Amsterdam.
 
+- [**Robeco**](https://www.robeco.com/en-int/responsible-disclosure) · **Safe harbor:** Belum diketahui
+  Manajer aset yang berbasis di Belanda dengan halaman pengungkapan bertanggung jawab. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.robeco.com/en/responsible-disclosure.html
+
+  </details>
+
 - [**Royal Schiphol Group**](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/NL
   Hall of Fame (2026: 6 nama/9 notifikasi; entri dihapus setelah 2 tahun; ambil tangkapan layar); ack ≤5 hari kerja, target perbaikan 90 hari; berhenti meneliti begitu menemukan celah.
+
+- [**Secura**](https://cybersecurity.bureauveritas.com/hall-of-fame) · `rd@secura.com` · **Safe harbor:** Belum diketahui
+  Perusahaan keamanan siber Belanda yang berkantor pusat di Eindhoven dengan kebijakan pengungkapan kerentanan.
+
+- [**Signify**](https://www.signify.com/global/product-security) · `lightingproductsecurity@signify.com` · **Safe harbor:** Belum diketahui
+  Perusahaan pencahayaan Belanda yang berkantor pusat di Belanda dengan halaman keamanan produk.
+
+- [**Sqills**](https://www.sqills.com/responsible-disclosure-policy/) · `responsibledisclosure@sqills.com` · **Safe harbor:** Belum diketahui
+  Vendor perangkat lunak perkeretaapian asal Belanda dengan kebijakan pengungkapan bertanggung jawab.
 
 - [**Stedin**](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/NL
   Daftar publik kerentanan teratasi dengan nama penemu + LinkedIn/X (60+ entri sejak 2017; lebih kompetitif); respons ≤5 hari kerja; kirim via Zerocopter (cek syarat platform live)
@@ -198,14 +332,44 @@
 - [**Taxi2Airport / Transferz**](https://www.taxi2airport.com/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Penyebutan penemu dalam info publik; respons ≤10 hari kerja; kebijakan diperbarui Mei 2026, reward uang dihentikan.
 
+- [**The Dutch Security Cluster**](https://www.thehaguesecuritydelta.com/responsible-disclosure) · `joris.denbruinen@thehaguesecuritydelta.com` · **Safe harbor:** Belum diketahui
+  Organisasi klaster keamanan Belanda di Den Haag dengan halaman pengungkapan yang bertanggung jawab.
+
+- [**TicketSwap**](https://www.ticketswap.com/content/responsible-disclosure) · `security@ticketswap.com` · **Safe harbor:** Belum diketahui
+  Marketplace tiket yang berbasis di Amsterdam dengan halaman pengungkapan yang bertanggung jawab. Terdaftar di diodb sebagai partial safe harbor (belum terverifikasi)
+
+- [**TransIP**](https://www.transip.eu/legal-and-security/security) · `security@transip.nl` · **Safe harbor:** Belum diketahui
+  Penyedia hosting dan cloud Belanda yang berkantor pusat di Leiden dengan halaman pengungkapan keamanan.
+
+- [**VanMoof**](https://www.vanmoof.com/en-NL/responsible-disclosure-policy) · `security@vanmoof.com` · **Safe harbor:** Belum diketahui
+  Produsen sepeda listrik Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
+
+- [**VI Company**](https://www.vicompany.nl/legal/responsible-disclosure) · `support@vicompany.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  VI Company adalah perusahaan perangkat lunak Belanda dengan kebijakan responsible disclosure.
+
+- [**Vopak**](https://www.vopak.com/vopak-responsible-disclosure-policy) · `ciso.office@vopak.com` · **Safe harbor:** Belum diketahui
+  Perusahaan penyimpanan tangki dan logistik asal Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
+
+- [**Voys**](https://www.voys.nl/security-responsible-disclosure/#rd) · `security@wearespindle.com` · **Safe harbor:** Belum diketahui
+  Voys adalah perusahaan telekomunikasi Belanda dengan kebijakan responsible disclosure.
+
 - [**Waterschap Limburg**](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
   Penyebutan penemu dalam pemberitaan bila diinginkan; ack ≤1 hari kerja (tercepat di sektor); bukan undangan scanning aktif ekstensif; ambil email persis dari halaman live.
 
 - [**Waterschap Noorderzijlvest**](https://www.noorderzijlvest.nl/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · NL
   "gestur pantas" terima kasih (token, tanpa HoF; minta kredit tertulis); ack ≤3 hari kerja, penilaian ≤7, target perbaikan ≤60 hari (software)
 
+- [**Webmethod**](https://www.webmethod.nl/juridisch/responsible-disclosure) · `security-external@webmethod.nl` · **Safe harbor:** Belum diketahui
+  Perusahaan Belanda Webmethod dengan halaman pengungkapan bertanggung jawab.
+
 - [**WebOké**](https://www.weboke.mt/report-a-vulnerability) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · NL/EN
   HoF publik ("belum ada entri") + surat terima kasih; ack 3 hari kerja.
+
+- [**Wefact**](https://www.wefact.nl/security/) · `helpdesk@wefact.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Wefact adalah perusahaan perangkat lunak Belanda dengan halaman keamanan yang menangani laporan kerentanan.
+
+- [**Z-Cert**](https://www.z-cert.nl/en/responsible-disclosure-z-cert) · `responsibledisclosure@z-cert.nl` · **Safe harbor:** Belum diketahui
+  Z-Cert adalah yayasan CERT layanan kesehatan Belanda yang menerbitkan kebijakan responsible disclosure.
 
 ## Universitas & institusi (23)
 
@@ -288,7 +452,12 @@
 - [**Zuyd**](https://www.zuyd.nl/en/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   HoF tahunan; ack 1 hari, penilaian 3 hari.
 
-## Kontak pelaporan pasif (7)
+## Open-source & infrastruktur (1)
+
+- [**Pixelbar**](https://pixelbar.nl/responsibledisclosure/) · `cert@pixelbar.nl` · **Safe harbor:** Belum diketahui
+  Pixelbar adalah komunitas hackerspace Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+## Kontak pelaporan pasif (8)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -296,6 +465,7 @@
 - [**Brabant Water**](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) (NL) - Tanpa pengakuan publik terjanji; ⚠️ penyalahgunaan dapat berujung laporan polisi; temuan pasif saja; pelaporan hanya via formulir; kontak ≤5 hari kerja.
 - [**Groningen Seaports**](https://www.groningen-seaports.com/responsible-disclosure/) (EN/NL) - Hanya paragraf singkat responsible disclosure; tanpa detail kebijakan, SLA, atau teks safe harbor. Kanal pasif.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Titik pelaporan kerentanan: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan.
+- [**Mediawijzer.net**](https://www.mediawijzer.net/) (`info@mediawijzer.net`) - Mediawijzer.net adalah organisasi literasi media Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs Media Ukkie Dagen.
 - [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL) - Menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi.
 - [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok.
 - [**Waterschap Hollandse Delta**](https://www.wshd.nl/responsible-disclosure) (EN) - Kerentanan dilaporkan melalui CERT-WM (Computer Emergency Response Team - Watermanagement), CERT sektoral; halaman ini adalah rujukan, bukan program pengujian mandiri.

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**6 active VDPs/bounties** · **24 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (24)](#passive-reporting-channels-24)
+**8 active VDPs/bounties** · **24 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (24)](#passive-reporting-channels-24)
 
 ## Subnational governments (3)
 
@@ -15,10 +15,16 @@
 - [**Département de la Gironde**](https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites) · `vulnerabilites@gironde.fr` · **Safe harbor:** Partial · **Recognition:** Letter · EN
   Policy updated 2026-07-02. Everyone is encouraged to report, including researchers, partners, CSIRT/CERT, residents and staff, OpenPGP supported. "Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique"; an effort commitment, not an absolute waiver. Reports and resulting implementations are accepted without compensation.
 
-## Companies & platforms (1)
+## Companies & platforms (3)
 
 - [**Aegirex**](https://www.aegirex.eu/en-gb/securite) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public HoF (no names yet); AGPL; audit locally.
+
+- [**ETSI**](https://www.etsi.org/standards/coordinated-vulnerability-disclosure) · `ETSI_CVD@etsi.org` · **Safe harbor:** Unknown
+  European standards institute headquartered in France with a coordinated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**La Fabrique de la Cite**](https://www.vinci.com/publi/vinci/cert/index-en.html) · `cert@vinci.com` · **Safe harbor:** Unknown
+  Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group.
 
 ## Universities & institutions (2)
 

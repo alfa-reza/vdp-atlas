@@ -2,12 +2,15 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**3 VDP & bounty aktif** · **1 kontak pasif** · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
-## Perusahaan & platform (2)
+## Perusahaan & platform (3)
 
 - [**Defend Iceland / Hackpod VDP**](https://vdp.defendiceland.is/onboarding/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan per program; tier VDP gratis dengan kebijakan keamanan + templat safe harbor terpublikasi untuk SME/badan pemerintah Islandia peserta; enumerasi daftar program dan kelayakan asing di portal sebelum menyentuh target apa pun; hindari bank peserta pada awal; pendanaan proyek berakhir 21 Okt 2026; cek kelanjutan.
+
+- [**EVE Online**](https://vdp.fenris.com) · `security@ccpgames.com` · **Safe harbor:** Belum diketahui
+  Studio game asal Islandia, CCP Games, menerbitkan kebijakan pengungkapan bertanggung jawab untuk EVE Online.
 
 - [**ISNIC - .is registry**](https://www.isnic.is/en/about/disclosure) · `isnic@isnic.is` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); temuan pasif/minimal saja, koordinasikan linimasa dulu.

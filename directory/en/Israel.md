@@ -2,17 +2,20 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**3 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2) · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
 ## National government (1)
 
 - [**INCD CVD/CNA**](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) · **Safe harbor:** Partial · **Recognition:** CVE credit · EN/HE
   National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.
 
-## Companies & platforms (1)
+## Companies & platforms (2)
 
 - [**7IT Solutions**](https://7it.co.il/security/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Named thanks after fix; short reports accepted.
+
+- [**SolarEdge**](https://www.solaredge.com/us/cyber-security-policy) · `HWBugBounty@solaredge.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified)
 
 ## Passive reporting channels (1)
 

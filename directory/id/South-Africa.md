@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**10 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
-## Perusahaan & platform (8)
+## Perusahaan & platform (9)
 
 - [**Capitec Vulnerability Disclosure Policy**](https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf) · **Safe harbor:** Eksplisit · EN
   Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated.
@@ -34,6 +34,9 @@
 
 - [**Small Enterprise Foundation**](https://security.sef.co.za) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame publik (masih kosong); NGO microfinance; verifikasi kanal laporan, safe harbor, scope + SLA di halaman program sebelum pengujian aktif.
+
+- [**Take A Lot**](https://www.takealot.com/help/responsible-disclosure-policy) · `security@takealot.com` · **Safe harbor:** Belum diketahui
+  Pengecer e-commerce asal Afrika Selatan dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
 
 ## Universitas & institusi (1)
 

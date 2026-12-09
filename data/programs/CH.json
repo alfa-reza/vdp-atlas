@@ -440,5 +440,223 @@
       "en": "new Intigriti program 2026; avoid Reflected XSS (known)",
       "id": "program Intigriti baru 2026; hindari Reflected XSS (dikenal)"
     }
+  },
+  {
+    "id": "ch-authress",
+    "name": "Authress",
+    "country_code": "CH",
+    "category": "company",
+    "official_url": "https://authress.io/app/#/disclosure",
+    "policy_url": "https://authress.io/app/#/disclosure",
+    "contact_url": "https://authress.io/app/#/disclosure",
+    "contact_email": null,
+    "securitytxt_url": "https://authress.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "authress.io"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swiss authorization SaaS headquartered in Winterthur with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified).",
+      "id": "SaaS otorisasi asal Swiss yang berkantor pusat di Winterthur dengan halaman pengungkapan dan security.txt. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "ch-ea-foundation-org",
+    "name": "ea-foundation.org",
+    "country_code": "CH",
+    "category": "company",
+    "official_url": "https://ea-foundation.org/security-policy/",
+    "policy_url": "https://ea-foundation.org/security-policy/",
+    "contact_url": null,
+    "contact_email": "security@ea-foundation.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ea-foundation.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Effective Altruism Foundation is a nonprofit headquartered in Basel, Switzerland. Listed in diodb as full safe harbor (unverified).",
+      "id": "Effective Altruism Foundation adalah organisasi nirlaba yang berkantor pusat di Basel, Swiss."
+    }
+  },
+  {
+    "id": "ch-exoscale-ch",
+    "name": "exoscale.ch",
+    "country_code": "CH",
+    "category": "company",
+    "official_url": "https://www.exoscale.com/security/",
+    "policy_url": "https://www.exoscale.com/security/",
+    "contact_url": null,
+    "contact_email": "security@exoscale.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "exoscale.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swiss cloud provider Exoscale maintains a security page for vulnerability reporting.",
+      "id": "Penyedia cloud asal Swiss, Exoscale, memiliki halaman keamanan untuk pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "ch-swiss-national-cyber-security-center-ncsc-ch",
+    "name": "Swiss National Cyber Security Center (NCSC.ch)",
+    "country_code": "CH",
+    "category": "national_government",
+    "official_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability",
+    "policy_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability",
+    "contact_url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html",
+    "contact_email": "vulnerability@ncsc.ch",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.admin.ch"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swiss federal cyber security center with an official vulnerability reporting page for IT specialists.",
+      "id": "Pusat keamanan siber federal Swiss dengan halaman pelaporan kerentanan resmi untuk spesialis TI."
+    }
+  },
+  {
+    "id": "ch-swisscom",
+    "name": "Swisscom",
+    "country_code": "CH",
+    "category": "company",
+    "official_url": "https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html",
+    "policy_url": "https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html",
+    "contact_url": null,
+    "contact_email": "bug.bounty@swisscom.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "swisscom.ch"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swiss telecom operator with a dedicated bug bounty page.",
+      "id": "Operator telekomunikasi Swiss dengan halaman bug bounty khusus."
+    }
+  },
+  {
+    "id": "ch-switch-ch",
+    "name": "switch.ch",
+    "country_code": "CH",
+    "category": "company",
+    "official_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
+    "policy_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
+    "contact_url": "https://www.switch.ch/security/contact/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "switch.ch"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swiss academic network foundation SWITCH and its SWITCH-CERT security contact.",
+      "id": "Yayasan jaringan akademik Swiss SWITCH dan kontak keamanan SWITCH-CERT."
+    }
   }
 ]

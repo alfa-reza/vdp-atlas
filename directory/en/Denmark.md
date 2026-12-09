@@ -2,9 +2,12 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (4)](#companies--platforms-4) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**5 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
-## Companies & platforms (4)
+## Companies & platforms (5)
+
+- [**Danske Bank**](https://danskebank.com/responsible-disclosure) · `soc_itops@danskebank.com` · **Safe harbor:** Unknown
+  Danish bank with a responsible disclosure policy.
 
 - [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** None · EN
   No HoF promised; request written credit; coordinated disclosure welcomed; response ≤5 workdays, triage ≤15; ask permission before active testing; high-intensity scanning banned.

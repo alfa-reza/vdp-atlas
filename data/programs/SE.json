@@ -293,5 +293,185 @@
       "en": "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form",
       "id": "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
     }
+  },
+  {
+    "id": "se-accodeing",
+    "name": "Accodeing",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://accodeing.com/security/policy",
+    "policy_url": "https://accodeing.com/security/policy",
+    "contact_url": null,
+    "contact_email": "info@accodeing.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "accodeing.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "se-avanza",
+    "name": "Avanza",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
+    "policy_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
+    "contact_url": null,
+    "contact_email": "securityreport@avanza.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avanza.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.",
+      "id": "Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan."
+    }
+  },
+  {
+    "id": "se-bankid",
+    "name": "BankID",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.bankid.com/en/disclosure",
+    "policy_url": "https://www.bankid.com/en/disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@bankid.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankid.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swedish electronic identification provider headquartered in Stockholm.",
+      "id": "Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm."
+    }
+  },
+  {
+    "id": "se-min-stora-dag",
+    "name": "Min Stora Dag",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://intl.betternow.org/security",
+    "policy_url": "https://intl.betternow.org/security",
+    "contact_url": null,
+    "contact_email": "security@betternow.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "intl.betternow.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
+      "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
+    }
+  },
+  {
+    "id": "se-sbab",
+    "name": "SBAB",
+    "country_code": "SE",
+    "category": "company",
+    "official_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
+    "policy_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
+    "contact_url": null,
+    "contact_email": "sirt@sbab.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sbab.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
   }
 ]

@@ -2,14 +2,14 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (8)](#companies--platforms-8) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**10 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (9)](#companies--platforms-9) · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
 ## National government (1)
 
 - [**NVDP - National Vulnerability Disclosure Program (BCSI)**](https://bcsi.gov.bd/nvdp/) · **Safe harbor:** Unknown · **Reward:** Paid bounty (likely paid) · EN
   National Vulnerability Disclosure Program portal is invite-only, live page details unverified. **Restriction:** invite-only.
 
-## Companies & platforms (8)
+## Companies & platforms (9)
 
 - [**AIHR BD**](https://aihrbd.com/vulnerability-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · EN
   HoF + advisory credit; 24h ack; multi-tenant HR auth/billing/API surface.
@@ -28,6 +28,9 @@
 
 - [**NUBTK**](https://hackzar.com/programs/nubtk) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   HoF; 5 reports; 80% accept rate.
+
+- [**Pathao**](https://pathao.com/np/bug-bounty/) · `security@pathao.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page.
 
 - [**ShopUp**](https://shopup.com.bd/web/vulnerability-disclosure-policy) · `security@shopup.org` · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN
   Hall of Fame + occasional swag, explicitly no money; confirm safe harbor in writing first (Bangladesh DSA/CSA risk); ack ≤5 workdays; automated scanners banned; public disclosure banned.

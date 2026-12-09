@@ -255,5 +255,41 @@
       "en": "Home-alarm/monitoring company operating in several European countries. No participant limit stated.",
       "id": "Perusahaan alarm/pemantauan rumah yang beroperasi di beberapa negara Eropa. Tidak ada batas peserta."
     }
+  },
+  {
+    "id": "fi-aves-netsec",
+    "name": "Aves Netsec",
+    "country_code": "FI",
+    "category": "company",
+    "official_url": "https://www.avesnetsec.com/security",
+    "policy_url": "https://www.avesnetsec.com/security",
+    "contact_url": null,
+    "contact_email": "info@avesnetsec.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avesnetsec.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish cybersecurity company headquartered in Espoo with a security page. Listed in diodb as full safe harbor (unverified).",
+      "id": "Perusahaan keamanan siber asal Finlandia yang berkantor pusat di Espoo dengan halaman keamanan. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
   }
 ]

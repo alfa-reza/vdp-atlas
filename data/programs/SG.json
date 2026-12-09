@@ -266,5 +266,151 @@
       "en": "automated scanners banned; own accounts only",
       "id": "scanner otomatis dilarang; akun sendiri saja"
     }
+  },
+  {
+    "id": "sg-aztech",
+    "name": "Aztech",
+    "country_code": "SG",
+    "category": "company",
+    "official_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
+    "policy_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@aztech.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kylaconnect.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page.",
+      "id": "Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect."
+    }
+  },
+  {
+    "id": "sg-dbs-bank",
+    "name": "DBS Bank",
+    "country_code": "SG",
+    "category": "company",
+    "official_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+    "policy_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dbs.com"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme.",
+      "id": "DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus."
+    }
+  },
+  {
+    "id": "sg-payboy",
+    "name": "Payboy",
+    "country_code": "SG",
+    "category": "company",
+    "official_url": "https://payboy.biz/security",
+    "policy_url": "https://payboy.biz/security",
+    "contact_url": null,
+    "contact_email": "security@payboy.biz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "payboy.biz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "sg-redstorm",
+    "name": "RedStorm",
+    "country_code": "SG",
+    "category": "company",
+    "official_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "policy_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "contact_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "redstorm.io"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall).",
+      "id": "Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty. Penyelenggara: Redstorm Information Security Pte. Ltd. (HQ Singapura, operasi Jakarta). Program mencakup platform web RedStorm sendiri; imbalan P1 IDR 2.000.000 sampai P5 poin menurut halaman program terindeks (pembacaan langsung menunggu bot-wall)."
+    }
   }
 ]

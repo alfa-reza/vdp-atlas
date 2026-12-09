@@ -506,5 +506,43 @@
       "en": "public recognition with consent; non-prosecution guarantee; ack ≤5 workdays",
       "id": "pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja"
     }
+  },
+  {
+    "id": "ar-vanthal",
+    "name": "Vanthal",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://vanthal.com/seguridad/divulgacion",
+    "policy_url": "https://vanthal.com/seguridad/divulgacion",
+    "contact_url": null,
+    "contact_email": "contacto@vanthal.com",
+    "securitytxt_url": "https://vanthal.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vanthal.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Argentine business management platform for SMEs with a Spanish-language disclosure page. Listed in diodb as full safe harbor (unverified).",
+      "id": "Platform manajemen bisnis Argentina untuk UKM dengan halaman pengungkapan berbahasa Spanyol. Terdaftar di diodb sebagai full safe harbor (belum terverifikasi)."
+    }
   }
 ]

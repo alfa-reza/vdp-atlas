@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**71 VDP & bounty aktif** · **76 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (39)](#perusahaan--platform-39) · [Universitas & institusi (6)](#universitas--institusi-6) · [Kontak pelaporan pasif (76)](#kontak-pelaporan-pasif-76)
+**72 VDP & bounty aktif** · **76 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (40)](#perusahaan--platform-40) · [Universitas & institusi (6)](#universitas--institusi-6) · [Kontak pelaporan pasif (76)](#kontak-pelaporan-pasif-76)
 
 ## Pemerintah pusat (6)
 
@@ -129,7 +129,7 @@
 - [**WonosoboKab-CSIRT**](https://diskominfo.wonosobokab.go.id/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID
   2 sertifikat (Nov 2026)
 
-## Perusahaan & platform (39)
+## Perusahaan & platform (40)
 
 - [**Asetku Vulnerability Disclosure**](https://www.asetku.co.id/vulnerabilityPolicy) · `security@asetku.co.id` · **Safe harbor:** Eksplisit · ID
   VDP P2P lending dengan safe harbor eksplisit berbahasa Indonesia. Cakupan asetku.co.id, subdomain, dan aplikasi mobile. Tanpa bounty yang dinyatakan.
@@ -235,6 +235,14 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "JULO will not initiate any civil legal actions, claims, or lawsuits against you."
+
+  </details>
+
+- [**KelasHack**](https://kelashack.id/vulnerability-disclosure-program) · `admin@kelashack.id` · **Safe harbor:** Belum diketahui · ID
+  Komunitas keamanan Indonesia KelasHack dengan program pengungkapan kerentanan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://kelashack.id/contact-us
 
   </details>
 

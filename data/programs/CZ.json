@@ -227,5 +227,113 @@
       "en": "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.",
       "id": "Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta."
     }
+  },
+  {
+    "id": "cz-active24",
+    "name": "Active24",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "policy_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "contact_url": null,
+    "contact_email": "csirt@active24.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "faq.active24.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech hosting provider publishing a security vulnerability reporting FAQ.",
+      "id": "Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan."
+    }
+  },
+  {
+    "id": "cz-cesnet",
+    "name": "CESNET",
+    "country_code": "CZ",
+    "category": "passive_channel",
+    "official_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "policy_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "contact_url": "https://csirt.cesnet.cz/en/contact",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.cesnet.cz"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.",
+      "id": "CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "cz-csfd",
+    "name": "CSFD",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.csfd.cz/vyvojari/",
+    "policy_url": "https://www.csfd.cz/vyvojari/",
+    "contact_url": null,
+    "contact_email": "security@csfd.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csfd.cz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech film database whose developer page carries security contact information for researchers.",
+      "id": "Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti."
+    }
   }
 ]

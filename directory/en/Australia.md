@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**25 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (12)](#subnational-governments-12) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (3)](#passive-reporting-channels-3)
+**33 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (12)](#subnational-governments-12) · [Companies & platforms (18)](#companies--platforms-18) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (3)](#passive-reporting-channels-3)
 
 ## National government (2)
 
@@ -65,7 +65,7 @@
 - [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Finder credit; ack ≤5 days; broad transport scope.
 
-## Companies & platforms (10)
+## Companies & platforms (18)
 
 - [**Ausgrid**](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program) · **Safe harbor:** None · EN
   Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public.
@@ -75,6 +75,9 @@
 
 - [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public recognition on official page (list appears empty; verify live); first contact ≤72h; automated scanners banned and scanner reports rejected; own accounts only.
+
+- [**BankSA**](https://www.banksa.com.au/online-services/security-centre/responsible-disclosure) · `vulnerability@banksa.com.au` · **Safe harbor:** Unknown
+  Australian bank (Westpac group) with a responsible disclosure page.
 
 - [**Bendigo Bank**](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Bendigo Bank Bugcrowd-backed VDP with Bugcrowd Standard Disclosure Terms; lacks explicit Bugcrowd Safe Harbor badge.
@@ -87,11 +90,23 @@
 - [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. Bugcrowd HoF; no monetary reward; strict non-disclosure; ⚠️ health data.
 
+- [**Finder**](https://www.finder.com.au/vulnerability-disclosure-policy) · `security@finder.com` · **Safe harbor:** Unknown
+  Australian comparison site Finder vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
+
+- [**Flatmates**](https://www.rea-group.com/security) · `security-vulnerability@rea-group.com` · **Safe harbor:** Unknown
+  Australian house-share platform owned by REA Group, using REA's security disclosure page. Listed in diodb as partial safe harbor (unverified)
+
 - [**Frollo**](https://frollo.com.au/vulnerability-disclosures/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Frollo vulnerability disclosure policy with Hall of Fame for significant issues, but no safe harbor promise.
 
+- [**Grok Learning**](https://groklearning.com/policies/security/) · `security@groklearning.com` · **Safe harbor:** Unknown
+  Australian online education platform with a dedicated security policy page.
+
 - [**Heidi Health**](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Reward:** Discretionary reward · EN
   AI medical scribe/health platform. Explicitly in scope: prompt injection and AI model manipulation, AI persistence. 5-business-day triage aim, 90-day coordinated disclosure cap. No participant limit.
+
+- [**Myob**](https://www.myob.com/au/about/security/report-security-vulnerability) · `securityteam@myob.com` · **Safe harbor:** Unknown
+  MYOB is an Australian business software provider that publishes vulnerability reporting instructions.
 
 - [**OpenBook Clinical**](https://www.openbookclinical.com.au/security/vulnerability-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   OpenBook Clinical VDP offering safe harbor and Hall of Fame recognition.
@@ -101,11 +116,26 @@
 
   </details>
 
+- [**Oz Lotteries**](https://jumbointeractive.com/security-reporting) · **Safe harbor:** Unknown
+  Australian digital lottery operator Jumbo Interactive with a security reporting page.
+
 - [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Case-by-case public recognition, no rewards; ack target ≤3 workdays; ask written confirmation before active testing; aggressive automated scanning banned.
 
+- [**St. George**](https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure) · `vulnerability@stgeorge.com.au` · **Safe harbor:** Unknown
+  Australian bank St. George runs a responsible disclosure program through its security centre.
+
 - [**Victorian Chamber of Commerce and Industry / VCCI**](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   VCCI vulnerability disclosure policy featuring public contributor credit, without written legal safe harbor.
+
+- [**Volkis**](https://www.volkis.com.au/vulnerability-disclosure/) · `security@volkis.com.au` · **Safe harbor:** Unknown · **Recognition:** Hall of Fame, Swag · **Reward:** Paid bounty · EN
+  Volkis is an Australian security consultancy running a vulnerability disclosure program with a hall of fame. Listed in diodb as full safe harbor (unverified)
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://www.volkis.com.au/vulnerability-disclosure/#contributors
+  - **Submission URL:** https://www.volkis.com.au/vulnerability-disclosure/#official-communication-channels
+
+  </details>
 
 ## Universities & institutions (1)
 

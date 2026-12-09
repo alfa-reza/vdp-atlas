@@ -291,5 +291,41 @@
       "en": "Official cvd.cert.lv program covering ropazi.lv, the \"Ropažu novads\" mobile app, Ulbroka secondary school site and other municipal resources. \"Finansiāla atlīdzība ... šobrīd netiek piedāvāta.\" Positive publicity/support after remediation may be provided on request.",
       "id": "Program resmi cvd.cert.lv yang mencakup ropazi.lv, aplikasi mobile \"Ropažu novads\", situs sekolah menengah Ulbroka, dan sumber daya kotamadya lain. \"Finansiāla atlīdzība ... šobrīd netiek piedāvāta.\" Publisitas/dukungan positif setelah perbaikan dapat diberikan atas permintaan."
     }
+  },
+  {
+    "id": "lv-mikrotik-com",
+    "name": "mikrotik.com",
+    "country_code": "LV",
+    "category": "passive_channel",
+    "official_url": "https://mikrotik.com/supportsec",
+    "policy_url": "https://mikrotik.com/supportsec",
+    "contact_url": "https://mikrotik.com/support",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mikrotik.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker.",
+      "id": "Halaman dukungan MikroTik berfungsi sebagai saluran kontak pasif untuk produsen perangkat jaringan asal Latvia."
+    }
   }
 ]

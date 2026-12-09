@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**17 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**21 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
 
 ## Pemerintah daerah (9)
 
@@ -33,7 +33,16 @@
 - [**Vlerick Business School**](https://app.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF semua laporan valid; safe harbour dinyatakan; kredensial UAT disediakan.
 
-## Perusahaan & platform (7)
+## Perusahaan & platform (11)
+
+- [**Council of European National Top-Level Domain Registries**](https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html) · `security@centr.org` · **Safe harbor:** Belum diketahui
+  CENTR adalah asosiasi registri domain tingkat atas negara Eropa yang berbasis di Brussel dengan kebijakan pengungkapan bertanggung jawab.
+
+- [**Delaware Consulting**](https://www.delawareconsulting.com/en-us/responsible-disclosure) · `delaware.itsecurity@delaware.pro` · **Safe harbor:** Belum diketahui
+  Delaware Consulting adalah konsultan TI Belgia dengan halaman pengungkapan yang bertanggung jawab.
+
+- [**Hex-Rays**](https://hex-rays.com/bug-bounty) · `bugbounty@hex-rays.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Perusahaan perangkat lunak asal Belgia yang dikenal karena IDA Pro dengan halaman bug bounty.
 
 - [**Mobile Vikings**](https://hackerone.com/mobilevikings) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. HoF terjamin untuk laporan valid; scope 2 domain; scanner otomatis dilarang.
@@ -57,6 +66,9 @@
 
 - [**SNCB-NMBS**](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · FR/NL/EN
   Wall of Fame (hanya 3 nama); jawaban ≤2 minggu; operator melakukan pengujian lanjutan sendiri; laporkan temuan awal saja; ambil email/PGP persis dari halaman live.
+
+- [**VRT**](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) · `InfoSec@vrt.be` · **Safe harbor:** Belum diketahui
+  VRT adalah penyiar publik Flandria di Belgia yang menjalankan kebijakan responsible disclosure.
 
 - [**Ziekenhuis Oost-Limburg / ZOL**](https://app.intigriti.com/programs/ziekenhuisoost-limburg/ziekenhuisoostlimburgvdp/detail) · **Safe harbor:** Eksplisit · **Pengakuan:** Papan peringkat · **Imbalan:** Imbalan opsional · EN/NL
   Intigriti VDP untuk ZOL dengan safe harbor eksplisit dan pengakuan leaderboard.

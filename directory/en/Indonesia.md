@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**71 active VDPs/bounties** · **76 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (39)](#companies--platforms-39) · [Universities & institutions (6)](#universities--institutions-6) · [Passive reporting channels (76)](#passive-reporting-channels-76)
+**72 active VDPs/bounties** · **76 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (40)](#companies--platforms-40) · [Universities & institutions (6)](#universities--institutions-6) · [Passive reporting channels (76)](#passive-reporting-channels-76)
 
 ## National government (6)
 
@@ -129,7 +129,7 @@
 - [**WonosoboKab-CSIRT**](https://diskominfo.wonosobokab.go.id/) · **Safe harbor:** None · **Recognition:** Certificate · ID
   2 certificates (Nov 2026)
 
-## Companies & platforms (39)
+## Companies & platforms (40)
 
 - [**Asetku Vulnerability Disclosure**](https://www.asetku.co.id/vulnerabilityPolicy) · `security@asetku.co.id` · **Safe harbor:** Explicit · ID
   P2P lending VDP with explicit safe harbor in Indonesian. Scope asetku.co.id, subdomains, and mobile apps. No bounty stated.
@@ -235,6 +235,14 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "JULO will not initiate any civil legal actions, claims, or lawsuits against you."
+
+  </details>
+
+- [**KelasHack**](https://kelashack.id/vulnerability-disclosure-program) · `admin@kelashack.id` · **Safe harbor:** Unknown · ID
+  Indonesian security community KelasHack with a vulnerability disclosure program.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://kelashack.id/contact-us
 
   </details>
 

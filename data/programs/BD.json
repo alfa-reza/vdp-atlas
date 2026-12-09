@@ -481,5 +481,41 @@
       "en": "global Hall of Fame; \"we will not take any legal action\" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition",
       "id": "Hall of Fame global; \"we will not take any legal action\" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah"
     }
+  },
+  {
+    "id": "bd-pathao",
+    "name": "Pathao",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://pathao.com/np/bug-bounty/",
+    "policy_url": "https://pathao.com/np/bug-bounty/",
+    "contact_url": null,
+    "contact_email": "security@pathao.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pathao.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page.",
+      "id": "Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty."
+    }
   }
 ]

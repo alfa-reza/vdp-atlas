@@ -832,5 +832,581 @@
       "en": "Security Hall of Fame (only 2 names); decision ≤72h (silence = rejected); scope go-yubi.com + pool login/API/SSO; scanners/fuzzers banned; include X-CAPL-CVD header on test traffic",
       "id": "Security Hall of Fame (hanya 2 nama); keputusan ≤72 jam (diam = ditolak); scope go-yubi.com + pool login/API/SSO; scanner/fuzzer dilarang; sertakan header X-CAPL-CVD pada trafik uji"
     }
+  },
+  {
+    "id": "in-axis-bank",
+    "name": "Axis Bank",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.axisbank.com/docs/default-source/default-document-library/responsible-disclosure-policy.pdf",
+    "policy_url": "https://www.axisbank.com/docs/default-source/default-document-library/responsible-disclosure-policy.pdf",
+    "contact_url": null,
+    "contact_email": "security.report@axisbank.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "axisbank.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian bank headquartered in Mumbai with a responsible disclosure policy PDF.",
+      "id": "Bank asal India yang berkantor pusat di Mumbai dengan PDF kebijakan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "in-brisk-infosec",
+    "name": "Brisk Infosec",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.briskinfosec.com/responsibledisclosure",
+    "policy_url": "https://www.briskinfosec.com/responsibledisclosure",
+    "contact_url": null,
+    "contact_email": "contact@briskinfosec.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "briskinfosec.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Brisk Infosec is a cybersecurity services firm headquartered in Chennai, India, with a responsible disclosure policy.",
+      "id": "Brisk Infosec adalah perusahaan layanan keamanan siber yang berkantor pusat di Chennai, India, dengan kebijakan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "in-cert-in",
+    "name": "CERT-In",
+    "country_code": "IN",
+    "category": "national_government",
+    "official_url": "https://www.cert-in.org.in/PDF/Vul_Report.pdf",
+    "policy_url": "https://www.cert-in.org.in/PDF/Vul_Report.pdf",
+    "contact_url": null,
+    "contact_email": "info@cert-in.org.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert-in.org.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian national computer emergency response team with a vulnerability reporting process.",
+      "id": "Tim tanggap darurat komputer nasional India dengan proses pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "in-droom",
+    "name": "Droom",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://droom.in/bugbounty",
+    "policy_url": "https://droom.in/bugbounty",
+    "contact_url": null,
+    "contact_email": "Bugbounty@droom.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "droom.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian used-car marketplace Droom bug bounty page.",
+      "id": "Halaman bug bounty pasar mobil bekas India Droom."
+    }
+  },
+  {
+    "id": "in-grofers",
+    "name": "Grofers",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://grofers.com/bug-bounty",
+    "policy_url": "https://grofers.com/bug-bounty",
+    "contact_url": "https://grofers.com/bug-bounty",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grofers.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian online grocery company with a dedicated bug bounty page.",
+      "id": "Perusahaan belanja daring asal India dengan halaman bug bounty khusus."
+    }
+  },
+  {
+    "id": "in-myntra",
+    "name": "Myntra",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "http://www.myntra.com/security/whitehat",
+    "policy_url": "http://www.myntra.com/security/whitehat",
+    "contact_url": null,
+    "contact_email": "security@myntra.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "myntra.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Myntra is an Indian online fashion retailer with a whitehat security page.",
+      "id": "Myntra adalah peritel mode daring India dengan halaman keamanan whitehat."
+    }
+  },
+  {
+    "id": "in-nykaa",
+    "name": "Nykaa",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.nykaa.com/responsible-disclosure",
+    "policy_url": "https://www.nykaa.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "it-security@nykaa.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nykaa.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian beauty and fashion e-commerce company with a responsible disclosure program.",
+      "id": "Perusahaan e-commerce kecantikan dan mode India dengan program pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "in-olacabs",
+    "name": "OLAcabs",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.olacabs.com/whitehat",
+    "policy_url": "https://www.olacabs.com/whitehat",
+    "contact_url": "https://whitehat.olacabs.com/report",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "olacabs.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian ride-hailing company Ola runs this vulnerability disclosure program with a bounty.",
+      "id": "Perusahaan ride-hailing India Ola menjalankan program pengungkapan kerentanan ini dengan imbalan hadiah."
+    }
+  },
+  {
+    "id": "in-paytm",
+    "name": "PayTm",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://bugbounty.paytm.com/",
+    "policy_url": "https://bugbounty.paytm.com/",
+    "contact_url": "https://bugbounty.paytm.com/report",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.paytm.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PayTm is an Indian fintech company running a bug bounty program. Listed in diodb as full safe harbor (unverified).",
+      "id": "PayTm adalah perusahaan fintech India yang menjalankan program bug bounty; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "in-pepperfry",
+    "name": "Pepperfry",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.pepperfry.com/tnc/whitehat.html",
+    "policy_url": "https://www.pepperfry.com/tnc/whitehat.html",
+    "contact_url": null,
+    "contact_email": "security@pepperfry.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pepperfry.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pepperfry is an Indian furniture e-commerce company with a whitehat disclosure page.",
+      "id": "Pepperfry adalah perusahaan e-commerce furnitur India dengan halaman pengungkapan whitehat."
+    }
+  },
+  {
+    "id": "in-practo",
+    "name": "Practo",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.practo.com/company/responsible-disclosure-policy",
+    "policy_url": "https://www.practo.com/company/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "secure@practo.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "practo.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Practo is an Indian digital healthcare platform with a published responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Practo adalah platform kesehatan digital asal India yang memiliki kebijakan pengungkapan kerentanan yang dipublikasikan."
+    }
+  },
+  {
+    "id": "in-secure-cyber-future",
+    "name": "Secure Cyber Future",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.securecyberfuture.com/responsible-disclosure",
+    "policy_url": "https://www.securecyberfuture.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "contact@securecyberfuture.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "securecyberfuture.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cybersecurity consultancy headquartered in Mumbai, India, offering penetration testing and breach response.",
+      "id": "Konsultan keamanan siber yang berkantor pusat di Mumbai, India, dan menyediakan pentest serta respons insiden."
+    }
+  },
+  {
+    "id": "in-swiggy",
+    "name": "Swiggy",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.swiggy.com/bug-bounty",
+    "policy_url": "https://www.swiggy.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@swiggy.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "swiggy.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian food delivery platform with a bug bounty page. Listed in diodb as full safe harbor (unverified).",
+      "id": "Platform pengiriman makanan asal India dengan halaman bug bounty. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "in-winni",
+    "name": "Winni",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.winni.in/bug-bounty",
+    "policy_url": "https://www.winni.in/bug-bounty",
+    "contact_url": "https://www.winni.in/bug-bounty",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "winni.in"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Winni is an Indian online retailer with a bug bounty page for reporting vulnerabilities.",
+      "id": "Winni adalah pengecer daring India dengan halaman bug bounty untuk melaporkan kerentanan."
+    }
+  },
+  {
+    "id": "in-yatra",
+    "name": "YATRA",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.yatra.com/online/bug-bounty",
+    "policy_url": "https://www.yatra.com/online/bug-bounty",
+    "contact_url": "https://www.yatra.com/online/bug-report-issue",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yatra.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Yatra is an Indian online travel company that runs a bug bounty page for security reports.",
+      "id": "Yatra adalah perusahaan perjalanan daring India yang menjalankan halaman bug bounty untuk laporan keamanan."
+    }
+  },
+  {
+    "id": "in-zomato",
+    "name": "Zomato",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.zomato.com/security",
+    "policy_url": "https://www.zomato.com/security",
+    "contact_url": null,
+    "contact_email": "security@zomato.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zomato.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Zomato is an Indian food delivery platform with a security page for vulnerability reports. Listed in diodb as full safe harbor (unverified).",
+      "id": "Zomato adalah platform pengiriman makanan India dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
   }
 ]

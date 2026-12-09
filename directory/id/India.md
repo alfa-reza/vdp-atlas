@@ -2,7 +2,12 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**17 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (15)](#perusahaan--platform-15) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
+**33 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
+
+## Pemerintah pusat (1)
+
+- [**CERT-In**](https://www.cert-in.org.in/PDF/Vul_Report.pdf) · `info@cert-in.org.in` · **Safe harbor:** Belum diketahui
+  Tim tanggap darurat komputer nasional India dengan proses pelaporan kerentanan.
 
 ## Pemerintah daerah (2)
 
@@ -12,7 +17,13 @@
 - [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN/HI
   Halaman Acknowledgements + Policy resmi ada (verifikasi teks Policy live sebelum uji aktif)
 
-## Perusahaan & platform (15)
+## Perusahaan & platform (30)
+
+- [**Axis Bank**](https://www.axisbank.com/docs/default-source/default-document-library/responsible-disclosure-policy.pdf) · `security.report@axisbank.com` · **Safe harbor:** Belum diketahui
+  Bank asal India yang berkantor pusat di Mumbai dengan PDF kebijakan pengungkapan bertanggung jawab.
+
+- [**Brisk Infosec**](https://www.briskinfosec.com/responsibledisclosure) · `contact@briskinfosec.com` · **Safe harbor:** Belum diketahui
+  Brisk Infosec adalah perusahaan layanan keamanan siber yang berkantor pusat di Chennai, India, dengan kebijakan pengungkapan bertanggung jawab.
 
 - [**CognoShift Sanad**](https://www.cognoshift.in/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Suvenir / poin · EN
   Hall of fame dengan reward token untuk 10 laporan pertama; SLA 2 hari kerja untuk respons dan 5 hari kerja untuk triase.
@@ -32,6 +43,12 @@
 
 - [**DIGIT - eGov Foundation**](https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kebijakan keamanan untuk layanan inti DIGIT dengan pengungkapan pribadi melalui GitHub atau email.
+
+- [**Droom**](https://droom.in/bugbounty) · `Bugbounty@droom.in` · **Safe harbor:** Belum diketahui
+  Halaman bug bounty pasar mobil bekas India Droom.
+
+- [**Grofers**](https://grofers.com/bug-bounty) · **Safe harbor:** Belum diketahui
+  Perusahaan belanja daring asal India dengan halaman bug bounty khusus.
 
 - [**IISc**](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Ack ≤5 hari kerja; pengakuan diskresioner; minta eksplisit; temuan tool otomatis ditolak.
@@ -53,11 +70,36 @@
 - [**Mata Sundri College for Women, Univ. of Delhi**](https://mail.mscw.ac.in/gallery/terms-and-conditions) · **Safe harbor:** Tidak ada · EN
   Safe-harbour disipliner saja (lemah); tanpa pengakuan dijanjikan.
 
+- [**Myntra**](http://www.myntra.com/security/whitehat) · `security@myntra.com` · **Safe harbor:** Belum diketahui
+  Myntra adalah peritel mode daring India dengan halaman keamanan whitehat.
+
 - [**NPPA - National Positive Psychology Association**](https://nppassociation.org/page/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame kosong ("Be the first"); konfirmasi ≤5 hari kerja; akun uji buatan sendiri diizinkan eksplisit; asosiasi berbasis IIT Delhi.
 
+- [**Nykaa**](https://www.nykaa.com/responsible-disclosure) · `it-security@nykaa.com` · **Safe harbor:** Belum diketahui
+  Perusahaan e-commerce kecantikan dan mode India dengan program pengungkapan bertanggung jawab.
+
+- [**OLAcabs**](https://www.olacabs.com/whitehat) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Perusahaan ride-hailing India Ola menjalankan program pengungkapan kerentanan ini dengan imbalan hadiah.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://whitehat.olacabs.com/report
+
+  </details>
+
 - [**OZiva**](https://www.oziva.com/pages/oziva-responsible-disclosure-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Program pengungkapan bertanggung jawab dengan Hall of Fame untuk temuan kritikal dan tinggi.
+
+- [**PayTm**](https://bugbounty.paytm.com/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  PayTm adalah perusahaan fintech India yang menjalankan program bug bounty; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://bugbounty.paytm.com/report
+
+  </details>
+
+- [**Pepperfry**](https://www.pepperfry.com/tnc/whitehat.html) · `security@pepperfry.com` · **Safe harbor:** Belum diketahui
+  Pepperfry adalah perusahaan e-commerce furnitur India dengan halaman pengungkapan whitehat.
 
 - [**PharmEasy**](https://pharmeasy.in/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Pengakuan publik, Hall of Fame hanya Critical/High; scope hanya pharmeasy.in + blog + api; ⚠️ berhenti-dan-lapor segera bila menemukan PII/finansial; laporan scanner otomatis ditolak.
@@ -65,14 +107,37 @@
 - [**Pingovo**](https://pingovo.com/responsible-disclosure) · **Safe harbor:** Eksplisit · EN
   Ack Critical 24 jam; laporan scanner-saja ditolak.
 
+- [**Practo**](https://www.practo.com/company/responsible-disclosure-policy) · `secure@practo.com` · **Safe harbor:** Belum diketahui
+  Practo adalah platform kesehatan digital asal India yang memiliki kebijakan pengungkapan kerentanan yang dipublikasikan.
+
+- [**Secure Cyber Future**](https://www.securecyberfuture.com/responsible-disclosure) · `contact@securecyberfuture.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Konsultan keamanan siber yang berkantor pusat di Mumbai, India, dan menyediakan pentest serta respons insiden.
+
+- [**Swiggy**](https://www.swiggy.com/bug-bounty) · `security@swiggy.in` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Platform pengiriman makanan asal India dengan halaman bug bounty. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)
+
 - [**TeenFounders**](https://teenfounders.in/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame permanen untuk submission terverifikasi; ⚠️ pengguna remaja + verifikasi usia kamera; hanya akun sendiri, bukti minimal, minta konfirmasi safe harbor tertulis sebelum uji aktif; ack 24-48 jam.
 
 - [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Pengakuan publik, Hall of Fame hanya Critical/High; scope hanya thyrocare.com + thyronxt; ⚠️ data diagnostik pasien; berhenti-dan-lapor; konfirmasi kebijakan di subdomain archive. Masih berlaku di situs utama.
 
+- [**Winni**](https://www.winni.in/bug-bounty) · **Safe harbor:** Belum diketahui
+  Winni adalah pengecer daring India dengan halaman bug bounty untuk melaporkan kerentanan.
+
+- [**YATRA**](https://www.yatra.com/online/bug-bounty) · **Safe harbor:** Belum diketahui
+  Yatra adalah perusahaan perjalanan daring India yang menjalankan halaman bug bounty untuk laporan keamanan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.yatra.com/online/bug-report-issue
+
+  </details>
+
 - [**Yubi**](https://www.go-yubi.com/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame (hanya 2 nama); keputusan ≤72 jam (diam = ditolak); scope go-yubi.com + pool login/API/SSO; scanner/fuzzer dilarang; sertakan header X-CAPL-CVD pada trafik uji.
+
+- [**Zomato**](https://www.zomato.com/security) · `security@zomato.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Zomato adalah platform pengiriman makanan India dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
 ## Kontak pelaporan pasif (6)
 

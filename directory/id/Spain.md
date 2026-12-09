@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Kontak pelaporan pasif (7)](#kontak-pelaporan-pasif-7)
+**6 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Kontak pelaporan pasif (7)](#kontak-pelaporan-pasif-7)
 
 ## Pemerintah pusat (1)
 
@@ -37,6 +37,16 @@
 
 - [**Málaga**](https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/) · **Safe harbor:** Tidak ada · ES
   Halaman CVD tipis.
+
+## Perusahaan & platform (1)
+
+- [**Athento**](https://athento.zendesk.com/hc/es/articles/360010484720) · **Safe harbor:** Belum diketahui
+  Perusahaan perangkat lunak manajemen dokumen asal Spanyol yang berkantor pusat di Madrid dengan artikel pengungkapan di Zendesk.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://athento.zendesk.com/hc/es/articles/360023151053
+
+  </details>
 
 ## Kontak pelaporan pasif (7)
 

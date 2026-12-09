@@ -2,7 +2,17 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**10 active VDPs/bounties** · **2 passive channels** · [Subnational governments (7)](#subnational-governments-7) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (2)](#passive-reporting-channels-2)
+**16 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (7)](#subnational-governments-7) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (2)](#passive-reporting-channels-2)
+
+## National government (1)
+
+- [**Swiss National Cyber Security Center (NCSC.ch)**](https://www.bacs.admin.ch/en/reporting-a-vulnerability) · `vulnerability@ncsc.ch` · **Safe harbor:** Unknown
+  Swiss federal cyber security center with an official vulnerability reporting page for IT specialists.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html
+
+  </details>
 
 ## Subnational governments (7)
 
@@ -37,10 +47,30 @@
 - [**University of Basel**](https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) · **Safe harbor:** None · EN
   New Intigriti program 2026; avoid Reflected XSS (known)
 
-## Companies & platforms (2)
+## Companies & platforms (7)
 
 - [**Aargau Verkehr AG**](https://www.aargauverkehr.ch/vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/DE
   Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated.
+
+- [**Authress**](https://authress.io/app/#/disclosure) · **Safe harbor:** Unknown
+  Swiss authorization SaaS headquartered in Winterthur with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified)
+
+- [**ea-foundation.org**](https://ea-foundation.org/security-policy/) · `security@ea-foundation.org` · **Safe harbor:** Unknown
+  The Effective Altruism Foundation is a nonprofit headquartered in Basel, Switzerland. Listed in diodb as full safe harbor (unverified)
+
+- [**exoscale.ch**](https://www.exoscale.com/security/) · `security@exoscale.com` · **Safe harbor:** Unknown
+  Swiss cloud provider Exoscale maintains a security page for vulnerability reporting.
+
+- [**Swisscom**](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html) · `bug.bounty@swisscom.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Swiss telecom operator with a dedicated bug bounty page.
+
+- [**switch.ch**](https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt) · **Safe harbor:** Unknown
+  Swiss academic network foundation SWITCH and its SWITCH-CERT security contact.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.switch.ch/security/contact/
+
+  </details>
 
 - [**Universitätsspital Zürich / USZ**](https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail) · **Safe harbor:** Explicit · **Recognition:** Leaderboard · **Reward:** Discretionary reward · EN/DE
   Hospital VDP hosted on Intigriti with leaderboard.

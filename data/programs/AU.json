@@ -1009,5 +1009,296 @@
       "en": "Open to international researchers. finder credit; ack ≤5 days; broad transport scope",
       "id": "Terbuka untuk peneliti internasional. kredit penemu; ack ≤5 hari; scope transportasi luas"
     }
+  },
+  {
+    "id": "au-banksa",
+    "name": "BankSA",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.banksa.com.au/online-services/security-centre/responsible-disclosure",
+    "policy_url": "https://www.banksa.com.au/online-services/security-centre/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "vulnerability@banksa.com.au",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "banksa.com.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian bank (Westpac group) with a responsible disclosure page.",
+      "id": "Bank Australia (grup Westpac) dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "au-finder",
+    "name": "Finder",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.finder.com.au/vulnerability-disclosure-policy",
+    "policy_url": "https://www.finder.com.au/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@finder.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "finder.com.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian comparison site Finder vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Kebijakan pengungkapan kerentanan situs perbandingan Australia Finder. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "au-flatmates",
+    "name": "Flatmates",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.rea-group.com/security",
+    "policy_url": "https://www.rea-group.com/security",
+    "contact_url": null,
+    "contact_email": "security-vulnerability@rea-group.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rea-group.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian house-share platform owned by REA Group, using REA's security disclosure page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Platform berbagi rumah asal Australia milik REA Group yang memakai halaman pengungkapan keamanan REA. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "au-grok-learning",
+    "name": "Grok Learning",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://groklearning.com/policies/security/",
+    "policy_url": "https://groklearning.com/policies/security/",
+    "contact_url": null,
+    "contact_email": "security@groklearning.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "groklearning.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian online education platform with a dedicated security policy page.",
+      "id": "Platform pendidikan daring asal Australia dengan halaman kebijakan keamanan."
+    }
+  },
+  {
+    "id": "au-myob",
+    "name": "Myob",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.myob.com/au/about/security/report-security-vulnerability",
+    "policy_url": "https://www.myob.com/au/about/security/report-security-vulnerability",
+    "contact_url": null,
+    "contact_email": "securityteam@myob.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "myob.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MYOB is an Australian business software provider that publishes vulnerability reporting instructions.",
+      "id": "MYOB adalah penyedia perangkat lunak bisnis Australia yang menerbitkan panduan pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "au-oz-lotteries",
+    "name": "Oz Lotteries",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://jumbointeractive.com/security-reporting",
+    "policy_url": "https://jumbointeractive.com/security-reporting",
+    "contact_url": "https://jumbointeractive.com/security-reporting",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jumbointeractive.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian digital lottery operator Jumbo Interactive with a security reporting page.",
+      "id": "Operator lotere digital Australia Jumbo Interactive dengan halaman pelaporan keamanan."
+    }
+  },
+  {
+    "id": "au-st-george",
+    "name": "St. George",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure",
+    "policy_url": "https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "vulnerability@stgeorge.com.au",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stgeorge.com.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Australian bank St. George runs a responsible disclosure program through its security centre.",
+      "id": "Bank Australia St. George menjalankan program pengungkapan bertanggung jawab melalui pusat keamanannya."
+    }
+  },
+  {
+    "id": "au-volkis",
+    "name": "Volkis",
+    "country_code": "AU",
+    "category": "company",
+    "official_url": "https://www.volkis.com.au/vulnerability-disclosure/",
+    "policy_url": "https://www.volkis.com.au/vulnerability-disclosure/",
+    "contact_url": "https://www.volkis.com.au/vulnerability-disclosure/#official-communication-channels",
+    "contact_email": "security@volkis.com.au",
+    "securitytxt_url": "https://www.volkis.com.au/.well-known/security.txt",
+    "pgp_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xB09DA8B36BC8034B",
+    "hall_of_fame_url": "https://www.volkis.com.au/vulnerability-disclosure/#contributors",
+    "domains": [
+      "volkis.com.au"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Volkis is an Australian security consultancy running a vulnerability disclosure program with a hall of fame. Listed in diodb as full safe harbor (unverified).",
+      "id": "Volkis adalah konsultan keamanan Australia yang menjalankan program pengungkapan kerentanan dengan hall of fame."
+    }
   }
 ]

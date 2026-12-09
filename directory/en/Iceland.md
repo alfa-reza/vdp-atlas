@@ -2,12 +2,15 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [Companies & platforms (2)](#companies--platforms-2) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**3 active VDPs/bounties** · **1 passive channels** · [Companies & platforms (3)](#companies--platforms-3) · [Passive reporting channels (1)](#passive-reporting-channels-1)
 
-## Companies & platforms (2)
+## Companies & platforms (3)
 
 - [**Defend Iceland / Hackpod VDP**](https://vdp.defendiceland.is/onboarding/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Per-program recognition; free VDP tier with published security policy + safe harbor template for participating Icelandic SMEs/government bodies; enumerate the program list and foreign eligibility in the portal before touching any target; avoid participating banks at first; project funding ended 21 Oct 2026; check continuation.
+
+- [**EVE Online**](https://vdp.fenris.com) · `security@ccpgames.com` · **Safe harbor:** Unknown
+  Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online.
 
 - [**ISNIC - .is registry**](https://www.isnic.is/en/about/disclosure) · `isnic@isnic.is` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); passive/minimal findings only, coordinate the timeline first.

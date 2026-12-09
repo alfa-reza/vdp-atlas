@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**6 VDP & bounty aktif** · **24 kontak pasif** · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (24)](#kontak-pelaporan-pasif-24)
+**8 VDP & bounty aktif** · **24 kontak pasif** · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (24)](#kontak-pelaporan-pasif-24)
 
 ## Pemerintah daerah (3)
 
@@ -15,10 +15,16 @@
 - [**Département de la Gironde**](https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites) · `vulnerabilites@gironde.fr` · **Safe harbor:** Parsial · **Pengakuan:** Surat apresiasi · EN
   Kebijakan diperbarui 2026-07-02. Semua pihak didorong melapor, termasuk peneliti, mitra, CSIRT/CERT, warga dan pegawai, OpenPGP didukung. "Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique"; komitmen upaya, bukan pembebasan mutlak. Laporan dan implementasi hasilnya diterima tanpa kompensasi.
 
-## Perusahaan & platform (1)
+## Perusahaan & platform (3)
 
 - [**Aegirex**](https://www.aegirex.eu/en-gb/securite) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   HoF publik (belum ada nama); AGPL; audit lokal.
+
+- [**ETSI**](https://www.etsi.org/standards/coordinated-vulnerability-disclosure) · `ETSI_CVD@etsi.org` · **Safe harbor:** Belum diketahui
+  Lembaga standar Eropa yang berbasis di Prancis dengan kebijakan pengungkapan kerentanan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**La Fabrique de la Cite**](https://www.vinci.com/publi/vinci/cert/index-en.html) · `cert@vinci.com` · **Safe harbor:** Belum diketahui
+  Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis.
 
 ## Universitas & institusi (2)
 

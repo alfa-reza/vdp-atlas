@@ -79,5 +79,113 @@
       "en": "Periodic competition restricted to university members.",
       "id": "Kompetisi berkala yang dibatasi untuk anggota universitas."
     }
+  },
+  {
+    "id": "kr-naver-whale",
+    "name": "Naver Whale",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "http://bugbounty.whale.naver.com",
+    "policy_url": "http://bugbounty.whale.naver.com",
+    "contact_url": "https://bugbounty.whale.naver.com/en/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.whale.naver.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Naver Whale runs a bug bounty program for its Chromium-based web browser.",
+      "id": "Naver Whale menjalankan program bug bounty untuk peramban web berbasis Chromium miliknya."
+    }
+  },
+  {
+    "id": "kr-samsung",
+    "name": "Samsung",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "https://securityreport.samsung.com",
+    "policy_url": "https://securityreport.samsung.com",
+    "contact_url": null,
+    "contact_email": "security@samsung.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "securityreport.samsung.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Samsung Electronics vulnerability reporting portal covering its products and services.",
+      "id": "Portal pelaporan kerentanan Samsung Electronics yang mencakup produk dan layanannya."
+    }
+  },
+  {
+    "id": "kr-samsung-smarttv",
+    "name": "Samsung SmartTV",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "https://samsungtvbounty.com/reportVulnerability",
+    "policy_url": "https://samsungtvbounty.com/reportVulnerability",
+    "contact_url": "https://samsungtvbounty.com/ReportBug.aspx",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "samsungtvbounty.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Samsung Smart TV bug bounty program with a dedicated reporting site.",
+      "id": "Program bug bounty Samsung Smart TV dengan situs pelaporan khusus."
+    }
   }
 ]

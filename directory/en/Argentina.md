@@ -2,14 +2,14 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **10 passive channels** · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (3)](#companies--platforms-3) · [Passive reporting channels (10)](#passive-reporting-channels-10)
+**5 active VDPs/bounties** · **10 passive channels** · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Passive reporting channels (10)](#passive-reporting-channels-10)
 
 ## Subnational governments (1)
 
 - [**OsTigerLab**](https://ostigerlab.com/seguridad.php) · **Safe harbor:** None · **Recognition:** Certificate, Hall of Fame, Letter, Thank-you credit · ES
   Official security policy with response SLAs and multiple recognition forms, but no explicit legal safe harbor clause.
 
-## Companies & platforms (3)
+## Companies & platforms (4)
 
 - [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Explicit · **Recognition:** Letter · ES
   Request written credit; multi-tenant billing/CRM SaaS with security.txt; check security.txt live for SLA/recognition.
@@ -19,6 +19,9 @@
 
 - [**Tech del Fuego**](https://www.techdelfuego.com/legal/divulgacion/) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES
   Public recognition with consent; non-prosecution guarantee; ack ≤5 workdays.
+
+- [**Vanthal**](https://vanthal.com/seguridad/divulgacion) · `contacto@vanthal.com` · **Safe harbor:** Unknown · ES/EN
+  Argentine business management platform for SMEs with a Spanish-language disclosure page. Listed in diodb as full safe harbor (unverified)
 
 ## Passive reporting channels (10)
 

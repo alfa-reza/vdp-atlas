@@ -2,15 +2,24 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**41 active VDPs/bounties** · **25 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (27)](#subnational-governments-27) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (25)](#passive-reporting-channels-25)
+**81 active VDPs/bounties** · **26 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (27)](#subnational-governments-27) · [Companies & platforms (47)](#companies--platforms-47) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (26)](#passive-reporting-channels-26)
 
-## National government (2)
+## National government (5)
 
 - [**GC3 / NCSC Government Vulnerability Reporting Service**](https://vulnerability-reporting.service.security.gov.uk/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Open to international researchers. Acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays.
 
 - [**GOV.UK vulnerability reporting**](https://www.gov.uk/help/report-vulnerability) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Open to international researchers. Official policy for GOV.UK domains whose security.txt points here; reports via HackerOne with written rules of engagement (ack ≤5 workdays, assessment ≤10); explicitly no bug-bounty reward; coordinated disclosure/publication after fix; public thanks page at vdp.cabinetoffice.gov.uk/thanks.txt.
+
+- [**Ministry of Justice**](https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/) · `cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk` · **Safe harbor:** Unknown
+  The UK Ministry of Justice publishes a vulnerability disclosure policy through its MoJ Digital blog. Listed in diodb as partial safe harbor (unverified)
+
+- [**NCSC**](https://www.ncsc.gov.uk/vulnerability-reporting) · **Safe harbor:** Unknown
+  UK National Cyber Security Centre with a vulnerability reporting page.
+
+- [**Ofwat**](https://www.ofwat.gov.uk/vulnerability-disclosure-policy) · `OfwatSecurity@ofwat.gov.uk` · **Safe harbor:** Unknown
+  UK water regulator Ofwat. Listed in diodb as partial safe harbor (unverified)
 
 ## Subnational governments (27)
 
@@ -105,10 +114,19 @@
 - [**West Suffolk Council**](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) · `cyber.security@westsuffolk.gov.uk` · **Safe harbor:** Partial · EN
   Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days.
 
-## Companies & platforms (10)
+## Companies & platforms (47)
 
 - [**AGS Airports**](https://www.agsairports.co.uk/report-a-vulnerability/) · **Safe harbor:** Partial · EN
   Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated.
+
+- [**Arm**](https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities) · `arm-security@arm.com` · **Safe harbor:** Unknown
+  UK semiconductor IP company headquartered in Cambridge with a vulnerability reporting page.
+
+- [**BBC**](https://www.bbc.com/backstage/security-disclosure-policy/) · `mailo:security@bbc.co.uk` · **Safe harbor:** Unknown
+  UK public broadcaster headquartered in London; listed in diodb as partial safe harbor (unverified)
+
+- [**British Gas**](https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html) · **Safe harbor:** Unknown
+  UK energy supplier with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)
 
 - [**British Library**](https://www.bl.uk/.well-known/VDP-Policy.txt) · **Safe harbor:** Partial · EN
   VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.
@@ -121,8 +139,50 @@
 - [**CCW - Consumer Council for Water**](https://www.ccw.org.uk/vulnerability-reporting/) · **Safe harbor:** Partial · EN
   No HoF promised; coordinated disclosure welcomed; response ≤5 workdays, triage ≤10; HackerOne embedded form; small web surface (consumer body, not operator)
 
+- [**Centrica**](https://www.centrica.com/site-tools/security/) · **Safe harbor:** Unknown
+  Centrica is a UK energy and services company headquartered in Windsor; listed in diodb as partial safe harbor (unverified)
+
+- [**childcare.co.uk**](https://www.childcare.co.uk/responsible-disclosure-policy) · `security@childcare.co.uk` · **Safe harbor:** Unknown
+  UK childcare marketplace with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)
+
+- [**ClamXAV**](https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt) · `security@clamxav.com` · **Safe harbor:** Unknown
+  ClamXav is a UK macOS antivirus vendor publishing a vulnerability disclosure policy.
+
+- [**Claromentis**](https://www.claromentis.com/responsible-disclosure-policy/) · `security@claromentis.com` · **Safe harbor:** Unknown
+  Claromentis is a UK-based intranet and workplace software vendor that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Co-Operative bank**](https://www.co-operativebank.co.uk/global/security/responsible-security-disclosure) · `securitydisclosures@co-operativebank.co.uk` · **Safe harbor:** Unknown
+  UK cooperative bank with a responsible security disclosure page.
+
+- [**Contensis**](https://www.contensis.com/security) · `security@contensis.com` · **Safe harbor:** Unknown · EN
+  Contensis is a UK content management system provider with a dedicated security page.
+
+- [**Dato Capital**](https://en.datocapital.com/report-security-issue.html) · `security@datocapital.com` · **Safe harbor:** Unknown
+  Dato Capital is a UK-headquartered business information provider with a security issue reporting page.
+
+- [**Deltatre**](https://www.deltatre.com/coordinated-vulnerability-disclosure) · `security@deltatre.com` · **Safe harbor:** Unknown
+  Deltatre is a sports media technology company headquartered in London with a coordinated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
+
+- [**dssw.co.uk**](https://www.dssw.co.uk/readme/security/) · `support@dssw.co.uk` · **Safe harbor:** Unknown
+  Security disclosure page for the UK software developer DssW.
+
+- [**easyHotel**](https://www.easyhotel.com/vulnerability-disclosure-policy) · `security@easyhotel.com` · **Safe harbor:** Unknown · EN
+  EasyHotel is a UK budget hotel chain with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
+
+- [**Elive**](https://elvie.com/pages/security) · `security@elvie.com` · **Safe harbor:** Unknown
+  London femtech company Elvie publishes a dedicated security research and responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
 - [**EMBL-EBI**](https://www.ebi.ac.uk/security/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open to international researchers. Active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution.
+
+- [**Global**](https://global.com/bug-bounty-policy/) · `bugbounty@global.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  UK media and entertainment company with a bug bounty policy; listed in diodb as full safe harbor (unverified)
+
+- [**Hermes Parcelnet**](https://www.myhermes.co.uk/responsible-disclosure-policy) · `infosec@hermes-europe.co.uk` · **Safe harbor:** Unknown
+  UK parcel delivery company Hermes responsible disclosure policy.
+
+- [**Hindawi**](https://www.hindawi.com/responsible-disclosure-policy/) · `technology@hindawi.com` · **Safe harbor:** Unknown
+  UK-based open access publisher with a responsible disclosure policy.
 
 - [**Historic Environment Scotland**](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) · **Safe harbor:** Explicit · EN
   VDP with explicit safe harbor protecting good faith research.
@@ -132,6 +192,12 @@
 
   </details>
 
+- [**Hive Home**](https://www.hivehome.com/security) · **Safe harbor:** Unknown
+  UK smart home brand with a security page. Listed in diodb as partial safe harbor (unverified)
+
+- [**IHG**](https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure) · `responsibledisclosure@ihg.com` · **Safe harbor:** Unknown
+  IHG Hotels & Resorts is a global hotel company headquartered in the United Kingdom with a responsible disclosure page.
+
 - [**Imperial War Museums / IWM**](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) · **Safe harbor:** Partial · EN
   VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.
   <details><summary>Safe harbor quote</summary>
@@ -140,11 +206,72 @@
 
   </details>
 
+- [**Impero Software**](https://www.ativion.com/security) · `security@imperosoftware.com` · **Safe harbor:** Unknown
+  UK-based education software vendor with a dedicated vulnerability reporting page.
+
+- [**Jisc**](https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy) · `vulnerability@jisc.ac.uk` · **Safe harbor:** Unknown
+  UK education and research network Jisc vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
+
+- [**JT**](https://business.jtglobal.com/responsible-disclosure/) · `disclosure@jtglobal.com` · **Safe harbor:** Unknown
+  JT Group is a telecom and IoT provider with a dedicated responsible disclosure policy.
+
+- [**Kynekt**](https://kynekt.id/legal-page/vulnerability-disclosure-policy) · `security@kynekt.id` · **Safe harbor:** Unknown · EN/ID
+  Indonesian technology company Kynekt with a public vulnerability disclosure policy.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://kynekt.id/contact
+
+  </details>
+
 - [**National Farmers' Union / NFU**](https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/) · **Safe harbor:** None · EN
   Corporate VDP with disclosure guidelines, without explicit safe harbor or non-prosecution commitment.
 
+- [**News UK**](https://www.news.co.uk/vulnerability-disclosure/) · `responsible-disclosure@news.co.uk` · **Safe harbor:** Unknown
+  News UK, a British media company, publishes a responsible disclosure policy for news.co.uk.
+
+- [**Noctula Risk Intelligence**](https://www.noctula.org/en/security/disclosure) · `security@noctula.org` · **Safe harbor:** Unknown · EN
+  UK-based risk intelligence SaaS provider with a security disclosure page. Listed in diodb as full safe harbor (unverified)
+
+- [**Nothing**](https://intl.nothing.tech/pages/vulnerability-report) · `g_feedback@nothing.tech` · **Safe harbor:** Unknown · **Recognition:** Swag · **Reward:** Paid bounty · EN
+  Nothing Technology is a London-based consumer electronics company with a vulnerability reporting page.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://nothing.tech/pages/contact-support
+
+  </details>
+
+- [**Oviva**](https://oviva.com/uk/en/security/) · `security@oviva.com` · **Safe harbor:** Unknown
+  UK digital health company with a dedicated security page on its UK site.
+
+- [**Pentair**](https://www.pentair.com/en-us/legal/responsible-disclosure.html) · `ResponsibleDisclosure@Pentair.com` · **Safe harbor:** Unknown
+  Pentair is a UK-headquartered water treatment company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified)
+
+- [**Pitchero**](https://www.pitchero.com/security-policy) · `security@pitchero.com` · **Safe harbor:** Unknown
+  UK sports club management platform with a public security policy. Listed in diodb as partial safe harbor (unverified)
+
 - [**Recognise Bank**](https://recognisebank.co.uk/responsible-disclosure-policy/) · **Safe harbor:** None · EN
   UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit.
+
+- [**Royal Bank of Scotland**](https://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html) · `security.disclosures@rbs.co.uk` · **Safe harbor:** Unknown
+  Royal Bank of Scotland, a UK bank, publishes a responsible disclosure policy through its security centre.
+
+- [**Shell**](https://www.shell.com/about-us/our-values/shell-global-helpline/responsible-disclosure-policy.html) · `cert@shell.com` · **Safe harbor:** Unknown
+  Multinational energy company headquartered in the United Kingdom with a responsible disclosure policy.
+
+- [**Simply Business**](https://www.simplybusiness.com/responsible-disclosure/) · `bugreports@simplybusiness.co.uk` · **Safe harbor:** Unknown
+  UK-based small business insurance provider with a responsible disclosure page.
+
+- [**Smile**](https://www.smile.co.uk/global/security/responsible-security-disclosure) · **Safe harbor:** Unknown
+  UK bank Smile with a responsible security disclosure page.
+
+- [**Starling Bank**](https://www.starlingbank.com/security/disclosure/) · `disclosure@starlingbank.com` · **Safe harbor:** Unknown
+  UK digital bank publishing a dedicated vulnerability disclosure page.
+
+- [**SureVine**](https://www.surevine.com/responsible-disclosure-policy/) · `security@surevine.com` · **Safe harbor:** Unknown
+  UK secure collaboration software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**The Hut Group**](https://www.thg.com/security-issues) · `securitybugs@thehutgroup.com` · **Safe harbor:** Unknown
+  British e-commerce group headquartered in Manchester with a bounty page and PGP key.
 
 - [**The National Archives**](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) · **Safe harbor:** Partial · EN
   VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.
@@ -153,6 +280,9 @@
   - **Safe harbor quote:** "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy."
 
   </details>
+
+- [**The National Lottery**](https://www.national-lottery.co.uk/security) · `security@national-lottery.co.uk` · **Safe harbor:** Unknown
+  UK National Lottery operator with a security page.
 
 - [**The Wallace Collection**](https://www.wallacecollection.org/vulnerability-reporting/) · **Safe harbor:** Partial · EN
   VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.
@@ -170,7 +300,7 @@
 - [**The Alan Turing Institute**](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Scope: Institute-owned websites, systems and services (third-party platforms excluded). "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy." Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent.
 
-## Passive reporting channels (25)
+## Passive reporting channels (26)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -186,6 +316,7 @@
 - [**Essex County Council**](https://www.essex.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid.
 - [**Harlow District Council**](https://www.harlow.gov.uk/.well-known/security.txt) (`it.security@harlow.gov.uk`, EN) - Open to international researchers. NCSC baseline.
 - [**Islington Council**](https://www.islington.gov.uk/.well-known/security.txt) (`cybersecurity@islington.gov.uk`, EN) - Open to international researchers. NCSC baseline.
+- [**Jamieweb**](https://www.jamieweb.net/contact/) (`security@jamieweb.net`) - Jamieweb is a personal security-focused site that offers only a contact page and security email as its disclosure channel.
 - [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive.
 - [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt.

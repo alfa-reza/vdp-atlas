@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**11 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
+**17 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
 
 ## Pemerintah pusat (2)
 
@@ -36,7 +36,7 @@
 - [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Ucapan terima kasih resmi terbukti dalam praktik (peneliti asing, Feb 2026), tanpa HoF; eksplisit tanpa reward; permission-first untuk pengujian aktif.
 
-## Perusahaan & platform (5)
+## Perusahaan & platform (10)
 
 - [**AIOrouter**](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/FR
   HoF bertingkat P0-P3; ack 48 jam + tracking ID.
@@ -44,14 +44,39 @@
 - [**ATB Financial**](https://www.atb.com/company/privacy-and-security/report-vulnerability) · **Safe harbor:** Parsial · EN
   Tanpa HoF; konfirmasi pengakuan tertulis; eksplisit tanpa reward; riset sesuai kebijakan adalah "authorized conduct" tetapi ATB "reserves all legal rights"
 
+- [**Chit Chats**](https://admin.reinvent.com/security/security.policy.txt) · `security@reinvent.com` · **Safe harbor:** Belum diketahui
+  Chit Chats adalah platform pengiriman Kanada milik Reinvent yang menghosting kebijakan keamanannya.
+
 - [**Clinical Support Systems - cab.md/mend.md**](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Security Researcher Hall of Fame (1 entri); ack ≤72 jam; ⚠️ platform manajemen pasien; permukaan unauthenticated dulu, redaksi semua PII; GoSecure/OneID di luar scope.
 
 - [**D2L Brightspace**](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Imbalan:** Imbalan opsional · EN
   Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta.
 
+- [**Silvergoldbull**](https://silvergoldbull.com/bug-bounty/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+- [**SkilledHub**](https://skilledhub.com/responsible-disclosure-policy/) · `admin@skilledhub.com` · **Safe harbor:** Belum diketahui
+  Situs panduan dan ulasan perbaikan rumah yang berbasis di Ottawa, Kanada, dengan kebijakan pengungkapan kerentanan.
+
+- [**Tealyra**](https://www.tealyra.com/.well-known/policy.txt) · `c.rideron@gmail.com` · **Safe harbor:** Belum diketahui
+  Pengecer teh Kanada dengan berkas pengungkapan policy.txt.
+
 - [**Vidéotron**](https://corpo.videotron.com/securite/vulnerabilite-web) · `declarationresponsable@videotron.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · FR
   Konfirmasi untuk tiap laporan; minta kredit tertulis; safe harbor eksplisit tertulis di kebijakan, PGP diminta tetapi kunci belum tercantum.
+
+- [**Whatbox**](https://whatbox.ca/policies/security) · `security@whatbox.ca` · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · EN
+  Whatbox adalah penyedia hosting Kanada dengan kebijakan keamanan lengkap dan hall of fame.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://whatbox.ca/policies/security/hall_of_fame
+
+  </details>
+
+## Open-source & infrastruktur (1)
+
+- [**DMOJ**](https://dmoj.ca/security/) · `security@dmoj.ca` · **Safe harbor:** Belum diketahui
+  Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus.
 
 ## Kontak pelaporan pasif (6)
 

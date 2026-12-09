@@ -614,5 +614,222 @@
       "en": "Acknowledgment for every report; request written credit; explicit safe harbor stated in policy; declarationresponsable@videotron.com, PGP requested but key not listed.",
       "id": "Konfirmasi untuk tiap laporan; minta kredit tertulis; safe harbor eksplisit tertulis di kebijakan; declarationresponsable@videotron.com, PGP diminta tetapi kunci belum tercantum."
     }
+  },
+  {
+    "id": "ca-chit-chats",
+    "name": "Chit Chats",
+    "country_code": "CA",
+    "category": "company",
+    "official_url": "https://admin.reinvent.com/security/security.policy.txt",
+    "policy_url": "https://admin.reinvent.com/security/security.policy.txt",
+    "contact_url": null,
+    "contact_email": "security@reinvent.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "admin.reinvent.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Chit Chats is a Canadian shipping platform owned by Reinvent, which hosts its security policy.",
+      "id": "Chit Chats adalah platform pengiriman Kanada milik Reinvent yang menghosting kebijakan keamanannya."
+    }
+  },
+  {
+    "id": "ca-dmoj",
+    "name": "DMOJ",
+    "country_code": "CA",
+    "category": "open_source",
+    "official_url": "https://dmoj.ca/security/",
+    "policy_url": "https://dmoj.ca/security/",
+    "contact_url": null,
+    "contact_email": "security@dmoj.ca",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dmoj.ca"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Canadian open-source competitive programming judge with a dedicated security policy page.",
+      "id": "Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus."
+    }
+  },
+  {
+    "id": "ca-silvergoldbull",
+    "name": "Silvergoldbull",
+    "country_code": "CA",
+    "category": "company",
+    "official_url": "https://silvergoldbull.com/bug-bounty/",
+    "policy_url": "https://silvergoldbull.com/bug-bounty/",
+    "contact_url": "https://silvergoldbull.com/bug-bounty/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "silvergoldbull.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified).",
+      "id": "Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "ca-skilledhub",
+    "name": "SkilledHub",
+    "country_code": "CA",
+    "category": "company",
+    "official_url": "https://skilledhub.com/responsible-disclosure-policy/",
+    "policy_url": "https://skilledhub.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "admin@skilledhub.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skilledhub.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Home improvement media and calculator site headquartered in Ottawa with a responsible disclosure policy.",
+      "id": "Situs panduan dan ulasan perbaikan rumah yang berbasis di Ottawa, Kanada, dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "ca-tealyra",
+    "name": "Tealyra",
+    "country_code": "CA",
+    "category": "company",
+    "official_url": "https://www.tealyra.com/.well-known/policy.txt",
+    "policy_url": "https://www.tealyra.com/.well-known/policy.txt",
+    "contact_url": null,
+    "contact_email": "c.rideron@gmail.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tealyra.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Canadian tea retailer with a policy.txt disclosure file. Listed in diodb as full safe harbor (unverified).",
+      "id": "Pengecer teh Kanada dengan berkas pengungkapan policy.txt."
+    }
+  },
+  {
+    "id": "ca-whatbox",
+    "name": "Whatbox",
+    "country_code": "CA",
+    "category": "company",
+    "official_url": "https://whatbox.ca/policies/security",
+    "policy_url": "https://whatbox.ca/policies/security",
+    "contact_url": null,
+    "contact_email": "security@whatbox.ca",
+    "securitytxt_url": "https://whatbox.ca/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://whatbox.ca/policies/security/hall_of_fame",
+    "domains": [
+      "whatbox.ca"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Whatbox is a Canadian hosting provider with a full security policy and hall of fame. Listed in diodb as full safe harbor (unverified).",
+      "id": "Whatbox adalah penyedia hosting Kanada dengan kebijakan keamanan lengkap dan hall of fame."
+    }
   }
 ]

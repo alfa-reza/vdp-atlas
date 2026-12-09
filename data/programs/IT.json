@@ -653,5 +653,113 @@
       "en": "Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.",
       "id": "Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut."
     }
+  },
+  {
+    "id": "it-arduino",
+    "name": "Arduino",
+    "country_code": "IT",
+    "category": "company",
+    "official_url": "https://www.arduino.cc/en/Main/Security",
+    "policy_url": "https://www.arduino.cc/en/Main/Security",
+    "contact_url": null,
+    "contact_email": "security@arduino.cc",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arduino.cc"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Perusahaan perangkat keras open source asal Italia yang berkantor pusat di Monza, Italia, dengan halaman keamanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "it-clipperz",
+    "name": "Clipperz",
+    "country_code": "IT",
+    "category": "company",
+    "official_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
+    "policy_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
+    "contact_url": null,
+    "contact_email": "security@clipperz.is",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clipperz.is"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian online password manager; the .is domain is a domain hack, not Iceland. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Pengelola kata sandi daring Italia; domain .is hanyalah hack domain, bukan Islandia."
+    }
+  },
+  {
+    "id": "it-fastweb",
+    "name": "Fastweb",
+    "country_code": "IT",
+    "category": "company",
+    "official_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
+    "policy_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "csirt@fastweb.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fastweb.it"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified).",
+      "id": "Penyedia telekomunikasi Italia Fastweb. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
   }
 ]

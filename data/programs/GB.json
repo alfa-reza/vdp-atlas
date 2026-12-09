@@ -2397,5 +2397,1486 @@
       "en": "Open to international researchers. none stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21; passive-findings channel",
       "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21; kanal temuan pasif"
     }
+  },
+  {
+    "id": "gb-arm",
+    "name": "Arm",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities",
+    "policy_url": "https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities",
+    "contact_url": null,
+    "contact_email": "arm-security@arm.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "developer.arm.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK semiconductor IP company headquartered in Cambridge with a vulnerability reporting page.",
+      "id": "Perusahaan IP semikonduktor asal Inggris yang berkantor pusat di Cambridge dengan halaman pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "gb-bbc",
+    "name": "BBC",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.bbc.com/backstage/security-disclosure-policy/",
+    "policy_url": "https://www.bbc.com/backstage/security-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "mailo:security@bbc.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bbc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK public broadcaster headquartered in London; listed in diodb as partial safe harbor (unverified).",
+      "id": "Penyiar publik Inggris yang berkantor pusat di London; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-british-gas",
+    "name": "British Gas",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html",
+    "policy_url": "https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html",
+    "contact_url": "https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "britishgas.co.uk"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK energy supplier with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Pemasok energi Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-centrica",
+    "name": "Centrica",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.centrica.com/site-tools/security/",
+    "policy_url": "https://www.centrica.com/site-tools/security/",
+    "contact_url": "https://www.centrica.com/site-tools/security/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "centrica.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Centrica is a UK energy and services company headquartered in Windsor; listed in diodb as partial safe harbor (unverified).",
+      "id": "Centrica adalah perusahaan energi dan layanan Inggris yang berkantor di Windsor; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-childcare-co-uk",
+    "name": "childcare.co.uk",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.childcare.co.uk/responsible-disclosure-policy",
+    "policy_url": "https://www.childcare.co.uk/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@childcare.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "childcare.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK childcare marketplace with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified).",
+      "id": "Marketplace penitipan anak Inggris dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai partial safe harbor (belum terverifikasi)."
+    }
+  },
+  {
+    "id": "gb-clamxav",
+    "name": "ClamXAV",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt",
+    "policy_url": "https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt",
+    "contact_url": null,
+    "contact_email": "security@clamxav.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clamxav.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ClamXav is a UK macOS antivirus vendor publishing a vulnerability disclosure policy.",
+      "id": "ClamXav adalah vendor antivirus macOS asal Inggris yang menerbitkan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "gb-claromentis",
+    "name": "Claromentis",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.claromentis.com/responsible-disclosure-policy/",
+    "policy_url": "https://www.claromentis.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@claromentis.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "claromentis.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Claromentis is a UK-based intranet and workplace software vendor that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Claromentis adalah vendor perangkat lunak intranet asal Inggris yang memiliki kebijakan pengungkapan bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-co-operative-bank",
+    "name": "Co-Operative bank",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.co-operativebank.co.uk/global/security/responsible-security-disclosure",
+    "policy_url": "https://www.co-operativebank.co.uk/global/security/responsible-security-disclosure",
+    "contact_url": null,
+    "contact_email": "securitydisclosures@co-operativebank.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "co-operativebank.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK cooperative bank with a responsible security disclosure page.",
+      "id": "Bank koperasi Inggris dengan halaman pengungkapan keamanan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-contensis",
+    "name": "Contensis",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.contensis.com/security",
+    "policy_url": "https://www.contensis.com/security",
+    "contact_url": null,
+    "contact_email": "security@contensis.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "contensis.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contensis is a UK content management system provider with a dedicated security page.",
+      "id": "Contensis adalah penyedia sistem manajemen konten asal Inggris dengan halaman keamanan khusus."
+    }
+  },
+  {
+    "id": "gb-dato-capital",
+    "name": "Dato Capital",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://en.datocapital.com/report-security-issue.html",
+    "policy_url": "https://en.datocapital.com/report-security-issue.html",
+    "contact_url": null,
+    "contact_email": "security@datocapital.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "en.datocapital.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dato Capital is a UK-headquartered business information provider with a security issue reporting page.",
+      "id": "Dato Capital adalah penyedia informasi bisnis yang berkantor pusat di Inggris dengan halaman pelaporan masalah keamanan."
+    }
+  },
+  {
+    "id": "gb-deltatre",
+    "name": "Deltatre",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.deltatre.com/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.deltatre.com/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@deltatre.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deltatre.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Deltatre is a sports media technology company headquartered in London with a coordinated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Deltatre adalah perusahaan teknologi media olahraga yang berbasis di London dengan kebijakan pengungkapan kerentanan terkoordinasi."
+    }
+  },
+  {
+    "id": "gb-dssw-co-uk",
+    "name": "dssw.co.uk",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.dssw.co.uk/readme/security/",
+    "policy_url": "https://www.dssw.co.uk/readme/security/",
+    "contact_url": null,
+    "contact_email": "support@dssw.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dssw.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security disclosure page for the UK software developer DssW.",
+      "id": "Halaman pengungkapan keamanan untuk pengembang perangkat lunak Inggris, DssW."
+    }
+  },
+  {
+    "id": "gb-easyhotel",
+    "name": "easyHotel",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.easyhotel.com/vulnerability-disclosure-policy",
+    "policy_url": "https://www.easyhotel.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@easyhotel.com",
+    "securitytxt_url": "https://easyhotel.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "easyshotel.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "easyHotel is a UK budget hotel chain with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "easyHotel adalah jaringan hotel hemat asal Inggris dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "gb-elive",
+    "name": "Elive",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://elvie.com/pages/security",
+    "policy_url": "https://elvie.com/pages/security",
+    "contact_url": null,
+    "contact_email": "security@elvie.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "elvie.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "London femtech company Elvie publishes a dedicated security research and responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Elvie, perusahaan femtech asal London, menerbitkan kebijakan pengungkapan kerentanan yang sah. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-global",
+    "name": "Global",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://global.com/bug-bounty-policy/",
+    "policy_url": "https://global.com/bug-bounty-policy/",
+    "contact_url": null,
+    "contact_email": "bugbounty@global.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "global.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK media and entertainment company with a bug bounty policy; listed in diodb as full safe harbor (unverified).",
+      "id": "Perusahaan media dan hiburan Inggris dengan kebijakan bug bounty dan tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-hermes-parcelnet",
+    "name": "Hermes Parcelnet",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.myhermes.co.uk/responsible-disclosure-policy",
+    "policy_url": "https://www.myhermes.co.uk/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "infosec@hermes-europe.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "myhermes.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK parcel delivery company Hermes responsible disclosure policy.",
+      "id": "Kebijakan pengungkapan yang bertanggung jawab perusahaan pengiriman paket Inggris Hermes."
+    }
+  },
+  {
+    "id": "gb-hindawi",
+    "name": "Hindawi",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.hindawi.com/responsible-disclosure-policy/",
+    "policy_url": "https://www.hindawi.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "technology@hindawi.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hindawi.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK-based open access publisher with a responsible disclosure policy.",
+      "id": "Penerbit akses terbuka yang berbasis di Inggris dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-hive-home",
+    "name": "Hive Home",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.hivehome.com/security",
+    "policy_url": "https://www.hivehome.com/security",
+    "contact_url": "https://www.hivehome.com/security",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hivehome.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK smart home brand with a security page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Merek rumah pintar asal Inggris dengan halaman keamanan."
+    }
+  },
+  {
+    "id": "gb-ihg",
+    "name": "IHG",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure",
+    "policy_url": "https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsibledisclosure@ihg.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ihg.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IHG Hotels & Resorts is a global hotel company headquartered in the United Kingdom with a responsible disclosure page.",
+      "id": "IHG Hotels & Resorts adalah perusahaan hotel global yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-impero-software",
+    "name": "Impero Software",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.ativion.com/security",
+    "policy_url": "https://www.ativion.com/security",
+    "contact_url": null,
+    "contact_email": "security@imperosoftware.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imperosoftware.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK-based education software vendor with a dedicated vulnerability reporting page.",
+      "id": "Vendor perangkat lunak pendidikan yang berbasis di Inggris dengan halaman pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "gb-nothing",
+    "name": "Nothing",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://intl.nothing.tech/pages/vulnerability-report",
+    "policy_url": "https://intl.nothing.tech/pages/vulnerability-report",
+    "contact_url": "https://nothing.tech/pages/contact-support",
+    "contact_email": "g_feedback@nothing.tech",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "intl.nothing.tech"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nothing Technology is a London-based consumer electronics company with a vulnerability reporting page.",
+      "id": "Nothing Technology adalah perusahaan elektronik konsumen yang berbasis di London dengan halaman pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "gb-jamieweb",
+    "name": "Jamieweb",
+    "country_code": "GB",
+    "category": "passive_channel",
+    "official_url": "https://www.jamieweb.net/contact/",
+    "policy_url": "https://www.jamieweb.net/contact/",
+    "contact_url": null,
+    "contact_email": "security@jamieweb.net",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jamieweb.net"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jamieweb is a personal security-focused site that offers only a contact page and security email as its disclosure channel.",
+      "id": "Jamieweb adalah situs pribadi bertema keamanan yang hanya menyediakan halaman kontak dan email keamanan sebagai saluran pengungkapan."
+    }
+  },
+  {
+    "id": "gb-jisc",
+    "name": "Jisc",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy",
+    "policy_url": "https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "vulnerability@jisc.ac.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jisc.ac.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK education and research network Jisc vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Kebijakan pengungkapan kerentanan jaringan pendidikan dan riset Inggris Jisc. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-jt",
+    "name": "JT",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://business.jtglobal.com/responsible-disclosure/",
+    "policy_url": "https://business.jtglobal.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "disclosure@jtglobal.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "business.jtglobal.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "JT Group is a telecom and IoT provider with a dedicated responsible disclosure policy.",
+      "id": "JT Group adalah penyedia layanan telekomunikasi dan IoT dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-ministry-of-justice",
+    "name": "Ministry of Justice",
+    "country_code": "GB",
+    "category": "national_government",
+    "official_url": "https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/",
+    "policy_url": "https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mojdigital.blog.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The UK Ministry of Justice publishes a vulnerability disclosure policy through its MoJ Digital blog. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Kementerian Kehakiman Inggris menerbitkan kebijakan pengungkapan kerentanan melalui blog MoJ Digital. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-the-national-lottery",
+    "name": "The National Lottery",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.national-lottery.co.uk/security",
+    "policy_url": "https://www.national-lottery.co.uk/security",
+    "contact_url": null,
+    "contact_email": "security@national-lottery.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "national-lottery.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK National Lottery operator with a security page.",
+      "id": "Operator Lotere Nasional Inggris dengan halaman keamanan."
+    }
+  },
+  {
+    "id": "gb-ncsc",
+    "name": "NCSC",
+    "country_code": "GB",
+    "category": "national_government",
+    "official_url": "https://www.ncsc.gov.uk/vulnerability-reporting",
+    "policy_url": "https://www.ncsc.gov.uk/vulnerability-reporting",
+    "contact_url": "https://www.ncsc.gov.uk/vulnerability-reporting",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.gov.uk"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK National Cyber Security Centre with a vulnerability reporting page.",
+      "id": "Pusat Keamanan Siber Nasional Inggris dengan halaman pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "gb-news-uk",
+    "name": "News UK",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.news.co.uk/vulnerability-disclosure/",
+    "policy_url": "https://www.news.co.uk/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@news.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "news.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "News UK, a British media company, publishes a responsible disclosure policy for news.co.uk.",
+      "id": "News UK, perusahaan media Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk news.co.uk."
+    }
+  },
+  {
+    "id": "gb-noctula-risk-intelligence",
+    "name": "Noctula Risk Intelligence",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.noctula.org/en/security/disclosure",
+    "policy_url": "https://www.noctula.org/en/security/disclosure",
+    "contact_url": null,
+    "contact_email": "security@noctula.org",
+    "securitytxt_url": "https://www.noctula.org/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "noctula.org"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK-based risk intelligence SaaS provider with a security disclosure page. Listed in diodb as full safe harbor (unverified).",
+      "id": "Penyedia SaaS intelijen risiko yang berbasis di Inggris dengan halaman pengungkapan keamanan. Terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-ofwat",
+    "name": "Ofwat",
+    "country_code": "GB",
+    "category": "national_government",
+    "official_url": "https://www.ofwat.gov.uk/vulnerability-disclosure-policy",
+    "policy_url": "https://www.ofwat.gov.uk/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "OfwatSecurity@ofwat.gov.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ofwat.gov.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK water regulator Ofwat. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Regulator air Inggris Ofwat. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-oviva",
+    "name": "Oviva",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://oviva.com/uk/en/security/",
+    "policy_url": "https://oviva.com/uk/en/security/",
+    "contact_url": null,
+    "contact_email": "security@oviva.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oviva.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK digital health company with a dedicated security page on its UK site.",
+      "id": "Perusahaan kesehatan digital Inggris dengan halaman keamanan khusus di situs UK-nya."
+    }
+  },
+  {
+    "id": "gb-pentair",
+    "name": "Pentair",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.pentair.com/en-us/legal/responsible-disclosure.html",
+    "policy_url": "https://www.pentair.com/en-us/legal/responsible-disclosure.html",
+    "contact_url": null,
+    "contact_email": "ResponsibleDisclosure@Pentair.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pentair.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pentair is a UK-headquartered water treatment company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified).",
+      "id": "Pentair adalah perusahaan pengolahan air yang berkantor pusat di Inggris dengan halaman pengungkapan yang bertanggung jawab; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-pitchero",
+    "name": "Pitchero",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.pitchero.com/security-policy",
+    "policy_url": "https://www.pitchero.com/security-policy",
+    "contact_url": null,
+    "contact_email": "security@pitchero.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pitchero.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK sports club management platform with a public security policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Platform manajemen klub olahraga asal Inggris dengan kebijakan keamanan publik. Tercatat di diodb sebagai partial safe harbor (belum terverifikasi)."
+    }
+  },
+  {
+    "id": "gb-royal-bank-of-scotland",
+    "name": "Royal Bank of Scotland",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html",
+    "policy_url": "https://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html",
+    "contact_url": null,
+    "contact_email": "security.disclosures@rbs.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "personal.rbs.co.uk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Royal Bank of Scotland, a UK bank, publishes a responsible disclosure policy through its security centre.",
+      "id": "Royal Bank of Scotland, bank Inggris, menerbitkan kebijakan pengungkapan yang bertanggung jawab melalui pusat keamanannya."
+    }
+  },
+  {
+    "id": "gb-shell",
+    "name": "Shell",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.shell.com/about-us/our-values/shell-global-helpline/responsible-disclosure-policy.html",
+    "policy_url": "https://www.shell.com/about-us/our-values/shell-global-helpline/responsible-disclosure-policy.html",
+    "contact_url": null,
+    "contact_email": "cert@shell.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shell.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Multinational energy company headquartered in the United Kingdom with a responsible disclosure policy.",
+      "id": "Perusahaan energi multinasional yang berkantor pusat di Inggris dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-simply-business",
+    "name": "Simply Business",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.simplybusiness.com/responsible-disclosure/",
+    "policy_url": "https://www.simplybusiness.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "bugreports@simplybusiness.co.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "simplybusiness.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK-based small business insurance provider with a responsible disclosure page.",
+      "id": "Penyedia asuransi usaha kecil yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-smile",
+    "name": "Smile",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.smile.co.uk/global/security/responsible-security-disclosure",
+    "policy_url": "https://www.smile.co.uk/global/security/responsible-security-disclosure",
+    "contact_url": "https://www.smile.co.uk/global/security/responsible-security-disclosure",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "smile.co.uk"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK bank Smile with a responsible security disclosure page.",
+      "id": "Bank Inggris Smile dengan halaman pengungkapan keamanan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "gb-starling-bank",
+    "name": "Starling Bank",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.starlingbank.com/security/disclosure/",
+    "policy_url": "https://www.starlingbank.com/security/disclosure/",
+    "contact_url": null,
+    "contact_email": "disclosure@starlingbank.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "starlingbank.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK digital bank publishing a dedicated vulnerability disclosure page.",
+      "id": "Bank digital Inggris yang menerbitkan halaman pengungkapan kerentanan khusus."
+    }
+  },
+  {
+    "id": "gb-surevine",
+    "name": "SureVine",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.surevine.com/responsible-disclosure-policy/",
+    "policy_url": "https://www.surevine.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@surevine.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "surevine.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UK secure collaboration software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Perusahaan perangkat lunak kolaborasi aman asal Inggris dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "gb-the-hut-group",
+    "name": "The Hut Group",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.thg.com/security-issues",
+    "policy_url": "https://www.thg.com/security-issues",
+    "contact_url": null,
+    "contact_email": "securitybugs@thehutgroup.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.thg.com/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "thg.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "British e-commerce group headquartered in Manchester with a bounty page and PGP key.",
+      "id": "Grup e-commerce Inggris yang berbasis di Manchester dengan halaman bounty dan kunci PGP."
+    }
+  },
+  {
+    "id": "gb-kynekt",
+    "name": "Kynekt",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
+    "policy_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
+    "contact_url": "https://kynekt.id/contact",
+    "contact_email": "security@kynekt.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kynekt.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesian technology company Kynekt with a public vulnerability disclosure policy.",
+      "id": "Perusahaan teknologi Indonesia Kynekt dengan kebijakan pengungkapan kerentanan publik."
+    }
   }
 ]

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**25 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (12)](#pemerintah-daerah-12) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**33 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (12)](#pemerintah-daerah-12) · [Perusahaan & platform (18)](#perusahaan--platform-18) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
 
 ## Pemerintah pusat (2)
 
@@ -65,7 +65,7 @@
 - [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit penemu; ack ≤5 hari; scope transportasi luas.
 
-## Perusahaan & platform (10)
+## Perusahaan & platform (18)
 
 - [**Ausgrid**](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · EN
   Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik.
@@ -75,6 +75,9 @@
 
 - [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Pengakuan publik di halaman resmi (daftar tampak kosong; verifikasi live); kontak awal ≤72 jam; scanner otomatis dilarang dan laporan scanner ditolak; hanya akun sendiri.
+
+- [**BankSA**](https://www.banksa.com.au/online-services/security-centre/responsible-disclosure) · `vulnerability@banksa.com.au` · **Safe harbor:** Belum diketahui
+  Bank Australia (grup Westpac) dengan halaman pengungkapan yang bertanggung jawab.
 
 - [**Bendigo Bank**](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   VDP Bendigo Bank di Bugcrowd dengan Ketentuan Pengungkapan Standar Bugcrowd; tidak memiliki lencana Safe Harbor eksplisit.
@@ -87,11 +90,23 @@
 - [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. HoF Bugcrowd; tanpa reward moneter; non-disclosure ketat; ⚠️ data kesehatan.
 
+- [**Finder**](https://www.finder.com.au/vulnerability-disclosure-policy) · `security@finder.com` · **Safe harbor:** Belum diketahui
+  Kebijakan pengungkapan kerentanan situs perbandingan Australia Finder. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+- [**Flatmates**](https://www.rea-group.com/security) · `security-vulnerability@rea-group.com` · **Safe harbor:** Belum diketahui
+  Platform berbagi rumah asal Australia milik REA Group yang memakai halaman pengungkapan keamanan REA. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
 - [**Frollo**](https://frollo.com.au/vulnerability-disclosures/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Kebijakan pengungkapan kerentanan Frollo dengan Hall of Fame untuk isu signifikan, tetapi tanpa janji safe harbor.
 
+- [**Grok Learning**](https://groklearning.com/policies/security/) · `security@groklearning.com` · **Safe harbor:** Belum diketahui
+  Platform pendidikan daring asal Australia dengan halaman kebijakan keamanan.
+
 - [**Heidi Health**](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Imbalan:** Imbalan opsional · EN
   Platform kesehatan/AI medical scribe. Termasuk lingkup: prompt injection dan manipulasi model AI, persistensi AI. Target triase 5 hari kerja, pengungkapan terkoordinasi maksimal 90 hari. Tanpa batas peserta.
+
+- [**Myob**](https://www.myob.com/au/about/security/report-security-vulnerability) · `securityteam@myob.com` · **Safe harbor:** Belum diketahui
+  MYOB adalah penyedia perangkat lunak bisnis Australia yang menerbitkan panduan pelaporan kerentanan.
 
 - [**OpenBook Clinical**](https://www.openbookclinical.com.au/security/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   VDP OpenBook Clinical yang menawarkan safe harbor dan pengakuan Hall of Fame.
@@ -101,11 +116,26 @@
 
   </details>
 
+- [**Oz Lotteries**](https://jumbointeractive.com/security-reporting) · **Safe harbor:** Belum diketahui
+  Operator lotere digital Australia Jumbo Interactive dengan halaman pelaporan keamanan.
+
 - [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan publik kasus per kasus, tanpa reward; target ack ≤3 hari kerja; minta konfirmasi tertulis sebelum uji aktif; scanning otomatis agresif dilarang.
 
+- [**St. George**](https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure) · `vulnerability@stgeorge.com.au` · **Safe harbor:** Belum diketahui
+  Bank Australia St. George menjalankan program pengungkapan bertanggung jawab melalui pusat keamanannya.
+
 - [**Victorian Chamber of Commerce and Industry / VCCI**](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Kebijakan pengungkapan kerentanan VCCI yang menampilkan kredit kontributor publik, tanpa safe harbor hukum tertulis.
+
+- [**Volkis**](https://www.volkis.com.au/vulnerability-disclosure/) · `security@volkis.com.au` · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame, Suvenir · **Imbalan:** Berbayar · EN
+  Volkis adalah konsultan keamanan Australia yang menjalankan program pengungkapan kerentanan dengan hall of fame.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://www.volkis.com.au/vulnerability-disclosure/#contributors
+  - **Formulir laporan:** https://www.volkis.com.au/vulnerability-disclosure/#official-communication-channels
+
+  </details>
 
 ## Universitas & institusi (1)
 

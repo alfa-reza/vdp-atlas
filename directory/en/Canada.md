@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**11 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (6)](#passive-reporting-channels-6)
+**17 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (10)](#companies--platforms-10) · [Open-source & infrastructure (1)](#open-source--infrastructure-1) · [Passive reporting channels (6)](#passive-reporting-channels-6)
 
 ## National government (2)
 
@@ -36,7 +36,7 @@
 - [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing.
 
-## Companies & platforms (5)
+## Companies & platforms (10)
 
 - [**AIOrouter**](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/FR
   Tiered HoF P0-P3; ack 48h + tracking ID.
@@ -44,14 +44,39 @@
 - [**ATB Financial**](https://www.atb.com/company/privacy-and-security/report-vulnerability) · **Safe harbor:** Partial · EN
   No HoF; confirm written recognition; explicitly unpaid; in-policy research is "authorized conduct" but ATB "reserves all legal rights"
 
+- [**Chit Chats**](https://admin.reinvent.com/security/security.policy.txt) · `security@reinvent.com` · **Safe harbor:** Unknown
+  Chit Chats is a Canadian shipping platform owned by Reinvent, which hosts its security policy.
+
 - [**Clinical Support Systems - cab.md/mend.md**](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope.
 
 - [**D2L Brightspace**](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Reward:** Discretionary reward · EN
   LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.
 
+- [**Silvergoldbull**](https://silvergoldbull.com/bug-bounty/) · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified)
+
+- [**SkilledHub**](https://skilledhub.com/responsible-disclosure-policy/) · `admin@skilledhub.com` · **Safe harbor:** Unknown
+  Home improvement media and calculator site headquartered in Ottawa with a responsible disclosure policy.
+
+- [**Tealyra**](https://www.tealyra.com/.well-known/policy.txt) · `c.rideron@gmail.com` · **Safe harbor:** Unknown
+  Canadian tea retailer with a policy.txt disclosure file. Listed in diodb as full safe harbor (unverified)
+
 - [**Vidéotron**](https://corpo.videotron.com/securite/vulnerabilite-web) · `declarationresponsable@videotron.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · FR
   Acknowledgment for every report; request written credit; explicit safe harbor stated in policy, PGP requested but key not listed.
+
+- [**Whatbox**](https://whatbox.ca/policies/security) · `security@whatbox.ca` · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN
+  Whatbox is a Canadian hosting provider with a full security policy and hall of fame. Listed in diodb as full safe harbor (unverified)
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://whatbox.ca/policies/security/hall_of_fame
+
+  </details>
+
+## Open-source & infrastructure (1)
+
+- [**DMOJ**](https://dmoj.ca/security/) · `security@dmoj.ca` · **Safe harbor:** Unknown
+  Canadian open-source competitive programming judge with a dedicated security policy page.
 
 ## Passive reporting channels (6)
 

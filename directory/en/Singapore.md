@@ -2,12 +2,24 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **3 passive channels** · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (3)](#passive-reporting-channels-3)
+**8 active VDPs/bounties** · **3 passive channels** · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (3)](#passive-reporting-channels-3)
 
-## Companies & platforms (2)
+## Companies & platforms (6)
+
+- [**Aztech**](https://kylaconnect.com/vulnerability-disclosure-policy/) · `security@aztech.com` · **Safe harbor:** Unknown
+  Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page.
+
+- [**DBS Bank**](https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp) · **Safe harbor:** Unknown · EN/ID
+  DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme.
 
 - [**Ghost**](https://docs.ghost.org/security) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open source security policy with credit for security commits.
+
+- [**Payboy**](https://payboy.biz/security) · `security@payboy.biz` · **Safe harbor:** Unknown
+  Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified)
+
+- [**RedStorm**](https://www.redstorm.io/researcher/programs/rswebapppltf) · **Safe harbor:** Unknown · **Reward:** Paid bounty · EN/ID
+  Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall)
 
 - [**Zinc**](https://www.zinc.sg/disclosure-policy) · **Safe harbor:** Explicit · EN
   Automated scanners banned; own accounts only.

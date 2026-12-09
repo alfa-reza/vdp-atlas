@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **6 passive channels** · [Companies & platforms (4)](#companies--platforms-4) · [Passive reporting channels (6)](#passive-reporting-channels-6)
+**5 active VDPs/bounties** · **6 passive channels** · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (6)](#passive-reporting-channels-6)
 
-## Companies & platforms (4)
+## Companies & platforms (5)
 
 - [**Arimac Vulnerability Disclosure Policy**](https://arimac.digital/vulnerability-disclosure-policy/) · `soc@arimaclanka.com` · **Safe harbor:** Explicit · EN
   Reports to soc@arimaclanka.com. Guidelines exclude social engineering, physical testing, DoS/DDoS, spam and attacks on third-party services. Safe harbor: no legal action for good-faith research that complies with the policy. Acknowledgment "as soon as reasonably possible"; no HoF, bounty or fixed SLA.
@@ -17,6 +17,9 @@
 
 - [**SriLankan Airlines**](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) · `cybersecurity@srilankan.com` · **Safe harbor:** Partial · EN
   No Hall of Fame promised; request written acknowledgment; good-faith protection provided data access stays minimal; passenger data sensitive; minimal PoC.
+
+- [**SunLicense**](https://docs.sunlicense.com/legal/vulnerability-disclosure) · `hello@sundevs.net` · **Safe harbor:** Unknown · EN
+  Sri Lankan software vendor SunDevs publishing a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
 
 ## Passive reporting channels (6)
 

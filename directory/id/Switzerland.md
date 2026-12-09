@@ -2,7 +2,17 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**10 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah daerah (7)](#pemerintah-daerah-7) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (2)](#kontak-pelaporan-pasif-2)
+**16 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (7)](#pemerintah-daerah-7) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (2)](#kontak-pelaporan-pasif-2)
+
+## Pemerintah pusat (1)
+
+- [**Swiss National Cyber Security Center (NCSC.ch)**](https://www.bacs.admin.ch/en/reporting-a-vulnerability) · `vulnerability@ncsc.ch` · **Safe harbor:** Belum diketahui
+  Pusat keamanan siber federal Swiss dengan halaman pelaporan kerentanan resmi untuk spesialis TI.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html
+
+  </details>
 
 ## Pemerintah daerah (7)
 
@@ -37,10 +47,30 @@
 - [**University of Basel**](https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) · **Safe harbor:** Tidak ada · EN
   Program Intigriti baru 2026; hindari Reflected XSS (dikenal)
 
-## Perusahaan & platform (2)
+## Perusahaan & platform (7)
 
 - [**Aargau Verkehr AG**](https://www.aargauverkehr.ch/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/DE
   Operator kereta/bus regional (AVA) dan anak perusahaan, Aargau. Aturan data FADP Swiss; tanpa phishing, spam, brute force atau DoS. Tanpa batas peserta.
+
+- [**Authress**](https://authress.io/app/#/disclosure) · **Safe harbor:** Belum diketahui
+  SaaS otorisasi asal Swiss yang berkantor pusat di Winterthur dengan halaman pengungkapan dan security.txt. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**ea-foundation.org**](https://ea-foundation.org/security-policy/) · `security@ea-foundation.org` · **Safe harbor:** Belum diketahui
+  Effective Altruism Foundation adalah organisasi nirlaba yang berkantor pusat di Basel, Swiss.
+
+- [**exoscale.ch**](https://www.exoscale.com/security/) · `security@exoscale.com` · **Safe harbor:** Belum diketahui
+  Penyedia cloud asal Swiss, Exoscale, memiliki halaman keamanan untuk pelaporan kerentanan.
+
+- [**Swisscom**](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html) · `bug.bounty@swisscom.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Operator telekomunikasi Swiss dengan halaman bug bounty khusus.
+
+- [**switch.ch**](https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt) · **Safe harbor:** Belum diketahui
+  Yayasan jaringan akademik Swiss SWITCH dan kontak keamanan SWITCH-CERT.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.switch.ch/security/contact/
+
+  </details>
 
 - [**Universitätsspital Zürich / USZ**](https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail) · **Safe harbor:** Eksplisit · **Pengakuan:** Papan peringkat · **Imbalan:** Imbalan opsional · EN/DE
   VDP rumah sakit di Intigriti dengan papan peringkat.

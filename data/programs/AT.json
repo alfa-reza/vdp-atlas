@@ -291,5 +291,113 @@
       "en": "city CERT contact (PGP published); no policy text",
       "id": "kontak CERT kota (PGP diterbitkan); tanpa teks kebijakan"
     }
+  },
+  {
+    "id": "at-cert-at",
+    "name": "CERT.at",
+    "country_code": "AT",
+    "category": "passive_channel",
+    "official_url": "https://cert.at/de/ueber-uns/rfc2350/",
+    "policy_url": "https://cert.at/de/ueber-uns/rfc2350/",
+    "contact_url": null,
+    "contact_email": "team@cert.at",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.at"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT.at is Austria's national computer emergency response team and its RFC 2350 page explains how to report incidents.",
+      "id": "CERT.at adalah tim tanggap darurat komputer nasional Austria dan halaman RFC 2350-nya menjelaskan cara melaporkan insiden."
+    }
+  },
+  {
+    "id": "at-fluxiom",
+    "name": "Fluxiom",
+    "country_code": "AT",
+    "category": "company",
+    "official_url": "https://www.fluxiom.com/security",
+    "policy_url": "https://www.fluxiom.com/security",
+    "contact_url": null,
+    "contact_email": "security@fluxiom.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fluxiom.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Fluxiom is a Vienna-based digital asset management SaaS by Wollzelle with a security contact page.",
+      "id": "Fluxiom adalah SaaS manajemen aset digital milik Wollzelle yang berbasis di Wina, Austria, dengan halaman kontak keamanan."
+    }
+  },
+  {
+    "id": "at-studo",
+    "name": "Studo",
+    "country_code": "AT",
+    "category": "company",
+    "official_url": "https://studo.com/at/security",
+    "policy_url": "https://studo.com/at/security",
+    "contact_url": null,
+    "contact_email": "security@moshbit.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "studo.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian student app maker with a security page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Pembuat aplikasi mahasiswa asal Austria dengan halaman keamanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
   }
 ]

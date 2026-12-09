@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**20 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
+**43 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (26)](#perusahaan--platform-26) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
 
 ## Pemerintah pusat (2)
 
@@ -61,7 +61,58 @@
 - [**Wuppertal**](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · DE
   Surat terima kasih resmi (Dankesschreiben) untuk temuan relevan.
 
-## Perusahaan & platform (3)
+## Perusahaan & platform (26)
+
+- [**Audi**](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html) · `vulnerability@audi.de` · **Safe harbor:** Belum diketahui
+  Produsen mobil Jerman dengan saluran pelaporan kerentanan keamanan siber.
+
+- [**Avira**](https://www.avira.com/en/support-vulnerability) · `vulnerabilities@avira.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
+  Perusahaan perangkat lunak keamanan asal Jerman yang berkantor pusat di Tettnang dengan halaman dukungan kerentanan.
+
+- [**AVM**](https://avm.de/service/sicherheitsinfos-zu-updates/) · `security@avm.de` · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame
+  AVM adalah produsen router Jerman (FRITZ!) yang menerbitkan info keamanan, kunci PGP, dan hall of fame untuk laporan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://avm.de/service/sicherheitsinfos-zu-updates/
+
+  </details>
+
+- [**BASF**](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) · `securemail@basf.com` · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir
+  Perusahaan kimia multinasional asal Jerman yang berkantor pusat di Ludwigshafen dengan pernyataan pengungkapan bertanggung jawab.
+
+- [**Beckhoff**](https://infosys.beckhoff.com/english.php?content=../content/1033/ipc_security/9007202382327691.html&id=) · **Safe harbor:** Belum diketahui
+  Perusahaan otomasi industri Jerman yang berkantor pusat di Verl.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://infosys.beckhoff.com/content/1033/ipc_security/4253485067.html
+
+  </details>
+
+- [**Bitcoin.de**](https://www.bitcoin.de/en/bug-bounty) · `bugs2019@bitcoin.de` · **Safe harbor:** Belum diketahui
+  Bursa kripto Jerman dengan program bug bounty.
+
+- [**BMW**](https://www.bmwgroup.com/en/general/Security.html) · `report-vulnerabilities@bmwgroup.com` · **Safe harbor:** Belum diketahui
+  Produsen mobil Jerman yang berkantor pusat di Munich dengan halaman pelaporan keamanan.
+
+- [**Bosch**](https://psirt.bosch.com/bosch-responsible-disclosure-policy/) · **Safe harbor:** Belum diketahui
+  Perusahaan teknik dan teknologi Jerman yang berkantor pusat di Gerlingen; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://psirt.bosch.com/report-a-vulnerability/
+
+  </details>
+
+- [**caspar-health.com**](https://trust.caspar-health.de/) · `security@caspar-health.com` · **Safe harbor:** Belum diketahui
+  Caspar Health adalah platform rehabilitasi digital yang berbasis di Berlin dengan halaman pengungkapan kerentanan.
+
+- [**CHIP**](https://www.burda-forward.de/en/security/) · `security@burda-forward.de` · **Safe harbor:** Belum diketahui
+  Grup media Jerman BurdaForward, operator chip.de, dengan halaman keamanan untuk laporan kerentanan.
+
+- [**Deutsche Bank**](https://www.db.com/legal-resources/responsible-disclosure-process) · **Safe harbor:** Belum diketahui
+  Deutsche Bank adalah bank Jerman yang menerbitkan proses pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)
+
+- [**DomainFactory**](https://df.eu/whitehat/policy) · `security@df.eu` · **Safe harbor:** Belum diketahui
+  DomainFactory adalah perusahaan hosting asal Jerman yang berkantor pusat di Munich dengan halaman kebijakan whitehat.
 
 - [**Elevatry**](https://www.elevatry.ai/en/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE/EN
   HoF atas permintaan; kebijakan 31 Okt 2026.
@@ -74,8 +125,56 @@
 
   </details>
 
+- [**G Data**](https://www.gdata-software.com/vulnerability-disclosure) · **Safe harbor:** Belum diketahui
+  G DATA adalah vendor keamanan siber asal Jerman dengan halaman pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.gdatasoftware.com/faq/consumer/submit-a-suspicious-file-app-or-url
+
+  </details>
+
+- [**GreenBone**](https://www.greenbone.net/en/security-response/) · **Safe harbor:** Belum diketahui
+  Perusahaan perangkat lunak keamanan asal Jerman dengan halaman pengungkapan kerentanan yang bertanggung jawab.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.greenbone.net/en/contact/
+
+  </details>
+
+- [**Helios**](https://www.helios-gesundheit.de/bugbounty.html) · `security@helios-gesundheit.de` · **Safe harbor:** Belum diketahui
+  Grup rumah sakit Jerman Helios Gesundheit dengan halaman bug bounty khusus.
+
+- [**Internetwache**](https://en.internetwache.org/security/) · `security@internetwache.org` · **Safe harbor:** Belum diketahui
+  Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**Leica Biosystems**](https://www.leicabiosystems.com/about/product-security/) · **Safe harbor:** Belum diketahui
+  Perusahaan alat medis dan patologi yang berkantor pusat di Nussloch, Jerman, dengan halaman keamanan produk.
+
+- [**Mercedes-Benz**](https://www.mercedes-benz.com/en/whitehat/?owda=misc#coordinated-disclosure-guidlines) · `security@daimler.com` · **Safe harbor:** Belum diketahui
+  Mercedes-Benz menerbitkan pedoman pengungkapan terkoordinasi bagi peneliti keamanan.
+
+- [**NoSpamProxy**](https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/) · `psirt@nospamproxy.com` · **Safe harbor:** Belum diketahui
+  Vendor keamanan email Jerman NoSpamProxy. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
+
+- [**Paymill**](https://www.paymill.com/security/) · `security@paymill.com` · **Safe harbor:** Belum diketahui
+  Paymill adalah penyedia pembayaran asal Jerman yang menerbitkan standar keamanan developer dan kontak keamanan.
+
+- [**raidboxes**](https://raidboxes.io/vulnerability-disclosure-program/) · `security@raidboxes.io` · **Safe harbor:** Belum diketahui · EN
+  Perusahaan hosting WordPress terkelola asal Jerman dengan program pengungkapan kerentanan dan hall of fame.
+
+- [**Siemens**](https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html) · **Safe harbor:** Belum diketahui
+  Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html#ContactInformation
+
+  </details>
+
 - [**Stadtwerke Bielefeld-Gruppe**](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) · **Safe harbor:** Eksplisit · EN
   Kebijakan PDF mencakup seluruh grup Stadtwerke Bielefeld termasuk anak perusahaan. Laporan via formulir web di stadtwerke-bielefeld.de (IT security notices). "Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten." Tidak ada kewajiban memberi remunerasi atau bonus; pengakuan atas kebijaksanaan perusahaan terdampak.
+
+- [**XING**](https://www.xing.com/rfc-2350.txt) · `security-reports@new-work.se` · **Safe harbor:** Belum diketahui
+  Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350.
 
 ## Universitas & institusi (1)
 

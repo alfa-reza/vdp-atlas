@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**10 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
-## Companies & platforms (8)
+## Companies & platforms (9)
 
 - [**Capitec Vulnerability Disclosure Policy**](https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf) · **Safe harbor:** Explicit · EN
   Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated.
@@ -34,6 +34,9 @@
 
 - [**Small Enterprise Foundation**](https://security.sef.co.za) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Public Security Hall of Fame (still empty); microfinance NGO; verify report channel, safe harbor, scope + SLA on program page before active testing.
+
+- [**Take A Lot**](https://www.takealot.com/help/responsible-disclosure-policy) · `security@takealot.com` · **Safe harbor:** Unknown
+  South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
 ## Universities & institutions (1)
 
