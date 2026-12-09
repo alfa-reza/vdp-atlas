@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**81 VDP & bounty aktif** · **26 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (27)](#pemerintah-daerah-27) · [Perusahaan & platform (47)](#perusahaan--platform-47) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (26)](#kontak-pelaporan-pasif-26)
+**82 VDP & bounty aktif** · **26 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (27)](#pemerintah-daerah-27) · [Perusahaan & platform (47)](#perusahaan--platform-47) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (26)](#kontak-pelaporan-pasif-26)
 
-## Pemerintah pusat (5)
+## Pemerintah pusat (6)
 
 - [**GC3 / NCSC Government Vulnerability Reporting Service**](https://vulnerability-reporting.service.security.gov.uk/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Halaman acknowledgement atas permintaan; jalur se-UK yang meneruskan laporan ke pemilik sistem pemerintah lain atas nama peneliti; jalur resmi untuk temuan situs parish/town council dan badan publik kecil; respons ≤5 hari kerja, triase ≤10 hari kerja; layanan pelaporan murni; temuan pasif saja, tanpa otorisasi pengujian.
@@ -20,6 +20,14 @@
 
 - [**Ofwat**](https://www.ofwat.gov.uk/vulnerability-disclosure-policy) · `OfwatSecurity@ofwat.gov.uk` · **Safe harbor:** Belum diketahui
   Regulator air Inggris Ofwat. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)
+
+- [**UK Ministry of Defence**](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) · **Safe harbor:** Eksplisit · EN
+  Panduan GOV.UK untuk melaporkan kerentanan pada sistem Ministry of Defence mengarahkan laporan lewat portal HackerOne, menjanjikan tidak ada penuntutan bagi peneliti beritikad baik yang bertindak sesuai kebijakan, dan secara tegas tidak menawarkan imbalan uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "will not seek prosecution of any security researcher who reports any security vulnerability on a MOD service, where the researcher has acted in good faith"
+
+  </details>
 
 ## Pemerintah daerah (27)
 

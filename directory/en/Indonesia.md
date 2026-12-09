@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**72 active VDPs/bounties** · **76 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (40)](#companies--platforms-40) · [Universities & institutions (6)](#universities--institutions-6) · [Passive reporting channels (76)](#passive-reporting-channels-76)
+**73 active VDPs/bounties** · **76 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (41)](#companies--platforms-41) · [Universities & institutions (6)](#universities--institutions-6) · [Passive reporting channels (76)](#passive-reporting-channels-76)
 
 ## National government (6)
 
@@ -129,7 +129,7 @@
 - [**WonosoboKab-CSIRT**](https://diskominfo.wonosobokab.go.id/) · **Safe harbor:** None · **Recognition:** Certificate · ID
   2 certificates (Nov 2026)
 
-## Companies & platforms (40)
+## Companies & platforms (41)
 
 - [**Asetku Vulnerability Disclosure**](https://www.asetku.co.id/vulnerabilityPolicy) · `security@asetku.co.id` · **Safe harbor:** Explicit · ID
   P2P lending VDP with explicit safe harbor in Indonesian. Scope asetku.co.id, subdomains, and mobile apps. No bounty stated.
@@ -289,6 +289,9 @@
   - **Safe harbor quote:** "We commit not to take legal action against researchers who adhere to the guidelines of our VVDP."
 
   </details>
+
+- [**RupiahToken**](https://rupiahtoken.com/blog/bug-bounty-program) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  RupiahToken's bug bounty covers www and api.rupiahtoken.com, pays 500,000 to 10,000,000 IDRT by OWASP severity for medium-to-critical first reports with proof of concept, sent by email.
 
 - [**Sawah Cyber**](https://sawahcyber.id/en/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · ID
   Explicit safe harbor stated in policy. Minimum 30 days before public disclosure. Hall of Fame section exists and is currently empty.

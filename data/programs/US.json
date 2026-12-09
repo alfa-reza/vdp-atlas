@@ -11789,5 +11789,114 @@
       "en": "Zelle is a US person-to-person payments network operated by Early Warning Services with a responsible disclosure program.",
       "id": "Zelle adalah jaringan pembayaran antarpribadi Amerika Serikat yang dioperasikan Early Warning Services dan memiliki program pengungkapan bertanggung jawab."
     }
+  },
+  {
+    "id": "us-cava",
+    "name": "CAVA",
+    "country_code": "US",
+    "category": "passive_channel",
+    "official_url": "https://cava.com/.well-known/security.txt",
+    "policy_url": "https://cava.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://cava.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cava.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CAVA publishes only a security.txt naming cybersecurity@cava.com as its security contact in English, with no disclosure policy text or reward offer.",
+      "id": "CAVA hanya menerbitkan security.txt yang mencantumkan cybersecurity@cava.com sebagai kontak keamanannya dalam bahasa Inggris, tanpa teks kebijakan pengungkapan atau tawaran imbalan."
+    }
+  },
+  {
+    "id": "us-cvs-health",
+    "name": "CVS Health",
+    "country_code": "US",
+    "category": "company",
+    "official_url": "https://www.cvshealth.com/vulnerability-disclosure-program",
+    "policy_url": "https://www.cvshealth.com/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cvshealth.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "are all outside the scope of this program and outside any protections it affords from legal recourse",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CVS Health runs a no-bounty vulnerability disclosure program on its own site with a reporting form and good-faith guidelines limiting proof-of-concept testing on production systems.",
+      "id": "CVS Health menjalankan program pengungkapan kerentanan tanpa bounty di situsnya sendiri dengan formulir pelaporan dan panduan itikad baik yang membatasi pengujian proof-of-concept pada sistem produksi."
+    }
+  },
+  {
+    "id": "us-harvard-university",
+    "name": "Harvard University",
+    "country_code": "US",
+    "category": "university",
+    "official_url": "https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope",
+    "policy_url": "https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "harvard.edu"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Harvard HUIT's responsible vulnerability reporting standards require reports via its form under strict rules and offer only a possible letter of appreciation for in-scope findings, with no payment.",
+      "id": "Standar pelaporan kerentanan bertanggung jawab Harvard HUIT mewajibkan laporan lewat formulirnya dengan aturan ketat dan hanya menawarkan kemungkinan surat apresiasi untuk temuan dalam cakupan, tanpa pembayaran."
+    }
   }
 ]

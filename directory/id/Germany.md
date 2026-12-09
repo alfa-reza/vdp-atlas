@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**43 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (26)](#perusahaan--platform-26) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
+**44 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (27)](#perusahaan--platform-27) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
 
 ## Pemerintah pusat (2)
 
@@ -61,7 +61,7 @@
 - [**Wuppertal**](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · DE
   Surat terima kasih resmi (Dankesschreiben) untuk temuan relevan.
 
-## Perusahaan & platform (26)
+## Perusahaan & platform (27)
 
 - [**Audi**](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html) · `vulnerability@audi.de` · **Safe harbor:** Belum diketahui
   Produsen mobil Jerman dengan saluran pelaporan kerentanan keamanan siber.
@@ -172,6 +172,9 @@
 
 - [**Stadtwerke Bielefeld-Gruppe**](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) · **Safe harbor:** Eksplisit · EN
   Kebijakan PDF mencakup seluruh grup Stadtwerke Bielefeld termasuk anak perusahaan. Laporan via formulir web di stadtwerke-bielefeld.de (IT security notices). "Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten." Tidak ada kewajiban memberi remunerasi atau bonus; pengakuan atas kebijaksanaan perusahaan terdampak.
+
+- [**WEB.DE**](https://bugbounty.web.de/english.html) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Halaman bug bounty WEB.DE berbahasa Inggris mencakup aplikasi web terautentikasi yang memproses data pelanggan di WEB.DE, GMX dan mail.com sebagai satu produk, membayar jumlah bergantung dampak ke report@bugbounty.web.de berdasarkan aturan responsible disclosure, dan tidak memuat pernyataan safe harbor.
 
 - [**XING**](https://www.xing.com/rfc-2350.txt) · `security-reports@new-work.se` · **Safe harbor:** Belum diketahui
   Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350.

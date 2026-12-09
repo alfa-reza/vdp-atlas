@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**72 VDP & bounty aktif** · **76 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (40)](#perusahaan--platform-40) · [Universitas & institusi (6)](#universitas--institusi-6) · [Kontak pelaporan pasif (76)](#kontak-pelaporan-pasif-76)
+**73 VDP & bounty aktif** · **76 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (41)](#perusahaan--platform-41) · [Universitas & institusi (6)](#universitas--institusi-6) · [Kontak pelaporan pasif (76)](#kontak-pelaporan-pasif-76)
 
 ## Pemerintah pusat (6)
 
@@ -129,7 +129,7 @@
 - [**WonosoboKab-CSIRT**](https://diskominfo.wonosobokab.go.id/) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · ID
   2 sertifikat (Nov 2026)
 
-## Perusahaan & platform (40)
+## Perusahaan & platform (41)
 
 - [**Asetku Vulnerability Disclosure**](https://www.asetku.co.id/vulnerabilityPolicy) · `security@asetku.co.id` · **Safe harbor:** Eksplisit · ID
   VDP P2P lending dengan safe harbor eksplisit berbahasa Indonesia. Cakupan asetku.co.id, subdomain, dan aplikasi mobile. Tanpa bounty yang dinyatakan.
@@ -289,6 +289,9 @@
   - **Kutipan safe harbor:** "We commit not to take legal action against researchers who adhere to the guidelines of our VVDP."
 
   </details>
+
+- [**RupiahToken**](https://rupiahtoken.com/blog/bug-bounty-program) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Bug bounty RupiahToken mencakup www dan api.rupiahtoken.com, membayar 500.000 hingga 10.000.000 IDRT berdasarkan tingkat keparahan OWASP untuk laporan pertama tingkat sedang hingga kritis beserta proof of concept, yang dikirim melalui email.
 
 - [**Sawah Cyber**](https://sawahcyber.id/en/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · ID
   Safe harbor eksplisit tertulis di kebijakan. Minimal 30 hari sebelum pengungkapan publik. Bagian Hall of Fame ada dan saat ini kosong.

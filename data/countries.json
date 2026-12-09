@@ -180,6 +180,12 @@
     "name_id": "Chili"
   },
   {
+    "country_code": "CN",
+    "slug": "China",
+    "name_en": "China",
+    "name_id": "Tiongkok"
+  },
+  {
     "country_code": "CO",
     "slug": "Colombia",
     "name_en": "Colombia",

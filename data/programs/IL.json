@@ -143,5 +143,43 @@
       "en": "Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified).",
       "id": "Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras."
     }
+  },
+  {
+    "id": "il-walla-communication",
+    "name": "Walla! Communication",
+    "country_code": "IL",
+    "category": "company",
+    "official_url": "https://apps.walla.co.il/.well-known/security.txt",
+    "policy_url": "https://apps.walla.co.il/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://apps.walla.co.il/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "walla.co.il"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HE"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Walla's live security.txt at the corrected .well-known path states WE PAY BUG BOUNTY, gives support@walla.net.il as contact with preferred languages en and he, and lists named past researchers in a hall of fame, with no safe harbor text.",
+      "id": "File security.txt Walla yang aktif di jalur .well-known yang diperbaiki menyatakan WE PAY BUG BOUNTY, memberikan support@walla.net.il sebagai kontak dengan bahasa pilihan en dan he, dan mencantumkan nama peneliti terdahulu dalam hall of fame, tanpa teks safe harbor."
+    }
   }
 ]

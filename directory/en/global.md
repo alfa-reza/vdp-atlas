@@ -2,14 +2,14 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**602 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (533)](#companies--platforms-533) · [Open-source & infrastructure (68)](#open-source--infrastructure-68) · [Passive reporting channels (8)](#passive-reporting-channels-8)
+**652 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (583)](#companies--platforms-583) · [Open-source & infrastructure (68)](#open-source--infrastructure-68) · [Passive reporting channels (8)](#passive-reporting-channels-8)
 
 ## National government (1)
 
 - [**European Commission VDP**](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/EU
   Open to international researchers. Finder credit by agreement; very broad scope.
 
-## Companies & platforms (533)
+## Companies & platforms (583)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Crypto DEX protocol with a documentation-based bug bounty program.
@@ -74,6 +74,9 @@
 
   </details>
 
+- [**Agicap**](https://agicap.com/en/bug-bounty/) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  Agicap operates an active paid bug bounty for agicap.com and its subdomains, with reports sent to bugbounty@agicap.com and rewards paid by bank transfer.
+
 - [**Airbnb**](https://hackerone.com/airbnb) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty ($249-$250 low; $1,000-$5,000 medium; $10,000-$17,999 high; $18,000-$25,000 critical) · EN
   ~2h first response, <1d triage; very fast. Signal requirement 1.0. High competition. HQ: United States.
 
@@ -121,6 +124,9 @@
 - [**Ark**](https://ark.dev/docs/program-incentives/security-vulnerability-program) · `security@ark.io` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Global crypto blockchain project with a development and security bounty post.
 
+- [**Arrival**](https://arrival.com/legal/security) · **Safe harbor:** Unknown · EN
+  Arrival links a swag-based product security reporting program from its site footer.
+
 - [**AT&T Bug Bounty**](https://hackerone.com/att) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (pay-per-vulnerability model; amounts not captured in fetched excerpt) · EN
   Websites, exposed APIs, mobile apps and devices; exclusions include SupplierGateway, Xandr, DIRECTV Latin America, WarnerMedia/HBO assets. HQ: United States (Dallas)
 
@@ -142,6 +148,9 @@
   - **Submission URL:** https://www.autodesk.com/trust/contact-us
 
   </details>
+
+- [**Automata Network**](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  Automata Network's original bug bounty URL is gone, but its official blog announces a paid program for its product stack with reports to security@ata.network and rewards in USDT or ATA.
 
 - [**Auvik**](https://www.auvik.com/vulnerability-disclosure-program/) · `incident@auvik.com` · **Safe harbor:** Unknown
   Canadian network monitoring SaaS headquartered in Waterloo, Ontario, with a disclosure policy.
@@ -166,8 +175,19 @@
 - [**Basware**](https://www.basware.com/en/footer/reporting-security-issues) · `secure@basware.com` · **Safe harbor:** Unknown
   Finnish procurement and invoicing SaaS headquartered in Espoo.
 
+- [**Birdview PSA**](https://www.easyprojects.net/company/vulnerability-reward-program/) · **Safe harbor:** None · **Recognition:** Discretionary · **Reward:** Paid bounty · EN
+  Easy Projects, now branded Birdview PSA, runs a vulnerability reward program on its own site with a report form and CVSS 4.0-based cash rewards from USD 10 to USD 500.
+
 - [**Bitdefender**](https://www.bitdefender.com/bitdefender_vulnerability_disclosure_program.html) · `bugbounty@bitdefender.com` · **Safe harbor:** Unknown
   HQ: Romania. Bitdefender is a global cybersecurity vendor with a dedicated vulnerability disclosure program.
+
+- [**Bitfinex**](https://www.bitfinex.com/bug-bounty/) · **Safe harbor:** Explicit · **Reward:** Paid bounty · EN
+  Bitfinex runs a paid bug bounty with payouts from $10 to $10,000+ by risk priority, safe harbor for good-faith research and report submission via its form.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Work with us in good faith by following our responsible disclosure policy ensures no legal action will be taken against you by Bitfinex."
+
+  </details>
 
 - [**BitMEX**](https://www.bitmex.com/app/security) · `support@bitmex.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Cryptocurrency derivatives exchange registered offshore (Seychelles) with no HQ in an allowed country.
@@ -208,6 +228,9 @@
 
 - [**Buddy**](https://buddy.works/disclosure-policy) · `security@buddy.works` · **Safe harbor:** Unknown
   Buddy is a DevOps automation platform that publishes a dedicated disclosure policy.
+
+- [**Buffer**](https://buffer.com/legal#security) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame, Swag · **Reward:** Paid bounty · EN
+  Buffer's legal page security section invites reports to security@buffer.com, excludes jobs and journey subdomains, and offers acknowledgement, swag or bounty money with a published acknowledgements list.
 
 - [**Bug Circuit**](http://bugcircuit.com/legal/disclosure) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Public acknowledgements; ack ≤3 workdays, triage ≤10 workdays; explicitly no bounty; working PoC required; own systems only, not clients; base country to verify.
@@ -253,6 +276,9 @@
 - [**Channable**](https://www.channable.com/bug-bounty/) · `security@channable.com` · **Safe harbor:** Unknown
   HQ: Netherlands. Channable is a multinational feed management SaaS platform; listed in diodb as partial safe harbor (unverified)
 
+- [**Check Point Software Technologies**](https://www.checkpoint.com/white-hat/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  Check Point's white-hat page thanks responsible website-disclosure researchers by name from 2016 to 2026 and directs new reports to its Security Response Team.
+
 - [**CircleCi**](https://circleci.com/security/) · **Safe harbor:** Unknown · **Recognition:** Swag
   HQ: United States. CircleCI is a continuous integration platform whose security page covers vulnerability concerns.
   <details><summary>Policy links</summary>
@@ -281,6 +307,17 @@
 - [**Cleverly**](https://cleverly.ai/responsible-disclosure-program/) · `security@cleverly.ai` · **Safe harbor:** Unknown
   Cleverly is a Lisbon-based AI customer service software company, now acquired by Zendesk.
 
+- [**ClickUp**](https://clickup.com/bug-bounty) · **Safe harbor:** Explicit · EN
+  ClickUp publishes a vulnerability disclosure policy for its platform and subdomains with explicit safe harbor and a web report form, but offers no monetary rewards.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "we will not initiate or support legal action against you for accidental, good faith violations of this policy"
+
+  </details>
+
+- [**Clio**](https://www.clio.com/security/responsible-disclosure/) · **Safe harbor:** Unknown · **Reward:** Paid bounty · EN
+  Clio's responsible disclosure page invites reports on its digital assets via a secure submission form and security@clio.com, and valid vulnerabilities in its apps may be eligible for a reward.
+
 - [**cloud.elastic.co**](https://www.elastic.co/product-security) · `security@elastic.co` · **Safe harbor:** Unknown
   HQ: United States. Elastic is a multinational search and observability software provider, so its program is classified as global.
 
@@ -301,6 +338,9 @@
 
 - [**Code Climate**](https://codeclimate.com/security) · `security@codeclimate.com` · **Safe harbor:** Unknown
   HQ: United States. Software engineering analytics company with a security disclosure page.
+
+- [**CodeChef**](https://www.codechef.com/bug-bounty-program) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
+  CodeChef runs a paid bug bounty with severity-based rewards at its discretion for critical and high bugs and acknowledgement for other bugs, with reports to bugs@codechef.com.
 
 - [**Coder**](https://www.coder.com/security/policy) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame, Swag · EN
   HQ: United States. Cloud development environment company with a public security policy. Listed in diodb as full safe harbor (unverified)
@@ -352,11 +392,17 @@
 
   </details>
 
+- [**Crowdin**](https://support.crowdin.com/vulnerability-policy/) · **Safe harbor:** Unknown · EN
+  Crowdin states on its own support page that its bug bounty is transitioning to a private HackerOne program and asks researchers to email support@crowdin.com with their HackerOne handle for an invitation.
+
 - [**crunchbase.com**](https://www.crunchbase.com/.well-known/security-policy.html) · `security@crunchbase.com` · **Safe harbor:** Unknown
   HQ: United States. Crunchbase is a global startup data platform that publishes a security policy file.
 
 - [**Currencycloud**](https://www.currencycloud.com/legal/responsible-disclosure/) · `security@currencycloud.com` · **Safe harbor:** Unknown
   HQ: United Kingdom. Currencycloud is a cross-border payments fintech with a responsible disclosure policy.
+
+- [**Custellence**](https://www.custellence.com/responsible-disclosure-policy/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  Custellence accepts responsible disclosure reports at security@custellence.com for staging.custellence.com, offers Hall of Fame credit for medium-to-critical unknown issues, and notes new audit submissions are currently paused.
 
 - [**Customer.io**](https://customer.io/legal/reporting-vulnerability/) · `ctf@customer.io` · **Safe harbor:** Unknown
   HQ: United States. Customer.io is a messaging automation SaaS with a vulnerability reporting page. Listed in diodb as partial safe harbor (unverified)
@@ -418,8 +464,19 @@
 - [**DHIS2**](https://dhis2.org/trust/vulnerability-policy/) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open-source health information system (HISP/University of Oslo). 10-working-day response aim. Scope: own private instances, open-source software, dhis2.org and apps.dhis2.org. Say YES/NO to accreditation. No participant limit.
 
+- [**DiDi Chuxing**](https://sec.didichuxing.com) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame, Leaderboard, Swag · **Reward:** Paid bounty · ZH
+  DiDi's DSRC portal in Chinese accepts vulnerability and threat-intelligence submissions, publishes reward rules with campaign multipliers, a quarterly honor roll, and a points-based prize shop.
+
 - [**Digital Asset**](https://www.digitalasset.com/responsible-disclosure) · `security@digitalasset.com` · **Safe harbor:** Unknown
   HQ: United States. Digital Asset is a blockchain technology company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Discord**](https://discord.com/security) · **Safe harbor:** Explicit · **Recognition:** Discretionary · **Reward:** Paid bounty · EN
+  Discord's own security page describes its now-private Bugcrowd bug bounty, cash or swag rewards by severity, and invites high-impact disclosures by email to bugbounty@discordapp.com for consideration.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Discord will not take legal action against users for disclosing vulnerabilities as instructed here."
+
+  </details>
 
 - [**DJI**](https://security.dji.com/en/guidelines) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: China. Drone manufacturer with a public vulnerability disclosure policy and bug bounty.
@@ -445,6 +502,17 @@
   <details><summary>Policy links</summary>
 
   - **Submission URL:** https://www.docker.com/legal/security
+
+  </details>
+
+- [**Doist**](https://www.todoist.com/bug-bounty) · **Safe harbor:** None · EN
+  Doist's live Todoist bug bounty page lists todoist.com and twist.com as eligible targets, requires its contact form (with video proof of concept), and rewards by Todoist Pro subscription time rather than cash.
+
+- [**Dokobit**](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Discretionary · EN
+  Dokobit's policy covers its signing portal, API sandboxes and gateways, offers no direct monetary reward but may invite reporters to an invite-only paid program, with reports handled via Intigriti.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue civil action or initiate a complaint to law enforcement for accidental, good-faith violations of this policy."
 
   </details>
 
@@ -474,6 +542,9 @@
 
   </details>
 
+- [**Efficy**](https://www.apsis.com/bug-bounty) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN
+  The Apsis bug bounty URL now shows the Efficy Security Hub, which invites vulnerability reports to security@efficy.com and offers public hall-of-fame acknowledgment.
+
 - [**Einride**](https://www.einride.tech/vulnerability-disclosure-policy) · `security@einride.tech` · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN
   Einride is a Swedish electric freight technology company with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
   <details><summary>Policy links</summary>
@@ -498,6 +569,9 @@
   - **Submission URL:** https://enj.in/security
 
   </details>
+
+- [**Entrust IDV (Onfido)**](https://documentation.onfido.com/guide/responsible-disclosure) · **Safe harbor:** Unknown · **Reward:** Paid bounty · EN
+  Entrust IDV (formerly Onfido) documents responsible disclosure via the vdp.onfido.com portal or responsibledisclosure@entrust.com and says it runs a private paid bug bounty on YesWeHack.
 
 - [**Envato**](https://webuild.envato.com/helpful-hacker/) · **Safe harbor:** Unknown
   HQ: Australia. Envato is a digital marketplace operator with a dedicated helpful hacker disclosure page.
@@ -644,6 +718,14 @@
 - [**Gemfury**](https://fury.co/security) · `security@gemfury.com` · **Safe harbor:** Unknown
   HQ: United States. Package hosting SaaS with a security page and a dedicated security contact.
 
+- [**Genetec**](https://www.genetec.com/trust-cybersecurity/bug-bounty) · **Safe harbor:** Explicit · **Recognition:** CVE credit · **Reward:** Paid bounty · EN
+  Genetec runs a public no-reward VDP submitted only via its designated form plus an invitation-only paid bug bounty, grants legal safe harbor, and may issue CVE IDs.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We consider activities that adhere to this program as authorized and will not pursue legal action against you for responsibly disclosing vulnerabilities."
+
+  </details>
+
 - [**Geniebelt**](https://www.letsbuild.com/responsible-disclosure) · `security@letsbuild.com` · **Safe harbor:** Unknown · **Recognition:** Swag
   HQ: Denmark. Construction SaaS platform with a responsible disclosure policy; listed in diodb as full safe harbor (unverified)
 
@@ -717,6 +799,12 @@
 - [**GSMA**](https://www.gsma.com/security/gsma-coordinated-vulnerability-disclosure-programme/) · `security@gsma.com` · **Safe harbor:** Unknown
   GSMA is the London-based mobile industry association that runs a coordinated vulnerability disclosure programme.
 
+- [**H&M Group**](https://www2.hm.com/security.txt) · **Safe harbor:** None · EN
+  H&M Group's security.txt lists bug-reports@hm.com and states it operates a Vulnerability Disclosure Program accepting good-faith reports, with no payment mentioned.
+
+- [**HackerRank**](https://www.hackerrank.com/trust/security/) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  HackerRank's trust page includes a Responsible Disclosure Policy directing reports to security@hackerrank.com and saying it will reward the first reporter, without stating amounts on the page read.
+
 - [**Hanseong Revival Press**](https://www.hanseongrevival.org/p/hall-of-fame.html) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame empty ("No honourees listed"); ack ≤7 workdays; narrow surface (own site + Blogger blog config only; Blogger platform flaws go to Google); low prestige, easy first credit; take exact emails from live page.
 
@@ -770,6 +858,12 @@
 
 - [**IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)**](https://iranians.global/vulnerability-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/FR
   Thanks-page naming after fix; ack ≤5 workdays, coordinated 90-day disclosure; diaspora org, not the Iranian state; ⚠️ registration jurisdiction unverified; confirm it sits outside Iran before any contact.
+
+- [**IKEA**](https://bugs.ikea.com/) · **Safe harbor:** None · EN
+  IKEA's bugs.ikea.com Responsible Disclosure portal covers IKEA.com domains and apps and says only resolved critical/high issues may receive an award decided by an internal monthly committee.
+
+- [**IMDb**](https://help.imdb.com/article/imdb/general-information/how-to-report-security-issues-and-vulnerabilities/G99J5YVB8SBBMJ73) · **Safe harbor:** None · EN
+  IMDb's help article directs vulnerability reports to Amazon's web form under Amazon Subsidiaries and states IMDb does not currently participate in a bug bounty program.
 
 - [**Immich**](https://github.com/immich-app/immich/security/advisories/new) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   GHSA reporter credit proven; strict LLM rules; self confirm on fresh instance.
@@ -846,6 +940,9 @@
 
 - [**JetBrains**](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) · `security@jetbrains.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: Czech Republic. JetBrains is a global developer tools vendor with a coordinated disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**JivoChat**](https://jivochat.com/bugbounty/) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
+  JivoChat's bug bounty page pays $30-$300 via PayPal by severity for reports sent to bugbounty@jivochat.com covering jivosite.com and jivochat.com domains, with public thanks offered.
 
 - [**Jumpcloud**](https://jumpcloud.com/vulnerability-disclosure-policy) · `vulnerability@jumpcloud.com` · **Safe harbor:** Unknown
   HQ: United States. JumpCloud is a global identity and device management SaaS provider with a vulnerability disclosure policy.
@@ -1004,6 +1101,14 @@
 
   </details>
 
+- [**LogMeOnce**](https://www.logmeonce.com/vulnerability-disclosure-policy/) · **Safe harbor:** Partial · **Reward:** Paid bounty · EN
+  LogMeOnce's vulnerability disclosure policy offers a $50 USD reward but requires researchers to first contact support@logmeonce.com for authorization and the approved scope URL, starting at secure.logmeonce.com.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Before conducting any security testing, please contact support@logmeonce.com to obtain authorization and the current approved testing scope and URL."
+
+  </details>
+
 - [**Lookout**](https://www.lookout.com/legal/responsible-disclosure) · `security@lookout.com` · **Safe harbor:** Unknown
   HQ: United States. Lookout is a mobile security company with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)
 
@@ -1033,6 +1138,9 @@
 
 - [**Mailtrack**](https://mailtrack.io/en/responsible-vulnerability) · `security-report@mailtrack.io` · **Safe harbor:** Unknown
   Mailtrack publishes a responsible vulnerability disclosure page with a security reporting email.
+
+- [**Make**](https://www.make.com/en/bounty) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  Make's Security Exploit Bounty Program pays discretionary severity-based rewards by bank transfer for reports emailed to bounty@make.com, scoped to eu1/eu2/us1/us2.make.com.
 
 - [**Malwarebytes**](https://www.malwarebytes.org/secure/) · `bug-bounty@malwarebytes.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Malwarebytes provides a security page and bug bounty contact for reporting vulnerabilities.
@@ -1071,6 +1179,9 @@
 
 - [**MCPBay**](https://mcpbay.pro/vulnerability-disclosure.html) · `support@mcpbay.pro` · **Safe harbor:** Unknown · EN/RU
   MCPBay is an MCP server catalog and hosting platform with a vulnerability disclosure program; listed in diodb as full safe harbor (unverified)
+
+- [**MediaMarktSaturn**](https://vdp.mediamarktsaturn.com/p/Submission-Form) · **Safe harbor:** Unknown · DE/EN
+  MediaMarktSaturn operates an own-domain VDP submission form at vdp.mediamarktsaturn.com linked from its German MediaMarkt VDP page, separate from its YesWeHack bug bounty, but the form content could not be read for scope or safe-harbor terms.
 
 - [**Medium**](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) · `security@medium.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Medium runs a bug bounty and disclosure program for its publishing platform. Listed in diodb as partial safe harbor (unverified)
@@ -1145,6 +1256,14 @@
 - [**MyEtherWallet**](https://www.myetherwallet.com/security-policy) · `security@myetherwallet.com` · **Safe harbor:** Unknown
   HQ: United States. Crypto wallet provider with a dedicated security policy page.
 
+- [**N26**](https://n26.com/en-eu/bug-bounty-program) · **Safe harbor:** Partial · **Reward:** Paid bounty · EN
+  N26's own bug bounty page lists api.tech26.de, app.n26.com and its mobile apps as targets, requires a HackerOne account for paid eligibility and promises not to report compliant researchers to authorities.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "we will not report you to the authorities if you abide by the rules provided"
+
+  </details>
+
 - [**NBX**](https://nbxsupport.zendesk.com/hc/en-us/articles/360044264592-NBX-Responsible-Disclosure-Policy) · `disclosure@nbx.com` · **Safe harbor:** Unknown
   HQ: Norway. NBX is a crypto exchange with a responsible disclosure policy on its support site. Listed in diodb as full safe harbor (unverified)
 
@@ -1153,6 +1272,12 @@
 
 - [**Netskope**](https://www.netskope.com/vulnerability-disclosure-policy) · `PSIRT@netskope.com` · **Safe harbor:** Unknown
   HQ: United States. Netskope publishes a vulnerability disclosure policy for its cloud security products.
+
+- [**Nextiva**](https://www.nextiva.com/security-policy.html) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  Nextiva's responsible disclosure policy requires reports via its web form (security@nextiva.com for questions), is points-only except $1000 case-by-case for P1s, and gives no safe-harbor promise.
+
+- [**ngrok**](https://ngrok.com/security) · **Safe harbor:** None · EN
+  Ngrok's live security page (canonical from its security.txt) directs vulnerability reports to security@ngrok.com and promises acknowledgement and coordinated resolution, but states no reward amounts or safe harbor.
 
 - [**Nitro**](https://www.gonitro.com/nps/security/updates) · `security@gonitro.com` · **Safe harbor:** Unknown
   US document productivity software company with a vulnerability bug bounty policy.
@@ -1185,6 +1310,14 @@
 
   </details>
 
+- [**Nozbe**](https://nozbe.com/bug-bounty/) · **Safe harbor:** Explicit · **Reward:** Paid bounty · EN
+  Nozbe pays $30 to $800+ via PayPal for bugs in nozbe.app, its iOS/Android apps and api4.nozbe.com, reports go to security@nozbe.com, and compliant research is treated as authorized conduct.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Responsible research consistent with the rules of this document is considered authorized conduct"
+
+  </details>
+
 - [**Nutro Cloud**](https://www.nutro.cloud/security-hall-of-fame) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · **Reward:** Swag / points · EN
   Hall of Fame (4 researchers/6 reports) + hosting credit up to Enterprise + CVE-submission recognition; tiered SLA claimed (Critical ack 24h); unproven, verify live incl. HoF name display; mass scanning banned.
 
@@ -1199,6 +1332,14 @@
 
 - [**OCCRP: Organized Crime and Corruption Reporting Project**](https://www.occrp.org/en/responsible-disclosure) · **Safe harbor:** None · EN
   Investigative-journalism network. Use the "bugbounty_" username prefix for evaluation accounts. Strict rules on sensitive data (do not retain), no social engineering/phishing/physical attacks; violators may be banned. No participant limit.
+
+- [**Octopus Deploy**](https://octopus.com/security/disclosure) · **Safe harbor:** Explicit · EN
+  Octopus Deploy's disclosure policy takes reports at security@octopus.com for *.octopus.com and its products, promises no legal action for good-faith research, and states it has no monetary rewards program.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We promise not to take legal action against anyone who acts in good faith"
+
+  </details>
 
 - [**Odoo**](https://www.odoo.com/security-report) · `security@odoo.com` · **Safe harbor:** Unknown
   HQ: Belgium. Business ERP SaaS with a security report page. Listed in diodb as full safe harbor (unverified)
@@ -1271,6 +1412,9 @@
 
   </details>
 
+- [**Oro Inc.**](https://oroinc.com/bug-bounty/) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  Oro's bug bounty page pays severity-based rewards for newly discovered vulnerabilities in any Oro website or product, with reports emailed to security@oroinc.com and no safe-harbor text.
+
 - [**Outpost 24**](https://outpost24.com/policies/responsible-disclosure) · `security@outpost24.com` · **Safe harbor:** Unknown
   HQ: Sweden. Cybersecurity SaaS and threat intelligence vendor. Listed in diodb as partial safe harbor (unverified)
 
@@ -1312,6 +1456,9 @@
 - [**Pexip**](https://www.pexip.com/vulnerability-disclosure) · `security@pexip.com` · **Safe harbor:** Unknown
   HQ: Norway. Pexip is a multinational video conferencing SaaS provider with a vulnerability disclosure page.
 
+- [**Picky Assist**](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Paid bounty · EN
+  Picky Assist's Bug Beacon program pays up to $100 via PayPal/bank transfer for qualifying bugs in pickyassist.com/app.pickyassist.com reported to support@pickyassist.com, with patched-bug credit in its Hall of Fame.
+
 - [**Ping**](https://www.pingidentity.com/en/company/security-at-ping-identity.html) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Ping Identity is an identity and access management vendor with a security page covering vulnerability disclosure.
   <details><summary>Policy links</summary>
@@ -1333,6 +1480,9 @@
 
 - [**Plex**](https://support.plex.tv/articles/reporting-security-issues/) · `security@plex.tv` · **Safe harbor:** Unknown
   HQ: United States. Plex runs a media streaming platform and publishes a support article on reporting security issues.
+
+- [**Porkbun**](https://porkbun.com/products/bug_bounty) · **Safe harbor:** None · **Recognition:** Discretionary · **Reward:** Paid bounty · EN
+  Porkbun pays $750/$500/$250 for P1-P3 (and $0-$100 for P4) vulnerabilities in porkbun.com and api.porkbun.com emailed to bug-bounty@porkbun.com, with possible recommendation credit for low-priority reports.
 
 - [**Postman**](https://www.postman.com/security/vulnerability-reporting/) · `security@postman.com` · **Safe harbor:** Unknown
   HQ: United States. Postman is an API development platform with a vulnerability reporting page for researchers.
@@ -1365,6 +1515,9 @@
 - [**Protectstar**](https://www.protectstar.com/en/security) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame · EN
   Hall of Fame + CVE-coordination review for product vulns; narrow initial scope (public web); get written scope confirmation for apps/APIs; response within a few workdays.
 
+- [**Proton VPN**](https://protonvpn.com/blog/bug-bounty-program/) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  Proton VPN's bug bounty covers its servers and web, desktop and mobile apps on protonvpn.com and api.protonvpn.ch, pays up to USD 100,000, and takes reports at security@proton.me.
+
 - [**ProtonMail**](https://protonmail.com/blog/responsible-vulnerability-disclosure/) · `security@protonmail.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: Switzerland. ProtonMail is a privacy-focused email service with a responsible vulnerability disclosure policy.
 
@@ -1373,6 +1526,9 @@
 
 - [**Puppet**](https://puppet.com/blog/responsible-disclosure-of-security-vulnerabilities) · `security@puppetlabs.com` · **Safe harbor:** Unknown
   HQ: United States. Puppet is an infrastructure automation software company with a responsible disclosure policy.
+
+- [**PureVPN**](https://www.purevpn.com/vulnerability-disclosure-policy) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  PureVPN's vulnerability disclosure policy lists in-scope flaw types and exclusions, pays up to USD 1,500 at its sole discretion for qualifying reports, and requires plain-text reports to security@purevpn.com.
 
 - [**Purple WiFi**](https://purple.ai/responsible-disclosure/) · `security@purple.ai` · **Safe harbor:** Unknown
   HQ: United Kingdom. Purple is a WiFi analytics and marketing platform with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -1426,6 +1582,9 @@
 
 - [**Rapid7**](https://www.rapid7.com/security/disclosure) · **Safe harbor:** Unknown
   HQ: United States. Security analytics vendor with a public disclosure policy.
+
+- [**Razer**](https://www.razer.com/security/bug-bounty-program) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
+  Razer's own bug bounty page directs researchers to sign up with Inspectiv for its Chroma, Cortex and Razer ID programs and says the most helpful reports can score a reward.
 
 - [**Razorpay**](https://razorpay.com/responsible-disclosure/) · `security@razorpay.com` · **Safe harbor:** Unknown · **Recognition:** Swag
   HQ: India. Indian payment gateway with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -1613,6 +1772,14 @@
 
   </details>
 
+- [**Sendcloud**](https://www.sendcloud.com/bug-bounty-program/) · **Safe harbor:** Explicit · **Reward:** Paid bounty · EN
+  Sendcloud's bug bounty page takes valid reports at security@sendcloud.com, excludes marketing sites except for critical issues, and invites qualifying researchers into a private program with severity-based rewards.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Any testing conducted in line with this policy is considered authorized. We will not pursue legal action against researchers who act in good faith"
+
+  </details>
+
 - [**SendSafely**](https://www.sendsafely.com/security/bug-bounty) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Secure file transfer SaaS with a dedicated bug bounty page.
   <details><summary>Policy links</summary>
@@ -1654,11 +1821,22 @@
 - [**SiteGround**](https://www.siteground.com/term/92.htm) · `responsible-disclosure@siteground.com` · **Safe harbor:** Unknown
   HQ: Bulgaria. Web hosting provider publishing a responsible disclosure policy with a dedicated security contact. Listed in diodb as partial safe harbor (unverified)
 
+- [**Sketch**](https://www.sketch.com/security/disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Sketch's responsible disclosure policy covers its marketing website, web app, API and licensing system, accepts findings via its contact form, credits discoverers, and states it has no monetary rewards system yet.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you have followed the instructions above, we will not take any legal action against you concerning the report"
+
+  </details>
+
 - [**Skuid**](https://www.nintex.com/legal/skuid-security-overview/) · `infosec@skuid.com` · **Safe harbor:** Unknown
   HQ: United States. Low-code application platform publishing a security page for vulnerability reports.
 
 - [**Smartling**](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) · `itsec@smartling.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Translation management SaaS with a published bug bounty policy.
+
+- [**Smokescreen**](https://www.smokescreen.io/responsible-disclosure-policy/) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  Smokescreen's responsible disclosure policy limits scope to *.smokescreen.io and latest product builds, takes encrypted reports at security@smokescreen.io, publicly acknowledges compliant researchers, and may invite them to a private bounty program.
 
 - [**Snyk**](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) · `report@snyk.io` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Developer security platform with a security documentation page and reporting contact. Listed in diodb as partial safe harbor (unverified)
@@ -1668,6 +1846,14 @@
 
 - [**SolarWinds**](https://www.solarwinds.com/information-security/vulnerability-disclosure-policy) · `security@solarwinds.com` · **Safe harbor:** Unknown · EN
   HQ: United States. IT management software vendor with a dedicated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**Soldera**](https://www.soldera.org/terms/vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit, Hall of Fame · EN
+  Soldera's disclosure-only VDP for its energy attribute certificate platform invites good-faith reports to security@soldera.org, aims to acknowledge within 7 working days, offers discretionary credit or hall-of-fame entry, and pays no monetary rewards.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you comply with this policy during your research and act in good faith, we will consider your access authorised, and we will not pursue legal action"
+
+  </details>
 
 - [**SonarSource**](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317) · `security@sonarsource.com` · **Safe harbor:** Unknown
   HQ: Switzerland. SonarSource developer tools company with a community responsible vulnerability disclosure policy.
@@ -1756,11 +1942,22 @@
 - [**TCL Security Response Center**](https://src.tcl.com/) · ` security@tcl.com` · **Safe harbor:** Unknown · EN
   HQ: China. Consumer electronics maker's security response center portal.
 
+- [**TD Bank Group**](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) · **Safe harbor:** Partial · EN
+  TD Bank Group's responsible disclosure program covers its publicly accessible systems and applications, explicitly operates no paid bug bounty and offers no reward, and treats policy-compliant research as authorized conduct while reserving all legal rights.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you conduct research and submit your findings to TD in accordance with this Policy, we will consider it authorized conduct"
+
+  </details>
+
 - [**Tealium**](https://tealium.com/vdp/) · `vdp@tealium.com` · **Safe harbor:** Unknown
   HQ: United States. Customer data platform with a dedicated vulnerability disclosure page, listed in diodb as full safe harbor (unverified)
 
 - [**TechSmith**](https://www.techsmith.com/security.html) · **Safe harbor:** Unknown
   US software company behind Snagit and Camtasia with a security page for vulnerability reports.
+
+- [**TECNO**](https://security.tecno.com/dashboard) · **Safe harbor:** Unknown · **Recognition:** CVE credit, Certificate, Thank-you credit · **Reward:** Paid bounty · EN
+  TECNO Security Response Center publishes paid vulnerability reward rules and 2026 researcher incentives in USD, assigns CVE IDs as a CNA with e-certificates and acknowledgment announcements, and accepts reports via its portal and security.tecno@tecno-mobile.com.
 
 - [**Telefónica**](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) · **Safe harbor:** Partial · EN/ES
   Global vulnerability discovery program plus internal RedTeam and CSIRT; responsible disclosure to vendors/CERTs. HQ: Spain (Madrid)
@@ -1814,6 +2011,14 @@
 - [**TopDesk**](https://www.topdesk.com/us/responsible-disclosure/) · `security@topdesk.com` · **Safe harbor:** Unknown
   HQ: Netherlands. Multinational IT service management software vendor with a responsible disclosure page.
 
+- [**TopX**](https://topx.one/security/policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Paid bounty · EN
+  TopX's own-domain security policy, blocked to direct fetching but summarised from the policy text, offers USD 75-2600 by severity, full safe harbor for good-faith research, email reporting to cybersecurity@topx.one and an optional hall of fame entry.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
+
+  </details>
+
 - [**TradingView**](https://www.tradingview.com/bounty/) · `security@tradingview.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Global charting and trading platform running a paid bug bounty program.
 
@@ -1834,6 +2039,9 @@
 
 - [**TrueProxies**](https://trueproxies.com/security/) · `hello@trueproxies.com` · **Safe harbor:** Unknown · EN
   Global proxy service with a security page; listed in diodb as full safe harbor (unverified)
+
+- [**TryHackMe**](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
+  TryHackMe's bug bounty article covers tryhackme.com and tryhackme.tech, pays USD 100-1000+ by severity tier, requires reports to support@tryhackme.com, and grants a Bug Hunter title after three or more valid higher-severity reports, with no safe harbor statement.
 
 - [**Tumblr**](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Social blogging platform with a bug bounty program.
@@ -1889,6 +2097,14 @@
 
 - [**Ushahidi**](https://www.ushahidi.com/security/) · **Safe harbor:** Explicit · EN
   Civic-tech/data-collection platform used in crisis mapping. Good-faith research, no privacy violations or service degradation. No participant limit.
+
+- [**UXCam**](https://uxcam.com/bug-bounty) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Paid bounty · EN
+  UXCam's bug bounty page scopes uxcam.com, uxc.am and uxcam-storage.com plus its SDKs, pays P1 USD 650-1000 down to P4 USD 50-150 via PayPal or bank transfer, requires portal submissions, promises no legal action if rules are followed and maintains a hall of fame.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take any legal action against you if you play by the rules."
+
+  </details>
 
 - [**Veracode**](https://www.veracode.com/legal-privacy/responsible-disclosure-policy) · `security-alerts@veracode.com` · **Safe harbor:** Unknown
   HQ: United States. Application security company with a responsible disclosure policy.
@@ -1961,6 +2177,14 @@
 - [**WalletConnect**](https://walletconnect.com/.well-known/security.txt) · `security@walletconnect.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Crypto wallet connectivity protocol with disclosure details in its security.txt. Listed in diodb as full safe harbor (unverified)
 
+- [**Walmart**](https://corporate.walmart.com/article/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Reward:** Paid bounty · EN
+  Walmart's responsible disclosure policy takes reports through the form at the bottom of its corporate page, promises no legal action or account suspension for compliant researchers, and says reporters may be eligible for discretionary monetary compensation.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against, or suspend or terminate the accounts of, researchers who discover and report security vulnerabilities"
+
+  </details>
+
 - [**Wandera**](https://www.wandera.com/responsible-disclosure/) · `disclosure@wandera.com` · **Safe harbor:** Unknown
   HQ: United Kingdom. Mobile security SaaS vendor with a responsible disclosure page.
 
@@ -2001,6 +2225,14 @@
 
 - [**X / xAI**](https://hackerone.com/x) · **Safe harbor:** Partial · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Paid bounty (avg $150 low / $1,016 medium / $4,000 high; critical avg n/a; e.g. Cursor Family $100-$150 low) · EN
   Covers X and xAI products; ~1d first response. Very high competition. HQ: United States.
+
+- [**Xoxoday**](https://www.empuls.io/bug-bounty) · **Safe harbor:** Explicit · **Recognition:** Discretionary · **Reward:** Paid bounty · EN
+  Xoxoday's bug bounty policy on empuls.io covers stores.xoxoday.com, requires reports with video proof of concept to cs@xoxoday.com, and pays rewards as popular gift cards by severity.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Xoxoday will not pursue legal action against researchers who act in good faith and comply with this policy."
+
+  </details>
 
 - [**Yandex**](https://yandex.com/bugbounty/report/) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: Russia. Yandex is a multinational internet platform with a bug bounty reporting portal.
@@ -2070,6 +2302,9 @@
   - **Safe harbor quote:** "Test in own dev environment; pentesting third party production banned."
 
   </details>
+
+- [**Zynga**](https://www.zynga.com/security/whitehats/) · **Safe harbor:** None · EN
+  Zynga's Responsible Disclosure Program page invites confidential reports of vulnerabilities or game-logic bugs via its submission form or whitehat@zynga.com under strict confidentiality and research rules, mentioning no payment, recognition or safe harbor.
 
 ## Open-source & infrastructure (68)
 

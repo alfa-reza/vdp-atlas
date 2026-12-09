@@ -2,14 +2,14 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**602 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (533)](#perusahaan--platform-533) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
+**652 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (583)](#perusahaan--platform-583) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
 
 ## Pemerintah pusat (1)
 
 - [**European Commission VDP**](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/EU
   Terbuka untuk peneliti internasional. Kredit penemu atas kesepakatan; scope sangat luas; uji produk Komisi milik sendiri saja, jangan menguji sistem Komisi lain.
 
-## Perusahaan & platform (533)
+## Perusahaan & platform (583)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Protokol DEX kripto asal Amerika Serikat dengan program bug bounty di halaman dokumentasi.
@@ -74,6 +74,9 @@
 
   </details>
 
+- [**Agicap**](https://agicap.com/en/bug-bounty/) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Agicap menjalankan program bug bounty berbayar yang aktif untuk agicap.com dan subdomainnya, dengan laporan dikirim ke bugbounty@agicap.com dan imbalan dibayar melalui transfer bank.
+
 - [**Airbnb**](https://hackerone.com/airbnb) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar ($249-$250 low; $1,000-$5,000 medium; $10,000-$17,999 high; $18,000-$25,000 critical) · EN
   Program bug bounty Airbnb via HackerOne mencakup platform dan aplikasi Airbnb. Kompetisi tinggi. Kantor pusat: Amerika Serikat.
 
@@ -121,6 +124,9 @@
 - [**Ark**](https://ark.dev/docs/program-incentives/security-vulnerability-program) · `security@ark.io` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Proyek blockchain kripto global dengan artikel bounty pengembangan dan keamanan.
 
+- [**Arrival**](https://arrival.com/legal/security) · **Safe harbor:** Belum diketahui · EN
+  Arrival menautkan program pelaporan keamanan produk berbasis swag dari footer situsnya.
+
 - [**AT&T Bug Bounty**](https://hackerone.com/att) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (pay-per-vulnerability model; amounts not captured in fetched excerpt) · EN
   Situs, API, aplikasi mobile, perangkat; pengecualian SupplierGateway, Xandr, DIRECTV LA, WarnerMedia/HBO; HQ AS (Dallas)
 
@@ -142,6 +148,9 @@
   - **Formulir laporan:** https://www.autodesk.com/trust/contact-us
 
   </details>
+
+- [**Automata Network**](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  URL bug bounty asli Automata Network sudah hilang, tetapi blog resminya mengumumkan program berbayar untuk tumpukan produknya dengan laporan ke security@ata.network dan imbalan dalam USDT atau ATA.
 
 - [**Auvik**](https://www.auvik.com/vulnerability-disclosure-program/) · `incident@auvik.com` · **Safe harbor:** Belum diketahui
   SaaS pemantauan jaringan asal Kanada yang berkantor pusat di Waterloo, Ontario, dengan kebijakan pengungkapan.
@@ -166,8 +175,19 @@
 - [**Basware**](https://www.basware.com/en/footer/reporting-security-issues) · `secure@basware.com` · **Safe harbor:** Belum diketahui
   SaaS pengadaan dan penagihan Finlandia yang berkantor pusat di Espoo.
 
+- [**Birdview PSA**](https://www.easyprojects.net/company/vulnerability-reward-program/) · **Safe harbor:** Tidak ada · **Pengakuan:** Opsional · **Imbalan:** Berbayar · EN
+  Easy Projects, yang kini bermerek Birdview PSA, menjalankan program imbalan kerentanan di situsnya sendiri dengan formulir laporan dan imbalan uang tunai berbasis CVSS 4.0 dari USD 10 hingga USD 500.
+
 - [**Bitdefender**](https://www.bitdefender.com/bitdefender_vulnerability_disclosure_program.html) · `bugbounty@bitdefender.com` · **Safe harbor:** Belum diketahui
   Kantor pusat di Rumania. Bitdefender adalah vendor keamanan siber global dengan program pengungkapan kerentanan.
+
+- [**Bitfinex**](https://www.bitfinex.com/bug-bounty/) · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar · EN
+  Bitfinex menjalankan bug bounty berbayar dengan pembayaran mulai $10 hingga $10.000+ berdasarkan prioritas risiko, safe harbor untuk riset dengan itikad baik, dan pengiriman laporan melalui formulirnya.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Work with us in good faith by following our responsible disclosure policy ensures no legal action will be taken against you by Bitfinex."
+
+  </details>
 
 - [**BitMEX**](https://www.bitmex.com/app/security) · `support@bitmex.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Bursa derivatif mata uang kripto yang terdaftar lepas pantai (Seychelles) tanpa kantor pusat di negara yang tersedia.
@@ -208,6 +228,9 @@
 
 - [**Buddy**](https://buddy.works/disclosure-policy) · `security@buddy.works` · **Safe harbor:** Belum diketahui
   Buddy adalah platform otomasi DevOps yang menerbitkan kebijakan pengungkapan khusus.
+
+- [**Buffer**](https://buffer.com/legal#security) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame, Suvenir · **Imbalan:** Berbayar · EN
+  Bagian keamanan halaman legal Buffer mengundang laporan ke security@buffer.com, mengecualikan subdomain jobs dan journey, serta menawarkan pengakuan, swag, atau uang bounty dengan daftar acknowledgements yang diterbitkan.
 
 - [**Bug Circuit**](http://bugcircuit.com/legal/disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Acknowledgements publik; akui ≤3 hari kerja, triase ≤10 hari kerja; eksplisit tanpa bounty; PoC kerja wajib; hanya sistem milik sendiri, bukan klien; negara basis perlu verifikasi.
@@ -253,6 +276,9 @@
 - [**Channable**](https://www.channable.com/bug-bounty/) · `security@channable.com` · **Safe harbor:** Belum diketahui
   Channable (HQ Belanda) adalah platform SaaS manajemen feed multinasional; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
+- [**Check Point Software Technologies**](https://www.checkpoint.com/white-hat/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  Halaman white-hat Check Point berterima kasih kepada peneliti pengungkapan situs web bertanggung jawab berdasarkan nama dari tahun 2016 hingga 2026 dan mengarahkan laporan baru ke Security Response Team-nya.
+
 - [**CircleCi**](https://circleci.com/security/) · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir
   HQ: Amerika Serikat. CircleCI adalah platform integrasi berkelanjutan yang menyediakan penanganan kerentanan di halaman keamanannya.
   <details><summary>Tautan kebijakan</summary>
@@ -281,6 +307,17 @@
 - [**Cleverly**](https://cleverly.ai/responsible-disclosure-program/) · `security@cleverly.ai` · **Safe harbor:** Belum diketahui
   Cleverly adalah perusahaan perangkat lunak layanan pelanggan berbasis AI yang berkedudukan di Lisbon, Portugal.
 
+- [**ClickUp**](https://clickup.com/bug-bounty) · **Safe harbor:** Eksplisit · EN
+  ClickUp menerbitkan kebijakan pengungkapan kerentanan untuk platform dan subdomainnya dengan safe harbor eksplisit dan formulir laporan web, tetapi tidak menawarkan imbalan uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "we will not initiate or support legal action against you for accidental, good faith violations of this policy"
+
+  </details>
+
+- [**Clio**](https://www.clio.com/security/responsible-disclosure/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar · EN
+  Halaman responsible disclosure Clio mengundang laporan tentang aset digitalnya melalui formulir pengiriman aman dan security@clio.com, dan kerentanan valid di aplikasinya dapat memenuhi syarat untuk imbalan.
+
 - [**cloud.elastic.co**](https://www.elastic.co/product-security) · `security@elastic.co` · **Safe harbor:** Belum diketahui
   Elastic adalah penyedia perangkat lunak pencarian dan observabilitas multinasional, sehingga programnya diklasifikasikan global.
 
@@ -301,6 +338,9 @@
 
 - [**Code Climate**](https://codeclimate.com/security) · `security@codeclimate.com` · **Safe harbor:** Belum diketahui
   Perusahaan analitik rekayasa perangkat lunak dengan halaman pengungkapan keamanan.
+
+- [**CodeChef**](https://www.codechef.com/bug-bounty-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · EN
+  CodeChef menjalankan bug bounty berbayar dengan imbalan berbasis tingkat keparahan menurut kebijaksanaannya untuk bug kritis dan tinggi serta pengakuan untuk bug lainnya, dengan laporan ke bugs@codechef.com.
 
 - [**Coder**](https://www.coder.com/security/policy) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame, Suvenir · EN
   Perusahaan lingkungan pengembangan cloud dengan kebijakan keamanan publik.
@@ -352,11 +392,17 @@
 
   </details>
 
+- [**Crowdin**](https://support.crowdin.com/vulnerability-policy/) · **Safe harbor:** Belum diketahui · EN
+  Crowdin menyatakan di halaman dukungannya sendiri bahwa bug bounty-nya beralih ke program HackerOne privat dan meminta peneliti mengirim email ke support@crowdin.com dengan handle HackerOne mereka untuk undangan.
+
 - [**crunchbase.com**](https://www.crunchbase.com/.well-known/security-policy.html) · `security@crunchbase.com` · **Safe harbor:** Belum diketahui
   Crunchbase adalah platform data startup global yang menerbitkan berkas kebijakan keamanan.
 
 - [**Currencycloud**](https://www.currencycloud.com/legal/responsible-disclosure/) · `security@currencycloud.com` · **Safe harbor:** Belum diketahui
   Currencycloud adalah fintech pembayaran lintas negara asal Inggris dengan kebijakan pengungkapan bertanggung jawab.
+
+- [**Custellence**](https://www.custellence.com/responsible-disclosure-policy/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  Custellence menerima laporan responsible disclosure di security@custellence.com untuk staging.custellence.com, menawarkan kredit Hall of Fame untuk isu menengah hingga kritis yang belum diketahui, dan mencatat pengiriman audit baru saat ini dijeda.
 
 - [**Customer.io**](https://customer.io/legal/reporting-vulnerability/) · `ctf@customer.io` · **Safe harbor:** Belum diketahui
   Customer.io adalah SaaS otomasi pesan asal Amerika Serikat dengan halaman pelaporan kerentanan.
@@ -418,8 +464,19 @@
 - [**DHIS2**](https://dhis2.org/trust/vulnerability-policy/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   Sistem informasi kesehatan open-source (HISP/Universitas Oslo). Target respons 10 hari kerja. Ruang lingkup: instance privat sendiri, perangkat lunak open-source, dhis2.org dan apps.dhis2.org. Nyatakan YES/NO untuk akreditasi. Tanpa batas peserta.
 
+- [**DiDi Chuxing**](https://sec.didichuxing.com) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame, Papan peringkat, Suvenir · **Imbalan:** Berbayar · ZH
+  Portal DSRC DiDi dalam bahasa Mandarin menerima pengiriman kerentanan dan intelijen ancaman, menerbitkan aturan imbalan dengan pengali kampanye, daftar kehormatan triwulanan, dan toko hadiah berbasis poin.
+
 - [**Digital Asset**](https://www.digitalasset.com/responsible-disclosure) · `security@digitalasset.com` · **Safe harbor:** Belum diketahui
   HQ: Amerika Serikat. Digital Asset adalah perusahaan teknologi blockchain dengan kebijakan pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor sebagian di diodb (belum diverifikasi)
+
+- [**Discord**](https://discord.com/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Opsional · **Imbalan:** Berbayar · EN
+  Halaman keamanan Discord sendiri menjelaskan bug bounty Bugcrowd-nya yang kini privat, imbalan uang tunai atau swag berdasarkan tingkat keparahan, dan mengundang pengungkapan berdampak tinggi melalui email ke bugbounty@discordapp.com untuk dipertimbangkan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Discord will not take legal action against users for disclosing vulnerabilities as instructed here."
+
+  </details>
 
 - [**DJI**](https://security.dji.com/en/guidelines) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Produsen drone dengan kebijakan pengungkapan kerentanan dan program bug bounty.
@@ -445,6 +502,17 @@
   <details><summary>Tautan kebijakan</summary>
 
   - **Formulir laporan:** https://www.docker.com/legal/security
+
+  </details>
+
+- [**Doist**](https://www.todoist.com/bug-bounty) · **Safe harbor:** Tidak ada · EN
+  Halaman bug bounty Todoist dari Doist yang masih aktif mencantumkan todoist.com dan twist.com sebagai target yang memenuhi syarat, mewajibkan formulir kontaknya (dengan video proof of concept), dan memberikan imbalan berupa waktu langganan Todoist Pro, bukan uang tunai.
+
+- [**Dokobit**](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Opsional · EN
+  Kebijakan Dokobit mencakup portal penandatanganan, sandbox API, dan gateway-nya, tidak menawarkan imbalan uang langsung tetapi dapat mengundang pelapor ke program berbayar khusus undangan, dengan laporan ditangani melalui Intigriti.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue civil action or initiate a complaint to law enforcement for accidental, good-faith violations of this policy."
 
   </details>
 
@@ -474,6 +542,9 @@
 
   </details>
 
+- [**Efficy**](https://www.apsis.com/bug-bounty) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · EN
+  URL bug bounty Apsis kini menampilkan Security Hub Efficy, yang mengundang laporan kerentanan ke security@efficy.com dan menawarkan pengakuan publik di hall of fame.
+
 - [**Einride**](https://www.einride.tech/vulnerability-disclosure-policy) · `security@einride.tech` · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · EN
   Einride adalah perusahaan teknologi angkutan listrik Swedia dengan kebijakan pengungkapan kerentanan dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)
   <details><summary>Tautan kebijakan</summary>
@@ -498,6 +569,9 @@
   - **Formulir laporan:** https://enj.in/security
 
   </details>
+
+- [**Entrust IDV (Onfido)**](https://documentation.onfido.com/guide/responsible-disclosure) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar · EN
+  Entrust IDV (sebelumnya Onfido) mendokumentasikan responsible disclosure lewat portal vdp.onfido.com atau responsibledisclosure@entrust.com dan menyatakan menjalankan bug bounty privat berbayar di YesWeHack.
 
 - [**Envato**](https://webuild.envato.com/helpful-hacker/) · **Safe harbor:** Belum diketahui
   Envato, operator marketplace digital asal Australia, memiliki halaman pengungkapan khusus bagi peneliti keamanan.
@@ -644,6 +718,14 @@
 - [**Gemfury**](https://fury.co/security) · `security@gemfury.com` · **Safe harbor:** Belum diketahui
   Berkantor pusat di Amerika Serikat; layanan SaaS hosting paket dengan halaman keamanan dan kontak keamanan khusus.
 
+- [**Genetec**](https://www.genetec.com/trust-cybersecurity/bug-bounty) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE · **Imbalan:** Berbayar · EN
+  Genetec menjalankan VDP publik tanpa hadiah yang hanya diterima lewat formulir resmi serta program bug bounty berbayar khusus undangan, memberikan safe harbor hukum, dan dapat menerbitkan ID CVE.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We consider activities that adhere to this program as authorized and will not pursue legal action against you for responsibly disclosing vulnerabilities."
+
+  </details>
+
 - [**Geniebelt**](https://www.letsbuild.com/responsible-disclosure) · `security@letsbuild.com` · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir
   Berkantor pusat di Denmark; platform SaaS konstruksi dengan kebijakan pengungkapan yang bertanggung jawab dan tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
@@ -717,6 +799,12 @@
 - [**GSMA**](https://www.gsma.com/security/gsma-coordinated-vulnerability-disclosure-programme/) · `security@gsma.com` · **Safe harbor:** Belum diketahui
   GSMA adalah asosiasi industri seluler yang berbasis di London dan menjalankan program pengungkapan kerentanan terkoordinasi.
 
+- [**H&M Group**](https://www2.hm.com/security.txt) · **Safe harbor:** Tidak ada · EN
+  File security.txt H&M Group mencantumkan bug-reports@hm.com dan menyatakan perusahaan mengoperasikan Program Pengungkapan Kerentanan yang menerima laporan beriktikad baik, tanpa menyebut pembayaran.
+
+- [**HackerRank**](https://www.hackerrank.com/trust/security/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Halaman kepercayaan HackerRank memuat Kebijakan Pengungkapan Bertanggung Jawab yang mengarahkan laporan ke security@hackerrank.com dan menyatakan akan memberikan penghargaan kepada pelapor pertama, tanpa menyebut jumlah pada halaman yang dibaca.
+
 - [**Hanseong Revival Press**](https://www.hanseongrevival.org/p/hall-of-fame.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame kosong ("No honourees listed"); ack ≤7 hari kerja; permukaan sempit (situs sendiri + konfigurasi blog Blogger saja; celah platform Blogger ke Google); prestise rendah, kredit pertama mudah; ambil email persis dari halaman live.
 
@@ -770,6 +858,12 @@
 
 - [**IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)**](https://iranians.global/vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/FR
   Nama di ucapan terima kasih setelah perbaikan; ack ≤5 hari kerja, disclosure terkoordinasi 90 hari; organisasi diaspora, bukan negara Iran; ⚠️ yurisdiksi pendaftaran belum terverifikasi; pastikan berada di luar Iran sebelum kontak apa pun.
+
+- [**IKEA**](https://bugs.ikea.com/) · **Safe harbor:** Tidak ada · EN
+  Portal Pengungkapan Bertanggung Jawab IKEA di bugs.ikea.com mencakup domain dan aplikasi IKEA dan menyatakan hanya masalah kritis/tinggi yang sudah teratasi yang dapat menerima penghargaan dari komite internal bulanan.
+
+- [**IMDb**](https://help.imdb.com/article/imdb/general-information/how-to-report-security-issues-and-vulnerabilities/G99J5YVB8SBBMJ73) · **Safe harbor:** Tidak ada · EN
+  Artikel bantuan IMDb mengarahkan laporan kerentanan ke formulir web Amazon dengan pilihan Amazon Subsidiaries dan menyatakan IMDb saat ini tidak ikut dalam program bug bounty.
 
 - [**Immich**](https://github.com/immich-app/immich/security/advisories/new) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Kredit pelapor GHSA terbukti; aturan LLM ketat; konfirmasi mandiri pada instans baru.
@@ -846,6 +940,9 @@
 
 - [**JetBrains**](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) · `security@jetbrains.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   JetBrains adalah vendor alat pengembangan perangkat lunak global dengan kebijakan pengungkapan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
+
+- [**JivoChat**](https://jivochat.com/bugbounty/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · EN
+  Halaman bug bounty JivoChat membayar $30-$300 lewat PayPal berdasarkan keparahan untuk laporan ke bugbounty@jivochat.com yang mencakup domain jivosite.com dan jivochat.com, dengan ucapan terima kasih publik yang ditawarkan.
 
 - [**Jumpcloud**](https://jumpcloud.com/vulnerability-disclosure-policy) · `vulnerability@jumpcloud.com` · **Safe harbor:** Belum diketahui
   JumpCloud adalah penyedia SaaS manajemen identitas dan perangkat global dengan kebijakan pengungkapan kerentanan.
@@ -1004,6 +1101,14 @@
 
   </details>
 
+- [**LogMeOnce**](https://www.logmeonce.com/vulnerability-disclosure-policy/) · **Safe harbor:** Parsial · **Imbalan:** Berbayar · EN
+  Kebijakan pengungkapan kerentanan LogMeOnce menawarkan hadiah $50 USD tetapi mewajibkan peneliti terlebih dahulu menghubungi support@logmeonce.com untuk mendapatkan otorisasi dan URL cakupan yang disetujui, mulai dari secure.logmeonce.com.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Before conducting any security testing, please contact support@logmeonce.com to obtain authorization and the current approved testing scope and URL."
+
+  </details>
+
 - [**Lookout**](https://www.lookout.com/legal/responsible-disclosure) · `security@lookout.com` · **Safe harbor:** Belum diketahui
   Lookout adalah perusahaan keamanan seluler asal Amerika Serikat dengan kebijakan pengungkapan yang bertanggung jawab; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
@@ -1033,6 +1138,9 @@
 
 - [**Mailtrack**](https://mailtrack.io/en/responsible-vulnerability) · `security-report@mailtrack.io` · **Safe harbor:** Belum diketahui
   Mailtrack menyediakan halaman pengungkapan kerentanan yang bertanggung jawab dengan email pelaporan keamanan.
+
+- [**Make**](https://www.make.com/en/bounty) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Program Bounty Eksploitasi Keamanan Make membayar hadiah diskresioner berdasarkan keparahan lewat transfer bank untuk laporan ke bounty@make.com, dengan cakupan eu1/eu2/us1/us2.make.com.
 
 - [**Malwarebytes**](https://www.malwarebytes.org/secure/) · `bug-bounty@malwarebytes.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Malwarebytes menyediakan halaman keamanan dan kontak bug bounty untuk melaporkan kerentanan.
@@ -1071,6 +1179,9 @@
 
 - [**MCPBay**](https://mcpbay.pro/vulnerability-disclosure.html) · `support@mcpbay.pro` · **Safe harbor:** Belum diketahui · EN/RU
   MCPBay adalah platform katalog dan hosting server MCP yang menjalankan program pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+- [**MediaMarktSaturn**](https://vdp.mediamarktsaturn.com/p/Submission-Form) · **Safe harbor:** Belum diketahui · DE/EN
+  MediaMarktSaturn mengoperasikan formulir pengiriman VDP di domain sendiri pada vdp.mediamarktsaturn.com yang terhubung dari halaman VDP MediaMarkt Jerman, terpisah dari bug bounty YesWeHack-nya, tetapi isi formulir tidak dapat dibaca untuk mengetahui cakupan atau ketentuan safe harbor.
 
 - [**Medium**](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) · `security@medium.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Medium menjalankan program bug bounty dan pengungkapan kerentanan untuk platform publikasinya, tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
@@ -1145,6 +1256,14 @@
 - [**MyEtherWallet**](https://www.myetherwallet.com/security-policy) · `security@myetherwallet.com` · **Safe harbor:** Belum diketahui
   Kantor pusat di Amerika Serikat; penyedia dompet kripto dengan halaman kebijakan keamanan khusus.
 
+- [**N26**](https://n26.com/en-eu/bug-bounty-program) · **Safe harbor:** Parsial · **Imbalan:** Berbayar · EN
+  Halaman bug bounty milik N26 mencantumkan api.tech26.de, app.n26.com, dan aplikasi selulernya sebagai target, mensyaratkan akun HackerOne untuk kelayakan berbayar, dan berjanji tidak melaporkan peneliti yang patuh kepada pihak berwenang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "we will not report you to the authorities if you abide by the rules provided"
+
+  </details>
+
 - [**NBX**](https://nbxsupport.zendesk.com/hc/en-us/articles/360044264592-NBX-Responsible-Disclosure-Policy) · `disclosure@nbx.com` · **Safe harbor:** Belum diketahui
   NBX adalah bursa kripto dengan kebijakan pengungkapan kerentanan di situs dukungannya. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)
 
@@ -1153,6 +1272,12 @@
 
 - [**Netskope**](https://www.netskope.com/vulnerability-disclosure-policy) · `PSIRT@netskope.com` · **Safe harbor:** Belum diketahui
   Netskope menerbitkan kebijakan pengungkapan kerentanan untuk produk keamanan cloudnya.
+
+- [**Nextiva**](https://www.nextiva.com/security-policy.html) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Kebijakan responsible disclosure Nextiva mewajibkan laporan lewat formulir web (security@nextiva.com untuk pertanyaan), bersifat points-only kecuali $1000 berdasarkan kasus per kasus untuk P1, dan tidak memberikan janji safe harbor.
+
+- [**ngrok**](https://ngrok.com/security) · **Safe harbor:** Tidak ada · EN
+  Halaman keamanan ngrok yang aktif (kanonis dari security.txt-nya) mengarahkan laporan kerentanan ke security@ngrok.com dan menjanjikan konfirmasi penerimaan serta penyelesaian terkoordinasi, tetapi tidak menyebut jumlah reward atau safe harbor.
 
 - [**Nitro**](https://www.gonitro.com/nps/security/updates) · `security@gonitro.com` · **Safe harbor:** Belum diketahui
   Perusahaan perangkat lunak produktivitas dokumen asal Amerika Serikat dengan kebijakan bug bounty kerentanan.
@@ -1185,6 +1310,14 @@
 
   </details>
 
+- [**Nozbe**](https://nozbe.com/bug-bounty/) · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar · EN
+  Nozbe membayar $30 sampai $800+ via PayPal untuk bug di nozbe.app, aplikasi iOS/Android-nya, dan api4.nozbe.com; laporan dikirim ke security@nozbe.com dan riset yang patuh dianggap sebagai tindakan yang berwenang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Responsible research consistent with the rules of this document is considered authorized conduct"
+
+  </details>
+
 - [**Nutro Cloud**](https://www.nutro.cloud/security-hall-of-fame) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Hall of Fame (4 peneliti/6 laporan) + kredit hosting hingga Enterprise + pengakuan pengajuan CVE; SLA bertingkat diklaim (Critical ack 24 jam); belum terbukti, verifikasi live termasuk tampilan nama HoF; mass scanning dilarang.
 
@@ -1199,6 +1332,14 @@
 
 - [**OCCRP: Organized Crime and Corruption Reporting Project**](https://www.occrp.org/en/responsible-disclosure) · **Safe harbor:** Tidak ada · EN
   Jaringan jurnalisme investigasi. Gunakan awalan username "bugbounty_" untuk akun evaluasi. Aturan ketat data sensitif (jangan disimpan), tanpa social engineering/phishing/serangan fisik; pelanggar dapat dilarang. Tanpa batas peserta.
+
+- [**Octopus Deploy**](https://octopus.com/security/disclosure) · **Safe harbor:** Eksplisit · EN
+  Kebijakan disclosure Octopus Deploy menerima laporan di security@octopus.com untuk *.octopus.com dan produknya, berjanji tidak menuntut peneliti beritikad baik, dan menyatakan tidak memiliki program reward uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We promise not to take legal action against anyone who acts in good faith"
+
+  </details>
 
 - [**Odoo**](https://www.odoo.com/security-report) · `security@odoo.com` · **Safe harbor:** Belum diketahui
   HQ: Belgia. SaaS ERP bisnis dengan halaman pelaporan keamanan. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
@@ -1271,6 +1412,9 @@
 
   </details>
 
+- [**Oro Inc.**](https://oroinc.com/bug-bounty/) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Halaman bug bounty Oro membayar reward berdasarkan tingkat keparahan untuk kerentanan yang baru ditemukan di situs web atau produk Oro mana pun, laporan dikirim via email ke security@oroinc.com, dan tidak ada teks safe harbor.
+
 - [**Outpost 24**](https://outpost24.com/policies/responsible-disclosure) · `security@outpost24.com` · **Safe harbor:** Belum diketahui
   Vendor SaaS keamanan siber dan intelijen ancaman yang berbasis di Swedia.
 
@@ -1312,6 +1456,9 @@
 - [**Pexip**](https://www.pexip.com/vulnerability-disclosure) · `security@pexip.com` · **Safe harbor:** Belum diketahui
   Pexip adalah penyedia SaaS konferensi video multinasional asal Norwegia dengan halaman pengungkapan kerentanan.
 
+- [**Picky Assist**](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · EN
+  Program Bug Beacon Picky Assist membayar hingga $100 via PayPal/transfer bank untuk bug yang memenuhi syarat di pickyassist.com/app.pickyassist.com yang dilaporkan ke support@pickyassist.com, dengan kredit Hall of Fame setelah bug ditambal.
+
 - [**Ping**](https://www.pingidentity.com/en/company/security-at-ping-identity.html) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Ping Identity adalah vendor manajemen identitas dan akses dengan halaman keamanan yang membahas pengungkapan kerentanan.
   <details><summary>Tautan kebijakan</summary>
@@ -1333,6 +1480,9 @@
 
 - [**Plex**](https://support.plex.tv/articles/reporting-security-issues/) · `security@plex.tv` · **Safe harbor:** Belum diketahui
   Plex mengoperasikan platform streaming media dan menerbitkan artikel dukungan tentang pelaporan masalah keamanan.
+
+- [**Porkbun**](https://porkbun.com/products/bug_bounty) · **Safe harbor:** Tidak ada · **Pengakuan:** Opsional · **Imbalan:** Berbayar · EN
+  Porkbun membayar $750/$500/$250 untuk kerentanan P1-P3 (dan $0-$100 untuk P4) di porkbun.com dan api.porkbun.com yang dikirim via email ke bug-bounty@porkbun.com, dengan kemungkinan kredit rekomendasi untuk laporan prioritas rendah.
 
 - [**Postman**](https://www.postman.com/security/vulnerability-reporting/) · `security@postman.com` · **Safe harbor:** Belum diketahui
   Postman adalah platform pengembangan API dengan halaman pelaporan kerentanan bagi peneliti.
@@ -1365,6 +1515,9 @@
 - [**Protectstar**](https://www.protectstar.com/en/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame · EN
   Hall of Fame + tinjauan koordinasi CVE untuk kerentanan produk; scope awal sempit (web publik); minta konfirmasi scope tertulis untuk aplikasi/API; respons dalam beberapa hari kerja.
 
+- [**Proton VPN**](https://protonvpn.com/blog/bug-bounty-program/) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Bug bounty Proton VPN mencakup server serta aplikasi web, desktop, dan mobile di protonvpn.com dan api.protonvpn.ch, membayar hingga USD 100.000, dan menerima laporan di security@proton.me.
+
 - [**ProtonMail**](https://protonmail.com/blog/responsible-vulnerability-disclosure/) · `security@protonmail.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   ProtonMail adalah layanan email yang berfokus pada privasi asal Swiss dengan kebijakan pengungkapan kerentanan.
 
@@ -1373,6 +1526,9 @@
 
 - [**Puppet**](https://puppet.com/blog/responsible-disclosure-of-security-vulnerabilities) · `security@puppetlabs.com` · **Safe harbor:** Belum diketahui
   Puppet adalah perusahaan perangkat lunak otomasi infrastruktur asal Amerika Serikat dengan kebijakan pengungkapan kerentanan.
+
+- [**PureVPN**](https://www.purevpn.com/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Kebijakan vulnerability disclosure PureVPN mencantumkan jenis kerentanan yang masuk ruang lingkup dan pengecualiannya, membayar hingga USD 1.500 atas diskresi penuhnya untuk laporan yang memenuhi syarat, serta mewajibkan laporan teks biasa ke security@purevpn.com.
 
 - [**Purple WiFi**](https://purple.ai/responsible-disclosure/) · `security@purple.ai` · **Safe harbor:** Belum diketahui
   Purple adalah platform analitik dan pemasaran WiFi asal Inggris dengan kebijakan pengungkapan kerentanan.
@@ -1426,6 +1582,9 @@
 
 - [**Rapid7**](https://www.rapid7.com/security/disclosure) · **Safe harbor:** Belum diketahui
   Vendor analitik keamanan asal Amerika Serikat dengan kebijakan pengungkapan publik.
+
+- [**Razer**](https://www.razer.com/security/bug-bounty-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · EN
+  Halaman bug bounty Razer sendiri mengarahkan peneliti untuk mendaftar di Inspectiv bagi program Chroma, Cortex, dan Razer ID, dan menyatakan laporan paling membantu dapat memperoleh hadiah.
 
 - [**Razorpay**](https://razorpay.com/responsible-disclosure/) · `security@razorpay.com` · **Safe harbor:** Belum diketahui · **Pengakuan:** Suvenir
   Gerbang pembayaran asal India dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -1613,6 +1772,14 @@
 
   </details>
 
+- [**Sendcloud**](https://www.sendcloud.com/bug-bounty-program/) · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar · EN
+  Halaman bug bounty Sendcloud menerima laporan valid di security@sendcloud.com, mengecualikan situs pemasaran kecuali untuk isu kritis, dan mengundang peneliti yang memenuhi syarat ke program privat dengan hadiah berbasis tingkat keparahan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Any testing conducted in line with this policy is considered authorized. We will not pursue legal action against researchers who act in good faith"
+
+  </details>
+
 - [**SendSafely**](https://www.sendsafely.com/security/bug-bounty) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Layanan SaaS transfer file aman asal Amerika Serikat dengan halaman bug bounty khusus.
   <details><summary>Tautan kebijakan</summary>
@@ -1654,11 +1821,22 @@
 - [**SiteGround**](https://www.siteground.com/term/92.htm) · `responsible-disclosure@siteground.com` · **Safe harbor:** Belum diketahui
   Berkantor pusat di Bulgaria, penyedia hosting web ini memiliki kebijakan pengungkapan kerentanan yang bertanggung jawab.
 
+- [**Sketch**](https://www.sketch.com/security/disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Kebijakan responsible disclosure Sketch mencakup situs pemasaran, aplikasi web, API, dan sistem lisensinya, menerima temuan melalui formulir kontaknya, memberi kredit kepada penemu, dan menyatakan belum memiliki sistem hadiah uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you have followed the instructions above, we will not take any legal action against you concerning the report"
+
+  </details>
+
 - [**Skuid**](https://www.nintex.com/legal/skuid-security-overview/) · `infosec@skuid.com` · **Safe harbor:** Belum diketahui
   Platform aplikasi low-code asal Amerika Serikat dengan halaman keamanan untuk pelaporan kerentanan.
 
 - [**Smartling**](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) · `itsec@smartling.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Perusahaan SaaS manajemen terjemahan asal Amerika Serikat dengan kebijakan bug bounty yang dipublikasikan.
+
+- [**Smokescreen**](https://www.smokescreen.io/responsible-disclosure-policy/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Kebijakan responsible disclosure Smokescreen membatasi ruang lingkup pada *.smokescreen.io dan build produk terbaru, menerima laporan terenkripsi di security@smokescreen.io, mengakui peneliti yang mematuhi aturan secara publik, dan dapat mengundang mereka ke program bounty privat.
 
 - [**Snyk**](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) · `report@snyk.io` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Platform keamanan pengembang asal Amerika Serikat dengan halaman dokumentasi keamanan dan kontak pelaporan.
@@ -1668,6 +1846,14 @@
 
 - [**SolarWinds**](https://www.solarwinds.com/information-security/vulnerability-disclosure-policy) · `security@solarwinds.com` · **Safe harbor:** Belum diketahui · EN
   Vendor perangkat lunak manajemen TI asal Amerika Serikat dengan kebijakan pengungkapan kerentanan khusus.
+
+- [**Soldera**](https://www.soldera.org/terms/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih, Hall of Fame · EN
+  VDP khusus disclosure Soldera untuk platform sertifikat atribut energi mengundang laporan beritikad baik ke security@soldera.org, menargetkan konfirmasi dalam 7 hari kerja, menawarkan kredit diskresioner atau entri hall of fame, dan tidak membayar hadiah uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you comply with this policy during your research and act in good faith, we will consider your access authorised, and we will not pursue legal action"
+
+  </details>
 
 - [**SonarSource**](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317) · `security@sonarsource.com` · **Safe harbor:** Belum diketahui
   Kantor pusat di Swiss; perusahaan alat pengembang SonarSource dengan kebijakan pengungkapan kerentanan komunitas.
@@ -1756,11 +1942,22 @@
 - [**TCL Security Response Center**](https://src.tcl.com/) · ` security@tcl.com` · **Safe harbor:** Belum diketahui · EN
   Portal pusat respons keamanan produsen elektronik konsumen yang berbasis di Tiongkok.
 
+- [**TD Bank Group**](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) · **Safe harbor:** Parsial · EN
+  Program responsible disclosure TD Bank Group mencakup sistem dan aplikasi publiknya, secara eksplisit tidak menjalankan bug bounty berbayar dan tidak menawarkan hadiah, serta menganggap riset yang mematuhi kebijakan sebagai perilaku yang diizinkan sambil tetap mempertahankan semua hak hukumnya.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you conduct research and submit your findings to TD in accordance with this Policy, we will consider it authorized conduct"
+
+  </details>
+
 - [**Tealium**](https://tealium.com/vdp/) · `vdp@tealium.com` · **Safe harbor:** Belum diketahui
   Platform data pelanggan dengan halaman pengungkapan kerentanan khusus, tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
 - [**TechSmith**](https://www.techsmith.com/security.html) · **Safe harbor:** Belum diketahui
   Perusahaan perangkat lunak AS di balik Snagit dan Camtasia dengan halaman keamanan untuk laporan kerentanan.
+
+- [**TECNO**](https://security.tecno.com/dashboard) · **Safe harbor:** Belum diketahui · **Pengakuan:** Kredit CVE, Sertifikat, Ucapan terima kasih · **Imbalan:** Berbayar · EN
+  TECNO Security Response Center menerbitkan aturan hadiah kerentanan berbayar dan insentif peneliti 2026 dalam USD, menetapkan ID CVE sebagai CNA disertai sertifikat elektronik dan pengumuman apresiasi, serta menerima laporan lewat portalnya dan security.tecno@tecno-mobile.com.
 
 - [**Telefónica**](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) · **Safe harbor:** Parsial · EN/ES
   Program penemuan kerentanan global + RedTeam internal + CSIRT; HQ Spanyol (Madrid)
@@ -1814,6 +2011,14 @@
 - [**TopDesk**](https://www.topdesk.com/us/responsible-disclosure/) · `security@topdesk.com` · **Safe harbor:** Belum diketahui
   HQ: Belanda. Vendor perangkat lunak manajemen layanan TI multinasional dengan halaman responsible disclosure.
 
+- [**TopX**](https://topx.one/security/policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · EN
+  Kebijakan keamanan domain sendiri TopX, yang terblokir untuk pengambilan langsung tetapi diringkas dari teks kebijakannya, menawarkan USD 75-2600 berdasarkan tingkat keparahan, safe harbor penuh untuk riset beritikad baik, pelaporan lewat email ke cybersecurity@topx.one dan entri hall of fame opsional.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
+
+  </details>
+
 - [**TradingView**](https://www.tradingview.com/bounty/) · `security@tradingview.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   HQ: Amerika Serikat. Platform charting dan trading global yang menjalankan program bug bounty berbayar.
 
@@ -1834,6 +2039,9 @@
 
 - [**TrueProxies**](https://trueproxies.com/security/) · `hello@trueproxies.com` · **Safe harbor:** Belum diketahui · EN
   Layanan proxy global dengan halaman keamanan; terdaftar di diodb sebagai safe harbor penuh (belum diverifikasi)
+
+- [**TryHackMe**](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · EN
+  Artikel bug bounty TryHackMe mencakup tryhackme.com dan tryhackme.tech, membayar USD 100-1000+ berdasarkan tingkatan keparahan, mewajibkan laporan ke support@tryhackme.com, dan memberikan gelar Bug Hunter setelah tiga laporan valid berkeparahan lebih tinggi, tanpa pernyataan safe harbor.
 
 - [**Tumblr**](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   HQ: Amerika Serikat. Platform blog sosial dengan program bug bounty.
@@ -1889,6 +2097,14 @@
 
 - [**Ushahidi**](https://www.ushahidi.com/security/) · **Safe harbor:** Eksplisit · EN
   Platform civic-tech/pengumpulan data untuk pemetaan krisis. Riset itikad baik, tanpa pelanggaran privasi atau gangguan layanan. Tanpa batas peserta.
+
+- [**UXCam**](https://uxcam.com/bug-bounty) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · EN
+  Halaman bug bounty UXCam mencakup uxcam.com, uxc.am dan uxcam-storage.com beserta SDK-nya, membayar P1 USD 650-1000 hingga P4 USD 50-150 lewat PayPal atau transfer bank, mewajibkan pengiriman lewat portal, menjanjikan tidak ada langkah hukum bila aturan dipatuhi dan memiliki hall of fame.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take any legal action against you if you play by the rules."
+
+  </details>
 
 - [**Veracode**](https://www.veracode.com/legal-privacy/responsible-disclosure-policy) · `security-alerts@veracode.com` · **Safe harbor:** Belum diketahui
   HQ: Amerika Serikat. Perusahaan keamanan aplikasi dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -1961,6 +2177,14 @@
 - [**WalletConnect**](https://walletconnect.com/.well-known/security.txt) · `security@walletconnect.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Protokol konektivitas dompet kripto dengan detail pengungkapan di security.txt-nya.
 
+- [**Walmart**](https://corporate.walmart.com/article/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar · EN
+  Kebijakan responsible disclosure Walmart menerima laporan lewat formulir di bagian bawah halaman korporatnya, menjanjikan tidak ada langkah hukum atau penangguhan akun bagi peneliti yang patuh, dan menyatakan pelapor dapat memperoleh kompensasi uang diskresioner.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take legal action against, or suspend or terminate the accounts of, researchers who discover and report security vulnerabilities"
+
+  </details>
+
 - [**Wandera**](https://www.wandera.com/responsible-disclosure/) · `disclosure@wandera.com` · **Safe harbor:** Belum diketahui
   Perusahaan SaaS keamanan seluler asal Britania Raya dengan halaman pengungkapan yang bertanggung jawab.
 
@@ -2001,6 +2225,14 @@
 
 - [**X / xAI**](https://hackerone.com/x) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame, Ucapan terima kasih · **Imbalan:** Berbayar (avg $150 low / $1,016 medium / $4,000 high; critical avg n/a; e.g. Cursor Family $100-$150 low) · EN
   Mencakup produk X dan xAI; respons ~1 hari; kompetisi sangat tinggi; HQ AS.
+
+- [**Xoxoday**](https://www.empuls.io/bug-bounty) · **Safe harbor:** Eksplisit · **Pengakuan:** Opsional · **Imbalan:** Berbayar · EN
+  Kebijakan bug bounty Xoxoday di empuls.io mencakup stores.xoxoday.com, mewajibkan laporan dengan video proof of concept ke cs@xoxoday.com, dan membayar imbalan berupa kartu hadiah populer berdasarkan tingkat keparahan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Xoxoday will not pursue legal action against researchers who act in good faith and comply with this policy."
+
+  </details>
 
 - [**Yandex**](https://yandex.com/bugbounty/report/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Yandex adalah platform internet multinasional dengan portal pelaporan bug bounty.
@@ -2070,6 +2302,9 @@
   - **Kutipan safe harbor:** "Test in own dev environment; pentesting third party production banned."
 
   </details>
+
+- [**Zynga**](https://www.zynga.com/security/whitehats/) · **Safe harbor:** Tidak ada · EN
+  Halaman Responsible Disclosure Program Zynga mengundang laporan rahasia tentang kerentanan atau bug logika game lewat formulir pengiriman atau whitehat@zynga.com dengan aturan kerahasiaan dan riset yang ketat, tanpa menyebut pembayaran, pengakuan atau safe harbor.
 
 ## Open-source & infrastruktur (68)
 

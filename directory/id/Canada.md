@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**17 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
+**18 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
 
 ## Pemerintah pusat (2)
 
@@ -36,7 +36,7 @@
 - [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Ucapan terima kasih resmi terbukti dalam praktik (peneliti asing, Feb 2026), tanpa HoF; eksplisit tanpa reward; permission-first untuk pengujian aktif.
 
-## Perusahaan & platform (10)
+## Perusahaan & platform (11)
 
 - [**AIOrouter**](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/FR
   HoF bertingkat P0-P3; ack 48 jam + tracking ID.
@@ -52,6 +52,9 @@
 
 - [**D2L Brightspace**](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Imbalan:** Imbalan opsional · EN
   Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta.
+
+- [**Shakepay**](https://legal.shakepay.com/bug-bounty-program) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · FR
+  Halaman bug bounty Shakepay berbahasa Prancis mencakup shakepay.com, API-nya, dan aplikasi mobile, membayar hingga CAD 4.000 untuk isu berat (maksimum CAD 5.000 per bulan) dalam Bitcoin atau Interac, dan menerima laporan di bugbounty@shakepay.com.
 
 - [**Silvergoldbull**](https://silvergoldbull.com/bug-bounty/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)

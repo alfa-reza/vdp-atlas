@@ -2,15 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**9 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
-## Perusahaan & platform (8)
+## Perusahaan & platform (9)
 
 - [**Akçansa**](https://www.akcansa.com.tr/security-policy/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · TR/EN
   Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tanpa batas peserta.
 
 - [**Bildirim.io**](https://bildirim.io/en/guvenlik) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Kredit thanks list; permukaan SSRF/isolasi tenant/API keys.
+
+- [**BtcTurk**](https://www.btcturk.com/odul-avciligi) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar · TR/EN
+  BtcTurk menerbitkan halaman program imbalan; laporan disampaikan ke security@btcturk.com melalui security.txt-nya.
 
 - [**DenizBank**](https://www.denizbank.com/hakkimizda/guvenlik-bildirimi) · **Safe harbor:** Eksplisit · TR/EN
   Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta.

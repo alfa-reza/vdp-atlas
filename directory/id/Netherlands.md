@@ -2,9 +2,17 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**141 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (48)](#pemerintah-daerah-48) · [Perusahaan & platform (65)](#perusahaan--platform-65) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
+**153 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (49)](#pemerintah-daerah-49) · [Perusahaan & platform (71)](#perusahaan--platform-71) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
 
-## Pemerintah pusat (4)
+## Pemerintah pusat (8)
+
+- [**De Rechtspraak**](https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx) · **Safe harbor:** Eksplisit · **Pengakuan:** Suvenir · EN
+  Halaman responsible disclosure peradilan Belanda mengarahkan laporan ke formulir CVD NCSC-NL, menjanjikan konfirmasi dalam satu hari kerja, dan menawarkan hadiah kecil, bukan bounty uang tunai, untuk laporan yang membantu.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "your report has no legal consequences for you if you follow the guiding principles below"
+
+  </details>
 
 - [**DeNederlandscheBank**](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) · `cvd@dnb.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Bank sentral Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -12,13 +20,37 @@
 - [**Dutch Tax / FIOD / Toeslagen CVD**](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NL
   HoF; laporan terbaik bisa menerima surat atau Trofi Pajak.
 
+- [**Eerste Kamer der Staten-Generaal**](https://www.eerstekamer.nl/begrip/responsible_disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih, Opsional · NL
+  Kebijakan CVD Senat Belanda dalam bahasa Belanda menerima laporan di security@eerstekamer.nl, secara tegas tidak mengundang pemindaian aktif, dan menyatakan imbalan diskresioner dapat diberikan tanpa hak yang dijamin.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "zullen wij geen juridische stappen tegen u ondernemen. De Officier van Justitie behoudt echter altijd het recht"
+
+  </details>
+
 - [**Government of Netherlands**](https://www.government.nl/topics/cybercrime/fighting-cybercrime-in-the-netherlands/responsible-disclosure) · `cert@ncsc.nl` · **Safe harbor:** Belum diketahui
   Halaman pengungkapan yang bertanggung jawab pemerintah Belanda di government.nl. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
 - [**NCSC-NL CVD**](https://www.ncsc.nl/en/services/report-a-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame · **Imbalan:** Suvenir / poin · EN
   Wall of Fame tahunan; kaos s.d. Gift certificate untuk temuan serius; kemungkinan CVE.
 
-## Pemerintah daerah (48)
+- [**Nederlandse Omroep Stichting (NOS)**](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/) · **Safe harbor:** Eksplisit · **Pengakuan:** Suvenir · NL/EN
+  Kebijakan coordinated disclosure NOS mencakup web app/API *.nos.nl dan aplikasi selulernya, memberikan kekebalan hukum bagi peneliti beritikad baik, dan menawarkan kaus kolektor alih-alih uang tunai.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "De NOS onderneemt geen civiele of strafrechtelijke stappen tegen jou"
+
+  </details>
+
+- [**Statistics Netherlands (CBS)**](https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
+  Statistics Netherlands menerbitkan kebijakan CVD yang mengikuti aturan pemerintah pusat Belanda, dengan laporan ke cert@cbs.nl, target penyelesaian 60 hari, dan pilihan pencantuman nama pelapor secara publik.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "CBS follows the Dutch central government’s policy in this respect."
+
+  </details>
+
+## Pemerintah daerah (49)
 
 - [**Alkmaar**](https://www.alkmaar.nl/responsible-disclosure/) · `security@alkmaar.nl` · **Safe harbor:** Eksplisit · NL
   Halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari.
@@ -151,6 +183,14 @@
 - [**Velsen**](https://www.velsen.nl/coordinated-vulnerability-disclosure) · `kwetsbaarheden@velsen.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · NL
   Halaman CVD resmi; safe harbor eksplisit; reward diskresioner untuk masalah serius yang belum diketahui; ack 3 hari kerja; subjek laporan "Kwetsbaarheidsmelding"
 
+- [**VNG**](https://vng.nl/kwetsbaarheid-melden) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
+  Halaman responsible disclosure Asosiasi Kotamadya Belanda menerima laporan lewat email ke redactie@vng.nl, menjanjikan tidak ada pengaduan pidana atau perkara perdata bila syarat terpenuhi, membagikan laporan dengan IBD kotamadya, dan hanya menyebut nama penemu atas kesepakatan dan bila dikehendaki, tanpa pembayaran.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen"
+
+  </details>
+
 - [**Zaanstad**](https://www.zaanstad.nl/responsible-disclosure/) · **Safe harbor:** Eksplisit · NL
   Laporan via Zerocopter (https://app.zerocopter.com/nl/cvd/359de5f7-50df-4d56-96d2-50bcba8065cc); safe harbor eksplisit; eksplisit tanpa reward; pengakuan publik dipertimbangkan per kasus; respons 5 hari.
 
@@ -169,7 +209,7 @@
 - [**Zwolle**](https://www.zwolle.nl/kwetsbaarheid-melden) · `security@zwolle.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Suvenir / poin · NL/EN
   Halaman Inggris https://www.zwolle.nl/report-vulnerability-cvd; safe harbor eksplisit; penemu disebut atas permintaan; reward diskresioner; ack 2 hari, penilaian 5 hari.
 
-## Perusahaan & platform (65)
+## Perusahaan & platform (71)
 
 - [**Abn Amro**](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) · `responsible.disclosure@nl.abnamro.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Bank Belanda dengan kebijakan pengungkapan yang bertanggung jawab.
@@ -188,6 +228,14 @@
 
 - [**ASN Bank**](https://www.asnbank.nl/asn-app-en-asn-online-bankieren/veilig-bankieren/meld-kwetsbaarheden.html) · `responsible-disclosure@devolksbank.nl` · **Safe harbor:** Belum diketahui
   Bank ritel Belanda (bagian dari de Volksbank) dengan halaman pengungkapan kerentanan.
+
+- [**AVROTROS**](https://www.avrotros.nl/privacy/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih, Opsional · **Imbalan:** Berbayar · NL
+  AVROTROS menerbitkan kebijakan responsible disclosure dalam bahasa Belanda yang mengundang laporan kelemahan ICT melalui email, menjanjikan tidak ada konsekuensi hukum untuk laporan yang sesuai aturan, dan imbalan yang disepakati dengan pelapor.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "zal AVROTROS geen juridische consequenties verbinden aan deze melding."
+
+  </details>
 
 - [**Bitsoffreedom**](https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/) · `security@bof.nl` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Organisasi hak digital Belanda dengan halaman pengungkapan kerentanan terkoordinasi.
@@ -209,6 +257,14 @@
 
 - [**Cybermarqt**](https://cybermarqt.com/responsible-disclosure) · `info@cybermarqt.com` · **Safe harbor:** Belum diketahui
   Marketplace keamanan siber asal Belanda dengan halaman pengungkapan yang bertanggung jawab.
+
+- [**D66**](https://d66.nl/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · NL
+  Partai politik Belanda D66 menerbitkan kebijakan responsible disclosure dalam bahasa Belanda, menerima laporan di digitaal@d66.nl, menjanjikan tidak ada langkah hukum jika aturan diikuti, dan menawarkan imbalan minimal voucher EUR 25 untuk isu yang belum diketahui.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Als u zich aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen u ondernemen betreffende de melding"
+
+  </details>
 
 - [**Decos**](https://info.decos.com/en/security) · `security@decos.com` · **Safe harbor:** Belum diketahui
   Decos adalah perusahaan perangkat lunak Belanda yang halaman keamanannya menjelaskan cara melaporkan kerentanan.
@@ -285,6 +341,14 @@
 - [**OV-chipkaart / Translink**](https://www.ov-chipkaart.nl/en/responsible-disclocure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · NL/EN
   Hall of Fame (23 nama); respons awal ≤2 hari kerja; token "appropriate reward" diskresioner untuk pelapor pertama (tanpa tabel payout; perlakukan tanpa bayaran + token); peralatan stasiun/kendaraan di luar scope.
 
+- [**PGGM**](https://www.pggm.nl/en/responsible-disclosure) · **Safe harbor:** Eksplisit · EN
+  Halaman responsible disclosure milik PGGM mengarahkan laporan kerentanan ICT lewat tautan portal Zerocopter-nya, berjanji tidak menuntut peneliti yang patuh, dan tidak menyebut reward.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "PGGM will not take legal action against you"
+
+  </details>
+
 - [**Philips**](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html) · `productsecurity@philips.com` · **Safe harbor:** Belum diketahui
   Philips adalah perusahaan teknologi kesehatan multinasional Belanda dengan halaman pengungkapan terkoordinasi; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)
 
@@ -303,6 +367,14 @@
 - [**Portbase**](https://www.portbase.com/en/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Penyebutan penemu dalam pemberitaan bila diinginkan; kebijakan efektif 14 Agu 2026 (sangat baru, sepi); ack ≤3 hari kerja; platform komunitas pelabuhan Rotterdam-Amsterdam.
 
+- [**PostNL**](https://www.postnl.nl/en/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Suvenir · EN
+  Halaman responsible disclosure PostNL menjanjikan tidak ada tindakan hukum bagi laporan yang mematuhi aturan, penyebutan di hall of fame dan goodies untuk temuan risiko sedang/tinggi, dengan laporan dinilai melalui Zerocopter.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you follow these rules, you do not need to fear that your report will lead to legal action"
+
+  </details>
+
 - [**Robeco**](https://www.robeco.com/en-int/responsible-disclosure) · **Safe harbor:** Belum diketahui
   Manajer aset yang berbasis di Belanda dengan halaman pengungkapan bertanggung jawab. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
   <details><summary>Tautan kebijakan</summary>
@@ -316,6 +388,9 @@
 
 - [**Secura**](https://cybersecurity.bureauveritas.com/hall-of-fame) · `rd@secura.com` · **Safe harbor:** Belum diketahui
   Perusahaan keamanan siber Belanda yang berkantor pusat di Eindhoven dengan kebijakan pengungkapan kerentanan.
+
+- [**SIDN**](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  SIDN, pengelola registry .nl, meminta laporan kerentanan ke cvd@sidn.nl dengan konfirmasi penerimaan dalam satu hari kerja, mencantumkan isu di luar ruang lingkup, menerbitkan security.txt, dan hanya menyebut nama penemu atas persetujuan mereka.
 
 - [**Signify**](https://www.signify.com/global/product-security) · `lightingproductsecurity@signify.com` · **Safe harbor:** Belum diketahui
   Perusahaan pencahayaan Belanda yang berkantor pusat di Belanda dengan halaman keamanan produk.
@@ -337,6 +412,14 @@
 
 - [**TicketSwap**](https://www.ticketswap.com/content/responsible-disclosure) · `security@ticketswap.com` · **Safe harbor:** Belum diketahui
   Marketplace tiket yang berbasis di Amsterdam dengan halaman pengungkapan yang bertanggung jawab. Terdaftar di diodb sebagai partial safe harbor (belum terverifikasi)
+
+- [**Touch Incentive**](https://touchincentive.com/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · NL
+  Halaman responsible disclosure berbahasa Belanda milik Touch Network B.V. Membayar EUR 25 untuk setiap kerentanan yang sebelumnya tidak diketahui dan perbaikan usulannya diterapkan, menerima laporan di privacy@touchincentive.com, menjamin tidak ada langkah hukum bila syarat dipatuhi dan hanya menyebut nama penemu bila dikehendaki.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Als je je aan bovenstaande voorwaarden hebt gehouden zullen wij geen juridische stappen tegen je ondernemen"
+
+  </details>
 
 - [**TransIP**](https://www.transip.eu/legal-and-security/security) · `security@transip.nl` · **Safe harbor:** Belum diketahui
   Penyedia hosting dan cloud Belanda yang berkantor pusat di Leiden dengan halaman pengungkapan keamanan.
@@ -452,7 +535,15 @@
 - [**Zuyd**](https://www.zuyd.nl/en/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   HoF tahunan; ack 1 hari, penilaian 3 hari.
 
-## Open-source & infrastruktur (1)
+## Open-source & infrastruktur (2)
+
+- [**Internet Standards Platform (Internet.nl)**](https://internet.nl/disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih, Suvenir · EN
+  Halaman Pengungkapan Kerentanan Terkoordinasi Internet.nl menerima laporan lewat email ke question@internet.nl atau GitHub security advisory, menjanjikan tidak ada tuntutan hukum untuk penemuan tidak sengaja beriktikad baik, dan menawarkan kaos serta kredit nama.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "an accidental discovery of a vulnerability will not lead to legal charges against you"
+
+  </details>
 
 - [**Pixelbar**](https://pixelbar.nl/responsibledisclosure/) · `cert@pixelbar.nl` · **Safe harbor:** Belum diketahui
   Pixelbar adalah komunitas hackerspace Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**310 VDP & bounty aktif** · **17 kontak pasif** · [Pemerintah pusat (73)](#pemerintah-pusat-73) · [Pemerintah daerah (35)](#pemerintah-daerah-35) · [Perusahaan & platform (191)](#perusahaan--platform-191) · [Universitas & institusi (10)](#universitas--institusi-10) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1) · [Kontak pelaporan pasif (17)](#kontak-pelaporan-pasif-17)
+**312 VDP & bounty aktif** · **18 kontak pasif** · [Pemerintah pusat (73)](#pemerintah-pusat-73) · [Pemerintah daerah (35)](#pemerintah-daerah-35) · [Perusahaan & platform (192)](#perusahaan--platform-192) · [Universitas & institusi (11)](#universitas--institusi-11) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1) · [Kontak pelaporan pasif (18)](#kontak-pelaporan-pasif-18)
 
 ## Pemerintah pusat (73)
 
@@ -412,7 +412,7 @@
 - [**Wayne County Board of Elections**](https://www.waynecountyoh.gov/vulnerability/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit proses EI-ISAC, tanpa HoF; ack ≤1 hari kerja, validasi ≤5 hari kerja, pseudonim boleh; data pemilih; PoC minimal saja.
 
-## Perusahaan & platform (191)
+## Perusahaan & platform (192)
 
 - [**4leggedIT**](https://www.4leggedit.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame rinci (narasi temuan + tindakan korektif; pengujian baik non-kerentanan dikreditkan sebagai Security Contributions); target ack ≤3 hari kerja, triase ≤7; volume laporan tinggi; temuan kelas header habis, gali lebih dalam; ambil email laporan persis dari halaman live.
@@ -688,6 +688,14 @@
 
 - [**Cruise**](https://www.gm.com/cybersecurity) · `disclosure@getcruise.com` · **Safe harbor:** Belum diketahui
   Cruise adalah perusahaan kendaraan otonom Amerika Serikat dengan halaman keamanan.
+
+- [**CVS Health**](https://www.cvshealth.com/vulnerability-disclosure-program) · **Safe harbor:** Parsial · EN
+  CVS Health menjalankan program pengungkapan kerentanan tanpa bounty di situsnya sendiri dengan formulir pelaporan dan panduan itikad baik yang membatasi pengujian proof-of-concept pada sistem produksi.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "are all outside the scope of this program and outside any protections it affords from legal recourse"
+
+  </details>
 
 - [**DEF CON**](https://www.defcon.org/html/links/dc-policy.html) · `info@defcon.org` · **Safe harbor:** Belum diketahui
   DEF CON adalah konferensi peretas asal Amerika Serikat yang menerbitkan halaman kebijakan yang relevan untuk riset keamanan.
@@ -1137,10 +1145,13 @@
 - [**Zelle**](https://www.zelle.com/security) · `bugbounty@earlywarning.com` · **Safe harbor:** Belum diketahui
   Zelle adalah jaringan pembayaran antarpribadi Amerika Serikat yang dioperasikan Early Warning Services dan memiliki program pengungkapan bertanggung jawab.
 
-## Universitas & institusi (10)
+## Universitas & institusi (11)
 
 - [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   Surat CISO + HoF temuan high-risk tervalidasi; XSS/clickjacking tidak lagi dikreditkan.
+
+- [**Harvard University**](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
+  Standar pelaporan kerentanan bertanggung jawab Harvard HUIT mewajibkan laporan lewat formulirnya dengan aturan ketat dan hanya menawarkan kemungkinan surat apresiasi untuk temuan dalam cakupan, tanpa pembayaran.
 
 - [**Library of Congress**](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) · **Safe harbor:** Eksplisit · EN
   Ruang lingkup *.loc.gov dan banyak properti .gov terkait (Congress.gov, Copyright.gov, dll.); bioguide.congress.gov dikecualikan; koordinasi 90 hari; konfirmasi penerimaan satu hari kerja. Tanpa batas peserta.
@@ -1179,12 +1190,13 @@
 - [**Ryan Finnie**](https://www.finnie.org/vuln/) · `ryan@finnie.org` · **Safe harbor:** Belum diketahui
   Situs pribadi pengembang Ryan Finnie yang berbasis di AS dengan halaman pelaporan kerentanan untuk proyek-proyeknya.
 
-## Kontak pelaporan pasif (17)
+## Kontak pelaporan pasif (18)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt votebrevard.gov; sistem pemilu, temuan pasif saja.
+- [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA hanya menerbitkan security.txt yang mencantumkan cybersecurity@cava.com sebagai kontak keamanannya dalam bahasa Inggris, tanpa teks kebijakan pengungkapan atau tawaran imbalan.
 - [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt champaigncountyil.gov; baca live sebelum memakai.
 - [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt douglascountyor.gov; baca live sebelum memakai.
 - [**Duke University**](https://security.duke.edu/policies/responsible-disclosure/) (EN) - Izin tertulis wajib untuk scanning.

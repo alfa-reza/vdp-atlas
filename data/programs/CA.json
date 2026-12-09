@@ -831,5 +831,41 @@
       "en": "Whatbox is a Canadian hosting provider with a full security policy and hall of fame. Listed in diodb as full safe harbor (unverified).",
       "id": "Whatbox adalah penyedia hosting Kanada dengan kebijakan keamanan lengkap dan hall of fame."
     }
+  },
+  {
+    "id": "ca-shakepay",
+    "name": "Shakepay",
+    "country_code": "CA",
+    "category": "company",
+    "official_url": "https://legal.shakepay.com/bug-bounty-program",
+    "policy_url": "https://legal.shakepay.com/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shakepay.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Shakepay's French bug bounty page covers shakepay.com, its API and mobile apps, pays up to CAD 4,000 for severe issues (CAD 5,000/month maximum) in Bitcoin or Interac, and takes reports at bugbounty@shakepay.com.",
+      "id": "Halaman bug bounty Shakepay berbahasa Prancis mencakup shakepay.com, API-nya, dan aplikasi mobile, membayar hingga CAD 4.000 untuk isu berat (maksimum CAD 5.000 per bulan) dalam Bitcoin atau Interac, dan menerima laporan di bugbounty@shakepay.com."
+    }
   }
 ]

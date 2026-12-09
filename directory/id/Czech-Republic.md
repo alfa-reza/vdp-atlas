@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **5 kontak pasif** · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (5)](#kontak-pelaporan-pasif-5)
+**5 VDP & bounty aktif** · **5 kontak pasif** · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Kontak pelaporan pasif (5)](#kontak-pelaporan-pasif-5)
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (5)
 
 - [**Active24**](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) · `csirt@active24.cz` · **Safe harbor:** Belum diketahui
   Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan.
@@ -14,6 +14,9 @@
 
 - [**Kiwi.com**](https://www.kiwi.com/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (bug bounty HackerOne; nominal belum terverifikasi) · EN
   Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta.
+
+- [**T-Mobile Czech Republic**](https://www.t-mobile.cz/bug-bounty) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · CS
+  Bug bounty T-Mobile Czech Republic berbahasa Ceko mencakup www.t-mobile.cz dan muj.t-mobile.cz, membayar hingga CZK 40.000 untuk SQL injection atau RCE yang dapat dieksploitasi dan hingga CZK 20.000 untuk CSRF terautentikasi, dengan laporan melalui email dan hall of fame.
 
 - [**Václav Havel Airport Prague / Letiště Praha**](https://www.prg.aero/en/vulnerability-disclosure-policy) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN/CS
   Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta.

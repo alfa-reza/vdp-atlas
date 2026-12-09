@@ -2,15 +2,18 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**8 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (8)](#companies--platforms-8) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**9 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (9)](#companies--platforms-9) · [Passive reporting channels (4)](#passive-reporting-channels-4)
 
-## Companies & platforms (8)
+## Companies & platforms (9)
 
 - [**Akçansa**](https://www.akcansa.com.tr/security-policy/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · TR/EN
   Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated.
 
 - [**Bildirim.io**](https://bildirim.io/en/guvenlik) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Thanks-list credit; SSRF/tenant-isolation/API-key surface.
+
+- [**BtcTurk**](https://www.btcturk.com/odul-avciligi) · **Safe harbor:** Unknown · **Reward:** Paid bounty · TR/EN
+  BtcTurk publishes a reward program page; reports reach security@btcturk.com via its security.txt.
 
 - [**DenizBank**](https://www.denizbank.com/hakkimizda/guvenlik-bildirimi) · **Safe harbor:** Explicit · TR/EN
   Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap.

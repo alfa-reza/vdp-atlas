@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**81 active VDPs/bounties** · **26 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (27)](#subnational-governments-27) · [Companies & platforms (47)](#companies--platforms-47) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (26)](#passive-reporting-channels-26)
+**82 active VDPs/bounties** · **26 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (27)](#subnational-governments-27) · [Companies & platforms (47)](#companies--platforms-47) · [Universities & institutions (2)](#universities--institutions-2) · [Passive reporting channels (26)](#passive-reporting-channels-26)
 
-## National government (5)
+## National government (6)
 
 - [**GC3 / NCSC Government Vulnerability Reporting Service**](https://vulnerability-reporting.service.security.gov.uk/) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Open to international researchers. Acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays.
@@ -20,6 +20,14 @@
 
 - [**Ofwat**](https://www.ofwat.gov.uk/vulnerability-disclosure-policy) · `OfwatSecurity@ofwat.gov.uk` · **Safe harbor:** Unknown
   UK water regulator Ofwat. Listed in diodb as partial safe harbor (unverified)
+
+- [**UK Ministry of Defence**](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) · **Safe harbor:** Explicit · EN
+  GOV.UK guidance for reporting vulnerabilities on Ministry of Defence systems routes reports via the HackerOne portal, promises no prosecution for good-faith researchers acting in accordance with the policy, and explicitly offers no monetary rewards.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "will not seek prosecution of any security researcher who reports any security vulnerability on a MOD service, where the researcher has acted in good faith"
+
+  </details>
 
 ## Subnational governments (27)
 

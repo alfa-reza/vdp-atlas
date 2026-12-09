@@ -335,5 +335,41 @@
       "en": "Czech film database whose developer page carries security contact information for researchers.",
       "id": "Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti."
     }
+  },
+  {
+    "id": "cz-t-mobile-czech-republic",
+    "name": "T-Mobile Czech Republic",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.t-mobile.cz/bug-bounty",
+    "policy_url": "https://www.t-mobile.cz/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "t-mobile.cz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "CS"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "T-Mobile Czech Republic's Czech bug bounty covers www.t-mobile.cz and muj.t-mobile.cz, pays up to CZK 40,000 for exploitable SQL injection or RCE and up to CZK 20,000 for authenticated CSRF, with reports by email and a hall of fame.",
+      "id": "Bug bounty T-Mobile Czech Republic berbahasa Ceko mencakup www.t-mobile.cz dan muj.t-mobile.cz, membayar hingga CZK 40.000 untuk SQL injection atau RCE yang dapat dieksploitasi dan hingga CZK 20.000 untuk CSRF terautentikasi, dengan laporan melalui email dan hall of fame."
+    }
   }
 ]

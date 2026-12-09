@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**33 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
+**44 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (41)](#perusahaan--platform-41) · [Kontak pelaporan pasif (6)](#kontak-pelaporan-pasif-6)
 
 ## Pemerintah pusat (1)
 
@@ -17,7 +17,15 @@
 - [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN/HI
   Halaman Acknowledgements + Policy resmi ada (verifikasi teks Policy live sebelum uji aktif)
 
-## Perusahaan & platform (30)
+## Perusahaan & platform (41)
+
+- [**Apna**](https://apna.co/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+  Apna menerbitkan VDP yang mencakup apna.co, employer.apna.co, dan aplikasi selulernya, dengan safe harbor eksplisit, pelaporan melalui email dan formulir, hall of fame, serta tanpa imbalan uang tunai.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "we will not initiate or support legal action against you for accidental, good-faith violations of this policy."
+
+  </details>
 
 - [**Axis Bank**](https://www.axisbank.com/docs/default-source/default-document-library/responsible-disclosure-policy.pdf) · `security.report@axisbank.com` · **Safe harbor:** Belum diketahui
   Bank asal India yang berkantor pusat di Mumbai dengan PDF kebijakan pengungkapan bertanggung jawab.
@@ -47,11 +55,26 @@
 - [**Droom**](https://droom.in/bugbounty) · `Bugbounty@droom.in` · **Safe harbor:** Belum diketahui
   Halaman bug bounty pasar mobil bekas India Droom.
 
+- [**Flipkart**](https://www.flipkart.com/pages/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Opsional · **Imbalan:** Berbayar · EN
+  Halaman responsible disclosure Flipkart sendiri menjelaskan bug bounty HackerOne publiknya, pembayaran yang terkait dampak dengan kemungkinan bonus ekstra, dan pengakuan Hall of Fame untuk pengungkapan publik yang disetujui.
+
 - [**Grofers**](https://grofers.com/bug-bounty) · **Safe harbor:** Belum diketahui
   Perusahaan belanja daring asal India dengan halaman bug bounty khusus.
 
+- [**Groww**](https://groww.in/p/security/) · **Safe harbor:** Belum diketahui · EN
+  Halaman praktik keamanan Groww di domain sendiri mengarahkan pelapor bug ke portal security.groww.in, tetapi halaman yang terbaca tidak mencantumkan hadiah, cakupan, atau ketentuan safe harbor.
+
 - [**IISc**](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Ack ≤5 hari kerja; pengakuan diskresioner; minta eksplisit; temuan tool otomatis ditolak.
+
+- [**ImpactGuru**](https://www.impactguru.com/bug-bounty) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Hall of Fame · **Imbalan:** Berbayar · EN
+  Program Bug Bounty Pengungkapan Bertanggung Jawab ImpactGuru menawarkan hadiah uang berdasarkan tingkat keparahan plus sertifikat dan penyebutan di Hall of Fame untuk laporan yang dikirim ke bugbounty@impactguru.com, dengan cakupan whitehat.impactguru.com dan aplikasi selulernya.
+
+- [**INDmoney**](https://www.indmoney.com/page/bug-bounty) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · EN
+  Halaman bug bounty privat INDmoney menawarkan hadiah uang per kasus dan kemungkinan tercantum di Hall of Fame untuk laporan yang dikirim ke BugBounty@indmoney.com, dengan cakupan indmoney.com dan API indiawealth.in.
+
+- [**Instamojo**](https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy) · **Safe harbor:** Tidak ada · EN
+  Kebijakan Bug Bounty Instamojo di pusat bantuannya menerima laporan ke bugbounty@instamojo.com untuk domain dan aplikasi yang tercantum, tetapi menyatakan transfer bounty sementara dihentikan.
 
 - [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Belum diketahui · **Pengakuan:** Sertifikat, Hall of Fame · EN
   VDP diterbitkan Agustus 2026 menawarkan Hall of Fame dan sertifikat untuk pengiriman yang valid.
@@ -67,8 +90,14 @@
 
   </details>
 
+- [**MakeMyTrip**](https://www.makemytrip.com/pwa-hlp/mmtbb/report) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Halaman pengungkapan kerentanan MakeMyTrip di domain sendiri menerima laporan lewat formulir web tanpa mengharapkan hadiah dan mencantumkan kontributor pengungkapan bertanggung jawab sebelumnya di bagian Thanks.
+
 - [**Mata Sundri College for Women, Univ. of Delhi**](https://mail.mscw.ac.in/gallery/terms-and-conditions) · **Safe harbor:** Tidak ada · EN
   Safe-harbour disipliner saja (lemah); tanpa pengakuan dijanjikan.
+
+- [**McDelivery (McDonald's India West & South)**](https://mcdelivery.co.in/bug-bounty) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · EN
+  Program bug bounty McDelivery milik Hardcastle Restaurants membayar Rs 2.500 dalam bentuk kupon McDonald's India Barat & Selatan untuk setiap bug valid, menerima laporan ke bugbounty@mcdonaldsindia.com, dan mencantumkan nama pelapor tahun 2024.
 
 - [**Myntra**](http://www.myntra.com/security/whitehat) · `security@myntra.com` · **Safe harbor:** Belum diketahui
   Myntra adalah peritel mode daring India dengan halaman keamanan whitehat.
@@ -113,6 +142,9 @@
 - [**Secure Cyber Future**](https://www.securecyberfuture.com/responsible-disclosure) · `contact@securecyberfuture.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Konsultan keamanan siber yang berkantor pusat di Mumbai, India, dan menyediakan pentest serta respons insiden.
 
+- [**ShopClues**](https://www.shopclues.com/wall-of-fame.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  Halaman Wall of Fame ShopClues berterima kasih kepada pelapor responsible disclosure berdasarkan tahun dari 2017 hingga 2023 dan meminta detail kerentanan melalui email ke security@shopclues.com, tanpa hadiah uang yang dinyatakan.
+
 - [**Swiggy**](https://www.swiggy.com/bug-bounty) · `security@swiggy.in` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Platform pengiriman makanan asal India dengan halaman bug bounty. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)
 
@@ -121,6 +153,9 @@
 
 - [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Pengakuan publik, Hall of Fame hanya Critical/High; scope hanya thyrocare.com + thyronxt; ⚠️ data diagnostik pasien; berhenti-dan-lapor; konfirmasi kebijakan di subdomain archive. Masih berlaku di situs utama.
+
+- [**Upstox**](https://upstox.com/bug-bounty/) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
+  Halaman bug bounty Upstox mencantumkan kategori keparahan dari Critical+ hingga Informational+, subdomain dalam cakupan termasuk smallcases dan streak, mewajibkan akun Gmail untuk mengirim lewat formulirnya, menentukan hadiah uang kasus per kasus, dan tidak memuat pernyataan safe harbor.
 
 - [**Winni**](https://www.winni.in/bug-bounty) · **Safe harbor:** Belum diketahui
   Winni adalah pengecer daring India dengan halaman bug bounty untuk melaporkan kerentanan.
@@ -135,6 +170,9 @@
 
 - [**Yubi**](https://www.go-yubi.com/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame (hanya 2 nama); keputusan ≤72 jam (diam = ditolak); scope go-yubi.com + pool login/API/SSO; scanner/fuzzer dilarang; sertakan header X-CAPL-CVD pada trafik uji.
+
+- [**Zerodha**](https://zerodha.com/bug-bounty/) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar · EN
+  Halaman bug bounty domain sendiri Zerodha hanya untuk bug keamanan yang valid, mengarahkan laporan ke Program Bug Bounty Zerodha milik Com Olho, dan menyatakan masalah valid yang ditemukan akan diberi hadiah secara adil, dengan ketentuan program berada di portal eksternal.
 
 - [**Zomato**](https://www.zomato.com/security) · `security@zomato.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Zomato adalah platform pengiriman makanan India dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)

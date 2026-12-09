@@ -3878,5 +3878,41 @@
       "en": "Indonesian technology company Kynekt with a public vulnerability disclosure policy.",
       "id": "Perusahaan teknologi Indonesia Kynekt dengan kebijakan pengungkapan kerentanan publik."
     }
+  },
+  {
+    "id": "gb-uk-ministry-of-defence",
+    "name": "UK Ministry of Defence",
+    "country_code": "GB",
+    "category": "national_government",
+    "official_url": "https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system",
+    "policy_url": "https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.uk"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "will not seek prosecution of any security researcher who reports any security vulnerability on a MOD service, where the researcher has acted in good faith",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "GOV.UK guidance for reporting vulnerabilities on Ministry of Defence systems routes reports via the HackerOne portal, promises no prosecution for good-faith researchers acting in accordance with the policy, and explicitly offers no monetary rewards.",
+      "id": "Panduan GOV.UK untuk melaporkan kerentanan pada sistem Ministry of Defence mengarahkan laporan lewat portal HackerOne, menjanjikan tidak ada penuntutan bagi peneliti beritikad baik yang bertindak sesuai kebijakan, dan secara tegas tidak menawarkan imbalan uang."
+    }
   }
 ]

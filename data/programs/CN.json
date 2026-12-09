@@ -1,0 +1,147 @@
+[
+  {
+    "id": "cn-meituan",
+    "name": "Meituan",
+    "country_code": "CN",
+    "category": "company",
+    "official_url": "https://security.meituan.com/",
+    "policy_url": "https://security.meituan.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meituan.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "leaderboard"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Meituan Security Response Center accepts reports via its portal for meituan.com, dianping.com and related properties, pays cash/security-coin rewards and publishes a monthly honor board.",
+      "id": "Meituan Security Response Center menerima laporan lewat portalnya untuk meituan.com, dianping.com, dan properti terkait, membayar reward tunai/security-coin, serta menerbitkan papan kehormatan bulanan."
+    }
+  },
+  {
+    "id": "cn-oppo",
+    "name": "OPPO",
+    "country_code": "CN",
+    "category": "company",
+    "official_url": "https://security.oppo.com/en/",
+    "policy_url": "https://security.oppo.com/en/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oppo.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "OPPO Security Center (OSRC) is the portal for reporting OPPO product vulnerabilities across domains such as oppo.com and coloros.com, scores rewards in USD/points and publishes a monthly hall of fame.",
+      "id": "OPPO Security Center (OSRC) adalah portal untuk melaporkan kerentanan produk OPPO di domain seperti oppo.com dan coloros.com, memberi skor reward dalam USD/poin, dan menerbitkan hall of fame bulanan."
+    }
+  },
+  {
+    "id": "cn-unionpay",
+    "name": "UnionPay",
+    "country_code": "CN",
+    "category": "company",
+    "official_url": "https://security.unionpay.com/",
+    "policy_url": "https://security.unionpay.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unionpay.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "China UnionPay's USRC portal in Chinese announces time-limited high-risk challenges and reward campaigns, indicating a paid vulnerability reward program, though no safe harbor text was visible on the live home page.",
+      "id": "Portal USRC China UnionPay berbahasa Tionghoa mengumumkan tantangan risiko tinggi berbatas waktu dan kampanye hadiah, yang menunjukkan program hadiah kerentanan berbayar, meskipun teks safe harbor tidak terlihat di halaman utama yang aktif."
+    }
+  },
+  {
+    "id": "cn-vivo",
+    "name": "vivo",
+    "country_code": "CN",
+    "category": "company",
+    "official_url": "https://security.vivo.com.cn/#/home",
+    "policy_url": "https://security.vivo.com.cn/#/home",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vivo.com.cn"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "vivo's Chinese SRC portal shows points and physical-gift rewards with monthly settlement, but its live notice says new vulnerability submissions are paused from 2026-09-11 during a platform upgrade while existing reports continue to be processed.",
+      "id": "Portal SRC vivo berbahasa Tionghoa menampilkan hadiah poin dan hadiah fisik dengan penyelesaian bulanan, tetapi pengumuman aktifnya menyatakan pengiriman kerentanan baru dihentikan sejak 2026-09-11 selama peningkatan platform sementara laporan yang sudah ada tetap diproses."
+    }
+  }
+]

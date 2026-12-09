@@ -5411,5 +5411,445 @@
       "en": "HQ: Netherlands. Bunq is a European digital neobank operating across multiple countries; listed in diodb as partial safe harbor (unverified).",
       "id": "Bunq (HQ Belanda) adalah neobank digital Eropa yang beroperasi di beberapa negara; tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
+  },
+  {
+    "id": "nl-touch-incentive",
+    "name": "Touch Incentive",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://touchincentive.com/responsible-disclosure/",
+    "policy_url": "https://touchincentive.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "touchincentive.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als je je aan bovenstaande voorwaarden hebt gehouden zullen wij geen juridische stappen tegen je ondernemen",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Touch Network B.V.'s Dutch responsible disclosure page pays EUR 25 for each previously unknown vulnerability whose suggested fix it implements, takes reports at privacy@touchincentive.com, guarantees no legal action if conditions are followed and names the discoverer only if wished.",
+      "id": "Halaman responsible disclosure berbahasa Belanda milik Touch Network B.V. membayar EUR 25 untuk setiap kerentanan yang sebelumnya tidak diketahui dan perbaikan usulannya diterapkan, menerima laporan di privacy@touchincentive.com, menjamin tidak ada langkah hukum bila syarat dipatuhi dan hanya menyebut nama penemu bila dikehendaki."
+    }
+  },
+  {
+    "id": "nl-avrotros",
+    "name": "AVROTROS",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.avrotros.nl/privacy/responsible-disclosure/",
+    "policy_url": "https://www.avrotros.nl/privacy/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avrotros.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "zal AVROTROS geen juridische consequenties verbinden aan deze melding.",
+    "recognition": [
+      "thanks",
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AVROTROS publishes a Dutch responsible disclosure policy inviting email reports of ICT weaknesses, promising no legal consequences for compliant reports and a reward agreed with the reporter.",
+      "id": "AVROTROS menerbitkan kebijakan responsible disclosure dalam bahasa Belanda yang mengundang laporan kelemahan ICT melalui email, menjanjikan tidak ada konsekuensi hukum untuk laporan yang sesuai aturan, dan imbalan yang disepakati dengan pelapor."
+    }
+  },
+  {
+    "id": "nl-statistics-netherlands-cbs",
+    "name": "Statistics Netherlands (CBS)",
+    "country_code": "NL",
+    "category": "national_government",
+    "official_url": "https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--",
+    "policy_url": "https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cbs.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "CBS follows the Dutch central government’s policy in this respect.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Statistics Netherlands publishes a CVD policy following Dutch central government rules, with reports to cert@cbs.nl, a 60-day resolution target and optional public naming of the reporter.",
+      "id": "Statistics Netherlands menerbitkan kebijakan CVD yang mengikuti aturan pemerintah pusat Belanda, dengan laporan ke cert@cbs.nl, target penyelesaian 60 hari, dan pilihan pencantuman nama pelapor secara publik."
+    }
+  },
+  {
+    "id": "nl-d66",
+    "name": "D66",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://d66.nl/responsible-disclosure/",
+    "policy_url": "https://d66.nl/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "d66.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Als u zich aan bovenstaande voorwaarden heeft gehouden zullen wij geen juridische stappen tegen u ondernemen betreffende de melding",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dutch political party D66 publishes a responsible disclosure policy in Dutch, takes reports at digitaal@d66.nl, promises no legal steps if rules are followed, and offers a reward of at least a EUR 25 voucher for unknown issues.",
+      "id": "Partai politik Belanda D66 menerbitkan kebijakan responsible disclosure dalam bahasa Belanda, menerima laporan di digitaal@d66.nl, menjanjikan tidak ada langkah hukum jika aturan diikuti, dan menawarkan imbalan minimal voucher EUR 25 untuk isu yang belum diketahui."
+    }
+  },
+  {
+    "id": "nl-de-rechtspraak",
+    "name": "De Rechtspraak",
+    "country_code": "NL",
+    "category": "national_government",
+    "official_url": "https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx",
+    "policy_url": "https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rechtspraak.nl"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "your report has no legal consequences for you if you follow the guiding principles below",
+    "recognition": [
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Dutch judiciary's responsible disclosure page directs reports to the NCSC-NL CVD form, promises acknowledgement within one business day, and offers a small present rather than a cash bounty for helpful reports.",
+      "id": "Halaman responsible disclosure peradilan Belanda mengarahkan laporan ke formulir CVD NCSC-NL, menjanjikan konfirmasi dalam satu hari kerja, dan menawarkan hadiah kecil, bukan bounty uang tunai, untuk laporan yang membantu."
+    }
+  },
+  {
+    "id": "nl-eerste-kamer-der-staten-generaal",
+    "name": "Eerste Kamer der Staten-Generaal",
+    "country_code": "NL",
+    "category": "national_government",
+    "official_url": "https://www.eerstekamer.nl/begrip/responsible_disclosure",
+    "policy_url": "https://www.eerstekamer.nl/begrip/responsible_disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eerstekamer.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "zullen wij geen juridische stappen tegen u ondernemen. De Officier van Justitie behoudt echter altijd het recht",
+    "recognition": [
+      "thanks",
+      "discretionary"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Dutch Senate's CVD policy in Dutch takes reports at security@eerstekamer.nl, expressly does not invite active scanning, and says a discretionary reward may be given with no guaranteed entitlement.",
+      "id": "Kebijakan CVD Senat Belanda dalam bahasa Belanda menerima laporan di security@eerstekamer.nl, secara tegas tidak mengundang pemindaian aktif, dan menyatakan imbalan diskresioner dapat diberikan tanpa hak yang dijamin."
+    }
+  },
+  {
+    "id": "nl-internet-standards-platform-internet-nl",
+    "name": "Internet Standards Platform (Internet.nl)",
+    "country_code": "NL",
+    "category": "open_source",
+    "official_url": "https://internet.nl/disclosure/",
+    "policy_url": "https://internet.nl/disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "internet.nl"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "an accidental discovery of a vulnerability will not lead to legal charges against you",
+    "recognition": [
+      "thanks",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Internet.nl's Coordinated Vulnerability Disclosure page accepts reports by email to question@internet.nl or GitHub security advisory, promises no legal charges for accidental good-faith discovery, and offers a t-shirt and name credit.",
+      "id": "Halaman Pengungkapan Kerentanan Terkoordinasi Internet.nl menerima laporan lewat email ke question@internet.nl atau GitHub security advisory, menjanjikan tidak ada tuntutan hukum untuk penemuan tidak sengaja beriktikad baik, dan menawarkan kaos serta kredit nama."
+    }
+  },
+  {
+    "id": "nl-nederlandse-omroep-stichting-nos",
+    "name": "Nederlandse Omroep Stichting (NOS)",
+    "country_code": "NL",
+    "category": "national_government",
+    "official_url": "https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/",
+    "policy_url": "https://over.nos.nl/wp-content/uploads/2026/06/260615_NOS-Responsible-disclosure-beleid_NE_EN.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nos.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "De NOS onderneemt geen civiele of strafrechtelijke stappen tegen jou",
+    "recognition": [
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NOS's coordinated disclosure policy covers *.nos.nl web apps/APIs and its mobile apps, grants legal immunity to good-faith researchers, and offers a collector's t-shirt rather than cash.",
+      "id": "Kebijakan coordinated disclosure NOS mencakup web app/API *.nos.nl dan aplikasi selulernya, memberikan kekebalan hukum bagi peneliti beritikad baik, dan menawarkan kaus kolektor alih-alih uang tunai."
+    }
+  },
+  {
+    "id": "nl-pggm",
+    "name": "PGGM",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.pggm.nl/en/responsible-disclosure",
+    "policy_url": "https://www.pggm.nl/en/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pggm.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "PGGM will not take legal action against you",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PGGM's own responsible disclosure page routes ICT vulnerability reports through its Zerocopter-hosted portal link, promises no legal action for compliant researchers and mentions no reward.",
+      "id": "Halaman responsible disclosure milik PGGM mengarahkan laporan kerentanan ICT lewat tautan portal Zerocopter-nya, berjanji tidak menuntut peneliti yang patuh, dan tidak menyebut reward."
+    }
+  },
+  {
+    "id": "nl-postnl",
+    "name": "PostNL",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.postnl.nl/en/responsible-disclosure/",
+    "policy_url": "https://www.postnl.nl/en/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "postnl.nl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these rules, you do not need to fear that your report will lead to legal action",
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PostNL's responsible disclosure page promises no legal action for compliant reports, hall-of-fame mention and goodies for medium/high-risk findings, with reports assessed via Zerocopter.",
+      "id": "Halaman responsible disclosure PostNL menjanjikan tidak ada tindakan hukum bagi laporan yang mematuhi aturan, penyebutan di hall of fame dan goodies untuk temuan risiko sedang/tinggi, dengan laporan dinilai melalui Zerocopter."
+    }
+  },
+  {
+    "id": "nl-sidn",
+    "name": "SIDN",
+    "country_code": "NL",
+    "category": "company",
+    "official_url": "https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach",
+    "policy_url": "https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sidn.nl"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SIDN, the .nl registry, asks for vulnerability reports at cvd@sidn.nl with a one-working-day acknowledgement, lists out-of-scope issues, publishes a security.txt, and names discoverers only with their consent.",
+      "id": "SIDN, pengelola registry .nl, meminta laporan kerentanan ke cvd@sidn.nl dengan konfirmasi penerimaan dalam satu hari kerja, mencantumkan isu di luar ruang lingkup, menerbitkan security.txt, dan hanya menyebut nama penemu atas persetujuan mereka."
+    }
+  },
+  {
+    "id": "nl-vng",
+    "name": "VNG",
+    "country_code": "NL",
+    "category": "subnational_government",
+    "official_url": "https://vng.nl/kwetsbaarheid-melden",
+    "policy_url": "https://vng.nl/kwetsbaarheid-melden",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vng.nl"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NL"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Dutch Association of Municipalities' responsible disclosure page takes reports by email to redactie@vng.nl, promises no criminal complaint or civil case if conditions are met, shares reports with the municipal IBD, and names the discoverer only in consultation and if wished, with no payment.",
+      "id": "Halaman responsible disclosure Asosiasi Kotamadya Belanda menerima laporan lewat email ke redactie@vng.nl, menjanjikan tidak ada pengaduan pidana atau perkara perdata bila syarat terpenuhi, membagikan laporan dengan IBD kotamadya, dan hanya menyebut nama penemu atas kesepakatan dan bila dikehendaki, tanpa pembayaran."
+    }
   }
 ]

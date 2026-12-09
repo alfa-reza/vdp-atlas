@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**33 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (30)](#companies--platforms-30) · [Passive reporting channels (6)](#passive-reporting-channels-6)
+**44 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (41)](#companies--platforms-41) · [Passive reporting channels (6)](#passive-reporting-channels-6)
 
 ## National government (1)
 
@@ -17,7 +17,15 @@
 - [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN/HI
   Official Acknowledgements + Policy pages exist (verify Policy text live before active testing)
 
-## Companies & platforms (30)
+## Companies & platforms (41)
+
+- [**Apna**](https://apna.co/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  Apna publishes a VDP covering apna.co, employer.apna.co and its mobile apps, with explicit safe harbor, email and form reporting, a hall of fame and no cash rewards.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "we will not initiate or support legal action against you for accidental, good-faith violations of this policy."
+
+  </details>
 
 - [**Axis Bank**](https://www.axisbank.com/docs/default-source/default-document-library/responsible-disclosure-policy.pdf) · `security.report@axisbank.com` · **Safe harbor:** Unknown
   Indian bank headquartered in Mumbai with a responsible disclosure policy PDF.
@@ -47,11 +55,26 @@
 - [**Droom**](https://droom.in/bugbounty) · `Bugbounty@droom.in` · **Safe harbor:** Unknown
   Indian used-car marketplace Droom bug bounty page.
 
+- [**Flipkart**](https://www.flipkart.com/pages/security) · **Safe harbor:** None · **Recognition:** Hall of Fame, Discretionary · **Reward:** Paid bounty · EN
+  Flipkart's own responsible disclosure page describes its public HackerOne bug bounty, impact-tied payouts with possible extra-mile bonuses, and Hall of Fame acknowledgement for approved public disclosures.
+
 - [**Grofers**](https://grofers.com/bug-bounty) · **Safe harbor:** Unknown
   Indian online grocery company with a dedicated bug bounty page.
 
+- [**Groww**](https://groww.in/p/security/) · **Safe harbor:** Unknown · EN
+  Groww's own security-practices page directs bug submitters to its security.groww.in portal, but the live page read gives no reward, scope, or safe-harbor terms.
+
 - [**IISc**](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Ack ≤5 workdays; recognition discretionary; request it explicitly; automated-tool findings rejected.
+
+- [**ImpactGuru**](https://www.impactguru.com/bug-bounty) · **Safe harbor:** None · **Recognition:** Certificate, Hall of Fame · **Reward:** Paid bounty · EN
+  ImpactGuru's Responsible Disclosure Bug Bounty offers a monetary reward by severity plus a certificate and Hall of Fame mention for reports emailed to bugbounty@impactguru.com, scoped to whitehat.impactguru.com and its mobile apps.
+
+- [**INDmoney**](https://www.indmoney.com/page/bug-bounty) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Paid bounty · EN
+  INDmoney's private bug bounty page offers case-by-case monetary rewards and possible Hall of Fame listing for reports emailed to BugBounty@indmoney.com, scoped to indmoney.com and the indiawealth.in API.
+
+- [**Instamojo**](https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy) · **Safe harbor:** None · EN
+  Instamojo's help-center Bug Bounty Policy takes reports at bugbounty@instamojo.com for its listed domains and apps but states bounty transfers are temporarily paused.
 
 - [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Unknown · **Recognition:** Certificate, Hall of Fame · EN
   VDP published August 2026 offering Hall of Fame and certificate for valid submissions.
@@ -67,8 +90,14 @@
 
   </details>
 
+- [**MakeMyTrip**](https://www.makemytrip.com/pwa-hlp/mmtbb/report) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  MakeMyTrip's vulnerability disclosure page on its own domain takes reports via its web form without expectation of reward and lists past responsible-disclosure contributors in a Thanks section.
+
 - [**Mata Sundri College for Women, Univ. of Delhi**](https://mail.mscw.ac.in/gallery/terms-and-conditions) · **Safe harbor:** None · EN
   Disciplinary safe-harbour only (weak)
+
+- [**McDelivery (McDonald's India West & South)**](https://mcdelivery.co.in/bug-bounty) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
+  Hardcastle Restaurants' McDelivery bug bounty pays Rs 2,500 in McDonald's India West & South coupons per valid bug, takes reports at bugbounty@mcdonaldsindia.com, and lists 2024 reporter names.
 
 - [**Myntra**](http://www.myntra.com/security/whitehat) · `security@myntra.com` · **Safe harbor:** Unknown
   Myntra is an Indian online fashion retailer with a whitehat security page.
@@ -113,6 +142,9 @@
 - [**Secure Cyber Future**](https://www.securecyberfuture.com/responsible-disclosure) · `contact@securecyberfuture.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Cybersecurity consultancy headquartered in Mumbai, India, offering penetration testing and breach response.
 
+- [**ShopClues**](https://www.shopclues.com/wall-of-fame.html) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  ShopClues' Wall of Fame page thanks responsible-disclosure reporters by year from 2017 to 2023 and asks for vulnerability details by email to security@shopclues.com, with no monetary reward stated.
+
 - [**Swiggy**](https://www.swiggy.com/bug-bounty) · `security@swiggy.in` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Indian food delivery platform with a bug bounty page. Listed in diodb as full safe harbor (unverified)
 
@@ -121,6 +153,9 @@
 
 - [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public recognition, Hall of Fame for Critical/High only; scope thyrocare.com + thyronxt only; ⚠️ diagnostic patient data; stop-and-notify; confirm archive.-hosted policy still current on main site.
+
+- [**Upstox**](https://upstox.com/bug-bounty/) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  Upstox's bug bounty page lists severity categories from Critical+ to Informational+, in-scope subdomains including smallcases and streak, requires a Gmail account to submit via its form, decides monetary rewards case by case, and contains no safe harbor statement.
 
 - [**Winni**](https://www.winni.in/bug-bounty) · **Safe harbor:** Unknown
   Winni is an Indian online retailer with a bug bounty page for reporting vulnerabilities.
@@ -135,6 +170,9 @@
 
 - [**Yubi**](https://www.go-yubi.com/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Security Hall of Fame (only 2 names); decision ≤72h (silence = rejected); scope go-yubi.com + pool login/API/SSO; scanners/fuzzers banned; include X-CAPL-CVD header on test traffic.
+
+- [**Zerodha**](https://zerodha.com/bug-bounty/) · **Safe harbor:** Unknown · **Reward:** Paid bounty · EN
+  Zerodha's own-domain bug bounty page is only for valid security bugs, routes reports to Com Olho's Zerodha Bug Bounty Program, and says valid issues spotted are fairly rewarded, with program terms held on the external portal.
 
 - [**Zomato**](https://www.zomato.com/security) · `security@zomato.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Zomato is an Indian food delivery platform with a security page for vulnerability reports. Listed in diodb as full safe harbor (unverified)

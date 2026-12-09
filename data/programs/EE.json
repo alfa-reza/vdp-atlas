@@ -71,5 +71,42 @@
       "en": "VulTax bug bounty program featuring explicit safe harbor terms and researcher thanks.",
       "id": "Program bug bounty VulTax yang menampilkan ketentuan safe harbor eksplisit dan ucapan terima kasih."
     }
+  },
+  {
+    "id": "ee-bigbank",
+    "name": "Bigbank",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://ca.bigbank.eu/security",
+    "policy_url": "https://ca.bigbank.eu/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bigbank.eu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bigbank's security.txt links a responsible disclosure policy at ca.bigbank.eu/security with reports to security@bigbank.eu and a public hall of fame, though the policy page returned empty content.",
+      "id": "security.txt Bigbank menautkan kebijakan responsible disclosure di ca.bigbank.eu/security dengan laporan ke security@bigbank.eu dan hall of fame publik, meskipun halaman kebijakannya mengembalikan konten kosong."
+    }
   }
 ]

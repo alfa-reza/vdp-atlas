@@ -22088,5 +22088,1821 @@
       "en": "US software company behind Snagit and Camtasia with a security page for vulnerability reports.",
       "id": "Perusahaan perangkat lunak AS di balik Snagit dan Camtasia dengan halaman keamanan untuk laporan kerentanan."
     }
+  },
+  {
+    "id": "global-mediamarktsaturn",
+    "name": "MediaMarktSaturn",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://vdp.mediamarktsaturn.com/p/Submission-Form",
+    "policy_url": "https://vdp.mediamarktsaturn.com/p/Submission-Form",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mediamarktsaturn.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MediaMarktSaturn operates an own-domain VDP submission form at vdp.mediamarktsaturn.com linked from its German MediaMarkt VDP page, separate from its YesWeHack bug bounty, but the form content could not be read for scope or safe-harbor terms.",
+      "id": "MediaMarktSaturn mengoperasikan formulir pengiriman VDP di domain sendiri pada vdp.mediamarktsaturn.com yang terhubung dari halaman VDP MediaMarkt Jerman, terpisah dari bug bounty YesWeHack-nya, tetapi isi formulir tidak dapat dibaca untuk mengetahui cakupan atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "global-proton-vpn",
+    "name": "Proton VPN",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://protonvpn.com/blog/bug-bounty-program/",
+    "policy_url": "https://protonvpn.com/blog/bug-bounty-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "protonvpn.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Proton VPN's bug bounty covers its servers and web, desktop and mobile apps on protonvpn.com and api.protonvpn.ch, pays up to USD 100,000, and takes reports at security@proton.me.",
+      "id": "Bug bounty Proton VPN mencakup server serta aplikasi web, desktop, dan mobile di protonvpn.com dan api.protonvpn.ch, membayar hingga USD 100.000, dan menerima laporan di security@proton.me."
+    }
+  },
+  {
+    "id": "global-n26",
+    "name": "N26",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://n26.com/en-eu/bug-bounty-program",
+    "policy_url": "https://n26.com/en-eu/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "n26.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "we will not report you to the authorities if you abide by the rules provided",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "N26's own bug bounty page lists api.tech26.de, app.n26.com and its mobile apps as targets, requires a HackerOne account for paid eligibility and promises not to report compliant researchers to authorities.",
+      "id": "Halaman bug bounty milik N26 mencantumkan api.tech26.de, app.n26.com, dan aplikasi selulernya sebagai target, mensyaratkan akun HackerOne untuk kelayakan berbayar, dan berjanji tidak melaporkan peneliti yang patuh kepada pihak berwenang."
+    }
+  },
+  {
+    "id": "global-automata-network",
+    "name": "Automata Network",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://blog.ata.network/automata-bug-bounty-program-23e974505d91",
+    "policy_url": "https://blog.ata.network/automata-bug-bounty-program-23e974505d91",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ata.network"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Automata Network's original bug bounty URL is gone, but its official blog announces a paid program for its product stack with reports to security@ata.network and rewards in USDT or ATA.",
+      "id": "URL bug bounty asli Automata Network sudah hilang, tetapi blog resminya mengumumkan program berbayar untuk tumpukan produknya dengan laporan ke security@ata.network dan imbalan dalam USDT atau ATA."
+    }
+  },
+  {
+    "id": "global-agicap",
+    "name": "Agicap",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://agicap.com/en/bug-bounty/",
+    "policy_url": "https://agicap.com/en/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "agicap.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Agicap operates an active paid bug bounty for agicap.com and its subdomains, with reports sent to bugbounty@agicap.com and rewards paid by bank transfer.",
+      "id": "Agicap menjalankan program bug bounty berbayar yang aktif untuk agicap.com dan subdomainnya, dengan laporan dikirim ke bugbounty@agicap.com dan imbalan dibayar melalui transfer bank."
+    }
+  },
+  {
+    "id": "global-efficy",
+    "name": "Efficy",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.apsis.com/bug-bounty",
+    "policy_url": "https://www.apsis.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apsis.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Apsis bug bounty URL now shows the Efficy Security Hub, which invites vulnerability reports to security@efficy.com and offers public hall-of-fame acknowledgment.",
+      "id": "URL bug bounty Apsis kini menampilkan Security Hub Efficy, yang mengundang laporan kerentanan ke security@efficy.com dan menawarkan pengakuan publik di hall of fame."
+    }
+  },
+  {
+    "id": "global-arrival",
+    "name": "Arrival",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://arrival.com/legal/security",
+    "policy_url": "https://arrival.com/legal/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arrival.com"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Arrival links a swag-based product security reporting program from its site footer.",
+      "id": "Arrival menautkan program pelaporan keamanan produk berbasis swag dari footer situsnya."
+    }
+  },
+  {
+    "id": "global-bitfinex",
+    "name": "Bitfinex",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.bitfinex.com/bug-bounty/",
+    "policy_url": "https://www.bitfinex.com/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitfinex.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Work with us in good faith by following our responsible disclosure policy ensures no legal action will be taken against you by Bitfinex.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bitfinex runs a paid bug bounty with payouts from $10 to $10,000+ by risk priority, safe harbor for good-faith research and report submission via its form.",
+      "id": "Bitfinex menjalankan bug bounty berbayar dengan pembayaran mulai $10 hingga $10.000+ berdasarkan prioritas risiko, safe harbor untuk riset dengan itikad baik, dan pengiriman laporan melalui formulirnya."
+    }
+  },
+  {
+    "id": "global-buffer",
+    "name": "Buffer",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://buffer.com/legal#security",
+    "policy_url": "https://buffer.com/legal#security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "buffer.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Buffer's legal page security section invites reports to security@buffer.com, excludes jobs and journey subdomains, and offers acknowledgement, swag or bounty money with a published acknowledgements list.",
+      "id": "Bagian keamanan halaman legal Buffer mengundang laporan ke security@buffer.com, mengecualikan subdomain jobs dan journey, serta menawarkan pengakuan, swag, atau uang bounty dengan daftar acknowledgements yang diterbitkan."
+    }
+  },
+  {
+    "id": "global-check-point-software-technologies",
+    "name": "Check Point Software Technologies",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.checkpoint.com/white-hat/",
+    "policy_url": "https://www.checkpoint.com/white-hat/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "checkpoint.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Check Point's white-hat page thanks responsible website-disclosure researchers by name from 2016 to 2026 and directs new reports to its Security Response Team.",
+      "id": "Halaman white-hat Check Point berterima kasih kepada peneliti pengungkapan situs web bertanggung jawab berdasarkan nama dari tahun 2016 hingga 2026 dan mengarahkan laporan baru ke Security Response Team-nya."
+    }
+  },
+  {
+    "id": "global-clickup",
+    "name": "ClickUp",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://clickup.com/bug-bounty",
+    "policy_url": "https://clickup.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clickup.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not initiate or support legal action against you for accidental, good faith violations of this policy",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ClickUp publishes a vulnerability disclosure policy for its platform and subdomains with explicit safe harbor and a web report form, but offers no monetary rewards.",
+      "id": "ClickUp menerbitkan kebijakan pengungkapan kerentanan untuk platform dan subdomainnya dengan safe harbor eksplisit dan formulir laporan web, tetapi tidak menawarkan imbalan uang."
+    }
+  },
+  {
+    "id": "global-clio",
+    "name": "Clio",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.clio.com/security/responsible-disclosure/",
+    "policy_url": "https://www.clio.com/security/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clio.com"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Clio's responsible disclosure page invites reports on its digital assets via a secure submission form and security@clio.com, and valid vulnerabilities in its apps may be eligible for a reward.",
+      "id": "Halaman responsible disclosure Clio mengundang laporan tentang aset digitalnya melalui formulir pengiriman aman dan security@clio.com, dan kerentanan valid di aplikasinya dapat memenuhi syarat untuk imbalan."
+    }
+  },
+  {
+    "id": "global-codechef",
+    "name": "CodeChef",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.codechef.com/bug-bounty-program",
+    "policy_url": "https://www.codechef.com/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "codechef.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CodeChef runs a paid bug bounty with severity-based rewards at its discretion for critical and high bugs and acknowledgement for other bugs, with reports to bugs@codechef.com.",
+      "id": "CodeChef menjalankan bug bounty berbayar dengan imbalan berbasis tingkat keparahan menurut kebijaksanaannya untuk bug kritis dan tinggi serta pengakuan untuk bug lainnya, dengan laporan ke bugs@codechef.com."
+    }
+  },
+  {
+    "id": "global-crowdin",
+    "name": "Crowdin",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://support.crowdin.com/vulnerability-policy/",
+    "policy_url": "https://support.crowdin.com/vulnerability-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "crowdin.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Crowdin states on its own support page that its bug bounty is transitioning to a private HackerOne program and asks researchers to email support@crowdin.com with their HackerOne handle for an invitation.",
+      "id": "Crowdin menyatakan di halaman dukungannya sendiri bahwa bug bounty-nya beralih ke program HackerOne privat dan meminta peneliti mengirim email ke support@crowdin.com dengan handle HackerOne mereka untuk undangan."
+    }
+  },
+  {
+    "id": "global-custellence",
+    "name": "Custellence",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.custellence.com/responsible-disclosure-policy/",
+    "policy_url": "https://www.custellence.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "custellence.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Custellence accepts responsible disclosure reports at security@custellence.com for staging.custellence.com, offers Hall of Fame credit for medium-to-critical unknown issues, and notes new audit submissions are currently paused.",
+      "id": "Custellence menerima laporan responsible disclosure di security@custellence.com untuk staging.custellence.com, menawarkan kredit Hall of Fame untuk isu menengah hingga kritis yang belum diketahui, dan mencatat pengiriman audit baru saat ini dijeda."
+    }
+  },
+  {
+    "id": "global-didi-chuxing",
+    "name": "DiDi Chuxing",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://sec.didichuxing.com",
+    "policy_url": "https://sec.didichuxing.com",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "didichuxing.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "leaderboard",
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DiDi's DSRC portal in Chinese accepts vulnerability and threat-intelligence submissions, publishes reward rules with campaign multipliers, a quarterly honor roll, and a points-based prize shop.",
+      "id": "Portal DSRC DiDi dalam bahasa Mandarin menerima pengiriman kerentanan dan intelijen ancaman, menerbitkan aturan imbalan dengan pengali kampanye, daftar kehormatan triwulanan, dan toko hadiah berbasis poin."
+    }
+  },
+  {
+    "id": "global-discord",
+    "name": "Discord",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://discord.com/security",
+    "policy_url": "https://discord.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "discord.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Discord will not take legal action against users for disclosing vulnerabilities as instructed here.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Discord's own security page describes its now-private Bugcrowd bug bounty, cash or swag rewards by severity, and invites high-impact disclosures by email to bugbounty@discordapp.com for consideration.",
+      "id": "Halaman keamanan Discord sendiri menjelaskan bug bounty Bugcrowd-nya yang kini privat, imbalan uang tunai atau swag berdasarkan tingkat keparahan, dan mengundang pengungkapan berdampak tinggi melalui email ke bugbounty@discordapp.com untuk dipertimbangkan."
+    }
+  },
+  {
+    "id": "global-doist",
+    "name": "Doist",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.todoist.com/bug-bounty",
+    "policy_url": "https://www.todoist.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "todoist.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Doist's live Todoist bug bounty page lists todoist.com and twist.com as eligible targets, requires its contact form (with video proof of concept), and rewards by Todoist Pro subscription time rather than cash.",
+      "id": "Halaman bug bounty Todoist dari Doist yang masih aktif mencantumkan todoist.com dan twist.com sebagai target yang memenuhi syarat, mewajibkan formulir kontaknya (dengan video proof of concept), dan memberikan imbalan berupa waktu langganan Todoist Pro, bukan uang tunai."
+    }
+  },
+  {
+    "id": "global-dokobit",
+    "name": "Dokobit",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.dokobit.com/compliance/vulnerability-disclosure-policy",
+    "policy_url": "https://www.dokobit.com/compliance/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dokobit.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue civil action or initiate a complaint to law enforcement for accidental, good-faith violations of this policy.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dokobit's policy covers its signing portal, API sandboxes and gateways, offers no direct monetary reward but may invite reporters to an invite-only paid program, with reports handled via Intigriti.",
+      "id": "Kebijakan Dokobit mencakup portal penandatanganan, sandbox API, dan gateway-nya, tidak menawarkan imbalan uang langsung tetapi dapat mengundang pelapor ke program berbayar khusus undangan, dengan laporan ditangani melalui Intigriti."
+    }
+  },
+  {
+    "id": "global-birdview-psa",
+    "name": "Birdview PSA",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.easyprojects.net/company/vulnerability-reward-program/",
+    "policy_url": "https://www.easyprojects.net/company/vulnerability-reward-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "easyprojects.net"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Easy Projects, now branded Birdview PSA, runs a vulnerability reward program on its own site with a report form and CVSS 4.0-based cash rewards from USD 10 to USD 500.",
+      "id": "Easy Projects, yang kini bermerek Birdview PSA, menjalankan program imbalan kerentanan di situsnya sendiri dengan formulir laporan dan imbalan uang tunai berbasis CVSS 4.0 dari USD 10 hingga USD 500."
+    }
+  },
+  {
+    "id": "global-xoxoday",
+    "name": "Xoxoday",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.empuls.io/bug-bounty",
+    "policy_url": "https://www.empuls.io/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "empuls.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Xoxoday will not pursue legal action against researchers who act in good faith and comply with this policy.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Xoxoday's bug bounty policy on empuls.io covers stores.xoxoday.com, requires reports with video proof of concept to cs@xoxoday.com, and pays rewards as popular gift cards by severity.",
+      "id": "Kebijakan bug bounty Xoxoday di empuls.io mencakup stores.xoxoday.com, mewajibkan laporan dengan video proof of concept ke cs@xoxoday.com, dan membayar imbalan berupa kartu hadiah populer berdasarkan tingkat keparahan."
+    }
+  },
+  {
+    "id": "global-genetec",
+    "name": "Genetec",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.genetec.com/trust-cybersecurity/bug-bounty",
+    "policy_url": "https://www.genetec.com/trust-cybersecurity/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "genetec.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We consider activities that adhere to this program as authorized and will not pursue legal action against you for responsibly disclosing vulnerabilities.",
+    "recognition": [
+      "cve"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Genetec runs a public no-reward VDP submitted only via its designated form plus an invitation-only paid bug bounty, grants legal safe harbor, and may issue CVE IDs.",
+      "id": "Genetec menjalankan VDP publik tanpa hadiah yang hanya diterima lewat formulir resmi serta program bug bounty berbayar khusus undangan, memberikan safe harbor hukum, dan dapat menerbitkan ID CVE."
+    }
+  },
+  {
+    "id": "global-h-and-m-group",
+    "name": "H&M Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www2.hm.com/security.txt",
+    "policy_url": "https://www2.hm.com/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www2.hm.com/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hm.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "H&M Group's security.txt lists bug-reports@hm.com and states it operates a Vulnerability Disclosure Program accepting good-faith reports, with no payment mentioned.",
+      "id": "File security.txt H&M Group mencantumkan bug-reports@hm.com dan menyatakan perusahaan mengoperasikan Program Pengungkapan Kerentanan yang menerima laporan beriktikad baik, tanpa menyebut pembayaran."
+    }
+  },
+  {
+    "id": "global-hackerrank",
+    "name": "HackerRank",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.hackerrank.com/trust/security/",
+    "policy_url": "https://www.hackerrank.com/trust/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hackerrank.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HackerRank's trust page includes a Responsible Disclosure Policy directing reports to security@hackerrank.com and saying it will reward the first reporter, without stating amounts on the page read.",
+      "id": "Halaman kepercayaan HackerRank memuat Kebijakan Pengungkapan Bertanggung Jawab yang mengarahkan laporan ke security@hackerrank.com dan menyatakan akan memberikan penghargaan kepada pelapor pertama, tanpa menyebut jumlah pada halaman yang dibaca."
+    }
+  },
+  {
+    "id": "global-ikea",
+    "name": "IKEA",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://bugs.ikea.com/",
+    "policy_url": "https://bugs.ikea.com/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ikea.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IKEA's bugs.ikea.com Responsible Disclosure portal covers IKEA.com domains and apps and says only resolved critical/high issues may receive an award decided by an internal monthly committee.",
+      "id": "Portal Pengungkapan Bertanggung Jawab IKEA di bugs.ikea.com mencakup domain dan aplikasi IKEA dan menyatakan hanya masalah kritis/tinggi yang sudah teratasi yang dapat menerima penghargaan dari komite internal bulanan."
+    }
+  },
+  {
+    "id": "global-imdb",
+    "name": "IMDb",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://help.imdb.com/article/imdb/general-information/how-to-report-security-issues-and-vulnerabilities/G99J5YVB8SBBMJ73",
+    "policy_url": "https://help.imdb.com/article/imdb/general-information/how-to-report-security-issues-and-vulnerabilities/G99J5YVB8SBBMJ73",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "imdb.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IMDb's help article directs vulnerability reports to Amazon's web form under Amazon Subsidiaries and states IMDb does not currently participate in a bug bounty program.",
+      "id": "Artikel bantuan IMDb mengarahkan laporan kerentanan ke formulir web Amazon dengan pilihan Amazon Subsidiaries dan menyatakan IMDb saat ini tidak ikut dalam program bug bounty."
+    }
+  },
+  {
+    "id": "global-jivochat",
+    "name": "JivoChat",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://jivochat.com/bugbounty/",
+    "policy_url": "https://jivochat.com/bugbounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jivochat.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "JivoChat's bug bounty page pays $30-$300 via PayPal by severity for reports sent to bugbounty@jivochat.com covering jivosite.com and jivochat.com domains, with public thanks offered.",
+      "id": "Halaman bug bounty JivoChat membayar $30-$300 lewat PayPal berdasarkan keparahan untuk laporan ke bugbounty@jivochat.com yang mencakup domain jivosite.com dan jivochat.com, dengan ucapan terima kasih publik yang ditawarkan."
+    }
+  },
+  {
+    "id": "global-logmeonce",
+    "name": "LogMeOnce",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.logmeonce.com/vulnerability-disclosure-policy/",
+    "policy_url": "https://www.logmeonce.com/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "logmeonce.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Before conducting any security testing, please contact support@logmeonce.com to obtain authorization and the current approved testing scope and URL.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "LogMeOnce's vulnerability disclosure policy offers a $50 USD reward but requires researchers to first contact support@logmeonce.com for authorization and the approved scope URL, starting at secure.logmeonce.com.",
+      "id": "Kebijakan pengungkapan kerentanan LogMeOnce menawarkan hadiah $50 USD tetapi mewajibkan peneliti terlebih dahulu menghubungi support@logmeonce.com untuk mendapatkan otorisasi dan URL cakupan yang disetujui, mulai dari secure.logmeonce.com."
+    }
+  },
+  {
+    "id": "global-make",
+    "name": "Make",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.make.com/en/bounty",
+    "policy_url": "https://www.make.com/en/bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "make.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Make's Security Exploit Bounty Program pays discretionary severity-based rewards by bank transfer for reports emailed to bounty@make.com, scoped to eu1/eu2/us1/us2.make.com.",
+      "id": "Program Bounty Eksploitasi Keamanan Make membayar hadiah diskresioner berdasarkan keparahan lewat transfer bank untuk laporan ke bounty@make.com, dengan cakupan eu1/eu2/us1/us2.make.com."
+    }
+  },
+  {
+    "id": "global-nextiva",
+    "name": "Nextiva",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.nextiva.com/security-policy.html",
+    "policy_url": "https://www.nextiva.com/security-policy.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nextiva.com"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nextiva's responsible disclosure policy requires reports via its web form (security@nextiva.com for questions), is points-only except $1000 case-by-case for P1s, and gives no safe-harbor promise.",
+      "id": "Kebijakan responsible disclosure Nextiva mewajibkan laporan lewat formulir web (security@nextiva.com untuk pertanyaan), bersifat points-only kecuali $1000 berdasarkan kasus per kasus untuk P1, dan tidak memberikan janji safe harbor."
+    }
+  },
+  {
+    "id": "global-ngrok",
+    "name": "ngrok",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://ngrok.com/security",
+    "policy_url": "https://ngrok.com/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ngrok.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ngrok's live security page (canonical from its security.txt) directs vulnerability reports to security@ngrok.com and promises acknowledgement and coordinated resolution, but states no reward amounts or safe harbor.",
+      "id": "Halaman keamanan ngrok yang aktif (kanonis dari security.txt-nya) mengarahkan laporan kerentanan ke security@ngrok.com dan menjanjikan konfirmasi penerimaan serta penyelesaian terkoordinasi, tetapi tidak menyebut jumlah reward atau safe harbor."
+    }
+  },
+  {
+    "id": "global-nozbe",
+    "name": "Nozbe",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://nozbe.com/bug-bounty/",
+    "policy_url": "https://nozbe.com/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nozbe.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Responsible research consistent with the rules of this document is considered authorized conduct",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nozbe pays $30 to $800+ via PayPal for bugs in nozbe.app, its iOS/Android apps and api4.nozbe.com, reports go to security@nozbe.com, and compliant research is treated as authorized conduct.",
+      "id": "Nozbe membayar $30 sampai $800+ via PayPal untuk bug di nozbe.app, aplikasi iOS/Android-nya, dan api4.nozbe.com; laporan dikirim ke security@nozbe.com dan riset yang patuh dianggap sebagai tindakan yang berwenang."
+    }
+  },
+  {
+    "id": "global-octopus-deploy",
+    "name": "Octopus Deploy",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://octopus.com/security/disclosure",
+    "policy_url": "https://octopus.com/security/disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "octopus.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We promise not to take legal action against anyone who acts in good faith",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Octopus Deploy's disclosure policy takes reports at security@octopus.com for *.octopus.com and its products, promises no legal action for good-faith research, and states it has no monetary rewards program.",
+      "id": "Kebijakan disclosure Octopus Deploy menerima laporan di security@octopus.com untuk *.octopus.com dan produknya, berjanji tidak menuntut peneliti beritikad baik, dan menyatakan tidak memiliki program reward uang."
+    }
+  },
+  {
+    "id": "global-entrust-idv-onfido",
+    "name": "Entrust IDV (Onfido)",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://documentation.onfido.com/guide/responsible-disclosure",
+    "policy_url": "https://documentation.onfido.com/guide/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "onfido.com"
+    ],
+    "channels": [
+      "portal",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Entrust IDV (formerly Onfido) documents responsible disclosure via the vdp.onfido.com portal or responsibledisclosure@entrust.com and says it runs a private paid bug bounty on YesWeHack.",
+      "id": "Entrust IDV (sebelumnya Onfido) mendokumentasikan responsible disclosure lewat portal vdp.onfido.com atau responsibledisclosure@entrust.com dan menyatakan menjalankan bug bounty privat berbayar di YesWeHack."
+    }
+  },
+  {
+    "id": "global-oro-inc",
+    "name": "Oro Inc.",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://oroinc.com/bug-bounty/",
+    "policy_url": "https://oroinc.com/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oroinc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Oro's bug bounty page pays severity-based rewards for newly discovered vulnerabilities in any Oro website or product, with reports emailed to security@oroinc.com and no safe-harbor text.",
+      "id": "Halaman bug bounty Oro membayar reward berdasarkan tingkat keparahan untuk kerentanan yang baru ditemukan di situs web atau produk Oro mana pun, laporan dikirim via email ke security@oroinc.com, dan tidak ada teks safe harbor."
+    }
+  },
+  {
+    "id": "global-picky-assist",
+    "name": "Picky Assist",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://pickyassist.com/blog/bug-bounty-program-bug-beacon/",
+    "policy_url": "https://pickyassist.com/blog/bug-bounty-program-bug-beacon/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pickyassist.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Picky Assist's Bug Beacon program pays up to $100 via PayPal/bank transfer for qualifying bugs in pickyassist.com/app.pickyassist.com reported to support@pickyassist.com, with patched-bug credit in its Hall of Fame.",
+      "id": "Program Bug Beacon Picky Assist membayar hingga $100 via PayPal/transfer bank untuk bug yang memenuhi syarat di pickyassist.com/app.pickyassist.com yang dilaporkan ke support@pickyassist.com, dengan kredit Hall of Fame setelah bug ditambal."
+    }
+  },
+  {
+    "id": "global-porkbun",
+    "name": "Porkbun",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://porkbun.com/products/bug_bounty",
+    "policy_url": "https://porkbun.com/products/bug_bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "porkbun.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Porkbun pays $750/$500/$250 for P1-P3 (and $0-$100 for P4) vulnerabilities in porkbun.com and api.porkbun.com emailed to bug-bounty@porkbun.com, with possible recommendation credit for low-priority reports.",
+      "id": "Porkbun membayar $750/$500/$250 untuk kerentanan P1-P3 (dan $0-$100 untuk P4) di porkbun.com dan api.porkbun.com yang dikirim via email ke bug-bounty@porkbun.com, dengan kemungkinan kredit rekomendasi untuk laporan prioritas rendah."
+    }
+  },
+  {
+    "id": "global-purevpn",
+    "name": "PureVPN",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.purevpn.com/vulnerability-disclosure-policy",
+    "policy_url": "https://www.purevpn.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "purevpn.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PureVPN's vulnerability disclosure policy lists in-scope flaw types and exclusions, pays up to USD 1,500 at its sole discretion for qualifying reports, and requires plain-text reports to security@purevpn.com.",
+      "id": "Kebijakan vulnerability disclosure PureVPN mencantumkan jenis kerentanan yang masuk ruang lingkup dan pengecualiannya, membayar hingga USD 1.500 atas diskresi penuhnya untuk laporan yang memenuhi syarat, serta mewajibkan laporan teks biasa ke security@purevpn.com."
+    }
+  },
+  {
+    "id": "global-razer",
+    "name": "Razer",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.razer.com/security/bug-bounty-program",
+    "policy_url": "https://www.razer.com/security/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "razer.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Razer's own bug bounty page directs researchers to sign up with Inspectiv for its Chroma, Cortex and Razer ID programs and says the most helpful reports can score a reward.",
+      "id": "Halaman bug bounty Razer sendiri mengarahkan peneliti untuk mendaftar di Inspectiv bagi program Chroma, Cortex, dan Razer ID, dan menyatakan laporan paling membantu dapat memperoleh hadiah."
+    }
+  },
+  {
+    "id": "global-sendcloud",
+    "name": "Sendcloud",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.sendcloud.com/bug-bounty-program/",
+    "policy_url": "https://www.sendcloud.com/bug-bounty-program/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sendcloud.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Any testing conducted in line with this policy is considered authorized. We will not pursue legal action against researchers who act in good faith",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sendcloud's bug bounty page takes valid reports at security@sendcloud.com, excludes marketing sites except for critical issues, and invites qualifying researchers into a private program with severity-based rewards.",
+      "id": "Halaman bug bounty Sendcloud menerima laporan valid di security@sendcloud.com, mengecualikan situs pemasaran kecuali untuk isu kritis, dan mengundang peneliti yang memenuhi syarat ke program privat dengan hadiah berbasis tingkat keparahan."
+    }
+  },
+  {
+    "id": "global-sketch",
+    "name": "Sketch",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.sketch.com/security/disclosure/",
+    "policy_url": "https://www.sketch.com/security/disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sketch.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you concerning the report",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sketch's responsible disclosure policy covers its marketing website, web app, API and licensing system, accepts findings via its contact form, credits discoverers, and states it has no monetary rewards system yet.",
+      "id": "Kebijakan responsible disclosure Sketch mencakup situs pemasaran, aplikasi web, API, dan sistem lisensinya, menerima temuan melalui formulir kontaknya, memberi kredit kepada penemu, dan menyatakan belum memiliki sistem hadiah uang."
+    }
+  },
+  {
+    "id": "global-smokescreen",
+    "name": "Smokescreen",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.smokescreen.io/responsible-disclosure-policy/",
+    "policy_url": "https://www.smokescreen.io/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "smokescreen.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Smokescreen's responsible disclosure policy limits scope to *.smokescreen.io and latest product builds, takes encrypted reports at security@smokescreen.io, publicly acknowledges compliant researchers, and may invite them to a private bounty program.",
+      "id": "Kebijakan responsible disclosure Smokescreen membatasi ruang lingkup pada *.smokescreen.io dan build produk terbaru, menerima laporan terenkripsi di security@smokescreen.io, mengakui peneliti yang mematuhi aturan secara publik, dan dapat mengundang mereka ke program bounty privat."
+    }
+  },
+  {
+    "id": "global-soldera",
+    "name": "Soldera",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.soldera.org/terms/vdp",
+    "policy_url": "https://www.soldera.org/terms/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "soldera.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with this policy during your research and act in good faith, we will consider your access authorised, and we will not pursue legal action",
+    "recognition": [
+      "thanks",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Soldera's disclosure-only VDP for its energy attribute certificate platform invites good-faith reports to security@soldera.org, aims to acknowledge within 7 working days, offers discretionary credit or hall-of-fame entry, and pays no monetary rewards.",
+      "id": "VDP khusus disclosure Soldera untuk platform sertifikat atribut energi mengundang laporan beritikad baik ke security@soldera.org, menargetkan konfirmasi dalam 7 hari kerja, menawarkan kredit diskresioner atau entri hall of fame, dan tidak membayar hadiah uang."
+    }
+  },
+  {
+    "id": "global-td-bank-group",
+    "name": "TD Bank Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability",
+    "policy_url": "https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "td.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "If you conduct research and submit your findings to TD in accordance with this Policy, we will consider it authorized conduct",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TD Bank Group's responsible disclosure program covers its publicly accessible systems and applications, explicitly operates no paid bug bounty and offers no reward, and treats policy-compliant research as authorized conduct while reserving all legal rights.",
+      "id": "Program responsible disclosure TD Bank Group mencakup sistem dan aplikasi publiknya, secara eksplisit tidak menjalankan bug bounty berbayar dan tidak menawarkan hadiah, serta menganggap riset yang mematuhi kebijakan sebagai perilaku yang diizinkan sambil tetap mempertahankan semua hak hukumnya."
+    }
+  },
+  {
+    "id": "global-tecno",
+    "name": "TECNO",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://security.tecno.com/dashboard",
+    "policy_url": "https://security.tecno.com/dashboard",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tecno.com"
+    ],
+    "channels": [
+      "portal",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "cve",
+      "certificate",
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TECNO Security Response Center publishes paid vulnerability reward rules and 2026 researcher incentives in USD, assigns CVE IDs as a CNA with e-certificates and acknowledgment announcements, and accepts reports via its portal and security.tecno@tecno-mobile.com.",
+      "id": "TECNO Security Response Center menerbitkan aturan hadiah kerentanan berbayar dan insentif peneliti 2026 dalam USD, menetapkan ID CVE sebagai CNA disertai sertifikat elektronik dan pengumuman apresiasi, serta menerima laporan lewat portalnya dan security.tecno@tecno-mobile.com."
+    }
+  },
+  {
+    "id": "global-topx",
+    "name": "TopX",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://topx.one/security/policy",
+    "policy_url": "https://topx.one/security/policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "topx.one"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not initiate or support legal action against you for accidental, good-faith violations of this policy",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TopX's own-domain security policy, blocked to direct fetching but summarised from the policy text, offers USD 75-2600 by severity, full safe harbor for good-faith research, email reporting to cybersecurity@topx.one and an optional hall of fame entry.",
+      "id": "Kebijakan keamanan domain sendiri TopX, yang terblokir untuk pengambilan langsung tetapi diringkas dari teks kebijakannya, menawarkan USD 75-2600 berdasarkan tingkat keparahan, safe harbor penuh untuk riset beritikad baik, pelaporan lewat email ke cybersecurity@topx.one dan entri hall of fame opsional."
+    }
+  },
+  {
+    "id": "global-tryhackme",
+    "name": "TryHackMe",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
+    "policy_url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tryhackme.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TryHackMe's bug bounty article covers tryhackme.com and tryhackme.tech, pays USD 100-1000+ by severity tier, requires reports to support@tryhackme.com, and grants a Bug Hunter title after three or more valid higher-severity reports, with no safe harbor statement.",
+      "id": "Artikel bug bounty TryHackMe mencakup tryhackme.com dan tryhackme.tech, membayar USD 100-1000+ berdasarkan tingkatan keparahan, mewajibkan laporan ke support@tryhackme.com, dan memberikan gelar Bug Hunter setelah tiga laporan valid berkeparahan lebih tinggi, tanpa pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "global-uxcam",
+    "name": "UXCam",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://uxcam.com/bug-bounty",
+    "policy_url": "https://uxcam.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uxcam.com"
+    ],
+    "channels": [
+      "portal",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take any legal action against you if you play by the rules.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UXCam's bug bounty page scopes uxcam.com, uxc.am and uxcam-storage.com plus its SDKs, pays P1 USD 650-1000 down to P4 USD 50-150 via PayPal or bank transfer, requires portal submissions, promises no legal action if rules are followed and maintains a hall of fame.",
+      "id": "Halaman bug bounty UXCam mencakup uxcam.com, uxc.am dan uxcam-storage.com beserta SDK-nya, membayar P1 USD 650-1000 hingga P4 USD 50-150 lewat PayPal atau transfer bank, mewajibkan pengiriman lewat portal, menjanjikan tidak ada langkah hukum bila aturan dipatuhi dan memiliki hall of fame."
+    }
+  },
+  {
+    "id": "global-walmart",
+    "name": "Walmart",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://corporate.walmart.com/article/responsible-disclosure-policy",
+    "policy_url": "https://corporate.walmart.com/article/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "walmart.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against, or suspend or terminate the accounts of, researchers who discover and report security vulnerabilities",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Walmart's responsible disclosure policy takes reports through the form at the bottom of its corporate page, promises no legal action or account suspension for compliant researchers, and says reporters may be eligible for discretionary monetary compensation.",
+      "id": "Kebijakan responsible disclosure Walmart menerima laporan lewat formulir di bagian bawah halaman korporatnya, menjanjikan tidak ada langkah hukum atau penangguhan akun bagi peneliti yang patuh, dan menyatakan pelapor dapat memperoleh kompensasi uang diskresioner."
+    }
+  },
+  {
+    "id": "global-zynga",
+    "name": "Zynga",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://www.zynga.com/security/whitehats/",
+    "policy_url": "https://www.zynga.com/security/whitehats/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zynga.com"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Zynga's Responsible Disclosure Program page invites confidential reports of vulnerabilities or game-logic bugs via its submission form or whitehat@zynga.com under strict confidentiality and research rules, mentioning no payment, recognition or safe harbor.",
+      "id": "Halaman Responsible Disclosure Program Zynga mengundang laporan rahasia tentang kerentanan atau bug logika game lewat formulir pengiriman atau whitehat@zynga.com dengan aturan kerahasiaan dan riset yang ketat, tanpa menyebut pembayaran, pengakuan atau safe harbor."
+    }
   }
 ]

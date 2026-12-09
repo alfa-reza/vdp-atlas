@@ -444,5 +444,43 @@
       "en": "municipal asset contact",
       "id": "kontak aset pemkot"
     }
+  },
+  {
+    "id": "tr-btcturk",
+    "name": "BtcTurk",
+    "country_code": "TR",
+    "category": "company",
+    "official_url": "https://www.btcturk.com/odul-avciligi",
+    "policy_url": "https://www.btcturk.com/odul-avciligi",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "btcturk.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BtcTurk publishes a reward program page; reports reach security@btcturk.com via its security.txt.",
+      "id": "BtcTurk menerbitkan halaman program imbalan; laporan disampaikan ke security@btcturk.com melalui security.txt-nya."
+    }
   }
 ]

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**43 active VDPs/bounties** · **10 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (26)](#companies--platforms-26) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (10)](#passive-reporting-channels-10)
+**44 active VDPs/bounties** · **10 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (27)](#companies--platforms-27) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (10)](#passive-reporting-channels-10)
 
 ## National government (2)
 
@@ -61,7 +61,7 @@
 - [**Wuppertal**](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) · **Safe harbor:** Explicit · **Recognition:** Letter · DE
   Official thank-you letter (Dankesschreiben) for relevant findings.
 
-## Companies & platforms (26)
+## Companies & platforms (27)
 
 - [**Audi**](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html) · `vulnerability@audi.de` · **Safe harbor:** Unknown
   German automaker with a cyber security vulnerability reporting contact.
@@ -172,6 +172,9 @@
 
 - [**Stadtwerke Bielefeld-Gruppe**](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) · **Safe harbor:** Explicit · EN
   PDF policy covering the entire Stadtwerke Bielefeld group incl. subsidiaries. Reports via the web form at stadtwerke-bielefeld.de (IT security notices). "Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten." No obligation to grant remuneration or a bonus; recognition at the affected company's discretion.
+
+- [**WEB.DE**](https://bugbounty.web.de/english.html) · **Safe harbor:** None · **Reward:** Paid bounty · EN
+  WEB.DE's English bug bounty page scopes authenticated web apps processing customer data across WEB.DE, GMX and mail.com as one product, pays impact-dependent amounts to report@bugbounty.web.de under responsible disclosure rules, and contains no safe harbor statement.
 
 - [**XING**](https://www.xing.com/rfc-2350.txt) · `security-reports@new-work.se` · **Safe harbor:** Unknown
   Xing is a German social network headquartered in Hamburg that publishes an RFC 2350 security policy.

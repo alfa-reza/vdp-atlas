@@ -1927,5 +1927,41 @@
       "en": "German industrial and technology conglomerate with a dedicated CERT vulnerability process. Listed in diodb as partial safe harbor (unverified).",
       "id": "Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
     }
+  },
+  {
+    "id": "de-web-de",
+    "name": "WEB.DE",
+    "country_code": "DE",
+    "category": "company",
+    "official_url": "https://bugbounty.web.de/english.html",
+    "policy_url": "https://bugbounty.web.de/english.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "web.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "WEB.DE's English bug bounty page scopes authenticated web apps processing customer data across WEB.DE, GMX and mail.com as one product, pays impact-dependent amounts to report@bugbounty.web.de under responsible disclosure rules, and contains no safe harbor statement.",
+      "id": "Halaman bug bounty WEB.DE berbahasa Inggris mencakup aplikasi web terautentikasi yang memproses data pelanggan di WEB.DE, GMX dan mail.com sebagai satu produk, membayar jumlah bergantung dampak ke report@bugbounty.web.de berdasarkan aturan responsible disclosure, dan tidak memuat pernyataan safe harbor."
+    }
   }
 ]

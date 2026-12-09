@@ -1408,5 +1408,404 @@
       "en": "Zomato is an Indian food delivery platform with a security page for vulnerability reports. Listed in diodb as full safe harbor (unverified).",
       "id": "Zomato adalah platform pengiriman makanan India dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
+  },
+  {
+    "id": "in-apna",
+    "name": "Apna",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://apna.co/vulnerability-disclosure-policy",
+    "policy_url": "https://apna.co/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "apna.co"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not initiate or support legal action against you for accidental, good-faith violations of this policy.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Apna publishes a VDP covering apna.co, employer.apna.co and its mobile apps, with explicit safe harbor, email and form reporting, a hall of fame and no cash rewards.",
+      "id": "Apna menerbitkan VDP yang mencakup apna.co, employer.apna.co, dan aplikasi selulernya, dengan safe harbor eksplisit, pelaporan melalui email dan formulir, hall of fame, serta tanpa imbalan uang tunai."
+    }
+  },
+  {
+    "id": "in-flipkart",
+    "name": "Flipkart",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.flipkart.com/pages/security",
+    "policy_url": "https://www.flipkart.com/pages/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flipkart.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Flipkart's own responsible disclosure page describes its public HackerOne bug bounty, impact-tied payouts with possible extra-mile bonuses, and Hall of Fame acknowledgement for approved public disclosures.",
+      "id": "Halaman responsible disclosure Flipkart sendiri menjelaskan bug bounty HackerOne publiknya, pembayaran yang terkait dampak dengan kemungkinan bonus ekstra, dan pengakuan Hall of Fame untuk pengungkapan publik yang disetujui."
+    }
+  },
+  {
+    "id": "in-impactguru",
+    "name": "ImpactGuru",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.impactguru.com/bug-bounty",
+    "policy_url": "https://www.impactguru.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "impactguru.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate",
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ImpactGuru's Responsible Disclosure Bug Bounty offers a monetary reward by severity plus a certificate and Hall of Fame mention for reports emailed to bugbounty@impactguru.com, scoped to whitehat.impactguru.com and its mobile apps.",
+      "id": "Program Bug Bounty Pengungkapan Bertanggung Jawab ImpactGuru menawarkan hadiah uang berdasarkan tingkat keparahan plus sertifikat dan penyebutan di Hall of Fame untuk laporan yang dikirim ke bugbounty@impactguru.com, dengan cakupan whitehat.impactguru.com dan aplikasi selulernya."
+    }
+  },
+  {
+    "id": "in-instamojo",
+    "name": "Instamojo",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy",
+    "policy_url": "https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "instamojo.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Instamojo's help-center Bug Bounty Policy takes reports at bugbounty@instamojo.com for its listed domains and apps but states bounty transfers are temporarily paused.",
+      "id": "Kebijakan Bug Bounty Instamojo di pusat bantuannya menerima laporan ke bugbounty@instamojo.com untuk domain dan aplikasi yang tercantum, tetapi menyatakan transfer bounty sementara dihentikan."
+    }
+  },
+  {
+    "id": "in-makemytrip",
+    "name": "MakeMyTrip",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.makemytrip.com/pwa-hlp/mmtbb/report",
+    "policy_url": "https://www.makemytrip.com/pwa-hlp/mmtbb/report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "makemytrip.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MakeMyTrip's vulnerability disclosure page on its own domain takes reports via its web form without expectation of reward and lists past responsible-disclosure contributors in a Thanks section.",
+      "id": "Halaman pengungkapan kerentanan MakeMyTrip di domain sendiri menerima laporan lewat formulir web tanpa mengharapkan hadiah dan mencantumkan kontributor pengungkapan bertanggung jawab sebelumnya di bagian Thanks."
+    }
+  },
+  {
+    "id": "in-shopclues",
+    "name": "ShopClues",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.shopclues.com/wall-of-fame.html",
+    "policy_url": "https://www.shopclues.com/wall-of-fame.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shopclues.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ShopClues' Wall of Fame page thanks responsible-disclosure reporters by year from 2017 to 2023 and asks for vulnerability details by email to security@shopclues.com, with no monetary reward stated.",
+      "id": "Halaman Wall of Fame ShopClues berterima kasih kepada pelapor responsible disclosure berdasarkan tahun dari 2017 hingga 2023 dan meminta detail kerentanan melalui email ke security@shopclues.com, tanpa hadiah uang yang dinyatakan."
+    }
+  },
+  {
+    "id": "in-upstox",
+    "name": "Upstox",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://upstox.com/bug-bounty/",
+    "policy_url": "https://upstox.com/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "upstox.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Upstox's bug bounty page lists severity categories from Critical+ to Informational+, in-scope subdomains including smallcases and streak, requires a Gmail account to submit via its form, decides monetary rewards case by case, and contains no safe harbor statement.",
+      "id": "Halaman bug bounty Upstox mencantumkan kategori keparahan dari Critical+ hingga Informational+, subdomain dalam cakupan termasuk smallcases dan streak, mewajibkan akun Gmail untuk mengirim lewat formulirnya, menentukan hadiah uang kasus per kasus, dan tidak memuat pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "in-zerodha",
+    "name": "Zerodha",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://zerodha.com/bug-bounty/",
+    "policy_url": "https://zerodha.com/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zerodha.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Zerodha's own-domain bug bounty page is only for valid security bugs, routes reports to Com Olho's Zerodha Bug Bounty Program, and says valid issues spotted are fairly rewarded, with program terms held on the external portal.",
+      "id": "Halaman bug bounty domain sendiri Zerodha hanya untuk bug keamanan yang valid, mengarahkan laporan ke Program Bug Bounty Zerodha milik Com Olho, dan menyatakan masalah valid yang ditemukan akan diberi hadiah secara adil, dengan ketentuan program berada di portal eksternal."
+    }
+  },
+  {
+    "id": "in-groww",
+    "name": "Groww",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://groww.in/p/security/",
+    "policy_url": "https://groww.in/p/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "groww.in"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Groww's own security-practices page directs bug submitters to its security.groww.in portal, but the live page read gives no reward, scope, or safe-harbor terms.",
+      "id": "Halaman praktik keamanan Groww di domain sendiri mengarahkan pelapor bug ke portal security.groww.in, tetapi halaman yang terbaca tidak mencantumkan hadiah, cakupan, atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "in-indmoney",
+    "name": "INDmoney",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.indmoney.com/page/bug-bounty",
+    "policy_url": "https://www.indmoney.com/page/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "indmoney.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "INDmoney's private bug bounty page offers case-by-case monetary rewards and possible Hall of Fame listing for reports emailed to BugBounty@indmoney.com, scoped to indmoney.com and the indiawealth.in API.",
+      "id": "Halaman bug bounty privat INDmoney menawarkan hadiah uang per kasus dan kemungkinan tercantum di Hall of Fame untuk laporan yang dikirim ke BugBounty@indmoney.com, dengan cakupan indmoney.com dan API indiawealth.in."
+    }
+  },
+  {
+    "id": "in-mcdelivery-mcdonald-s-india-west-and-south",
+    "name": "McDelivery (McDonald's India West & South)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://mcdelivery.co.in/bug-bounty",
+    "policy_url": "https://mcdelivery.co.in/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mcdelivery.co.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hardcastle Restaurants' McDelivery bug bounty pays Rs 2,500 in McDonald's India West & South coupons per valid bug, takes reports at bugbounty@mcdonaldsindia.com, and lists 2024 reporter names.",
+      "id": "Program bug bounty McDelivery milik Hardcastle Restaurants membayar Rs 2.500 dalam bentuk kupon McDonald's India Barat & Selatan untuk setiap bug valid, menerima laporan ke bugbounty@mcdonaldsindia.com, dan mencantumkan nama pelapor tahun 2024."
+    }
   }
 ]

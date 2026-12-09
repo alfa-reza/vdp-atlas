@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**310 active VDPs/bounties** · **17 passive channels** · [National government (73)](#national-government-73) · [Subnational governments (35)](#subnational-governments-35) · [Companies & platforms (191)](#companies--platforms-191) · [Universities & institutions (10)](#universities--institutions-10) · [Open-source & infrastructure (1)](#open-source--infrastructure-1) · [Passive reporting channels (17)](#passive-reporting-channels-17)
+**312 active VDPs/bounties** · **18 passive channels** · [National government (73)](#national-government-73) · [Subnational governments (35)](#subnational-governments-35) · [Companies & platforms (192)](#companies--platforms-192) · [Universities & institutions (11)](#universities--institutions-11) · [Open-source & infrastructure (1)](#open-source--infrastructure-1) · [Passive reporting channels (18)](#passive-reporting-channels-18)
 
 ## National government (73)
 
@@ -412,7 +412,7 @@
 - [**Wayne County Board of Elections**](https://www.waynecountyoh.gov/vulnerability/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. EI-ISAC process credit, no HoF; ack ≤1 workday, validation ≤5 workdays, pseudonyms allowed; voter data; minimal PoC only.
 
-## Companies & platforms (191)
+## Companies & platforms (192)
 
 - [**4leggedIT**](https://www.4leggedit.com/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Detailed Hall of Fame (finding + corrective-action narratives; good-faith non-vuln testing credited as Security Contributions); ack target ≤3 workdays, triage ≤7; high report volume; header-class findings exhausted, go deeper; take exact report email from live page.
@@ -688,6 +688,14 @@
 
 - [**Cruise**](https://www.gm.com/cybersecurity) · `disclosure@getcruise.com` · **Safe harbor:** Unknown
   Cruise is a US autonomous vehicle company with a security page. Listed in diodb as full safe harbor (unverified)
+
+- [**CVS Health**](https://www.cvshealth.com/vulnerability-disclosure-program) · **Safe harbor:** Partial · EN
+  CVS Health runs a no-bounty vulnerability disclosure program on its own site with a reporting form and good-faith guidelines limiting proof-of-concept testing on production systems.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "are all outside the scope of this program and outside any protections it affords from legal recourse"
+
+  </details>
 
 - [**DEF CON**](https://www.defcon.org/html/links/dc-policy.html) · `info@defcon.org` · **Safe harbor:** Unknown
   DEF CON is a US hacker conference that publishes a policy page relevant to security research.
@@ -1137,10 +1145,13 @@
 - [**Zelle**](https://www.zelle.com/security) · `bugbounty@earlywarning.com` · **Safe harbor:** Unknown
   Zelle is a US person-to-person payments network operated by Early Warning Services with a responsible disclosure program.
 
-## Universities & institutions (10)
+## Universities & institutions (11)
 
 - [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN
   CISO letter + HoF for validated high-risk findings; XSS/clickjacking no longer credited.
+
+- [**Harvard University**](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) · **Safe harbor:** None · **Recognition:** Letter · EN
+  Harvard HUIT's responsible vulnerability reporting standards require reports via its form under strict rules and offer only a possible letter of appreciation for in-scope findings, with no payment.
 
 - [**Library of Congress**](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · EN
   Scope = *.loc.gov and many related .gov properties (Congress.gov, Copyright.gov, etc.); bioguide.congress.gov excluded; 90-day coordination; receipt confirmed within one business day. No participant limit.
@@ -1179,12 +1190,13 @@
 - [**Ryan Finnie**](https://www.finnie.org/vuln/) · `ryan@finnie.org` · **Safe harbor:** Unknown
   Personal site of US-based developer Ryan Finnie with a vulnerability reporting page for his projects.
 
-## Passive reporting channels (17)
+## Passive reporting channels (18)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Open to international researchers. votebrevard.gov security.txt; election systems, passive findings only.
+- [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA publishes only a security.txt naming cybersecurity@cava.com as its security contact in English, with no disclosure policy text or reward offer.
 - [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Open to international researchers. champaigncountyil.gov security.txt; read live before use.
 - [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Open to international researchers. douglascountyor.gov security.txt; read live before use.
 - [**Duke University**](https://security.duke.edu/policies/responsible-disclosure/) (EN) - Written permission required for scanning.

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**17 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (10)](#companies--platforms-10) · [Open-source & infrastructure (1)](#open-source--infrastructure-1) · [Passive reporting channels (6)](#passive-reporting-channels-6)
+**18 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (11)](#companies--platforms-11) · [Open-source & infrastructure (1)](#open-source--infrastructure-1) · [Passive reporting channels (6)](#passive-reporting-channels-6)
 
 ## National government (2)
 
@@ -36,7 +36,7 @@
 - [**University of Victoria**](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) · `vulnerabilities@uvic.ca` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing.
 
-## Companies & platforms (10)
+## Companies & platforms (11)
 
 - [**AIOrouter**](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN/FR
   Tiered HoF P0-P3; ack 48h + tracking ID.
@@ -52,6 +52,9 @@
 
 - [**D2L Brightspace**](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Reward:** Discretionary reward · EN
   LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.
+
+- [**Shakepay**](https://legal.shakepay.com/bug-bounty-program) · **Safe harbor:** None · **Reward:** Paid bounty · FR
+  Shakepay's French bug bounty page covers shakepay.com, its API and mobile apps, pays up to CAD 4,000 for severe issues (CAD 5,000/month maximum) in Bitcoin or Interac, and takes reports at bugbounty@shakepay.com.
 
 - [**Silvergoldbull**](https://silvergoldbull.com/bug-bounty/) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified)
