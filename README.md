@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-2294-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1760-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-391-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-2310-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1776-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-396-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-08**, this directory tracks **2,294 entries** (**1,760 active VDPs & bug bounties** and **534 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-08**, this directory tracks **2,310 entries** (**1,776 active VDPs & bug bounties** and **534 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and SQLite databases are auto-generated.
 
 ## Quick Links
@@ -63,8 +63,8 @@ All **16 programs** below currently pass our stricter checks: **explicit written
 | [Netherlands](directory/en/Netherlands.md) | 153 | 8 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 82 | 26 |
 | [Indonesia](directory/en/Indonesia.md) | 73 | 76 |
+| [India](directory/en/India.md) | 60 | 6 |
 | [Germany](directory/en/Germany.md) | 44 | 10 |
-| [India](directory/en/India.md) | 44 | 6 |
 | [Australia](directory/en/Australia.md) | 33 | 3 |
 | [Belgium](directory/en/Belgium.md) | 21 | 1 |
 | [Canada](directory/en/Canada.md) | 18 | 6 |
@@ -107,7 +107,7 @@ All **16 programs** below currently pass our stricter checks: **explicit written
 | [Guinea](directory/en/Guinea.md) | 1 | 1 |
 | [Hungary](directory/en/Hungary.md) | 1 | 0 |
 | [Iceland](directory/en/Iceland.md) | 3 | 1 |
-| [India](directory/en/India.md) | 44 | 6 |
+| [India](directory/en/India.md) | 60 | 6 |
 | [Indonesia](directory/en/Indonesia.md) | 73 | 76 |
 | [Iraq](directory/en/Iraq.md) | 3 | 4 |
 | [Ireland](directory/en/Ireland.md) | 1 | 1 |

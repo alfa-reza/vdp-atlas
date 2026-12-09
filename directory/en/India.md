@@ -2,12 +2,15 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**44 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (41)](#companies--platforms-41) · [Passive reporting channels (6)](#passive-reporting-channels-6)
+**60 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (56)](#companies--platforms-56) · [Passive reporting channels (6)](#passive-reporting-channels-6)
 
-## National government (1)
+## National government (2)
 
 - [**CERT-In**](https://www.cert-in.org.in/PDF/Vul_Report.pdf) · `info@cert-in.org.in` · **Safe harbor:** Unknown
   Indian national computer emergency response team with a vulnerability reporting process.
+
+- [**NIXI (National Internet Exchange of India)**](https://nixi.in/.well-known/security.txt) · `itadmin@nixi.in` · **Safe harbor:** Unknown · EN
+  National Internet Exchange of India (MeitY-recognized section 8 company operating .in and Bharat domains) publishes a security.txt (Expires 2027-09-21) with an email reporting contact. No detailed vulnerability disclosure policy page found at verification time.
 
 ## Subnational governments (2)
 
@@ -17,7 +20,7 @@
 - [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN/HI
   Official Acknowledgements + Policy pages exist (verify Policy text live before active testing)
 
-## Companies & platforms (41)
+## Companies & platforms (56)
 
 - [**Apna**](https://apna.co/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Apna publishes a VDP covering apna.co, employer.apna.co and its mobile apps, with explicit safe harbor, email and form reporting, a hall of fame and no cash rewards.
@@ -33,11 +36,31 @@
 - [**Brisk Infosec**](https://www.briskinfosec.com/responsibledisclosure) · `contact@briskinfosec.com` · **Safe harbor:** Unknown
   Brisk Infosec is a cybersecurity services firm headquartered in Chennai, India, with a responsible disclosure policy.
 
+- [**BYJU'S**](https://byjus.com/reporting-issues-on-byjus-website/) · `bugreport@byjus.com` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  Responsible Vulnerability Disclosure Program published in December 2020 and last updated in January 2022. In scope only byjus.com, www.byjus.com and blog.byjus.com; other subdomains and all mobile apps are out of scope. Reports need a mandatory video proof of concept.
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://byjus.com/reporting-issues-on-byjus-website/hall-of-fame/
+
+  </details>
+
+- [**ClearTax (Clear Finance Technology)**](https://cleartax.in/.well-known/security.txt) · `security-reports@cleartax.in` · **Safe harbor:** Unknown · EN
+  Indian tax and compliance fintech (ClearTax) publishes a security.txt reporting contact for its products. No standalone policy page, safe harbor statement or reward structure was found at verification time.
+
 - [**CognoShift Sanad**](https://www.cognoshift.in/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · **Reward:** Swag / points · EN
   Hall of fame with token rewards for first 10 reports; SLA 2 workdays for response and 5 workdays for triage.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "We will not pursue legal action against good-faith security research that follows this disclosure programme."
+
+  </details>
+
+- [**CoinSwitch**](https://coinswitch.co/bug-bounty) · **Safe harbor:** Explicit · **Reward:** Discretionary reward (Bounty amounts are decided by the CoinSwitch bug bounty team based on criticality and impact, with no obligation to pay.) · EN
+  Public bug bounty page for coinswitch.co and the CoinSwitch Android and iOS apps. Reports are submitted through a Google Form, and there is no Hall of Fame.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Security researchers who engage responsibly and in good faith within the bug bounty program will not face legal consequences."
+  - **Submission URL:** https://docs.google.com/forms/d/1ZAA4fJQVa7I_eLScyBynAjLWSIWVeopaqHcjlgKZ3gU
 
   </details>
 
@@ -79,8 +102,20 @@
 - [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Unknown · **Recognition:** Certificate, Hall of Fame · EN
   VDP published August 2026 offering Hall of Fame and certificate for valid submissions.
 
+- [**ixigo**](https://www.ixigo.com/responsible-disclosure-policy) · `security@ixigo.com` · **Safe harbor:** None · **Reward:** Discretionary reward (The minimum reward value for eligible submissions is monetary or other goodies, as determined by ixigo.) · EN
+  Responsible disclosure policy published through a machine readable security.txt at the site root that points to the policy page. In scope: ixigo.com, its subdomains and the latest ixigo mobile apps. The policy warns that non-compliance may result in legal action, so there is no safe harbour statement.
+
 - [**Layers Education**](https://layers.education/responsible-disclosure-policy) · **Safe harbor:** Explicit · EN
   Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.
+
+- [**Licious**](https://www.licious.in/bug-bounty-guidelines) · **Safe harbor:** Explicit · **Reward:** Paid bounty (Reward amounts are tied to severity, exploitability and report quality; no fixed payout table is published.) · EN
+  Bug bounty guidelines with a Google Form reporting channel and triage SLAs by severity. Public disclosure is prohibited. In scope: the Licious web application, the Android and iOS apps and Licious APIs.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Licious commits not to pursue legal action against security researchers who conduct testing within the defined scope, avoid privacy violations and service disruption, report promptly with sufficient detail, act in good faith and comply with the disclosure policy."
+  - **Submission URL:** https://docs.google.com/forms/d/e/1FAIpQLSerotlL7b2HoUZAKCkN0DOtJlbjK73leB0hqqICW5ase0MnXA/viewform
+
+  </details>
 
 - [**MAGDOX**](https://magdox.io/responsible-disclosure/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · EN
   Responsible disclosure policy with explicit safe harbor and hall of fame credit.
@@ -98,6 +133,23 @@
 
 - [**McDelivery (McDonald's India West & South)**](https://mcdelivery.co.in/bug-bounty) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
   Hardcastle Restaurants' McDelivery bug bounty pays Rs 2,500 in McDonald's India West & South coupons per valid bug, takes reports at bugbounty@mcdonaldsindia.com, and lists 2024 reporter names.
+
+- [**MoEngage**](https://www.moengage.com/responsible-disclosure/) · `security@moengage.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  Responsible disclosure policy for *.moengage.com with a published PGP key, acknowledgement within 24 hours and triage in 3 business days. The policy forbids public disclosure of reported issues even after they are fixed.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "MoEngage states that research conducted in good faith and in compliance with the policy is authorised and that it will not pursue legal action for such research."
+
+  </details>
+
+- [**MPL (Mobile Premier League)**](https://www.mpl.live/bug-bounty) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Paid bounty (Reward per valid report based on severity and report quality, paid by wire transfer within 14 business days.) · EN
+  Public bug bounty page for MPL apps and poker web, published 13 March 2025. Reports go through a Google Form and the programme asks researchers to use a real email address. No safe harbour clause on the page.
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://www.mpl.live/bug-bounty-hall-of-fame
+  - **Submission URL:** https://forms.gle/igWfggRQA7ToSg5x5
+
+  </details>
 
 - [**Myntra**](http://www.myntra.com/security/whitehat) · `security@myntra.com` · **Safe harbor:** Unknown
   Myntra is an Indian online fashion retailer with a whitehat security page.
@@ -133,11 +185,26 @@
 - [**PharmEasy**](https://pharmeasy.in/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public recognition, Hall of Fame for Critical/High only; scope pharmeasy.in + blog + api only; ⚠️ stop-and-notify immediately on PII/financial data; automated-scanner reports rejected.
 
+- [**PhonePe**](https://www.phonepe.com/report-vulnerability/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  Responsible disclosure page with a public report form. Recognition is Hall of Fame only, and the team targets 3-5 business days for a first reply. In scope: PhonePe and Share.Market apps, phonepe.com, support/business/api subdomains and Indus OS products.
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://www.phonepe.com/report-vulnerability/#hall-of-fame
+  - **Submission URL:** https://www.phonepe.com/report-vulnerability/report/
+
+  </details>
+
 - [**Pingovo**](https://pingovo.com/responsible-disclosure) · **Safe harbor:** Explicit · EN
   Critical ack 24h; scanner-only reports rejected.
 
+- [**Policybazaar**](https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf) · `infosec@policybazaar.com` · **Safe harbor:** None · **Reward:** Paid bounty (Critical PII findings pay $500-2000 and high findings $100-500, at Policybazaar's discretion.) · EN
+  PII Bug Bounty Guidelines version 5.0, document code Policybazaar-PII-BBG-V5.0, released 25 October 2026 and published as a PDF on the Policybazaar CDN. Personal data findings on *.policybazaar.com and *.pbpartners.com plus the mobile apps are in scope. **Restriction:** Researchers must register as an applicant and obtain written authorization before testing..
+
 - [**Practo**](https://www.practo.com/company/responsible-disclosure-policy) · `secure@practo.com` · **Safe harbor:** Unknown
   Practo is an Indian digital healthcare platform with a published responsible disclosure policy. Listed in diodb as full safe harbor (unverified)
+
+- [**Rang De**](https://rangde.in/bug-bounty-program) · `security@rangde.in` · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Paid bounty (Critical INR 10,000-15,000, high INR 5,000-10,000, medium INR 500-5,000; low severity qualifies for the Hall of Fame only.) · EN
+  Bug Bounty Responsible Disclosure Program active since 1 February 2025. Reports are sent by email and only the first reporter of a unique issue is rewarded. Governed by Indian law with exclusive jurisdiction in Bengaluru.
 
 - [**Secure Cyber Future**](https://www.securecyberfuture.com/responsible-disclosure) · `contact@securecyberfuture.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Cybersecurity consultancy headquartered in Mumbai, India, offering penetration testing and breach response.
@@ -148,14 +215,40 @@
 - [**Swiggy**](https://www.swiggy.com/bug-bounty) · `security@swiggy.in` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Indian food delivery platform with a bug bounty page. Listed in diodb as full safe harbor (unverified)
 
+- [**Tata 1mg**](https://www.1mg.com/.well-known/security.txt) · `bugbounty@1mg.com` · **Safe harbor:** Unknown · EN
+  Indian digital healthcare platform (Tata Group) publishes a security.txt (Expires 2027-07-21) pointing to a dedicated bug bounty mailbox. No self-hosted policy page was found at verification time; rewards and safe harbor status unknown.
+
 - [**TeenFounders**](https://teenfounders.in/security) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Permanent Security Hall of Fame for verified submissions; ⚠️ teen users + camera age-verification; own account only, minimal proof, get written safe-harbor confirmation before active testing; ack 24-48h.
 
 - [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public recognition, Hall of Fame for Critical/High only; scope thyrocare.com + thyronxt only; ⚠️ diagnostic patient data; stop-and-notify; confirm archive.-hosted policy still current on main site.
 
+- [**Times Internet**](https://timesinternet.in/responsible-disclosure/policy.html) · `responsible-disclosure@timesinternet.in` · **Safe harbor:** None · EN
+  India's largest digital media company (The Times of India, Economic Times). Permission-first policy: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing. The same policy is referenced from mirchi.in. **Restriction:** Permission-first: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing..
+
 - [**Upstox**](https://upstox.com/bug-bounty/) · **Safe harbor:** None · **Reward:** Paid bounty · EN
   Upstox's bug bounty page lists severity categories from Critical+ to Informational+, in-scope subdomains including smallcases and streak, requires a Gmail account to submit via its form, decides monetary rewards case by case, and contains no safe harbor statement.
+
+- [**Vodafone Idea (Vi)**](https://www.myvi.in/responsible-disclosure-policy) · `vulnerability.disclosure@vodafoneidea.com` · **Safe harbor:** Explicit · **Recognition:** Letter · EN
+  Responsible disclosure policy for Vodafone Idea products and services, with reports sent by email to vulnerability.disclosure@vodafoneidea.com. The page explicitly states there is no public bug bounty programme and that compensation requests are not considered.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take any legal action against or suspend or terminate the accounts of those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy."
+
+  </details>
+
+- [**WazirX**](https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program) · `security@wazirx.com` · **Safe harbor:** None · **Reward:** Paid bounty (Minimum bounty $100, up to $500 for high or critical issues, and above $500 considered for exceptionally critical findings.) · EN
+  Vulnerability reporting programme described in the WazirX help centre. Reports are sent by email, with a first response within 2 business days and triage within 2-5 business days. In scope: *.wazirx.com and WazirX Android and iOS apps.
+
+- [**Whatfix**](https://whatfix.com/trust/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Paid bounty (P1 $1000, P2 $500, P3 $250, P4 $100 based on the initial CVSS-based rating.) · EN
+  Vulnerability disclosure programme with public rules, a safe harbour section and a Hall of Fame. Researchers register through a Google Form and receive access to two bug bounty tenants on the Whatfix dashboard, the editor extension and the embed flow.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "When conducting vulnerability research according to this policy, we consider this research to be authorized in accordance with the Computer Fraud and Abuse Act (CFAA) and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
+  - **Submission URL:** https://docs.google.com/forms/d/e/1FAIpQLSe9qYtzyB4i-EwBgJ7kdDZwJIja2p58OKWhuSoeoAa9nXJOQA/viewform?usp=sf_link
+
+  </details>
 
 - [**Winni**](https://www.winni.in/bug-bounty) · **Safe harbor:** Unknown
   Winni is an Indian online retailer with a bug bounty page for reporting vulnerabilities.

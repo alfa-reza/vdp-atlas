@@ -6,7 +6,7 @@
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-2294-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1760-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-391-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-2310-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1776-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-396-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
 
 > [!NOTE]
-> Per **2026-12-08**, direktori ini menghimpun **2.294 entri** (**1.760 VDP & bug bounty aktif** dan **534 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
+> Per **2026-12-08**, direktori ini menghimpun **2.310 entri** (**1.776 VDP & bug bounty aktif** dan **534 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan database SQLite dihasilkan secara otomatis.
 
 ## Navigasi Cepat
@@ -64,8 +64,8 @@ Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Amerika Serikat](directory/id/United-States.md) | 312 | 18 |
 | [Belanda](directory/id/Netherlands.md) | 153 | 8 |
 | [Inggris](directory/id/United-Kingdom.md) | 82 | 26 |
+| [India](directory/id/India.md) | 60 | 6 |
 | [Jerman](directory/id/Germany.md) | 44 | 10 |
-| [India](directory/id/India.md) | 44 | 6 |
 | [Australia](directory/id/Australia.md) | 33 | 3 |
 | [Belgia](directory/id/Belgium.md) | 21 | 1 |
 | [Kanada](directory/id/Canada.md) | 18 | 6 |
@@ -102,7 +102,7 @@ Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Georgia](directory/id/Georgia.md) | 1 | 1 |
 | [Guinea](directory/id/Guinea.md) | 1 | 1 |
 | [Hongaria](directory/id/Hungary.md) | 1 | 0 |
-| [India](directory/id/India.md) | 44 | 6 |
+| [India](directory/id/India.md) | 60 | 6 |
 | [Indonesia](directory/id/Indonesia.md) | 73 | 76 |
 | [Inggris](directory/id/United-Kingdom.md) | 82 | 26 |
 | [Irak](directory/id/Iraq.md) | 3 | 4 |

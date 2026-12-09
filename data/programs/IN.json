@@ -1807,5 +1807,636 @@
       "en": "Hardcastle Restaurants' McDelivery bug bounty pays Rs 2,500 in McDonald's India West & South coupons per valid bug, takes reports at bugbounty@mcdonaldsindia.com, and lists 2024 reporter names.",
       "id": "Program bug bounty McDelivery milik Hardcastle Restaurants membayar Rs 2.500 dalam bentuk kupon McDonald's India Barat & Selatan untuk setiap bug valid, menerima laporan ke bugbounty@mcdonaldsindia.com, dan mencantumkan nama pelapor tahun 2024."
     }
+  },
+  {
+    "id": "in-phonepe",
+    "name": "PhonePe",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.phonepe.com/report-vulnerability/",
+    "policy_url": "https://www.phonepe.com/report-vulnerability/",
+    "contact_url": "https://www.phonepe.com/report-vulnerability/report/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.phonepe.com/report-vulnerability/#hall-of-fame",
+    "domains": [
+      "phonepe.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No cash bounty; qualifying reporters are acknowledged in the public Hall of Fame.",
+      "id": "Tanpa hadiah uang; pelapor yang memenuhi syarat diakui di Hall of Fame publik."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure page with a public report form. Recognition is Hall of Fame only, and the team targets 3-5 business days for a first reply. In scope: PhonePe and Share.Market apps, phonepe.com, support/business/api subdomains and Indus OS products.",
+      "id": "Halaman responsible disclosure dengan formulir laporan publik. Pengakuan hanya berupa Hall of Fame, dan tim menargetkan 3-5 hari kerja untuk balasan pertama. Cakupan: aplikasi PhonePe dan Share.Market, phonepe.com, subdomain support/business/api, dan produk Indus OS."
+    }
+  },
+  {
+    "id": "in-rangde",
+    "name": "Rang De",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://rangde.in/bug-bounty-program",
+    "policy_url": "https://rangde.in/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": "security@rangde.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rangde.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Critical INR 10,000-15,000, high INR 5,000-10,000, medium INR 500-5,000; low severity qualifies for the Hall of Fame only.",
+      "id": "Critical INR 10.000-15.000, high INR 5.000-10.000, medium INR 500-5.000; severity rendah hanya masuk Hall of Fame."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug Bounty Responsible Disclosure Program active since 1 February 2025. Reports are sent by email and only the first reporter of a unique issue is rewarded. Governed by Indian law with exclusive jurisdiction in Bengaluru.",
+      "id": "Program Bug Bounty Responsible Disclosure aktif sejak 1 Februari 2025. Laporan dikirim lewat email dan hanya pelapor pertama dari isu unik yang diberi hadiah. Diatur hukum India dengan yurisdiksi eksklusif di Bengaluru."
+    }
+  },
+  {
+    "id": "in-licious",
+    "name": "Licious",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.licious.in/bug-bounty-guidelines",
+    "policy_url": "https://www.licious.in/bug-bounty-guidelines",
+    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSerotlL7b2HoUZAKCkN0DOtJlbjK73leB0hqqICW5ase0MnXA/viewform",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "licious.in"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Licious commits not to pursue legal action against security researchers who conduct testing within the defined scope, avoid privacy violations and service disruption, report promptly with sufficient detail, act in good faith and comply with the disclosure policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Reward amounts are tied to severity, exploitability and report quality; no fixed payout table is published.",
+      "id": "Besaran hadiah terkait severity, kemudahan eksploitasi, dan kualitas laporan; tidak ada tabel hadiah tetap yang dipublikasikan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty guidelines with a Google Form reporting channel and triage SLAs by severity. Public disclosure is prohibited. In scope: the Licious web application, the Android and iOS apps and Licious APIs.",
+      "id": "Panduan bug bounty dengan kanal laporan Google Form dan SLA triase per severity. Pengungkapan publik dilarang. Cakupan: aplikasi web Licious, aplikasi Android dan iOS, serta API Licious."
+    }
+  },
+  {
+    "id": "in-mpl",
+    "name": "MPL (Mobile Premier League)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.mpl.live/bug-bounty",
+    "policy_url": "https://www.mpl.live/bug-bounty",
+    "contact_url": "https://forms.gle/igWfggRQA7ToSg5x5",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.mpl.live/bug-bounty-hall-of-fame",
+    "domains": [
+      "mpl.live"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Reward per valid report based on severity and report quality, paid by wire transfer within 14 business days.",
+      "id": "Hadiah per laporan valid berdasarkan severity dan kualitas laporan, dibayar via transfer bank dalam 14 hari kerja."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public bug bounty page for MPL apps and poker web, published 13 March 2025. Reports go through a Google Form and the programme asks researchers to use a real email address. No safe harbour clause on the page.",
+      "id": "Halaman bug bounty publik untuk aplikasi MPL dan poker web, terbit 13 Maret 2025. Laporan lewat Google Form dan program meminta peneliti memakai email asli. Tidak ada klausul safe harbour di halaman ini."
+    }
+  },
+  {
+    "id": "in-moengage",
+    "name": "MoEngage",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.moengage.com/responsible-disclosure/",
+    "policy_url": "https://www.moengage.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@moengage.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.moengage.com/security/moengage_security_public_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "moengage.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "MoEngage states that research conducted in good faith and in compliance with the policy is authorised and that it will not pursue legal action for such research.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary bug bounty; valid unique reports can be listed in the Security Hall of Fame.",
+      "id": "Tidak ada bug bounty berbayar; laporan valid dan unik dapat masuk Security Hall of Fame."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy for *.moengage.com with a published PGP key, acknowledgement within 24 hours and triage in 3 business days. The policy forbids public disclosure of reported issues even after they are fixed.",
+      "id": "Kebijakan responsible disclosure untuk *.moengage.com dengan kunci PGP publik, konfirmasi dalam 24 jam dan triase 3 hari kerja. Kebijakan melarang pengungkapan publik isu yang dilaporkan bahkan setelah diperbaiki."
+    }
+  },
+  {
+    "id": "in-whatfix",
+    "name": "Whatfix",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://whatfix.com/trust/vulnerability-disclosure-program/",
+    "policy_url": "https://whatfix.com/trust/vulnerability-disclosure-program/",
+    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSe9qYtzyB4i-EwBgJ7kdDZwJIja2p58OKWhuSoeoAa9nXJOQA/viewform?usp=sf_link",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "whatfix.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "When conducting vulnerability research according to this policy, we consider this research to be authorized in accordance with the Computer Fraud and Abuse Act (CFAA) and we will not initiate or support legal action against you for accidental, good faith violations of this policy.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "P1 $1000, P2 $500, P3 $250, P4 $100 based on the initial CVSS-based rating.",
+      "id": "P1 $1000, P2 $500, P3 $250, P4 $100 berdasarkan penilaian awal berbasis CVSS."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure programme with public rules, a safe harbour section and a Hall of Fame. Researchers register through a Google Form and receive access to two bug bounty tenants on the Whatfix dashboard, the editor extension and the embed flow.",
+      "id": "Program pengungkapan kerentanan dengan aturan publik, bagian safe harbour, dan Hall of Fame. Peneliti mendaftar lewat Google Form dan mendapat akses ke dua tenant bug bounty di dashboard Whatfix, ekstensi editor, dan alur embed."
+    }
+  },
+  {
+    "id": "in-byjus",
+    "name": "BYJU'S",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://byjus.com/reporting-issues-on-byjus-website/",
+    "policy_url": "https://byjus.com/reporting-issues-on-byjus-website/",
+    "contact_url": null,
+    "contact_email": "bugreport@byjus.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://byjus.com/reporting-issues-on-byjus-website/hall-of-fame/",
+    "domains": [
+      "byjus.com",
+      "blog.byjus.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary reward; reporters can be listed in the BYJU'S Hall of Fame.",
+      "id": "Tanpa hadiah uang; pelapor dapat masuk daftar Hall of Fame BYJU'S."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible Vulnerability Disclosure Program published in December 2020 and last updated in January 2022. In scope only byjus.com, www.byjus.com and blog.byjus.com; other subdomains and all mobile apps are out of scope. Reports need a mandatory video proof of concept.",
+      "id": "Responsible Vulnerability Disclosure Program terbit Desember 2020 dan terakhir diperbarui Januari 2022. Cakupan hanya byjus.com, www.byjus.com dan blog.byjus.com; subdomain lain dan semua aplikasi mobile di luar cakupan. Laporan wajib menyertakan video proof of concept."
+    }
+  },
+  {
+    "id": "in-vodafone-idea",
+    "name": "Vodafone Idea (Vi)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.myvi.in/responsible-disclosure-policy",
+    "policy_url": "https://www.myvi.in/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "vulnerability.disclosure@vodafoneidea.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "myvi.in",
+      "vodafoneidea.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take any legal action against or suspend or terminate the accounts of those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy.",
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No public bug bounty and no compensation; acknowledgement is at Vi's discretion, for example a letter or an email.",
+      "id": "Tidak ada bug bounty publik dan tanpa kompensasi; pengakuan bersifat diskresi Vi, misalnya surat atau email."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy for Vodafone Idea products and services, with reports sent by email to vulnerability.disclosure@vodafoneidea.com. The page explicitly states there is no public bug bounty programme and that compensation requests are not considered.",
+      "id": "Kebijakan responsible disclosure untuk produk dan layanan Vodafone Idea, dengan laporan lewat email ke vulnerability.disclosure@vodafoneidea.com. Halaman menegaskan tidak ada program bug bounty publik dan permintaan kompensasi tidak dipertimbangkan."
+    }
+  },
+  {
+    "id": "in-wazirx",
+    "name": "WazirX",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program",
+    "policy_url": "https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program",
+    "contact_url": null,
+    "contact_email": "security@wazirx.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wazirx.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Minimum bounty $100, up to $500 for high or critical issues, and above $500 considered for exceptionally critical findings.",
+      "id": "Bounty minimum $100, hingga $500 untuk isu high atau critical, dan di atas $500 dipertimbangkan untuk temuan yang sangat kritis."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability reporting programme described in the WazirX help centre. Reports are sent by email, with a first response within 2 business days and triage within 2-5 business days. In scope: *.wazirx.com and WazirX Android and iOS apps.",
+      "id": "Program pelaporan kerentanan di pusat bantuan WazirX. Laporan dikirim lewat email, dengan respons pertama dalam 2 hari kerja dan triase 2-5 hari kerja. Cakupan: *.wazirx.com dan aplikasi Android serta iOS WazirX."
+    }
+  },
+  {
+    "id": "in-ixigo",
+    "name": "ixigo",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.ixigo.com/responsible-disclosure-policy",
+    "policy_url": "https://www.ixigo.com/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@ixigo.com",
+    "securitytxt_url": "https://www.ixigo.com/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ixigo.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "The minimum reward value for eligible submissions is monetary or other goodies, as determined by ixigo.",
+      "id": "Nilai hadiah minimum untuk kiriman yang memenuhi syarat berupa uang atau goodies lain sesuai penentuan ixigo."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy published through a machine readable security.txt at the site root that points to the policy page. In scope: ixigo.com, its subdomains and the latest ixigo mobile apps. The policy warns that non-compliance may result in legal action, so there is no safe harbour statement.",
+      "id": "Kebijakan responsible disclosure yang diumumkan lewat security.txt terbaca mesin di root situs yang menunjuk ke halaman kebijakan. Cakupan: ixigo.com, subdomainnya, dan aplikasi mobile ixigo terbaru. Kebijakan memperingatkan pelanggaran dapat berujung tindakan hukum, jadi tidak ada pernyataan safe harbour."
+    }
+  },
+  {
+    "id": "in-policybazaar",
+    "name": "Policybazaar",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf",
+    "policy_url": "https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf",
+    "contact_url": null,
+    "contact_email": "infosec@policybazaar.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "policybazaar.com",
+      "pbpartners.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Critical PII findings pay $500-2000 and high findings $100-500, at Policybazaar's discretion.",
+      "id": "Temuan PII critical dibayar $500-2000 dan temuan high $100-500, sesuai diskresi Policybazaar."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Researchers must register as an applicant and obtain written authorization before testing.",
+      "id": "Peneliti wajib mendaftar sebagai applicant dan mendapat otorisasi tertulis sebelum menguji."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PII Bug Bounty Guidelines version 5.0, document code Policybazaar-PII-BBG-V5.0, released 25 October 2026 and published as a PDF on the Policybazaar CDN. Personal data findings on *.policybazaar.com and *.pbpartners.com plus the mobile apps are in scope.",
+      "id": "PII Bug Bounty Guidelines versi 5.0, kode dokumen Policybazaar-PII-BBG-V5.0, terbit 25 Oktober 2026 dan dipublikasikan sebagai PDF di CDN Policybazaar. Temuan data pribadi pada *.policybazaar.com dan *.pbpartners.com serta aplikasi mobile masuk cakupan."
+    }
+  },
+  {
+    "id": "in-coinswitch",
+    "name": "CoinSwitch",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://coinswitch.co/bug-bounty",
+    "policy_url": "https://coinswitch.co/bug-bounty",
+    "contact_url": "https://docs.google.com/forms/d/1ZAA4fJQVa7I_eLScyBynAjLWSIWVeopaqHcjlgKZ3gU",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coinswitch.co"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Security researchers who engage responsibly and in good faith within the bug bounty program will not face legal consequences.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Bounty amounts are decided by the CoinSwitch bug bounty team based on criticality and impact, with no obligation to pay.",
+      "id": "Besaran bounty ditentukan tim bug bounty CoinSwitch berdasarkan tingkat kritis dan dampak, tanpa kewajiban membayar."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public bug bounty page for coinswitch.co and the CoinSwitch Android and iOS apps. Reports are submitted through a Google Form, and there is no Hall of Fame.",
+      "id": "Halaman bug bounty publik untuk coinswitch.co serta aplikasi Android dan iOS CoinSwitch. Laporan dikirim lewat Google Form, dan tidak ada Hall of Fame."
+    }
+  },
+  {
+    "id": "in-times-internet",
+    "name": "Times Internet",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://timesinternet.in/responsible-disclosure/policy.html",
+    "policy_url": "https://timesinternet.in/responsible-disclosure/policy.html",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@timesinternet.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "timesinternet.in",
+      "indiatimes.com",
+      "timesofindia.indiatimes.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Permission-first: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing.",
+      "id": "Permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "India's largest digital media company (The Times of India, Economic Times). Permission-first policy: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing. The same policy is referenced from mirchi.in.",
+      "id": "Perusahaan media digital terbesar India (The Times of India, Economic Times). Kebijakan permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian. Kebijakan yang sama dirujuk dari mirchi.in."
+    }
+  },
+  {
+    "id": "in-nixi",
+    "name": "NIXI (National Internet Exchange of India)",
+    "country_code": "IN",
+    "category": "national_government",
+    "official_url": "https://nixi.in/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itadmin@nixi.in",
+    "securitytxt_url": "https://nixi.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nixi.in",
+      "registry.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Internet Exchange of India (MeitY-recognized section 8 company operating .in and Bharat domains) publishes a security.txt (Expires 2027-09-21) with an email reporting contact. No detailed vulnerability disclosure policy page found at verification time.",
+      "id": "National Internet Exchange of India (perusahaan section 8 yang diakui MeitY, mengoperasikan domain .in dan Bharat) menerbitkan security.txt (kedaluwarsa 2027-09-21) dengan kontak pelaporan via email. Tidak ditemukan halaman kebijakan disclosure yang rinci saat verifikasi."
+    }
+  },
+  {
+    "id": "in-cleartax",
+    "name": "ClearTax (Clear Finance Technology)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://cleartax.in/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-reports@cleartax.in",
+    "securitytxt_url": "https://cleartax.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cleartax.in",
+      "cleartax.co.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian tax and compliance fintech (ClearTax) publishes a security.txt reporting contact for its products. No standalone policy page, safe harbor statement or reward structure was found at verification time.",
+      "id": "Fintech pajak dan kepatuhan India (ClearTax) menerbitkan kontak pelaporan security.txt untuk produknya. Tidak ditemukan halaman kebijakan terpisah, pernyataan safe harbor, atau struktur reward saat verifikasi."
+    }
+  },
+  {
+    "id": "in-tata-1mg",
+    "name": "Tata 1mg",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.1mg.com/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@1mg.com",
+    "securitytxt_url": "https://www.1mg.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "1mg.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian digital healthcare platform (Tata Group) publishes a security.txt (Expires 2027-07-21) pointing to a dedicated bug bounty mailbox. No self-hosted policy page was found at verification time; rewards and safe harbor status unknown.",
+      "id": "Platform kesehatan digital India (Tata Group) menerbitkan security.txt (kedaluwarsa 2027-07-21) yang mengarah ke mailbox bug bounty khusus. Tidak ditemukan halaman kebijakan self-hosted saat verifikasi; reward dan status safe harbor tidak diketahui."
+    }
   }
 ]
