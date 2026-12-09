@@ -2,14 +2,14 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**652 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (583)](#perusahaan--platform-583) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
+**654 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (585)](#perusahaan--platform-585) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68) · [Kontak pelaporan pasif (8)](#kontak-pelaporan-pasif-8)
 
 ## Pemerintah pusat (1)
 
 - [**European Commission VDP**](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/EU
   Terbuka untuk peneliti internasional. Kredit penemu atas kesepakatan; scope sangat luas; uji produk Komisi milik sendiri saja, jangan menguji sistem Komisi lain.
 
-## Perusahaan & platform (583)
+## Perusahaan & platform (585)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Protokol DEX kripto asal Amerika Serikat dengan program bug bounty di halaman dokumentasi.
@@ -120,6 +120,14 @@
 
 - [**Aqua Security**](https://www.aquasec.com/trust/security/responsible-disclosure-program/) · `psirt@aquasec.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   SaaS keamanan cloud yang berkantor pusat di Israel dengan program pengungkapan bertanggung jawab.
+
+- [**Aramex**](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) · `reportcyber@aramex.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (Kritis $500-$5000, Tinggi $200-$500, Sedang $50-$200, Rendah $10-$50; jumlah akhir sepenuhnya ditentukan oleh Aramex.) · EN
+  Aramex menerbitkan Kebijakan Pengungkapan Kerentanan yang mencakup sistem Aramex Group pada domain seperti *.aramex.com dan *.aramex.net. Laporan dikirim ke reportcyber@aramex.com; kebijakan ini menawarkan safe harbor eksplisit untuk riset dengan itikad baik, konfirmasi dalam dua hari kerja, kredit, dan hadiah berbayar dari $10 hingga $5.000 berdasarkan keparahan. Pengungkapan publik memerlukan persetujuan tertulis. **Batasan:** Peneliti tidak boleh mengungkapkan secara publik tanpa persetujuan tertulis; pengungkapan terkoordinasi dilakukan setelah 90 hari atau setelah perbaikan diterapkan..
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We consider activities conducted under this policy to constitute "authorized" conduct under applicable anti-hacking laws, and we will not initiate legal action against you for such activities, provided you do not act maliciously or with malicious intent."
+
+  </details>
 
 - [**Ark**](https://ark.dev/docs/program-incentives/security-vulnerability-program) · `security@ark.io` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Proyek blockchain kripto global dengan artikel bounty pengembangan dan keamanan.
@@ -521,6 +529,14 @@
 
 - [**DP World**](https://www.dpworld.com/en/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · EN
   Operator pelabuhan/terminal global. Ruang lingkup: www.dpworld.com, *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, *.mediqlive.co.za. Tidak ada batas peserta. Riset hanya pada aset terdaftar.
+
+- [**DP World**](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) · **Safe harbor:** Tidak ada · EN
+  DP World menerbitkan Kebijakan Pengungkapan Kerentanan dengan formulir pengiriman di vdp.dpworld.com. Cakupannya terbatas pada www.dpworld.com ditambah *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, dan *.mediqlive.co.za. Laporan bersifat sukarela tanpa hadiah atau pengakuan publik, dan kebijakan meminta peneliti menjaga kerahasiaan laporan serta menghindari pemindaian otomatis. **Batasan:** Laporan dan fakta bahwa laporan telah dikirim tidak boleh diungkapkan kepada pihak ketiga; pemindaian otomatis dan pengujian DoS dilarang..
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://vdp.dpworld.com/
+
+  </details>
 
 - [**DPD**](https://getdpd.com/security/) · `security@dpd.zendesk.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Platform e-commerce digital dengan halaman pengungkapan keamanan.

@@ -1,5 +1,41 @@
 [
   {
+    "id": "lb-aub",
+    "name": "American University of Beirut",
+    "country_code": "LB",
+    "category": "university",
+    "official_url": "https://www.aub.edu.lb/it/information-security/Pages/default.aspx",
+    "policy_url": null,
+    "contact_url": "https://aub.edu.lb/it/Pages/supt.aspx",
+    "contact_email": "IT.SECURITY@aub.edu.lb",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aub.edu.lb"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AUB's Information Security team asks the university community to report security incidents to the IT Service Desk (servicedesk@aub.edu.lb, extension 4000), and the IT contact page also lists IT.SECURITY@aub.edu.lb (extension 2089). The pages publish no disclosure policy, scope, reward or recognition.",
+      "id": "Tim Keamanan Informasi AUB meminta komunitas universitas melaporkan insiden keamanan ke IT Service Desk (servicedesk@aub.edu.lb, ekstensi 4000), dan halaman kontak TI juga mencantumkan IT.SECURITY@aub.edu.lb (ekstensi 2089). Halaman-halaman ini tidak menerbitkan kebijakan pengungkapan, cakupan, hadiah, atau pengakuan."
+    }
+  },
+  {
     "id": "lb-lebanon-cert",
     "name": "Lebanon CERT",
     "country_code": "LB",

@@ -41,6 +41,201 @@
     }
   },
   {
+    "id": "sa-five",
+    "name": "Five Digital Solutions",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://five.sa/bug-bounty",
+    "policy_url": "https://five.sa/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@five.sa",
+    "securitytxt_url": "https://five.sa/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://five.sa/bug-bounty#hall",
+    "domains": [
+      "five.sa",
+      "learn.sa"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy and act in good faith, we consider your research authorized. We won't take legal action against you for it or report you to anyone. If a third party takes action against you for research that followed this policy, we'll make it clear you were working under our program.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Paid bounty by CVSS 3.1 severity, in Saudi riyals: Low 60-150, Medium 150-600, High 600-1,500, Critical 1,500-3,000. Findings below Low receive Hall of Fame credit only.",
+      "id": "Bounty berbayar berdasarkan tingkat keparahan CVSS 3.1, dalam riyal Saudi: Rendah 60-150, Menengah 150-600, Tinggi 600-1.500, Kritis 1.500-3.000. Temuan di bawah Rendah hanya mendapat kredit Hall of Fame."
+    },
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Employees, contractors and their families cannot receive rewards.",
+      "id": "Karyawan, kontraktor, dan keluarga mereka tidak dapat menerima hadiah."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Five Digital Solutions, a Saudi technology company in Riyadh, runs a paid bug bounty for five.sa, learn.sa, their subdomains, its apps and platforms. Rewards range from SAR 60 to SAR 3,000 by CVSS severity with Hall of Fame credit below Low; reports go to security@five.sa or the pre-filled form. Employees, contractors and their families are excluded from rewards.",
+      "id": "Five Digital Solutions, perusahaan teknologi Saudi di Riyadh, menjalankan bug bounty berbayar untuk five.sa, learn.sa, subdomainnya, aplikasi, dan platformnya. Hadiah berkisar dari SAR 60 hingga SAR 3.000 berdasarkan tingkat keparahan CVSS dengan kredit Hall of Fame di bawah Rendah; laporan dikirim ke security@five.sa atau formulir yang sudah terisi. Karyawan, kontraktor, dan keluarga mereka tidak memenuhi syarat hadiah."
+    }
+  },
+  {
+    "id": "sa-gamr-securitytxt",
+    "name": "General Authority for Media Regulation (GAMR)",
+    "country_code": "SA",
+    "category": "passive_channel",
+    "official_url": "https://gmedia.gov.sa/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sec.dp@gmedia.gov.sa",
+    "securitytxt_url": "https://gmedia.gov.sa/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gmedia.gov.sa"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Saudi General Authority for Media Regulation publishes a security.txt at gmedia.gov.sa that directs vulnerability reports to sec.dp@gmedia.gov.sa, with Arabic and English preferred and an expiry in October 2027. The file names no policy page, safe harbor, recognition or reward.",
+      "id": "Otoritas Umum Regulasi Media Arab Saudi menerbitkan security.txt di gmedia.gov.sa yang mengarahkan laporan kerentanan ke sec.dp@gmedia.gov.sa, dengan preferensi bahasa Arab dan Inggris serta masa berlaku hingga Oktober 2027. Berkas itu tidak menyebut halaman kebijakan, safe harbor, pengakuan, atau hadiah."
+    }
+  },
+  {
+    "id": "sa-jahez",
+    "name": "Jahez Group",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://bughunters.jahezgroup.com/en",
+    "policy_url": null,
+    "contact_url": "https://bughunters.jahezgroup.com/en",
+    "contact_email": "is@jahez.net",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jahez.net",
+      "jahezgroup.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jahez Group asks researchers to send reports to is@jahez.net using its template because the online form is temporarily unavailable. In scope are jahezgroup.com, jahez.net and subsidiary domains such as pik.sa, saned.io, marn.com, theco.sa, bluportal.net and blustore. No reward, recognition or safe harbor is published.",
+      "id": "Jahez Group meminta peneliti mengirim laporan ke is@jahez.net menggunakan templatnya karena formulir daring sementara tidak tersedia. Cakupannya meliputi jahezgroup.com, jahez.net, dan domain anak perusahaan seperti pik.sa, saned.io, marn.com, theco.sa, bluportal.net, dan blustore. Tidak ada hadiah, pengakuan, atau safe harbor yang diterbitkan."
+    }
+  },
+  {
+    "id": "sa-king-abdulaziz-university",
+    "name": "King Abdulaziz University",
+    "country_code": "SA",
+    "category": "university",
+    "official_url": "https://kau.edu.sa/ar/page/cybersecurity-center",
+    "policy_url": null,
+    "contact_url": "https://kau.edu.sa/ar/page/cybersecurity-center",
+    "contact_email": "cybersecurity@kau.edu.sa",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kau.edu.sa"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Cybersecurity Center at King Abdulaziz University describes its role in policy, incident response and awareness, and gives cybersecurity@kau.edu.sa (phone 0126400000) as its contact. The page is a departmental contact rather than a formal disclosure program, and no reward, recognition or safe harbor is published.",
+      "id": "Pusat Keamanan Siber Universitas King Abdulaziz menjelaskan perannya dalam kebijakan, respons insiden, dan kesadaran, serta mencantumkan cybersecurity@kau.edu.sa (telepon 0126400000) sebagai kontak. Halaman ini merupakan kontak departemen, bukan program pengungkapan formal, dan tidak menerbitkan hadiah, pengakuan, atau safe harbor."
+    }
+  },
+  {
+    "id": "sa-king-saud-university",
+    "name": "King Saud University",
+    "country_code": "SA",
+    "category": "university",
+    "official_url": "https://cyber.ksu.edu.sa/en/Reporting",
+    "policy_url": null,
+    "contact_url": "https://cyber.ksu.edu.sa/en/Reporting",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ksu.edu.sa"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "King Saud University's General Department of Cybersecurity runs a public cyber incident report form that also covers vulnerabilities in university websites and applications, with selectable types such as SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization and misconfiguration. The form asks for incident details, priority and a description. No policy, safe harbor, reward or recognition is published.",
+      "id": "Departemen Umum Keamanan Siber Universitas King Saud menjalankan formulir publik untuk melaporkan insiden siber yang juga mencakup kerentanan pada situs dan aplikasi universitas, dengan pilihan jenis seperti SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization, dan salah konfigurasi. Formulir meminta detail insiden, prioritas, dan deskripsi. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang diterbitkan."
+    }
+  },
+  {
     "id": "sa-ministry-of-tourism",
     "name": "Ministry of Tourism",
     "country_code": "SA",
@@ -75,6 +270,88 @@
     "notes": {
       "en": "Bare security.txt (expires 2027-11-05). No Policy field, scope or SLA. Saudi government sites are also covered by BugBounty.sa and NCA Haseen (Haseen already catalogued). Similar security.txt contacts exist at nelc.gov.sa, vision2030.gov.sa and gmedia.gov.sa but were not independently verified. Passive only.",
       "id": "security.txt polos (kedaluwarsa 2027-11-05). Tanpa kolom Policy, cakupan, atau SLA. Situs pemerintah Saudi juga tercakup BugBounty.sa dan NCA Haseen (Haseen sudah terkatalog). Kontak security.txt serupa ada di nelc.gov.sa, vision2030.gov.sa dan gmedia.gov.sa tetapi belum diverifikasi tersendiri. Pasif saja."
+    }
+  },
+  {
+    "id": "sa-paytabs-bug-bounty",
+    "name": "PayTabs",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://ai.paytabs.com/en/paytabs-bug-bounty/",
+    "policy_url": "https://ai.paytabs.com/en/paytabs-bug-bounty/",
+    "contact_url": "https://sales.paytabs.com/t/icQVjQac2zus",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "paytabs.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD 100 to USD 2,000 depending on severity, affected website and report quality; exceptional reports may receive more. Rewards are at PayTabs' sole discretion.",
+      "id": "USD 100 hingga USD 2.000 tergantung tingkat keparahan, situs web yang terdampak, dan kualitas laporan; laporan luar biasa dapat menerima lebih. Hadiah sepenuhnya menjadi kebijakan PayTabs."
+    },
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Coordinated disclosure only: findings may not be made public without PayTabs' prior written approval, and participants must agree to PayTabs' terms and conditions.",
+      "id": "Hanya pengungkapan terkoordinasi: temuan tidak boleh dipublikasikan tanpa persetujuan tertulis sebelumnya dari PayTabs, dan peserta harus menyetujui syarat dan ketentuan PayTabs."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PayTabs, a Saudi payment processor, runs a discretionary bug bounty covering its merchant dashboard (PT 2.0), Paymes, SoftPOS, mobile SDK, API and express checkout. Reports are submitted through the form linked on the bug bounty page, with rewards from USD 100 to USD 2,000 depending on severity and report quality. Public disclosure is prohibited without PayTabs' prior written approval.",
+      "id": "PayTabs, pemroses pembayaran asal Arab Saudi, menjalankan bug bounty diskresioner yang mencakup dasbor merchant (PT 2.0), Paymes, SoftPOS, SDK seluler, API, dan express checkout. Laporan dikirim melalui formulir yang tertaut di halaman bug bounty, dengan hadiah USD 100 hingga USD 2.000 tergantung tingkat keparahan dan kualitas laporan. Pengungkapan publik dilarang tanpa persetujuan tertulis sebelumnya dari PayTabs."
+    }
+  },
+  {
+    "id": "sa-qassim-university",
+    "name": "Qassim University",
+    "country_code": "SA",
+    "category": "university",
+    "official_url": "https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/",
+    "policy_url": null,
+    "contact_url": "https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/",
+    "contact_email": "IR@qu.edu.sa",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "qu.edu.sa"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Qassim University's Cybersecurity Management runs a vulnerability and incident reporting service with an email address (IR@qu.edu.sa), a hotline (0163022444) and an electronic reporting form. Reports should include the vulnerability location, risk level and a description. The page publishes no disclosure policy, safe harbor, recognition or reward.",
+      "id": "Manajemen Keamanan Siber Universitas Qassim menjalankan layanan pelaporan kerentanan dan insiden melalui alamat surel (IR@qu.edu.sa), hotline (0163022444), dan formulir pelaporan elektronik. Laporan sebaiknya menyertakan lokasi kerentanan, tingkat risiko, dan deskripsi. Halaman ini tidak menerbitkan kebijakan pengungkapan, safe harbor, pengakuan, atau hadiah."
     }
   },
   {
@@ -151,6 +428,44 @@
     }
   },
   {
+    "id": "sa-sahm",
+    "name": "SAHM",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://sahm.sa/security-policy",
+    "policy_url": "https://sahm.sa/security-policy",
+    "contact_url": "https://sahm.sa/security-policy",
+    "contact_email": "security@sahm.sa",
+    "securitytxt_url": "https://sahm.sa/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sahm.sa"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "نلتزم بعدم اتخاذ أي إجراء قانوني ضد من يلتزم بهذه السياسة بحسن نية ولا يتجاوز الحد اللازم لإثبات الثغرة",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SAHM (EWAN) publishes a responsible disclosure policy and a security.txt naming security@sahm.sa as the reporting mailbox. It commits to no legal action against good-faith researchers who follow the policy and sets response targets (2 business days to acknowledge, 5 to triage, 30 days for critical fixes). No monetary reward is offered; credit is given on request.",
+      "id": "SAHM (EWAN) menerbitkan kebijakan pengungkapan yang bertanggung jawab dan security.txt dengan security@sahm.sa sebagai kotak masuk pelaporan. Perusahaan berkomitmen tidak mengambil tindakan hukum terhadap peneliti yang beriktikad baik dan mengikuti kebijakan ini, serta menetapkan target respons (2 hari kerja untuk konfirmasi, 5 hari untuk triase, 30 hari untuk perbaikan kritis). Tidak ada hadiah uang; kredit diberikan atas permintaan."
+    }
+  },
+  {
     "id": "sa-saudi-arabia-amanahs-via-nca-haseen",
     "name": "Saudi Arabia; amanahs via NCA Haseen",
     "country_code": "SA",
@@ -186,6 +501,161 @@
     "notes": {
       "en": "24/7 e-form; Support@haseen.gov.sa; passive findings only",
       "id": "e-form 24/7; Support@haseen.gov.sa; temuan pasif saja"
+    }
+  },
+  {
+    "id": "sa-taibah-university",
+    "name": "Taibah University",
+    "country_code": "SA",
+    "category": "university",
+    "official_url": "https://www.taibahu.edu.sa/information-security-alert",
+    "policy_url": null,
+    "contact_url": "https://www.taibahu.edu.sa/information-security-alert",
+    "contact_email": "ISMS@taibahu.edu.sa",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "taibahu.edu.sa"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "تقديم البلاغ عبر القنوات الرسمية المعتمدة لا يترتب عليه أي مسؤولية على مقدم البلاغ",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Taibah University's information security page explains what to report (phishing, malware, data breaches, social engineering) and asks reporters to send details by email to ISMS@taibahu.edu.sa (phone 0148618888 ext 2332). It states that reports sent through official channels carry no liability for the reporter, but it does not authorize testing, reward or recognize researchers.",
+      "id": "Halaman keamanan informasi Universitas Taibah menjelaskan hal yang perlu dilaporkan (phishing, malware, kebocoran data, rekayasa sosial) dan meminta pelapor mengirim detail melalui surel ke ISMS@taibahu.edu.sa (telepon 0148618888 ekst. 2332). Halaman ini menyatakan bahwa laporan melalui saluran resmi yang disetujui tidak menimbulkan tanggung jawab bagi pelapor, tetapi tidak memberikan otorisasi pengujian, hadiah, atau pengakuan bagi peneliti."
+    }
+  },
+  {
+    "id": "sa-tarabut-vdp",
+    "name": "Tarabut",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://tarabut.com/sa/resources/vulnerability-disclosure-programme",
+    "policy_url": "https://tarabut.com/sa/resources/vulnerability-disclosure-programme",
+    "contact_url": null,
+    "contact_email": "vulnerability-disclosure@tarabut.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tarabut.com",
+      "tarabutgateway.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Public disclosure requires explicit consent from Tarabut, even after a vulnerability is resolved.",
+      "id": "Pengungkapan publik memerlukan persetujuan eksplisit dari Tarabut, bahkan setelah kerentanan diperbaiki."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tarabut, an open banking and embedded finance provider headquartered in Riyadh, publishes a vulnerability disclosure programme covering *.tarabut.com and *.tarabutgateway.io. Reports go to vulnerability-disclosure@tarabut.com; testing must be non-destructive and no reward or recognition scheme is stated. Public disclosure requires Tarabut's explicit consent.",
+      "id": "Tarabut, penyedia open banking dan embedded finance yang berkantor pusat di Riyadh, menerbitkan program pengungkapan kerentanan yang mencakup *.tarabut.com dan *.tarabutgateway.io. Laporan dikirim ke vulnerability-disclosure@tarabut.com; pengujian harus non-destruktif dan tidak ada skema hadiah atau pengakuan yang dinyatakan. Pengungkapan publik memerlukan persetujuan eksplisit dari Tarabut."
+    }
+  },
+  {
+    "id": "sa-vision2030-securitytxt",
+    "name": "Vision 2030 (Saudi Arabia)",
+    "country_code": "SA",
+    "category": "passive_channel",
+    "official_url": "https://www.vision2030.gov.sa/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "c.h.muhammad@ceda.cm.gov.sa",
+    "securitytxt_url": "https://www.vision2030.gov.sa/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vision2030.gov.sa"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The official Vision 2030 website publishes a minimal security.txt that sends reports to c.h.muhammad@ceda.cm.gov.sa, an address on the Council of Economic and Development Affairs domain, with an expiry in 2031. No policy page, safe harbor, recognition or reward is named.",
+      "id": "Situs web resmi Vision 2030 menerbitkan security.txt minimal yang mengirim laporan ke c.h.muhammad@ceda.cm.gov.sa, alamat pada domain Dewan Urusan Ekonomi dan Pembangunan, dengan masa berlaku hingga 2031. Tidak ada halaman kebijakan, safe harbor, pengakuan, atau hadiah yang disebutkan."
+    }
+  },
+  {
+    "id": "sa-zid",
+    "name": "Zid",
+    "country_code": "SA",
+    "category": "company",
+    "official_url": "https://bounty.zid.sa/",
+    "policy_url": null,
+    "contact_url": "https://bounty.zid.sa/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zid.sa",
+      "mazeed.sa"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounties by CVSS severity: Low up to USD 150, Medium up to USD 300, High up to USD 500, Critical up to USD 1,000, plus bonuses for report quality and remediation suggestions.",
+      "id": "Hadiah berdasarkan keparahan CVSS: Rendah hingga USD 150, Sedang hingga USD 300, Tinggi hingga USD 500, Kritis hingga USD 1.000, ditambah bonus untuk kualitas laporan dan saran perbaikan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Zid runs a public vulnerability reward program on bounty.zid.sa covering zid.sa, dashboard.zid.sa, mazeed.sa, public APIs, its mobile apps and the Zid Cashier POS. Researchers register on the platform and submit reports there; rewards scale with CVSS severity, up to USD 1,000 for critical issues, with quality bonuses. No safe-harbor statement or acknowledgment program is published.",
+      "id": "Zid menjalankan program hadiah kerentanan publik di bounty.zid.sa yang mencakup zid.sa, dashboard.zid.sa, mazeed.sa, API publik, aplikasi seluler, dan POS Zid Cashier. Peneliti mendaftar di platform dan mengirim laporan di sana; hadiah mengikuti keparahan CVSS, hingga USD 1.000 untuk masalah kritis, dengan bonus kualitas. Tidak ada pernyataan safe harbor atau program pengakuan yang diterbitkan."
     }
   }
 ]

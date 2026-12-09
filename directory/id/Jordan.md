@@ -2,7 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**0 VDP & bounty aktif** · **3 kontak pasif** · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**1 VDP & bounty aktif** · **3 kontak pasif** · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+
+## Perusahaan & platform (1)
+
+- [**Electronic Health Solutions (EHS)**](https://ehs.com.jo/policy.html) · `Information_Sec_Dep@ehs.com.jo` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
+  EHS adalah perusahaan teknologi kesehatan Yordania. Kebijakan pengungkapan kerentanannya mencakup situs web publik dan API EHS dan meminta peneliti mengirim surel ke Information_Sec_Dep@ehs.com.jo, opsional terenkripsi dengan kunci PGP yang dipublikasikan. Perusahaan menawarkan kredit Hall of Fame atas permintaan dan menjanjikan tidak ada tindakan hukum terhadap peneliti yang mengikuti kebijakan dengan itikad baik, tanpa hadiah uang.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "No legal action against researchers who follow this policy in good faith."
+  - **Tautan Hall of Fame:** https://ehs.com.jo/hall-of-fame.html
+
+  </details>
 
 ## Kontak pelaporan pasif (3)
 

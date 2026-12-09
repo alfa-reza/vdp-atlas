@@ -2,14 +2,14 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**652 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (583)](#companies--platforms-583) · [Open-source & infrastructure (68)](#open-source--infrastructure-68) · [Passive reporting channels (8)](#passive-reporting-channels-8)
+**654 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (585)](#companies--platforms-585) · [Open-source & infrastructure (68)](#open-source--infrastructure-68) · [Passive reporting channels (8)](#passive-reporting-channels-8)
 
 ## National government (1)
 
 - [**European Commission VDP**](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/EU
   Open to international researchers. Finder credit by agreement; very broad scope.
 
-## Companies & platforms (583)
+## Companies & platforms (585)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Crypto DEX protocol with a documentation-based bug bounty program.
@@ -120,6 +120,14 @@
 
 - [**Aqua Security**](https://www.aquasec.com/trust/security/responsible-disclosure-program/) · `psirt@aquasec.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Cloud security SaaS headquartered in Israel with a responsible disclosure program.
+
+- [**Aramex**](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) · `reportcyber@aramex.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Paid bounty (Critical $500-$5000, High $200-$500, Medium $50-$200, Low $10-$50; final amounts are at Aramex's sole discretion.) · EN
+  Aramex publishes a Vulnerability Disclosure Policy covering Aramex Group systems on domains such as *.aramex.com and *.aramex.net. Reports go to reportcyber@aramex.com; the policy offers an explicit safe harbour for good-faith research, acknowledgment within two business days, credit, and paid rewards from $10 to $5,000 by severity. Public disclosure requires written consent. **Restriction:** Researchers must not publicly disclose without written consent; coordinated disclosure happens after 90 days or once a fix is deployed..
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We consider activities conducted under this policy to constitute "authorized" conduct under applicable anti-hacking laws, and we will not initiate legal action against you for such activities, provided you do not act maliciously or with malicious intent."
+
+  </details>
 
 - [**Ark**](https://ark.dev/docs/program-incentives/security-vulnerability-program) · `security@ark.io` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Global crypto blockchain project with a development and security bounty post.
@@ -521,6 +529,14 @@
 
 - [**DP World**](https://www.dpworld.com/en/vulnerability-disclosure-policy) · **Safe harbor:** None · EN
   Global port/terminal operator. Scope includes www.dpworld.com, *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, *.mediqlive.co.za. No participant limit. Research only on listed assets. Official intake link: https://vdp.dpworld.com/.
+
+- [**DP World**](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) · **Safe harbor:** None · EN
+  DP World publishes a Vulnerability Disclosure Policy with a submission form at vdp.dpworld.com. Scope is limited to www.dpworld.com plus *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com and *.mediqlive.co.za. Reports are voluntary with no reward or public recognition, and the policy asks researchers to keep reports confidential and to avoid automated scanning. **Restriction:** Reports and the fact they were submitted must not be disclosed to third parties; automated scanning and DoS testing are prohibited..
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://vdp.dpworld.com/
+
+  </details>
 
 - [**DPD**](https://getdpd.com/security/) · `security@dpd.zendesk.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Digital product delivery platform with a security disclosures page. Listed in diodb as partial safe harbor (unverified)

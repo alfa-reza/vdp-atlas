@@ -267,6 +267,50 @@
     }
   },
   {
+    "id": "global-aramex-vdp",
+    "name": "Aramex",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf",
+    "policy_url": "https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf",
+    "contact_url": null,
+    "contact_email": "reportcyber@aramex.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aramex.com",
+      "aramex.net"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We consider activities conducted under this policy to constitute \"authorized\" conduct under applicable anti-hacking laws, and we will not initiate legal action against you for such activities, provided you do not act maliciously or with malicious intent.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Critical $500-$5000, High $200-$500, Medium $50-$200, Low $10-$50; final amounts are at Aramex's sole discretion.",
+      "id": "Kritis $500-$5000, Tinggi $200-$500, Sedang $50-$200, Rendah $10-$50; jumlah akhir sepenuhnya ditentukan oleh Aramex."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Researchers must not publicly disclose without written consent; coordinated disclosure happens after 90 days or once a fix is deployed.",
+      "id": "Peneliti tidak boleh mengungkapkan secara publik tanpa persetujuan tertulis; pengungkapan terkoordinasi dilakukan setelah 90 hari atau setelah perbaikan diterapkan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Aramex publishes a Vulnerability Disclosure Policy covering Aramex Group systems on domains such as *.aramex.com and *.aramex.net. Reports go to reportcyber@aramex.com; the policy offers an explicit safe harbour for good-faith research, acknowledgment within two business days, credit, and paid rewards from $10 to $5,000 by severity. Public disclosure requires written consent.",
+      "id": "Aramex menerbitkan Kebijakan Pengungkapan Kerentanan yang mencakup sistem Aramex Group pada domain seperti *.aramex.com dan *.aramex.net. Laporan dikirim ke reportcyber@aramex.com; kebijakan ini menawarkan safe harbor eksplisit untuk riset dengan itikad baik, konfirmasi dalam dua hari kerja, kredit, dan hadiah berbayar dari $10 hingga $5.000 berdasarkan keparahan. Pengungkapan publik memerlukan persetujuan tertulis."
+    }
+  },
+  {
     "id": "global-at-t-bug-bounty",
     "name": "AT&T Bug Bounty",
     "country_code": "GLOBAL",
@@ -7691,6 +7735,46 @@
     "notes": {
       "en": "HQ: United States. Docker is a developer tools company that publishes security disclosure guidance.",
       "id": "HQ: Amerika Serikat. Docker adalah perusahaan alat pengembang yang menerbitkan panduan pengungkapan keamanan."
+    }
+  },
+  {
+    "id": "global-dp-world-vdp",
+    "name": "DP World",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "official_url": "https://vdp.dpworld.com/p/vulnerability-disclosure-policy",
+    "policy_url": "https://vdp.dpworld.com/p/vulnerability-disclosure-policy",
+    "contact_url": "https://vdp.dpworld.com/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dpworld.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Reports and the fact they were submitted must not be disclosed to third parties; automated scanning and DoS testing are prohibited.",
+      "id": "Laporan dan fakta bahwa laporan telah dikirim tidak boleh diungkapkan kepada pihak ketiga; pemindaian otomatis dan pengujian DoS dilarang."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DP World publishes a Vulnerability Disclosure Policy with a submission form at vdp.dpworld.com. Scope is limited to www.dpworld.com plus *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com and *.mediqlive.co.za. Reports are voluntary with no reward or public recognition, and the policy asks researchers to keep reports confidential and to avoid automated scanning.",
+      "id": "DP World menerbitkan Kebijakan Pengungkapan Kerentanan dengan formulir pengiriman di vdp.dpworld.com. Cakupannya terbatas pada www.dpworld.com ditambah *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, dan *.mediqlive.co.za. Laporan bersifat sukarela tanpa hadiah atau pengakuan publik, dan kebijakan meminta peneliti menjaga kerahasiaan laporan serta menghindari pemindaian otomatis."
     }
   },
   {

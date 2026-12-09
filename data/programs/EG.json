@@ -109,6 +109,42 @@
     }
   },
   {
+    "id": "eg-auc",
+    "name": "The American University in Cairo",
+    "country_code": "EG",
+    "category": "university",
+    "official_url": "https://www.aucegypt.edu/digital-transformation/information-security",
+    "policy_url": null,
+    "contact_url": "https://www.aucegypt.edu/digital-transformation/information-security",
+    "contact_email": "infosec@aucegypt.edu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aucegypt.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The American University in Cairo's Information Security page asks the community to report incidents by email to infosec@aucegypt.edu or support@aucegypt.edu. The page focuses on awareness and does not publish VDP terms, a scope, rewards or a safe-harbor statement.",
+      "id": "Halaman Keamanan Informasi American University in Cairo meminta komunitas melaporkan insiden melalui surel ke infosec@aucegypt.edu atau support@aucegypt.edu. Halaman ini berfokus pada kesadaran dan tidak menerbitkan ketentuan VDP, cakupan, hadiah, atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "eg-eg-cert",
     "name": "EG-CERT",
     "country_code": "EG",
@@ -143,6 +179,44 @@
     "notes": {
       "en": "no recognition promised; incident@egcert.eg, 24h critical-infrastructure support, FIRST member since 2012; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; incident@egcert.eg, dukungan infrastruktur kritis 24 jam, anggota FIRST sejak 2012; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "eg-eg-fincirt",
+    "name": "EG-FinCIRT (Central Bank of Egypt)",
+    "country_code": "EG",
+    "category": "passive_channel",
+    "official_url": "https://www.egfincirt.org.eg/",
+    "policy_url": null,
+    "contact_url": "https://www.cbe.org.eg/en/cybersecurity/report-an-incident",
+    "contact_email": "egfincirt@cbe.org.eg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "egfincirt.org.eg",
+      "cbe.org.eg"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "EG-FinCIRT is the financial-sector incident response team of the Central Bank of Egypt and a FIRST member. It accepts cybersecurity, phishing and e-fraud reports from banks and financial institutions by email at egfincirt@cbe.org.eg or through the CBE reporting page, and publishes a hotline at 16777. No public bounty, recognition program or safe-harbor statement was found.",
+      "id": "EG-FinCIRT adalah tim tanggap insiden sektor keuangan dari Bank Sentral Mesir dan anggota FIRST. Tim ini menerima laporan keamanan siber, phishing, dan penipuan elektronik dari bank dan lembaga keuangan melalui surel egfincirt@cbe.org.eg atau halaman pelaporan CBE, serta menyediakan hotline 16777. Tidak ditemukan program hadiah, program pengakuan, atau pernyataan safe harbor yang publik."
     }
   },
   {
@@ -289,6 +363,51 @@
     "notes": {
       "en": "no recognition promised; only valid bank security.txt among 37 CBE banks (Nov 2026 scan), no Policy field; ⚠️ banking; passive findings only; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; satu-satunya security.txt bank valid dari 37 bank CBE (scan Nov 2026), tanpa field Policy; ⚠️ perbankan; temuan pasif saja; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "eg-rabbit",
+    "name": "Rabbit",
+    "country_code": "EG",
+    "category": "company",
+    "official_url": "https://www.rabbitmart.com/security/",
+    "policy_url": "https://www.rabbitmart.com/security/",
+    "contact_url": null,
+    "contact_email": "security@rabbitmart.com",
+    "securitytxt_url": "https://rabbitmart.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rabbitmart.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow this policy, Rabbit considers your research authorized. We will not pursue legal action against you or report you to law enforcement, including under Egypt’s Anti-Cyber and Information Technology Crimes Law (Law No. 175 of 2018).",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Paid bounty in USD by CVSS 3.1 severity: Low 50-100, Medium 150-300, High 750-1,000, Critical 1,500-2,500, paid in Egyptian pounds at the Central Bank of Egypt rate.",
+      "id": "Bounty berbayar dalam USD berdasarkan tingkat keparahan CVSS 3.1: Rendah 50-100, Menengah 150-300, Tinggi 750-1.000, Kritis 1.500-2.500, dibayarkan dalam pound Mesir sesuai kurs Bank Sentral Mesir."
+    },
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Reporters must be at least 18 and not be current or recent Rabbit employees, contractors, vendors or their family members.",
+      "id": "Pelapor harus berusia minimal 18 tahun dan bukan karyawan, kontraktor, vendor Rabbit saat ini atau baru-baru ini, maupun anggota keluarga mereka."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Rabbit, an Egyptian e-commerce platform headquartered in Cairo, runs a paid bug bounty for *.rabbitmart.com, its API, mobile apps, business logic and reachable cloud weaknesses. Rewards range from USD 50 to USD 2,500 by CVSS severity; reports go to security@rabbitmart.com, and testers add an X-Bug-Bounty header while testing. Reporters must be 18+ and not current or recent employees, contractors, vendors or their family.",
+      "id": "Rabbit, platform e-commerce Mesir yang berkantor pusat di Kairo, menjalankan bug bounty berbayar untuk *.rabbitmart.com, API, aplikasi seluler, logika bisnis, dan kelemahan cloud yang dapat dijangkau. Hadiah berkisar dari USD 50 hingga USD 2.500 berdasarkan tingkat keparahan CVSS; laporan dikirim ke security@rabbitmart.com, dan penguji menambahkan header X-Bug-Bounty saat menguji. Pelapor harus berusia 18+ dan bukan karyawan, kontraktor, vendor saat ini atau baru-baru ini, maupun keluarga mereka."
     }
   },
   {

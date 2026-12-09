@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**6 VDP & bounty aktif** · **3 kontak pasif** · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**8 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
 
-## Perusahaan & platform (6)
+## Perusahaan & platform (7)
 
 - [**AFDEI / Arab Unified Market**](https://afdei.org/en/market/legal/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Halaman pengakuan publik dijanjikan; ack <=72 jam, triase <=7 hari, pengungkapan terkoordinasi 90 hari; organisasi Arab (lingkup Dewan Persatuan Ekonomi Arab), HQ Kairo; ⚠️ kebijakan masih "operational draft v0.9"; konfirmasi keberlakuan final sebelum menguji; keluaran scanner tanpa PoC bekerja di luar cakupan.
@@ -24,12 +24,26 @@
 - [**Nomakkin**](https://nomakkin.com/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · AR
   Pengakuan diskresioner; platform intelijen risiko; tanpa email kontak keamanan di halaman kebijakan; cari via kontak situs dulu.
 
-## Kontak pelaporan pasif (3)
+- [**Rabbit**](https://www.rabbitmart.com/security/) · `security@rabbitmart.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (Bounty berbayar dalam USD berdasarkan tingkat keparahan CVSS 3.1: Rendah 50-100, Menengah 150-300, Tinggi 750-1.000, Kritis 1.500-2.500, dibayarkan dalam pound Mesir sesuai kurs Bank Sentral Mesir.) · EN/AR
+  Rabbit, platform e-commerce Mesir yang berkantor pusat di Kairo, menjalankan bug bounty berbayar untuk *.rabbitmart.com, API, aplikasi seluler, logika bisnis, dan kelemahan cloud yang dapat dijangkau. Hadiah berkisar dari USD 50 hingga USD 2.500 berdasarkan tingkat keparahan CVSS; laporan dikirim ke security@rabbitmart.com, dan penguji menambahkan header X-Bug-Bounty saat menguji. Pelapor harus berusia 18+ dan bukan karyawan, kontraktor, vendor saat ini atau baru-baru ini, maupun keluarga mereka. **Batasan:** Pelapor harus berusia minimal 18 tahun dan bukan karyawan, kontraktor, vendor Rabbit saat ini atau baru-baru ini, maupun anggota keluarga mereka..
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you act in good faith and follow this policy, Rabbit considers your research authorized. We will not pursue legal action against you or report you to law enforcement, including under Egypt’s Anti-Cyber and Information Technology Crimes Law (Law No. 175 of 2018)."
+
+  </details>
+
+## Universitas & institusi (1)
+
+- [**The American University in Cairo**](https://www.aucegypt.edu/digital-transformation/information-security) · `infosec@aucegypt.edu` · **Safe harbor:** Tidak ada · EN
+  Halaman Keamanan Informasi American University in Cairo meminta komunitas melaporkan insiden melalui surel ke infosec@aucegypt.edu atau support@aucegypt.edu. Halaman ini berfokus pada kesadaran dan tidak menerbitkan ketentuan VDP, cakupan, hadiah, atau pernyataan safe harbor.
+
+## Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**EG-CERT**](https://egcert.eg) (`incident@egcert.eg`, EN/AR) - Dukungan infrastruktur kritis 24 jam, anggota FIRST sejak 2012.
+- [**EG-FinCIRT (Central Bank of Egypt)**](https://www.egfincirt.org.eg/) (`egfincirt@cbe.org.eg`, EN) - EG-FinCIRT adalah tim tanggap insiden sektor keuangan dari Bank Sentral Mesir dan anggota FIRST. Tim ini menerima laporan keamanan siber, phishing, dan penipuan elektronik dari bank dan lembaga keuangan melalui surel egfincirt@cbe.org.eg atau halaman pelaporan CBE, serta menyediakan hotline 16777. Tidak ditemukan program hadiah, program pengakuan, atau pernyataan safe harbor yang publik.
 - [**onebank**](https://onebank.eg/.well-known/security.txt) (EN/AR) - Satu-satunya security.txt bank valid dari 37 bank CBE (scan Nov 2026), tanpa field Policy; ⚠️ perbankan; temuan pasif saja.
 - [**Tanta University security.txt**](https://tanta.edu.eg/.well-known/security.txt) (EN/AR) - University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel.
 

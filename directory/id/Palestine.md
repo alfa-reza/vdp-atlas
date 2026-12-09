@@ -2,7 +2,17 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**0 VDP & bounty aktif** · **1 kontak pasif** · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**1 VDP & bounty aktif** · **1 kontak pasif** · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+
+## Universitas & institusi (1)
+
+- [**Palestine Polytechnic University Information Security Department**](https://security.ppu.edu/vulnerability-disclosure) · `direc-infosec@ppu.edu` · **Safe harbor:** Belum diketahui · EN
+  Departemen Keamanan Informasi PPU menjalankan program pengungkapan kerentanan publik untuk layanan web, portal, dan aplikasi publik PPU, yang menerima laporan tanpa perlu masuk dengan akun universitas. Laporan dapat dikirim melalui formulir publik atau surel ke direc-infosec@ppu.edu, dengan konfirmasi dalam 3 hari kerja dan triase dalam 10 hari kerja. Pengujian penetrasi atau pemindaian aktif memerlukan persetujuan tertulis sebelumnya, dan tidak ada program hadiah atau pengakuan yang dipublikasikan. **Batasan:** Pengujian penetrasi atau pemindaian kerentanan tidak boleh dilakukan tanpa koordinasi dan persetujuan tertulis sebelumnya dari Departemen Keamanan Informasi..
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://security.ppu.edu/contact
+
+  </details>
 
 ## Kontak pelaporan pasif (1)
 

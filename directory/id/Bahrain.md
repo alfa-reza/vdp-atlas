@@ -2,7 +2,15 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**0 VDP & bounty aktif** · **1 kontak pasif** · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**2 VDP & bounty aktif** · **1 kontak pasif** · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+
+## Perusahaan & platform (2)
+
+- [**Rain**](https://www.rain.com/en/support/articles/10765767-responsible-disclosure-policy) · `bugs@rain.com` · **Safe harbor:** Tidak ada · **Imbalan:** Imbalan opsional (Kompensasi yang wajar dalam BTC untuk temuan yang memenuhi syarat; tidak ada jumlah yang dipublikasikan. Peneliti harus menyertakan alamat BTC dalam laporan.) · EN/AR
+  Rain, bursa mata uang kripto yang berizin di Bahrain, menerbitkan kebijakan pengungkapan bertanggung jawab yang mencakup situs web, aplikasi seluler, dan infrastrukturnya. Temuan dilaporkan ke bugs@rain.com, dan Rain menjanjikan kompensasi yang wajar dalam BTC untuk temuan yang memenuhi syarat, tanpa jumlah yang dipublikasikan dan waktu respons minimal 30 hari kerja. Temuan pihak ketiga dan DDoS di luar cakupan.
+
+- [**Sirati**](https://security.sirati.bh/) · `security@sirati.bh` · **Safe harbor:** Tidak ada · EN
+  Sirati, perusahaan AI enterprise asal Bahrain, menjalankan portal keamanan di security.sirati.bh dengan formulir pelaporan kerentanan, saluran terenkripsi, dan sistem pelacakan bug. Peneliti juga dapat mengirim email ke security@sirati.bh. Portal tersebut tidak menerbitkan ketentuan safe harbor, hadiah, atau pengakuan.
 
 ## Kontak pelaporan pasif (1)
 

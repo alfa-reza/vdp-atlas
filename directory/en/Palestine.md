@@ -2,7 +2,17 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**0 active VDPs/bounties** · **1 passive channels** · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**1 active VDPs/bounties** · **1 passive channels** · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+
+## Universities & institutions (1)
+
+- [**Palestine Polytechnic University Information Security Department**](https://security.ppu.edu/vulnerability-disclosure) · `direc-infosec@ppu.edu` · **Safe harbor:** Unknown · EN
+  The PPU Information Security Department runs a public vulnerability disclosure program for public PPU web services, portals and applications, accepting reports without university sign-in. Reports can be submitted through the public form or by email to direc-infosec@ppu.edu, with acknowledgment within 3 business days and triage within 10. Active penetration testing or scanning requires prior written approval, and no bounty or recognition program is published. **Restriction:** Penetration testing or vulnerability scanning must not be performed without prior coordination and written approval from the Information Security Department..
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://security.ppu.edu/contact
+
+  </details>
 
 ## Passive reporting channels (1)
 

@@ -37,6 +37,44 @@
     }
   },
   {
+    "id": "iq-digifort",
+    "name": "DigiFort",
+    "country_code": "IQ",
+    "category": "company",
+    "official_url": "https://digifort.iq/en/legal/responsible-disclosure/",
+    "policy_url": "https://digifort.iq/en/legal/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "sales@digifort.iq",
+    "securitytxt_url": "https://digifort.iq/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "digifort.iq"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow this policy, we will treat your research as authorised, we will not take legal action against you for it, and we will not report it to the authorities.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DigiFort, a software, AI and cybersecurity company in Baghdad, publishes a responsible disclosure policy for digifort.iq and its subdomains along with an RFC 9116 security.txt. Reports go to sales@digifort.iq with 'Security report' in the subject line. No bounty is paid, and good-faith researchers are promised authorized status and no legal action or authority referral.",
+      "id": "DigiFort, perusahaan perangkat lunak, AI, dan keamanan siber di Baghdad, menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk digifort.iq dan subdomainnya beserta security.txt RFC 9116. Laporan dikirim ke sales@digifort.iq dengan subjek 'Security report'. Tidak ada bounty yang dibayarkan, dan peneliti yang bertindak dengan itikad baik dijanjikan status sah serta tidak ada tindakan hukum atau pelaporan ke otoritas."
+    }
+  },
+  {
     "id": "iq-earthlink-iraq",
     "name": "Earthlink Iraq",
     "country_code": "IQ",
@@ -262,6 +300,88 @@
     "notes": {
       "en": "Ministry communications channel; official portal security contact; operational reporting mechanism.",
       "id": "Kanal komunikasi kementerian; kontak keamanan portal resmi; mekanisme pelaporan operasional."
+    }
+  },
+  {
+    "id": "iq-miswag",
+    "name": "Miswag",
+    "country_code": "IQ",
+    "category": "company",
+    "official_url": "https://miswag.com/.well-known/security.txt",
+    "policy_url": "https://miswag.com/.well-known/security.txt",
+    "contact_url": "https://misw.ag/srt",
+    "contact_email": "security@miswag.com",
+    "securitytxt_url": "https://miswag.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "miswag.com"
+    ],
+    "channels": [
+      "email",
+      "hackerone",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "It is clarified that, any vulnerability security testing done in compliance with this Policy will be deemed to be authorized by Miswag",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "No bug bounty program; exceptional critical-severity reports with clear, detailed write-ups may be rewarded at Miswag's discretion.",
+      "id": "Tidak ada program bug bounty; laporan tingkat kritis yang luar biasa dengan tulisan yang jelas dan rinci dapat diberi imbalan atas kebijaksanaan Miswag."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Reporters must be 18+, participate as individuals, add an X-VDP header, avoid automated scanning, and not disclose publicly before remediation.",
+      "id": "Pelapor harus berusia 18+, berpartisipasi sebagai individu, menambahkan header X-VDP, menghindari pemindaian otomatis, dan tidak mengungkapkan ke publik sebelum perbaikan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Miswag, Iraq's largest online store, publishes an RFC 9116 security.txt containing its full vulnerability disclosure policy. Reports go to security@miswag.com or the HackerOne submission form at misw.ag/srt; scope covers *.miswag.com and the Android and iOS apps. There is no bounty program, though exceptional critical reports may be rewarded, and researchers may be acknowledged on a Hall of Fame page.",
+      "id": "Miswag, toko online terbesar di Irak, menerbitkan security.txt RFC 9116 yang memuat kebijakan pengungkapan kerentanannya secara lengkap. Laporan dikirim ke security@miswag.com atau formulir pengiriman HackerOne di misw.ag/srt; cakupannya meliputi *.miswag.com serta aplikasi Android dan iOS. Tidak ada program bounty, meskipun laporan kritis yang luar biasa dapat diberi imbalan, dan peneliti dapat diakui di halaman Hall of Fame."
+    }
+  },
+  {
+    "id": "iq-national-cybersecurity-center",
+    "name": "National CyberSecurity Center (Iraq)",
+    "country_code": "IQ",
+    "category": "passive_channel",
+    "official_url": "https://www.ncc.gov.iq/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@ncc.gov.iq",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncc.gov.iq"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Iraq's National CyberSecurity Center was established by law published in the Iraqi Gazette (No. 4847 of 10 November 2025) and handles national cyber incident response, risk management and early warning. It publishes info@ncc.gov.iq and +964 0788 393 9400 as contacts and operates an incident reporting center. No public bounty, recognition program or safe-harbor statement was found.",
+      "id": "Pusat Keamanan Siber Nasional Irak dibentuk berdasarkan undang-undang yang diterbitkan dalam Lembaran Negara Irak (No. 4847 tanggal 10 November 2025) dan menangani tanggap insiden siber nasional, manajemen risiko, serta peringatan dini. Pusat ini mencantumkan info@ncc.gov.iq dan +964 0788 393 9400 sebagai kontak dan menjalankan pusat pelaporan insiden. Tidak ditemukan program hadiah, program pengakuan, atau pernyataan safe harbor yang publik."
     }
   }
 ]

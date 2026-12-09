@@ -2,7 +2,18 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**0 active VDPs/bounties** · **3 passive channels** · [Passive reporting channels (3)](#passive-reporting-channels-3)
+**1 active VDPs/bounties** · **3 passive channels** · [Companies & platforms (1)](#companies--platforms-1) · [Passive reporting channels (3)](#passive-reporting-channels-3)
+
+## Companies & platforms (1)
+
+- [**Electronic Health Solutions (EHS)**](https://ehs.com.jo/policy.html) · `Information_Sec_Dep@ehs.com.jo` · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
+  EHS is a Jordanian healthcare technology company. Its vulnerability disclosure policy covers EHS public websites and APIs and asks researchers to email Information_Sec_Dep@ehs.com.jo, optionally encrypted with the published PGP key. It offers Hall of Fame credit on request and promises no legal action against researchers who follow the policy in good faith, with no monetary reward.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "No legal action against researchers who follow this policy in good faith."
+  - **Hall of Fame link:** https://ehs.com.jo/hall-of-fame.html
+
+  </details>
 
 ## Passive reporting channels (3)
 

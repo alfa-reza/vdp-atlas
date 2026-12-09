@@ -40,6 +40,44 @@
     }
   },
   {
+    "id": "om-mithaq",
+    "name": "Mithaq",
+    "country_code": "OM",
+    "category": "passive_channel",
+    "official_url": "https://mithaq.om/.well-known/security.txt",
+    "policy_url": "https://mithaq.om/security",
+    "contact_url": "https://mithaq.om/#contact",
+    "contact_email": "security@mithaq.om",
+    "securitytxt_url": "https://mithaq.om/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mithaq.om"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Mithaq, a Muscat-based board-management software provider, publishes an RFC 9116 security.txt asking researchers to report issues privately to security@mithaq.om before disclosure. Its security page describes tenant isolation and other controls but offers no reward, recognition or safe-harbour statement.",
+      "id": "Mithaq, penyedia perangkat lunak manajemen dewan yang berbasis di Muscat, menerbitkan security.txt RFC 9116 yang meminta peneliti melaporkan masalah secara privat ke security@mithaq.om sebelum diungkapkan. Halaman keamanannya menjelaskan isolasi tenant dan kontrol lain, tetapi tidak menawarkan hadiah, pengakuan, atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "om-oman",
     "name": "Oman",
     "country_code": "OM",
@@ -74,6 +112,83 @@
     "notes": {
       "en": "ocert999@ita.gov.om (verify at cert.gov.om); passive findings only; other regional municipalities (Dhofar, Sohar, Nizwa, Sur, …) all route to OCERT; some gov security.txt files are vendor-inherited security.txt files",
       "id": "ocert999@ita.gov.om (verifikasi di cert.gov.om); temuan pasif saja; kotamadya tambahan (Dhofar, Sohar, Nizwa, Sur, …) semua rute OCERT; sebagian security.txt pemerintah adalah jebakan vendor (Moodle/Nextcloud/Bitly)"
+    }
+  },
+  {
+    "id": "om-ompay-responsible-disclosure",
+    "name": "OMPAY",
+    "country_code": "OM",
+    "category": "company",
+    "official_url": "https://ompay.om/security-infrastructure",
+    "policy_url": "https://ompay.om/security-infrastructure",
+    "contact_url": null,
+    "contact_email": "support@ompay.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ompay.om"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Do not access customer data, modify systems or run denial-of-service tests, and allow reasonable time for remediation before public disclosure.",
+      "id": "Jangan mengakses data pelanggan, mengubah sistem, atau menjalankan pengujian denial-of-service, dan berikan waktu wajar untuk perbaikan sebelum pengungkapan publik."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "OMPAY, a digital wallet and payment provider in Oman operated by Global Financial Technology LLC and backed by Omantel, lists a responsible disclosure section on its Security Infrastructure page. Researchers are asked to send details to support@ompay.com, avoid customer data and denial-of-service testing, and allow reasonable time before public disclosure. No bounty, recognition or legal safe harbor is stated.",
+      "id": "OMPAY, dompet digital dan penyedia pembayaran di Oman yang dioperasikan oleh Global Financial Technology LLC dan didukung Omantel, mencantumkan bagian pengungkapan bertanggung jawab di halaman Security Infrastructure. Peneliti diminta mengirim detail ke support@ompay.com, menghindari data pelanggan dan pengujian denial-of-service, serta memberikan waktu wajar sebelum pengungkapan publik. Tidak ada hadiah, pengakuan, atau safe harbor hukum yang dinyatakan."
+    }
+  },
+  {
+    "id": "om-thawani-vulnerability-reporting",
+    "name": "Thawani Pay",
+    "country_code": "OM",
+    "category": "company",
+    "official_url": "https://thawani.om/security-and-compliance",
+    "policy_url": "https://thawani.om/security-and-compliance",
+    "contact_url": null,
+    "contact_email": "security@thawani.om",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thawani.om"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Thawani Pay, a payment service provider licensed by the Central Bank of Oman, publishes security@thawani.om on its Security and Compliance page for vulnerability reports. The page states no scope, reward or safe harbor terms beyond that contact channel.",
+      "id": "Thawani Pay, penyedia layanan pembayaran yang berizin dari Central Bank of Oman, mencantumkan security@thawani.om di halaman Security and Compliance untuk laporan kerentanan. Halaman tersebut tidak menyatakan cakupan, hadiah, atau ketentuan safe harbor selain saluran kontak itu."
     }
   },
   {

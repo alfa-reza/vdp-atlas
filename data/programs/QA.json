@@ -108,5 +108,46 @@
       "en": "cert@ncsa.gov.qa; passive findings only",
       "id": "cert@ncsa.gov.qa; temuan pasif saja"
     }
+  },
+  {
+    "id": "qa-qatarenergy",
+    "name": "QatarEnergy",
+    "country_code": "QA",
+    "category": "company",
+    "official_url": "https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf",
+    "policy_url": "https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf",
+    "contact_url": null,
+    "contact_email": "CyberIncidentReport@qatarenergy.qa",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "qatarenergy.qa"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "The policy asks researchers not to disclose a reported vulnerability to others without consulting QatarEnergy analysts, and prohibits automated scanning, denial-of-service testing and social engineering.",
+      "id": "Kebijakan meminta peneliti untuk tidak mengungkapkan kerentanan yang dilaporkan kepada pihak lain tanpa berkonsultasi dengan analis QatarEnergy, serta melarang pemindaian otomatis, pengujian denial-of-service, dan rekayasa sosial."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "QatarEnergy publishes a Responsible Disclosure Policy for vulnerabilities in its systems and infrastructure. Reports go by email to CyberIncidentReport@qatarenergy.qa; anonymous reports are accepted, but without a name QatarEnergy cannot share follow-up updates. The policy offers no reward or public recognition, asks for confidentiality, and forbids automated scanning and DoS testing.",
+      "id": "QatarEnergy menerbitkan Kebijakan Pengungkapan yang Bertanggung Jawab untuk kerentanan pada sistem dan infrastrukturnya. Laporan dikirim melalui email ke CyberIncidentReport@qatarenergy.qa; laporan anonim diterima, tetapi tanpa nama QatarEnergy tidak dapat membagikan pembaruan tindak lanjut. Kebijakan ini tidak menawarkan hadiah atau pengakuan publik, meminta kerahasiaan, dan melarang pemindaian otomatis serta pengujian DoS."
+    }
   }
 ]

@@ -1,5 +1,41 @@
 [
   {
+    "id": "jo-electronic-health-solutions",
+    "name": "Electronic Health Solutions (EHS)",
+    "country_code": "JO",
+    "category": "company",
+    "official_url": "https://ehs.com.jo/policy.html",
+    "policy_url": "https://ehs.com.jo/policy.html",
+    "contact_url": null,
+    "contact_email": "Information_Sec_Dep@ehs.com.jo",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://ehs.com.jo/corporate/publickey.txt",
+    "hall_of_fame_url": "https://ehs.com.jo/hall-of-fame.html",
+    "domains": [
+      "ehs.com.jo"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "No legal action against researchers who follow this policy in good faith.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "EHS is a Jordanian healthcare technology company. Its vulnerability disclosure policy covers EHS public websites and APIs and asks researchers to email Information_Sec_Dep@ehs.com.jo, optionally encrypted with the published PGP key. It offers Hall of Fame credit on request and promises no legal action against researchers who follow the policy in good faith, with no monetary reward.",
+      "id": "EHS adalah perusahaan teknologi kesehatan Yordania. Kebijakan pengungkapan kerentanannya mencakup situs web publik dan API EHS dan meminta peneliti mengirim surel ke Information_Sec_Dep@ehs.com.jo, opsional terenkripsi dengan kunci PGP yang dipublikasikan. Perusahaan menawarkan kredit Hall of Fame atas permintaan dan menjanjikan tidak ada tindakan hukum terhadap peneliti yang mengikuti kebijakan dengan itikad baik, tanpa hadiah uang."
+    }
+  },
+  {
     "id": "jo-jo-fincert-central-bank-of-jordan",
     "name": "Jo-FinCERT (Central Bank of Jordan)",
     "country_code": "JO",

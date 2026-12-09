@@ -37,6 +37,43 @@
     }
   },
   {
+    "id": "kw-citra-cybersecurity",
+    "name": "CITRA (Kuwait) cybersecurity and emergency response",
+    "country_code": "KW",
+    "category": "passive_channel",
+    "official_url": "https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cs@citra.gov.kw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "citra.gov.kw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CITRA is Kuwait's communications and IT regulator and states on this page that it carries out national cybersecurity and emergency-response duties for individuals, the public sector and the private sector. The cybersecurity contact is cs@citra.gov.kw (phone 125, WhatsApp 22330125). Security alerts and awareness material are published, but no vulnerability disclosure policy, safe harbor or reward is offered.",
+      "id": "CITRA adalah regulator komunikasi dan TI Kuwait dan menyatakan di halaman ini bahwa mereka menjalankan tugas keamanan siber serta tanggap darurat nasional untuk individu, sektor publik, dan sektor swasta. Kontak keamanan sibernya adalah cs@citra.gov.kw (telepon 125, WhatsApp 22330125). Peringatan keamanan dan materi kesadaran dipublikasikan, tetapi tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah."
+    }
+  },
+  {
     "id": "kw-gulf-bank",
     "name": "Gulf Bank",
     "country_code": "KW",

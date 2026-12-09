@@ -2,7 +2,17 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**0 active VDPs/bounties** · **1 passive channels** · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**1 active VDPs/bounties** · **1 passive channels** · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+
+## Universities & institutions (1)
+
+- [**American University of Beirut**](https://www.aub.edu.lb/it/information-security/Pages/default.aspx) · `IT.SECURITY@aub.edu.lb` · **Safe harbor:** None · EN
+  AUB's Information Security team asks the university community to report security incidents to the IT Service Desk (servicedesk@aub.edu.lb, extension 4000), and the IT contact page also lists IT.SECURITY@aub.edu.lb (extension 2089). The pages publish no disclosure policy, scope, reward or recognition.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://aub.edu.lb/it/Pages/supt.aspx
+
+  </details>
 
 ## Passive reporting channels (1)
 
