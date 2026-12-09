@@ -28,7 +28,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; no report contact or alerts visible on homepage; passive-findings channel",
@@ -65,7 +65,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; local contact info@interieur.gouv.cd, no policy; passive-findings channel",

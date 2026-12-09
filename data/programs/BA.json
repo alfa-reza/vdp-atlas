@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "No recognition promised; non-governmental centre (Cybersecurity Excellence Center, Sarajevo), not a national CSIRT; report@csec.ba; passive-findings channel only.",

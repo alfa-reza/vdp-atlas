@@ -29,7 +29,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Financial-sector CERT: incident response, PKI, oversight of payment providers, information sharing. No public VDP, scope or SLA. JoCERT/ncsc.jo is already catalogued. Passive only; do not test bank infrastructure.",
@@ -65,7 +65,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "info@ncsc.jo; passive findings only; other regional municipalities (Irbid, Karak, …) have no standalone VDP; national framework activated in 6 institutions in 2026 (responsiveness improving)",
@@ -102,7 +102,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition proven Dec 2026 (examination-system vuln, collaborative remediation); passive-findings channel; permission-first; no official VDP page found; negotiate recognition in the permission email",

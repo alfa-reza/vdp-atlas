@@ -28,7 +28,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; csirt@micitt.go.cr, RFC 2350 constituency is public sector / strategic systems",
@@ -64,7 +64,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "permission first",

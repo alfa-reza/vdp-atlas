@@ -30,7 +30,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated.",
@@ -66,7 +66,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "thanks-list credit; SSRF/tenant-isolation/API-key surface",
@@ -103,7 +103,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap.",
@@ -140,7 +140,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; harmonized reporting for actively exploited issues. No participant limit.",
@@ -176,7 +176,7 @@
       "TR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only; do not test.",
@@ -212,7 +212,7 @@
       "TR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no safe harbor stated. Passive reporting channel only.",
@@ -251,7 +251,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Corporate security disclosure policy offering acknowledgements and CVE credit.",
@@ -289,7 +289,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "acknowledgments list (2026 empty) + written letter on request; confirm scope by email first",
@@ -327,7 +327,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS com.teknoborsa.app, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated.",
@@ -365,7 +365,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Operated by DSM Grup for Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek and their mobile apps. First response 2 days, triage 2 days, bounty 14 days; fast payment and >90% response efficiency. Private-program rule: no public discussion without consent. No participant cap.",
@@ -401,7 +401,7 @@
       "TR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances.",
@@ -438,7 +438,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "municipal asset contact",

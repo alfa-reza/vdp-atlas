@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public recognition with consent; policy updated Aug 2026",
@@ -65,7 +65,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "abuse@ati.pe.gov.br; \"any citizen may notify\"; permission-first channel",
@@ -101,7 +101,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; cais@cais.rnp.br, national academic-network coordinator; referral route for Brazilian universities without their own channel",
@@ -137,7 +137,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "ETIR ticket system; permission first",
@@ -173,7 +173,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; cptric@cnj.jus.br; ETIR-CNJ also accepts reports from \"qualquer pessoa\" via abuse@cnj.jus.br per official FAQ",
@@ -207,7 +207,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "csirt@sp.gov.br; permission-first channel",
@@ -243,7 +243,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "csirt@fazenda.sp.gov.br; email reply ≤2 workdays; permission-first channel",
@@ -279,7 +279,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; ctir@ctir.gov.br; report to the asset-owning ETIR first, CTIR as coordinator/fallback",
@@ -315,7 +315,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University incident team created by Resolution 12/2023. Its duties include \"tratamento de vulnerabilidades\". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published.",
@@ -350,7 +350,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne; staging only, path to paid private program; public disclosure banned; fake CPF from a generator explicitly allowed",
@@ -386,7 +386,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "permission first",
@@ -422,7 +422,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "permission first",
@@ -457,7 +457,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HackerOne VDP for Banco Inter featuring platform safe harbor and researcher thanks.",
@@ -491,7 +491,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; tecnologia@itanhaem.sp.gov.br, municipal-level find",
@@ -528,7 +528,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Lexxen security policy offering explicit safe harbor.",
@@ -564,7 +564,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; etir@agro.gov.br, structured email report format",
@@ -600,7 +600,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; etir@mdr.gov.br + PGP",
@@ -636,7 +636,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition promised; ack ≤5 workdays; verify security.txt live",
@@ -673,7 +673,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no HoF promised; request written credit / agreed publication date; ack ≤1 workday, English reports accepted; multi-tenant emissions-inventory SaaS",
@@ -709,7 +709,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "seguranca@procempa.com.br; permission-first channel",
@@ -745,7 +745,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "abuse@prodam.am.gov.br; permission-first channel",
@@ -781,7 +781,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal AI assistant. The security page (v1.1, June/July 2026) states that responsible disclosure reports are welcome through the institutional channels of the Municipal Secretariat of Digital Services / AI Department, and that good-faith vulnerability reporters face no retaliation. No dedicated security email, scope, SLA or formal legal authorization is published. Municipal target with a rare written no-retaliation statement.",
@@ -817,7 +817,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "discretionary public recognition; confirm SLA details directly on the live policy page",
@@ -855,7 +855,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; csirt@tjdft.jus.br, federal judiciary security.txt cluster; read the live security.txt before use",
@@ -891,7 +891,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; state judiciary security.txt/ETIR; verify public ETIR email directly on the live page",
@@ -927,7 +927,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "deseg.atendimento@tjrj.jus.br; weakest, internally oriented; permission-first channel",
@@ -961,7 +961,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; clri@trf1.jus.br",
@@ -997,7 +997,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; security@trf3.jus.br, CERT.br-registered",
@@ -1033,7 +1033,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; sic@trt16.jus.br",
@@ -1067,7 +1067,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; nssc@tst.jus.br",
@@ -1103,7 +1103,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "UFCA ETIR incident response page supporting passive reporting without testing permission or safe harbor.",
@@ -1139,7 +1139,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "ETIR channel; permission first",
@@ -1175,7 +1175,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "UFOB institutional portal with passive reporting channel and no safe harbor or recognition policy.",
@@ -1211,7 +1211,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; incident-notification service explicitly open to the general public; tri@ufrgs.br",
@@ -1248,7 +1248,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file.",
@@ -1284,7 +1284,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "ETIR central contact; permission first",
@@ -1320,7 +1320,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; security/data incident form open to anyone",
@@ -1356,7 +1356,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; security@usp.br per CERT.br directory; verify the university's own page live before reporting",
@@ -1393,7 +1393,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required",
@@ -1429,7 +1429,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. discretionary recognition; non-bank surfaces testable without CPF; public write-ups banned",

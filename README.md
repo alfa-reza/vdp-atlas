@@ -1,6 +1,6 @@
 <div align="center">
 
-# Worldwide VDP
+# VDP Atlas
 
 **Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across 165 countries and global platforms.**
 

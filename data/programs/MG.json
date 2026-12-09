@@ -29,7 +29,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "RFC 2350 profile (v1.0, Mar 2026) lists a proactive vulnerability-disclosure coordination service between security researchers and publishers/operators; report via https://www.cirt.mg/signaler or incident@cirt.mg; constituency is Madagascar institutions/operators/citizens, no explicit nationality bar for researchers",

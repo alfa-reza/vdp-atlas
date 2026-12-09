@@ -28,7 +28,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; explicitly no monetary reward; very strict scope (only new, substantially impactful vulnerabilities; known CVEs and missing DNSSEC/SPF/DKIM/DMARC are rejected); ack 5 days, response/solution target 60 days",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "IBD Hall of Fame; first reply ≤5 workdays",
@@ -102,7 +102,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official CVD page: reports via a Zerocopter form; response ≤5 days; gift-card rewards; Hall of Fame with 9 names including researchers from India and Nepal; foreign eligibility proven in practice. No explicit anti-prosecution commitment (confidential handling only); confirm terms before active testing",
@@ -138,7 +138,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD page promises no legal action when all conditions are met; discretionary appreciation token (\"dankjewel\") up to a maximum of €300, only for serious, previously unknown findings; low-risk/accepted-risk findings are not paid; ack ≤1 workday, first assessment ≤3 workdays, fix target ≤30 days; no public recognition",
@@ -174,7 +174,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame discretionary (\"may acknowledge\"); policy effective 15 Nov 2026 (very new); ack effort 5 workdays; confirm asset scope in writing first",
@@ -211,7 +211,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure policy (NL: https://www.avans.nl/over-avans/responsible-disclosure); refrains from legal action for compliant reports; finder named on request; contact ≤5 workdays; no sharing of information within 3 months after the report",
@@ -248,7 +248,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF promised for valid reports, appears empty; ack 2 workdays",
@@ -284,7 +284,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no public recognition promised; ⚠️ misuse may lead to police report; passive findings only; form-only reporting; contact ≤5 workdays",
@@ -320,7 +320,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Kwetsbaarheid melden\" page; explicit safe harbor (no criminal steps when conditions are met); response 5 days; no Hall of Fame or recognition promised on the page",
@@ -357,7 +357,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD policy of the Dutch water-sector CERT: explicit safe harbor (no police report for rule-compliant reports); ack ≤3 workdays, substantive response ≤30 workdays; ranked Hall of Fame for the whole water sector (21 waterschappen) at https://www.cert-wm.nl/coordinated-vulnerability-disclosure-cvd-hall-of-fame; tiered rewards (thanks → gift), money only for major vulnerabilities affecting the whole domain",
@@ -393,7 +393,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 7 days",
@@ -429,7 +429,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Official \"Melding vermoeden kwetsbaarheid\" page exists, but its safe-harbor wording appears defective/unclear (read the live page directly before acting); treat as passive-only until clarified. A fitting token of appreciation is offered; name mention on consent; contact back ≤48 office hours.",
@@ -465,7 +465,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD page; explicit safe harbor; name mention on consent (no Hall of Fame promised); ack 1 day, assessment 3 days",
@@ -501,7 +501,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 3 days",
@@ -537,7 +537,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "explicitly no reward + guaranteed IBD HoF listing for valid reports; ack 1 workday",
@@ -576,7 +576,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official responsible-disclosure page: explicit safe harbor stated in policy; gift rewards; contributor naming; assessment ≤3 days.",
@@ -612,7 +612,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Zwakke plek informatiesystemen\" page with on-page form; explicit safe harbor; name mentioned on consent; ack 1 day, assessment 5 days",
@@ -648,7 +648,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Wall of Fame since 2018; reply ≤5 workdays",
@@ -684,7 +684,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CVD section embedded in the official \"Over deze site\" page; explicit safe harbor (no legal consequences when conditions are met); name mentioned on consent; ack 1 day, assessment 3 days; the provincial security.txt is reported expired",
@@ -721,7 +721,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Informatiebeveiliging\" page with a Responsible Disclosure section (English: https://www.gelderland.nl/en/informatiebeveiliging); open the collapsible Responsible Disclosure section in a browser to read the reporting procedure and confirm safe-harbor wording before active testing",
@@ -757,7 +757,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "\"onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden.\" Reward per report, based on severity and quality. Anonymous reports accepted (but then no contact possible). Confidential handling; pseudonyms allowed.",
@@ -793,7 +793,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Contact form / CISO. \"Als dank voor je hulp kun je van ons een passende beloning krijgen\" depending on severity and quality; taxes/costs are the recipient's. Anonymity possible. Standard responsible-disclosure conditions; no distinct no-action sentence retrieved.",
@@ -829,7 +829,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Reward varies from a relationship gift to gift vouchers depending on severity and report quality; must be a previously unknown, serious issue. Conditions require coordinated publication and no data misuse. No explicit no-action sentence in the retrieved text.",
@@ -865,7 +865,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Reward is \"een typisch Waalwijks presentje\"; no financial compensation. First reporter only. No distinct no-legal-action sentence in the retrieved text; standard responsible-disclosure conditions apply.",
@@ -901,7 +901,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "\"Indien u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen.\" Possible reward depending on severity. Social engineering only where strictly necessary to demonstrate.",
@@ -938,7 +938,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure policy document; explicit safe harbor; ack 1 day, assessment 3 days; note the municipality's disclaimer page points to a contact form instead; the policy document's email is the primary channel",
@@ -976,7 +976,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official provincial responsible-disclosure page (English version linked); explicit safe harbor; ack 1 day, assessment 3 days",
@@ -1013,7 +1013,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Short responsible-disclosure paragraph only; no policy detail, no SLA, no safe-harbor text. Passive channel.",
@@ -1051,7 +1051,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official responsible-disclosure page; explicit safe harbor stated in policy; discretionary reward based on severity/risk/quality; finder named on request; response 5 workdays; automated scanning is not invited; confirm exact wording directly in a browser.",
@@ -1087,7 +1087,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Coordinating ICT organisation for the 21 Dutch water boards. Reward: \"Een gepast gebaar (cadeaubon), afhankelijk van de volledigheid van de melding en de omvang van de kwetsbaarheid.\" 60-day disclosure period. No hall of fame; anonymity offered. No distinct no-action promise retrieved.",
@@ -1124,7 +1124,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official security page: explicit safe harbor stated in policy; discretionary per-case reward (HR staff/students excluded from rewards); finder named on request; response ≤5 workdays.",
@@ -1160,7 +1160,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Reporting point for vulnerabilities: \"Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding.\" No testing rules or no-action promise retrieved; treat as a reporting channel.",
@@ -1197,7 +1197,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official responsible-disclosure page; explicit safe harbor; busy HoF (±25 names); proves foreign eligibility, not a quiet target; response 3 days",
@@ -1233,7 +1233,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Responsible disclosure Hall of Fame listing for public transport operator HTM.",
@@ -1270,7 +1270,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page (NL: https://www.inholland.nl/responsible-disclosure/); Wall of Fame (±31 names); discretionary token rewards; response 5 workdays; confirm safe-harbor wording directly in a browser",
@@ -1306,7 +1306,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; reward ranges from a simple \"dankjewel\" to a monetary amount to be determined, for serious previously unknown issues; potentially paid; ack 1 day, assessment 3 days; the form was reported as malfunctioning when crawled",
@@ -1343,7 +1343,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official staff page \"Report vulnerabilities in the systems\" with downloadable policy (EN PDF: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf); conditional safe harbor stated in policy; finder may be named in coverage; response 5 days; the leidenuniv.nl security.txt is reported expired; the staff page and policy PDF remain live.",
@@ -1380,7 +1380,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official provincial responsible-disclosure policy (PDF; parent page https://www.limburg.nl/algemeen/informatieveiligheid/); explicit safe harbor; name mentioned on consent; ack 1 day, assessment 5 days",
@@ -1417,7 +1417,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD page (English version available); explicit safe harbor; valid reports nominated for the IBD Hall of Fame; discretionary reward; ack 1 workday; no public finder list",
@@ -1453,7 +1453,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (1 name in 2026; pseudonyms allowed); response within 2 weeks; ⚠️ hospital/patient data; encrypted-zip password by Dutch phone; propose PGP alternative in first email",
@@ -1489,7 +1489,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page (hosted on the werkenbij subdomain); explicit safe harbor; Hall of Fame on request; discretionary reward; response 5 days; strict scope (long in/out-of-scope list, automated scanning without consultation prohibited, no publication within 30 days after fix without written permission)",
@@ -1527,7 +1527,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF; best reports may get a letter or Tax Trophy",
@@ -1564,7 +1564,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "annual Wall of Fame; t-shirt to gift certificate for serious findings; possible CVE",
@@ -1601,7 +1601,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official provincial responsible-disclosure page; explicit safe harbor; finder may be named; ack 2 days, response 5 days, fix ≤90 days",
@@ -1637,7 +1637,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming by agreement; fastest: ack ≤1 day, assessment ≤3 days, fix ≤90 days",
@@ -1673,7 +1673,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD document (PDF) of the regional environmental service; explicit safe harbor; name mentioned on consent; ack 3 days, assessment 5 days, fix target ≤30 days",
@@ -1709,7 +1709,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "pending verification of official responsible disclosure policy URL",
@@ -1746,7 +1746,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (23 names); first response ≤2 workdays; discretionary \"appropriate reward\" token for first reporter (no payout table; treat as unpaid + token); station/vehicle equipment out of scope",
@@ -1782,7 +1782,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; reward is a typical Overbetuwe present (\"presentje\"); no name-mention or Hall of Fame promised; response 5 days",
@@ -1819,7 +1819,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Informatiebeveiliging\" page (canonical security.txt: https://overijssel.nl/.well-known/security.txt); open the CVD section in a browser to read full details and confirm safe-harbor wording before active testing",
@@ -1856,7 +1856,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming in public info; response ≤5 workdays; detailed out-of-scope list; scanner output without PoC rejected",
@@ -1893,7 +1893,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming in public info + HoF section (appears empty; verify visually); response ≤5 workdays; confirm the reporting channel directly on the live page; critical infrastructure; public web only",
@@ -1929,7 +1929,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming in vuln news if desired; policy effective 14 Aug 2026 (very new, quiet); ack ≤3 workdays; Rotterdam-Amsterdam port community platform",
@@ -1965,7 +1965,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming in public info; contact CERT before active scanning",
@@ -2001,7 +2001,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page; explicit safe harbor; a fitting reward for every report of a previously unknown issue; name mentioned on consent; single door for many Utrecht-region municipalities; ack 1 day, assessment 3 days",
@@ -2037,7 +2037,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder credit + HoF; reply ≤3 days; discretionary reward possible",
@@ -2074,7 +2074,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming in vuln news if desired; anonymous possible",
@@ -2111,7 +2111,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (2026: 6 names/9 notifications; entries removed after 2 years; screenshot for your records); ack ≤5 workdays, 90-day fix target; stop researching once a flaw is found",
@@ -2148,7 +2148,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "official HoF still empty; ack 1 workday, assessment 3 days",
@@ -2184,7 +2184,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF (4 names); 5-day response; confirm contact email on the official page",
@@ -2222,7 +2222,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public resolved-vulns list with finder names + LinkedIn/X (60+ entries since 2017; more competitive); response ≤5 workdays; submit via Zerocopter (check platform terms live)",
@@ -2259,7 +2259,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "SURF cooperative coordinated vulnerability disclosure Hall of Fame with LinkedIn profile links.",
@@ -2295,7 +2295,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming in public info; response ≤10 workdays; policy updated May 2026, monetary rewards discontinued",
@@ -2331,7 +2331,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure page (disclaimer section); no safe-harbor promise (confidentiality only); reward is a typical Tilburg present (\"presentje\"); response 5 days; check form access without DigiD",
@@ -2367,7 +2367,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "disclosure-publication mention; XSS explicitly accepted",
@@ -2403,7 +2403,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official responsible-disclosure page; explicit safe harbor stated in policy; Hall of Fame after a valid, serious report; very busy HoF (115+ entries), competitive; response ≤3 workdays; not an invitation for active scanning; detailed out-of-scope list (404s, clickjacking, SPF/DKIM/DMARC, outdated versions without PoC); \"beg bounty\" reports are not processed.",
@@ -2439,7 +2439,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF with profile links; 5-7 workday response; 6 reporters/10 reports in 2026",
@@ -2476,7 +2476,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "token gift cards; HoF (4 names); verify Zerocopter terms",
@@ -2512,7 +2512,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF place possible; response ≤5 workdays",
@@ -2548,7 +2548,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF + profile link; response ≤5 workdays; reproduction steps must be in email body (PDF/DOC attachments discarded)",
@@ -2584,7 +2584,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official provincial responsible-disclosure page; no explicit safe-harbor promise (legal steps reserved when conditions are breached); finder may be named; ack 1 day, assessment 3 days",
@@ -2621,7 +2621,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF + possible CISO letter; 5-day response; pseudonyms allowed",
@@ -2658,7 +2658,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Amsterdam museum. Detailed report template requested (URL, type, steps, risk). No malware, no data copying/altering/deleting. No participant limit.",
@@ -2694,7 +2694,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Kwetsbaarheid melden\" page: no legal steps when conditions are met; valid reports get a name mention in the municipality's own Hall of Fame; first assessment ≤5 workdays",
@@ -2731,7 +2731,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public Bedankpagina proves credit is given (12 entries, last Jan 2024; quiet queue); ack 1 workday",
@@ -2768,7 +2768,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Kwetsbaarheid melden\" page; explicit safe harbor (no criminal complaint or civil case for compliant reports); explicitly never a financial reward; valid reporters are listed in the Hall of Fame for at least a year (one name recorded); anonymous reporting possible; reaction ≤4 weeks; 60-day disclosure guideline",
@@ -2804,7 +2804,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "safety region; recognition not promised; passive findings fit best",
@@ -2840,7 +2840,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Melden kwetsbaarheden\" page; no explicit safe harbor (abuse may lead to a police report; explicitly not an invitation for active scanning); no recognition promised; contact back ≤2 workdays",
@@ -2876,7 +2876,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD page; explicit safe harbor; discretionary reward for serious, previously unknown issues; ack 3 workdays; report subject \"Kwetsbaarheidsmelding\"",
@@ -2913,7 +2913,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Coordinated vulnerability disclosure policy with partial safe harbor stated on page and Hall of Fame.",
@@ -2950,7 +2950,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF (23 entries in 2026); responsive, more competitive",
@@ -2986,7 +2986,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Vulnerabilities are reported through CERT-WM (Computer Emergency Response Team - Watermanagement), the sectoral CERT; the page is a referral, not a standalone testing program.",
@@ -3022,7 +3022,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "finder naming in vuln news if desired; ack ≤1 workday (fastest in sector); not an invitation for extensive active scanning; take exact email from live page",
@@ -3058,7 +3058,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "\"appropriate gesture\" of thanks (token, no HoF; request written credit); ack ≤3 workdays, assessment ≤7, fix target ≤60 days (software)",
@@ -3094,7 +3094,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Reporting channel of the water board: \"Bij iedere melding verrassen we je graag met een leuke beloning!\" The page does not invite active scanning and states no testing authorization or no-action guarantee.",
@@ -3132,7 +3132,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public HoF (\"No entries yet\") + thank-you letter; ack 3 workdays",
@@ -3170,7 +3170,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official responsible-disclosure policy; no legal steps for compliant reports; finder named on request; anonymous/pseudonymous reporting possible; response ≤5 workdays; security.txt contact security@windesheim.nl (expires 2027-02-07)",
@@ -3207,7 +3207,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reports via Zerocopter (https://app.zerocopter.com/nl/cvd/359de5f7-50df-4d56-96d2-50bcba8065cc); explicit safe harbor; explicitly no rewards; public recognition considered per case; response 5 days",
@@ -3244,7 +3244,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD page promises no legal consequences when conditions are met; valid reports are nominated for the IBD Hall of Fame; discretionary reward (thank-you/t-shirt/gift card); ack 1 workday; no public finder list",
@@ -3280,7 +3280,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official provincial responsible-disclosure page; explicit safe harbor; discretionary relationship gift (\"relatiegeschenk\"); no name mention promised; fix ≤60 days; report generally first, then a secure upload link follows",
@@ -3316,7 +3316,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no claims if conditions met; reply ≤5 workdays",
@@ -3352,7 +3352,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official CVD page; explicit safe harbor; name mentioned on consent (not a Hall of Fame); ack 1 day, assessment 5 days",
@@ -3388,7 +3388,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "annual HoF; ack 1 day, assessment 3 days",
@@ -3425,7 +3425,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "English page https://www.zwolle.nl/report-vulnerability-cvd; explicit safe harbor; finder named on request; discretionary reward; ack 2 days, assessment 5 days",

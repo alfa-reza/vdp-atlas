@@ -29,7 +29,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism.",

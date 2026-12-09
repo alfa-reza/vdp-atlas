@@ -31,7 +31,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope includes Adobe Commerce, Express, Stock, Acrobat Web, Firefly, ColdFusion, Lightroom Web, Photoshop Web. Email PGP submissions accepted. Very high competition. HQ: United States.",
@@ -69,7 +69,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "~2h first response, <1d triage; very fast. Signal requirement 1.0. High competition. HQ: United States.",
@@ -105,7 +105,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; responsible disclosure to security@africa.airtel.com; passive-findings channel",
@@ -143,7 +143,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Covers Alibaba Group products; contact security@service.alibaba.com; very high competition. HQ: China (Hangzhou).",
@@ -182,7 +182,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "AWS cloud services + AWS OSS; out-of-platform reports via aws-security@amazon.com (PGP). Amazon CNA issues CVEs. Pen-testing of AWS services allowed under separate policy. HQ: United States.",
@@ -218,7 +218,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. public \"Thank you\" section; registry surface; no registry data in PoCs",
@@ -259,7 +259,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Categories for remote attacks, wireless proximity, physical access, app sandbox escape; Target Flags speed up confirmation. Very high barrier (deep Apple-platform expertise). HQ: United States.",
@@ -297,7 +297,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Websites, exposed APIs, mobile apps and devices; exclusions include SupplierGateway, Xandr, DIRECTV Latin America, WarnerMedia/HBO assets. HQ: United States (Dallas).",
@@ -334,7 +334,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ongoing since Nov 2023; scope rating 4/4; 75% validated/rejected within ~2 months. Very high competition. HQ: Australia (Sydney).",
@@ -371,7 +371,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Collects vulnerabilities across Baidu product lines; community ranking by contribution. HQ: China (Beijing).",
@@ -409,7 +409,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Managed by H1; near-zero first-response time, ~3.5d triage. High competition. HQ: Netherlands (Amsterdam).",
@@ -445,7 +445,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Name and link in every security release; monthly security releases.",
@@ -481,7 +481,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public acknowledgements; ack ≤3 workdays, triage ≤10 workdays; explicitly no bounty; working PoC required; own systems only, not clients; base country to verify",
@@ -521,7 +521,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security-report handling rules V6.0; AI-generated-report specification published; some business scopes excluded. Very high competition. HQ: China (Beijing).",
@@ -556,7 +556,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Bugcrowd VDP; brief requires login for direct verification of Safe Harbor status.",
@@ -593,7 +593,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP plus optional bounty programs; some bounty engagements are private/invite-only. High competition. HQ: United States (San Jose).",
@@ -631,7 +631,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open scope (rewards all owned assets based on impact, even if not listed); ~11h first response. High competition. HQ: United States.",
@@ -669,7 +669,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Major crypto exchange; managed by H1; top response efficiency. High competition. HQ: United States.",
@@ -705,7 +705,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Request written credit in first report; disclosure after 60 days; own test accounts only.",
@@ -742,7 +742,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Started Jul 2019; limited to in-scope dell.com and delltechnologies.com pages; scope rating 2/4; 75% validated/rejected within ~2 months. HQ: United States (Round Rock).",
@@ -778,7 +778,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Delta Assets include website and mobile app; disclosure process outlined in the guidelines. HQ: United States (Atlanta).",
@@ -817,7 +817,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope *.telekom.de, *.telekom.net, *.telekom.com, *.t-systems.com, *.open-telekom-cloud.com and OTC endpoints; T-Mobile US runs separately; PHP RCE CVEs excluded. HQ: Germany (Bonn).",
@@ -853,7 +853,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open-source health information system (HISP/University of Oslo). 10-working-day response aim. Scope: own private instances, open-source software, dhis2.org and apps.dhis2.org. Say YES/NO to accreditation. No participant limit.",
@@ -890,7 +890,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "commit-message credit possible without guarantee; researchers free to publish own CVE; ⚠️ bot reports get no credit/no answer; one vuln type per report; high volume (39 CVEs in 2026)",
@@ -926,7 +926,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Global port/terminal operator. Scope includes www.dpworld.com, *.dpwssa.com, *.imperial.co.za, *.imperiallogistics.com, *.parcelninja.com, *.mediqlive.co.za. No participant limit. Research only on listed assets. Official intake link: https://vdp.dpworld.com/",
@@ -962,7 +962,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security and privacy researchers email the CS team; automatic acknowledgement; no public bounty. HQ: UAE (Dubai).",
@@ -998,7 +998,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Association helping Ukrainian refugees and hosts. Scope = all eu4ua.org assets except third-party ones. Requires `X-Bug-Hunter:` header and source IP in reports; delete PII after disclosure. No participant limit.",
@@ -1034,7 +1034,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Gratitude only, no Hall of Fame promised; Bugcrowd; test systems only, never active test operational aviation.",
@@ -1070,7 +1070,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (usually requires actual critical impact); policy v1.1 Oct 2020; confirm program/HoF still active; max 2-3 records to prove IDOR/enumeration",
@@ -1107,7 +1107,7 @@
       "EU"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. finder credit by agreement; very broad scope",
@@ -1143,7 +1143,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "GitHub username credit in GHSA after fix; confirmation within 10 to 15 days.",
@@ -1178,7 +1178,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Self-hosted Git service. Only the latest major release and main branch are supported; one advisory per issue. No participant limit. Additional official link: (advisories: https://about.gitea.com/security)",
@@ -1216,7 +1216,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Signal requirement 3.0 (steep); ~1 week first response, months to bounty. High competition. HQ: United States.",
@@ -1254,7 +1254,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "~1h first response; managed by H1; includes GitLab products and services. All-remote company, HQ: United States.",
@@ -1292,7 +1292,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Public HackerOne bug bounty with explicit safe harbor. Operates in Indonesia, Singapore, Vietnam, and Thailand; an Indonesian phone number is needed for transfers. Testing traffic must carry the X-HackerOne-Research header. No swag, no pre-configured test accounts.",
@@ -1333,7 +1333,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Google & Alphabet VRP covers most Google products; separate Android, Chrome, and open-source VRPs; patch-rewards for OSS. Very high competition (global leaderboard). HQ: United States. Payout via Bug Hunters portal.",
@@ -1371,7 +1371,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "~4h first response, ~4d triage; Signal requirement 1.0; ride-hailing, delivery, payments. High competition. HQ: Singapore.",
@@ -1407,7 +1407,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Security HoF + CVE; strong reports unlock VIP paid-program invites",
@@ -1443,7 +1443,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame empty (\"No honourees listed\"); ack ≤7 workdays; narrow surface (own site + Blogger blog config only; Blogger platform flaws go to Google); low prestige, easy first credit; take exact emails from live page",
@@ -1479,7 +1479,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Hall of Fame (~40 names); working PoC with concrete impact required (scanner/enumeration/header-only rejected); ⚠️ patient-community data; own test accounts only; confirm safe harbor in writing first",
@@ -1515,7 +1515,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Smart-home platform. Do not open public issues. 7-day response aim; volunteer-run. No participant limit.",
@@ -1551,7 +1551,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HP commits to acknowledge within two business days and to give status updates; coordinated disclosure. HQ: United States (Palo Alto).",
@@ -1586,7 +1586,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "PSIRT handles products, offerings, services, websites; aims to respond within 7 business days; ~5,500 reports resolved since Sep 2018. Anonymous reporting form available. HQ: United States.",
@@ -1623,7 +1623,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "thanks-page naming after fix; ack ≤5 workdays, coordinated 90-day disclosure; diaspora org, not the Iranian state; ⚠️ registration jurisdiction unverified; confirm it sits outside Iran before any contact",
@@ -1658,7 +1658,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "GHSA reporter credit proven; strict LLM rules; self confirm on fresh instance.",
@@ -1693,7 +1693,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CPUs, server products, wireless, Ethernet, memory/storage, chipsets, graphics, cloud services; all reports must go through Intigriti; testing resources self-supplied. HQ: United States.",
@@ -1728,7 +1728,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "GHSA credit proven, explicitly no bounty; ⚠️ AI/automated reports rejected; validate and write fully manually; confirm full policy details directly in a browser before testing",
@@ -1764,7 +1764,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reporter credit + numbered-reference ack; diaspora organization in formation; not the KRG; no reward; verify legitimacy before investing effort; no exploit code/PII in first email (legal@kurds.global)",
@@ -1802,7 +1802,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "~2h first response; Signal requirement 2.0. High competition. HQ: Sweden (Stockholm).",
@@ -1837,7 +1837,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. weak contractual recognition (HackerOne thanks in practice); first response 2 days",
@@ -1873,7 +1873,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Coordinated vulnerability disclosure; good-faith non-commercial testing authorized under the policy. HQ: China (Beijing) / United States (Morrisville).",
@@ -1908,7 +1908,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HoF for first valid reports; path to paid DXP program",
@@ -1944,7 +1944,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public advisory after fix; researchers may publish own CVE with vendor technical support; ack ≤48h; 90-day CVD",
@@ -1982,7 +1982,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "~3h first response; Signal 1.0. Owned by Microsoft. High competition. HQ: United States.",
@@ -2016,7 +2016,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "H1 page lists www.worldshop.eu and www.pre-flight-shopping.com and says there are no known reporting guidelines; Lufthansa Group was an early European airline bug-bounty adopter. HQ: Germany (Cologne/Frankfurt).",
@@ -2052,7 +2052,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame credit and swag for accepted reports; acknowledgment within 48 hours.",
@@ -2089,7 +2089,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Started Aug 2016; 75% validated/rejected within 17 days; scope rating 3/4. Good responsiveness, modest average payout. HQ: United States (Purchase).",
@@ -2123,7 +2123,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Decentralized social network; scope is the code distributed via the main repository, not individual installations. Supported versions listed (5.0/4.7/4.6/4.5). No participant limit.",
@@ -2161,7 +2161,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Managed by H1; ~1h first response; fast-payment badge. High competition. HQ: Argentina (Buenos Aires).",
@@ -2202,7 +2202,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Covers Facebook, Instagram, WhatsApp, Messenger, Quest/Reality Labs and more; $8M+ paid to date per program page. High competition. HQ: United States.",
@@ -2243,7 +2243,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Many sub-programs with their own rules and ranges; coordinated disclosure required. Heavy competition from professional researchers. HQ: United States.",
@@ -2279,7 +2279,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. first reporter always credited on CVE publication; test only on a local/test instance (credit to vendor)",
@@ -2319,7 +2319,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Firefox, Thunderbird, web services; duplicates within 48h split bounty; internal-report rules apply. HQ: United States.",
@@ -2354,7 +2354,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Hall of Fame attribution; recognition-only by default, response 5 workdays; ⚠️ automated scanning software banned; manual testing only; re-read live HackerOne policy",
@@ -2392,7 +2392,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Primary targets = netflix.com user experience, mobile apps, corporate assets. ~1h first response, ~4d triage, ~1w bounty. Signal requirement 0.0. Award-winning fast triage; competition high but response excellent. HQ: United States.",
@@ -2428,7 +2428,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Port operator spanning Terneuzen (NL) and Ghent (BE); 7-business-day response promise; no participant limit or country restriction stated; no AI rules mentioned. Low-competition infrastructure target.",
@@ -2465,7 +2465,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (4 researchers/6 reports) + hosting credit up to Enterprise + CVE-submission recognition; tiered SLA claimed (Critical ack 24h); unproven, verify live incl. HoF name display; mass scanning banned",
@@ -2502,7 +2502,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Also accepts AI model/dataset concerns (prompt injection, data poisoning). Mellanox via separate form. Discrepancy between VDP page and FAQ should be checked. HQ: United States.",
@@ -2536,7 +2536,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Streaming/recording software. 72-hour initial confirmation commitment; 120 days before public disclosure. No participant limit.",
@@ -2572,7 +2572,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Investigative-journalism network. Use the \"bugbounty_\" username prefix for evaluation accounts. Strict rules on sensitive data (do not retain), no social engineering/phishing/physical attacks; violators may be banned. No participant limit.",
@@ -2608,7 +2608,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Agricultural NGO serving smallholder farmers. Scope = *.oneacrefund.org; third-party SaaS/cloud excluded. No participant limit.",
@@ -2645,7 +2645,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. CVE/GHSA credit explicit; ~14-day resolution; audit locally",
@@ -2682,7 +2682,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Customers/partners report via My Oracle Support; others email Security Alerts; PGP encouraged; no advance individual notification. HQ: United States.",
@@ -2718,7 +2718,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "feedback within a reasonable timeframe; cert.cc@orange.com; verify contact details directly in a browser (bot protection blocks automated checks); passive-findings channel",
@@ -2754,7 +2754,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Public VDP for Orange Cyberdefense Group domains (vulnerability@orangecyberdefense.com; PGP available); *.orange.com and *.orange-business.com are out of scope. Policy commits to not pursuing legal action against good-faith researchers who follow its principles, acknowledges reports within 5 business days, and publicly recognizes contributions on request after fixes. No reward program. Distinct from the Orange CERT-CC incident channel and from Orange France's private YesWeHack bounty.",
@@ -2792,7 +2792,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Brands in scope: PayPal, Venmo, Xoom, Braintree, Hyperwallet, Swift Financial/LoanBuilder. Target first response 2 business days, bounty 15-30 days. AI/ML products in scope. HQ: United States.",
@@ -2828,7 +2828,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Public disclosure banned without permission; minimal public credit.",
@@ -2865,7 +2865,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame + CVE-coordination review for product vulns; narrow initial scope (public web); get written scope confirmation for apps/APIs; response within a few workdays",
@@ -2903,7 +2903,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Submit via qantas-vdp-ess@submit.bugcrowd.com; Bugcrowd account encouraged; strict prohibited-activity list. HQ: Australia (Sydney).",
@@ -2938,7 +2938,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HackerOne; CVE and advisory with named credit; high competition.",
@@ -2974,7 +2974,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "WhiteHat Hall of Fame and swag for high or critical; first response within 24 hours.",
@@ -3010,7 +3010,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame empty (\"Be the first!\"); niche real-estate closing SaaS; open the policy page directly in a browser to verify terms before reporting",
@@ -3045,7 +3045,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Test on trial/Developer Edition where available; use demo accounts. High competition. HQ: United States.",
@@ -3084,7 +3084,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Smartphones, tablets, wearables, PCs, services and apps; eligibility rules apply. Very high competition. HQ: South Korea (Suwon).",
@@ -3120,7 +3120,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Customers report via support; non-customers can report vulnerabilities in SAP products and SAP-owned domains; monthly security patches. HQ: Germany (Walldorf).",
@@ -3155,7 +3155,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Bugcrowd HoF; strict PoC standards",
@@ -3191,7 +3191,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Discretionary private recognition; automated scanner output out of scope.",
@@ -3229,7 +3229,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "~3d first response; among the highest average critical bounties captured. High competition. HQ: Canada (Ottawa).",
@@ -3265,7 +3265,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Hall of Fame (4 researchers); explicitly \"no paid bounty; public listing is the recognition\"; cross-border researchers proven (India & Bangladesh listed); operator's base country to verify",
@@ -3301,7 +3301,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "The airline's security page points to the feedback form for vulnerability reports; no dedicated public VDP page was confirmed. HQ: Singapore.",
@@ -3339,7 +3339,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "~13h first response, ~2 months to bounty. Signal requirement 2.0. High competition. HQ: Sweden (Stockholm).",
@@ -3374,7 +3374,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; email-only fulldisclosure@standardbank.co.za, response effort 30 days; ⚠️ banking; passive findings only; passive-findings channel",
@@ -3412,7 +3412,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Managed by H1; ~1h first response, ~1 week triage. High competition. HQ: United States.",
@@ -3451,7 +3451,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Subsidiary of Deutsche Telekom; scope and payout on the Bugcrowd resource page. HQ: United States (Bellevue).",
@@ -3488,7 +3488,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Global vulnerability discovery program plus internal RedTeam and CSIRT; responsible disclosure to vendors/CERTs. HQ: Spain (Madrid).",
@@ -3525,7 +3525,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "TSRC security-testing specification v2.0 published; covers Tencent products. HQ: China (Shenzhen).",
@@ -3562,7 +3562,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Explicit letter of appreciation for public credit; acknowledgment within 24 hours.",
@@ -3600,7 +3600,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Some assets temporarily excluded/paused (FBT platform reports after 13 May 2026; historical exclusions after 2023/2024). Parent ByteDance (China); TikTok HQ Singapore/Los Angeles. ~3h first response.",
@@ -3636,7 +3636,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no Hall of Fame/recognition offered; weak public credit; publication needs ≥1 month notice + explicit consent to name Tiqets; don't place multiple unpaid orders",
@@ -3675,7 +3675,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Travel platform VDP (policy last modified December 2023) accepting reports from all sources for any Traveloka digital asset, with monetary rewards via Bugcrowd. No safe harbor wording published.",
@@ -3711,7 +3711,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Digital diabetes/health platform; scope *.twinhealth.com web, mobile and APIs; third-party platforms, social engineering and DoS excluded. No participant limit stated.",
@@ -3749,7 +3749,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Managed by H1; strong response stats (~1d first response). Core ineligible findings excluded; scope focused on user-data impact. High competition. HQ: United States.",
@@ -3785,7 +3785,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HoF (2 entries) + LinkedIn/GitHub links; single-portal scope",
@@ -3821,7 +3821,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. busy HoF (~50 entries Aug-Dec 2025); ack 3 workdays",
@@ -3857,7 +3857,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Covers websites, applications and digital platforms; rules on united.com are authoritative. Moderate competition. HQ: United States (Chicago).",
@@ -3893,7 +3893,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Applies to publicly accessible UN ICT resources. 90-day confidentiality; UN assesses severity at its discretion; reporter name may be shared with affected vendors unless requested otherwise. No participant limit.",
@@ -3929,7 +3929,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Civic-tech/data-collection platform used in crisis mapping. Good-faith research, no privacy violations or service degradation. No participant limit.",
@@ -3965,7 +3965,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "incident channel; passive findings only; Dec 2026: university warned of unauthorized site replication; report fake sites/comms to webmaster@uwi.edu (official domains .uwi.edu only; statement: http://global.uwi.edu/media/news/uwi-responding-unauthorised-website-replication); do not active-test during incident response",
@@ -4001,7 +4001,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Passive channel: reports welcomed but testing is not authorized; CVE page and unsupported-device list provided. HQ: United States (New York / Basking Ridge).",
@@ -4036,7 +4036,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HackerOne; e-commerce scope for Vans, The North Face, Timberland; public write-ups banned.",
@@ -4072,7 +4072,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Program rules define authorized testing; Visa promises timely initial response and reasonable remediation. HQ: United States (San Francisco).",
@@ -4108,7 +4108,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Media player. Security bulletins per release; third-party library issues should go upstream. No participant limit.",
@@ -4143,7 +4143,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "ISP caution: many IP ranges belong to customers, so validate ownership before reporting; no permission to test third-party-hosted services. HQ: United Kingdom (Newbury/London).",
@@ -4179,7 +4179,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; research/education-network CSIRT; no public researcher contact found; passive-findings channel",
@@ -4216,7 +4216,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "FLOSS kanban. Do not email security@wekan.fi; use GitHub advisory so the maintainer can request a CVE. A GHSA with fix earns 5 stars, an email report with fix 3 stars. Public domains are out of scope (donated servers). No participant limit.",
@@ -4252,7 +4252,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "website credit with description + LinkedIn/Twitter link; PGP-encrypted reports mandatory + phone contact required; 90-day confidentiality; first-reporter race vs internal team; automated-tool reports rejected; high prestige, high competition",
@@ -4289,7 +4289,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. public HoF (reporter, product, description, CVE); open-source extensions auditable locally",
@@ -4327,7 +4327,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Covers X and xAI products; ~1d first response. Very high competition. HQ: United States.",
@@ -4362,7 +4362,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Vendor issued CVE and release blog credit; acknowledgment within 2 workdays.",

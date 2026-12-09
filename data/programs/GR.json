@@ -27,7 +27,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Aegean Airlines HackerOne VDP featuring platform safe harbor and researcher thanks.",
@@ -64,7 +64,7 @@
       "EL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; competent security authority; municipal obligations recently extended; passive-findings channel. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary sources; confirm live on official portal before sending",

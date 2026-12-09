@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Kuwait-HQ retail franchise operator. Open scope over 184 owned assets; first response 1 day, triage 3-5 days; 160 reports resolved and 159 hackers thanked (HackerOne page, 2025 update). No participant cap, no AI rules stated. The same VDP page is served under several country locales (e.g. /eg/, /kw/). Additional official link: (program: https://hackerone.com/alshaya)",
@@ -69,7 +69,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Kuwaiti bank. VDP form for declarations; bug bounty requires YesWeHack account with KYC, then email bugbounty@gulfbank.com.kw with the UserID. Launched July 2025. Eligibility: legal age, first reporter, no current/former staff. No published SLA or scope list in the excerpt; foreign researchers eligible subject to KYC.",
@@ -107,7 +107,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official visa and portal services contact; security reporting channel for official platform; operational vulnerability contact.",

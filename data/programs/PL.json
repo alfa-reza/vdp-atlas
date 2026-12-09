@@ -29,7 +29,7 @@
       "PL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official Centre for Information Security contact page (AGH CSIRT is TF-CSIRT-listed since 29 Jun 2026; also bezpieczenstwo@agh.edu.pl). Permission first: an aggregator claims a self-hosted disclosure program scoped to agh.edu.pl, but that is unconfirmed on official pages; verify live before treating this as a testing-allowed VDP",
@@ -74,7 +74,7 @@
       "en": "residents only (PESEL + Polish tax residency + Polish bank account required)",
       "id": "khusus residen (wajib PESEL + residensi pajak Polandia + rekening bank Polandia)"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal bug bounty run via CERT Polska platform hack.cert.pl with PLN 1M reward pool.",
@@ -110,7 +110,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Student security group reporting channel (kn.whitehats@pwr.edu.pl). Asks for affected URL, discovery time, evidence and PoC; can forward anonymously; the reporter may be named to the responsible portal if they wish. No testing authorization or safe-harbor statement.",
@@ -147,7 +147,7 @@
       "PL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "coordination; CVE possible for multi-system software",
@@ -183,7 +183,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Rewards are risk-based; a 3-month internship is offered to PUT students for serious bugs. First reporter only; testing limited to PUT systems/domains; DoS, social engineering, brute force and data extraction prohibited; no public disclosure without approval. Reports to hackpp@put.poznan.pl (24/7).",
@@ -219,7 +219,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "acknowledgment publishable with consent; very new institution",

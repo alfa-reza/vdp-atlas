@@ -1,6 +1,6 @@
 <div align="center">
 
-# Worldwide VDP
+# VDP Atlas
 
 **Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di 165 negara serta platform global.**
 

@@ -28,7 +28,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition; publication prohibited without Itaú approval; conditional safe harbor, response ≤2 workdays; automated scanners banned; public credit weak unless publication is negotiated; see TRAPS",
@@ -64,7 +64,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; voluntary reports handled by priority",
@@ -100,7 +100,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "general thanks, no HoF; conditional non-litigation promise, explicitly no economic compensation; ⚠ policy verified only on the bqmtest.com.uy testing subdomain; verify the production labanca.com.uy policy before testing anything",

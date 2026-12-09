@@ -29,7 +29,7 @@
       "ET"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/safe harbor) live before active testing.",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VulTax bug bounty program featuring explicit safe harbor terms and researcher thanks.",

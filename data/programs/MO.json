@@ -30,7 +30,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; mocert.org; community CERT (APCERT/FIRST), accepts phishing/malware reports; verify live site before sending; passive-findings channel",

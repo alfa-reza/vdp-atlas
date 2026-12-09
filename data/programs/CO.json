@@ -28,7 +28,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "new 2026 structure; permission-first channel; passive findings only",
@@ -64,7 +64,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; contacto@colcert.gov.co, single national contact point",
@@ -100,7 +100,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ No testing authorization; written permission first / channel not yet active. recognition only if agreed beforehand; permission-first pure: policy explicitly states it is NOT a testing authorization; ack target ≤5 workdays",
@@ -136,7 +136,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Guide \"Gestión de Vulnerabilidades de Ciberseguridad\" v1.0 (17/06/2024). It describes user detection/reporting, ticket creation, communication to the asset owner and validation of the fix. Web: https://csirt.unad.edu.co. No public safe harbor, reward or recognition.",
@@ -172,7 +172,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "request written credit; ack ≤2 workdays, progress updates ≤15 workdays; verify exact reporting email live",

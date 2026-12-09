@@ -27,7 +27,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HackerOne VDP program open to international researchers.",
@@ -63,7 +63,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; cert-mx@gn.gob.mx (one source writes cert-mx@gn.cert.gob.mx; confirm live), hotline 088, incident escalation only",
@@ -99,7 +99,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Explicit responsible disclosure invitation for the institutional portal. Reports should include the affected address, description, minimal reproduction steps, estimated impact, evidence without passwords/personal data, and a contact. No reward, recognition or legal safe harbor. A rare explicit VDP in Mexican public education.",
@@ -135,7 +135,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official coordinated-disclosure program, minimal public page; email for program rules + authorization first",
@@ -172,7 +172,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (4 names); confirm asset scope by email first",
@@ -208,7 +208,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "\"all reports handled\"; permission first",

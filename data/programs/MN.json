@@ -29,7 +29,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; non-government community CERT (APCERT/FIRST operational member), phishing monitoring and threat statistics; coordination channel, not a VDP; passive-findings channel. Mongolia has three CERTs: the National CSIRT (ncsirt.gov.mn), this NGO MNCERT/CC, and a Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, est. 2023 under the Ministry of Digital Development) listed separately under Mongolia",
@@ -66,7 +66,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; contact@ncsirt.gov.mn; covers government sites incl. Ulaanbaatar city; passive-findings channel",
@@ -103,7 +103,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "RFC 2350 §4.1 lists vulnerability reports among handled incidents. Contacts: contact@pubcert.mn, hotline 113, online form https://www.113.mn/report/. No public VDP terms, no safe harbor, no HoF, no reward. Constituency includes critical infrastructure, private organizations and citizens. Foreign-researcher eligibility is not stated.",

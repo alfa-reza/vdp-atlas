@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026",
@@ -101,7 +101,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit; security@dlink.com",
@@ -138,7 +138,7 @@
       "ZH"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition",
@@ -174,7 +174,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "product advisories still empty (\"TBA\"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor; PSIRT@ite.com.tw, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting",
@@ -210,7 +210,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public Security Bulletins; reporter credit not promised; reply ≤72h; camera/NVR/VMS niche; confirm the reporting email directly on the live page",
@@ -246,7 +246,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit",
@@ -282,7 +282,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply; service@cert.tanet.edu.tw; passive-findings channel",
@@ -320,7 +320,7 @@
       "ZH"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official CVE credit (CNA since 2018) + Taiwan Vulnerability Note publication naming the reporter (nickname/organisation allowed, anonymous on request); publish ≤90 calendar days; scope is product vulnerabilities within CNA scope; website/SaaS-only findings receive no CVE; test products you own, government sites go via HITCON ZeroDay; cve@cert.org.tw (PGP)",
@@ -356,7 +356,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition; inbound-psirt-v26@radiantek.com.tw",
@@ -392,7 +392,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw",

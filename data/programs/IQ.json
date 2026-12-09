@@ -29,7 +29,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first",
@@ -69,7 +69,7 @@
       "IS"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, \"any vulnerability affecting users/servers\"; DDoS excluded. No SLA and no safe harbor stated.",
@@ -106,7 +106,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition unverified; passive-findings channel; directory lists a no-cash security.txt program for elitepipeiraq.com; exact contact unverified; verify the official page before any approach",
@@ -144,7 +144,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Financial institution security contact; portal vulnerability reporting channel; operational security handling.",
@@ -182,7 +182,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reputation points + possible host-org Hall of Fame on VDP track; platform ToS §6 obliges host organizations to grant safe harbor; watch for new public programs (esp. government VDPs); paid BBP track (USD 50-50,000+) exists alongside (only the VDP track is covered by this entry)",
@@ -220,7 +220,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "public Hall of Fame + personal appreciation letter; full written safe harbor; response ≤48h, triage ≤5 workdays; very early platform (homepage stats still placeholder) = very low competition; manual-first; high-volume scanners banned, scanner reports without verified PoC out of scope",
@@ -257,7 +257,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ministry communications channel; official portal security contact; operational reporting mechanism.",

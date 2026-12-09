@@ -29,7 +29,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated.",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Canton-level VDP welcoming international researchers.",
@@ -101,7 +101,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official KAIO CVD page with reporting form; rules page (…/rahmenbedingungen-und-regeln--cvd-.html): explicit safe harbor (no civil/criminal steps when the rules are followed), no compensation, anonymous allowed; fastest DACH SLA (ack ≤3 workdays, triage ≤5 workdays, solution coordination ≤60 days); no HoF",
@@ -138,7 +138,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official disclosure policy (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): allow a reasonable time to fix before disclosure, do not disclose to third parties before the fix; scope = Geneva cantonal administration services; aimed at cybersecurity specialists and vigilant citizens; acknowledgement with estimated processing time ≤3 workdays; no safe-harbor promise",
@@ -176,7 +176,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Open to international researchers. name credit with consent + CVE coordination; formal bilingual CVD: ack ≤5 workdays, triage ≤10, remediation coordination ≤60 days; anonymous allowed; small French-speaking canton, very low competition; possible reward eligibility via Bug Bounty Switzerland (see PAID)",
@@ -212,7 +212,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no credit promised; ask explicitly; official VDP for all cantonal digital assets, 90-day publication embargo; security-incidents@vs.ch; test very conservatively, no non-prosecution clause",
@@ -248,7 +248,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal VDP with explicit safe harbor stated in policy.",
@@ -286,7 +286,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reclassified from passive: the official security.txt (expires 2028-01-31) invites reports (\"we encourage you to report it to us\") under a Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) run by the CISEC unit; explicitly no bug bounties and no accreditation offered. Confirm the policy's safe-harbor wording live before active testing",
@@ -324,7 +324,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use; passive-findings channel",
@@ -363,7 +363,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; passive-findings channel; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html",
@@ -399,7 +399,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hospital VDP hosted on Intigriti with leaderboard.",
@@ -434,7 +434,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "new Intigriti program 2026; avoid Reflected XSS (known)",

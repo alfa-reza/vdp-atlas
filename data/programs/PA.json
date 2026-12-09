@@ -28,7 +28,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; incidentes@cert.pa (the sole official contact since the AIG communiqué of 18 Mar 2025; the previously listed info@cert.pa is superseded)",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no public recognition; request written confirmation of valid findings; multi-tenant CRM/hosting: admin panel, REST API, MCP server, API Keys, cross-account IDOR scope; free test accounts; ack ≤5 workdays",

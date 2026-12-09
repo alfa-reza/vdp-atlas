@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation; no response guarantee; passive reporting channel only.",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open source security policy with credit for security commits.",
@@ -100,7 +100,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Testing prohibited; passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice.",
@@ -144,7 +144,7 @@
       "en": "students & staff only",
       "id": "khusus mahasiswa dan staf"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Periodic staff and student bug bounty challenge managed via HackerOne.",
@@ -180,7 +180,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting.",
@@ -224,7 +224,7 @@
       "en": "students & staff only",
       "id": "khusus mahasiswa dan staf"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Inter-university hacking challenge jointly organized with NUS via HackerOne.",
@@ -260,7 +260,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "automated scanners banned; own accounts only",

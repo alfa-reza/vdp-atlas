@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Online incident report form for suspicious emails, account activity, outages, unauthorized changes and data loss; reporters may request confidentiality. Contact info@ncsc.gov.pg, +675 3250171. The NCSC is run under the Department of Information & Communications Technology; PNGCERT is catalogued separately. No VDP terms, safe harbor, HoF or rewards are published.",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; report@pngcert.org.pg; site stale since Feb 2021; low reply expectation; passive-findings channel",

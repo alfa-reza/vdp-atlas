@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CERT vulnerability reporting channel; incident management and coordination contact; passive reporting mechanism.",

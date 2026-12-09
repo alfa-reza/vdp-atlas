@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "credit in release notes on request; payment gateway; researcher test mode required (sk_221_pay_test_); start passive/test-mode only",
@@ -64,7 +64,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; sector CSIRT for 8 public universities; passive-findings channel for .sn academic systems",
@@ -100,7 +100,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reporters kept informed; security.txt + fast ack; passive-findings channel",
@@ -136,7 +136,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; creator-payments platform; good-faith reports not pursued; very low competition",
@@ -173,7 +173,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.",
@@ -209,7 +209,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; national CSIRT (DCSSI); contact email not listed on page; official page requires direct browser verification; passive-findings channel",

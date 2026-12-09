@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public thanks on request after fix; good-faith reports under the policy \"will not seek legal action or refer you to the police\", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; security@ace-learning.org.uk; small trust (3 sites); pupil data = safeguarding; stop and report immediately",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated.",
@@ -100,7 +100,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. none stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council; passive-findings channel",
@@ -136,7 +136,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via Big Blue Door; NCSC baseline; ⚠️ health data",
@@ -173,7 +173,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing",
@@ -209,7 +209,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
@@ -245,7 +245,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "intranet HoF (weak public credit); response 5 workdays",
@@ -281,7 +281,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. ithelpdesk@calderdale.gov.uk; NCSC baseline; SLA 5/10 days; security.txt expired 2026-08-18",
@@ -317,7 +317,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security.txt contact for incidental findings only.",
@@ -353,7 +353,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no HoF promised; coordinated disclosure welcomed; response ≤5 workdays, triage ≤10; HackerOne embedded form; small web surface (consumer body, not operator)",
@@ -389,7 +389,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Small local parish council; SLA 10/10 days; confirm reporting email via clerk@christleton-pc.gov.uk",
@@ -425,7 +425,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
@@ -461,7 +461,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Passive reporting channel without active testing permission.",
@@ -497,7 +497,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "welcomes non-exploitative findings (security headers, weak TLS); very beginner-friendly",
@@ -533,7 +533,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. coordinated disclosure welcomed, no thanks page stated; own NCSC-style policy, direct DPO contact (dataprotectionofficer@dartmoor.gov.uk); small authority, narrow web surface; security.txt lacks an Expires field",
@@ -570,7 +570,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne (NCC Group triage); 13 NI domains in scope",
@@ -607,7 +607,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. security@derby.gov.uk; NCSC baseline",
@@ -643,7 +643,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution",
@@ -679,7 +679,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via CivicUK; no written SLA",
@@ -716,7 +716,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. cybersecurity@erewash.gov.uk; NCSC baseline",
@@ -752,7 +752,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. none stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid; passive-findings channel",
@@ -788,7 +788,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays",
@@ -824,7 +824,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. gstt.informationsecurityteam@nhs.net; slow SLA 10/20 days; ⚠️ health data",
@@ -860,7 +860,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. opcc.comms@hampshire.police.uk; coordinated disclosure after fix; policy from 2022",
@@ -897,7 +897,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. it.security@harlow.gov.uk; NCSC baseline",
@@ -933,7 +933,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP with explicit safe harbor protecting good faith research.",
@@ -969,7 +969,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
@@ -1006,7 +1006,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. cybersecurity@islington.gov.uk; NCSC baseline",
@@ -1042,7 +1042,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
@@ -1079,7 +1079,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne (SC3); SLA 5/10 days",
@@ -1115,7 +1115,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Corporate VDP with disclosure guidelines, without explicit safe harbor or non-prosecution commitment.",
@@ -1151,7 +1151,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. none stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive; passive-findings channel",
@@ -1187,7 +1187,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt",
@@ -1224,7 +1224,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne; SLA 5/10 days; very small body",
@@ -1260,7 +1260,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. security@newark-sherwooddc.gov.uk; NCSC baseline; SLA 5/10 days",
@@ -1297,7 +1297,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition.",
@@ -1333,7 +1333,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "NHS Scotland VDP with explicit safe harbor.",
@@ -1369,7 +1369,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. Policy states it does not grant permission for unlawful acts and contains no explicit safe harbor promise. Destructive scanning, disruption, social engineering and compensation demands prohibited.",
@@ -1405,7 +1405,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. coordinated disclosure after fix; own NCSC-style policy; exact security.txt contact not yet retrieved; check /.well-known/security.txt live before reporting",
@@ -1441,7 +1441,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. coordinated disclosure after fix; own policy, dedicated reporting@peakdistrict.gov.uk mailbox; security.txt expires 2026-12-31; check renewal in 2027",
@@ -1477,7 +1477,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
@@ -1513,7 +1513,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit.",
@@ -1550,7 +1550,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne; SLA 5/10 days; SC3 route covers Scottish public-sector sites",
@@ -1587,7 +1587,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Parliamentary VDP using a HackerOne reporting form, without an explicit non-prosecution or safe harbor commitment in its policy.",
@@ -1623,7 +1623,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. fastest acknowledgement (24 working hours); small agency",
@@ -1660,7 +1660,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne; SLA 5/10 days",
@@ -1697,7 +1697,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. coordinated disclosure after fix, no Hall of Fame stated; trust's own policy; exploitable reports via HackerOne, response ≤5 workdays, assessment ≤10; ⚠️ children's health data; minimal PoC, never access patient data",
@@ -1734,7 +1734,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline",
@@ -1771,7 +1771,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. cybersecurity@somerset.gov.uk; NCSC baseline",
@@ -1807,7 +1807,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via Big Blue Door; NCSC baseline",
@@ -1843,7 +1843,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. none stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile; passive-findings channel",
@@ -1879,7 +1879,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Scope: Institute-owned websites, systems and services (third-party platforms excluded). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent.",
@@ -1915,7 +1915,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
@@ -1951,7 +1951,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise.",
@@ -1988,7 +1988,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official policy for GOV.UK domains whose security.txt points here; reports via HackerOne with written rules of engagement (ack ≤5 workdays, assessment ≤10); explicitly no bug-bounty reward; coordinated disclosure/publication after fix; public thanks page at vdp.cabinetoffice.gov.uk/thanks.txt",
@@ -2026,7 +2026,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing",
@@ -2062,7 +2062,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University VDP with responsible disclosure terms but no non-prosecution pledge or safe harbor.",
@@ -2098,7 +2098,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public credit (37 names); ack ≤5 workdays; ⚠️ automated scanners banned; stop after first vuln",
@@ -2134,7 +2134,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University VDP with explicit safe harbor and hall of fame.",
@@ -2170,7 +2170,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via CivicUK; no written SLA",
@@ -2207,7 +2207,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. security@wealden.gov.uk; NCSC baseline",
@@ -2244,7 +2244,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne profile feedback as recognition; SLA 5/10 days",
@@ -2282,7 +2282,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days",
@@ -2318,7 +2318,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. none stated (NCSC baseline); verified fire service (via BigBlueDoor); security.txt lacks Expires/Last-Updated fields; passive-findings channel",
@@ -2354,7 +2354,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. via web agency Big Blue Door; NCSC baseline",
@@ -2391,7 +2391,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. none stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21; passive-findings channel",

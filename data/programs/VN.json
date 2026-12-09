@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "credit on request (\"glad to credit you\"); ack ≤5 workdays; narrow scope (own site/systems; client systems are forwarded); hello@agiletech.vn",
@@ -66,7 +66,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; the only provincial security.txt in Vietnam; contact is a personal Gmail (doanhuumanh@gmail.com); weak professionalism signal; passive-findings channel",
@@ -103,7 +103,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National Cyber Security Monitoring Centre (NCSC, Authority of Information Security) portal. Accepts vulnerability alerts for any .vn website whose owner does not respond, plus phishing, attack-incident and other reports. No safe harbor, HoF or reward are stated.",
@@ -139,7 +139,7 @@
       "VI"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "The MICT Authority of Information Security homepage offers reporting for information-security incidents, IoC sharing, impersonation, malware and online fraud. No VDP terms, safe harbor, HoF or reward are published.",
@@ -176,7 +176,7 @@
       "VI"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Long-standing HoF (legacy Zalo page; re-verify live); explicit safe harbor stated in policy; disclosure ≥90 days; scope: all VNG digital assets; vsrc@vng.com.vn.",

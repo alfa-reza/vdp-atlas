@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; 24/7, alerts@cirt.cm; also does digital forensics; passive findings only; report-incident page requires direct browser verification; passive-findings channel",
@@ -65,7 +65,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "thanks to good-faith reporters; ack 2 workdays; confirm exact email live (Cloudflare-masked); passive-findings channel",

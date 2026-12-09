@@ -1,4 +1,4 @@
-# Contributing to Worldwide VDP
+# Contributing to VDP Atlas
 
 Contributions are welcome via **GitHub Issues** (no Git setup needed) or **Pull Requests**. Primary source URLs are mandatory.
 
@@ -50,7 +50,7 @@ Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`
   "reward_details": null,
   "languages": ["NL", "EN"],
   "restriction": null,
-  "source": "worldwide-vdp",
+  "source": "vdp-atlas",
   "featured_beginner": false,
   "notes": {
     "en": "Ack within 5 business days; 90-day disclosure window.",

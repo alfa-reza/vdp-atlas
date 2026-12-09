@@ -29,7 +29,7 @@
       "NO"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.",
@@ -66,7 +66,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; security.txt cluster on government investment sites, security@kazinsys.kz; passive-findings channel",
@@ -102,7 +102,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; team@cert.gov.kz, Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID); passive-findings channel",
@@ -142,7 +142,7 @@
       "RU"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; \"wall of fame\" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed.",

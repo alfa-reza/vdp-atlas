@@ -30,7 +30,7 @@
       "DA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Contact addresses sikkerhed@aalborg.dk and security@aalborg.dk. No published policy or testing rules in the file.",
@@ -68,7 +68,7 @@
       "DA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Contact security@au.dk and the @aarhusunicyber X account; expires 2027-11-24. Contact channel only; the university's \"Report security breach\" page is incident guidance, not a testing program.",
@@ -104,7 +104,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no HoF promised; request written credit; coordinated disclosure welcomed; response ≤5 workdays, triage ≤15; ask permission before active testing; high-intensity scanning banned",
@@ -141,7 +141,7 @@
       "DA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "name/alias credit after fix on request; good-faith research under the policy is treated as authorized (no civil action, no police referral by Enkelt Overblik); ack ≤3 workdays, assessment ≤10, 90-day embargo; housing-association platform (not a kommune); ask for a test account in the first message; scanner output without CIA impact rejected",
@@ -178,7 +178,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.",
@@ -215,7 +215,7 @@
       "DA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt says it is for \"security findings only\" and warns vendors that sales mail will be marked spam. \"Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation...\" No testing permission or safe-harbor language; expires 2026-12-31.",
@@ -251,7 +251,7 @@
       "DA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "name credit on request in an agreed publication; reply ≤1 workday, investigation result ≤5 workdays, fix always ≤3 months; disclosure@punktum.dk (PGP); page is Danish only; English acceptance not stated in writing",
@@ -287,7 +287,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame for first reporter triggering a fix; confirmation ≤72h, patch target ≤90 days; Simulation SaxoInvestor/Trader/OpenAPI in scope; test trading/API flows without real funds; scanner results not accepted",

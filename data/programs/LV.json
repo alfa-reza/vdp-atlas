@@ -30,7 +30,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CERT coordinated vulnerability disclosure platform; official reporting channel; structured vulnerability management.",
@@ -66,7 +66,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official cvd.cert.lv program for Jūrmala's public websites, information systems and e-services. Testing is limited to the listed scope (e.g. karte-test.jurmala.lv, karte-admin-test.jurmala.lv). No financial reward offered; rules prohibit public disclosure before remediation, data misuse, DoS and social engineering.",
@@ -103,7 +103,7 @@
       "LV"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Central bank security contact; vulnerability reporting channel; operational financial system protection.",
@@ -139,7 +139,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Registered on CERT.LV's official national CVD platform (cvd.cert.lv). Scope: publicly available LU web resources, public LUIS functionality and e-studies systems. Rules permit identifying and verifying vulnerabilities and non-invasive testing of in-scope resources. Stated: \"Ja pētnieks ir rīkojies atbilstoši šiem noteikumiem, LU neuzskatīs šādas darbības par ļaunprātīgu piekļuvi vai neatļautu sistēmu izmantošanu.\" No bug bounty; public thanks possible with consent.",
@@ -176,7 +176,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official cvd.cert.lv program. Any registered or unregistered researcher may test only the municipality's listed resources while the program is active. Report via platform or it@liepaja.lv. \"Finansiāla atlīdzība par atrastu ievainojamību netiek piedāvāta.\" Rules forbid access beyond proof, data modification/deletion, DoS and social engineering; testing is authorized but no explicit legal-waiver sentence is shown.",
@@ -213,7 +213,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official cvd.cert.lv program; any registered or unregistered researcher may test the listed scope (sigmanet.lv, *.lumii.lv) while active. Reports via platform or cert@cert.lv. No reward or recognition stated; standard prohibitions (no data misuse, DoS, social engineering, public disclosure before remediation).",
@@ -249,7 +249,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Domain registry security contact; vulnerability reporting channel; operational infrastructure protection.",
@@ -285,7 +285,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official cvd.cert.lv program covering ropazi.lv, the \"Ropažu novads\" mobile app, Ulbroka secondary school site and other municipal resources. \"Finansiāla atlīdzība ... šobrīd netiek piedāvāta.\" Positive publicity/support after remediation may be provided on request.",

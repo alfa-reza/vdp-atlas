@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting.",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired.",

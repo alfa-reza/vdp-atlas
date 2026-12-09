@@ -29,7 +29,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; ⚠️ conflict context, no report channel on homepage; weak passive fallback only; passive-findings channel",
@@ -66,7 +66,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "discretionary thanks only; explicitly no monetary reward; ⚠️ conflict context; get written authorization by email first, minimal PoC",

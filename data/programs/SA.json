@@ -33,7 +33,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National platform run by SAFCSP (since 2019), 300+ organizations and 15K+ researchers; public and private programs; VPN for internal environments. Distinct from NCA Haseen (already catalogued). Rewards and legal terms are set per program; platform terms were not reviewed.",
@@ -70,7 +70,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bare security.txt (expires 2027-11-05). No Policy field, scope or SLA. Saudi government sites are also covered by BugBounty.sa and NCA Haseen (Haseen already catalogued). Similar security.txt contacts exist at nelc.gov.sa, vision2030.gov.sa and gmedia.gov.sa but were not independently verified. Passive only.",
@@ -106,7 +106,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Hall of Fame; ask scope in writing first",
@@ -143,7 +143,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (1 name); very narrow scope; confirm channel first",
@@ -181,7 +181,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "24/7 e-form; Support@haseen.gov.sa; passive findings only",

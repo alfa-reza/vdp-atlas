@@ -29,7 +29,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "tiered HoF P0-P3; ack 48h + tracking ID",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Alberta vulnerability reporting program featuring explicit safe harbor terms.",
@@ -101,7 +101,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no HoF; confirm written recognition; explicitly unpaid; in-policy research is \"authorized conduct\" but ATB \"reserves all legal rights\"",
@@ -138,7 +138,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official Security Notice advocating responsible disclosure (security+securite@cds-snc.ca, anonymous accepted); written investigation rules, ack ≤3 workdays, acknowledgements page for valid reports; no paid bug bounty",
@@ -175,7 +175,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; incident/threat reporting only",
@@ -211,7 +211,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Researcher Hall of Fame (1 entry); ack ≤72h; ⚠️ patient-management platform; unauthenticated surface first, redact all PII; GoSecure/OneID out of scope",
@@ -247,7 +247,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.",
@@ -283,7 +283,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Open to international researchers. HackerOne thanks (52 hackers thanked, 34 reports resolved, 22 assets in scope; average time to first response ~1 month 1 week; figures as of 2026-12-07, volatile); federal program launched Mar 2026; ack ≤5 workdays; AI allowed as a tool but meaningful human analysis required; unreviewed automated/AI reports may be closed; read live Scope asset list before testing",
@@ -319,7 +319,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself.",
@@ -356,7 +356,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Québec cybersecurity platform with strong explicit safe harbor commitments.",
@@ -392,7 +392,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "small department scope",
@@ -428,7 +428,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650.",
@@ -464,7 +464,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reporting channel (no public credit)",
@@ -500,7 +500,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official thank-you evidenced in practice (foreign researcher, Feb 2026), no HoF; explicitly unpaid; permission-first for active testing; vulnerabilities@uvic.ca",
@@ -536,7 +536,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "reporting channel (no public credit)",
@@ -572,7 +572,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Signed RFC 9116 file valid until 2027-01-30, with a PGP key. It publishes only the security contact; no policy URL, safe harbor, reward or recognition.",
@@ -608,7 +608,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Acknowledgment for every report; request written credit; explicit safe harbor stated in policy; declarationresponsable@videotron.com, PGP requested but key not listed.",

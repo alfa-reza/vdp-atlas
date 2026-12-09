@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CSIRT contact form for cybercrime/incident reports. The site says the platform is still being built. No VDP terms, scope, safe harbor or recognition are published.",

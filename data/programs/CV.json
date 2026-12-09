@@ -28,7 +28,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; government-network CSIRT; no researcher instructions published; passive-findings channel",

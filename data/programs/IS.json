@@ -33,7 +33,7 @@
       "en": "report form requires Icelandic eID",
       "id": "formulir laporan membutuhkan eID Islandia"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "is is the fallback). Incident channel for telecom operators + ministries; no CVD policy or safe harbor; passive-findings channel",
@@ -69,7 +69,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "per-program recognition; free VDP tier with published security policy + safe harbor template for participating Icelandic SMEs/government bodies; enumerate the program list and foreign eligibility in the portal before touching any target; avoid participating banks at first; project funding ended 21 Oct 2026; check continuation",
@@ -105,7 +105,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first",

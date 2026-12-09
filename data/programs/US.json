@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "detailed Hall of Fame (finding + corrective-action narratives; good-faith non-vuln testing credited as Security Contributions); ack target ≤3 workdays, triage ≤7; high report volume; header-class findings exhausted, go deeper; take exact report email from live page",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Florida credit union; scope = www.achievacu.com. Strict data-handling rules (stop testing when PII/PHI is encountered). No participant limit. Official intake link: https://www.achievacu.com/Home/VulnerabilityDisclosure",
@@ -100,7 +100,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Hall of Fame; test accounts only; confirm scope assets by email first. Note original GetFile.aspx URL returns 404; active PDF is under AmtrustFinancial/files/95/.",
@@ -137,7 +137,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne credit; wildcard *.aacounty.org scope, federal-template safe harbor; SLA on HackerOne portal needs live check",
@@ -173,7 +173,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "EdTech/LMS vendor. Anonymous submissions accepted but no updates/recognition without contact details. Reproducible vulnerabilities with PoC only; scanner output rejected. No participant limit.",
@@ -209,7 +209,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Hall of Fame (6 entries, discretionary); ack ≤3 workdays; aerospace scope highly sensitive; passive findings only; verify full report email live; large-company backup",
@@ -246,7 +246,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Hall of Fame for impactful vulnerabilities; report via Intigriti; lacks program-level Safe harbour badge.",
@@ -282,7 +282,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; votebrevard.gov security.txt; election systems, passive findings only",
@@ -317,7 +317,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "State technology agency VDP on Bugcrowd.",
@@ -353,7 +353,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Explicitly unpaid; anonymous allowed; full safe harbor included.",
@@ -388,7 +388,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne profile credit only; first response 1 day / triage 2 days; Indonesia eligible (only sanctioned countries excluded); health data; minimal PoC, never access real patient data; read exact safe-harbor text live",
@@ -424,7 +424,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; champaigncountyil.gov security.txt; read live before use",
@@ -460,7 +460,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Health insurer; only applications built by Cigna and affiliates are in scope; PGP key published; acknowledgement within 7 business days. No participant limit.",
@@ -496,7 +496,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. written acknowledgment on request, no HoF; small city, 18 in-scope domains, ack ≤3 workdays, anonymous reports accepted",
@@ -532,7 +532,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Non-profit Catholic health system; acknowledgement within 5 business days; strict PHI handling (stop research and delete data if patient data is encountered). No participant limit.",
@@ -569,7 +569,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame plus swag and written commendation letter; student/education data platform.",
@@ -605,7 +605,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Small US credit union. Report must be complete and confidential; no DoS or data disruption. No participant limit.",
@@ -641,7 +641,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit safe harbor stated in policy for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90-120 days. The published email is misspelled \"secruity@\" on the official page.",
@@ -677,7 +677,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. written acknowledgment on request, no HoF; district-wide responsible disclosure, ack ≤3 workdays; summary page is weaker than the formal 2021 policy; start conservative and request written confirmation",
@@ -713,7 +713,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no response-time commitment; automated scanning banned",
@@ -749,7 +749,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; douglascountyor.gov security.txt; read live before use",
@@ -786,7 +786,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CISO letter + HoF for validated high-risk findings; XSS/clickjacking no longer credited",
@@ -822,7 +822,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "written permission required for scanning",
@@ -858,7 +858,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; permission-first; passive findings only; K-12 edtech vendor, security@elementk12.com",
@@ -894,7 +894,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope is all public-facing, internet-accessible FCPS systems and services, including FCPS.edu and fcpsschools.net. Reports must reach the FCPS IT Security Office within 72 hours of discovery. Compliance makes activity \"authorized\" and FCPS will not initiate or recommend law-enforcement or civil action. No testing on FCPS-provided networks. Public disclosure only with prior written approval. Acknowledgement within three business days; reporter identity is not shared without permission. No reward or hall of fame is documented.",
@@ -930,7 +930,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "permission first; no recognition promised",
@@ -966,7 +966,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame fully discretionary, explicitly not guaranteed (currently empty); ack 3 workdays; negotiate written recognition upfront; ⚠️ donor/payment-ledger data; proof-minimal only",
@@ -1002,7 +1002,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public recognition if mutually agreed (negotiate on acceptance); ack ≤5 workdays; reports welcome from everyone; unauthenticated surface realistic for foreign researchers",
@@ -1038,7 +1038,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Passive reporting channel without explicit testing authorization.",
@@ -1074,7 +1074,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. ack ≤1 day, validation ≤5 days",
@@ -1114,7 +1114,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "LMS vendor behind Canvas. Researchers must email security@instructure.com with their Bugcrowd username to be added to the research team. Secondary paid target; payout requires Bugcrowd account and tax/payment details (payout abroad may apply). No participant limit stated.",
@@ -1150,7 +1150,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "State secretary of state VDP with safe harbor.",
@@ -1187,7 +1187,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; ironwoodmi.gov security.txt; read live before use",
@@ -1223,7 +1223,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope = *.loc.gov and many related .gov properties (Congress.gov, Copyright.gov, etc.); bioguide.congress.gov excluded; 90-day coordination; receipt confirmed within one business day. No participant limit.",
@@ -1260,7 +1260,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne reputation only; public disclosure may be refused; limited public credit; read the binding HackerOne safe-harbor text live before active testing",
@@ -1295,7 +1295,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. 299 hackers thanked; discussing findings outside the program banned without permission",
@@ -1332,7 +1332,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "State government VDP hosted on Bugcrowd.",
@@ -1368,7 +1368,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Large US hospital system; scope = any Mayo-owned application, website, subdomain, software or device. Automated scanner output, best-practice reports and DoS are out of scope. 90-day-style coordinated disclosure before publication. No participant limit.",
@@ -1404,7 +1404,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Explicit public credit after validation/fix; response within 5 workdays.",
@@ -1440,7 +1440,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. EI-ISAC process credit, no HoF; same EI-ISAC pattern as Wayne County; voter data caution",
@@ -1476,7 +1476,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. ack ≤7 days, 120-day remediation; election/business scope",
@@ -1512,7 +1512,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Corporate VDP for lotteries with safe harbor.",
@@ -1548,7 +1548,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. metroitshelpdesk@nashville.gov; acknowledgment within 5 workdays.",
@@ -1583,7 +1583,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Bugcrowd VDP verified active (submissions accepted Jul-Nov 2026); good-faith research deemed authorized, NCUA will not recommend/pursue legal action; ack ≤7 workdays; scope *.ncua.gov + *.mycreditunion.gov; coordinated advisory on patch (credit not explicitly promised)",
@@ -1619,7 +1619,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. The official NH Secretary of State homepage links a \"Vulnerability Disclosure Program\" (Happening Now section) covering election IT systems (incl. the voter-registration database). Open the homepage in a browser to locate the direct VDP URL and read its live policy before any testing; recognition unverified.",
@@ -1655,7 +1655,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal VDP hosted on Synack ResponsibleDisclosure.com with conditional Synack Terms of Service non-action clause and Hall of Fame.",
@@ -1691,7 +1691,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Statewide VDP with explicit safe harbor provisions.",
@@ -1727,7 +1727,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. written acknowledgment on request, no HoF; municipal electric/water utility with full written VDP (v1.0 Jun 2025), ack ≤3 workdays; web/payment portal only; never touch OT",
@@ -1763,7 +1763,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Acknowledgements page, 7 names; very low competition; confirm safe-harbor text live",
@@ -1799,7 +1799,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; 2025 standard requires every state agency to run a VDP that will not pursue legal action for good-faith compliance; find and confirm the target agency's own disclosure first (permission-first)",
@@ -1836,7 +1836,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; ocbssnj.gov security.txt; sensitive social-services data, passive findings only",
@@ -1873,7 +1873,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "State attorney general VDP on platform.",
@@ -1910,7 +1910,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "State Secretary of State VDP hosted directly on ohiosos.gov with explicit safe harbor.",
@@ -1946,7 +1946,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization.",
@@ -1982,7 +1982,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; piercecolo.gov security.txt; read live before use",
@@ -2018,7 +2018,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Explicit safe harbor stated in policy for good-faith research. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.",
@@ -2054,7 +2054,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Hall of Fame; unauthenticated scope only; online banking out of scope.",
@@ -2090,7 +2090,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. ack ≤3 workdays; scope *.seattle.gov",
@@ -2126,7 +2126,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF + swag (no names yet); confirm asset scope first",
@@ -2162,7 +2162,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. external researchers explicitly covered",
@@ -2198,7 +2198,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame only for significant findings; ⚠️ COPPA/child data; passive findings only until written safe harbor confirmed; low priority",
@@ -2234,7 +2234,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope *.si.edu; report within 72 hours of discovery; 100-day disclosure wait; anonymous reports accepted; acknowledgement within 5 business days. No participant limit.",
@@ -2270,7 +2270,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. security.txt channel (partially verified; confirm live)",
@@ -2306,7 +2306,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Election commission VDP coordinated via EI-ISAC.",
@@ -2342,7 +2342,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no HoF mentioned; K-12 edtech vendor; good-faith reports \"will not be pursued\", ack ≤3 workdays; student data caution",
@@ -2377,7 +2377,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP now without reward",
@@ -2413,7 +2413,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use",
@@ -2448,7 +2448,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne; acknowledgment within 3 workdays; critical infrastructure.",
@@ -2484,7 +2484,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Explicitly no financial bounty or certificates offered; explicit research authorization and third-party defense statement included.",
@@ -2520,7 +2520,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Small municipal site; acknowledgment within 3 to 5 workdays.",
@@ -2556,7 +2556,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; islipny.gov security.txt; read live before use",
@@ -2592,7 +2592,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. EI-ISAC aligned; acknowledgment within 1 workday.",
@@ -2628,7 +2628,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no HoF; scope clear (voting machines/pollbooks/voter registration explicitly out of scope); full authorization text must be read live in the PDF before active testing",
@@ -2664,7 +2664,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; open the live page in a browser to obtain the Security Office email",
@@ -2701,7 +2701,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official VDP: \"You MAY test internet-accessible NPS information systems\" (*.nps.gov); reports via Bugcrowd (anonymous allowed); good-faith research deemed authorized and NPS will state that authorization if a third party sues; ack ≤3 workdays, 90-day embargo; no payment; ⚠️ creating test accounts banned; unauthenticated testing only; stop and report immediately on nonpublic-data exposure",
@@ -2737,7 +2737,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "acknowledgment + possible coordinated summary; healthcare; extra care with patient data",
@@ -2773,7 +2773,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "proven external public credit; stop after first finding",
@@ -2810,7 +2810,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited.",
@@ -2846,7 +2846,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned",
@@ -2882,7 +2882,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. federal CVD coordination program (reports via the VINCE platform): CISA triages, mediates researcher-supplier communication, and publishes CVE records/advisories/CSAF as Top Level Root and CNA of Last Resort; critical-infrastructure scope (OT/ICS, IoT, medical devices, open source, AI, IT); this is a coordination route, not a VDP for CISA's own assets",
@@ -2917,7 +2917,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne VDP for publicly accessible DoD information systems; DoD will not initiate or recommend law-enforcement/civil action against policy-compliant researchers (the policy is not a general access authorization); ack ≤1 workday; public disclosure only with written DoD permission",
@@ -2952,7 +2952,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HackerOne VDP for GSA systems; explicit safe harbor stated in policy; ack ≤2 workdays, patch commitment ≤90 days, 90-day confidentiality.",
@@ -2987,7 +2987,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Bugcrowd VDP for internet-accessible NASA-managed systems; explicit safe harbor stated in policy; ack ≤3 workdays, 90-day confidentiality; public disclosure only with explicit NASA permission; no compensation beyond gratitude.",
@@ -3023,7 +3023,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Very active Hall of Fame since 2021; contact security before testing.",
@@ -3059,7 +3059,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. EI-ISAC process credit, no HoF; ack ≤1 workday, validation ≤5 workdays, pseudonyms allowed; voter data; minimal PoC only",
@@ -3095,7 +3095,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry",

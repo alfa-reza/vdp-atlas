@@ -25,7 +25,7 @@ VALID_RECOGNITION = {
 }
 VALID_REWARD = {"none", "token", "discretionary", "paid", "unknown"}
 VALID_RESTRICTION = {"local_only", "students_staff", "invite_only", "id_required", "permission_first", "other"}
-VALID_SOURCES = {"worldwide-vdp", "diodb", "public-bugbounty-programs", "merged"}
+VALID_SOURCES = {"vdp-atlas", "diodb", "public-bugbounty-programs", "merged"}
 VALID_DNT_CATS = {
     "testing_prohibited", "no_safe_harbor", "active_incident",
     "invite_only", "vendor_default", "closed_channel", "policy_conflict"

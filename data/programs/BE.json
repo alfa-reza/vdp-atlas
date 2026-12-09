@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. official City of Antwerp responsible-disclosure policy: explicit commitment to take no legal steps against good-faith reporters who follow the rules; response ≤5 workdays where possible; scope = all Antwerp city-group systems; no recognition promised",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Airline statement: \"We investigate all reports of security vulnerabilities affecting our web presence.\" No policy details, SLA or safe harbor published. Passive channel.",
@@ -102,7 +102,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Hall of Fame; explicit anti-prosecution; SLA 5 workdays",
@@ -137,7 +137,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public credit (name + finding counts); safe harbour stated; explicitly no bounties",
@@ -173,7 +173,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public path unpaid (paid YesWeHack track is invite-only); response not guaranteed",
@@ -209,7 +209,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. paid Intigriti bug bounty (Tier 2 scale €0/€500/€1,000/€1,500/€2,000) for the online student enrollment application; public to any Intigriti account; create your own test account with an @intigriti.me email (registration/login itself out of scope, the logged-in application is in scope); payout by Intigriti after criticality agreement, first valid report only",
@@ -244,7 +244,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. paid Intigriti bug bounty (Tier 2 scale €0-€2,000) for the student housing application; public to any Intigriti account; create your own test account with an @intigriti.me email (registration/login itself out of scope, the logged-in application is in scope)",
@@ -279,7 +279,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. responsible disclosure program officially without bounties, but discretionary cash bonuses are paid for serious, high-quality reports (recorded: €2,000 in 2022, €2,500 in 2023, €4,050 in 2025, €1,500 in 2026; historical bonuses, not a severity range; no promised amount); scope 134.58.0.0/16 + 2a02:2c40::/32; automated tooling not allowed; safe harbour applies",
@@ -314,7 +314,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. HoF guaranteed for valid reports; 2-domain scope; automated scanners banned",
@@ -349,7 +349,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Nexuzhealth Intigriti VDP featuring explicit safe harbor and Hall of Fame recognition.",
@@ -385,7 +385,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Major European port; research via Intigriti only; Intigriti programme page https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Duplicate reports across shared codebase are treated as duplicates. No participant limit stated.",
@@ -421,7 +421,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Container-terminal operator; scope limited to psa-eportal.antwerpterminals.be, antwerpterminalservices.be, psa-antwerp.be, psa-zeebrugge.be and the PSA Optritruck/Optibarge apps; excludes third-party products. Belgian CVDP model; report via structured form (Annex I). Additional official link: (Zeebrugge mirror: https://www.psa-zeebrugge.be/sites/psa-zeebrugge/files/2026-09/psaz---responsible-disclosure.pdf)",
@@ -456,7 +456,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. explicit Security HoF; safe harbour; Critical validation 2 workdays",
@@ -494,7 +494,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Wall of Fame (only 3 names); answer ≤2 weeks; operator runs deeper testing itself; report initial findings only; take exact report email/PGP from live page",
@@ -531,7 +531,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official Vivalis (Iriscare) responsible-disclosure page/form: explicit safe harbor (no legal action for compliant reports); response ≤5 workdays; scope = all Iriscare systems; health/social domain; extra care",
@@ -566,7 +566,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF for all valid reports; safe harbour stated; UAT credentials provided",
@@ -608,7 +608,7 @@
       "en": "VUB students only",
       "id": "khusus mahasiswa VUB"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VUB student bug hunt program with no safe harbor and historical contributor recognition.",
@@ -644,7 +644,7 @@
       "NL"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Intigriti VDP for ZOL with explicit safe harbor and leaderboard recognition.",

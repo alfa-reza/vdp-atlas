@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "info@csirt.cy; publishes CVE advisories as realistic credit route.",
@@ -63,7 +63,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "proven personal thanks + next-day call + ~2-week fix (2024); passive-findings channel; permission-first; no dedicated security channel found (webmaster@ucy.ac.cy / dpo@ucy.ac.cy partially verified)",

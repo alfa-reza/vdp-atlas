@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated.",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; csirt@knust.edu.gh verified; on-site systems only; ⚠️ Ghana sector sensitive after Nov-Dec 2026 university portal attack; passive only",

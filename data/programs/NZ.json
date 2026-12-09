@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated.",
@@ -67,7 +67,7 @@
       "en": "local eligibility restrictions (see notes)",
       "id": "pembatasan kelayakan lokal (lihat catatan)"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no monetary payment; public disclosure banned; unauthenticated program; ⚠️ banking; account-holder testing only",
@@ -103,7 +103,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details",
@@ -140,7 +140,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",

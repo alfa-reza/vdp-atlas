@@ -28,7 +28,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Government CERT of Djibouti under the National Cybersecurity Authority, Presidency. Encourages public bodies and critical infrastructure to declare incidents immediately (malware, phishing, DoS/DDoS, unauthorised access, data disclosure, ransomware). Phone +253 21 44 44 00. No VDP policy, scope, recognition or safe harbor is published; foreign-researcher eligibility is not stated.",

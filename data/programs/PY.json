@@ -28,7 +28,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; incident-management service explicitly open to anyone incl. foreign organizations reporting incidents on Paraguay's digital ecosystem",
@@ -64,7 +64,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; permission-first: report invitation only, no safe harbor/HoF/SLA promised",

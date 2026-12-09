@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still \"operational draft v0.9\"; confirm final go-live before testing; scanner output without working PoC out of scope.",
@@ -64,7 +64,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "contribution acknowledged at fix time on request; ack 48 work hours, 90-day disclosure window; scope incl. ERP + APIs; construction sector rarely hunted",
@@ -101,7 +101,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Hall of Fame; ack ≤5 workdays; weak wording (\"does not grant permission to probe beyond what is necessary\"); passive/minimal-PoC findings + written confirmation first; HoF contents unverified",
@@ -138,7 +138,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; incident@egcert.eg, 24h critical-infrastructure support, FIRST member since 2012; passive-findings channel",
@@ -175,7 +175,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public credit after fix if desired; explicitly no paid bounty; policy updated 21 Nov 2026 (days old at research time); small site + API scope",
@@ -211,7 +211,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; initial assessment ≤30 days; confirm scope + acceptable-use safe-harbor controls by email first",
@@ -247,7 +247,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "discretionary recognition; risk-intelligence platform; no security contact email on policy page; find via site contact first",
@@ -284,7 +284,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; only valid bank security.txt among 37 CBE banks (Nov 2026 scan), no Policy field; ⚠️ banking; passive findings only; passive-findings channel",
@@ -321,7 +321,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel.",

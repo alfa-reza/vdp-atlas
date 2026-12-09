@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; ack 3 workdays; client systems need client written permission",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. formal Vulnerability Coordination service: when researchers or the public discover vulnerabilities in Zambian systems, ZCSA facilitates responsible disclosure as a trusted intermediary with the affected organisation; incidents@csa.gov.zm",

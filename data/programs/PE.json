@@ -28,7 +28,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National Center for Digital Security coordination channel; vulnerability reporting contact; operational security coordination.",
@@ -64,7 +64,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Lottery and digital services security contact; vulnerability reporting channel; operational security handling.",
@@ -100,7 +100,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "request written credit; good-faith non-litigation promise; security@koana.fit",
@@ -136,7 +136,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame; response <72h promised, but safe harbor and exact channel unconfirmed in writing; permission-first: confirm both before active testing; clinical data, minimal PoC only",

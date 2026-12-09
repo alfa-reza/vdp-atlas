@@ -28,7 +28,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; regional SOC for Junta systems; incidentes.soc@juntadeandalucia.es; passive-findings channel",
@@ -64,7 +64,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; shared CSIRT for 95 local entities (cabildos/ayuntamientos), 24/7 operation; cibercentro@gobiernodecanarias.org; passive-findings channel",
@@ -100,7 +100,7 @@
       "CA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; Generalitat CSIRT (FIRST member); cert@ciberseguretat.cat; separate controlled-access bug bounty in PAID; passive-findings channel",
@@ -136,7 +136,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; government CERT for the Spanish public sector/classified systems (vulnerability services are for adhering public bodies; public CVD coordination in Spain sits with INCIBE-CERT); incidentes@ccncert.cni.es; RFC 2350 page body needs live verification; passive-findings channel",
@@ -172,7 +172,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal VDP with explicit safe harbor and hall of fame.",
@@ -209,7 +209,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; Galician CSIRT covering local administration; no direct researcher email found; use 012@xunta.gal with a clear CSIRT.gal subject; passive-findings channel",
@@ -245,7 +245,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Regional cybersecurity agency disclosure policy with acknowledgements.",
@@ -281,7 +281,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Educational platform vulnerability reporting with hall of fame.",
@@ -318,7 +318,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; new Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites; passive-findings channel",
@@ -354,7 +354,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "thin CVD page",
@@ -392,7 +392,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor stated.",
@@ -429,7 +429,7 @@
       "CA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; Valencian regional CSIRT; csirtcv@gva.es; passive-findings channel",

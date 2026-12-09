@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor.",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "formal CVD intake: ASD's ACSC accepts reports of not-yet-public vulnerabilities (high-impact, critical-infrastructure, and major business/government systems) through a secure reporting process and coordinates disclosure with vendors; no safe harbor, testing scope, or public credit promised on the program page",
@@ -100,7 +100,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public.",
@@ -136,7 +136,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame (2 names); explicitly no monetary compensation",
@@ -172,7 +172,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public recognition on official page (list appears empty; verify live); first contact ≤72h; automated scanners banned and scanner reports rejected; own accounts only",
@@ -209,7 +209,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bendigo Bank Bugcrowd-backed VDP with Bugcrowd Standard Disclosure Terms; lacks explicit Bugcrowd Safe Harbor badge.",
@@ -246,7 +246,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Bugcrowd HoF; no monetary reward; strict non-disclosure; ⚠️ health data",
@@ -282,7 +282,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition promised, list empty; email permission first",
@@ -318,7 +318,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Testing prohibited; passive/incidental findings only. Public acknowledgement register (38 names, international researchers proven); program does not authorize active testing; report incidental findings only, or get written permission first; ack ≤5 workdays",
@@ -354,7 +354,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. department policy invites researchers to share findings on department/public credit systems accessed lawfully; reports via the ACSC form; public finder-credit list (30+ names, many international); no compensation; ⚠️ health-public credit services; minimal PoC",
@@ -390,7 +390,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Non-invasive findings only; no formal safe harbor.",
@@ -426,7 +426,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Frollo vulnerability disclosure policy with Hall of Fame for significant issues, but no safe harbor promise.",
@@ -462,7 +462,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "AI medical scribe/health platform. Explicitly in scope: prompt injection and AI model manipulation, AI persistence. 5-business-day triage aim, 90-day coordinated disclosure cap. No participant limit.",
@@ -498,7 +498,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "permission first",
@@ -534,7 +534,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Museum at Old Parliament House, Canberra. Covers systems it owns and third-party services used as part of its services; no automated scanners, no reverse engineering, no data exfiltration. Initial response within 4 business days. No participant limit.",
@@ -569,7 +569,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bugcrowd platform VDP with explicit Bugcrowd safe harbor terms and Hall of Fame recognition.",
@@ -605,7 +605,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "OpenBook Clinical VDP offering safe harbor and Hall of Fame recognition.",
@@ -641,7 +641,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no legal action for compliant good-faith research; contact ≤3 workdays",
@@ -677,7 +677,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "QUT vulnerability disclosure statement providing explicit safe harbor and adherence to ISO/IEC 29147.",
@@ -714,7 +714,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "RMIT University Bugcrowd VDP listed with partial safe harbor on bugbounty.fyi; live Bugcrowd terms need direct check.",
@@ -750,7 +750,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "case-by-case public recognition, no rewards; ack target ≤3 workdays; ask written confirmation before active testing; aggressive automated scanning banned",
@@ -786,7 +786,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. policy v1.1 (Nov 2025); no SLA",
@@ -822,7 +822,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Tasmania DoE responsible disclosure policy offering safe harbor protection against legal action.",
@@ -859,7 +859,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bugcrowd; HoF (100+ names); confirm exact engagement URL live",
@@ -895,7 +895,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. finder credit; response ≤5 workdays; API scope only",
@@ -931,7 +931,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VCCI vulnerability disclosure policy featuring public contributor credit, without written legal safe harbor.",
@@ -967,7 +967,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. finder credit; culture/tourism/museum/library scope",
@@ -1003,7 +1003,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. finder credit; ack ≤5 days; broad transport scope",

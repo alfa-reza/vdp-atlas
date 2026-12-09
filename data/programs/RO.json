@@ -29,7 +29,7 @@
       "RO"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Largest Romanian bank; scope = services in AS34184 and AS34358; 60-day fix commitment; PGP key 0x6F077A29C359A429. No participant limit.",
@@ -65,7 +65,7 @@
       "RO"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism.",
@@ -102,7 +102,7 @@
       "RO"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "unknown; county public-health directorate security.txt pointing to a vendor contact (admin@citymanager.online); verify it is an official channel before sending details; passive-findings channel",
@@ -138,7 +138,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "discovery credit on request; cross-tenant/RBAC targets; very low competition",
@@ -175,7 +175,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Water and sewerage utility, Baia Mare. Acknowledgment within 7 calendar days, updates every 30 days, 90-day disclosure. Reports may also go to DNSC (anonymity on request). Do NOT test water/SCADA installations or offices. No participant limit.",

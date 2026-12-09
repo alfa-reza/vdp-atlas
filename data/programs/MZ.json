@@ -28,7 +28,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact.",
@@ -64,7 +64,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; municipal security.txt with Gmail contact (verify live); passive-findings channel",
@@ -100,7 +100,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "national CSIRT (INTIC) RFC 2350 profile: incident coordination for state entities/critical infrastructure, incident notifications to reportar@csirt.mz; \"Vulnerável\" is only an incident type; no vulnerability-disclosure coordination service or safe harbor; passive-findings channel",
@@ -136,7 +136,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; municipal security.txt with Gmail contact (aggregator-sourced, verify live); passive-findings channel",

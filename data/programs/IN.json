@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Passive reporting channel via security.txt contacts without active testing permission.",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.",
@@ -101,7 +101,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of fame with token rewards for first 10 reports; SLA 2 workdays for response and 5 workdays for triage.",
@@ -137,7 +137,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.",
@@ -174,7 +174,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Vulnerability disclosure policy with explicit safe harbor and discretionary Hall of Fame.",
@@ -209,7 +209,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security policy for DIGIT core services with private disclosure via GitHub or email.",
@@ -245,7 +245,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "explicitly no monetary compensation; web + mobile booking scope; detailed qualifying list",
@@ -281,7 +281,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "ack ≤5 workdays; recognition discretionary; request it explicitly; automated-tool findings rejected",
@@ -318,7 +318,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP published August 2026 offering Hall of Fame and certificate for valid submissions.",
@@ -354,7 +354,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.",
@@ -391,7 +391,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Responsible disclosure policy with explicit safe harbor and hall of fame credit.",
@@ -427,7 +427,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "disciplinary safe-harbour only (weak); no recognition promised",
@@ -464,7 +464,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "admin@mjp.gov.in; security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target",
@@ -500,7 +500,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame empty (\"Be the first\"); confirmation ≤5 workdays; self-made test accounts explicitly allowed; IIT Delhi-based association",
@@ -536,7 +536,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Responsible disclosure program with Hall of Fame for critical and high findings.",
@@ -572,7 +572,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public recognition, Hall of Fame for Critical/High only; scope pharmeasy.in + blog + api only; ⚠️ stop-and-notify immediately on PII/financial data; automated-scanner reports rejected",
@@ -608,7 +608,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Critical ack 24h; scanner-only reports rejected",
@@ -645,7 +645,7 @@
       "HI"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official Acknowledgements + Policy pages exist (verify Policy text live before active testing)",
@@ -681,7 +681,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "permanent Security Hall of Fame for verified submissions; ⚠️ teen users + camera age-verification; own account only, minimal proof, get written safe-harbor confirmation before active testing; ack 24-48h",
@@ -717,7 +717,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public recognition, Hall of Fame for Critical/High only; scope thyrocare.com + thyronxt only; ⚠️ diagnostic patient data; stop-and-notify; confirm archive.-hosted policy still current on main site",
@@ -754,7 +754,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "vendor contact info@q-tether.com; entity identity unconfirmed; verify live; passive findings only",
@@ -790,7 +790,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security contact",
@@ -826,7 +826,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Hall of Fame (only 2 names); decision ≤72h (silence = rejected); scope go-yubi.com + pool login/API/SSO; scanners/fuzzers banned; include X-CAPL-CVD header on test traffic",

@@ -1,6 +1,6 @@
 # Third-Party Data Notices and Licenses
 
-This repository (`worldwide-vdp`) is licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** - see [LICENSE](../LICENSE).
+This repository (`vdp-atlas`) is licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** - see [LICENSE](../LICENSE).
 
 The following third-party datasets have been incorporated (in whole or in filtered part) with compatible licenses:
 

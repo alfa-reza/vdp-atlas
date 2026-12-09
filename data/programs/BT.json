@@ -32,7 +32,7 @@
       "en": "deep research requires registration + BtCIRT approval",
       "id": "riset mendalam wajib registrasi dan persetujuan BtCIRT"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Conditional eligibility; without written permission only normal browsing/inspection of public information is authorized; deeper research on any government domain requires prior registration and approval from cirt@btcirt.bt. GovTech/BtCIRT VDP applied per government domain (incl. Ministry of Health, moh.gov.bt; its policy page body needs live verification); good-faith policy-compliant researchers will not face legal action; confirm ≤5 workdays; no financial compensation",
@@ -69,7 +69,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; government security.txt, security@gov.bt; the only Bhutan government security.txt outside the GovTech VDP; passive-findings channel",

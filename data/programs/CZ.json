@@ -30,7 +30,7 @@
       "CS"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "researcher recognition evidenced (security.txt program); passive-findings channel; ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; abuse@cuni.cz; official policy page unverified",
@@ -70,7 +70,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)",
@@ -108,7 +108,7 @@
       "CS"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "practically community-limited; confirm foreign eligibility",
@@ -146,7 +146,7 @@
       "CS"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "RFC 9116 file: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Contact security@npi.cz; expires 2027-06-11. No policy or testing permission.",
@@ -184,7 +184,7 @@
       "CS"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.",
@@ -221,7 +221,7 @@
       "CS"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.",

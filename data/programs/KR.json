@@ -33,7 +33,7 @@
       "en": "citizens only",
       "id": "khusus warga negara"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official software vulnerability reward scheme rather than live service testing VDP.",
@@ -73,7 +73,7 @@
       "en": "SKKU students & staff only",
       "id": "khusus mahasiswa dan staf SKKU"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Periodic competition restricted to university members.",

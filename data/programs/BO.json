@@ -29,7 +29,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Official \"Muro de la Fama\" vulnerability mechanism (CGII/AGETIC): the form accepts a \"Vulnerabilidades\" category from external reporters, PoC/verification mechanism required, CGII validates reports and awards points per vulnerability type with a public ranking (alias, avatar, total points/reports); open to all interested persons; no explicit safe harbor stated.",
@@ -66,7 +66,7 @@
       "ES"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "GADSC Santa Cruz security portal with defined scope, HoF, and written constancia, but no written safe harbor clause.",

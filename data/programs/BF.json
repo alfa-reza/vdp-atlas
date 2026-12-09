@@ -28,7 +28,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; CSIRT/SOC operational since Apr 2025; incident emails from AFRINIC records, verify on official site; passive-findings channel",

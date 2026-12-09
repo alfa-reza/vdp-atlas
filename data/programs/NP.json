@@ -30,7 +30,7 @@
       "NE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. government-backed (OPMCM) VDP welcoming good-faith research from anyone, with explicit safe harbor (\"we will not initiate or recommend any legal action\" for policy-compliant efforts); public Hall of Fame + points leaderboard; scope limited to the pmdevcore.gov.np platform (+ API/agent/Gitea); ack ≤3 workdays, triage ≤7; verify anonymous reporting path live (policy allows anonymous, /report mentions sign-in)",
@@ -66,7 +66,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition unconfirmed; legal-tech platform, policy reviewed 20 Nov 2026; read the full page for safe harbor/recognition before active testing; client portal own-account only, payment gateways out of scope; info@ipsewa.com",
@@ -103,7 +103,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "only Nepali province with an official contact; passive findings only",
@@ -140,7 +140,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP; passive-findings channel",
@@ -177,7 +177,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories.",
@@ -214,7 +214,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "credit + swag; 0-day median triage; 10 researchers, 3 reports",
@@ -250,7 +250,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition unconfirmed; policy v1.0 (Aug 2026) with a dedicated Safe Harbour chapter; paper-trading simulator; no real money at stake, safest practice target at check time; security@stockyatra.com",
@@ -286,7 +286,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame with only 3 names (2026); \"recognition, not bounty\"; scope: Android app com.techpsc.nepal + web; get written safe-harbor confirmation before active testing; official@techpsc.com",
@@ -322,7 +322,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition unconfirmed; ask for credit when reporting; safe harbour grounded in ISO 29147/30111; ack ≤24h, 24×7 inbox; security@yatraforfun.com",

@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "named thanks after fix; short reports accepted",
@@ -65,7 +65,7 @@
       "HE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination.",
@@ -101,7 +101,7 @@
       "HE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope",

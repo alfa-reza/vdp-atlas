@@ -32,7 +32,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Omani bug-bounty platform operated by a private company (CR 1413362) and listed in MTCIT's cybersecurity services catalogue. Public and private programs. Foreign eligibility not stated. Platform terms have not yet been reviewed.",
@@ -69,7 +69,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "ocert999@ita.gov.om (verify at cert.gov.om); passive findings only; other regional municipalities (Dhofar, Sohar, Nizwa, Sur, …) all route to OCERT; some gov security.txt files are vendor-inherited security.txt files",
@@ -108,7 +108,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Omani telecom. Out-of-scope list published; no acknowledgement SLA; promises confidential handling and timely fixes, but no legal no-action assurance. No participant limit. No AI rules stated.",

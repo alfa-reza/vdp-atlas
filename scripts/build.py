@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic builder for Worldwide VDP: compiles SQLite, human-scannable directory listings, and READMEs."""
+"""Deterministic builder for VDP Atlas: compiles SQLite, human-scannable directory listings, and READMEs."""
 import json
 import pathlib
 import re
@@ -517,7 +517,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     en = [
         '<div align="center">',
         "",
-        "# Worldwide VDP",
+        "# VDP Atlas",
         "",
         f"**Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across {num_countries} countries and global platforms.**",
         "",
@@ -626,7 +626,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     id_lines = [
         '<div align="center">',
         "",
-        "# Worldwide VDP",
+        "# VDP Atlas",
         "",
         f"**Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di {num_countries} negara serta platform global.**",
         "",

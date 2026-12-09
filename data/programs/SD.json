@@ -28,7 +28,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Government domain security.txt; conflict context applies; passive findings only, never active testing.",
@@ -64,7 +64,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Government domain security.txt; conflict context applies; passive findings only, never active testing.",
@@ -101,7 +101,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Not clearly open to foreign researchers; the report form requires a name matching an ID card plus a mobile number (no explicit foreign ban found). Dedicated vulnerability-report form (URL/IP, severity, impact, reproduction steps) handled confidentially; ⚠️ civil war; no active testing",
@@ -137,7 +137,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; FIRST member (host TPRA), incident@cert.sd; wartime operational status uncertain; passive-findings channel",
@@ -173,7 +173,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Consulate security.txt; conflict context applies; passive findings only, never active testing.",

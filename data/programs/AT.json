@@ -29,7 +29,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Austrian Federal Railways group. The page is the Security Operations Center reporting channel and asks that it be used only for security vulnerabilities/incidents, not customer service. No participant limit stated.",
@@ -65,7 +65,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "contact-only; ⚠️ \"low-effort reports such as AI slop might be ignored\"; manual verification + visual PoC required",
@@ -102,7 +102,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security@ooe.gv.at; contact-only; passive findings",
@@ -139,7 +139,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "via DVT; contact-only; passive findings",
@@ -175,7 +175,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "recognition + symbolic gifts for qualified reports, no financial bounty; state printing house (identity documents); online services with a security.txt only, physical ID products out of scope; csirt@staatsdruckerei.at; first email must not include reproduction details; a secure channel is set up after",
@@ -212,7 +212,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Sparkasse Austria responsible disclosure policy with explicit safe harbor assurance.",
@@ -248,7 +248,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Policy states it is not a binding waiver; new program.",
@@ -285,7 +285,7 @@
       "DE"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "city CERT contact (PGP published); no policy text",

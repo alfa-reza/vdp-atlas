@@ -28,7 +28,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "No recognition promised; info@tic.gov.tl; runs government network/data center with a cybersecurity unit; official site requires direct browser verification; passive-findings channel.",

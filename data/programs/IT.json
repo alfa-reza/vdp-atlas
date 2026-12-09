@@ -29,7 +29,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; campus CSIRT cert@unibo.it (named staff, PGP published); permission-first",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Report to csirt@csi.it (PGP available). \"If you have followed the instructions above, we will not take any legal action against you concerning the report.\" Response within 10 business days; 90-day confidentiality; pseudonymous or anonymous reporting possible. Scope: projects directly developed or maintained by CSI Piemonte on AS2594. \"We do not offer bounties for valid submissions.\"",
@@ -101,7 +101,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; RFC 2350 dated Jun 2026 (freshest in Italy), supports local public administrations; csirt@regione.abruzzo.it; passive-findings channel",
@@ -138,7 +138,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. National CVD policy adopted by ACN (Oct 2026): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor stated; platform URL on csirt.gov.it needs live check; info@csirt.gov.it.",
@@ -174,7 +174,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; regional CSIRT for 200+ RUPAR local administrations, incl. vulnerability-assessment services; info@csirt.puglia.it; passive-findings channel",
@@ -210,7 +210,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; regional CSIRT affiliated with CSIRT Italia; CSIRT@regione.calabria.it; passive-findings channel",
@@ -247,7 +247,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; young regional CSIRT (2024) with fresh RFC 2350; csirt@regione.campania.it (PGP published); passive-findings channel",
@@ -283,7 +283,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; oldest regional CSIRT at check time (2022); no public researcher email on the landing page; escalate via CSIRT Italia if no direct contact is found; passive-findings channel",
@@ -319,7 +319,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; regional CSIRT via Aria S.p.A.; cybersoc@ariaspa.it; passive-findings channel",
@@ -355,7 +355,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; third-party contact form sits behind account registration; foreign registration eligibility unverified; escalate via CSIRT Italia if registration fails; passive-findings channel",
@@ -391,7 +391,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; regional CSIRT supporting local administrations; csirt@regione.umbria.it + \"Segnalazioni\" module; passive-findings channel",
@@ -429,7 +429,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Small Italian health-booking platform with an LLM booking agent/MCP API (findapi.doctorsa.com). Scope and PHI rules written directly in security.txt; do not touch real patient data. No participant limit.",
@@ -465,7 +465,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Hall of Fame for the first verified reporter; same non-prosecution template as PagoPA; response ≤7 workdays, 90-day embargo; security@opencontent.it; platform used by many comuni; confirm the bug is in the platform, not a single comune's content",
@@ -501,7 +501,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official policy notes Hall of Fame credit may be listed at PagoPA's discretion for first verified major issues (no dedicated HoF URL published). Response <=7 workdays; 90-day confidentiality; security@pagopa.it (PGP).",
@@ -537,7 +537,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. first-reporter HoF; response SLA 7 workdays; scope 6 services",
@@ -573,7 +573,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. explicitly no bounties; response SLA 15 workdays; no HoF; ask for a thank-you letter",
@@ -609,7 +609,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; regional CERT structure without a promoted public reporting channel; ldevola@regione.sardegna.it; main route remains CSIRT Italia; passive-findings channel",
@@ -647,7 +647,7 @@
       "IT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.",

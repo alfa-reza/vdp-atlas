@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "vague recognition promise (\"recognize your generosity\"); request a written acknowledgment; official CVD of Thailand's largest operator; vulnerability scanners explicitly banned; manual, minimal testing only; PGP requested; named reports only (no anonymity); vulnerability@ais.co.th",
@@ -62,7 +62,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; security.txt contact security@dot.go.th (aggregator-sourced; verify live); passive-findings channel",
@@ -98,7 +98,7 @@
       "TH"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th; passive-findings channel",
@@ -136,7 +136,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "webmaster@phsmun.go.th; passive findings only",
@@ -176,7 +176,7 @@
       "TH"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Covers all SCB products and services and third-party components; excludes phishing, social engineering, physical security and DoS. Reports are made through the form on the Vulnerability Disclosure Policy platform. Only new, valid reports are rewarded, and one reward per vulnerability across SCBX Group. No explicit legal safe-harbor clause or public HoF is stated on the page.",
@@ -213,7 +213,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CERT under NCSA. Contact thaicert@ncsa.or.th, hotline 0-2114-3531, LINE official and THCert HelpDesk app. Handles incident reports and coordination. No VDP terms, safe harbor, HoF or reward are published.",
@@ -249,7 +249,7 @@
       "TH"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "personal Gmail contact; passive findings only",
@@ -286,7 +286,7 @@
       "TH"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition; ⚠️ weak class: reporters waive any incentive expectation and assign all rights in the vulnerability; passive findings only in practice",
@@ -324,7 +324,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "explicit responsible-disclosure policy + SLA (first contact 3 workdays, fix/roadmap 30 days); security@uthaicity.go.th; no HoF; request a written reply",

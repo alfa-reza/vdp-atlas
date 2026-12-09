@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; incidents@tzcert.go.tz with \"Report Incident\" feature; passive-findings channel. Also publishes weekly honeypot reports on tzcert.go.tz.",
@@ -67,7 +67,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Vodacom Tanzania PLC. Rules prohibit third-party attacks, social engineering, DoS, physical attacks, spam; one vulnerability per report; use own/test accounts or accounts with written consent; no public sharing before agreement. Vodacom may share severity, payout and researcher ID with HackerOne for payouts, so international payout through HackerOne is possible. No participant limit stated.",

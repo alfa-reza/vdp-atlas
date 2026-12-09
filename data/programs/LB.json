@@ -29,7 +29,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Contact page only; no VDP, scope or SLA. TRA Lebanon describes a national CERT initiative. No national safe harbour. Confirm the organisation's status before sending sensitive data. Passive only.",

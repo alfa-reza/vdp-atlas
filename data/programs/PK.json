@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (see the live page for the contact address); PGP key available. 90-day confidentiality commitment.",
@@ -68,7 +68,7 @@
       "en": "selected partner-university teams only",
       "id": "khusus tim universitas mitra terpilih"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Periodic paid bug bounty challenge for selected partner university teams.",
@@ -105,7 +105,7 @@
       "unknown"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "No recognition promised; security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test; passive-findings channel.",
@@ -143,7 +143,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor stated in policy; ack ≤5 workdays; info@otspk.com; stay strictly in scope.",
@@ -179,7 +179,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Hall of Fame; request written permission before active testing; AI coding platform (WASM sandbox surface); security@pak-llm.com.",
@@ -216,7 +216,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework.",
@@ -252,7 +252,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition; contact@scatterinstruments.com.",

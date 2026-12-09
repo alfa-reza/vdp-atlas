@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Regulator. In October 2025 it formed a banking-sector cybersecurity monitoring/response advisory team toward a national CSIRT; 2022 instructions require banks and payment firms to report incidents. No public VDP. No national CERT is listed by FIRST. Passive only; do not test bank infrastructure.",

@@ -28,7 +28,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "wide-area municipal union; passive findings only",
@@ -68,7 +68,7 @@
       "en": "scope limited to products/software widely used in Japan and Japanese-language/.jp web apps",
       "id": "scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠️ Scope is limited to products/software widely used in Japan and web apps mainly accessed from Japan (Japanese-language, .jp domains); formal national CVD coordination (IPA receives reports, JPCERT/CC coordinates with developers, ISO/IEC 29147-aligned); discoverer credit in countermeasure documents/JVN; reporting form in Japanese; no written safe harbor",
@@ -104,7 +104,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "invites public reports with a report format",
@@ -140,7 +140,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "PoC channel; passive findings only",
@@ -176,7 +176,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "policy revised May 2026 + after-hours emergency number",
@@ -212,7 +212,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security policy + official PoC link; PoC detail page unverified (429)",
@@ -248,7 +248,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal PoC operated by Nagareyama City CSIRT (Information Policy and Reform Promotion Division). Contact form; phone 04-7150-6078 (weekdays 8:30-17:15) or 04-7158-1111 (nights/holidays); reception 24/7. Accepts outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.",
@@ -284,7 +284,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Prefecture CSIRT acting as PoC for incident reports and triage. A CSIRT activity statement is published as a PDF. No VDP terms, safe harbor, HoF or reward are stated. A separate Nagasaki Prefecture entry does not exist in the directory (only Kagoshima, Tottori, Tokushima and Saitama prefectures are listed).",
@@ -320,7 +320,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "PoC channel; passive findings only",
@@ -357,7 +357,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt disclosure program tracked on bugbounty.fyi with full safe harbor and credit.",
@@ -393,7 +393,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal PoC operated by Suwa City CSIRT (Planning and Policy Division, Smart Promotion Section). Email info2@city.suwa.lg.jp or the city contact form; phone 0266-52-4141 (ext. 360/361), weekdays 8:30-17:15 with holiday/night reception. Accepts system outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.",
@@ -429,7 +429,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Municipal PoC run by Takeo City CSIRT (Digital Policy Division, Information System Section). Email digital@city.takeo.lg.jp, phone 0954-27-7107, weekdays 8:30-17:15. Accepts outage, cyber-attack, data-leak and similar reports. No VDP terms, safe harbor, HoF or reward.",
@@ -465,7 +465,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official PoC channel; passive findings only",
@@ -501,7 +501,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "passive findings only",
@@ -537,7 +537,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official PoC channel",
@@ -573,7 +573,7 @@
       "JA"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "last updated Apr 2023",

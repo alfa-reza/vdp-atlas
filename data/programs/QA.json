@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "acknowledgments credit with consent; exact email subject required; use sandbox/test cards",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Scope: www.ooredoo.qa, mobile.ooredoo.qa, selfcare.ooredoo.qa and the Android/iOS apps. No DoS, no automated scanners, no public disclosure; Ooredoo reviews reports within 4 weeks. 872 reports and <1-day first response; YesWeHack partnership since 2022, program now public. No participant cap. High competition. Additional official link: (company: https://www.ooredoo.qa/)",
@@ -102,7 +102,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "cert@ncsa.gov.qa; passive findings only",

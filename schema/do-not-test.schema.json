@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Worldwide VDP Do-Not-Test Warnings",
+  "title": "VDP Atlas Do-Not-Test Warnings",
   "type": "array",
   "items": {
     "type": "object",

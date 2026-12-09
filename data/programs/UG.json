@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; national CERT under NITA-U (also info@nita.go.ug). Identity note: distinct from UCC CERT below; this entry previously merged the two",
@@ -64,7 +64,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; verified incident channel ictsupport@mak.ac.ug; passive-findings channel",
@@ -101,7 +101,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "education-network coordination channel (not open testing); constituency = RENU member institutions; RFC 2350 at https://cert.renu.ac.ug/csirt-character/ (also info@renu.ac.ug); strongest track record of this group; passive-findings channel",
@@ -138,7 +138,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; passive-findings channel; Uganda Communications Commission CERT; distinct from CERT.UG/CC (NITA-U) above",
@@ -174,7 +174,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; ack within 24 work hours claimed; verify full policy + scope live before active testing",

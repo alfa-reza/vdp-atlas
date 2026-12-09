@@ -28,7 +28,7 @@
       "AR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "⚠ WARNING. Conflict zone. The ministry publishes a cybersecurity initiative but no VDP, scope, safe harbour or SLA. No testing. Passive contact only; do not send sensitive data. A national cyber conference page exists at ncsc.ye.",

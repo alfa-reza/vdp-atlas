@@ -30,7 +30,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. no recognition promised; regional security.txt covering autarquias + regional portals; soc@azores.gov.pt; ⚠️ security.txt expired 2025-11-27; confirm the mailbox is monitored before sending details; passive-findings channel",
@@ -66,7 +66,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. CERT.PT is Portugal's national CVD coordinator: accepts vulnerability notifications from anyone, acts as trusted intermediary with vendors/entities, anonymity on request, ack ≤72h, public disclosure after 90 days (software) / 180 days (hardware); public policy states safe harbor terms; cert@cert.pt.",
@@ -103,7 +103,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "permission first",
@@ -139,7 +139,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; regional digital-compliance/cybersecurity office; gcpd@madeira.gov.pt; weak channel; CERT.PT remains the main route; passive-findings channel",
@@ -176,7 +176,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; municipal incident-communication form; tic.incidentes@cm-braga.pt (from the official CISIC form PDF; linking page on cm-braga.pt not found; verify live); passive-findings channel",
@@ -214,7 +214,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Contact csirt@uevora.pt; expires 2030-06-30. Contact channel only, no policy or testing permission.",
@@ -251,7 +251,7 @@
       "PT"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CSIRT vulnerability disclosure policy with explicit safe harbor and official recommendation letters.",

@@ -28,7 +28,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; FIRST member, active alerts; cert.incidents@anssi.gouv.ci; signalement portal requires direct browser verification; passive-findings channel",
@@ -65,7 +65,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated.",
@@ -102,7 +102,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Fintech/payments group based in Abidjan (Cocody-Angré). Scope covers public domains and officially published client libraries; excludes partner SGI apps, regulator sites (BRVM, AMF-UMOA, BCEAO), cloud infrastructure and third-party SaaS. Agreed embargo, no DoS/social engineering/automated scans without exploitation attempt. Hall of Fame currently empty (\"program just opened\"). No geographic restriction stated.",
@@ -138,7 +138,7 @@
       "FR"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ack + updates; passive-findings channel; no testing authorization stated.",

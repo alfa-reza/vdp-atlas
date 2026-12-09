@@ -29,7 +29,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Aceh provincial CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.",
@@ -66,7 +66,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt is hosted on the sikepo-api subdomain; passive findings only.",
@@ -102,7 +102,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CSIRT team page confirms incident reports are accepted for the university environment (Aduan Siber). No safe harbor text or public report email found on the homepage; certificate evidenced Apr 2024 in prior record.",
@@ -139,7 +139,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Aviation academy vulnerability reporting policy with explicit safe harbor, referenced from its RFC 9116 security.txt. Scope icpa-banyuwangi.ac.id and subdomains; reports to the TIK team by email. No recognition stated.",
@@ -175,7 +175,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "P2P lending VDP with explicit safe harbor in Indonesian. Scope asetku.co.id, subdomains, and mobile apps. No bounty stated.",
@@ -213,7 +213,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Explicit safe harbor for good-faith research. Acknowledgment within 3 business days, initial assessment within 10 business days, 90-day coordinated disclosure. No monetary rewards; valid reports acknowledged with reporter permission.",
@@ -250,7 +250,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Homepage invites vulnerability and incident reports; valid first reports receive an appreciation certificate (\"Laporan yang dinyatakan valid dan belum pernah terlaporkan, akan mendapatkan sertifikat apresiasi\"). Reports go through aduancsirt.baliprov.go.id or csirt@baliprov.go.id. Public ticket and account forms ask for email, name, and optional phone; no KTP/NIK field found on the public forms (checked 2026-12-08).",
@@ -286,7 +286,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "VDP guidelines with tiered appreciation certificates for valid vulnerability disclosures.",
@@ -323,7 +323,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "City CSIRT vulnerability report form for *.bandung.go.id with CVSS field and evidence upload. Valid, non-duplicate reports receive an appreciation certificate, issued quarterly. No safe harbor text published.",
@@ -360,7 +360,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Banten provincial CSIRT incident-reporting channel (helpdesk portal, csirt@ and abuse@ emails). Passive channel; no public VDP found.",
@@ -398,7 +398,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no separate program/CVD page found, but an official security.txt exists (Contact csirt@banyumaskab.go.id, expires 2027-12-31; re-verify its contents live). Repeated appreciation certificates with ticket numbers (Aug & Nov 2026, e.g. BMS-20261118-0001/0002) prove active handling and consistent responsiveness. Ask permission before any active testing",
@@ -435,7 +435,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Banyuwangi regency CSIRT incident-reporting channel (Aduan Siber menu, named contacts, PGP instructions). Passive channel; no public VDP found.",
@@ -476,7 +476,7 @@
       "en": "NDA form required before reporting",
       "id": "wajib mengisi form NDA sebelum melapor"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Active VDP for *.bmkg.go.id with published rules and vulnerability types. Reports only via the official form; an NDA form is required. Certificate of appreciation, no money. Monthly cycle: submissions days 1-15, verification 16-21, certificates from day 22.",
@@ -513,7 +513,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Disaster agency CSIRT incident report form (incident types include XSS, SQLi, RCE) with optional NDA upload. Passive channel; no public VDP scope or reward found.",
@@ -550,7 +550,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Counter-terrorism agency CSIRT contact (soc@bnpt.go.id, phone 174, ticket system). Passive channel; no public VDP found.",
@@ -586,7 +586,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Audit board CSIRT accepting public vulnerability reports by email, with a public Hall of Fame thanking security researchers. No published VDP scope or testing rules found.",
@@ -623,7 +623,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Finance and development audit agency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.",
@@ -663,7 +663,7 @@
       "en": "local eligibility restrictions; see notes",
       "id": "pembatasan peserta lokal; lihat catatan"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CISO certificate proven (25 May 2026); no public VDP page; ⚠️ banking; account-holder testing only",
@@ -707,7 +707,7 @@
       "en": "registered Bridestory users only; KYC documents required for payment",
       "id": "hanya pengguna terdaftar Bridestory; dokumen KYC wajib untuk pembayaran"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Wedding marketplace bug bounty for registered users, with explicit no-lawsuit wording for compliant good-faith research. Automated scanner reports out of scope.",
@@ -747,7 +747,7 @@
       "en": "local eligibility restrictions; see notes",
       "id": "pembatasan peserta lokal; lihat catatan"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "bounty suspended; responsible disclosure to security@bukalapak.com still accepted; ⚠️ account-holder testing only",
@@ -784,7 +784,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ciamis regency CSIRT incident-reporting channel (email, WhatsApp hotline, report portal). Passive channel; no public VDP found.",
@@ -820,7 +820,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "certificates proven (2 Dec 2026); RFC limits vulnerability handling to system owners; confirm by email first",
@@ -857,7 +857,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bank VDP portal with report form; contact details optional. Explicitly not a bug bounty program: no financial rewards or compensation guaranteed. No safe harbor commitment published.",
@@ -895,7 +895,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "verifiable digital certificate + HoF; first response ≤2 workdays",
@@ -931,7 +931,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Responsible disclosure page of an IT retailer in Yogyakarta inviting reports of website vulnerabilities, misconfigurations, and brand abuse (fake email, phishing links) through its official channels. No reward is guaranteed. Reports go to the published official email.",
@@ -967,7 +967,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ticket portal is active; a valid email address is required to submit a ticket. Certificate evidenced in practice (issued 1 Dec 2026); no Hall of Fame or certificate promise on the portal itself.",
@@ -1003,7 +1003,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bank VDP report form; anonymous submissions accepted. Reports are made without expectation of reward. No safe harbor wording found.",
@@ -1040,7 +1040,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "explicitly unpaid; active Hall of Fame (8 credits); manual PoC requested",
@@ -1077,7 +1077,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Software studio disclosure policy with explicit safe harbor in Indonesian. No paid bug bounty at this time. No public disclosure before a fix or 120 days.",
@@ -1116,7 +1116,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Public YesWeHack bug bounty for DANA apps and m.dana.id. No disclosure allowed. An Indonesian mobile number that can receive SMS is required to create an app account for testing; foreign users can register with an international number.",
@@ -1152,7 +1152,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT with an email-based Vulnerability Disclosure Program for university systems (reports to csirt@darunnajah.ac.id or incident@darunnajah.ac.id). Published response SLA: critical under 2 hours. No safe harbor text or VDP scope published.",
@@ -1189,7 +1189,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Vulnerability disclosure clause in the terms of use of a retail group (Guardian, IKEA, HERO in Indonesia). Reports by email with full name, contact details, and location; no cash reward, recognition possible. Testing or exploiting a suspected vulnerability is prohibited.",
@@ -1225,7 +1225,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Trade-tech responsible disclosure page that explicitly states it is not a bug bounty program or a promise of legal safe harbor, and promises no payment, reward, or recognition.",
@@ -1262,7 +1262,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Unpaid VDP with explicit safe harbor and strict confidentiality terms (policy text read from a Feb 2026 copy). Live check on 2026-12-08 returned 503 Service Temporarily Unavailable, so current availability needs a fresh live check.",
@@ -1298,7 +1298,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HR and payroll SaaS disclosure program. No bounty or cash reward; researchers publicly acknowledged in the Hall of Fame. Automated script or scanner reports out of scope.",
@@ -1334,7 +1334,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": true,
     "notes": {
       "en": "Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is stated for registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.",
@@ -1370,7 +1370,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "AI SaaS disclosure policy with explicit no-legal-claims wording. No cash bounty; researchers credited by name with permission. AI behaviour issues (cross-tenant agent data access, agent tool-call side effects, prompt or key disclosure) are explicitly in scope.",
@@ -1409,7 +1409,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Healthtech bug bounty via Google Form, with a Hall of Fame running since 2018. No safe harbor: the rules reserve legal action for non-compliance and prohibit any public or private disclosure. Automated scanning must use a user agent containing /security_researcher.",
@@ -1449,7 +1449,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Paid VDP with explicit safe harbor and published reward tiers. Scope: Honest digital assets (honest.co.id, Android app); komunitas.honest.co.id out of scope. Minimum 30 days before public disclosure. Foreign reporters are paid by overseas transfer.",
@@ -1489,7 +1489,7 @@
       "en": "vulnerability reports only followed up for system owners",
       "id": "laporan kerawanan hanya ditindaklanjuti untuk pemilik sistem"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Institute CSIRT incident-reporting channel (WhatsApp contacts, RFC 2350 PDF). Vulnerability handling is restricted: reports are only followed up when the reporter owns the electronic system. Passive channel.",
@@ -1531,7 +1531,7 @@
       "en": "reporter account registration required",
       "id": "wajib daftar akun pelapor"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Responsible disclosure portal for *.darmajaya.ac.id services (LMS, SIAKAD). Valid reports receive an official e-certificate with verification ID and Hall of Fame listing. Critical internal reports answered in 1-6 hours; regular review within 1 working day. No legal safe harbor waiver text; account registration required to report.",
@@ -1568,7 +1568,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "College CSIRT incident-reporting channel with complaint form. Passive channel.",
@@ -1604,7 +1604,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "active portal, strong responsiveness signals; passive-findings channel",
@@ -1640,7 +1640,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "vulnerability-handling service without owner-only clause; small team, named lead + WhatsApp; passive-findings channel",
@@ -1681,7 +1681,7 @@
       "en": "registration and identity verification required; testing only on approved program targets under confidentiality terms",
       "id": "wajib registrasi dan verifikasi identitas; pengujian hanya pada target program yang disetujui dengan ketentuan kerahasiaan"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Voluntary Vulnerability Identification and Protection Program run officially by BSSN for public-sector electronic systems. Free registration (nickname, email, password, account type) followed by identity verification; no KTP, NIK, or citizenship requirement stated on the public pages. Testing only on approved in-scope targets after authorization. Digital certificate, contribution record, and Hacker Baik recognition; reports submitted through the platform after login.",
@@ -1717,7 +1717,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no recognition promised; national escalation channel",
@@ -1757,7 +1757,7 @@
       "en": "national ID required",
       "id": "wajib KTP / NIK"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "vulnerability-handling service; incident reports require ID-card photo/scan",
@@ -1793,7 +1793,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official CSIRT portal of the Ministry of Finance publishing threat news and security guidance for ministry units. Live access timed out on 2026-12-08, so the reporting channel and contact details still need a live check.",
@@ -1831,7 +1831,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "most formal (RFC 9116 security.txt + PGP); csirt@kop.go.id; passive-findings channel",
@@ -1867,7 +1867,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Services page confirms a public incident hotline for the public, institutions, and industry. No Hall of Fame or certificate promised on the CSIRT site; internal ministry constituency with public incident intake.",
@@ -1904,7 +1904,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "PGP-signed security.txt, personal mailbox; passive-findings channel",
@@ -1940,7 +1940,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "explicit vulnerability-handling service + WhatsApp; csirt@ojk.go.id; passive-findings channel",
@@ -1977,7 +1977,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Single-court security.txt pointing to unverified policy page.",
@@ -2014,7 +2014,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public ICT complaint ticket portal (Divtik Polri) that also accepts reports of security flaws on Polri sites/accounts and phishing impersonating Polri; ticket number issued, no testing policy or safe harbor; passive findings only",
@@ -2050,7 +2050,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official CSIRT portal of the Ministry of Public Works publishing security advisories and awareness articles. Live access returned 403 on 2026-12-08, so the reporting channel and contact details still need a live check.",
@@ -2090,7 +2090,7 @@
       "en": "internal Kemensetneg constituency",
       "id": "konstituensi internal Kemensetneg"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official Kemensetneg article confirms Setneg-CSIRT (BSSN registration STR 012/CSIRT.01.01/BSSN/11/2020). Incident reports go to csirt@setneg.go.id; constituency is internal Kemensetneg.",
@@ -2126,7 +2126,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "csirt@big.go.id; passive-findings channel",
@@ -2162,7 +2162,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "formal numbered certificates evidenced (Bronze, Jun & Nov 2026); confirm external eligibility by email first",
@@ -2199,7 +2199,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "College CSIRT incident-reporting channel. Passive channel.",
@@ -2236,7 +2236,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official RFC 2350 CSIRT page (DPTSI ITS, v1.0 2 May 2024; PDF: https://www.its.ac.id/dptsi/wp-content/uploads/sites/8/2024/05/RFC2350_CSIRT_ITS.pdf): vulnerability handling for ITS work units on request; incident reporting requires an ID-card attachment; no public safe harbor or testing permission; passive findings only. Certificate proven in practice (2 Oct 2026); campus-oriented SOP; write as an independent researcher",
@@ -2273,7 +2273,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "West Java provincial CSIRT incident-reporting channel (report form via Diskominfo page, csirt@ and abuse@ emails). Passive channel; no public VDP found.",
@@ -2309,7 +2309,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Provincial CSIRT serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.",
@@ -2350,7 +2350,7 @@
       "en": "incident reports must attach a photo/scan of an ID card; vulnerability handling only for electronic system owners",
       "id": "laporan insiden wajib melampirkan foto/scan kartu identitas; penanganan kerawanan hanya untuk pemilik sistem elektronik"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official RFC 2350 v1.0 (17 Jan 2020) read live on the CSIRT site. Contact csirt@jatengprov.go.id with PGP available. Passive CSIRT: vulnerability handling applies only when the reporter owns the electronic system; incident reports require an ID card photo/scan.",
@@ -2388,7 +2388,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Active bug bounty for *.jatimprov.go.id. Proof of concept required; no destructive testing; anonymous reporting available. Rewards are certificate, points, and leaderboard recognition; program FAQ states there is no money prize (\"Apakah ada hadiah uang? Tidak.\"). Hunter registration asks for full name, email, password, and an optional public handle; no NIK/KTP field and no AI-use rule published on the program, registration, or leaderboard pages. Reports also accepted by email with subject [BOUNTY].",
@@ -2424,7 +2424,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "coordinated-disclosure contact",
@@ -2463,7 +2463,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bug bounty with explicit safe harbor stated in policy. Scope *.julo.co.id production plus mobile apps. First response target 2 working days. Reports via Redstorm when listed, otherwise security@julo.co.id. Automated scanner results do not qualify.",
@@ -2499,7 +2499,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "South Kalimantan provincial CSIRT incident-reporting channel with published PGP key; contact email is obfuscated in the site HTML. Passive channel; no public VDP found.",
@@ -2535,7 +2535,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "e-certificate; median first response 1 workday",
@@ -2571,7 +2571,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official VDP certificate + merchandise for certain impact categories",
@@ -2608,7 +2608,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt only; passive findings only.",
@@ -2644,7 +2644,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. tidy vulnerability form, aliases allowed; certificate not confirmed; ask for written acknowledgment",
@@ -2681,7 +2681,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ministry of Trade CSIRT incident-reporting channel with Aduan Siber menu and published PGP key. Passive channel; no public VDP found.",
@@ -2724,7 +2724,7 @@
       "en": "active student/teacher/lecturer in DAPODIK/PDDIKTI only",
       "id": "khusus siswa, guru, atau dosen aktif di DAPODIK/PDDIKTI"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Annual national bug bounty program for active students and educators in DAPODIK or PDDIKTI.",
@@ -2761,7 +2761,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ministry of Health CSIRT incident-reporting channel (email csirt@kemkes.go.id, sector email health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Passive channel; no public VDP policy found.",
@@ -2802,7 +2802,7 @@
       "en": "incident reports must include an ID card photo/scan",
       "id": "laporan insiden wajib menyertakan foto/scan kartu identitas"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "West Kotawaringin regency CSIRT incident-reporting channel. Incident reports must include an ID card photo/scan, evidence, chronology, and impact statement. Passive channel; no public VDP found.",
@@ -2839,7 +2839,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Broadcasting Commission CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.",
@@ -2876,7 +2876,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Corruption Eradication Commission CSIRT incident-reporting channel (email, helpdesk, WhatsApp, report form; RFC 2350 published). Passive channel; no public VDP found.",
@@ -2917,7 +2917,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Paid bug bounty via security.bug@kredivo.com only. No safe harbor waiver; public disclosure only after resolution and approval. AI tools may assist research, but every report must be personally and manually verified on live systems with visual proof of exploitation; unverified AI-generated reports are closed as Not Applicable.",
@@ -2954,7 +2954,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "West Sumbawa regency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.",
@@ -2990,7 +2990,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "csirt@ptksi.id; constituency-oriented; passive findings",
@@ -3027,7 +3027,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. Hall of Fame; aliases allowed",
@@ -3063,7 +3063,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "certificate promised if report verified; incident-framed; confirm vulnerability reports accepted",
@@ -3101,7 +3101,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Disclosure policy (updated 27 Oct 2026) with explicit safe harbor within regency authority. Reports via PGP-encrypted form or PGP email; no KTP copy requested. Certificate and appreciation-page listing for verified findings; no financial reward. Coordinated disclosure up to 90 days.",
@@ -3141,7 +3141,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Forex broker bug bounty via disclosure@mifx.com, with Hall of Fame recognition. No safe harbor wording; unauthorized publication may lead to legal action.",
@@ -3178,7 +3178,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Constitutional Court CSIRT with a Laporkan Kerentanan web form (reporter name, email, affected system, evidence upload, severity). Reports handled professionally and confidentially; no published VDP policy, scope, or reward found.",
@@ -3215,7 +3215,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP invites reports by email to bugbounty@modalku.co.id under published rules of engagement; no explicit legal waiver. Hall of Fame lists reporters from 2024 and 2026. Automated scanner reports without manual validation are out of scope.",
@@ -3256,7 +3256,7 @@
       "en": "national ID required",
       "id": "wajib KTP / NIK"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official RFC 2350 (v1.0, 10 Jan 2024): vulnerability handling applies only when the reporter owns the electronic system; reports from non-owners are not handled; incident reporting requires an ID-card attachment. Certificate proven in practice (23 Oct 2026). Confirm eligibility/permission by email first; passive findings only",
@@ -3292,7 +3292,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt lists an unverified personal email contact; exercise caution and submit passive findings only.",
@@ -3337,7 +3337,7 @@
       "en": "testing only for parties under a cooperation agreement with Otorita IKN; public registration opens periodically",
       "id": "pengujian hanya untuk pihak yang terikat perjanjian kerja sama dengan Otorita IKN; pendaftaran umum dibuka berkala"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP with explicit non-prosecution wording for compliant, in-scope testing, but testing is currently limited to partners under a cooperation agreement; unauthorised testing gets no legal protection from the program. Points, Hall of Fame, and verifiable certificate; no money.",
@@ -3376,7 +3376,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Job platform disclosure program with explicit safe harbor in Indonesian. Recognition: Hall of Fame, digital certificate, official merchandise for Medium to High findings, possible additional incentives for High or Critical.",
@@ -3413,7 +3413,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt with linked Policy; passive findings only.",
@@ -3450,7 +3450,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt only; passive findings only.",
@@ -3490,7 +3490,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Crypto exchange bug bounty on its own platform with explicit safe harbour and published reward table. First response SLA 2 business days. Automated scanner reports are out of scope.",
@@ -3527,7 +3527,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Polytechnic CSIRT incident-reporting channel (email, ticketing portal, PGP key; RFC 2350 published). Constituents are PNJ civitas academica; external reports accepted by email. Passive channel.",
@@ -3565,7 +3565,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "HoF (25 researchers, 40 valid reports); QR e-certificate signed by the Director",
@@ -3602,7 +3602,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Polytechnic incident response team contact page (email as published: ttis@poltksahid.ac.id). Passive channel.",
@@ -3639,7 +3639,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT incident-reporting channel (report page and RFC 2350). Passive channel.",
@@ -3676,7 +3676,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Indonesian fintech (multifinance). Scope *.akulakufinance.co.id, *.akulakufinance.id, *.akucredit.com plus Android/iOS apps. Acknowledgement within 5 business days; report in PDF/DOC or structured email. No participant limit.",
@@ -3712,7 +3712,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Fintech voluntary vulnerability disclosure program with explicit no-legal-action commitment. Recognition only: certificate of appreciation, no money.",
@@ -3749,7 +3749,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt with linked Policy; passive findings only.",
@@ -3786,7 +3786,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "security.txt with linked Policy; passive findings only.",
@@ -3822,7 +3822,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no program page, CSIRT portal, or security.txt found. The official Diskominfo services page lists information-security services and the contact above; the TTIS was inaugurated by BSSN on 25 Aug 2025; appreciation certificates No. 02 & 03/DISKOMINFO/2026 (12 Oct 2026) prove vulnerability reports are handled and appreciated. Ask permission first; re-check periodically for a CSIRT portal/security.txt",
@@ -3858,7 +3858,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Explicit safe harbor stated in policy. Minimum 30 days before public disclosure. Hall of Fame section exists and is currently empty.",
@@ -3895,7 +3895,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Semarang regency CSIRT ticket portal for incident reporting by regional agencies and villages. Passive channel; no public VDP found.",
@@ -3931,7 +3931,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP policy with explicit safe harbor, response SLAs, and Hall of Fame recognition.",
@@ -3968,7 +3968,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Health college responsible disclosure page: confidential handling, no punishment for responsible reporters, optional Hall of Fame listing with consent, reply within 3 working days. Scope stikesmm.ac.id and subdomains.",
@@ -4004,7 +4004,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "certificate proven (17 Nov 2026)",
@@ -4040,7 +4040,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Certificate of Appreciation proven (18 Nov 2026)",
@@ -4077,7 +4077,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "official \"Kebijakan Safe Harbor\" (Safe Harbor Policy) grants legal protection to researchers who do not exploit beyond proof-of-concept, do not damage or modify data, do not leak data, and do not perform DoS/phishing; permanent HoF + digital certificate + reputation points",
@@ -4114,7 +4114,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "explicitly no bounty/swag",
@@ -4151,7 +4151,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "No CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first.",
@@ -4190,7 +4190,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "2026 edition scored reports submitted 5-30 October 2026; scope *.tangerangselatankota.go.id web apps and APIs. Email-only reporting with detailed PoC. Publication requires organizer consent; unauthorized publication may face legal action. Rank 1 prize Rp6,000,000 before tax confirmed on the program page; rank 2-3 amounts could not be read on 2026-12-08 because the live page sits behind a bot check.",
@@ -4226,7 +4226,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "appreciation appears granted in practice",
@@ -4262,7 +4262,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "csirt@telkomsel.com; incidental findings only",
@@ -4301,7 +4301,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Ascend Money group VDP applied to TrueMoney domains, with explicit authorized-research and no-legal-action wording. No money; exclusive swag and Hall of Fame acknowledgement. Public disclosure not permitted.",
@@ -4342,7 +4342,7 @@
       "en": "national ID required",
       "id": "wajib KTP / NIK"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "tiered appreciation + certificate + HoF (recognition stated in the official-page verification; submissions via https://ttis.kukarkab.go.id/aduan); requires valid national ID (NIK), signed NDA, PoC PDF templates; **AI testing/report-writing banned** (AI only for grammar/translation of self-written reports)",
@@ -4379,7 +4379,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT incident-reporting channel with policy and complaint pages; PGP-signed email. Passive channel; policy covers incident types and data confidentiality only.",
@@ -4415,7 +4415,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no public CSIRT program page confirmed. The Information Systems Office (KSI) is the official IT unit and is proven to receive bug reports (5 Oct 2026) answered with CSIRT UAJY certificates (30 Sep, 6 & 26 Oct, 10 Nov 2026) plus souvenirs. csirt.uajy.ac.id resolves but its contents are unverified; check live; if it holds an official CSIRT page, this returns to the VDP section. Ask permission first",
@@ -4451,7 +4451,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "numbered official certificate + validation page; response 6 days",
@@ -4487,7 +4487,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "public stats: 0 reports, 1 appreciation",
@@ -4523,7 +4523,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Official university article (15 Feb 2023) announces a CSIRT formed with BSSN and incident reporting via csirt.ubpkarawang.ac.id, but that subdomain does not resolve on 2026-12-08 (NXDOMAIN), so the live reporting channel needs re-verification.",
@@ -4560,7 +4560,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT accepting incident reports by email and web form for the university community, with a PGP key published in its official document. No vulnerability disclosure policy, safe harbor, or reporter recognition published.",
@@ -4596,7 +4596,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "legitimate channel (vulnerability service, PGP, WhatsApp helpdesk); campus-oriented, no recognition proven; long-term prestige target",
@@ -4632,7 +4632,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "BSSN-registered CSIRT; public report page unconfirmed; permission first",
@@ -4669,7 +4669,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University incident response team with RFC 2350 in Indonesian and English and a PGP key. Passive channel.",
@@ -4710,7 +4710,7 @@
       "en": "Incident reports must attach an ID card photo or scan.",
       "id": "Laporan insiden wajib melampirkan foto atau scan kartu identitas."
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT incident-reporting channel for all UINSI work units; reports include ID scan and evidence. Passive channel.",
@@ -4750,7 +4750,7 @@
       "en": "services for the UMY constituency",
       "id": "layanan untuk konstituensi UMY"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Passive university CSIRT. Reporting via email csirt@umy.ac.id, phone +62 274 387656 ext. 164, or WhatsApp chat. No vulnerability disclosure policy, safe harbor text, or reporter recognition found on the site; services target incidents within the UMY constituency.",
@@ -4786,7 +4786,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "certificates proven (2023 & Oct 2026); bug-bounty FAQ \"Coming soon\"; csirt@csirt.unair.ac.id",
@@ -4823,7 +4823,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT incident-reporting channel with published PGP key. Passive channel; no testing invitation.",
@@ -4860,7 +4860,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT incident-reporting channel (email, phone, helpdesk portal, PGP key). Passive channel; no testing invitation.",
@@ -4900,7 +4900,7 @@
       "en": "incident reports require an ID card scan",
       "id": "laporan insiden wajib scan kartu identitas"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT incident-reporting channel; incident reports require an ID card scan and evidence. Passive channel.",
@@ -4939,7 +4939,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Coordinated vulnerability disclosure with explicit safe harbor stated on the policy page. Scope *.unila.ac.id web apps, official academic systems, and public APIs. Report acknowledgment within 2x24 hours; appreciation at ticket closure.",
@@ -4975,7 +4975,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CSIRT reporting channel for University of Indonesia digital ecosystem.",
@@ -5011,7 +5011,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "CSIRT site unreachable on 2026-12-08: expired TLS certificate on HTTPS and a suspended-account page over HTTP, so the Our Heroes Hall of Fame and reporting channel could not be re-verified.",
@@ -5047,7 +5047,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "SOP explicitly names security researchers; certificate in ~4 days",
@@ -5084,7 +5084,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT with incident web form (malware, phishing, data leak, DDoS). Passive channel.",
@@ -5121,7 +5121,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT that explicitly accepts vulnerability reports with validation, remediation recommendations, and responsible disclosure for UNRAM IT systems. No safe harbor text found.",
@@ -5157,7 +5157,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "no CSIRT page, security.txt, or dedicated security email found on untagsmg.ac.id. Rector-signed appreciation certificates No. 16/17/18/BPDIT/X/2026 (29-30 Oct & 5 Nov 2026) prove vulnerability reports are handled (coordination via WhatsApp with the campus IT team); the ACAD CSIRT directory lists its incident-response team. Ask permission first; check live for an unindexed CSIRT portal/subdomain",
@@ -5194,7 +5194,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT incident-reporting channel (report page, RFC 2350, PGP key, helpdesk). Passive channel.",
@@ -5235,7 +5235,7 @@
       "en": "complaint form requires UNY student or employee identity proof",
       "id": "formulir pengaduan mewajibkan bukti identitas mahasiswa atau pegawai UNY"
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT complaint form with an Our Heroes credit page (name plus appreciation letter number; anonymous reports allowed). The policy explicitly does not permit penetration attempts or vulnerability exploitation, so this is a passive reporting channel, not a VDP. The form requires UNY identity proof (student or employee card).",
@@ -5272,7 +5272,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Bank VDP report form. Reports are made in good faith with no expectation of financial incentive or other rewards; no safe harbor commitment published. Reporter assigns all use and ownership rights of the reported vulnerability to UOB.",
@@ -5313,7 +5313,7 @@
       "en": "Incident reports must attach an ID card photo or scan; vulnerability handling is limited to system owners.",
       "id": "Laporan insiden wajib melampirkan foto atau scan kartu identitas; penanganan kerawanan terbatas untuk pemilik sistem."
     },
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "University CSIRT (RFC 2350 v1.2, 22 September 2025) accepting incident reports by email for the UTA'45 Jakarta academic community. Incident reports must attach an ID card photo or scan plus evidence; vulnerability handling is limited to system owners, so this is not a target for external vulnerability testing. No safe harbor or reporter recognition published.",
@@ -5354,7 +5354,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Paid bug bounty with explicit no-legal-action wording for rule-compliant researchers and a populated Hall of Fame. Reports to security@vidio.com with image or video PoC. Automated scanners are prohibited.",
@@ -5390,7 +5390,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "2 certificates (Nov 2026)",
@@ -5427,7 +5427,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "VDP hosted directly by Xendit covering specific API and dashboard endpoints without monetary rewards.",
@@ -5465,7 +5465,7 @@
       "ID"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "acknowledgements + Cloud PC credit + letter of recommendation; 24h ack",
@@ -5505,7 +5505,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Coordinated disclosure program for the mitigation edge, dashboard, and API. First human response within 72 hours (24 hours for critical), 90-day coordinated disclosure, manual validation required. Anonymous reporting allowed; PGP fingerprint published on the policy page and security.txt.",

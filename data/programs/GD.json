@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "National CSIRT providing incident management, threat intelligence and awareness. The site publishes a contact email and phone ((473) 423-2478) but no VDP, scope, safe harbor or recognition. Passive reporting channel only.",

@@ -28,7 +28,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "non-commercial program inviting vulnerability reports on NCSA/national digital systems (CVSS v3.1 scoring); verifiable official certificate after identity verification, explicitly no monetary reward; only safe verification without impact is tolerated; exploitation, exfiltration, or intrusive testing can lead to disqualification and legal action",

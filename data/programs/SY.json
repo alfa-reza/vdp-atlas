@@ -29,7 +29,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Civil-society organization, not a government body. Scope: cybersyria.org and subdomains, its own infrastructure, and provider misconfigurations belonging to it. Third-party services, DoS, social engineering and raw scanner output are excluded. No SLA stated. No participant limit. No AI rules stated.",
@@ -66,7 +66,7 @@
       "EN"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Syrian government network agency; it sells security scanning/pen-testing services and runs an incident centre, not a VDP. No disclosure policy or safe harbor. Contact only, never test.",

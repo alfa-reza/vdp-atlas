@@ -28,7 +28,7 @@
       "MK"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "Open to international researchers. formal CVD coordination: ICT-product vulnerabilities are reported separately via the dedicated CVD portal (cvd.mkd-cirt.mk); secure form, anonymous option, case ID + tracking code; MKD-CIRT reviews each report, coordinates remediation, and publishes a security notice after fix/mitigation; no written safe harbor, so coordinate through the portal and do not test beyond confirming a finding; very low competition",
@@ -66,7 +66,7 @@
       "MK"
     ],
     "restriction": null,
-    "source": "worldwide-vdp",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
       "en": "unknown (policy unreachable); the Balkans' only municipality with its own websec@ contact + own policy link; ⚠️ security.txt expired 2025-12-31 and the policy page returns 404; email websec@mogila.gov.mk for the current policy before anything else; passive-findings channel",
