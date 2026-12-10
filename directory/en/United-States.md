@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**301 active VDPs/bounties** · **19 passive channels** · [National government (69)](#national-government-69) · [Subnational governments (44)](#subnational-governments-44) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (13)](#universities--institutions-13) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**318 active VDPs/bounties** · **54 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (88)](#subnational-governments-88) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (18)](#universities--institutions-18) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
-## National government (69)
+## National government (72)
 
 - [**American Battle Monuments Commission**](https://www.abmc.gov/vulnerability-disclosure-policy) · `ext-cybersec@abmc.gov` · **Safe harbor:** Unknown
   US federal agency that maintains military cemeteries and memorials abroad.
@@ -153,6 +153,14 @@
 - [**National Science Foundation**](https://www.nsf.gov/vulnerability-disclosure-policy) · `dis-secteam@nsf.gov` · **Safe harbor:** Unknown
   The US National Science Foundation publishes a vulnerability disclosure policy for nsf.gov. Listed in diodb as full safe harbor (unverified)
 
+- [**National Transportation Safety Board (NTSB)**](https://www.ntsb.gov/Pages/vulnerability-disclosure-policy.aspx) · **Safe harbor:** Explicit · EN
+  Scope is *.ntsb.gov; reports through the web form, anonymous allowed. No rewards.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly, and the NTSB will not recommend or pursue legal action related to your research."
+
+  </details>
+
 - [**Nuclear Regulatory Commission**](https://www.nrc.gov/vulnerability-disclosure-policy) · `SOC-VDP@nrc.gov` · **Safe harbor:** Unknown
   The US Nuclear Regulatory Commission publishes a vulnerability disclosure policy for nrc.gov.
 
@@ -177,6 +185,14 @@
 - [**Postal Regulatory Commission**](https://www.prc.gov/vulnerability-disclosure-policy) · `itsecure@prc.gov` · **Safe harbor:** Unknown
   The US Postal Regulatory Commission publishes a vulnerability disclosure policy for prc.gov. Listed in diodb as full safe harbor (unverified)
 
+- [**Presidio Trust**](https://presidio.gov/about/presidio-trust/vulnerability-disclosure-policy) · `securitycontact@presidiotrust.gov` · **Safe harbor:** Explicit · EN
+  Federal agency based in San Francisco. Reports go through the submission form on the page; no payment is offered.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you conduct your security research and vulnerability disclosure activities in accordance with all restrictions and guidelines set forth in this policy, (1) the Presidio Trust will not initiate or recommend any law enforcement or civil lawsuits related to such activities, and (2) in the event of any law enforcement or civil action brought by anyone other than the Presidio Trust, the Presidio Trust will take steps to make known that your activities were conducted pursuant to and in compliance with this policy."
+
+  </details>
+
 - [**Privacy and Civil Liberties Oversight Board**](https://www.pclob.gov/vulnerability-disclosure-policy) · `soc@pclob.gov` · **Safe harbor:** Unknown
   The Privacy and Civil Liberties Oversight Board, a US federal agency, publishes a vulnerability disclosure policy for pclob.gov. Listed in diodb as full safe harbor (unverified)
 
@@ -194,6 +210,14 @@
 
 - [**U.S. Department of Energy Office of Scientific and Technical Information**](https://www.osti.gov/.well-known/security.txt) · `security@osti.gov` · **Safe harbor:** Unknown
   The U.S. Department of Energy OSTI is a federal scientific and technical information agency whose security.txt provides its vulnerability disclosure contact. Listed in diodb as partial safe harbor (unverified)
+
+- [**U.S. General Services Administration (GSA)**](https://www.gsa.gov/vulnerability-disclosure-policy) · `gsa-vulnerability-reports@gsa.gov` · **Safe harbor:** Explicit · EN
+  Scope is the systems listed on the VDP Platform; reports by email or via the CISA VDP Platform. GSA asks researchers to keep findings confidential up to 90 days.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not initiate or recommend law enforcement or civil action related to those activities"
+
+  </details>
 
 - [**U.S. National Park Service / NPS**](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) · **Safe harbor:** Explicit · EN
   Open to international researchers. Official VDP: "You MAY test internet-accessible NPS information systems" (*.nps.gov); reports via Bugcrowd (anonymous allowed); good-faith research deemed authorized and NPS will state that authorization if a third party sues; ack ≤3 workdays, 90-day embargo; no payment; ⚠️ creating test accounts banned; unauthenticated testing only; stop and report immediately on nonpublic-data exposure.
@@ -218,7 +242,7 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Unknown
   The U.S. International Trade Commission is a federal agency with a vulnerability disclosure policy.
 
-## Subnational governments (44)
+## Subnational governments (88)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. HackerOne credit; wildcard *.aacounty.org scope, federal-template safe harbor; SLA on HackerOne portal needs live check.
@@ -233,6 +257,13 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Good Faith Security Research conducted consistent with this policy is considered authorized."
+
+  </details>
+
+- [**City of Broussard, Louisiana**](https://cityofbroussard.com/security-policy) · `marley@pagefifty.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against you for security research carried out in good faith and in line with this page."
 
   </details>
 
@@ -271,6 +302,14 @@
 
   </details>
 
+- [**Guernsey County Board of Elections (Ohio)**](https://boe.guernseycounty.gov/documents/guernsey-county-vulnerability-disclosure-policy-july-31-2024/) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Explicit · EN
+  Scope is *.boe.guernseycounty.gov.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Guernsey County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
+
 - [**Idaho Secretary of State**](https://sos.idaho.gov/vulnerability-disclosure-policy/) · **Safe harbor:** None · EN
   Open to international researchers. Ack ≤1 day, validation ≤5 days.
 
@@ -279,6 +318,15 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
+
+  </details>
+
+- [**Kenton County Fiscal Court (Kentucky)**](https://www.kentoncountyky.gov/705/Vulnerability-Disclosure-Policy) · **Safe harbor:** Explicit · EN
+  The County accepts reports only through its form and does not post a direct email address.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized and we will work with you to understand and resolve the issue quickly, and Kenton County Fiscal Court will not recommend or pursue legal action related to your research."
+  - **Submission URL:** https://www.kentoncountyky.gov/FormCenter/Technology-Services-8/Vulnerability-Disclosure-Form-136
 
   </details>
 
@@ -306,8 +354,25 @@
 
   </details>
 
+- [**Minnesota IT Services (MNIT) Vulnerability Disclosure Program**](https://mn.gov/mnit/about-mnit/security/vulnerability-disclosure-program/) · `appsec@state.mn.us` · **Safe harbor:** None · EN
+
 - [**Minnesota Secretary of State**](https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/) · **Safe harbor:** None · EN
   Open to international researchers. Ack ≤7 days, 120-day remediation; election/business scope.
+
+- [**Monroe County Board of Elections (Ohio)**](https://www.boe.ohio.gov/monroe/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Explicit · EN
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Monroe County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
+
+- [**Morgan County Board of Elections (Ohio)**](https://www.boe.ohio.gov/morgan/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Explicit · EN
+  Scope is www.boe.ohio.gov/morgan and its domains, excluding email addresses.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Morgan County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
 
 - [**MUSL Powerball**](https://www.powerball.com/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · EN
   Corporate VDP for lotteries with safe harbor.
@@ -371,8 +436,30 @@
 - [**PA Department of State**](https://www.dos.pa.gov/VotingElections/BEST/Pages/Responsible-Disclosure.aspx) · `RA-STBEST@pa.gov` · **Safe harbor:** Unknown
   The Pennsylvania Department of State runs a responsible disclosure program for its election security site.
 
+- [**Polk County, Oregon**](https://www.polkcountyor.gov/704/Vulnerability-Disclosure-Policy) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Explicit · EN
+  Reports are handled with the EI-ISAC. The policy asks researchers not to send sensitive information by email.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Polk County will not recommend or pursue legal action related to your research."
+
+  </details>
+
+- [**Port Lavaca Police Department (Texas)**](https://www.portlavaca.gov/365/Vulnerability-Disclosure-Program) · `kneal@portlavaca.org` · **Safe harbor:** Explicit · EN
+  Testing of CJIS-connected systems requires prior written authorization from the Department.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "The Port Lavaca Police Department will not pursue legal action against individuals who: Engage in authorized security research under this policy"
+
+  </details>
+
+- [**Seadrift Police Department (Texas)**](https://www.seadrifttx.org/1291/Vulnerability-Disclosure-Policy-VDP) · `seadrift@seadrifttx.org` · **Safe harbor:** None · EN
+  The policy covers systems that process Criminal Justice Information and asks reporters to act in good faith and comply with applicable laws.
+
 - [**Seattle**](https://www.seattle.gov/tech/data-privacy/information-security) · **Safe harbor:** None · EN
   Open to international researchers. Ack ≤3 workdays; scope *.seattle.gov.
+
+- [**Seneca County Board of Elections (Ohio)**](https://www.boe.ohio.gov/seneca/c/pdf/SenecaCoVDP.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Unknown · EN
+  Scope is www.boe.ohio.gov/seneca and its subdomains, excluding email addresses.
 
 - [**South Carolina Election Commission**](https://scvotes.gov/resources/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · EN
   Election commission VDP coordinated via EI-ISAC.
@@ -392,6 +479,22 @@
 
 - [**TJHSST**](https://tjhsst.edu/security/policy.txt) · `security@tjhsst.edu` · **Safe harbor:** Unknown
   Thomas Jefferson High School for Science and Technology is a public magnet school in Virginia with a security policy.
+
+- [**Town of Chemung, New York**](https://townofchemung.gov/post.php?pid=376) · `security@zehr.net` · **Safe harbor:** Explicit · EN
+  The policy is hosted on the town website and administered through its website vendor, Zehr.net.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against individuals who report vulnerabilities in good faith and in accordance with this policy."
+
+  </details>
+
+- [**Town of Erin, New York**](https://townoferinny.gov/post.php?pid=42) · `security@zehr.net` · **Safe harbor:** Explicit · EN
+  The policy is hosted on the town website and administered through its website vendor, Zehr.net.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against individuals who report vulnerabilities in good faith and in accordance with this policy."
+
+  </details>
 
 - [**Town of Hampden, Maine**](https://www.hampdenmaine.gov/security) · **Safe harbor:** Explicit · EN
   Open to international researchers. Small municipal site; acknowledgment within 3 to 5 workdays.
@@ -415,6 +518,20 @@
 - [**UMMC**](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) · `security-reports@umc.edu` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Acknowledgment + possible coordinated summary; healthcare; extra care with patient data.
 
+- [**Union County Board of Elections (Ohio)**](https://www.unioncountyohio.gov/media/Agencies/Board%20of%20Elections/VDP%20participant%20policy%20final%20082022.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Explicit · EN
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Union County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
+
+- [**Village of Wheeling, Illinois**](https://www.wheelingil.gov/2367/Report-a-Vulnerability-VDP) · `vulnerability@wheelingil.gov` · **Safe harbor:** Explicit · EN
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and the Village of Wheeling will not recommend or pursue legal action related to your research."
+
+  </details>
+
 - [**Wayne County Board of Elections**](https://www.waynecountyoh.gov/vulnerability/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. EI-ISAC process credit, no HoF; ack ≤1 workday, validation ≤5 workdays, pseudonyms allowed; voter data; minimal PoC only.
   <details><summary>Safe harbor quote</summary>
@@ -423,23 +540,53 @@
 
   </details>
 
-### Passive reporting channels (13)
+### Passive reporting channels (43)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Open to international researchers. votebrevard.gov security.txt; election systems, passive findings only.
 - [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Open to international researchers. champaigncountyil.gov security.txt; read live before use.
+- [**City of Burton, Michigan**](https://burtonmi.gov/.well-known/security.txt) (`webmaster@burtonmi.gov`, EN) - security.txt lists the city website webmaster as contact; a second Contact line is malformed. No policy page.
+- [**City of Canton, Ohio**](https://www.cantonohio.gov/.well-known/security.txt) (`siteowner@cantonohio.gov`, EN)
+- [**City of Cape Coral, Florida**](https://www.capecoral.gov/departments/information_technology_services/security.php) (`infosec@capecoral.gov`, EN) - The page gives reporting guidelines and asks reporters not to publicize issues before remediation, but does not state a testing scope or safe harbor.
+- [**City of Carey, Ohio**](https://careyohio.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - PGP-signed security.txt lists the security contact of the city's website provider, Muni-Link; no public policy page.
+- [**City of El Paso, Texas**](https://www.elpasotexas.gov/.well-known/security.txt) (`security@elpasotexas.gov`, EN) - The security.txt file lists a security email, a PGP key and a policy URL (https://www.elpasotexas.gov/disclosure) that.
+- [**City of Ojai, California**](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) (`security@ojai.ca.gov`, EN) - The page provides an email reporting channel but does not publish a testing scope or authorization statement.
+- [**City of Santa Ana, California**](https://santa-ana.org/.well-known/security.txt) (EN) - The security.txt file lists a contact URL on the City's website vendor (proudcity.com/report-vulnerability) rather than a City-hosted policy; no policy page is published on santa-ana.org.
+- [**Clackamas County, Oregon**](https://clackamas.us/.well-known/security.txt) (`vulnerabilitymanagement@clackamas.us`, EN) - The security.txt file lists a vulnerability management contact and no policy page.
 - [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Open to international researchers. douglascountyor.gov security.txt; read live before use.
+- [**Emergency Medical Services Authority (EMSA), Oklahoma**](https://emsaok.gov/.well-known/security.txt) (`security@emsa.net`, EN)
+- [**Gwinnett County, Georgia**](https://www.gwinnettcounty.com/.well-known/security.txt) (`securitycontact@gwinnettcounty.com`, EN) - The security.txt file states Testing-Consent: None and says its existence does not imply consent to perform security tests against www.gwinnettcounty.com.
+- [**Hawaii Department of Transportation**](https://hidot.hawaii.gov/security-txt/) (`dotadmin_vulnerabilityresponse@hawaii.gov`, EN) - The published security.txt expired on 2024-12-31 and lists only an email contact.
+- [**Hocking County, Ohio**](https://hocking.oh.gov/.well-known/security.txt) (`pcsupport@hocking.oh.gov`, EN) - The security.txt expired on 2025-05-31 and lists only an email contact.
 - [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Open to international researchers. Passive reporting channel without explicit testing authorization.
+- [**Indiana Cybersecurity Hub**](https://www.in.gov/cybersecurity/report-a-cyber-incident/) (EN) - Incident-reporting guidance page: counties, municipalities, townships, school corporations and other local entities must report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery.
 - [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Open to international researchers. ironwoodmi.gov security.txt; read live before use.
+- [**Kent County, Delaware**](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) (EN) - The page hosts a digital content vulnerability reporting form.
+- [**Mississippi Department of Information Technology Services (ITS)**](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) (EN) - Enterprise cybersecurity incident report form; state agencies must report by the close of the next business day. Governing authorities may voluntarily participate.
+- [**New Mexico Department of Information Technology, Office of Cybersecurity**](https://www.doit.nm.gov/programs/cybersecurity) (`NMCYBER@CYBER.NM.GOV`, EN) - Statewide Office of Cybersecurity publishes an incident hotline (833-42-CYBER) and email for incident reporting under CISO Order 2025-01; agencies and political subdivisions must report incidents.
 - [**North Carolina statewide VDP standard**](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) (EN) - Open to international researchers. 2025 standard requires every state agency to run a VDP that will not pursue legal action for good-faith compliance; find and confirm the target agency's own disclosure first (permission-first)
+- [**North Riverside Police Department (Illinois)**](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) (`security@northriverside-il.org`, EN) - The Department welcomes good-faith research and authorizes reporting through its channel, but does not state a legal safe harbor.
 - [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Open to international researchers. ocbssnj.gov security.txt; sensitive social-services data, passive findings only.
+- [**Ohio Department of Job and Family Services**](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) (EN) - Public vulnerability report form; no sign-in required and email contact is optional. No published scope or safe-harbor statement.
+- [**Palos Heights Police Department (Illinois)**](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) (EN) - The Police Department offers a vulnerability reporting form but the page does not state a testing scope or safe harbor.
 - [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Open to international researchers. piercecolo.gov security.txt; read live before use.
 - [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Open to international researchers. security.txt channel (partially verified; confirm live)
+- [**State of California, Department of Technology**](https://www.ca.gov/.well-known/security.txt) (`cagov-website-info@state.ca.gov`, EN) - security.txt on the state portal lists the CA.gov website contact and points to the SIMM 5300 policy index; the state's active VDP is hosted on Bugcrowd, so only this official contact channel is listed.
+- [**State of Iowa**](https://iowa.gov/.well-known/security.txt) (`soc@iowa.gov`, EN) - The security.txt expired on 2025-12-10. It lists a SOC email and a web form as contacts.
+- [**State of Rhode Island (RI.gov security.txt)**](https://health.ri.gov/.well-known/security.txt) (EN) - The security.txt on the Rhode Island Department of Health site points to the statewide ETSS contact page and a RI.gov policy search.
 - [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN) - Open to international researchers. stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use.
+- [**Texas Comptroller of Public Accounts**](https://comptroller.texas.gov/about/policies/security.php) (`Report.Vulnerable@cpa.texas.gov`, EN) - The page provides an email channel for vulnerability reports but does not publish a testing scope or authorization statement.
+- [**Town of Apex, North Carolina**](https://apexnc.gov/.well-known/security.txt) (`fernando.guzman@apexnc.org`, EN) - security.txt lists a Town staff email as the security contact; no public policy or testing rules are linked.
+- [**Town of Dagsboro, Delaware**](https://dagsboro.delaware.gov/.well-known/security.txt) (EN) - The security.txt points to the State of Delaware responsible disclosure form.
+- [**Town of Georgetown, Delaware**](https://www.georgetowndel.com/vulnerability-disclosure-reporting.htm) (`info@georgetowndel.com`, EN) - The town asks reporters not to share or publicize vulnerabilities they find.
 - [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN) - Open to international researchers. islipny.gov security.txt; read live before use.
 - [**TxDMV**](https://www.txdmv.gov/about-us) (EN) - Open to international researchers. Open the live page in a browser to obtain the Security Office email.
+- [**Utah Cyber Center**](https://cybercenter.utah.gov/Report-a-Breach) (EN) - Breach-notification form for Utah government entities, local education agencies and non-government entities; completing it satisfies statutory notification to the Attorney General and Cyber Center.
+- [**Village of Ada, Ohio**](https://adaoh.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - PGP-signed security.txt lists the security contact of the village's website provider, Muni-Link; no public policy page.
+- [**Washington Secretary of State**](https://sos.wa.gov/.well-known/security.txt) (`cybersecurity@sos.wa.gov`, EN) - The security.txt file lists a security contact and an expiry date but no policy page.
+- [**Wisconsin Lottery**](https://wilottery.com/.well-known/security.txt) (`wilotterydev@wisconsin.gov`, EN) - The security.txt file gives a development contact and the Lottery contact page; no disclosure policy is referenced.
 - [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Open to international researchers. zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry.
 
 ## Companies & platforms (193)
@@ -1230,7 +1377,7 @@
 - [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA publishes only a security.txt naming cybersecurity@cava.com as its security contact in English, with no disclosure policy text or reward offer.
 - [**ElementK12**](https://www.elementk12.com/security) (`security@elementk12.com`, EN) - Permission-first; passive findings only; K-12 edtech vendor.
 
-## Universities & institutions (13)
+## Universities & institutions (18)
 
 - [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · `InformationSecurity@drexel.edu` · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN
   CISO letter + HoF for validated high-risk findings; XSS/clickjacking no longer credited.
@@ -1279,13 +1426,18 @@
 
   </details>
 
-### Passive reporting channels (4)
+### Passive reporting channels (9)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Duke University**](https://security.duke.edu/policies/responsible-disclosure/) (EN) - Written permission required for scanning.
+- [**Eastern Illinois University**](https://www.eiu.edu/.well-known/security.txt) (`securitytxt@eiu.edu`, EN) - The security.txt file lists a security contact address and no policy page.
 - [**Georgia Tech**](https://policylibrary.gatech.edu/book/export/html/1939) (EN) - Permission first.
+- [**Sam Houston State University**](https://www.shsu.edu/.well-known/security.txt) (`infosec@shsu.edu`, EN) - The security.txt file points to the IT security incident-reporting page.
+- [**Stanford University**](https://uit.stanford.edu/security/vulnerability-disclosure) (`vulnerability-disclosure@lists.stanford.edu`, EN) - The page states the Vulnerability Disclosure Program is not an invitation to scan Stanford's network or systems. Safe harbor applies to research conducted within the terms of the program. **Restriction:** Written permission from the system and network owners is required before actively scanning Stanford systems..
+- [**Texas State University**](https://www.txstate.edu/.well-known/security.txt) (`infosecurity@txstate.edu`, EN) - The security.txt file points to the university information security incident page.
+- [**University of California, Santa Cruz**](https://www.ucsc.edu/.well-known/security.txt) (`raknight@ucsc.edu`, EN) - The security.txt file lists three UCSC contact addresses (raknight@ucsc.edu, jchafin@ucsc.edu, ttran34@ucsc.edu) without a policy page.
 - [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned.
 - [**UT Austin**](https://security.utexas.edu/hall-of-fame) (`security@utexas.edu`, EN) - Very active Hall of Fame since 2021; contact security before testing.
 

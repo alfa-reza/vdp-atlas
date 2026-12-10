@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**8 active VDPs/bounties** · **4 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (9)](#companies--platforms-9)
+**8 active VDPs/bounties** · **5 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10)
 
 ## National government (2)
 
@@ -23,7 +23,7 @@
 
 - [**İstanbul Büyükşehir Belediyesi (İBB)**](https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/) (TR) - Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only; do not test.
 
-## Companies & platforms (9)
+## Companies & platforms (10)
 
 - [**Akçansa**](https://www.akcansa.com.tr/security-policy/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · TR/EN
   Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated.
@@ -74,11 +74,12 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Dream Games**](https://www.dreamgames.com) (`cybersecurity@dreamgames.com`, EN/TR) - security.txt publishes a cybersecurity contact email only; no policy, scope or safe-harbour statement is published.
 - [**Milli Piyango / Sisal Şans**](https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi) (TR) - National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no safe harbor stated. Passive reporting channel only.
 
 ---

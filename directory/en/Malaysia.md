@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **11 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (2)](#universities--institutions-2)
+**7 active VDPs/bounties** · **12 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (6)
 
@@ -20,13 +20,14 @@
 - [**JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting**](https://www.jmg.gov.my/en/csirt.html) (`helpdesk@jmg.gov.my`, EN/MS) - Incidents involving JMG systems, accounts, websites and apps are reported to helpdesk@jmg.gov.my. No vulnerability disclosure terms, safe harbor, HoF or reward are stated; this is an incident-response contact.
 - [**NACSA (National Cyber Security Agency) cyber security incident reporting**](https://www.nacsa.gov.my/incident_report_csirt.php) (EN) - Official incident report form of Malaysia's National Cyber Security Agency (NACSA) for non-NCII agencies; NCII agencies must report through the NC4 Portal. The site Security Policy states that attempts to break into or hack the portal are prohibited and an offence under the Computer Crimes Act 1997, so no testing authorisation is claimed.
 
-## Subnational governments (3)
+## Subnational governments (4)
 
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)**](https://www.pahang.gov.my/sukpahang.php/pages/view/398) (`csirt@pahang.gov.my`, MS) - Cyber Security Incident Response Team of the Pahang state government. Incident reports are emailed to csirt@pahang.gov.my and recorded in the state ICT security system at cert.pahang.gov.my. No vulnerability disclosure policy or safe-harbor statement is published.
 - [**CyberSarawak Helpdesk incident reporting**](https://www.cybersarawak.gov.my/web/subpage/online_form/1) (`cybersecurity@sma.gov.my`, EN) - CyberSarawak Helpdesk incident report form run by the Sarawak Multimedia Authority (SMA) Cyber Security Unit under the Sarawak state government; the form includes 'Vulnerabilities Report' among the incident types. No safe-harbour or testing authorisation is stated.
 - [**Sabah DAVETSA**](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) (`dvsskie@sabah.gov.my`, EN/MS) - Passive findings only.
 - [**sgCSIRT (Sabah Government Cyber Security Incident Response Team)**](https://sgcsirt.org/?view=about) (`Keselamatan.JTDI@sabah.gov.my`, EN/MS) - Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward.

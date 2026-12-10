@@ -2,16 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (2)](#universitas--institusi-2)
+**9 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (4)
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
+- [**IMDA Cyber Security Vulnerability Reporting (CSVR) Guide**](https://www.imda.gov.sg/regulations-and-licensing-listing/cyber-security-vulnerability-reporting--csvr--guide) (`ISG_CERT@imda.gov.sg`, EN) - IMDA mengoordinasikan laporan kerentanan pada aplikasi dan jaringan publik milik penyedia layanan telekomunikasi, penyiaran, media cetak dan pos di Singapura. Laporan dikirim via email ke ISG_CERT@imda.gov.sg dengan awalan subjek [CSVR], opsional terenkripsi PGP dengan kunci di halaman. IMDA menyatakan tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata atau pidana.
+- [**Maritime and Port Authority of Singapore - OCEANS-X Report Vulnerability**](https://oceans-x.mpa.gov.sg/report-vulnerability) (`OCEANS-X@mpa.gov.sg`, EN) - Halaman Report Vulnerability layanan data maritim OCEANS-X milik MPA. Halaman berterima kasih atas pengungkapan bertanggung jawab dan meminta kerentanan dikirim via email ke OCEANS-X@mpa.gov.sg. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 - [**SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure**](https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-) (`SINGCERT@csa.gov.sg`, EN) - Kanal koordinasi CSIRT nasional Singapura. SingCERT mengonfirmasi laporan dalam 5 hari kerja dan dapat memberikan ID CVE. Kebijakan ini tidak memberi imbalan dan menyatakan tidak memberikan perlindungan dari tanggung jawab hukum. **Batasan:** Laporkan lebih dulu ke pemilik sistem; SingCERT hanya berkoordinasi bila pemilik tidak dapat dihubungi. Bila memungkinkan, minta izin pemilik sebelum melakukan pengujian..
 
 ## Perusahaan & platform (12)

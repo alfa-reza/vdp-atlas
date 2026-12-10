@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (1)](#universitas--institusi-1)
+**9 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (3)
 
@@ -17,10 +17,17 @@
 - [**Financial Information Sharing and Analysis Center (F-ISAC Taiwan)**](https://www.fisac.tw/) (`notice@fisac.tw`, ZH/EN) - Didirikan oleh Komisi Pengawas Keuangan Taiwan pada 2017, F-ISAC berbagi intelijen ancaman siber dengan lembaga keuangan anggota dari sektor perbankan, sekuritas, dan asuransi. Kontak publiknya service@fisac.tw dan kotak surat berbagi intelijen/pelaporan notice@fisac.tw.
 - [**TANet CERT**](https://info.cert.tanet.edu.tw/) (`service@cert.tanet.edu.tw`) - CERT jaringan pendidikan yang meneruskan alert TWCERT/CC ke kampus; laporkan temuan situs kampus ke kampus terkait dan minta balasan tertulis.
 
-## Pemerintah daerah (1)
+## Pemerintah daerah (2)
 
 - [**HITCON ZeroDay**](https://zeroday.hitcon.org) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ZH
   Perantara tepercaya situs pemerintah termasuk kota; publikasi terbuka + ID ZD-xxxx; kompetisi tinggi.
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)**](https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE) (ZH) - Halaman kontak resmi tim keamanan siber Pemerintah Kota Taipei; dapat dihubungi melalui hotline 1999 atau 02-27208889 (ekstensi pusat keamanan 51501). Hanya pelaporan insiden internal, tidak ada saluran publik untuk melaporkan kerentanan.
 
 ## Perusahaan & platform (10)
 

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (3)](#perusahaan--platform-3)
+**4 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 
 ## Pemerintah pusat (2)
 
@@ -16,7 +16,7 @@
 
 - [**Tel Aviv-Yafo & Jerusalem via INCD 119**](https://www.gov.il/he/service/cyber-event-report) (HE) - 24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il.
 
-## Perusahaan & platform (3)
+## Perusahaan & platform (5)
 
 - [**7IT Solutions**](https://7it.co.il/security/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terima kasih bernama setelah perbaikan; laporan singkat diterima.
@@ -31,6 +31,14 @@
 
 - [**Walla! Communication**](https://apps.walla.co.il/.well-known/security.txt) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · EN/HE
   File security.txt Walla yang aktif di jalur .well-known yang diperbaiki menyatakan WE PAY BUG BOUNTY, memberikan support@walla.net.il sebagai kontak dengan bahasa pilihan en dan he, dan mencantumkan nama peneliti terdahulu dalam hall of fame, tanpa teks safe harbor.
+
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Fiverr**](https://www.fiverr.com) (`security@fiverr.com`, EN) - security.txt hanya memuat email kontak keamanan; tidak ada kebijakan atau ketentuan program yang dipublikasikan di situs.
+- [**Wix**](https://www.wix.com) (`security-report@wix.com`, EN) - security.txt di akar situs memberikan email pelaporan keamanan dan mengarah ke artikel dukungan Wix tentang pelaporan masalah keamanan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

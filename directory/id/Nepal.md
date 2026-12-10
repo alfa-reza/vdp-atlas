@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (7)](#perusahaan--platform-7)
+**9 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
 
-## Pemerintah pusat (4)
+## Pemerintah pusat (5)
 
 - [**Devs Nepal / Gurkha SDOC Security Hall of Fame**](https://gurkha.sdoc.online/security/hall-of-fame) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Papan peringkat · EN/NE
   Terbuka untuk peneliti internasional. Hall of Fame publik + leaderboard poin; didukung pemerintah (OPMCM), ±50 submission tertriase Jul 2026; siapa pun (peneliti keamanan, ethical hacker, warga biasa) boleh melaporkan; target adalah aplikasi web pmdevcore.gov.np; safe harbor tertulis (tak ada tuntutan hukum atas riset beritikad baik dalam aturan); verifikasi jalur laporan anonim secara langsung.
@@ -22,13 +22,14 @@
 
   </details>
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Nagarik App helpdesk**](https://nagarikapp.gov.np/.well-known/security.txt) (`helpdesk@nagarikapp.gov.np`) - helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP.
 - [**National Cyber Security Center (NCSC) contact channel**](https://ncsc.gov.np/contact-us/) (`info@ncsc.gov.np`, NE/EN) - NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory.
+- [**NPCERT (Information Security Response Team Nepal)**](https://npcert.org/) (`info@npcert.org`, EN) - Tim bergaya CERT nirlaba; laporan insiden diajukan melalui sistem dukungan osTicket.
 
 ## Pemerintah daerah (1)
 
@@ -39,7 +40,16 @@
 
 - [**Madhesh Province**](https://p2.gov.np/.well-known/security.txt) (NE/EN) - Satu-satunya provinsi Nepal berkontak resmi; temuan pasif saja.
 
-## Perusahaan & platform (7)
+## Perusahaan & platform (8)
+
+- [**GANGA Offensive Ops**](https://www.gangaoffensiveops.com.np/) · **Safe harbor:** Eksplisit · **Pengakuan:** Papan peringkat · **Imbalan:** Suvenir / poin (Hadiah kredit platform (CR), hingga 2.000 CR; tidak disebutkan pembayaran tunai.) · EN
+  22 aset dalam cakupan; pengiriman publik anonim tanpa autentikasi; selaras ISO/IEC 29147.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Good-faith research within program scope is legally protected under ISO/IEC 29147 coordinated disclosure."
+  - **Formulir laporan:** https://www.gangaoffensiveops.com.np/bug-report/
+
+  </details>
 
 - [**Khepee**](https://khepee.com) · `security@khepee.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Platform infrastruktur pinjaman yang dijalankan Lacspace Corporation di Kathmandu, Nepal. Laporkan ke security@khepee.com; kebijakan menyatakan safe harbour secara eksplisit, meminta penguji menggunakan lingkungan uji alih-alih data produksi, dan menyebut belum ada bounty berbayar saat ini.

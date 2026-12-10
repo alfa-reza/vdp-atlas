@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**12 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Perusahaan & platform (10)](#perusahaan--platform-10)
+**12 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (10)](#perusahaan--platform-10)
 
 ## Pemerintah pusat (5)
 
@@ -30,6 +30,16 @@
 - [**aeCERT / TDRA**](https://tdra.gov.ae/en/Services/report-a-cyber-incident) (EN/AR) - AeCERT adalah tim tanggap darurat komputer nasional UEA yang dijalankan TDRA dan menawarkan remediasi insiden, analisis IoC, serta bantuan penurunan situs web penipuan atau berbahaya. Insiden dilaporkan melalui portal digital TDRA dengan UAE Pass, atau dengan menelepon 800 12. Layanan daring ini ditujukan untuk entitas pemerintah, dan tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah yang dipublikasikan di halaman yang dibaca. **Batasan:** Layanan respons insiden siber ini hanya untuk entitas pemerintah dan memerlukan login UAE Pass..
 - [**General Commercial Gaming Regulatory Authority (GCGRA)**](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) (`security@gcgra.gov.ae`, EN/AR) - Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan.
 - [**General Secretariat of the NAMLCFTPFC (UAE)**](https://namlcftc.gov.ae/.well-known/security.txt) (`INFO@AMLCTF.GOV.AE`, EN/AR) - security.txt milik sekretariat Komite Nasional Anti-Pencucian Uang dan Pendanaan Terorisme UEA mengarah ke INFO@AMLCTF.GOV.AE dan mencantumkan kebijakan privasi situs sebagai kebijakannya. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan.
+
+## Pemerintah daerah (2)
+
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Abu Dhabi Police - Aman Service**](https://www.adpolice.gov.ae/en/ContactUs) (`aman@adpolice.gov.ae`, EN/AR) - Halaman kontak resmi mencantumkan Layanan Aman (telepon 8002626, aman@adpolice.gov.ae) untuk laporan keamanan dan kejahatan siber. Ini adalah saluran pelaporan insiden, bukan program pengujian kerentanan resmi.
+- [**Dubai Electronic Security Center (DESC) - Incident Reporting**](https://www.desc.gov.ae/incident-reporting/) (EN/AR) - Halaman pelaporan insiden Pemerintah Dubai. Kejahatan siber dilaporkan ke portal eCrime Kepolisian Dubai di ecrimehub.gov.ae; tidak ada cakupan pengujian kerentanan atau safe harbour. Portal itu sendiri tidak dapat dibuka oleh pemeriksa ini.
 
 ## Perusahaan & platform (10)
 

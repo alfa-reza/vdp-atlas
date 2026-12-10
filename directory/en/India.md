@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**68 active VDPs/bounties** · **16 passive channels** · [National government (4)](#national-government-4) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (69)](#companies--platforms-69) · [Universities & institutions (1)](#universities--institutions-1)
+**68 active VDPs/bounties** · **21 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (69)](#companies--platforms-69) · [Universities & institutions (1)](#universities--institutions-1)
 
-## National government (4)
+## National government (5)
 
 - [**CERT-In**](https://www.cert-in.org.in/PDF/Vul_Report.pdf) · `info@cert-in.org.in` · **Safe harbor:** Unknown
   Indian national computer emergency response team with a vulnerability reporting process.
@@ -12,15 +12,16 @@
 - [**NIXI (National Internet Exchange of India)**](https://nixi.in/.well-known/security.txt) · `itadmin@nixi.in` · **Safe harbor:** Unknown · EN
   National Internet Exchange of India (MeitY-recognized section 8 company operating .in and Bharat domains) publishes a security.txt (Expires 2027-09-21) with an email reporting contact. No detailed vulnerability disclosure policy page found at verification time.
 
-### Passive reporting channels (2)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**FSSAI (Food Safety and Standards Authority of India)**](https://fssai.gov.in/.well-known/security.txt) (`cito@fssai.gov.in`, EN) - Institutional RFC 9116 security.txt of the Food Safety and Standards Authority of India with a security contact (cito@fssai.gov.in). No policy, safe harbor, hall of fame or reward stated.
+- [**National Cyber Crime Reporting Portal (cybercrime.gov.in)**](https://www.cybercrime.gov.in/) (EN) - Central government portal operated by the Ministry of Home Affairs for reporting cybercrime incidents/complaints; citizen-facing incident reporting intake, not an authorised-testing program. Does not invite good-faith security testing and has no safe-harbor statement on the page verified.
 - [**OpenForge**](https://openforge.gov.in/.well-known/security.txt) (`openforge.support@digitalindia.gov.in`, EN) - Institutional RFC 9116 security.txt of OpenForge, the Government of India open-source collaboration platform, with contact openforge.support@digitalindia.gov.in. No policy, safe harbor, hall of fame or reward stated.
 
-## Subnational governments (10)
+## Subnational governments (14)
 
 - [**HRTC Himachal Pradesh**](https://hrtchp.com/security.txt) · **Safe harbor:** None · EN
   Explicitly no monetary compensation; web + mobile booking scope; detailed qualifying list.
@@ -28,13 +29,17 @@
 - [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN/HI
   Official Acknowledgements + Policy pages exist (verify Policy text live before active testing)
 
-### Passive reporting channels (8)
+### Passive reporting channels (12)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**CERT-Kerala (CERT-K)**](https://www.eitd.kerala.gov.in/en/cert-k/) (`secy.itd@kerala.gov.in`, EN) - Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.
 - [**CSIRT Tamil Nadu (CSIRT TN)**](https://csirt.tn.gov.in/index.html) (`info.csatn@tn.gov.in`, EN) - Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.
+- [**Government of Haryana (haryana.gov.in)**](https://haryana.gov.in/) (EN/HI) - Subnational state government portal with robots.txt reachable (301 www->non-www). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
+- [**Government of Jharkhand (Jharkhand portal)**](https://jharkhand.gov.in/) (EN/HI) - Subnational state government portal with a reachable robots.txt but no verified security.txt or disclosure policy page openable server-side; flagged passive as an incidental-contact category placeholder pending a real verified intake path.
+- [**Government of Meghalaya (meghalaya.gov.in)**](https://meghalaya.gov.in/) (EN) - Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
+- [**Government of Nagaland (nagaland.gov.in)**](https://nagaland.gov.in/) (EN) - Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
 - [**MJP - Maharashtra Jeevan Pradhikaran**](https://mjp.maharashtra.gov.in/.well-known/security.txt) (`admin@mjp.gov.in`, EN) - security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target.
 - [**MP-CERT (Madhya Pradesh Computer Emergency Response Team)**](https://cert.mp.gov.in/) (`mpcert@cert.mp.gov.in`, EN) - Madhya Pradesh state CERT under the Department of Science and Technology; the contact page lists mpcert@cert.mp.gov.in for incident reporting. No published VDP terms, safe harbor, hall of fame or reward.
 - [**NIIS Nagaland (Department of Information & Public Relations)**](https://niisnagaland.in/security) (`support@niisnagaland.in`, EN) - Security policy of the Nagaland Department of Information & Public Relations platform; asks researchers to report weaknesses to support@niisnagaland.in and not to disclose them publicly until fixed. No safe harbor, hall of fame or reward.
@@ -184,7 +189,7 @@
   Bug bounty guidelines with a Google Form reporting channel and triage SLAs by severity. Public disclosure is prohibited. In scope: the Licious web application, the Android and iOS apps and Licious APIs.
   <details><summary>Policy links</summary>
 
-  - **Safe harbor quote:** "Licious commits not to pursue legal action against security researchers who conduct testing within the defined scope, avoid privacy violations and service disruption, report promptly with sufficient detail, act in good faith and comply with the disclosure policy."
+  - **Safe harbor quote:** "Licious commits not to pursue legal action against security researchers who: 1. Conduct testing within the defined scope. 2. Avoid privacy violations, data destruction, or service disruption. 3. Promptly report vulnerabilities with sufficient detail. 4. Act in good faith to avoid harm to Licious and its users. 5. Fully comply with this Disclosure Policy and all Program Terms."
   - **Submission URL:** https://docs.google.com/forms/d/e/1FAIpQLSerotlL7b2HoUZAKCkN0DOtJlbjK73leB0hqqICW5ase0MnXA/viewform
 
   </details>
@@ -210,7 +215,7 @@
   Responsible disclosure policy for *.moengage.com with a published PGP key, acknowledgement within 24 hours and triage in 3 business days. The policy forbids public disclosure of reported issues even after they are fixed.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "MoEngage states that research conducted in good faith and in compliance with the policy is authorised and that it will not pursue legal action for such research."
+  - **Safe harbor quote:** "MoEngage considers research conducted under this policy to be authorized and protected. We will not initiate legal action against you if you: Conduct research in good faith and in compliance with this policy. Report the vulnerability to us without making it public. Do not compromise the privacy or safety of our customers or the operation of our services."
 
   </details>
 

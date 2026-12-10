@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**10 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (1)](#universitas--institusi-1)
+**13 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Perusahaan & platform (13)](#perusahaan--platform-13) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (6)
 
@@ -20,7 +20,7 @@
 - [**ldtax**](https://ldtax.gov.bd/.well-known/security.txt) (BN/EN) - Layanan pajak tanah; kontak Gmail pengembang; temuan pasif saja; data warga; ekstra hati-hati.
 - [**National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)**](https://ncsa.gov.bd/) (BN/EN) - Badan Keamanan Siber Nasional (penerus Badan Keamanan Digital) mengoperasikan Sistem Pelaporan Insiden Siber (CIRS) di report.ncsa.gov.bd, yang diluncurkan pada 4 Agustus 2026 untuk melaporkan insiden siber. Ini adalah saluran pelaporan insiden, bukan program pengungkapan kerentanan atau bug bounty. Situs lembaga ini memblokir sebagian jaringan datacenter, tetapi layanan CIRS ditautkan dari beranda resmi NCSA.
 
-## Perusahaan & platform (10)
+## Perusahaan & platform (13)
 
 - [**AIHR BD**](https://aihrbd.com/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · EN
   HoF + kredit advisory; ack 24 jam; permukaan auth/billing/API multi-tenant.
@@ -43,6 +43,14 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "If you make a good-faith effort to comply with this policy during your research, we will not pursue legal action."
+
+  </details>
+
+- [**GSMTEL Bangladesh**](https://gsmtel.com.bd/) · `support@gsmtel.com.bd` · **Safe harbor:** Eksplisit · EN
+  Laporkan ke support@gsmtel.com.bd dengan subjek '[SECURITY DISCLOSURE]'. Uji hanya dengan akun milik sendiri; dilarang DoS, brute-force, rekayasa sosial, atau scraping massal.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "GSMTEL will acknowledge valid reports promptly, investigate and patch confirmed issues on priority, and refrain from legal action against researchers who follow this policy in good faith and allow reasonable remediation time before public disclosure."
 
   </details>
 
@@ -76,6 +84,9 @@
 
   </details>
 
+- [**Ucare**](https://ucare.com.bd/) · `it-security@ucare.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat · EN
+  Tidak ada hadiah uang, tetapi sertifikat penghargaan ditawarkan; daftar Kontributor dipublikasikan. Tidak ada pernyataan safe harbor eksplisit.
+
 - [**ZeroDay Test**](https://www.zerodaytest.com/contact) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame global; "we will not take any legal action" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah.
   <details><summary>Kutipan safe harbor</summary>
@@ -84,14 +95,23 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Grameenphone**](https://www.grameenphone.com/.well-known/security.txt) (`informationsecurity@grameenphone.com`, EN) - security.txt sesuai RFC 9116 dengan kontak keamanan informasi khusus. Tanggal Expires (2025-12-29) sudah lewat sehingga berkas ini kedaluwarsa, tetapi masih disajikan secara aktif.
+- [**SYSSOLUTION**](https://syssolution.com.bd/) (`security@syssolution.net`, EN) - Kebijakan keamanan mencakup bagian pengungkapan bertanggung jawab: laporan dikonfirmasi dalam 2 hari kerja dan dikoordinasikan. Tidak ada bug bounty berbayar.
 
-## Universitas & institusi (1)
+## Universitas & institusi (2)
+
+- [**NUSAIFA IT**](https://nusaifait.edu.bd/) · `info.nusaifaitbd@gmail.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Kirim email dengan subjek SECURITY; kredit diberikan kepada pelapor yang ingin disebutkan namanya. Jangan mengakses atau menghapus data institusi.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue legal action against good-faith security research"
+
+  </details>
 
 ### Kontak pelaporan pasif (1)
 

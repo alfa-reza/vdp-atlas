@@ -2,15 +2,31 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **3 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (2)](#universities--institutions-2)
+**10 active VDPs/bounties** · **22 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (21)](#subnational-governments-21) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (3)](#universities--institutions-3)
 
-## Subnational governments (3)
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CERT-SE (Swedish national CERT)**](https://www.cert.se/) (`cert@cert.se`, SV/EN)
+
+## Subnational governments (21)
 
 - [**City of Stockholm**](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) · `security@stockholm.se` · **Safe harbor:** Explicit · SV
   Official "Rapportera säkerhetsbrister" page (updated 2025-11-13): written commitment to take no legal action for good-faith reporting without damage; anonymous reports accepted; scope = city websites; no HoF.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Vi kommer inte att vidta några rättsliga åtgärder mot dig som rapporterar i god tro och utan att orsaka skada."
+
+  </details>
+
+- [**Sotenäs kommun**](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) · `info@sotenas.se` · **Safe harbor:** Explicit · SV/EN
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Vi vidtar inga rättsliga åtgärder mot dig som följer denna policy och agerar ansvarsfullt."
 
   </details>
 
@@ -22,12 +38,29 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (18)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Alingsås kommun**](https://www.alingsas.se/) (`it@alingsas.se`, SV) - The security.txt is past its Expires date (2026-09-30) but is still published at alingsas.se/security.txt.
 - [**Göteborgs Stad**](https://goteborg.se/.well-known/security.txt) (`it-sak-soc@intraservice.goteborg.se`, EN/SV) - Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.
+- [**Helsingborgs stad**](https://helsingborg.se/) (`wpadmin@helsingborg.se`, SV)
+- [**Karlskrona kommun**](https://www.karlskrona.se/) (`csirt@karlskrona.se`, SV/EN)
+- [**Partille kommun**](https://www.partille.se/) (`kommunikation@partille.se`, SV)
+- [**Region Gävleborg**](https://regiongavleborg.se/) (`itsakerhet@regiongavleborg.se`, SV/EN)
+- [**Region Jämtland Härjedalen**](https://regionjh.se/) (`itsakerhet@regionjh.se`, SV/EN)
+- [**Region Kalmar län**](https://regionkalmar.se/) (`security@regionkalmar.se`, SV/EN)
+- [**Region Kronoberg**](https://regionkronoberg.se/) (`security@regionkronoberg.se`, SV/EN)
+- [**Region Stockholm**](https://regionstockholm.se/) (`externwebb@regionstockholm.se`, SV/EN)
+- [**Region Sörmland**](https://regionsormland.se/) (`security@regionsormland.se`, SV/EN)
+- [**Region Uppsala**](https://regionuppsala.se/) (`itsakerhet@regionuppsala.se`, SV/EN)
+- [**Region Västerbotten**](https://regionvasterbotten.se/) (`security@regionvasterbotten.se`, SV/EN) - The Contact line in security.txt is written without a mailto: prefix. The file is PGP-signed.
+- [**Region Östergötland**](https://regionostergotland.se/) (`security@regionostergotland.se`, SV/EN)
+- [**Skövde kommun**](https://www.skovde.se/) (`webb@skovde.se`, SV/EN)
+- [**Sunne kommun**](https://sunne.se/) (`cert@sunne.se`, SV/EN)
+- [**Södertälje kommun**](https://www.sodertalje.se/) (`kommunikation@sodertalje.se`, SV)
+- [**Trollhättans stad**](https://www.trollhattan.se/) (`sakerhet@trollhattan.se`, SV/EN)
 
 ## Companies & platforms (7)
 
@@ -57,13 +90,14 @@
 - [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form.
 
-## Universities & institutions (2)
+## Universities & institutions (3)
 
-### Passive reporting channels (2)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Karlstads universitet**](https://kau.se/) (`abuse@kau.se`, SV/EN) - The security.txt is past its Expires date (2026-06-04) but is still published.
 - [**KTH Royal Institute of Technology**](https://www.kth.se/.well-known/security.txt) (`abuse@kth.se`, EN/SV) - security.txt contact abuse@kth.se (expires 31 Dec 2026)
 - [**Lund University**](https://www.lunduniversity.lu.se/.well-known/security.txt) (`abuse@lu.se`, EN/SV) - security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)
 

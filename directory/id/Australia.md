@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**32 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (23)](#perusahaan--platform-23) · [Universitas & institusi (4)](#universitas--institusi-4)
+**37 VDP & bounty aktif** · **22 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (15)](#pemerintah-daerah-15) · [Perusahaan & platform (34)](#perusahaan--platform-34) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah pusat (6)
 
@@ -22,13 +22,24 @@
 - [**Department of the Treasury (Australia)**](https://treasury.gov.au/.well-known/security.txt) (`itsecurity@treasury.gov.au`, EN) - security.txt Perbendaharaan Pemerintah Australia mencantumkan itsecurity@treasury.gov.au sebagai kontak. Tanggal kedaluwarsa (2026-06-30) sudah lewat saat penelitian, jadi kontaknya mungkin tidak lagi aktif.
 - [**Services Australia (myGov, Centrelink, Medicare, Child Support)**](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) (`public.disclosure@servicesaustralia.gov.au`, EN) - Kebijakan Pengungkapan Risiko Sistem Keamanan Siber untuk Centrelink, Medicare, Child Support, dan myGov. Laporan dikirim ke public.disclosure@servicesaustralia.gov.au; halaman ini menjanjikan konfirmasi dalam 5 hari kerja, balasan dalam 21 hari kerja bila risiko terkonfirmasi, kredit publik yang bersifat opsional, dan menyatakan tidak ada kompensasi. **Batasan:** Kebijakan ini tidak mengizinkan pengujian terhadap sistem Services Australia. Potensi risiko dilaporkan lewat email tanpa melakukan pengujian atau mencoba mengakses sistem..
 
-## Pemerintah daerah (10)
+## Pemerintah daerah (15)
 
 - [**ACT Government VDP**](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor.
 
 - [**CEnet Limited**](https://cenet.catholic.edu.au/vulnerabilitydisclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Pengakuan dijanjikan, daftar kosong; email izin dulu.
+
+- [**City of Stirling**](https://www.stirling.wa.gov.au/privacy) · `cybersecurity@stirling.wa.gov.au` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Proses Pengungkapan Kerentanan dipublikasikan di halaman privasi dewan. Cakupan stirling.wa.gov.au dan subdomainnya serta stirling.net.au. Laporan hanya dalam bahasa Inggris. Tidak ada kompensasi.
+
+- [**Department of Education (Western Australia)**](https://www.education.wa.edu.au/en/website-security) · **Safe harbor:** Tidak ada · EN
+  Mendorong peneliti melaporkan kerentanan pada empat situs dalam cakupan melalui formulir resmi. Tidak ada kompensasi. Tidak ada pernyataan safe harbour yang dipublikasikan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.education.wa.edu.au/web/form/submit/-/form/pws/website-vulnerability-report
+
+  </details>
 
 - [**Queensland**](https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Tanpa tindakan hukum untuk riset good-faith yang patuh; kontak ≤3 hari kerja.
@@ -38,6 +49,14 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "We will not take legal action against security researchers acting in good faith in relation to the discovery and reporting of a potential security vulnerability."
+
+  </details>
+
+- [**Service NSW**](https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Mencakup aset milik Service NSW termasuk situs service.nsw.gov.au dan aplikasi Service NSW. Formulir pengiriman di situs resmi; daftar pengakuan dipublikasikan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures/report-a-security-vulnerability
 
   </details>
 
@@ -64,7 +83,18 @@
 - [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit penemu; ack ≤5 hari; scope transportasi luas.
 
-## Perusahaan & platform (23)
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**City of Bendigo (Greater Bendigo City Council)**](https://www.bendigo.vic.gov.au) (`vulnerability@bendigo.vic.gov.au`, EN) - security.txt memuat alamat email pelaporan kerentanan untuk dewan kota. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour.
+- [**Lake Macquarie City Council**](https://security.lakemac.com.au) (EN) - security.txt mengarah ke formulir 'Bug or vulnerability report' di security.lakemac.com.au. Formulir memerlukan JavaScript, sehingga ketentuannya tidak dapat dibaca; tidak ada halaman kebijakan.
+
+## Perusahaan & platform (34)
+
+- [**Airwallex**](https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules) · `bugbounty@airwallex.com` · **Safe harbor:** Tidak ada · **Imbalan:** Imbalan opsional (Hadiah uang sesuai kebijakan panel hadiah; jumlahnya bervariasi menurut tingkat keparahan dan orisinalitas.) · EN
+  Cakupan pada dasarnya semua layanan web milik Airwallex di *.airwallex.com yang menangani data pengguna sensitif. Pemindai otomatis, DoS, rekayasa sosial, dan temuan berdampak rendah yang tercantum dikecualikan.
 
 - [**Ausgrid**](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · EN
   Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik.
@@ -101,6 +131,15 @@
 
 - [**Commonwealth Bank of Australia (CommBank)**](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) · `vulnerability@cba.com.au` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Program pengungkapan kerentanan yang diterbitkan sendiri. Laporan dikirim lewat email ke vulnerability@cba.com.au (tersedia kunci PGP). Halaman ini memuat daftar aktivitas riset yang dilarang dan menyatakan CommBank tidak melepaskan haknya; mereka berterima kasih tetapi tidak memberi kompensasi.
+
+- [**Digital Surge**](https://www.digitalsurge.com.au/bug-bounty/) · `contact@digitalsurge.com.au` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (Hadiah dibayarkan dalam USDT di Ethereum untuk temuan valid, belum diketahui sebelumnya, dan dalam cakupan, dinilai berdasarkan keparahan dan dampak nyata.) · EN
+  Program yang dijalankan sendiri, tanpa platform. Cakupan: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au dan aplikasi iOS/Android terbaru. Uji dengan akun sendiri; laporan lewat email dengan subjek diawali 'Security report'.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "If you follow these rules in good faith, we consider your research authorised. We will not pursue or support legal action against you for it."
+  - **Tautan Hall of Fame:** https://www.digitalsurge.com.au/bug-bounty/thanks/
+
+  </details>
 
 - [**Finder**](https://www.finder.com.au/vulnerability-disclosure-policy) · `security@finder.com` · **Safe harbor:** Belum diketahui
   Kebijakan pengungkapan kerentanan situs perbandingan Australia Finder. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -154,15 +193,24 @@
 
   </details>
 
-### Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (13)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Airtasker**](https://www.airtasker.com) (`security@airtasker.com`, EN) - security.txt memuat alamat kontak keamanan. Kolom Expires sudah lewat, sehingga berkas mungkin kedaluwarsa.
+- [**Athena Home Loans**](https://www.athena.com.au) (`security@athena.com.au`, EN) - security.txt mencantumkan email keamanan dan kunci PGP; tidak ada halaman kebijakan yang dipublikasikan.
+- [**Australian Broadcasting Corporation (ABC)**](https://www.abc.net.au) (EN) - security.txt mencantumkan kontak keamanan dan Pedoman Pengungkapan Bertanggung Jawab. Halaman pedoman berada di balik tantangan bot saat diperiksa, sehingga ketentuannya tidak dapat dibaca.
 - [**Cricket Australia**](https://www.cricket.com.au/vulnerability-disclosure-program) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Register pengakuan publik (38 nama, peneliti internasional terbukti); program tidak mengizinkan pengujian aktif; laporkan temuan insidental saja atau minta izin tertulis dulu; ack ≤5 hari kerja.
 - [**Education Services Australia**](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) (EN) - Temuan non-invasif saja; tidak ada safe harbor formal.
+- [**Halaxy**](https://www.halaxy.com) (`security@halaxy.com`, EN) - security.txt hanya memuat email kontak keamanan.
+- [**HealthEngine**](https://www.healthengine.com.au) (`security@healthengine.com.au`, EN) - security.txt bertanda tangan dengan alamat kontak keamanan dan referensi kunci PGP.
+- [**Megaport**](https://www.megaport.com) (`vulnerability.disclosure@megaport.com`, EN) - security.txt menyediakan alamat email pengungkapan kerentanan dan kunci PGP.
+- [**Prospa**](https://www.prospa.com) (`vulnerability.disclosure@prospa.com`, EN) - security.txt hanya memuat alamat email pengungkapan kerentanan.
+- [**ServiceM8**](https://www.servicem8.com) (`security@servicem8.com`, EN) - security.txt hanya memuat email kontak keamanan.
 - [**TPG Telecom**](https://www.tpgtelecom.com.au/) (`vulnerability@tpgtelecom.com.au`, EN) - Saluran pasif: TPG Telecom menerbitkan security.txt sesuai RFC 9116 di tpgtelecom.com.au/.well-known/security.txt (terverifikasi aktif, berlaku hingga 2027-01-01) dengan kontak keamanan vulnerability@tpgtelecom.com.au. Tidak ada tautan kebijakan publik atau teks safe harbor di dalamnya.
 - [**Westpac**](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) (`VulnDisclosure@westpac.com.au`, EN) - Halaman pengungkapan bertanggung jawab di situs Westpac sendiri. Masalah teknis dapat dikirim ke VulnDisclosure@westpac.com.au atau melalui formulir pengungkapan kerentanan yang ditautkan (dikelola di Bugcrowd). Halaman ini tidak memuat pernyataan safe harbor dan tidak menyebut imbalan.
+- [**WiseTech Global**](https://www.wisetechglobal.com) (`csirt@wisetechglobal.com`, EN) - security.txt bertanda tangan yang mengarah ke alamat email CSIRT, dengan salinan kanonik di wisetechglobal.com dan cargowise.com.
 
 ## Universitas & institusi (4)
 

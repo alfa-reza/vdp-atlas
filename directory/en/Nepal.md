@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**8 active VDPs/bounties** · **4 passive channels** · [National government (4)](#national-government-4) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (7)](#companies--platforms-7)
+**9 active VDPs/bounties** · **5 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (8)](#companies--platforms-8)
 
-## National government (4)
+## National government (5)
 
 - [**Devs Nepal / Gurkha SDOC Security Hall of Fame**](https://gurkha.sdoc.online/security/hall-of-fame) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Leaderboard · EN/NE
   Open to international researchers. Government-backed (OPMCM) VDP welcoming good-faith research from anyone, with explicit safe harbor ("we will not initiate or recommend any legal action" for policy-compliant efforts); public Hall of Fame + points leaderboard; scope limited to the pmdevcore.gov.np platform (+ API/agent/Gitea); ack ≤3 workdays, triage ≤7; verify anonymous reporting path live (policy allows anonymous, /report mentions sign-in)
@@ -22,13 +22,14 @@
 
   </details>
 
-### Passive reporting channels (2)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Nagarik App helpdesk**](https://nagarikapp.gov.np/.well-known/security.txt) (`helpdesk@nagarikapp.gov.np`) - helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP.
 - [**National Cyber Security Center (NCSC) contact channel**](https://ncsc.gov.np/contact-us/) (`info@ncsc.gov.np`, NE/EN) - Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories.
+- [**NPCERT (Information Security Response Team Nepal)**](https://npcert.org/) (`info@npcert.org`, EN) - Non-profit CERT-style team; incident reports are filed through an osTicket support system.
 
 ## Subnational governments (1)
 
@@ -39,7 +40,16 @@
 
 - [**Madhesh Province**](https://p2.gov.np/.well-known/security.txt) (NE/EN) - Only Nepali province with an official contact; passive findings only.
 
-## Companies & platforms (7)
+## Companies & platforms (8)
+
+- [**GANGA Offensive Ops**](https://www.gangaoffensiveops.com.np/) · **Safe harbor:** Explicit · **Recognition:** Leaderboard · **Reward:** Swag / points (Platform credit bounties (CR), up to 2,000 CR; no cash stated.) · EN
+  22 in-scope assets; anonymous public intake without authentication; ISO/IEC 29147 aligned.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Good-faith research within program scope is legally protected under ISO/IEC 29147 coordinated disclosure."
+  - **Submission URL:** https://www.gangaoffensiveops.com.np/bug-report/
+
+  </details>
 
 - [**Khepee**](https://khepee.com) · `security@khepee.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Lending-infrastructure platform operated by Lacspace Corporation in Kathmandu, Nepal. Report to security@khepee.com; the policy states an explicit safe harbour, asks testers to use a test environment rather than production data, and says there is no paid bounty at present.

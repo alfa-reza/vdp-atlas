@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**3 VDP & bounty aktif** · **16 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (11)](#pemerintah-daerah-11) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 
 ## Pemerintah pusat (3)
 
@@ -15,14 +15,22 @@
 - [**NABC - National Agricultural Big Data Center**](https://nabc.go.th/privacy-policy) (`nabc@oae.go.th`, TH) - Kebijakan privasi secara eksplisit menginstruksikan laporan kerentanan ke nabc@oae.go.th.
 - [**ThaiCERT (NCERT) incident coordination**](https://www.thaicert.or.th/en/support-coordination-activities/) (`thaicert@ncsa.or.th`, TH/EN) - CERT nasional di bawah NCSA. Kontak thaicert@ncsa.or.th, hotline 0-2114-3531, LINE resmi, dan aplikasi THCert HelpDesk. Menangani laporan insiden dan koordinasi. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 
-## Pemerintah daerah (3)
+## Pemerintah daerah (11)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (11)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Arphon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลอาโพน), Surin**](https://www.arpon.go.th/policy/security) (`saraban_06321306@dla.go.th`, TH) - Kebijakan keamanan situs web organisasi administratif kecamatan Arphon (provinsi Surin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06321306@dla.go.th, akun LINE @assystem atau telepon 044-558959. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
+- [**Ban Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลบ้านดง), Phitsanulok**](https://www.bandong.go.th/policy/security) (`saraban_06650306@dla.go.th`, TH) - Kebijakan keamanan situs web organisasi administratif kecamatan Ban Dong (provinsi Phitsanulok) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06650306@dla.go.th, akun LINE @assystem atau telepon 055-009-820. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
+- [**Chom Sa-at Subdistrict Municipality (เทศบาลตำบลชมสะอาด), Roi Et**](https://www.chomsa-at.go.th/policy/security) (`saraban_05451503@dla.go.th`, TH) - Kebijakan keamanan situs web kotamadya kecamatan Chom Sa-at (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05451503@dla.go.th, akun LINE @assystem atau telepon 043-577330. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
+- [**Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin**](https://www.itue.go.th/policy/security) (`saraban@itue.go.th`, TH) - Kebijakan keamanan situs web kotamadya kecamatan Itue (provinsi Kalasin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban@itue.go.th, akun LINE @assystem atau telepon 043840637. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
+- [**Na An Subdistrict Municipality (เทศบาลตำบลนาอาน), Loei**](https://www.naanloei.go.th/policy/security) (`saraban_05420107@dla.go.th`, TH) - Kebijakan keamanan situs web kotamadya kecamatan Na An (provinsi Loei) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05420107@dla.go.th, akun LINE @assystem atau telepon 042-833514; halaman menjanjikan respons dalam 24-48 jam. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
+- [**Na Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลนาดง), Bueng Kan**](https://nadong.go.th/policy/security) (`saraban_06380505@dla.go.th`, TH) - Kebijakan keamanan situs web organisasi administratif kecamatan Na Dong (provinsi Bueng Kan) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06380505@dla.go.th, akun LINE @assystem atau telepon 042-490-864. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 - [**Phitsanulok Municipality**](https://phsmun.go.th/.well-known/security.txt) (`webmaster@phsmun.go.th`, TH/EN) - Temuan pasif saja.
+- [**Tha Song Khon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลท่าสองคอน), Maha Sarakham**](https://thasongkhon.go.th/policy/security) (`saraban_06440106@dla.go.th`, TH) - Kebijakan keamanan situs web organisasi administratif kecamatan Tha Song Khon (provinsi Maha Sarakham) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06440106@dla.go.th, akun LINE @assystem atau telepon 043-758099. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
+- [**Thung Khao Luang Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลทุ่งเขาหลวง), Roi Et**](https://www.tklsao.go.th/policy/security) (`saraban_06452001@dla.go.th`, TH) - Kebijakan keamanan situs web organisasi administratif kecamatan Thung Khao Luang (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06452001@dla.go.th, akun LINE @assystem atau telepon 043-658044. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 - [**Trang City**](https://trangcity.go.th/.well-known/security.txt) (TH) - Kontak Gmail pribadi; temuan pasif saja.
 - [**Uthai Thani City**](https://www.uthaicity.go.th/.well-known/security.txt) (`security@uthaicity.go.th`, TH/EN) - Kebijakan responsible disclosure eksplisit + SLA (kontak pertama 3 hari kerja, perbaikan/roadmap 30 hari); tanpa HoF; minta balasan tertulis.
 

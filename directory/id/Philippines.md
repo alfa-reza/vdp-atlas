@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (4)](#universitas--institusi-4)
+**3 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah pusat (4)
 
@@ -24,15 +24,16 @@
 - [**National Computer Emergency Response Team (NCERT / CERT-PH) incident submission**](https://www.ncert.gov.ph/submit-an-incident/) (EN/TL) - CERT nasional di bawah Biro Keamanan Siber DICT menerima laporan insiden (lihat halaman resmi untuk kontak email dan telepon terkini). NCERT juga menerbitkan advisory. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau bounty.
 - [**PCSSD**](https://pcssd.gov.ph/.well-known/security.txt) - security.txt mengarah ke pcssd.gov.ph/contact (sumber agregator; verifikasi live); badan kecil olahraga selam.
 
-## Pemerintah daerah (3)
+## Pemerintah daerah (4)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Bago City Water District**](https://bagocitywd.gov.ph/.well-known/security.txt) (EN) - Kontak Gmail (sinyal lemah)
 - [**Davao City Water District**](https://davao-water.gov.ph/.well-known/security.txt) (EN) - Kontak infosec.
+- [**Iligan City Cyber Incident Response System (CIRS)**](https://ictc.iligan.gov.ph/iims/cirs/) (EN) - Portal pelaporan insiden siber yang dikelola Pusat Teknologi Informasi dan Komunikasi Kota Iligan. Warga dan pegawai kota dapat melaporkan phishing, malware, ransomware, kebocoran data, akses tidak sah dan sejenisnya tanpa akun; laporan ditangani secara rahasia sesuai Data Privacy Act.
 - [**Valenzuela City security.txt**](https://nocontact.valenzuela.gov.ph/security.txt) (`nocontact@valenzula.gov.ph`, EN/TL) - security.txt pemerintah daerah yang menyambut pengungkapan bertanggung jawab dari peneliti manusia, tetapi secara tegas melarang pemindaian otomatis, berbasis AI, atau skrip tanpa izin tertulis. Peneliti diminta menghubungi alamat yang tercantum (sesuai tulisan: nocontact@valenzula.gov.ph) sebelum pengujian selain observasi pasif.
 
 ## Perusahaan & platform (2)

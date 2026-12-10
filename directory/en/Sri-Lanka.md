@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **9 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (11)](#companies--platforms-11)
+**9 active VDPs/bounties** · **10 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (5)
 
@@ -17,7 +17,7 @@
 - [**Prime Minister's Office**](https://www.pmoffice.gov.lk/divisions/8) (`info@pmoffice.gov.lk`) - Passive-findings channel (also secpm@pmoffice.gov.lk). Identity correction: pmd.gov.lk is the President's Media Division, not the Prime Minister's Division; this entry previously conflated the two; the PM Office is pmoffice.gov.lk.
 - [**Sri Lanka CERT**](https://www.cert.gov.lk/faqs) (`report@cert.gov.lk`, EN) - National CERT pathway for campus findings (report@cert.gov.lk); LK Domain Registry at Moratuwa has no VDP.
 
-## Companies & platforms (11)
+## Companies & platforms (13)
 
 - [**AnyBanQ**](https://anybanq.lk/) · `info@anybanq.lk` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Security and responsible disclosure page of the Sri Lankan bank rate comparison service operated by Clobe (Private) Limited, plus a security.txt. Reports go to info@anybanq.lk with 'Security report' in the subject. No safe harbor statement and no reward; researchers can be credited.
@@ -60,15 +60,30 @@
 
   </details>
 
-### Passive reporting channels (4)
+- [**WinCore**](https://wincore.lk/) · `security@wincore.lk` · **Safe harbor:** None · EN
+  Responsible disclosure section with testing rules; emergency hotline +94 77 747 0904. Page states it does not offer payment for reports.
+
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Aitken Spence**](https://www.aitkenspence.com) (`itmanager@aitkenspence.lk`, EN) - Sri Lankan group whose businesses include hotel operations. Its security.txt lists itmanager@aitkenspence.lk as the security contact and expires in 2030; no policy page, reward or safe-harbor statement is published.
+- [**Cozy Hub Digital**](https://cozyhub.lk/) (`security@cozyhub.lk`, EN) - Short responsible-disclosure section on the security page; no scope, rules or safe-harbor wording.
 - [**INVORG**](https://websitesdemo.invorg.com/security) (`security@invorg.com`, EN) - Demo subdomain; verify legitimacy as a production page first.
 - [**Kapruka**](https://www.kapruka.com) (`gayathri@kapruka.com`, EN) - Sri Lankan e-commerce retailer. Its security.txt lists two named contacts (gayathri@kapruka.com and madushanka@kapruka.com) and asks for private disclosure until the issue is remediated; no policy page, reward or safe harbor is mentioned.
 - [**Moneta (FinTech Hive)**](https://moneta.lk/) (`security@moneta.lk`, EN) - Responsible disclosure section on the security page of the Sri Lankan fintech. Reports go to security@moneta.lk, and the page asks researchers not to disclose publicly. No safe harbor statement and no reward is mentioned.
+
+## Universities & institutions (1)
+
+- [**Lyceum International School**](https://www.lyceum.lk/) · `web@zuse.lk` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Website maintained by Zuse Technologies, which receives reports at web@zuse.lk; scope is lyceum.lk only.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and Lyceum International School will not recommend or pursue legal action related to your research."
+  - **Hall of Fame link:** https://www.lyceum.lk/.well-known/credits.txt
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**6 active VDPs/bounties** · **7 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (1)](#companies--platforms-1)
+**6 active VDPs/bounties** · **10 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (12)](#subnational-governments-12) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (2)
 
@@ -16,7 +16,7 @@
 
 - [**CCN-CERT**](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) (`incidentes@ccncert.cni.es`, ES) - Government CERT for the Spanish public sector/classified systems (vulnerability services are for adhering public bodies; public CVD coordination in Spain sits with INCIBE-CERT); RFC 2350 page body needs live verification.
 
-## Subnational governments (10)
+## Subnational governments (12)
 
 - [**City of Madrid**](https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · ES
   Municipal VDP with explicit safe harbor and hall of fame.
@@ -50,7 +50,7 @@
 
   </details>
 
-### Passive reporting channels (6)
+### Passive reporting channels (8)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -58,8 +58,10 @@
 - [**Andalucía SOC / AndalucíaCERT**](https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html) (`incidentes.soc@juntadeandalucia.es`, ES) - Regional SOC for Junta systems.
 - [**Canarias CSIRT-CAN / CiberCentro**](https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html) (`cibercentro@gobiernodecanarias.org`, ES) - Shared CSIRT for 95 local entities (cabildos/ayuntamientos), 24/7 operation.
 - [**CATALONIA-CERT**](https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents) (`cert@ciberseguretat.cat`, CA) - Generalitat CSIRT (FIRST member); separate controlled-access bug bounty in PAID.
+- [**CSIRT de la Comunidad de Madrid - Agencia de Ciberseguridad de la Comunidad de Madrid**](https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos) (`agencia@cibermad.com`, ES/EN) - Regional cyber agency and CSIRT of the Comunidad de Madrid, created by Ley 14/2023. The Agencia de Ciberseguridad coordinates regional cybersecurity and runs a CSIRT for public administrations and support to local entities. Incident and cybersecurity contact: agencia@cibermad.com. The public page does not publish testing rules or safe harbor. **Restriction:** The CSIRT and coordination services of the Agencia de Ciberseguridad de la Comunidad de Madrid are directed at the public administrations and local entities of the Comunidad de Madrid..
 - [**CSIRT.gal / Amtega**](https://amtega.xunta.gal/gl/tematica/ciberseguridade) (`012@xunta.gal`, GL/ES) - Galician CSIRT covering local administration; no direct researcher email found; use 012@xunta.gal with a clear CSIRT.gal subject.
 - [**Illes Balears - IB Digital / Consell de Mallorca**](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) (CA/ES) - New Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites.
+- [**Navarra Cybersecurity Center (NavCC)**](https://www.navcc.es) (`info@navcc.es`, ES/EU) - Cybersecurity center of the Government of Navarra, run by its Telecommunications, Infrastructure and Cybersecurity service. The contact page publishes info@navcc.es. No vulnerability disclosure policy, testing rules or safe harbor are published.
 - [**Talaia / CSIRT-CV**](https://talaia.gva.es/es/contacte-csirt) (`csirtcv@gva.es`, ES/CA) - Valencian regional CSIRT.
 
 ## Companies & platforms (1)
@@ -71,6 +73,15 @@
   - **Submission URL:** https://athento.zendesk.com/hc/es/articles/360023151053
 
   </details>
+
+## Universities & institutions (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Universitat Politècnica de València (UPV)**](https://www.upv.es) (`direccion.ciberseguridad@upv.es`, ES/CA/EN) - The UPV security.txt lists direccion.ciberseguridad@upv.es and the CAU service desk for members, with a policy link. The policy states that UPV does not authorise any vulnerability scanning without prior express authorisation and asks for incidental reports only, without any security testing, on the isolated *.webs.upv.es domains. It offers public acknowledgement but no reward, since Spanish public administrations cannot run reward programmes. **Restriction:** Vulnerability testing on UPV systems requires prior express authorisation; only incidental findings, without security testing, are accepted..
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

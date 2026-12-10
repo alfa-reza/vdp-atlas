@@ -2,21 +2,23 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (3)](#companies--platforms-3)
+**4 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (1)
 
 - [**DNSC**](https://pnrisc.dnsc.ro) · **Safe harbor:** Partial · RO
   National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism.
 
-## Subnational governments (1)
+## Subnational governments (3)
 
-### Passive reporting channels (1)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**DSP Bihor - Direcția de Sănătate Publică Bihor**](https://app.dspbihor.gov.ro) (`admin@citymanager.online`, RO) - Unknown; county public-health directorate security.txt pointing to a vendor contact (admin@citymanager.online); verify it is an official channel before sending details.
+- [**Municipiul Brașov**](https://www.brasovcity.ro/) (`dtise@brasovcity.ro`, RO/EN)
+- [**Municipiul Sibiu**](https://sibiu.ro/) (`dnsadmin@sibiu.ro`, RO/EN) - security.txt lists two contacts (dnsadmin@sibiu.ro and cic@sibiu.ro); its Policy line points to a data-protection page, not a VDP.
 
 ## Companies & platforms (3)
 
@@ -43,6 +45,15 @@
   - **Safe harbor quote:** "Pentru o semnalare făcută cu bună-credință și cu respectarea acestor condiții nu vom iniția demersuri împotriva dumneavoastră."
 
   </details>
+
+## Universities & institutions (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Universitatea Transilvania din Brașov**](https://unitbv.ro/) (`it@unitbv.ro`, RO/EN)
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

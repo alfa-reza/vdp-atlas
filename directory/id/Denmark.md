@@ -2,18 +2,30 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (1)](#universitas--institusi-1)
+**5 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-## Pemerintah daerah (3)
+## Pemerintah pusat (1)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Styrelsen for Samfundssikkerhed (SAMSIK)**](https://www.sikkerdigital.dk/virksomhed/naar-skaden-er-sket/indberet-en-sikkerhedshaendelse) (DA/EN) - SAMSIK adalah otoritas keamanan siber dan masyarakat nasional Denmark (sebelumnya CFCS); halaman tertaut mengarahkan organisasi ke solusi pelaporan insiden keamanan bersama di virk.dk.
+
+## Pemerintah daerah (6)
+
+### Kontak pelaporan pasif (6)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Aalborg Kommune**](https://www.aalborg.dk/.well-known/security.txt) (`sikkerhed@aalborg.dk`, EN/DA) - Alamat kontak sikkerhed@aalborg.dk dan security@aalborg.dk. Tidak ada kebijakan atau aturan pengujian yang dipublikasikan di file tersebut.
+- [**Gladsaxe Kommune**](https://gladsaxe.dk/) (`security@gladsaxe.dk`, DA/EN) - URL Kebijakan di security.txt (https://gladsaxe.dk/sikkerhedsproblem, berjudul Indberetning af sikkerhedsproblem) mengembalikan HTTP 403 ke pengambil konten kami, sehingga teksnya tidak dapat dibaca; hanya kontak di security.txt yang terverifikasi.
 - [**Københavns Kommune**](https://www.kk.dk/.well-known/security.txt) (`security@kk.dk`, EN) - Kota Kopenhagen mempublikasikan security@kk.dk dan formulir pelaporan borger.dk. Pemindaian independen (2026-11-26) tidak menemukan kebijakan coordinated vulnerability disclosure di domain tersebut; anggap hanya saluran kontak.
 - [**Lolland Kommune**](https://www.lolland.dk/.well-known/security.txt) (EN/DA) - security.txt menyatakan hanya untuk "security findings" dan memperingatkan vendor bahwa email penjualan akan ditandai spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." Tidak ada izin pengujian atau pernyataan safe harbor; berlaku hingga 2026-12-31.
+- [**Varde Kommune**](https://varde.dk/) (`infrastruktur@varde.dk`, DA/EN) - security.txt ditandatangani dengan PGP dan sudah melewati tanggal Expires (2025-11-19)
+- [**Viborg Kommune**](https://viborg.dk/) (`security_txt1@viborg.dk`, DA/EN)
 
 ## Perusahaan & platform (5)
 

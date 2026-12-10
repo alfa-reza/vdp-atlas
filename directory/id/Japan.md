@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **20 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (13)](#pemerintah-daerah-13) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (4)](#universitas--institusi-4)
+**4 VDP & bounty aktif** · **49 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (42)](#pemerintah-daerah-42) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah pusat (2)
 
@@ -16,26 +16,55 @@
 
 - [**JPCERT/CC Vulnerability Coordination**](https://www.jpcert.or.jp/english/vh/guidelines.html) (`vuls@jpcert.or.jp`, JA/EN) - Pusat koordinasi tim tanggap darurat komputer Jepang. Laporan kerentanan diterima melalui email di vuls@jpcert.or.jp (PGP disarankan); JPCERT/CC berkoordinasi dengan vendor dan menerbitkan saran di JVN. Kebijakan ini menjanjikan respons awal dalam 5 hari kerja dan menutup laporan yang tak terselesaikan 120 hari setelah kontak pertama dengan pengembang.
 
-## Pemerintah daerah (13)
+## Pemerintah daerah (42)
 
-### Kontak pelaporan pasif (13)
+### Kontak pelaporan pasif (42)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Atsugi City CSIRT**](https://www.city.atsugi.kanagawa.jp/soshiki/johoseisakuka/14/35550.html) (JA) - PoC di Divisi Promosi DX Pemerintah Kota Atsugi; kontak melalui telepon, faks, atau formulir email.
+- [**Ayase City CSIRT**](https://www.city.ayase.kanagawa.jp/soshiki/johoseisakuka/johoka/23847.html) (`wm.705639@city.ayase.kanagawa.jp`, JA) - PoC yang dijalankan oleh CSIRT Pemerintah Kota Ayase; kontak melalui email, faks, atau telepon pada hari kerja.
+- [**Choshi City CSIRT**](https://www.city.choshi.chiba.jp/kurashi/PoC.html) (`joho@city.choshi.lg.jp`, JA) - PoC di Kantor Kebijakan Informasi Pemerintah Kota Choshi; laporan melalui email, formulir online, atau telepon, dengan nomor darurat di luar jam kerja.
+- [**Fujimi City PoC**](https://www.city.fujimi.saitama.jp/shisei/03sisaku/ictsuishin/FJM_PoC.html) (JA) - PoC di Divisi Promosi TIK Pemerintah Kota Fujimi; kontak melalui telepon atau formulir email halaman pada hari kerja.
+- [**Fukagawa City CSIRT**](https://www.city.fukagawa.lg.jp/cms/section/soumu/uo2pli0000017i6s.html) (JA) - PoC di Bagian Promosi Digital Pemerintah Kota Fukagawa; laporan melalui telepon atau faks pada hari kerja.
+- [**Funabashi City CSIRT**](https://www.city.funabashi.lg.jp/shisei/jouhoukoukai/001/p075767.html) (`funa-csirt@city.funabashi.lg.jp`, JA) - PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Funabashi; laporan melalui email, formulir web, atau telepon pada jam kerja.
+- [**Hachinohe City PoC**](https://www.city.hachinohe.aomori.jp/soshikikarasagasu/johosystemka/johokokai/1/2581.html) (JA) - PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Hachinohe; kontak melalui telepon, faks, atau formulir pertanyaan pada hari kerja.
+- [**Hakusan City CSIRT**](https://www.city.hakusan.lg.jp/shisei/opendate/1010704.html) (JA) - PoC untuk informasi insiden pada sistem Pemerintah Kota Hakusan; kontak melalui telepon atau formulir pertanyaan kota pada hari kerja.
+- [**Higashihiroshima City CSIRT**](https://www.city.higashihiroshima.lg.jp/soshiki/somu/5_1/kanri/21966.html) (JA) - PoC yang dijalankan oleh CSIRT Pemerintah Kota Higashihiroshima untuk insiden pada sistem kota; kontak melalui telepon atau email pada hari kerja, dengan saluran darurat di luar jam kerja.
+- [**Hiratsuka City CSIRT**](https://www.city.hiratsuka.kanagawa.jp/keikaku/page81_00014.html) (`joho@city.hiratsuka.kanagawa.jp`, JA) - PoC untuk informasi insiden pada sistem Pemerintah Kota Hiratsuka; laporan melalui email, faks, atau telepon pada hari kerja.
 - [**Hiroshima Kouiki Rengo**](http://www.kouiki-hiroshima.jp/common/pdf/jyouhousekyurity-renrakusaki.pdf) (JA) - Union municipal wilayah luas; temuan pasif saja.
+- [**Ichinoseki City CSIRT**](https://www.city.ichinoseki.iwate.jp/archive/contents-190502) (JA) - PoC di dalam CSIRT Pemerintah Kota Ichinoseki; laporan diterima melalui telepon, faks, atau formulir kota.
 - [**Kadoma City CSIRT**](https://www.city.kadoma.osaka.jp/shisei/johoseisaku/29723.html) (JA) - Mengundang laporan publik dengan format laporan.
 - [**Kagoshima City CSIRT**](https://www.city.kagoshima.lg.jp/soumu/soumu/jousys/poc.html) (JA) - Kanal PoC; temuan pasif saja.
 - [**Kagoshima Prefecture CSIRT**](http://www.pref.kagoshima.jp/ac03/infra/info/security/policy.html) (JA) - Kebijakan direvisi Mei 2026 + nomor darurat luar jam kerja.
+- [**Kakogawa City CSIRT**](https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/jouhouseisakuka/jouhou_security/1469063200071.html) (JA) - PoC untuk informasi insiden pada sistem Pemerintah Kota Kakogawa; laporan melalui formulir web kota, telepon, atau faks pada hari kerja.
+- [**Kasaoka City Digital Promotion Division**](https://www.city.kasaoka.okayama.jp/soshiki/58/64862.html) (`digital@city.kasaoka.lg.jp`, JA) - Titik kontak keamanan informasi Pemerintah Kota Kasaoka; laporan melalui email atau telepon pada hari kerja.
 - [**Kashiwa City**](https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html) (JA) - Kebijakan keamanan + tautan PoC resmi; halaman detail PoC belum terverifikasi (429)
+- [**Kitami City CSIRT**](https://www.city.kitami.lg.jp/administration/town/detail.php?content=11633) (JA) - PoC untuk informasi insiden pada sistem Pemerintah Kota Kitami; kontak melalui telepon atau formulir web pada hari kerja.
+- [**Kofu City CSIRT**](https://www.city.kofu.yamanashi.jp/joho/shise/shisaku/shisekekaku/poc.html) (JA) - PoC untuk informasi insiden pada sistem Pemerintah Kota Kofu; laporan melalui formulir kontak, telepon, atau faks pada hari kerja.
+- [**Memuro Town CSIRT**](https://www.memuro.net/administration/soshiki/soumu/security_PoC.html) (JA) - PoC di Divisi Urusan Umum Kota Memuro; laporan melalui telepon atau faks, termasuk malam hari dan hari libur.
+- [**Mobara City CSIRT**](https://www.city.mobara.chiba.jp/0000008873.html) (`soumu@city.mobara.chiba.jp`, JA) - PoC di Divisi Urusan Umum Pemerintah Kota Mobara; laporan melalui email atau telepon pada hari kerja.
+- [**Morimachi CSIRT**](https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/systemkanrigakari/1/6435.html) (JA) - PoC di Bagian Manajemen Sistem Kota Morimachi untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan.
+- [**Nagano City CSIRT**](https://www.city.nagano.nagano.jp/n023500/contents/p006316.html) (JA) - PoC untuk informasi insiden pada sistem Pemerintah Kota Nagano; kontak melalui telepon atau formulir pertanyaan, dengan saluran telepon darurat di luar jam kerja.
+- [**Naganuma Town CSIRT**](https://www.maoi-net.jp/gyosei/IT/renrakusaki.html) (`it-info@ad.maoi-net.jp`, JA) - PoC di Bagian Humas dan Informasi Kota Naganuma; email internet dan alamat LGWAN dipublikasikan, ditambah telepon dan faks.
 - [**Nagareyama City CSIRT (Chiba Prefecture)**](https://www.city.nagareyama.chiba.jp/information/1008256/1008305/1018906.html) (JA) - PoC kota yang dijalankan Nagareyama City CSIRT (Divisi Kebijakan Informasi dan Reformasi). Formulir kontak; telepon 04-7150-6078 (hari kerja 8:30-17:15) atau 04-7158-1111 (malam/hari libur); penerimaan 24/7. Menerima laporan gangguan, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 - [**Nagasaki Prefecture CSIRT**](https://www.pref.nagasaki.jp/bunrui/shigoto-sangyo/johoka-it/security/security_csirt/) (JA) - CSIRT prefektur sebagai PoC untuk laporan insiden dan triase. Dokumen pernyataan aktivitas CSIRT diterbitkan dalam bentuk PDF. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah. Belum ada entri Prefektur Nagasaki di direktori (hanya prefektur Kagoshima, Tottori, Tokushima, dan Saitama)
+- [**Nagoya City CSIRT**](https://www.city.nagoya.jp/shisei/keikaku/1009809/1009817.html) (`a2257@somu.city.nagoya.lg.jp`, JA) - Point of Contact publik untuk insiden keamanan informasi pada sistem Pemerintah Kota Nagoya; laporan diterima melalui telepon atau email pada hari kerja.
+- [**Obihiro City CSIRT**](https://www.city.obihiro.hokkaido.jp/shisei/seisaku/toshi/1023233.html) (`csirt@city.obihiro.hokkaido.jp`, JA) - PoC untuk informasi insiden pada sistem Pemerintah Kota Obihiro; laporan melalui email, faks, atau telepon pada hari kerja.
+- [**Oshu City CSIRT**](https://www.city.oshu.iwate.jp/soshiki/1/1002/9/2/3009.html) (JA) - PoC di dalam CSIRT Pemerintah Kota Oshu; kontak melalui telepon atau formulir pertanyaan kota.
 - [**Saitama Prefecture CSIRT**](https://www.pref.saitama.lg.jp/a0105/poc.html) (JA) - Kanal PoC; temuan pasif saja.
+- [**Shinshinotsu Village CSIRT**](https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00000954.html) (`csirt@vill.shinshinotsu.hokkaido.jp`, JA) - PoC di Bagian Urusan Umum Desa Shinshinotsu; laporan melalui email, telepon, atau faks.
+- [**Shirakawa City CSIRT**](https://www.city.shirakawa.fukushima.jp/sp/page/page010842.html) (JA) - PoC di Divisi Manajemen Administrasi Pemerintah Kota Shirakawa untuk insiden serius pada sistem dan data kota; kontak melalui telepon, faks, atau formulir pertanyaan.
 - [**Suwa City CSIRT (Nagano Prefecture)**](https://www.city.suwa.lg.jp/soshiki/5/4420.html) (`info2@city.suwa.lg.jp`, JA) - PoC kota yang dijalankan Suwa City CSIRT (Divisi Perencanaan dan Kebijakan, Seksi Promosi Cerdas). Email info2@city.suwa.lg.jp atau formulir kontak kota; telepon 0266-52-4141 (ext. 360/361), hari kerja 8:30-17:15 dengan penerimaan malam/hari libur. Menerima laporan gangguan sistem, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 - [**Takeo City CSIRT (Saga Prefecture)**](https://www.city.takeo.lg.jp/shisei/sesaku/informationsecurityPoC.html) (`digital@city.takeo.lg.jp`, JA) - PoC kota yang dijalankan Takeo City CSIRT (Divisi Kebijakan Digital, Seksi Sistem Informasi). Email digital@city.takeo.lg.jp, telepon 0954-27-7107, hari kerja 8:30-17:15. Menerima laporan gangguan, serangan siber, kebocoran data, dan sejenisnya. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
+- [**Takikawa City CSIRT**](https://www.city.takikawa.lg.jp/page/1670.html) (JA) - PoC yang dijalankan oleh CSIRT Pemerintah Kota Takikawa; kontak melalui telepon atau formulir pertanyaan.
 - [**Tokushima Prefecture CSIRT**](https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/) (JA) - Kanal PoC resmi; temuan pasif saja.
 - [**Tottori Prefecture CSIRT**](https://www.pref.tottori.lg.jp/265496.htm) (JA) - Kanal PoC resmi.
 - [**Toyonaka City CSIRT**](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) (JA) - Terakhir diperbarui Apr 2023.
+- [**Urasoe City CSIRT**](https://www.city.urasoe.lg.jp/doc/2025071500097) (`joho@city.urasoe.lg.jp`, JA) - PoC yang dioperasikan oleh CSIRT Pemerintah Kota Urasoe untuk informasi insiden pada sistem kota; kontak melalui email atau telepon pada hari kerja.
+- [**Yatsushiro City CSIRT**](https://www.city.yatsushiro.lg.jp/kiji00320449/index.html) (JA) - PoC di Divisi Promosi Digital Pemerintah Kota Yatsushiro; formulir khusus menerima laporan 24 jam, dukungan telepon pada hari kerja.
+- [**Yokosuka City CSIRT**](https://www.city.yokosuka.kanagawa.jp/0835/security/poc.html) (JA) - PoC yang dioperasikan oleh CSIRT Pemerintah Kota Yokosuka untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan.
 
 ## Perusahaan & platform (5)
 

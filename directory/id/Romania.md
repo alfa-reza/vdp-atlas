@@ -2,21 +2,23 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (3)](#perusahaan--platform-3)
+**4 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (1)
 
 - [**DNSC**](https://pnrisc.dnsc.ro) · **Safe harbor:** Parsial · RO
   Kontak Direktorat Nasional Keamanan Siber; kanal koordinasi kerentanan; mekanisme pelaporan operasional.
 
-## Pemerintah daerah (1)
+## Pemerintah daerah (3)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**DSP Bihor - Direcția de Sănătate Publică Bihor**](https://app.dspbihor.gov.ro) (`admin@citymanager.online`, RO) - Tidak diketahui; security.txt direktorat kesehatan masyarakat kabupaten yang menunjuk kontak vendor (admin@citymanager.online); verifikasi sebagai kanal resmi sebelum mengirim detail.
+- [**Municipiul Brașov**](https://www.brasovcity.ro/) (`dtise@brasovcity.ro`, RO/EN)
+- [**Municipiul Sibiu**](https://sibiu.ro/) (`dnsadmin@sibiu.ro`, RO/EN) - security.txt mencantumkan dua kontak (dnsadmin@sibiu.ro dan cic@sibiu.ro); baris Policy mengarah ke halaman perlindungan data, bukan VDP.
 
 ## Perusahaan & platform (3)
 
@@ -43,6 +45,15 @@
   - **Kutipan safe harbor:** "Pentru o semnalare făcută cu bună-credință și cu respectarea acestor condiții nu vom iniția demersuri împotriva dumneavoastră."
 
   </details>
+
+## Universitas & institusi (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Universitatea Transilvania din Brașov**](https://unitbv.ro/) (`it@unitbv.ro`, RO/EN)
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

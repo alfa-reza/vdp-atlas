@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**14 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (8)](#subnational-governments-8) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (1)](#universities--institutions-1)
+**15 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Subnational governments (8)
+## Subnational governments (16)
 
 - [**Canton of Aargau**](https://www.ag.ch/en/vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Canton-level VDP welcoming international researchers.
@@ -54,13 +54,28 @@
 
   </details>
 
-### Passive reporting channels (2)
+- [**Kanton Luzern**](https://informatik.lu.ch/vdp) · `itsecurity@lu.ch` · **Safe harbor:** Explicit · DE/EN
+  Scope covers publicly reachable systems under *.lu.ch, *.edulu.ch and *.sluz.ch. DoS, social engineering, brute force, data modification and bulk data extraction are prohibited.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Sofern Sie diese Policy einhalten und in gutem Glauben handeln, betrachten wir Ihre Aktivitäten als verantwortungsvolle Sicherheitsforschung. Der Kanton Luzern strebt in diesem Rahmen keine rechtlichen Schritte aufgrund der zur Meldung notwendigen Handlungen an."
+
+  </details>
+
+### Passive reporting channels (9)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Kanton Freiburg / Canton de Fribourg**](https://www.fr.ch/.well-known/security.txt) (`security@fr.ch`, FR/DE/EN) - security.txt published by the canton with a security contact and a contact page.
+- [**Kanton Graubünden**](https://www.gr.ch/.well-known/security.txt) (`security@gr.ch`, DE/EN) - security.txt published by the canton with its own security contact address.
+- [**Kanton Neuenburg / Canton de Neuchâtel**](https://www.ne.ch/.well-known/security.txt) (`sien.securite@ne.ch`, FR) - security.txt points to a public PGP key and a hall of fame.
 - [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE) - Open to international researchers. Official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use.
 - [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
+- [**Kanton Waadt / Canton de Vaud**](https://www.vd.ch/.well-known/security.txt) (`securite.ssi@vd.ch`, FR/EN) - security.txt points to a VDP at vd.ch/vdp and to securite.ssi@vd.ch; the policy page could not be read by the crawler.
+- [**Kanton Zug**](https://www.zg.ch/.well-known/security.txt) (`it.security@zg.ch`, DE/EN) - security.txt asks researchers to report technical vulnerabilities to the cantonal IT security organisation.
+- [**Ville de Genève**](https://www.ville-geneve.ch/.well-known/security.txt) (`rssi.dsic@geneve.ch`, FR/EN) - security.txt published by the city with the contact of its information security officer.
+- [**Ville de Lausanne**](https://www.lausanne.ch/.well-known/security.txt) (`securite.informatique@lausanne.ch`, FR/EN) - security.txt encourages reporting of technical vulnerabilities to the city IT security unit.
 
 ## Companies & platforms (6)
 

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**14 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (8)](#pemerintah-daerah-8) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (1)](#universitas--institusi-1)
+**15 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (16)](#pemerintah-daerah-16) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Pemerintah daerah (8)
+## Pemerintah daerah (16)
 
 - [**Canton of Aargau**](https://www.ag.ch/en/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   VDP tingkat kanton yang menyambut peneliti internasional.
@@ -54,13 +54,28 @@
 
   </details>
 
-### Kontak pelaporan pasif (2)
+- [**Kanton Luzern**](https://informatik.lu.ch/vdp) · `itsecurity@lu.ch` · **Safe harbor:** Eksplisit · DE/EN
+  Cakupan meliputi sistem yang dapat diakses publik di bawah *.lu.ch, *.edulu.ch dan *.sluz.ch. DoS, social engineering, brute force, modifikasi data dan ekstraksi data massal dilarang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Sofern Sie diese Policy einhalten und in gutem Glauben handeln, betrachten wir Ihre Aktivitäten als verantwortungsvolle Sicherheitsforschung. Der Kanton Luzern strebt in diesem Rahmen keine rechtlichen Schritte aufgrund der zur Meldung notwendigen Handlungen an."
+
+  </details>
+
+### Kontak pelaporan pasif (9)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Kanton Freiburg / Canton de Fribourg**](https://www.fr.ch/.well-known/security.txt) (`security@fr.ch`, FR/DE/EN) - security.txt diterbitkan oleh kanton dengan kontak keamanan dan halaman kontak.
+- [**Kanton Graubünden**](https://www.gr.ch/.well-known/security.txt) (`security@gr.ch`, DE/EN) - security.txt diterbitkan oleh kanton dengan alamat kontak keamanan sendiri.
+- [**Kanton Neuenburg / Canton de Neuchâtel**](https://www.ne.ch/.well-known/security.txt) (`sien.securite@ne.ch`, FR) - security.txt menunjuk kunci PGP publik dan hall of fame.
 - [**Kanton Schwyz**](https://www.sz.ch/.well-known/security.txt) (`incidents.afi@sz.ch`, EN/DE) - Terbuka untuk peneliti internasional. security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai.
 - [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Terbuka untuk peneliti internasional. Apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan ketentuan safe harbor: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
+- [**Kanton Waadt / Canton de Vaud**](https://www.vd.ch/.well-known/security.txt) (`securite.ssi@vd.ch`, FR/EN) - security.txt menunjuk VDP di vd.ch/vdp dan securite.ssi@vd.ch; halaman kebijakan tidak dapat dibaca oleh crawler.
+- [**Kanton Zug**](https://www.zg.ch/.well-known/security.txt) (`it.security@zg.ch`, DE/EN) - security.txt meminta peneliti melaporkan kerentanan teknis ke organisasi keamanan TI kanton.
+- [**Ville de Genève**](https://www.ville-geneve.ch/.well-known/security.txt) (`rssi.dsic@geneve.ch`, FR/EN) - security.txt diterbitkan oleh kota dengan kontak petugas keamanan informasinya.
+- [**Ville de Lausanne**](https://www.lausanne.ch/.well-known/security.txt) (`securite.informatique@lausanne.ch`, FR/EN) - security.txt mendorong pelaporan kerentanan teknis ke unit keamanan TI kota.
 
 ## Perusahaan & platform (6)
 

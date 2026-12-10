@@ -2,9 +2,17 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**11 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
+**13 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (14)](#perusahaan--platform-14)
 
-## Pemerintah pusat (6)
+## Pemerintah pusat (7)
+
+- [**GCSB / New Zealand Intelligence Community**](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) · `web@nzic.govt.nz` · **Safe harbor:** Eksplisit · EN
+  Pedoman Pengungkapan Bertanggung Jawab untuk situs NZIC termasuk gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz dan protectivesecurity.govt.nz. Laporan dalam bahasa Inggris melalui email; konfirmasi dalam tujuh hari. Layanan pihak ketiga dan instansi lain di luar cakupan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take legal action against you, suspend or terminate your access to our services as long as you follow these guidelines when reporting the issue to us."
+
+  </details>
 
 - [**Ministry of Education (New Zealand)**](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) · `security.reports@education.govt.nz` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   Standar pengungkapan yang bertanggung jawab Kementerian Pendidikan: lapor ke security.reports@education.govt.nz. security.txt menyatakan tidak ada bug bounty dan tidak ada imbalan uang; kontributor dapat diakui di hall of fame atau lewat surat pengakuan.
@@ -39,7 +47,7 @@
 - [**University of Canterbury**](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live.
 
-## Perusahaan & platform (8)
+## Perusahaan & platform (14)
 
 - [**.nz Registry**](https://internetnz.nz/report-a-vulnerability/) · `security@internetnz.net.nz` · **Safe harbor:** Belum diketahui
   Operator registri kode negara .nz dengan kebijakan pengungkapan kerentanan yang dipublikasikan.
@@ -77,12 +85,26 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+- [**Vend**](https://www.vend.com/responsible-disclosure-policy.txt) · `responsible-disclosure@vend.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+  Kebijakan Pengungkapan Bertanggung Jawab mencakup *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi dan *.oikotie.fi. Tidak ada uang atau swag; pengakuan di Security Hall of Fame.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy;"
+  - **Tautan Hall of Fame:** https://www.vend.com/security-hall-of-fame.txt
+
+  </details>
+
+### Kontak pelaporan pasif (6)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Fisher & Paykel Appliances**](https://www.fisherpaykel.com) (`is@fisherpaykel.com`, EN) - security.txt memuat alamat email keamanan informasi dan kunci OpenPGP. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour.
+- [**Genesis Energy**](https://www.genesisenergy.co.nz) (`security@genesisenergy.co.nz`, EN) - security.txt hanya memuat email kontak keamanan; tidak ada kebijakan, cakupan, atau informasi hadiah.
+- [**Heartland Bank**](https://www.heartland.co.nz) (`security@heartland.co.nz`, EN) - security.txt mencantumkan email dan telepon keamanan. Halaman online-security yang ditautkan menjelaskan cara melaporkan aktivitas mencurigakan, bukan program pengujian; tidak ada cakupan atau safe harbour.
 - [**Kiwibank Responsible Disclosure Programme**](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) (EN) - Program pengungkapan yang bertanggung jawab dari Kiwibank, mencakup kiwibank.co.nz dan aplikasi seluler Kiwibank. Laporan dikirim melalui formulir online yang ditautkan dari halaman kebijakan. Kiwibank berjanji mengonfirmasi laporan dalam 10 hari kerja, tidak menawarkan bug bounty atau insentif finansial, dan halaman ini tidak memuat pernyataan perlindungan hukum.
+- [**Pushpay**](https://www.pushpay.com) (`security@pushpay.com`, EN) - security.txt memberikan email keamanan dan menyatakan bahwa Pushpay tidak membayar bug bounty.
+- [**Trade Me**](https://www.trademe.co.nz) (`sitesecurity@trademe.co.nz`, EN) - security.txt hanya memuat kontak keamanan dan kunci PGP; tidak ada kebijakan pengungkapan atau ketentuan program yang dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

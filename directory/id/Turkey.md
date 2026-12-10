@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (9)](#perusahaan--platform-9)
+**8 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (10)](#perusahaan--platform-10)
 
 ## Pemerintah pusat (2)
 
@@ -23,7 +23,7 @@
 
 - [**İstanbul Büyükşehir Belediyesi (İBB)**](https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/) (TR) - Pemeriksaan IBB dan sejumlah pemda besar tidak menemukan VDP maupun security.txt resmi, hanya kebijakan keamanan informasi umum. Pelaporan pasif lewat USOM saja; jangan menguji.
 
-## Perusahaan & platform (9)
+## Perusahaan & platform (10)
 
 - [**Akçansa**](https://www.akcansa.com.tr/security-policy/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · TR/EN
   Produsen semen (JV Heidelberg Materials / Sabancı). security.txt dan kunci PGP dipublikasikan. Konfirmasi 3 hari kerja, triase 7 hari, remediasi 7-30 hari berdasar CVSS, embargo 90 hari. Tanpa batas peserta.
@@ -74,11 +74,12 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Dream Games**](https://www.dreamgames.com) (`cybersecurity@dreamgames.com`, EN/TR) - security.txt hanya memuat email kontak keamanan siber; tidak ada kebijakan, cakupan, atau pernyataan safe harbour.
 - [**Milli Piyango / Sisal Şans**](https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi) (TR) - Operator lotre nasional. Konfirmasi 3 hari kerja. Tanpa daftar cakupan, SLA perbaikan, atau safe harbor tertulis. Hanya kanal pelaporan pasif.
 
 ---

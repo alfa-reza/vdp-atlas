@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**3 active VDPs/bounties** · **8 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (5)](#companies--platforms-5)
+**3 active VDPs/bounties** · **16 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (11)](#subnational-governments-11) · [Companies & platforms (5)](#companies--platforms-5)
 
 ## National government (3)
 
@@ -15,14 +15,22 @@
 - [**NABC - National Agricultural Big Data Center**](https://nabc.go.th/privacy-policy) (`nabc@oae.go.th`, TH) - Privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th.
 - [**ThaiCERT (NCERT) incident coordination**](https://www.thaicert.or.th/en/support-coordination-activities/) (`thaicert@ncsa.or.th`, TH/EN) - National CERT under NCSA. Contact thaicert@ncsa.or.th, hotline 0-2114-3531, LINE official and THCert HelpDesk app. Handles incident reports and coordination. No VDP terms, safe harbor, HoF or reward are published.
 
-## Subnational governments (3)
+## Subnational governments (11)
 
-### Passive reporting channels (3)
+### Passive reporting channels (11)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Arphon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลอาโพน), Surin**](https://www.arpon.go.th/policy/security) (`saraban_06321306@dla.go.th`, TH) - Website security policy of Arphon subdistrict administrative organization (Surin province) with a responsible disclosure section. Reports go to saraban_06321306@dla.go.th, the LINE account @assystem or phone 044-558959. No scope, bounty or safe-harbor terms are stated.
+- [**Ban Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลบ้านดง), Phitsanulok**](https://www.bandong.go.th/policy/security) (`saraban_06650306@dla.go.th`, TH) - Website security policy of Ban Dong subdistrict administrative organization (Phitsanulok province) with a responsible disclosure section. Reports go to saraban_06650306@dla.go.th, the LINE account @assystem or phone 055-009-820. No scope, bounty or safe-harbor terms are stated.
+- [**Chom Sa-at Subdistrict Municipality (เทศบาลตำบลชมสะอาด), Roi Et**](https://www.chomsa-at.go.th/policy/security) (`saraban_05451503@dla.go.th`, TH) - Website security policy of Chom Sa-at subdistrict municipality (Roi Et province) with a responsible disclosure section. Reports go to saraban_05451503@dla.go.th, the LINE account @assystem or phone 043-577330. No scope, bounty or safe-harbor terms are stated.
+- [**Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin**](https://www.itue.go.th/policy/security) (`saraban@itue.go.th`, TH) - Website security policy of Itue subdistrict municipality (Kalasin province) with a responsible disclosure section. Reports go to saraban@itue.go.th, the LINE account @assystem or phone 043840637. No scope, bounty or safe-harbor terms are stated.
+- [**Na An Subdistrict Municipality (เทศบาลตำบลนาอาน), Loei**](https://www.naanloei.go.th/policy/security) (`saraban_05420107@dla.go.th`, TH) - Website security policy of Na An subdistrict municipality (Loei province) with a responsible disclosure section. Reports go to saraban_05420107@dla.go.th, the LINE account @assystem or phone 042-833514; the page promises a response within 24-48 hours. No scope, bounty or safe-harbor terms are stated.
+- [**Na Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลนาดง), Bueng Kan**](https://nadong.go.th/policy/security) (`saraban_06380505@dla.go.th`, TH) - Website security policy of Na Dong subdistrict administrative organization (Bueng Kan province) with a responsible disclosure section. Reports go to saraban_06380505@dla.go.th, the LINE account @assystem or phone 042-490-864. No scope, bounty or safe-harbor terms are stated.
 - [**Phitsanulok Municipality**](https://phsmun.go.th/.well-known/security.txt) (`webmaster@phsmun.go.th`, TH/EN) - Passive findings only.
+- [**Tha Song Khon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลท่าสองคอน), Maha Sarakham**](https://thasongkhon.go.th/policy/security) (`saraban_06440106@dla.go.th`, TH) - Website security policy of Tha Song Khon subdistrict administrative organization (Maha Sarakham province) with a responsible disclosure section. Reports go to saraban_06440106@dla.go.th, the LINE account @assystem or phone 043-758099. No scope, bounty or safe-harbor terms are stated.
+- [**Thung Khao Luang Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลทุ่งเขาหลวง), Roi Et**](https://www.tklsao.go.th/policy/security) (`saraban_06452001@dla.go.th`, TH) - Website security policy of Thung Khao Luang subdistrict administrative organization (Roi Et province) with a responsible disclosure section. Reports go to saraban_06452001@dla.go.th, the LINE account @assystem or phone 043-658044. No scope, bounty or safe-harbor terms are stated.
 - [**Trang City**](https://trangcity.go.th/.well-known/security.txt) (TH) - Personal Gmail contact; passive findings only.
 - [**Uthai Thani City**](https://www.uthaicity.go.th/.well-known/security.txt) (`security@uthaicity.go.th`, TH/EN) - Explicit responsible-disclosure policy + SLA (first contact 3 workdays, fix/roadmap 30 days); no HoF; request a written reply.
 

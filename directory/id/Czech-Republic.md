@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (2)](#universitas--institusi-2)
+**8 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah pusat (2)
 
@@ -31,7 +31,7 @@
 
 - [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS) - Kontak kybez@brno.cz (unit keamanan siber kota); file sudah kedaluwarsa, jadi kontak bersifat best-effort. Tidak ada kebijakan atau izin pengujian.
 
-## Perusahaan & platform (11)
+## Perusahaan & platform (12)
 
 - [**Active24**](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) · `csirt@active24.cz` · **Safe harbor:** Belum diketahui
   Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan.
@@ -47,6 +47,15 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "If conditions are met according to the version of CVD policy in effect on the date the vulnerability was reported, Researcher acts in good faith and complies with applicable law: no civil claims, no criminal complaint filed."
+
+  </details>
+
+- [**Seznam.cz**](https://www.seznam.cz/.well-known/security-policy.html) · `csirt@firma.seznam.cz` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih, Hall of Fame, Opsional · **Imbalan:** Imbalan opsional (Pengakuan atas semua kontribusi dan kemungkinan imbalan untuk isu tinggi atau kritis, sesuai kebijakan Seznam.) · CS/EN/SK
+  Temuan tingkat aplikasi dapat dikirim ke bug.bounty@firma.seznam.cz; laporan lain ke alamat di security.txt. Cakupan meliputi domain terdaftar Seznam.cz, a.s. Dan rentang IP 2a02:0598::/32 serta 77.75.72.0/20.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Authorized in view of any applicable laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy, and we will not bring a claim against you for circumvention of technology controls"
+  - **Tautan Hall of Fame:** https://www.seznam.cz/.well-known/security-hall-of-fame.html
 
   </details>
 
@@ -67,15 +76,17 @@
 - [**O2 Czech Republic CERT**](https://www.o2.cz/soukromi/cert) (`cert@o2.cz`, CS/EN) - CERT milik operator telekomunikasi yang terakreditasi Trusted Introducer sejak 2013. Laporan insiden dikirim ke abuse@o2.cz, masalah routing ke router@o2.cz, dan komunikasi keamanan lainnya ke cert@o2.cz (didukung PGP); deskripsi tim RFC 2350 tersedia. Program bug bounty O2 terpisah berjalan di HackerOne dan tidak dicantumkan di sini.
 - [**Česká spořitelna**](https://www.csas.cz/) (`cdc@csas.cz`, CS/EN) - Hanya security.txt (Kontak cdc@csas.cz, Expires 2099-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat pertahanan siber bank.
 
-## Universitas & institusi (2)
+## Universitas & institusi (4)
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Charles University Prague**](https://cuni.cz/.well-known/security.txt) (`abuse@cuni.cz`, EN/CS) - Pengakuan peneliti terbukti (program security.txt); ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; halaman kebijakan resmi belum terverifikasi.
 - [**Masaryk University**](https://it.muni.cz/en/services/security-incidents-reporting) (`csirt@muni.cz`, EN/CS) - Praktis terbatas komunitas; konfirmasi kelayakan asing.
+- [**Technická univerzita v Liberci**](https://www.tul.cz/) (`web@tul.cz`, CS/EN)
+- [**Západočeská univerzita v Plzni**](https://zcu.cz/) (`abuse@zcu.cz`, CS)
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

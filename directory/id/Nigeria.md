@@ -2,11 +2,11 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (1)](#universitas--institusi-1)
+**5 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-## Pemerintah pusat (3)
+## Pemerintah pusat (4)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -14,6 +14,7 @@
 - [**NCC-CSIRT (Nigerian Communications Commission Computer Security Incident Response Team)**](https://csirt.ncc.gov.ng/) (`incident@csirt.ncc.gov.ng`, EN) - CSIRT sektor telekomunikasi dari Komisi Komunikasi Nigeria. Saluran publik: formulir laporan insiden, formulir laporan kerentanan, +234-9-624-4000 (saluran insiden), dan kunci PGP yang dipublikasikan. Halaman yang dibaca tidak memuat pernyataan safe harbor.
 - [**ngCERT Vulnerability Report**](https://cert.gov.ng/vulnerability-report/individual) (`info@cert.gov.ng`, EN) - Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499.
 - [**NITDA-CERRT (Computer Emergency Readiness and Response Team)**](https://cerrt.nitda.gov.ng/) (`cerrt@nitda.gov.ng`, EN) - CERT sektor pemerintah milik NITDA untuk institusi publik federal. Menyediakan hotline insiden 24/7 (+234 817 877 4580), formulir laporan insiden publik untuk phishing, malware, ransomware, akses tidak sah, kebocoran data, dan defacement, serta kunci PGP. Tidak ada pernyataan safe harbor publik di halaman yang dibaca.
+- [**OSPRE Nigeria (Office for Strategic Preparedness and Resilience) Responsible Disclosure**](https://osprenigeria.gov.ng/) (`security@osprenigeria.gov.ng`, EN) - Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only. **Batasan:** Probing, pemindaian, atau pengujian kerentanan tanpa otorisasi dilarang; laporkan kerentanan yang ditemukan ke security@osprenigeria.gov.ng..
 
 ## Perusahaan & platform (8)
 

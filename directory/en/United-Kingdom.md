@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**89 active VDPs/bounties** · **30 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (50)](#subnational-governments-50) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (3)](#universities--institutions-3) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**89 active VDPs/bounties** · **34 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (54)](#subnational-governments-54) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (3)](#universities--institutions-3) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (7)
 
@@ -36,7 +36,7 @@
 
 - [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition.
 
-## Subnational governments (50)
+## Subnational governments (54)
 
 - [**ACE Learning - multi-academy trust**](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) · `security@ace-learning.org.uk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Public thanks on request after fix; good-faith reports under the policy "will not seek legal action or refer you to the police", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; small trust (3 sites); pupil data = safeguarding; stop and report immediately. **Restriction:** Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities.
@@ -131,13 +131,14 @@
 - [**West Suffolk Council**](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) · `cyber.security@westsuffolk.gov.uk` · **Safe harbor:** Partial · EN
   Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days.
 
-### Passive reporting channels (24)
+### Passive reporting channels (28)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Argyll and Bute Council**](https://argyll-bute.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council.
 - [**Barnsley Hospital NHS Foundation Trust**](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline; ⚠️ health data.
+- [**Camden Council**](https://www.camden.gov.uk/) (EN) - Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 - [**Causeway Coast and Glens Borough Council**](https://causewaycoastandglens.gov.uk/.well-known/security.txt) (EN) - Security.txt contact for incidental findings only.
 - [**City of Wolverhampton Council**](https://www.wolverhampton.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**City of York Council**](https://www.york.gov.uk/security) (EN) - Passive reporting channel without active testing permission.
@@ -147,6 +148,8 @@
 - [**Essex County Council**](https://www.essex.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid.
 - [**Harlow District Council**](https://www.harlow.gov.uk/.well-known/security.txt) (`it.security@harlow.gov.uk`, EN) - Open to international researchers. NCSC baseline.
 - [**Islington Council**](https://www.islington.gov.uk/.well-known/security.txt) (`cybersecurity@islington.gov.uk`, EN) - Open to international researchers. NCSC baseline.
+- [**Lancashire County Council**](https://www.lancashire.gov.uk/) (EN) - Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.
+- [**Leicester City Council**](https://www.leicester.gov.uk/) (`security@bigbluedoor.net`, EN) - Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.
 - [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive.
 - [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
@@ -154,6 +157,7 @@
 - [**Somerset Council**](https://www.somerset.gov.uk/.well-known/security.txt) (`cybersecurity@somerset.gov.uk`, EN) - Open to international researchers. NCSC baseline.
 - [**South Kesteven District Council**](https://www.southkesteven.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**South Staffordshire Council**](https://www.sstaffs.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile.
+- [**Southwark Council**](https://www.southwark.gov.uk/) (EN) - Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 - [**UK Parliament**](https://www.parliament.uk/.well-known/security.txt) (EN) - Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing.
 - [**Vale of White Horse District Council**](https://www.whitehorsedc.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via CivicUK; no written SLA.
 - [**Wealden District Council**](https://wealden.gov.uk/.well-known/security.txt) (`security@wealden.gov.uk`, EN) - Open to international researchers. NCSC baseline.

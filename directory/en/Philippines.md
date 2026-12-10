@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**3 active VDPs/bounties** · **10 passive channels** · [National government (4)](#national-government-4) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (4)](#universities--institutions-4)
+**3 active VDPs/bounties** · **11 passive channels** · [National government (4)](#national-government-4) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (4)](#universities--institutions-4)
 
 ## National government (4)
 
@@ -24,15 +24,16 @@
 - [**National Computer Emergency Response Team (NCERT / CERT-PH) incident submission**](https://www.ncert.gov.ph/submit-an-incident/) (EN/TL) - The national CERT under the DICT Cybersecurity Bureau accepts incident reports (check the live page for current email and phone contacts). NCERT also publishes advisories. No public VDP terms, safe harbor, HoF or bounty are stated.
 - [**PCSSD**](https://pcssd.gov.ph/.well-known/security.txt) - security.txt pointing to pcssd.gov.ph/contact (aggregator-sourced; verify live); small sports-scuba body.
 
-## Subnational governments (3)
+## Subnational governments (4)
 
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Bago City Water District**](https://bagocitywd.gov.ph/.well-known/security.txt) (EN) - Gmail contact (weak professionalism signal)
 - [**Davao City Water District**](https://davao-water.gov.ph/.well-known/security.txt) (EN) - Infosec contact.
+- [**Iligan City Cyber Incident Response System (CIRS)**](https://ictc.iligan.gov.ph/iims/cirs/) (EN) - Cyber incident reporting portal run by the Iligan City Information and Communications Technology Center. Citizens and city employees can report phishing, malware, ransomware, data breaches, unauthorised access and similar incidents without an account; reports are handled confidentially under the Data Privacy Act.
 - [**Valenzuela City security.txt**](https://nocontact.valenzuela.gov.ph/security.txt) (`nocontact@valenzula.gov.ph`, EN/TL) - Local government security.txt that welcomes responsible disclosure from human researchers but explicitly forbids automated, AI-driven or scripted scanning without prior written authorization. Researchers are asked to contact the published address (as written: nocontact@valenzula.gov.ph) before any testing beyond passive observation.
 
 ## Companies & platforms (2)

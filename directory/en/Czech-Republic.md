@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **9 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (2)](#universities--institutions-2)
+**8 active VDPs/bounties** · **11 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (12)](#companies--platforms-12) · [Universities & institutions (4)](#universities--institutions-4)
 
 ## National government (2)
 
@@ -31,7 +31,7 @@
 
 - [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS) - Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.
 
-## Companies & platforms (11)
+## Companies & platforms (12)
 
 - [**Active24**](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) · `csirt@active24.cz` · **Safe harbor:** Unknown
   Czech hosting provider publishing a security vulnerability reporting FAQ.
@@ -47,6 +47,15 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "If conditions are met according to the version of CVD policy in effect on the date the vulnerability was reported, Researcher acts in good faith and complies with applicable law: no civil claims, no criminal complaint filed."
+
+  </details>
+
+- [**Seznam.cz**](https://www.seznam.cz/.well-known/security-policy.html) · `csirt@firma.seznam.cz` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit, Hall of Fame, Discretionary · **Reward:** Discretionary reward (Recognition for all contributions and possible rewards for high or critical issues, at Seznam's discretion.) · CS/EN/SK
+  Application-level findings may be sent to bug.bounty@firma.seznam.cz; other reports go to the security.txt address. Scope covers domains registered by Seznam.cz, a.s. And IP ranges 2a02:0598::/32 and 77.75.72.0/20.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Authorized in view of any applicable laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy, and we will not bring a claim against you for circumvention of technology controls"
+  - **Hall of Fame link:** https://www.seznam.cz/.well-known/security-hall-of-fame.html
 
   </details>
 
@@ -67,15 +76,17 @@
 - [**O2 Czech Republic CERT**](https://www.o2.cz/soukromi/cert) (`cert@o2.cz`, CS/EN) - Telecom operator's CERT, accredited by Trusted Introducer since 2013. Incident reports go to abuse@o2.cz, routing issues to router@o2.cz and other security communication to cert@o2.cz (PGP supported); an RFC 2350 team description is published. The separate O2 bug bounty runs on HackerOne and is not listed here.
 - [**Česká spořitelna**](https://www.csas.cz/) (`cdc@csas.cz`, CS/EN) - security.txt only (Contact cdc@csas.cz, Expires 2099-12-31) with no policy link; recorded as a passive channel to the bank's cyber defence centre.
 
-## Universities & institutions (2)
+## Universities & institutions (4)
 
-### Passive reporting channels (2)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Charles University Prague**](https://cuni.cz/.well-known/security.txt) (`abuse@cuni.cz`, EN/CS) - Researcher recognition evidenced (security.txt program); ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; official policy page unverified.
 - [**Masaryk University**](https://it.muni.cz/en/services/security-incidents-reporting) (`csirt@muni.cz`, EN/CS) - Practically community-limited; confirm foreign eligibility.
+- [**Technická univerzita v Liberci**](https://www.tul.cz/) (`web@tul.cz`, CS/EN)
+- [**Západočeská univerzita v Plzni**](https://zcu.cz/) (`abuse@zcu.cz`, CS)
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

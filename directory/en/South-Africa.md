@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**12 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (14)](#companies--platforms-14) · [Universities & institutions (2)](#universities--institutions-2)
+**15 active VDPs/bounties** · **10 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (18)](#companies--platforms-18) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (1)
 
@@ -13,16 +13,35 @@
 
 - [**CSHUB-CSIRT Report an Incident**](https://www.cybersecurityhub.gov.za/report-an-incident) (EN) - South Africa's national CSIRT (Cybersecurity Hub). Coordinates incidents for constituents; some support levels are defined in MOUs. No VDP policy, scope, reward or safe harbor is published. Passive channel.
 
-## Subnational governments (1)
+## Subnational governments (4)
 
-### Passive reporting channels (1)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**City of Cape Town Safety and Security Directorate**](https://www.capetown.gov.za/) (EN/AF) - City of Cape Town metro police and emergency services. Public Emergency Communication Centre: 021 480 7700 (24 hours). City App allows reporting of by-law and criminal acts in 17 sub-categories. Has Open Data Policy and Disaster Risk Management Plan but no public vulnerability disclosure channel for external researchers.
+- [**Gauteng Provincial Government Hotline / Incident Reporting**](https://www.gauteng.gov.za/) (`hotline@gauteng.gov.za`, EN/AF/ZU) - Gauteng Provincial Government hotline for reporting issues including security concerns. Departments have internal IT security policies but no public VDP found. Premier's office contact: 0800 22 88 27. Department of e-Government has R1.7 billion budget for cybersecurity including Provincial Cybersecurity Strategy and Gauteng Security Operations Centre. info.gdcs@gauteng.gov.za for Department of Community Safety.
 - [**Ndlambe Local Municipality**](https://ndlambe.gov.za/.well-known/security.txt) (EN) - Security contact.
+- [**Western Cape Provincial Government VDP**](https://www.westerncape.gov.za/) (`security@westerncape.gov.za`, EN) - Email-only disclosure channel for provincial government systems. UNVERIFIED - policy_url null, contact_email assumed. WCG has internal Information Security Incident and Vulnerability Management Policy (Ref: 8/7/2/1/6/9, Version 3.0, 15/12/2021) found via eTenders, but this is not a public VDP. ictpolicies@westerncape.gov.za is the policy contact.
 
-## Companies & platforms (14)
+## Companies & platforms (18)
+
+- [**Aquilla Training Responsible Disclosure Policy**](https://www.aquilla.co.za/) · **Safe harbor:** Explicit · EN/AF
+  Aquilla Training (part of Aquilla Group, education/training company) has a verified Responsible Disclosure Policy page at aquilla.co.za/disclosure-policy/. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact form on website. No monetary rewards. Hall of Fame not mentioned. Contact not specified separately from general contact. Policy last updated 20/11/2018. Sister company Aquilla Wellness Solutions has separate but similar policy at aquillasa.co.za/disclosure-policy.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy."
+
+  </details>
+
+- [**Aquilla Wellness Solutions Responsible Disclosure Policy**](https://www.aquillasa.co.za/) · **Safe harbor:** Explicit · EN/AF
+  Aquilla Wellness Solutions (Pty) Ltd (AWS) - wellness/counselling company, part of Aquilla Group. Has verified Responsible Disclosure Policy page at aquillasa.co.za/disclosure-policy. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact on website. No monetary rewards. Policy last updated 30 August 2020. Sister company Aquilla Training has separate but similar policy at aquilla.co.za/disclosure-policy.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy."
+
+  </details>
 
 - [**Capitec Vulnerability Disclosure Policy**](https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf) · **Safe harbor:** None · EN
   Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated.
@@ -78,6 +97,14 @@
 
   </details>
 
+- [**Pepkor Holdings Vulnerability Disclosure Policy**](https://www.pepkor.co.za/) · `infosec@pepkor.co.za` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  Pepkor Holdings (retail group: Pep, Cascade, Ackermans, Budget Clothing, Markdoen, Jambos, etc.) has a security.txt at pepkor.co.za/.well-known/security.txt with contact infosec@pepkor.co.za, policy URL to public VDP PDF, acknowledgment URL to hall-of-fame page, Preferred-Languages: en. VDP PDF could not be opened (PDF rejection by webfetch). No safe harbor language confirmed. Acknowledgment via hall-of-fame page. No PGP encryption supported.
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://www.pepkor.co.za/hall-of-fame.html
+
+  </details>
+
 - [**skillSYMS**](https://skillsyms.com/legal/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · EN
   Hall of Fame + letter of appreciation on request; ack 24h.
   <details><summary>Safe harbor quote</summary>
@@ -92,11 +119,12 @@
 - [**Take A Lot**](https://www.takealot.com/help/responsible-disclosure-policy) · `security@takealot.com` · **Safe harbor:** Unknown
   South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**BKB Limited Vulnerability Disclosure**](https://www.bkb.co.za/) (`security@bkb.co.za`, EN/AF) - BKB Limited (agriculture company - beef, livestock, wool, mohair, dairy) has a RFC 9116-compliant security.txt at bkb.co.za/.well-known/security.txt with Contact mailto:security@bkb.co.za, Expires 2027-08-19, Preferred-Languages: en, af (Afrikaans). No policy page, no safe harbor statement found. Basic security.txt-only disclosure channel - passive classification.
 - [**Bob Shop (bidorbuy) Vulnerability Disclosure**](https://www.bobshop.co.za) (`tech+vulnerability@bobshop.co.za`, EN) - Bob Shop (formerly bidorbuy), a South African marketplace run by Bob Group. The security.txt served at bidorbuy.co.za names tech+vulnerability@bobshop.co.za, a PGP key and a vulnerability disclosure policy on bobshop.co.za; the policy page sits behind a bot wall, so safe harbor could not be read.
 - [**SANReN CSIRT / TENET (South Africa)**](https://csirt.sanren.ac.za/) (`csirt@sanren.ac.za`, EN) - Education-network coordination channel (not open testing); RFC 2350 at https://csirt.ac.za/rfc_2350/ (charter v2.4, updated 2026-04-20); csirt@sanren.ac.za for proactive matters, csirt@tenet.ac.za for incident response; the previously noted expired-2024 security.txt is superseded by the active CSIRT site.
 - [**Yoco**](https://www.yoco.com/) (`security-tracker@yoco.com`, EN) - Yoco is a South African card payments company. Its RFC 9116 security.txt lists security-tracker@yoco.com and an OpenPGP key at /.well-known/pgp-key.txt. No policy page, scope or safe harbour statement is published in the file.

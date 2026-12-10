@@ -2,9 +2,17 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**11 active VDPs/bounties** · **4 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (8)](#companies--platforms-8)
+**13 active VDPs/bounties** · **9 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (14)](#companies--platforms-14)
 
-## National government (6)
+## National government (7)
+
+- [**GCSB / New Zealand Intelligence Community**](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) · `web@nzic.govt.nz` · **Safe harbor:** Explicit · EN
+  Responsible Disclosure Guidelines for NZIC websites including gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz and protectivesecurity.govt.nz. Reports in English by email; acknowledgement within seven days. Third-party hosted services and other agencies are out of scope.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against you, suspend or terminate your access to our services as long as you follow these guidelines when reporting the issue to us."
+
+  </details>
 
 - [**Ministry of Education (New Zealand)**](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) · `security.reports@education.govt.nz` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · EN
   Ministry of Education responsible disclosure standards: report to security.reports@education.govt.nz. The security.txt states there is no bug bounty and no financial rewards; contributors can be recognised in the hall of fame or with a letter of acknowledgement.
@@ -39,7 +47,7 @@
 - [**University of Canterbury**](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Bugcrowd; HoF (100 names); confirm exact engagement URL live.
 
-## Companies & platforms (8)
+## Companies & platforms (14)
 
 - [**.nz Registry**](https://internetnz.nz/report-a-vulnerability/) · `security@internetnz.net.nz` · **Safe harbor:** Unknown
   Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)
@@ -77,12 +85,26 @@
 
   </details>
 
-### Passive reporting channels (1)
+- [**Vend**](https://www.vend.com/responsible-disclosure-policy.txt) · `responsible-disclosure@vend.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  Responsible Disclosure Policy covering *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi and *.oikotie.fi. No money or swag; recognition in the Security Hall of Fame.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy;"
+  - **Hall of Fame link:** https://www.vend.com/security-hall-of-fame.txt
+
+  </details>
+
+### Passive reporting channels (6)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Fisher & Paykel Appliances**](https://www.fisherpaykel.com) (`is@fisherpaykel.com`, EN) - security.txt publishes an information-security email address and an OpenPGP key. No policy page, scope or safe-harbour statement is published.
+- [**Genesis Energy**](https://www.genesisenergy.co.nz) (`security@genesisenergy.co.nz`, EN) - security.txt publishes a security contact email only; no policy, scope or reward information is published.
+- [**Heartland Bank**](https://www.heartland.co.nz) (`security@heartland.co.nz`, EN) - security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published.
 - [**Kiwibank Responsible Disclosure Programme**](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) (EN) - Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.
+- [**Pushpay**](https://www.pushpay.com) (`security@pushpay.com`, EN) - security.txt gives a security email and states that Pushpay does not pay bug bounties.
+- [**Trade Me**](https://www.trademe.co.nz) (`sitesecurity@trademe.co.nz`, EN) - security.txt publishes a security contact and PGP key only; no disclosure policy or programme terms are published.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

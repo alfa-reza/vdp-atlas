@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**616 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (555)](#companies--platforms-555) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
+**625 active VDPs/bounties** · **26 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (581)](#companies--platforms-581) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
 
 ## National government (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Companies & platforms (555)
+## Companies & platforms (581)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Crypto DEX protocol with a documentation-based bug bounty program.
@@ -362,6 +362,15 @@
 - [**Cointracker**](https://www.cointracker.io/security) · `security@cointracker.io` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. CoinTracker is a crypto tax platform with a security page. Listed in diodb as full safe harbor (unverified)
 
+- [**Commerzbank**](https://www.commerzbank.de/konzern/sec/security.html) · `security-vulnerability-disclosure@commerzbank.com` · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN/DE
+  Reports are accepted by email in English or German. Automated scanner output without explanatory documentation is out of scope.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "If you act in good faith and follow this Vulnerability Disclosure Policy, Commerzbank has no reason to report your research to law enforcement authorities."
+  - **Hall of Fame link:** https://www.commerzbank.de/konzern/sec/index.html
+
+  </details>
+
 - [**conferencebadge.com**](https://www.conferencebadge.com/security) · `security@conferencebadge.com` · **Safe harbor:** Unknown
   ConferenceBadge is a Canadian event badge software company headquartered in Quebec.
 
@@ -390,6 +399,9 @@
 
 - [**Crowdin**](https://support.crowdin.com/vulnerability-policy/) · **Safe harbor:** Unknown · EN
   Crowdin states on its own support page that its bug bounty is transitioning to a private HackerOne program and asks researchers to email support@crowdin.com with their HackerOne handle for an invitation.
+
+- [**CrowdStrike**](https://www.crowdstrike.com/en-us/report-a-security-bug/) · `csirt@crowdstrike.com` · **Safe harbor:** None · EN
+  Out of scope includes vendor issues, end-of-life products, banner or version disclosure and best-practice gaps. Researchers must not retain customer data.
 
 - [**crunchbase.com**](https://www.crunchbase.com/.well-known/security-policy.html) · `security@crunchbase.com` · **Safe harbor:** Unknown
   HQ: United States. Crunchbase is a global startup data platform that publishes a security policy file.
@@ -427,6 +439,9 @@
 
 - [**Defibox**](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) · `bounty@defibox.io` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Defibox is a DeFi crypto platform; the linked support article announces its official bug bounty program.
+
+- [**Dell Technologies**](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) · `secure@dell.com` · **Safe harbor:** None · **Reward:** Paid bounty (Dell runs bug bounty programs for its applications and products via Bugcrowd, and also accepts reports directly at secure@dell.com.) · EN
+  The CVD policy asks researchers to avoid affecting system integrity or availability without owner permission and to do only the minimum necessary for a proof of concept.
 
 - [**Delta Air Lines Vulnerability Disclosure Guidelines**](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) · **Safe harbor:** Partial · EN
   Delta Assets include website and mobile app; disclosure process outlined in the guidelines. HQ: United States (Atlanta)
@@ -766,6 +781,14 @@
 
   </details>
 
+- [**Glencore Vulnerability Disclosure Programme**](https://www.glencore.com/) · **Safe harbor:** Explicit · EN/DE
+  Glencore global natural resources company with South African operations. Active VDP with explicit safe harbor ('We will not pursue legal action / demands unless deliberate non-compliance'). No reward offered. Response within 7 days. In-scope: any platform/service under Glencore's direct ownership or indirectly controlled worldwide. Out-of-scope: clickjacking, social engineering, weak SSL ciphers/certs, DoS/DDoS, physical attacks, data modification/destruction, actions violating international law. Submission via webform at report-vulnerability page and security.txt.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action / demands (unless deliberate non-compliance with this programme). We will provide a response and acknowledgement of your lodgement of your report within 7 days."
+
+  </details>
+
 - [**Globant**](https://www.globant.com/vulnerability-disclosure-policy) · `vulnerabilities@globant.com` · **Safe harbor:** Explicit · EN
   Globant, an Argentine IT services company, publishes a vulnerability disclosure policy with an email intake at vulnerabilities@globant.com and an explicit authorization statement for good-faith research. In-scope systems include globant.com, Jira, PowerBI and StarMeUp properties.
   <details><summary>Safe harbor quote</summary>
@@ -934,6 +957,14 @@
 
 - [**JivoChat**](https://jivochat.com/bugbounty/) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
   JivoChat's bug bounty page pays $30-$300 via PayPal by severity for reports sent to bugbounty@jivochat.com covering jivosite.com and jivochat.com domains, with public thanks offered.
+
+- [**Johnson Controls**](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) · `TrustCenter@jci.com` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  Testing may be conducted on Johnson Controls solutions, preferably in a non-production environment after following the hardening guide. Reports go through the advisory form or TrustCenter@jci.com.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.johnsoncontrols.com/trust-center/cybersecurity/security-advisories
+
+  </details>
 
 - [**Jumpcloud**](https://jumpcloud.com/vulnerability-disclosure-policy) · `vulnerability@jumpcloud.com` · **Safe harbor:** Unknown
   HQ: United States. JumpCloud is a global identity and device management SaaS provider with a vulnerability disclosure policy.
@@ -1517,6 +1548,14 @@
 - [**Prezi**](https://bugbounty.prezi.com/) · `security@infogr.am` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: Hungary. Prezi is a presentation software company with a public bug bounty program.
 
+- [**Procter & Gamble (P&G)**](https://vdp.pg.com) · `vdp@shared.pg.com` · **Safe harbor:** Explicit · EN
+  The program does not provide monetary rewards. Reports go through GitHub Security Advisories; one vulnerability per report and social engineering is prohibited.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
+
+  </details>
+
 - [**Productboard**](https://www.productboard.com/product/security/#application-security) · **Safe harbor:** Unknown · **Reward:** Paid bounty · EN
   HQ: United States. Productboard is a product management SaaS company with a security page describing its disclosure process. Listed in diodb as partial safe harbor (unverified)
 
@@ -1719,6 +1758,15 @@
 - [**Salesflare**](https://salesflare.com/vdp) · `security@salesflare.com` · **Safe harbor:** Unknown
   HQ: Belgium. CRM SaaS with a dedicated vulnerability disclosure page. Listed in diodb as partial safe harbor (unverified)
 
+- [**Salesforce**](https://security.salesforce.com/responsible-disclosure-policy/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Testing must be done against Trial or Developer Edition instances using test accounts; testing with anything other than test accounts is expressly prohibited.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Salesforce pledges not to initiate legal action against researchers for penetrating or attempting to penetrate our systems as long as they adhere to this policy."
+  - **Hall of Fame link:** https://security.salesforce.com/responsible-disclosure-policy/
+
+  </details>
+
 - [**SalesLoft**](https://salesloft.com/vulnerability-disclosure-program/) · `vdp@salesloft.com` · **Safe harbor:** Unknown
   HQ: United States. Sales engagement SaaS with a vulnerability disclosure program page. Listed in diodb as full safe harbor (unverified)
 
@@ -1911,6 +1959,14 @@
 - [**support.code42.com**](https://www.code42.com/legal/responsible-disclosure/) · `security@code42.com` · **Safe harbor:** Unknown
   HQ: United States. Support article explaining how to report a security vulnerability.
 
+- [**SUSE**](https://www.suse.com/support/security/cvd-policy/) · `psirt@suse.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Product reports go to psirt@suse.com and infrastructure reports to cybersecurity@suse.com; an anonymous web form is also available. Credit is given on request.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue criminal charges against you where you have complied with this policy."
+
+  </details>
+
 - [**Swift**](https://www.swift.com/contact-us/security) · `security.alert@swift.com` · **Safe harbor:** Unknown
   HQ: Belgium. Global financial messaging cooperative with a security issue reporting page.
 
@@ -2050,6 +2106,9 @@
   - **Submission URL:** https://www.tumblr.com/support
 
   </details>
+
+- [**Twilio**](https://www.twilio.com/en-us/security/vulnerability-disclosure-program) · **Safe harbor:** None · EN
+  The VDP is open to everyone and covers any digital asset owned, operated or maintained by Twilio. Researchers must avoid privacy violations, service disruption and data destruction.
 
 - [**Twin Health**](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Discretionary reward · EN
   Digital diabetes/health platform; scope *.twinhealth.com web, mobile and APIs; third-party platforms, social engineering and DoS excluded. No participant limit stated.
@@ -2314,18 +2373,35 @@
 - [**Zynga**](https://www.zynga.com/security/whitehats/) · **Safe harbor:** None · EN
   Zynga's Responsible Disclosure Program page invites confidential reports of vulnerabilities or game-logic bugs via its submission form or whitehat@zynga.com under strict confidentiality and research rules, mentioning no payment, recognition or safe harbor.
 
-### Passive reporting channels (8)
+### Passive reporting channels (25)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Airtel Africa (pan-African)**](https://www.airtel.co.tz/tz/personal/online-safety) (`security@africa.airtel.com`, EN) - Responsible disclosure to security@africa.airtel.com.
 - [**Arrival**](https://arrival.com/legal/security) (EN) - Passive: the former security page (arrival.com/legal/security) no longer resolves to a disclosure policy (origin errors, then the generic homepage, checked 2026-12-10). No live reporting channel or testing invitation could be verified; do not test.
+- [**ASML**](https://asml.com/.well-known/security.txt) (`information.security@asml.com`, EN) - The security.txt lists the ASML information security contact; no separate public policy page was published there.
+- [**Barclays**](https://www.barclays.com/.well-known/security.txt) (`internetsecurity@barclays.com`, EN) - The security.txt lists a Barclays responsible-disclosure portal and the internet security email address.
 - [**BookStack**](https://codeberg.org/bookstack/bookstack/releases) (EN) - Passive reporting contact: the project SECURITY.md only asks finders to contact the lead developer by email with reproduction details. No testing invitation, scope, or safe harbor is published; test only your own installation.
+- [**Databricks**](https://www.databricks.com/.well-known/security.txt) (`security@databricks.com`, EN) - The security.txt contact is the Databricks security email; the listed policy is the general trust centre.
 - [**Emirates Group**](https://www.emirates.com/english/information/cybersecurity/) (EN) - Security and privacy researchers email the CS team; automatic acknowledgement; no public bounty. HQ: UAE (Dubai)
+- [**Equinor CSIRT**](https://www.equinor.com/about-us/csirt) (`csirt@equinor.com`, EN) - Reporters must not exploit the vulnerability or disclose it to others before it is resolved.
+- [**Expedia Group**](https://www.expedia.com/.well-known/security.txt) (`RespDisc@expedia.com`, EN) - The security.txt gives a responsible-disclosure email; the Policy line points to a privacy page, not a security policy.
+- [**Hetzner**](https://www.hetzner.com/.well-known/security.txt) (`security@hetzner.com`, EN) - The security.txt lists the security email address and a PGP key for encrypted reports.
+- [**HSBC**](https://www.hsbc.com/.well-known/security.txt) (`responsible-disclosure@hsbc.com`, EN/PL/ZH/ES) - Only the security.txt is published on the HSBC domain; it gives a Bugcrowd VDP engagement link and the responsible-disclosure email. The platform policy was not read.
+- [**Infineon PSIRT**](https://infineon.com/.well-known/security.txt) (`PSIRT@infineon.com`, EN) - Handles product issues; CERT@infineon.com handles internet-exposed systems, IT systems, network devices and HTTP endpoints.
+- [**Kia**](https://kia.com/.well-known/security.txt) (`HAEE_Security@hyundai-autoever.eu`, EN/DE) - The security.txt contact is operated by Hyundai AutoEver Europe.
+- [**Lufthansa Group CERT**](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) (`cert@dlh.de`, EN) - The Lufthansa Group cyber security page is a contact channel for phishing and account-integrity concerns via cert@dlh.de; testing authorisation is not stated.
+- [**Maersk**](https://www.maersk.com/.well-known/security.txt) (`soc@maersk.com`, EN) - The security.txt routes security reports to the Maersk security operations centre by email.
+- [**Mitsubishi Electric PSIRT**](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) (EN/JA) - Reports are accepted through the web form and answered within five business days. Mitsubishi Electric is a CNA and assigns CVE IDs; contributors are acknowledged in advisories after agreement.
+- [**Morgan Stanley**](https://www.morganstanley.com/vulnerability-disclosure) (EN) - The responsible disclosure program is managed by a third-party vendor. Morgan Stanley does not waive any rights or claims for activities in violation of the law or that could be interpreted as such.
 - [**Orange CERT-CC (pan-African)**](https://www.orange.com/en/cert-orange) (`cert.cc@orange.com`, EN) - Feedback within a reasonable timeframe; verify contact details directly in a browser (bot protection blocks automated checks)
+- [**SentinelOne**](https://www.sentinelone.com/.well-known/security.txt) (`security@sentinelone.com`, EN) - The security.txt gives the security email and points to a bug bounty page, which was not readable when checked.
 - [**Singapore Airlines**](https://www.singaporeair.com/feedback-form/) (EN) - The airline's security page points to the feedback form for vulnerability reports; no dedicated public VDP page was confirmed. HQ: Singapore.
+- [**Texas Instruments PSIRT**](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) (`psirt@ti.com`, EN) - Reports go through a login-required product security advisory portal, with psirt@ti.com as fallback. TI PSIRT follows a responsible handling policy based on the CERT guide to CVD.
+- [**TotalEnergies CERT**](https://vdp.totalenergies.com/) (EN/FR) - This is not a bug bounty and the public is not encouraged or allowed to actively search for vulnerabilities; reports are for issues discovered incidentally and must be in English or French.
 - [**Verizon**](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) (EN) - Passive channel: reports welcomed but testing is not authorized; CVE page and unsupported-device list provided. HQ: United States (New York / Basking Ridge)
+- [**Volkswagen Group**](https://www.volkswagen-group.com/.well-known/security.txt) (`cert-vw@volkswagen.de`, EN/DE) - Car-related reports go to vulnerability@volkswagen.de; other reports to cert-vw@volkswagen.de. PGP fingerprints are published in the security.txt.
 - [**WACREN CSIRT (West Africa)**](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) (EN) - Research/education-network CSIRT; no public researcher contact found.
 
 ## Universities & institutions (1)

@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**301 VDP & bounty aktif** · **19 kontak pasif** · [Pemerintah pusat (69)](#pemerintah-pusat-69) · [Pemerintah daerah (44)](#pemerintah-daerah-44) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (13)](#universitas--institusi-13) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**318 VDP & bounty aktif** · **54 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (88)](#pemerintah-daerah-88) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (18)](#universitas--institusi-18) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
-## Pemerintah pusat (69)
+## Pemerintah pusat (72)
 
 - [**American Battle Monuments Commission**](https://www.abmc.gov/vulnerability-disclosure-policy) · `ext-cybersec@abmc.gov` · **Safe harbor:** Belum diketahui
   Badan federal AS yang mengelola pemakaman dan monumen militer di luar negeri.
@@ -153,6 +153,14 @@
 - [**National Science Foundation**](https://www.nsf.gov/vulnerability-disclosure-policy) · `dis-secteam@nsf.gov` · **Safe harbor:** Belum diketahui
   Yayasan Sains Nasional Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nsf.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
+- [**National Transportation Safety Board (NTSB)**](https://www.ntsb.gov/Pages/vulnerability-disclosure-policy.aspx) · **Safe harbor:** Eksplisit · EN
+  Cakupan adalah *.ntsb.gov; laporan melalui formulir web, anonim diperbolehkan. Tidak ada hadiah.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly, and the NTSB will not recommend or pursue legal action related to your research."
+
+  </details>
+
 - [**Nuclear Regulatory Commission**](https://www.nrc.gov/vulnerability-disclosure-policy) · `SOC-VDP@nrc.gov` · **Safe harbor:** Belum diketahui
   Komisi Pengaturan Nuklir Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk nrc.gov.
 
@@ -177,6 +185,14 @@
 - [**Postal Regulatory Commission**](https://www.prc.gov/vulnerability-disclosure-policy) · `itsecure@prc.gov` · **Safe harbor:** Belum diketahui
   Komisi Pengaturan Pos Amerika Serikat menerbitkan kebijakan pengungkapan kerentanan untuk prc.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
+- [**Presidio Trust**](https://presidio.gov/about/presidio-trust/vulnerability-disclosure-policy) · `securitycontact@presidiotrust.gov` · **Safe harbor:** Eksplisit · EN
+  Badan federal yang berbasis di San Francisco. Laporan melalui formulir di halaman; tidak ada pembayaran.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you conduct your security research and vulnerability disclosure activities in accordance with all restrictions and guidelines set forth in this policy, (1) the Presidio Trust will not initiate or recommend any law enforcement or civil lawsuits related to such activities, and (2) in the event of any law enforcement or civil action brought by anyone other than the Presidio Trust, the Presidio Trust will take steps to make known that your activities were conducted pursuant to and in compliance with this policy."
+
+  </details>
+
 - [**Privacy and Civil Liberties Oversight Board**](https://www.pclob.gov/vulnerability-disclosure-policy) · `soc@pclob.gov` · **Safe harbor:** Belum diketahui
   Dewan Pengawasan Privasi dan Kebebasan Sipil, badan federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk pclob.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
@@ -194,6 +210,14 @@
 
 - [**U.S. Department of Energy Office of Scientific and Technical Information**](https://www.osti.gov/.well-known/security.txt) · `security@osti.gov` · **Safe harbor:** Belum diketahui
   OSTI di bawah Departemen Energi AS adalah lembaga federal informasi ilmiah dan teknis yang menyediakan kanal pengungkapan kerentanan melalui security.txt.
+
+- [**U.S. General Services Administration (GSA)**](https://www.gsa.gov/vulnerability-disclosure-policy) · `gsa-vulnerability-reports@gsa.gov` · **Safe harbor:** Eksplisit · EN
+  Cakupan adalah sistem yang tercantum di VDP Platform; laporan melalui email atau CISA VDP Platform. GSA meminta peneliti menjaga kerahasiaan temuan hingga 90 hari.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not initiate or recommend law enforcement or civil action related to those activities"
+
+  </details>
 
 - [**U.S. National Park Service / NPS**](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) · **Safe harbor:** Eksplisit · EN
   Terbuka untuk peneliti internasional. Kebijakan mengizinkan pengujian beritikad baik atas *.nps.gov ("Anda BOLEH menguji…"); laporan via Bugcrowd (laporan anonim diperbolehkan); tanpa pengakuan terjanji (konfirmasi kredit profil Bugcrowd); ack ≤3 hari kerja; ⚠️ pembuatan akun uji dilarang; hanya pengujian unauthenticated di *.nps.gov; berhenti dan lapor segera bila menemukan paparan data nonpublik.
@@ -218,7 +242,7 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Belum diketahui
   Komisi Perdagangan Internasional Amerika Serikat adalah lembaga federal dengan kebijakan pengungkapan kerentanan.
 
-## Pemerintah daerah (44)
+## Pemerintah daerah (88)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit HackerOne; scope wildcard *.aacounty.org, safe harbor template federal; SLA portal HackerOne perlu cek live.
@@ -233,6 +257,13 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Good Faith Security Research conducted consistent with this policy is considered authorized."
+
+  </details>
+
+- [**City of Broussard, Louisiana**](https://cityofbroussard.com/security-policy) · `marley@pagefifty.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue legal action against you for security research carried out in good faith and in line with this page."
 
   </details>
 
@@ -271,6 +302,14 @@
 
   </details>
 
+- [**Guernsey County Board of Elections (Ohio)**](https://boe.guernseycounty.gov/documents/guernsey-county-vulnerability-disclosure-policy-july-31-2024/) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Eksplisit · EN
+  Ruang lingkup adalah *.boe.guernseycounty.gov.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Guernsey County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
+
 - [**Idaho Secretary of State**](https://sos.idaho.gov/vulnerability-disclosure-policy/) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Ack ≤1 hari, validasi ≤5 hari.
 
@@ -279,6 +318,15 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
+
+  </details>
+
+- [**Kenton County Fiscal Court (Kentucky)**](https://www.kentoncountyky.gov/705/Vulnerability-Disclosure-Policy) · **Safe harbor:** Eksplisit · EN
+  County hanya menerima laporan melalui formulirnya dan tidak mencantumkan alamat email langsung.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized and we will work with you to understand and resolve the issue quickly, and Kenton County Fiscal Court will not recommend or pursue legal action related to your research."
+  - **Formulir laporan:** https://www.kentoncountyky.gov/FormCenter/Technology-Services-8/Vulnerability-Disclosure-Form-136
 
   </details>
 
@@ -306,8 +354,25 @@
 
   </details>
 
+- [**Minnesota IT Services (MNIT) Vulnerability Disclosure Program**](https://mn.gov/mnit/about-mnit/security/vulnerability-disclosure-program/) · `appsec@state.mn.us` · **Safe harbor:** Tidak ada · EN
+
 - [**Minnesota Secretary of State**](https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Ack ≤7 hari, remediasi 120 hari; scope pemilu/bisnis.
+
+- [**Monroe County Board of Elections (Ohio)**](https://www.boe.ohio.gov/monroe/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Eksplisit · EN
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Monroe County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
+
+- [**Morgan County Board of Elections (Ohio)**](https://www.boe.ohio.gov/morgan/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Eksplisit · EN
+  Ruang lingkup adalah www.boe.ohio.gov/morgan dan domainnya, tidak termasuk alamat email.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Morgan County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
 
 - [**MUSL Powerball**](https://www.powerball.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · EN
   VDP perusahaan untuk lotere dengan safe harbor.
@@ -371,8 +436,30 @@
 - [**PA Department of State**](https://www.dos.pa.gov/VotingElections/BEST/Pages/Responsible-Disclosure.aspx) · `RA-STBEST@pa.gov` · **Safe harbor:** Belum diketahui
   Departemen Luar Negeri Pennsylvania menjalankan program pengungkapan yang bertanggung jawab untuk situs keamanan pemilihannya.
 
+- [**Polk County, Oregon**](https://www.polkcountyor.gov/704/Vulnerability-Disclosure-Policy) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Eksplisit · EN
+  Laporan ditangani bersama EI-ISAC. Kebijakan meminta peneliti tidak mengirim informasi sensitif melalui email.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Polk County will not recommend or pursue legal action related to your research."
+
+  </details>
+
+- [**Port Lavaca Police Department (Texas)**](https://www.portlavaca.gov/365/Vulnerability-Disclosure-Program) · `kneal@portlavaca.org` · **Safe harbor:** Eksplisit · EN
+  Pengujian sistem yang terhubung CJIS memerlukan otorisasi tertulis sebelumnya dari Departemen.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "The Port Lavaca Police Department will not pursue legal action against individuals who: Engage in authorized security research under this policy"
+
+  </details>
+
+- [**Seadrift Police Department (Texas)**](https://www.seadrifttx.org/1291/Vulnerability-Disclosure-Policy-VDP) · `seadrift@seadrifttx.org` · **Safe harbor:** Tidak ada · EN
+  Kebijakan ini mencakup sistem yang memproses Informasi Peradilan Pidana dan meminta pelapor bertindak dengan itikad baik serta mematuhi hukum yang berlaku.
+
 - [**Seattle**](https://www.seattle.gov/tech/data-privacy/information-security) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Ack ≤3 hari kerja; scope *.seattle.gov.
+
+- [**Seneca County Board of Elections (Ohio)**](https://www.boe.ohio.gov/seneca/c/pdf/SenecaCoVDP.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Belum diketahui · EN
+  Ruang lingkup adalah www.boe.ohio.gov/seneca dan subdomainnya, tidak termasuk alamat email.
 
 - [**South Carolina Election Commission**](https://scvotes.gov/resources/vulnerability-disclosure-program/) · **Safe harbor:** Eksplisit · EN
   VDP komisi pemilihan yang dikoordinasikan melalui EI-ISAC.
@@ -392,6 +479,22 @@
 
 - [**TJHSST**](https://tjhsst.edu/security/policy.txt) · `security@tjhsst.edu` · **Safe harbor:** Belum diketahui
   Thomas Jefferson High School for Science and Technology adalah sekolah magnet negeri di Virginia dengan kebijakan keamanan.
+
+- [**Town of Chemung, New York**](https://townofchemung.gov/post.php?pid=376) · `security@zehr.net` · **Safe harbor:** Eksplisit · EN
+  Kebijakan ini dihosting di situs web kota dan dikelola melalui vendor situs webnya, Zehr.net.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take legal action against individuals who report vulnerabilities in good faith and in accordance with this policy."
+
+  </details>
+
+- [**Town of Erin, New York**](https://townoferinny.gov/post.php?pid=42) · `security@zehr.net` · **Safe harbor:** Eksplisit · EN
+  Kebijakan ini dihosting di situs web kota dan dikelola melalui vendor situs webnya, Zehr.net.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take legal action against individuals who report vulnerabilities in good faith and in accordance with this policy."
+
+  </details>
 
 - [**Town of Hampden, Maine**](https://www.hampdenmaine.gov/security) · **Safe harbor:** Eksplisit · EN
   Terbuka untuk peneliti internasional. Situs kota kecil; konfirmasi dalam 3 sampai 5 hari kerja.
@@ -415,6 +518,20 @@
 - [**UMMC**](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) · `security-reports@umc.edu` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Acknowledgment + kemungkinan ringkasan terkoordinasi; kesehatan; ekstra hati-hati data pasien.
 
+- [**Union County Board of Elections (Ohio)**](https://www.unioncountyohio.gov/media/Agencies/Board%20of%20Elections/VDP%20participant%20policy%20final%20082022.pdf) · `Elections-VDP@cisecurity.org` · **Safe harbor:** Eksplisit · EN
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Union County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
+
+- [**Village of Wheeling, Illinois**](https://www.wheelingil.gov/2367/Report-a-Vulnerability-VDP) · `vulnerability@wheelingil.gov` · **Safe harbor:** Eksplisit · EN
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and the Village of Wheeling will not recommend or pursue legal action related to your research."
+
+  </details>
+
 - [**Wayne County Board of Elections**](https://www.waynecountyoh.gov/vulnerability/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit proses EI-ISAC, tanpa HoF; ack ≤1 hari kerja, validasi ≤5 hari kerja, pseudonim boleh; data pemilih; PoC minimal saja.
   <details><summary>Kutipan safe harbor</summary>
@@ -423,23 +540,53 @@
 
   </details>
 
-### Kontak pelaporan pasif (13)
+### Kontak pelaporan pasif (43)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt votebrevard.gov; sistem pemilu, temuan pasif saja.
 - [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt champaigncountyil.gov; baca live sebelum memakai.
+- [**City of Burton, Michigan**](https://burtonmi.gov/.well-known/security.txt) (`webmaster@burtonmi.gov`, EN) - security.txt mencantumkan webmaster situs kota sebagai kontak; baris Contact kedua tidak valid. Tidak ada halaman kebijakan.
+- [**City of Canton, Ohio**](https://www.cantonohio.gov/.well-known/security.txt) (`siteowner@cantonohio.gov`, EN)
+- [**City of Cape Coral, Florida**](https://www.capecoral.gov/departments/information_technology_services/security.php) (`infosec@capecoral.gov`, EN) - Halaman ini memberikan panduan pelaporan dan meminta pelapor tidak mempublikasikan masalah sebelum perbaikan, tetapi tidak menyatakan ruang lingkup pengujian atau safe harbor.
+- [**City of Carey, Ohio**](https://careyohio.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - security.txt bertanda tangan PGP mencantumkan kontak keamanan penyedia situs kota, Muni-Link; tidak ada halaman kebijakan publik.
+- [**City of El Paso, Texas**](https://www.elpasotexas.gov/.well-known/security.txt) (`security@elpasotexas.gov`, EN) - Berkas security.txt mencantumkan email keamanan, kunci PGP, dan URL kebijakan (https://www.elpasotexas.gov/disclosure) yang mengembalikan HTTP 404 saat diperiksa pada 2026-12-10.
+- [**City of Ojai, California**](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) (`security@ojai.ca.gov`, EN) - Halaman ini menyediakan saluran pelaporan email tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi.
+- [**City of Santa Ana, California**](https://santa-ana.org/.well-known/security.txt) (EN) - Berkas security.txt mencantumkan URL kontak pada vendor situs Kota (proudcity.com/report-vulnerability) bukan kebijakan yang dihosting Kota; tidak ada halaman kebijakan di santa-ana.org.
+- [**Clackamas County, Oregon**](https://clackamas.us/.well-known/security.txt) (`vulnerabilitymanagement@clackamas.us`, EN) - Berkas security.txt mencantumkan kontak manajemen kerentanan tanpa halaman kebijakan.
 - [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt douglascountyor.gov; baca live sebelum memakai.
+- [**Emergency Medical Services Authority (EMSA), Oklahoma**](https://emsaok.gov/.well-known/security.txt) (`security@emsa.net`, EN)
+- [**Gwinnett County, Georgia**](https://www.gwinnettcounty.com/.well-known/security.txt) (`securitycontact@gwinnettcounty.com`, EN) - Berkas security.txt menyatakan Testing-Consent: None dan bahwa keberadaannya tidak berarti persetujuan untuk melakukan pengujian keamanan terhadap www.gwinnettcounty.com.
+- [**Hawaii Department of Transportation**](https://hidot.hawaii.gov/security-txt/) (`dotadmin_vulnerabilityresponse@hawaii.gov`, EN) - security.txt yang diterbitkan kedaluwarsa pada 2024-12-31 dan hanya mencantumkan kontak email.
+- [**Hocking County, Ohio**](https://hocking.oh.gov/.well-known/security.txt) (`pcsupport@hocking.oh.gov`, EN) - security.txt kedaluwarsa pada 2025-05-31 dan hanya mencantumkan kontak email.
 - [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Terbuka untuk peneliti internasional. Saluran pelaporan pasif tanpa izin pengujian eksplisit.
+- [**Indiana Cybersecurity Hub**](https://www.in.gov/cybersecurity/report-a-cyber-incident/) (EN) - Halaman panduan pelaporan insiden: county, kotamadya, township, korporasi sekolah dan entitas lokal lain wajib melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan.
 - [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ironwoodmi.gov; baca live sebelum memakai.
+- [**Kent County, Delaware**](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) (EN) - Halaman ini menyediakan formulir pelaporan kerentanan konten digital.
+- [**Mississippi Department of Information Technology Services (ITS)**](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) (EN) - Formulir laporan insiden keamanan siber enterprise; badan negara bagian wajib melapor paling lambat akhir hari kerja berikutnya. Otoritas pemerintahan lokal dapat berpartisipasi secara sukarela.
+- [**New Mexico Department of Information Technology, Office of Cybersecurity**](https://www.doit.nm.gov/programs/cybersecurity) (`NMCYBER@CYBER.NM.GOV`, EN) - Kantor Keamanan Siber tingkat negara bagian menyediakan hotline insiden (833-42-CYBER) dan email untuk pelaporan insiden berdasarkan CISO Order 2025-01; badan dan subdivisi politik wajib melaporkan insiden.
 - [**North Carolina statewide VDP standard**](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; standar 2025 mewajibkan tiap agensi negara bagian menjalankan VDP yang tidak menuntut iktikad baik; temukan dan konfirmasi kebijakan pengungkapan agensi target dulu (permission-first)
+- [**North Riverside Police Department (Illinois)**](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) (`security@northriverside-il.org`, EN) - Departemen menyambut penelitian dengan itikad baik dan mengotorisasi pelaporan melalui salurannya, tetapi tidak menyatakan safe harbor hukum.
 - [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ocbssnj.gov; data layanan sosial sensitif, temuan pasif saja.
+- [**Ohio Department of Job and Family Services**](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) (EN) - Formulir laporan kerentanan publik; tidak perlu masuk dan email bersifat opsional. Tidak ada cakupan atau pernyataan safe harbor yang dipublikasikan.
+- [**Palos Heights Police Department (Illinois)**](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) (EN) - Departemen Kepolisian menyediakan formulir pelaporan kerentanan tetapi halaman tersebut tidak menyatakan ruang lingkup pengujian atau safe harbor.
 - [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt piercecolo.gov; baca live sebelum memakai.
 - [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Terbuka untuk peneliti internasional. Kanal security.txt (terverifikasi sebagian; konfirmasi live)
+- [**State of California, Department of Technology**](https://www.ca.gov/.well-known/security.txt) (`cagov-website-info@state.ca.gov`, EN) - security.txt di portal negara bagian mencantumkan kontak situs CA.gov dan mengarah ke indeks kebijakan SIMM 5300; VDP aktif negara bagian dihosting di Bugcrowd, jadi hanya kanal kontak resmi ini yang dicatat.
+- [**State of Iowa**](https://iowa.gov/.well-known/security.txt) (`soc@iowa.gov`, EN) - security.txt kedaluwarsa pada 2025-12-10. Berkas ini mencantumkan email SOC dan formulir web sebagai kontak.
+- [**State of Rhode Island (RI.gov security.txt)**](https://health.ri.gov/.well-known/security.txt) (EN) - security.txt di situs Departemen Kesehatan Rhode Island mengarah ke halaman kontak ETSS tingkat negara bagian dan pencarian kebijakan RI.gov.
 - [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt stutsmancounty.gov; baca Contact/Expires/Policy live sebelum memakai.
+- [**Texas Comptroller of Public Accounts**](https://comptroller.texas.gov/about/policies/security.php) (`Report.Vulnerable@cpa.texas.gov`, EN) - Halaman ini menyediakan saluran email untuk laporan kerentanan tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi.
+- [**Town of Apex, North Carolina**](https://apexnc.gov/.well-known/security.txt) (`fernando.guzman@apexnc.org`, EN) - security.txt mencantumkan email staf Town sebagai kontak keamanan; tidak ada kebijakan publik atau aturan pengujian yang tertaut.
+- [**Town of Dagsboro, Delaware**](https://dagsboro.delaware.gov/.well-known/security.txt) (EN) - security.txt mengarah ke formulir pengungkapan bertanggung jawab Negara Bagian Delaware.
+- [**Town of Georgetown, Delaware**](https://www.georgetowndel.com/vulnerability-disclosure-reporting.htm) (`info@georgetowndel.com`, EN) - Kota meminta pelapor untuk tidak membagikan atau mempublikasikan kerentanan yang ditemukan.
 - [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt islipny.gov; baca live sebelum memakai.
 - [**TxDMV**](https://www.txdmv.gov/about-us) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; buka halaman resmi di browser untuk mendapatkan email Security Office.
+- [**Utah Cyber Center**](https://cybercenter.utah.gov/Report-a-Breach) (EN) - Formulir notifikasi pelanggaran data untuk entitas pemerintah Utah, lembaga pendidikan lokal dan entitas non-pemerintah; penyelesaian formulir memenuhi kewajiban notifikasi ke Jaksa Agung dan Cyber Center.
+- [**Village of Ada, Ohio**](https://adaoh.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - security.txt bertanda tangan PGP mencantumkan kontak keamanan penyedia situs desa, Muni-Link; tidak ada halaman kebijakan publik.
+- [**Washington Secretary of State**](https://sos.wa.gov/.well-known/security.txt) (`cybersecurity@sos.wa.gov`, EN) - Berkas security.txt mencantumkan kontak keamanan dan tanggal kedaluwarsa tanpa halaman kebijakan.
+- [**Wisconsin Lottery**](https://wilottery.com/.well-known/security.txt) (`wilotterydev@wisconsin.gov`, EN) - Berkas security.txt memberikan kontak pengembangan dan halaman kontak Lotere; tidak ada kebijakan pengungkapan yang dirujuk.
 - [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt zerowastesonoma.gov; periksa tumpang tindih scope dengan entri Sonoma County eksisting.
 
 ## Perusahaan & platform (193)
@@ -1230,7 +1377,7 @@
 - [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA hanya menerbitkan security.txt yang mencantumkan cybersecurity@cava.com sebagai kontak keamanannya dalam bahasa Inggris, tanpa teks kebijakan pengungkapan atau tawaran imbalan.
 - [**ElementK12**](https://www.elementk12.com/security) (`security@elementk12.com`, EN) - Tanpa pengakuan dijanjikan; minta izin terlebih dahulu; hanya temuan pasif; vendor edtech K-12.
 
-## Universitas & institusi (13)
+## Universitas & institusi (18)
 
 - [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · `InformationSecurity@drexel.edu` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   Surat CISO + HoF temuan high-risk tervalidasi; XSS/clickjacking tidak lagi dikreditkan.
@@ -1279,13 +1426,18 @@
 
   </details>
 
-### Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (9)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Duke University**](https://security.duke.edu/policies/responsible-disclosure/) (EN) - Izin tertulis wajib untuk scanning.
+- [**Eastern Illinois University**](https://www.eiu.edu/.well-known/security.txt) (`securitytxt@eiu.edu`, EN) - Berkas security.txt mencantumkan alamat kontak keamanan tanpa halaman kebijakan.
 - [**Georgia Tech**](https://policylibrary.gatech.edu/book/export/html/1939) (EN) - Izin dulu; tanpa pengakuan dijanjikan.
+- [**Sam Houston State University**](https://www.shsu.edu/.well-known/security.txt) (`infosec@shsu.edu`, EN) - Berkas security.txt mengarah ke halaman pelaporan insiden keamanan TI.
+- [**Stanford University**](https://uit.stanford.edu/security/vulnerability-disclosure) (`vulnerability-disclosure@lists.stanford.edu`, EN) - Halaman menyatakan Program Pengungkapan Kerentanan bukan undangan untuk memindai jaringan atau sistem Stanford. Safe harbor berlaku untuk riset yang dilakukan sesuai ketentuan program. **Batasan:** Izin tertulis dari pemilik sistem dan jaringan diperlukan sebelum memindai sistem Stanford secara aktif..
+- [**Texas State University**](https://www.txstate.edu/.well-known/security.txt) (`infosecurity@txstate.edu`, EN) - Berkas security.txt mengarah ke halaman insiden keamanan informasi universitas.
+- [**University of California, Santa Cruz**](https://www.ucsc.edu/.well-known/security.txt) (`raknight@ucsc.edu`, EN) - Berkas security.txt mencantumkan tiga alamat kontak UCSC (raknight@ucsc.edu, jchafin@ucsc.edu, ttran34@ucsc.edu) tanpa halaman kebijakan.
 - [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental; pemindaian aktif atau pentest dilarang.
 - [**UT Austin**](https://security.utexas.edu/hall-of-fame) (`security@utexas.edu`, EN) - Hall of Fame yang sangat aktif sejak 2021; hubungi tim keamanan sebelum melakukan pengujian.
 

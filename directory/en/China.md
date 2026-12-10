@@ -2,7 +2,25 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **0 passive channels** · [Companies & platforms (4)](#companies--platforms-4)
+**4 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4)
+
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)**](https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm) (`cncert@cert.org.cn`, ZH/EN) - National CERT contact page with Chinese and English phone lines, fax and email for reporting cybersecurity incidents.
+
+## Subnational governments (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CNCERT Guangdong Branch (广东分中心)**](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) (`gd@cert.org.cn`, ZH) - Guangdong branch of CNCERT; phone 020-85651919, fax 020-85557770 and email published in the CNCERT branch contact directory.
 
 ## Companies & platforms (4)
 

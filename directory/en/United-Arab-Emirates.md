@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**12 active VDPs/bounties** · **3 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (10)](#companies--platforms-10)
+**12 active VDPs/bounties** · **5 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (10)](#companies--platforms-10)
 
 ## National government (5)
 
@@ -30,6 +30,16 @@
 - [**aeCERT / TDRA**](https://tdra.gov.ae/en/Services/report-a-cyber-incident) (EN/AR) - AeCERT is the UAE national computer emergency response team, run by TDRA, and offers incident remediation, IoC analysis and takedown support for fraudulent or malicious websites. Incidents are reported through TDRA's digital portal with UAE Pass, or by calling 800 12. The online service is aimed at government entities, and no vulnerability disclosure policy, safe harbor or reward is published on the pages read. **Restriction:** The cyber incident response service is for government entities only and requires a UAE Pass login..
 - [**General Commercial Gaming Regulatory Authority (GCGRA)**](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) (`security@gcgra.gov.ae`, EN/AR) - The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated.
 - [**General Secretariat of the NAMLCFTPFC (UAE)**](https://namlcftc.gov.ae/.well-known/security.txt) (`INFO@AMLCTF.GOV.AE`, EN/AR) - The security.txt of the UAE National Anti-Money Laundering and Counter-Terrorism Financing Committee's secretariat points to INFO@AMLCTF.GOV.AE and lists the site's privacy policy as its policy. It states no safe harbor, recognition or reward.
+
+## Subnational governments (2)
+
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Abu Dhabi Police - Aman Service**](https://www.adpolice.gov.ae/en/ContactUs) (`aman@adpolice.gov.ae`, EN/AR) - The official contact page lists the Aman Service (phone 8002626, aman@adpolice.gov.ae) for security and cybercrime reports. This is an incident-reporting channel, not an authorised vulnerability testing programme.
+- [**Dubai Electronic Security Center (DESC) - Incident Reporting**](https://www.desc.gov.ae/incident-reporting/) (EN/AR) - Dubai government incident-reporting page. Cybercrimes are reported to the Dubai Police eCrime portal at ecrimehub.gov.ae; no vulnerability testing scope or safe harbour is published. The portal itself could not be opened by this checker.
 
 ## Companies & platforms (10)
 

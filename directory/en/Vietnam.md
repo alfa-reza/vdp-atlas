@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (8)](#companies--platforms-8)
+**5 active VDPs/bounties** · **7 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (8)](#companies--platforms-8)
 
 ## National government (2)
 
@@ -14,13 +14,14 @@
 - [**NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)**](https://canhbao.ncsc.gov.vn/) (VI/EN) - National Cyber Security Monitoring Centre (NCSC, Authority of Information Security) portal. Accepts vulnerability alerts for any .vn website whose owner does not respond, plus phishing, attack-incident and other reports. No safe harbor, HoF or reward are stated.
 - [**Vietnam Authority of Information Security (AIS) incident reporting**](https://ais.gov.vn/) (VI) - The MICT Authority of Information Security homepage offers reporting for information-security incidents, IoC sharing, impersonation, malware and online fraud. No VDP terms, safe harbor, HoF or reward are published.
 
-## Subnational governments (1)
+## Subnational governments (2)
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)**](https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man) (`anm.cat@hatinh.gov.vn`, VI) - Provincial hotline for reporting network safety and security incidents in Ha Tinh, operated by the Cyber Security and High-Tech Crime Prevention Division of the provincial police. Contacts: phone 069.292.6555, email anm.cat@hatinh.gov.vn, mobile/Zalo/Telegram 099.338.6777.
 - [**Hung Yen Province**](https://hungyen.gov.vn/.well-known/security.txt) (`doanhuumanh@gmail.com`, VI/EN) - The only provincial security.txt in Vietnam; contact is a personal Gmail (doanhuumanh@gmail.com); weak professionalism signal.
 
 ## Companies & platforms (8)

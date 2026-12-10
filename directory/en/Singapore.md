@@ -2,16 +2,18 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **7 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (12)](#companies--platforms-12) · [Universities & institutions (2)](#universities--institutions-2)
+**9 active VDPs/bounties** · **9 passive channels** · [National government (4)](#national-government-4) · [Companies & platforms (12)](#companies--platforms-12) · [Universities & institutions (2)](#universities--institutions-2)
 
-## National government (2)
+## National government (4)
 
-### Passive reporting channels (2)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting.
+- [**IMDA Cyber Security Vulnerability Reporting (CSVR) Guide**](https://www.imda.gov.sg/regulations-and-licensing-listing/cyber-security-vulnerability-reporting--csvr--guide) (`ISG_CERT@imda.gov.sg`, EN) - IMDA coordinates vulnerability reports concerning public-facing applications and networks of Singapore telecommunication, broadcast, print and postal service providers. Reports go by email to ISG_CERT@imda.gov.sg with the subject prefix [CSVR], optionally PGP-encrypted with the key on the page. IMDA states it does not provide protection or immunity from civil or criminal liability.
+- [**Maritime and Port Authority of Singapore - OCEANS-X Report Vulnerability**](https://oceans-x.mpa.gov.sg/report-vulnerability) (`OCEANS-X@mpa.gov.sg`, EN) - Report Vulnerability page of MPA's OCEANS-X maritime data service. It thanks researchers for responsible disclosure and asks that vulnerabilities be emailed to OCEANS-X@mpa.gov.sg. No scope, reward or safe-harbor terms are stated.
 - [**SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure**](https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-) (`SINGCERT@csa.gov.sg`, EN) - National CSIRT coordination channel for Singapore. SingCERT acknowledges reports within 5 business days and may assign a CVE ID. The policy offers no reward and states it confers no protection from legal liability. **Restriction:** Report to the system owner first; SingCERT coordinates only when the owner cannot be reached. Obtain the owner's permission before testing where possible..
 
 ## Companies & platforms (12)

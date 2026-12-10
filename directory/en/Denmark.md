@@ -2,18 +2,30 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **4 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (1)](#universities--institutions-1)
+**5 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (1)](#universities--institutions-1)
 
-## Subnational governments (3)
+## National government (1)
 
-### Passive reporting channels (3)
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Styrelsen for Samfundssikkerhed (SAMSIK)**](https://www.sikkerdigital.dk/virksomhed/naar-skaden-er-sket/indberet-en-sikkerhedshaendelse) (DA/EN) - SAMSIK is Denmark's national cyber and societal security authority (formerly CFCS); the linked page directs organisations to the shared virk.dk security-incident reporting solution.
+
+## Subnational governments (6)
+
+### Passive reporting channels (6)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Aalborg Kommune**](https://www.aalborg.dk/.well-known/security.txt) (`sikkerhed@aalborg.dk`, EN/DA) - Contact addresses sikkerhed@aalborg.dk and security@aalborg.dk. No published policy or testing rules in the file.
+- [**Gladsaxe Kommune**](https://gladsaxe.dk/) (`security@gladsaxe.dk`, DA/EN) - The Policy URL in security.txt (https://gladsaxe.dk/sikkerhedsproblem, titled Indberetning af sikkerhedsproblem); only the security.txt contact was verified.
 - [**Københavns Kommune**](https://www.kk.dk/.well-known/security.txt) (`security@kk.dk`, EN) - City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.
 - [**Lolland Kommune**](https://www.lolland.dk/.well-known/security.txt) (EN/DA) - security.txt says it is for "security findings only" and warns vendors that sales mail will be marked spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." No testing permission or safe-harbor language; expires 2026-12-31.
+- [**Varde Kommune**](https://varde.dk/) (`infrastruktur@varde.dk`, DA/EN) - The security.txt is PGP-signed and is past its Expires date (2025-11-19)
+- [**Viborg Kommune**](https://viborg.dk/) (`security_txt1@viborg.dk`, DA/EN)
 
 ## Companies & platforms (5)
 

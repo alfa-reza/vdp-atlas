@@ -2,7 +2,16 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**0 VDP & bounty aktif** · **2 kontak pasif** · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**0 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+
+## Pemerintah pusat (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Internal Security Forces (ISF) - Cybercrime and Intellectual Property Bureau**](https://isf.gov.lb/internet-security-awareness/) (EN/AR/FR) - Halaman kesadaran keamanan internet ISF mengarahkan laporan kejahatan siber, pemerasan online dan ancaman siber ke Biro Kejahatan Siber dan Kekayaan Intelektual melalui telepon 01/293293 atau formulir Pengaduan Anonim ISF. Ini adalah saluran pelaporan insiden, bukan program pengujian resmi.
 
 ## Perusahaan & platform (1)
 

@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**11 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (1)](#universitas--institusi-1)
+**12 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-## Pemerintah daerah (3)
+## Pemerintah daerah (4)
 
 - [**Antwerp city group / Digipolis**](https://www.antwerpen.be/info/responsible-disclosure-policy) · `soc@digipolis.be` · **Safe harbor:** Eksplisit · NL/EN
   Terbuka untuk peneliti internasional. Kebijakan responsible disclosure resmi Kota Antwerpen: komitmen eksplisit tidak mengambil langkah hukum terhadap pelapor itikad baik yang patuh aturan; respons ≤5 hari kerja bila memungkinkan; scope seluruh sistem grup kota Antwerpen.
@@ -19,6 +19,14 @@
   <details><summary>Tautan kebijakan</summary>
 
   - **Formulir laporan:** https://vdp.ugent.be
+
+  </details>
+
+- [**Stad Gent / District09**](https://stad.gent/nl/responsible-disclosure) · `security@district09.gent` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NL
+  Kebijakan Responsible Disclosure berlaku untuk semua sistem Stad Gent dan District09. Kontak untuk pertanyaan: security@district09.gent.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
 
   </details>
 

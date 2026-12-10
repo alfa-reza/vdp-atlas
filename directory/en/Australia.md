@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**32 active VDPs/bounties** · **11 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (23)](#companies--platforms-23) · [Universities & institutions (4)](#universities--institutions-4)
+**37 active VDPs/bounties** · **22 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (15)](#subnational-governments-15) · [Companies & platforms (34)](#companies--platforms-34) · [Universities & institutions (4)](#universities--institutions-4)
 
 ## National government (6)
 
@@ -22,13 +22,24 @@
 - [**Department of the Treasury (Australia)**](https://treasury.gov.au/.well-known/security.txt) (`itsecurity@treasury.gov.au`, EN) - Australian Government Treasury security.txt gives itsecurity@treasury.gov.au as the contact. The Expires date (2026-06-30) had passed at the time of research, so the contact may be stale.
 - [**Services Australia (myGov, Centrelink, Medicare, Child Support)**](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) (`public.disclosure@servicesaustralia.gov.au`, EN) - Cyber Security System Risk Disclosure Policy for Centrelink, Medicare, Child Support and myGov. Reports go to public.disclosure@servicesaustralia.gov.au; the page promises acknowledgement within 5 business days, a reply within 21 business days if the risk is confirmed, optional public credit, and states that no compensation is provided. **Restriction:** The policy does not allow testing of Services Australia systems. Potential risks are to be reported by email without testing or trying to access systems..
 
-## Subnational governments (10)
+## Subnational governments (15)
 
 - [**ACT Government VDP**](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor.
 
 - [**CEnet Limited**](https://cenet.catholic.edu.au/vulnerabilitydisclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Recognition promised, list empty; email permission first.
+
+- [**City of Stirling**](https://www.stirling.wa.gov.au/privacy) · `cybersecurity@stirling.wa.gov.au` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  Vulnerability Disclosure Process published in the council's privacy page. Scope is stirling.wa.gov.au and subdomains plus stirling.net.au. Reports in English only. No compensation.
+
+- [**Department of Education (Western Australia)**](https://www.education.wa.edu.au/en/website-security) · **Safe harbor:** None · EN
+  Encourages researchers to report vulnerabilities on four in-scope websites via an official form. No compensation is provided. No safe harbour statement is published.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.education.wa.edu.au/web/form/submit/-/form/pws/website-vulnerability-report
+
+  </details>
 
 - [**Queensland**](https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement) · **Safe harbor:** None · EN
   Open to international researchers. No legal action for compliant good-faith research; contact ≤3 workdays.
@@ -38,6 +49,14 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "We will not take legal action against security researchers acting in good faith in relation to the discovery and reporting of a potential security vulnerability."
+
+  </details>
+
+- [**Service NSW**](https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  Covers Service NSW-owned assets including service.nsw.gov.au websites and the Service NSW app. Submission form on the official site; recognition list published.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures/report-a-security-vulnerability
 
   </details>
 
@@ -64,7 +83,18 @@
 - [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Finder credit; ack ≤5 days; broad transport scope.
 
-## Companies & platforms (23)
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**City of Bendigo (Greater Bendigo City Council)**](https://www.bendigo.vic.gov.au) (`vulnerability@bendigo.vic.gov.au`, EN) - security.txt publishes a vulnerability-reporting email address for the council. No policy page, scope or safe-harbour statement is published.
+- [**Lake Macquarie City Council**](https://security.lakemac.com.au) (EN) - security.txt points to a 'Bug or vulnerability report' form at security.lakemac.com.au. The form requires JavaScript, so its terms could not be read; no policy page is published.
+
+## Companies & platforms (34)
+
+- [**Airwallex**](https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules) · `bugbounty@airwallex.com` · **Safe harbor:** None · **Reward:** Discretionary reward (Monetary rewards at the discretion of the reward panel; amounts vary with severity and originality.) · EN
+  Scope is essentially all Airwallex-owned web services on *.airwallex.com that handle sensitive user data. Automated scanners, DoS, social engineering and listed low-impact findings are excluded.
 
 - [**Ausgrid**](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program) · **Safe harbor:** None · EN
   Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public.
@@ -101,6 +131,15 @@
 
 - [**Commonwealth Bank of Australia (CommBank)**](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) · `vulnerability@cba.com.au` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Self-published vulnerability disclosure program. Reports go by email to vulnerability@cba.com.au (PGP key available). The page lists prohibited research activities and states CommBank does not waive any rights; it offers thanks but no compensation.
+
+- [**Digital Surge**](https://www.digitalsurge.com.au/bug-bounty/) · `contact@digitalsurge.com.au` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Paid bounty (Bounties paid in USDT on Ethereum for valid, previously unknown, in-scope findings, graded by severity and real-world impact.) · EN
+  Self-run programme, no platform. Scope: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au and the current iOS/Android apps. Test with your own accounts; reports by email with the subject starting 'Security report'.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "If you follow these rules in good faith, we consider your research authorised. We will not pursue or support legal action against you for it."
+  - **Hall of Fame link:** https://www.digitalsurge.com.au/bug-bounty/thanks/
+
+  </details>
 
 - [**Finder**](https://www.finder.com.au/vulnerability-disclosure-policy) · `security@finder.com` · **Safe harbor:** Unknown
   Australian comparison site Finder vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -154,15 +193,24 @@
 
   </details>
 
-### Passive reporting channels (4)
+### Passive reporting channels (13)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Airtasker**](https://www.airtasker.com) (`security@airtasker.com`, EN) - security.txt publishes a security contact address. Its Expires field is in the past, so the file may be stale.
+- [**Athena Home Loans**](https://www.athena.com.au) (`security@athena.com.au`, EN) - security.txt lists a security email address and PGP key; no policy page is published.
+- [**Australian Broadcasting Corporation (ABC)**](https://www.abc.net.au) (EN) - security.txt names a security contact and a Responsible Disclosure Guideline. The guideline page was behind a bot challenge when checked, so its terms could not be read.
 - [**Cricket Australia**](https://www.cricket.com.au/vulnerability-disclosure-program) (EN) - ⚠️ Testing prohibited; passive/incidental findings only. Public acknowledgement register (38 names, international researchers proven); program does not authorize active testing; report incidental findings only, or get written permission first; ack ≤5 workdays.
 - [**Education Services Australia**](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) (EN) - Non-invasive findings only; no formal safe harbor.
+- [**Halaxy**](https://www.halaxy.com) (`security@halaxy.com`, EN) - security.txt publishes a security contact email only.
+- [**HealthEngine**](https://www.healthengine.com.au) (`security@healthengine.com.au`, EN) - Signed security.txt with a security contact address and PGP key reference.
+- [**Megaport**](https://www.megaport.com) (`vulnerability.disclosure@megaport.com`, EN) - security.txt provides a vulnerability disclosure email address and PGP key.
+- [**Prospa**](https://www.prospa.com) (`vulnerability.disclosure@prospa.com`, EN) - security.txt publishes a vulnerability disclosure email address only.
+- [**ServiceM8**](https://www.servicem8.com) (`security@servicem8.com`, EN) - security.txt publishes a security contact email only.
 - [**TPG Telecom**](https://www.tpgtelecom.com.au/) (`vulnerability@tpgtelecom.com.au`, EN) - Passive channel: TPG Telecom publishes an RFC 9116 security.txt at tpgtelecom.com.au/.well-known/security.txt (verified live, expires 2027-01-01) with the security contact vulnerability@tpgtelecom.com.au. No public policy or safe-harbor text is linked from it.
 - [**Westpac**](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) (`VulnDisclosure@westpac.com.au`, EN) - Responsible disclosure page on Westpac's own site. Technical issues can be sent to VulnDisclosure@westpac.com.au or through the linked vulnerability disclosure form (hosted on Bugcrowd). The page gives no safe-harbor statement and does not mention rewards.
+- [**WiseTech Global**](https://www.wisetechglobal.com) (`csirt@wisetechglobal.com`, EN) - Signed security.txt pointing to the CSIRT email address, with canonical copies on wisetechglobal.com and cargowise.com.
 
 ## Universities & institutions (4)
 

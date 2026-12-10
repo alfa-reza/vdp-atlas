@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**8 active VDPs/bounties** · **24 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (12)](#subnational-governments-12) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (9)](#universities--institutions-9)
+**9 active VDPs/bounties** · **29 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (18)](#subnational-governments-18) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (9)](#universities--institutions-9)
 
 ## National government (3)
 
@@ -15,7 +15,7 @@
 - [**CERT Santé**](https://esante.gouv.fr/produits-services/cybersecurite/cert-sante) (FR) - Health-sector CERT; escalation route for serious CHU/hôpital exposures; never access patient data, minimal passive evidence only.
 - [**Musée du Louvre**](https://www.louvre.fr/.well-known/security.txt) (FR/EN) - Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact.
 
-## Subnational governments (12)
+## Subnational governments (18)
 
 - [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** None · **Recognition:** Hall of Fame · FR/EN
   Open to international researchers. Official HoF with 1 entry; evaluation SLA 3 workdays; ⚠️ patient data.
@@ -26,7 +26,16 @@
 - [**Département de la Gironde**](https://www.gironde.fr/linstitution/politique-de-divulgation-de-vulnerabilites) · `vulnerabilites@gironde.fr` · **Safe harbor:** Partial · **Recognition:** Letter · EN
   Policy updated 2026-07-02. Everyone is encouraged to report, including researchers, partners, CSIRT/CERT, residents and staff, OpenPGP supported. "Le Département s'efforcera de n'engager aucune action à l'encontre d'une personne soumettant des rapports en conformité avec la présente politique"; an effort commitment, not an absolute waiver. Reports and resulting implementations are accepted without compensation.
 
-### Passive reporting channels (9)
+- [**Département des Bouches-du-Rhône - Politique de Divulgation de Vulnérabilités**](https://www.bouchesseines.fr) · `security@bouchesseines.fr` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · FR
+  The Département des Bouches-du-Rhône (departmental council, subnational government) publishes a Vulnerability Disclosure Policy page inviting responsible disclosure. It provides an explicit safe harbor commitment for good-faith researchers. Evidence was captured verbatim from the VDP page. Contact via security@bouchesseines.fr.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Le Département des Bouches-du-Rhône invite les chercheurs en sécurité à signaler les vulnérabilités de manière responsable. En signe de bonne foi, le Département s'engage à ne pas prendre de mesures légales contre les chercheurs qui respectent cette politique."
+  - **Submission URL:** https://www.bouchesseines.fr/linstitution/politique-de-divulgation-de-vulnerabilites
+
+  </details>
+
+### Passive reporting channels (14)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -35,10 +44,15 @@
 - [**CSIRT Bourgogne-Franche-Comté**](https://www.csirt-bfc.fr/transparence/) (FR) - CSIRT BFC transparency page for passive reporting requiring prior written authorization.
 - [**CSIRT CyberCorsica**](https://www.cyber.corsica) (`contact@cyber.corsica`, FR) - Corsica territorial CSIRT, operational since Apr 2024, strategy adopted Apr 2026; small island ecosystem still maturing; very low competition.
 - [**CSIRT La Réunion / Cyber Réunion**](https://www.cyber-reunion.fr/rfc-2350) (`csirt@cyber-reunion.fr`, FR) - Most proactive French territorial CSIRT: continuous attack-surface monitoring of .re domains + RFC 2350/PGP; report Université de La Réunion / CHU Réunion findings through the CSIRT.
+- [**CSIRT Pays de la Loire Cyber Assistance**](https://cyberassistance.fr) (`cyberassistance@paysdelaloire.fr`, FR) - Regional incident response CSIRT of the Pays de la Loire Region (Gigalis). The RFC 2350 says the beneficiaries are organisations located in Pays de la Loire (SMEs, mid-caps, local authorities, associations). Incident hotline 0 800 100 200, available 24/7 excluding holidays; PGP key 0x2C3D542D. No testing rules or safe harbor are stated. **Restriction:** Support is limited to organisations located in the Pays de la Loire region..
+- [**Cyber Assistance Auvergne-Rhône-Alpes**](https://www.cyber-assistance-aura.fr) (FR) - Regional cyber incident response centre (CSIRT territorial) for Auvergne-Rhône-Alpes, listed by CERT-FR. Incidents are reported on 04 72 40 56 56 or through the contact page; the site offers diagnosis and guidance in coordination with qualified experts. No testing rules or safe harbor are published. **Restriction:** The service is aimed at organisations of the Auvergne-Rhône-Alpes territory..
 - [**CybeRéponse - Centre-Val de Loire**](https://www.cybereponse.fr) (FR) - Regional CSIRT (GIP RECIA) for PME/collectivités; regional escalation route for the Bourges area.
+- [**Normandie Cyber**](https://adnormandie.fr/normandie-cyber/) (FR) - Regional cyber emergency centre (CSIRT) for Normandie, operated by AD Normandie with the Région Normandie and ANSSI. It offers an incident hotline and first-level assistance to regional SMEs, mid-caps and local authorities. The page does not publish testing rules or safe harbor. **Restriction:** The service targets regional SMEs, mid-caps and intermediate-sized local authorities in Normandie..
 - [**SIPF / DSI Polynésie française**](https://www.service-public.pf/dsi/category/securite/) (FR) - Territorial IT service with a dedicated security team; a CRC/CSIRT (Clusir Tahiti) is being set up ahead of the 2027 Pacific Games; early-mover window; report .pf passive findings politely in French.
 - [**Urgence Cyber Région Sud**](https://www.urgencecyber-regionsud.fr) (`contact@urgencecyber-regionsud.fr`, FR) - PACA territorial CSIRT (Région Sud + ANSSI)
 - [**Urgence Cyber Île-de-France**](http://urgencecyber.iledefrance.fr) (FR) - Île-de-France territorial CSIRT with PGP + proactive services; densest collectivité ecosystem in France, relatively higher researcher attention.
+- [**Ville d'Albi**](https://albi.fr) (`dsi-securite@mairie-albi.fr`, FR/EN) - security.txt published by the City of Albi: Contact mailto:dsi-securite@mairie-albi.fr, Preferred-Languages fr, en, Acknowledgments https://dsi-securite.mairie-albi.fr/hall-of-fame.txt. The hall of fame thanks named researchers for past reports. No policy page or safe harbor text is included.
+- [**Ville d'Orléans / Orléans Métropole**](https://www.orleans.fr) (`security@orleans-metropole.fr`, FR/EN) - security.txt published by the City of Orléans directs reports to security@orleans-metropole.fr, with French and English as preferred languages. No policy page or safe harbor text is included.
 - [**Ville de Bourges**](https://www.ville-bourges.fr/site/securite-informatique?accessibilite=0) (FR) - Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.
 
 ## Companies & platforms (8)

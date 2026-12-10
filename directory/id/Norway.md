@@ -2,9 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2)
+**9 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-## Pemerintah daerah (4)
+## Pemerintah pusat (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**NSM / NorCERT (Norwegian National Security Authority)**](https://nsm.no/) (`cert@ncsc.no`, NB)
+
+## Pemerintah daerah (10)
 
 - [**Oslo**](https://www.oslo.kommune.no/security-policy/) · `abuse@oslo.kommune.no` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NO/EN
   Pengakuan publik severity tinggi (1 entri, Nov 2025)
@@ -12,15 +21,21 @@
 - [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · `cert@uio.no` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NO
   Surat apresiasi dan/atau HoF; PoC wajib.
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (8)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Askøy kommune**](https://askoy.kommune.no/) (`postmottak@askoy.kommune.no`, EN)
 - [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN) - Terbuka untuk peneliti internasional. Security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui.
+- [**Bærum kommune**](https://www.baerum.kommune.no/) (`it-brukerstotte@baerum.kommune.no`, NB/EN) - security.txt menyambut laporan bug yang baik dan meminta peneliti menghubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau denial of service. Tidak ada pernyataan safe harbor yang dipublikasikan.
+- [**Innlandet fylkeskommune**](https://www.innlandetfylke.no/) (`sikkerhet@innlandetfylke.no`, NB/EN) - security.txt sudah melewati tanggal Expires (2025-01-06). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.
+- [**Porsgrunn kommune**](https://www.porsgrunn.kommune.no/) (`it@porsgrunn.kommune.no`, NB/EN) - security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.
 - [**Stavanger kommune**](https://www.stavanger.kommune.no/.well-known/security.txt) (NO) - Isi security.txt (dikoleksi 2026-10-23) menyambut "friendly bug report" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui.
+- [**Vestland fylkeskommune**](https://www.vestlandfylke.no/) (`hjelp@vlfk.no`, NB/EN) - security.txt sudah melewati tanggal Expires (2025-12-13). Halaman kebijakan yang tertaut hanya merupakan saluran kontak dan meminta kontak lebih dahulu sebelum metode yang dapat menyebabkan denial of service; tidak ada pernyataan safe harbor yang dipublikasikan.
+- [**Voss herad**](https://voss.herad.no/) (`abuse@voss.herad.no`, EN) - Halaman kebijakan yang tertaut adalah kebijakan kontak singkat yang menyambut laporan bug dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service. Tidak ada cakupan pengujian atau pernyataan safe harbor yang dipublikasikan.
 
-## Perusahaan & platform (6)
+## Perusahaan & platform (7)
 
 - [**itslearning**](https://itslearning.com/privacy-commitment/responsible-disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · EN
   Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta.
@@ -52,6 +67,14 @@
   <details><summary>Tautan kebijakan</summary>
 
   - **Tautan Hall of Fame:** https://www.vipps.no/sikkerhet/security-hall-of-fame/
+
+  </details>
+
+- [**Vy**](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) · `digitalekanaler-plattform@vy.no` · **Safe harbor:** Eksplisit · NO/EN
+  Dalam cakupan: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io dan aplikasi Vy. Kebijakan meminta setidaknya 120 hari sebelum pengungkapan publik.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "autorisert i henhold til gjeldende anti-hacking-lover, og vi vil ikke iverksette eller støtte rettslige skritt mot deg for utilsiktede, godtroende brudd på denne policyen."
 
   </details>
 

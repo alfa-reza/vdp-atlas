@@ -2,9 +2,18 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**8 active VDPs/bounties** · **4 passive channels** · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2)
+**9 active VDPs/bounties** · **11 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (2)](#universities--institutions-2)
 
-## Subnational governments (4)
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**NSM / NorCERT (Norwegian National Security Authority)**](https://nsm.no/) (`cert@ncsc.no`, NB)
+
+## Subnational governments (10)
 
 - [**Oslo**](https://www.oslo.kommune.no/security-policy/) · `abuse@oslo.kommune.no` · **Safe harbor:** None · **Recognition:** Thank-you credit · NO/EN
   Public acknowledgment for higher severity (1 entry, Nov 2025)
@@ -12,15 +21,21 @@
 - [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · `cert@uio.no` · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN/NO
   Appreciation letter and/or HoF; PoC required.
 
-### Passive reporting channels (2)
+### Passive reporting channels (8)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Askøy kommune**](https://askoy.kommune.no/) (`postmottak@askoy.kommune.no`, EN)
 - [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN) - Open to international researchers. The official security.txt welcomes "friendly bug reports" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed.
+- [**Bærum kommune**](https://www.baerum.kommune.no/) (`it-brukerstotte@baerum.kommune.no`, NB/EN) - The security.txt welcomes friendly bug reports and asks researchers to make contact in advance before using methods that can trigger warnings or denial of service. No safe-harbor statement is published.
+- [**Innlandet fylkeskommune**](https://www.innlandetfylke.no/) (`sikkerhet@innlandetfylke.no`, NB/EN) - The security.txt is past its Expires date (2025-01-06). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.
+- [**Porsgrunn kommune**](https://www.porsgrunn.kommune.no/) (`it@porsgrunn.kommune.no`, NB/EN) - The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.
 - [**Stavanger kommune**](https://www.stavanger.kommune.no/.well-known/security.txt) (NO) - The security.txt contents (collected 2026-10-23) welcome "friendly bug reports" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed.
+- [**Vestland fylkeskommune**](https://www.vestlandfylke.no/) (`hjelp@vlfk.no`, NB/EN) - The security.txt is past its Expires date (2025-12-13). The linked policy page is a contact channel only and asks for advance contact before methods that can cause denial of service; no safe-harbor statement is published.
+- [**Voss herad**](https://voss.herad.no/) (`abuse@voss.herad.no`, EN) - The linked policy page is a short contact policy that welcomes bug reports and asks for advance contact before methods that can trigger warnings or denial of service. No testing scope or safe-harbor statement is published.
 
-## Companies & platforms (6)
+## Companies & platforms (7)
 
 - [**itslearning**](https://itslearning.com/privacy-commitment/responsible-disclosure) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · **Reward:** Discretionary reward · EN
   LMS web and mobile apps in scope; DoS, spam/social engineering and raw scanner reports excluded. Hall of Fame requires a new, exploitable, clearly explained first report. No participant limit.
@@ -52,6 +67,14 @@
   <details><summary>Policy links</summary>
 
   - **Hall of Fame link:** https://www.vipps.no/sikkerhet/security-hall-of-fame/
+
+  </details>
+
+- [**Vy**](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) · `digitalekanaler-plattform@vy.no` · **Safe harbor:** Explicit · NO/EN
+  In scope: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io and the Vy app. The policy asks for at least 120 days before public disclosure.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "autorisert i henhold til gjeldende anti-hacking-lover, og vi vil ikke iverksette eller støtte rettslige skritt mot deg for utilsiktede, godtroende brudd på denne policyen."
 
   </details>
 

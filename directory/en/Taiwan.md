@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **6 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (1)](#universities--institutions-1)
+**9 active VDPs/bounties** · **7 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (3)
 
@@ -17,10 +17,17 @@
 - [**Financial Information Sharing and Analysis Center (F-ISAC Taiwan)**](https://www.fisac.tw/) (`notice@fisac.tw`, ZH/EN) - Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw.
 - [**TANet CERT**](https://info.cert.tanet.edu.tw/) (`service@cert.tanet.edu.tw`) - Education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply.
 
-## Subnational governments (1)
+## Subnational governments (2)
 
 - [**HITCON ZeroDay**](https://zeroday.hitcon.org) · **Safe harbor:** None · **Recognition:** Thank-you credit · ZH
   Trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition.
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)**](https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE) (ZH) - Official contact page of the Taipei City cybersecurity team; reachable by phone through the 1999 hotline or 02-27208889 (security center extension 51501). Internal incident reporting only, no public vulnerability intake is published.
 
 ## Companies & platforms (10)
 

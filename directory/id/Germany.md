@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**43 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (17)](#pemerintah-daerah-17) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (5)](#universitas--institusi-5)
+**43 VDP & bounty aktif** · **24 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 ## Pemerintah pusat (2)
 
@@ -17,7 +17,7 @@
 
   </details>
 
-## Pemerintah daerah (17)
+## Pemerintah daerah (30)
 
 - [**Berlin**](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) · `security@berlinonline.net` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · DE
   Dankesseite publik (deskripsi + nama/alias); anti-tuntutan eksplisit; kebijakan diperbarui Agu 2025.
@@ -98,15 +98,28 @@
 
   </details>
 
-### Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (17)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Bayern-CERT / LSI Bayern**](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) (`cert@bayern.de`, DE/EN) - Konstituensi otoritas Bayern; temuan pasif/koordinasi saja.
+- [**CERT Mecklenburg-Vorpommern**](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) (`cert@mv-regierung.de`, DE) - Tim tanggap darurat komputer untuk badan kota dan negara bagian di Mecklenburg-Vorpommern. Kunci PGP dan deskripsi RFC2350 diterbitkan.
+- [**CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)**](https://www.certnord.de) (`cert@certnord.de`, DE) - CERT untuk administrasi negara bagian Schleswig-Holstein, Hamburg, Bremen dan Sachsen-Anhalt, dioperasikan di Dataport. Laporan insiden via email atau telepon; formulir pelaporan tersedia dalam PDF.
+- [**CERT NRW**](https://cert.nrw.de/disclosure.html) (`cert@it.nrw.de`, DE) - CERT administrasi negara bagian Nordrhein-Westfalen. Menerbitkan kebijakan pengungkapan terkoordinasi dan dapat dihubungi di cert@it.nrw.de.
+- [**CERT Rheinland-Pfalz (CERT-rlp)**](https://cert.rlp.de/) (`soc@cert.rlp.de`, DE/EN) - CERT administrasi negara bagian Rheinland-Pfalz. RFC2350 mencantumkan soc@cert.rlp.de; security.txt rlp.de mencantumkan security@cert.rlp.de sebagai kontak.
 - [**CERT-Brandenburg / ZIT-BB**](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) (DE) - Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor.
+- [**Landeshauptstadt Wiesbaden**](https://www.wiesbaden.de/.well-known/security.txt) (`it-sicherheit@wiesbaden.de`, DE/EN) - security.txt ibu kota negara bagian Hessen, Wiesbaden, dengan kontak keamanan TI kota.
+- [**SachsenCERT / Freistaat Sachsen**](https://www.sachsen.de/.well-known/security.txt) (`sax.cert@cert.sachsen.de`, DE/EN) - security.txt Negara Bagian Sachsen untuk kontak respons insiden, termasuk nomor telepon.
+- [**Stadt Aachen**](https://www.aachen.de/.well-known/security.txt) (`komcert@regioit.de`, DE/EN) - security.txt Kota Aachen. Penerimaan laporan ditangani KomCERT dari regio iT, penyedia TI pemerintah daerah, dengan kunci PGP yang diterbitkan.
+- [**Stadt Augsburg**](https://www.augsburg.de/.well-known/security.txt) (`sicherheit.it@augsburg.de`, DE/EN) - security.txt Kota Augsburg dengan alamat kontak keamanan TI sendiri.
+- [**Stadt Freiburg im Breisgau**](https://www.freiburg.de/.well-known/security.txt) (`irt-ext@komm.one`, DE/EN) - security.txt Kota Freiburg. Penerimaan laporan ditangani tim respons insiden komm.one, penyedia TI pemerintah kota Baden-Wuerttemberg.
+- [**Stadt Köln**](https://www.koeln.de/.well-known/security.txt) (`technik@koeln.de`, DE) - security.txt Kota Köln dengan kontak teknis untuk laporan keamanan.
+- [**Stadt Leipzig**](https://www.leipzig.de/.well-known/security.txt) (`informationssicherheit@leipzig.de`, DE) - security.txt Kota Leipzig yang menunjuk ke kontak keamanan informasinya.
 - [**Stuttgart**](https://stuttgart.de/.well-known/security.txt) (DE/EN) - Terbuka untuk peneliti internasional. Kontak security.txt saja; temuan pasif.
+- [**ThüringenCERT**](https://landesrechenzentrum.thueringen.de/cert) (`cert@tlrz.thueringen.de`, DE) - CERT administrasi negara bagian Thüringen di Thüringer Landesrechenzentrum. Laporan eksternal dapat dikirim ke cert@tlrz.thueringen.de.
 - [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) (`cert@uni-muenster.de`, DE/EN) - Daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026.
+- [**Wissenschaftsstadt Darmstadt**](https://www.darmstadt.de/.well-known/security.txt) (`abuse@darmstadt.de`, DE/EN) - security.txt Kota Darmstadt dengan alamat kontak abuse.
 
 ## Perusahaan & platform (30)
 

@@ -2,7 +2,25 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **0 kontak pasif** · [Perusahaan & platform (4)](#perusahaan--platform-4)
+**4 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4)
+
+## Pemerintah pusat (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)**](https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm) (`cncert@cert.org.cn`, ZH/EN) - Halaman kontak CERT nasional dengan saluran telepon Tiongkok dan Inggris, faks, dan email untuk melaporkan insiden keamanan siber.
+
+## Pemerintah daerah (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**CNCERT Guangdong Branch (广东分中心)**](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) (`gd@cert.org.cn`, ZH) - Cabang CNCERT Guangdong; telepon 020-85651919, faks 020-85557770, dan email dipublikasikan di direktori kontak cabang CNCERT.
 
 ## Perusahaan & platform (4)
 

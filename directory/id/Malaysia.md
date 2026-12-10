@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (2)](#universitas--institusi-2)
+**7 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (6)
 
@@ -20,13 +20,14 @@
 - [**JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting**](https://www.jmg.gov.my/en/csirt.html) (`helpdesk@jmg.gov.my`, EN/MS) - Insiden pada sistem, akun, situs, dan aplikasi JMG dilaporkan ke helpdesk@jmg.gov.my. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah; ini kanal respons insiden.
 - [**NACSA (National Cyber Security Agency) cyber security incident reporting**](https://www.nacsa.gov.my/incident_report_csirt.php) (EN) - Formulir resmi pelaporan insiden Badan Keamanan Siber Nasional Malaysia (NACSA) untuk instansi non-NCII; instansi NCII wajib melapor melalui Portal NC4. Kebijakan Keamanan situs menyatakan bahwa upaya membobol atau meretas portal dilarang dan merupakan tindak pidana menurut Undang-Undang Kejahatan Komputer 1997, sehingga tidak ada klaim izin pengujian.
 
-## Pemerintah daerah (3)
+## Pemerintah daerah (4)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)**](https://www.pahang.gov.my/sukpahang.php/pages/view/398) (`csirt@pahang.gov.my`, MS) - Tim Tanggap Insiden Keamanan Siber pemerintah negara bagian Pahang. Laporan insiden dikirim ke csirt@pahang.gov.my dan dicatat di sistem keamanan ICT negara bagian cert.pahang.gov.my. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor.
 - [**CyberSarawak Helpdesk incident reporting**](https://www.cybersarawak.gov.my/web/subpage/online_form/1) (`cybersecurity@sma.gov.my`, EN) - Formulir pelaporan insiden Helpdesk CyberSarawak yang dikelola Unit Keamanan Siber Sarawak Multimedia Authority (SMA) di bawah pemerintah negara bagian Sarawak; formulir mencantumkan 'Vulnerabilities Report' sebagai salah satu jenis insiden. Tidak ada pernyataan safe harbour atau izin pengujian.
 - [**Sabah DAVETSA**](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) (`dvsskie@sabah.gov.my`, EN/MS) - Temuan pasif saja.
 - [**sgCSIRT (Sabah Government Cyber Security Incident Response Team)**](https://sgcsirt.org/?view=about) (`Keselamatan.JTDI@sabah.gov.my`, EN/MS) - CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah.

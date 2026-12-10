@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**616 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (555)](#perusahaan--platform-555) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68)
+**625 VDP & bounty aktif** · **26 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (581)](#perusahaan--platform-581) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68)
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Perusahaan & platform (555)
+## Perusahaan & platform (581)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Protokol DEX kripto asal Amerika Serikat dengan program bug bounty di halaman dokumentasi.
@@ -362,6 +362,15 @@
 - [**Cointracker**](https://www.cointracker.io/security) · `security@cointracker.io` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   CoinTracker adalah platform pajak kripto asal Amerika Serikat dengan halaman keamanan.
 
+- [**Commerzbank**](https://www.commerzbank.de/konzern/sec/security.html) · `security-vulnerability-disclosure@commerzbank.com` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN/DE
+  Laporan diterima lewat email dalam bahasa Inggris atau Jerman. Keluaran pemindai otomatis tanpa dokumentasi penjelasan di luar cakupan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "If you act in good faith and follow this Vulnerability Disclosure Policy, Commerzbank has no reason to report your research to law enforcement authorities."
+  - **Tautan Hall of Fame:** https://www.commerzbank.de/konzern/sec/index.html
+
+  </details>
+
 - [**conferencebadge.com**](https://www.conferencebadge.com/security) · `security@conferencebadge.com` · **Safe harbor:** Belum diketahui
   ConferenceBadge adalah perusahaan perangkat lunak badge acara asal Kanada yang berkantor pusat di Quebec.
 
@@ -390,6 +399,9 @@
 
 - [**Crowdin**](https://support.crowdin.com/vulnerability-policy/) · **Safe harbor:** Belum diketahui · EN
   Crowdin menyatakan di halaman dukungannya sendiri bahwa bug bounty-nya beralih ke program HackerOne privat dan meminta peneliti mengirim email ke support@crowdin.com dengan handle HackerOne mereka untuk undangan.
+
+- [**CrowdStrike**](https://www.crowdstrike.com/en-us/report-a-security-bug/) · `csirt@crowdstrike.com` · **Safe harbor:** Tidak ada · EN
+  Di luar cakupan mencakup masalah vendor, produk end-of-life, pengungkapan banner atau versi dan kekurangan praktik terbaik. Peneliti tidak boleh menyimpan data pelanggan.
 
 - [**crunchbase.com**](https://www.crunchbase.com/.well-known/security-policy.html) · `security@crunchbase.com` · **Safe harbor:** Belum diketahui
   Crunchbase adalah platform data startup global yang menerbitkan berkas kebijakan keamanan.
@@ -427,6 +439,9 @@
 
 - [**Defibox**](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) · `bounty@defibox.io` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Defibox adalah platform kripto DeFi; artikel dukungan yang tertaut mengumumkan program bug bounty resminya.
+
+- [**Dell Technologies**](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) · `secure@dell.com` · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (Dell menjalankan program bug bounty untuk aplikasi dan produknya melalui Bugcrowd, dan juga menerima laporan langsung di secure@dell.com.) · EN
+  Kebijakan CVD meminta peneliti menghindari memengaruhi integritas atau ketersediaan sistem tanpa izin pemilik dan hanya melakukan tindakan minimum yang diperlukan untuk proof of concept.
 
 - [**Delta Air Lines Vulnerability Disclosure Guidelines**](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) · **Safe harbor:** Parsial · EN
   Aset Delta termasuk situs dan aplikasi mobile; HQ AS (Atlanta)
@@ -766,6 +781,14 @@
 
   </details>
 
+- [**Glencore Vulnerability Disclosure Programme**](https://www.glencore.com/) · **Safe harbor:** Eksplisit · EN/DE
+  Glencore global natural resources company with South African operations. Active VDP with explicit safe harbor ('We will not pursue legal action / demands unless deliberate non-compliance'). No reward offered. Response within 7 days. In-scope: any platform/service under Glencore's direct ownership or indirectly controlled worldwide. Out-of-scope: clickjacking, social engineering, weak SSL ciphers/certs, DoS/DDoS, physical attacks, data modification/destruction, actions violating international law. Submission via webform at report-vulnerability page and security.txt.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue legal action / demands (unless deliberate non-compliance with this programme). We will provide a response and acknowledgement of your lodgement of your report within 7 days."
+
+  </details>
+
 - [**Globant**](https://www.globant.com/vulnerability-disclosure-policy) · `vulnerabilities@globant.com` · **Safe harbor:** Eksplisit · EN
   Globant, perusahaan layanan TI Argentina, menerbitkan kebijakan pengungkapan kerentanan dengan kanal email vulnerabilities@globant.com dan pernyataan otorisasi eksplisit untuk riset yang dilakukan dengan itikad baik. Sistem dalam cakupan mencakup globant.com, Jira, PowerBI, dan properti StarMeUp.
   <details><summary>Kutipan safe harbor</summary>
@@ -934,6 +957,14 @@
 
 - [**JivoChat**](https://jivochat.com/bugbounty/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar · EN
   Halaman bug bounty JivoChat membayar $30-$300 lewat PayPal berdasarkan keparahan untuk laporan ke bugbounty@jivochat.com yang mencakup domain jivosite.com dan jivochat.com, dengan ucapan terima kasih publik yang ditawarkan.
+
+- [**Johnson Controls**](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) · `TrustCenter@jci.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Pengujian boleh dilakukan pada solusi Johnson Controls, sebaiknya di lingkungan non-produksi setelah mengikuti panduan hardening. Laporan melalui formulir advisory atau TrustCenter@jci.com.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://www.johnsoncontrols.com/trust-center/cybersecurity/security-advisories
+
+  </details>
 
 - [**Jumpcloud**](https://jumpcloud.com/vulnerability-disclosure-policy) · `vulnerability@jumpcloud.com` · **Safe harbor:** Belum diketahui
   JumpCloud adalah penyedia SaaS manajemen identitas dan perangkat global dengan kebijakan pengungkapan kerentanan.
@@ -1517,6 +1548,14 @@
 - [**Prezi**](https://bugbounty.prezi.com/) · `security@infogr.am` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Prezi adalah perusahaan perangkat lunak presentasi asal Hongaria dengan program bug bounty publik.
 
+- [**Procter & Gamble (P&G)**](https://vdp.pg.com) · `vdp@shared.pg.com` · **Safe harbor:** Eksplisit · EN
+  Program ini tidak memberikan imbalan uang. Laporan dikirim melalui GitHub Security Advisories; satu kerentanan per laporan dan rekayasa sosial dilarang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Authorized concerning any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
+
+  </details>
+
 - [**Productboard**](https://www.productboard.com/product/security/#application-security) · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar · EN
   Productboard adalah perusahaan SaaS manajemen produk asal Amerika Serikat yang memiliki halaman keamanan berisi proses pengungkapan kerentanan.
 
@@ -1719,6 +1758,15 @@
 - [**Salesflare**](https://salesflare.com/vdp) · `security@salesflare.com` · **Safe harbor:** Belum diketahui
   SaaS CRM dengan halaman pengungkapan kerentanan khusus.
 
+- [**Salesforce**](https://security.salesforce.com/responsible-disclosure-policy/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Pengujian harus dilakukan pada instans Trial atau Developer Edition dengan akun uji; pengujian dengan selain akun uji dilarang secara tegas.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Salesforce pledges not to initiate legal action against researchers for penetrating or attempting to penetrate our systems as long as they adhere to this policy."
+  - **Tautan Hall of Fame:** https://security.salesforce.com/responsible-disclosure-policy/
+
+  </details>
+
 - [**SalesLoft**](https://salesloft.com/vulnerability-disclosure-program/) · `vdp@salesloft.com` · **Safe harbor:** Belum diketahui
   SaaS keterlibatan penjualan dengan halaman program pengungkapan kerentanan.
 
@@ -1911,6 +1959,14 @@
 - [**support.code42.com**](https://www.code42.com/legal/responsible-disclosure/) · `security@code42.com` · **Safe harbor:** Belum diketahui
   Artikel dukungan yang menjelaskan cara melaporkan kerentanan keamanan.
 
+- [**SUSE**](https://www.suse.com/support/security/cvd-policy/) · `psirt@suse.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Laporan produk ke psirt@suse.com dan laporan infrastruktur ke cybersecurity@suse.com; tersedia juga formulir web anonim. Kredit diberikan atas permintaan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue criminal charges against you where you have complied with this policy."
+
+  </details>
+
 - [**Swift**](https://www.swift.com/contact-us/security) · `security.alert@swift.com` · **Safe harbor:** Belum diketahui
   Koperasi pesan keuangan global yang berbasis di Belgia dengan halaman pelaporan masalah keamanan.
 
@@ -2050,6 +2106,9 @@
   - **Formulir laporan:** https://www.tumblr.com/support
 
   </details>
+
+- [**Twilio**](https://www.twilio.com/en-us/security/vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · EN
+  VDP terbuka untuk semua dan mencakup aset digital yang dimiliki, dioperasikan atau dipelihara Twilio. Peneliti harus menghindari pelanggaran privasi, gangguan layanan dan perusakan data.
 
 - [**Twin Health**](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Imbalan opsional · EN
   Platform kesehatan diabetes digital; ruang lingkup web, mobile dan API *.twinhealth.com; platform pihak ketiga, social engineering dan DoS dikecualikan. Tanpa batas peserta.
@@ -2314,18 +2373,35 @@
 - [**Zynga**](https://www.zynga.com/security/whitehats/) · **Safe harbor:** Tidak ada · EN
   Halaman Responsible Disclosure Program Zynga mengundang laporan rahasia tentang kerentanan atau bug logika game lewat formulir pengiriman atau whitehat@zynga.com dengan aturan kerahasiaan dan riset yang ketat, tanpa menyebut pembayaran, pengakuan atau safe harbor.
 
-### Kontak pelaporan pasif (8)
+### Kontak pelaporan pasif (25)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Airtel Africa (pan-African)**](https://www.airtel.co.tz/tz/personal/online-safety) (`security@africa.airtel.com`, EN) - Responsible disclosure ke security@africa.airtel.com.
 - [**Arrival**](https://arrival.com/legal/security) (EN) - Pasif: halaman keamanan lama (arrival.com/legal/security) tidak lagi mengarah ke kebijakan disclosure (error origin, lalu halaman utama generik, dicek 2026-12-10). Tidak ada kanal pelaporan aktif atau undangan pengujian yang dapat diverifikasi; jangan melakukan pengujian.
+- [**ASML**](https://asml.com/.well-known/security.txt) (`information.security@asml.com`, EN) - security.txt mencantumkan kontak keamanan informasi ASML; tidak ada halaman kebijakan publik terpisah yang dipublikasikan di sana.
+- [**Barclays**](https://www.barclays.com/.well-known/security.txt) (`internetsecurity@barclays.com`, EN) - security.txt mencantumkan portal pengungkapan bertanggung jawab Barclays dan alamat email keamanan internet.
 - [**BookStack**](https://codeberg.org/bookstack/bookstack/releases) (EN) - Kontak pelaporan pasif: SECURITY.md proyek hanya meminta penemu menghubungi pengembang utama lewat email dengan detail reproduksi. Tidak ada undangan pengujian, ruang lingkup, atau safe harbor yang diterbitkan; uji hanya instalasi Anda sendiri.
+- [**Databricks**](https://www.databricks.com/.well-known/security.txt) (`security@databricks.com`, EN) - Kontak di security.txt adalah email keamanan Databricks; kebijakan yang tercantum adalah trust center umum.
 - [**Emirates Group**](https://www.emirates.com/english/information/cybersecurity/) (EN) - Peneliti keamanan/privacy mengirim email; konfirmasi otomatis; HQ UEA (Dubai)
+- [**Equinor CSIRT**](https://www.equinor.com/about-us/csirt) (`csirt@equinor.com`, EN) - Pelapor tidak boleh memanfaatkan kerentanan atau mengungkapkannya kepada pihak lain sebelum diperbaiki.
+- [**Expedia Group**](https://www.expedia.com/.well-known/security.txt) (`RespDisc@expedia.com`, EN) - security.txt memberikan email pengungkapan bertanggung jawab; baris Policy mengarah ke halaman privasi, bukan kebijakan keamanan.
+- [**Hetzner**](https://www.hetzner.com/.well-known/security.txt) (`security@hetzner.com`, EN) - security.txt mencantumkan alamat email keamanan dan kunci PGP untuk laporan terenkripsi.
+- [**HSBC**](https://www.hsbc.com/.well-known/security.txt) (`responsible-disclosure@hsbc.com`, EN/PL/ZH/ES) - Hanya security.txt yang dipublikasikan di domain HSBC; isinya tautan engagement VDP Bugcrowd dan email responsible-disclosure. Kebijakan platform tidak dibaca.
+- [**Infineon PSIRT**](https://infineon.com/.well-known/security.txt) (`PSIRT@infineon.com`, EN) - Menangani masalah produk; CERT@infineon.com menangani sistem yang terpapar internet, sistem TI, perangkat jaringan dan endpoint HTTP.
+- [**Kia**](https://kia.com/.well-known/security.txt) (`HAEE_Security@hyundai-autoever.eu`, EN/DE) - Kontak security.txt dioperasikan oleh Hyundai AutoEver Europe.
+- [**Lufthansa Group CERT**](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) (`cert@dlh.de`, EN) - Halaman keamanan siber Lufthansa Group adalah saluran kontak untuk kekhawatiran phishing dan integritas akun melalui cert@dlh.de; otorisasi pengujian tidak dinyatakan.
+- [**Maersk**](https://www.maersk.com/.well-known/security.txt) (`soc@maersk.com`, EN) - security.txt mengarahkan laporan keamanan ke pusat operasi keamanan Maersk melalui email.
+- [**Mitsubishi Electric PSIRT**](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) (EN/JA) - Laporan diterima melalui formulir web dan dijawab dalam lima hari kerja. Mitsubishi Electric adalah CNA dan memberikan ID CVE; kontributor diakui dalam advisory setelah kesepakatan.
+- [**Morgan Stanley**](https://www.morganstanley.com/vulnerability-disclosure) (EN) - Program pengungkapan bertanggung jawab dikelola oleh vendor pihak ketiga. Morgan Stanley tidak melepaskan hak atau klaim apa pun atas aktivitas yang melanggar hukum atau dapat ditafsirkan demikian.
 - [**Orange CERT-CC (pan-African)**](https://www.orange.com/en/cert-orange) (`cert.cc@orange.com`, EN) - Umpan balik dalam waktu wajar; verifikasi detail kontak langsung di browser (proteksi bot menghalangi pemeriksaan otomatis)
+- [**SentinelOne**](https://www.sentinelone.com/.well-known/security.txt) (`security@sentinelone.com`, EN) - security.txt memberikan email keamanan dan mengarah ke halaman bug bounty, yang tidak dapat dibaca saat diperiksa.
 - [**Singapore Airlines**](https://www.singaporeair.com/feedback-form/) (EN) - Halaman keamanan menunjuk formulir umpan balik untuk laporan kerentanan; HQ Singapura.
+- [**Texas Instruments PSIRT**](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) (`psirt@ti.com`, EN) - Laporan melalui portal advisory keamanan produk yang memerlukan login, dengan psirt@ti.com sebagai cadangan. TI PSIRT mengikuti kebijakan penanganan bertanggung jawab berdasarkan panduan CVD CERT.
+- [**TotalEnergies CERT**](https://vdp.totalenergies.com/) (EN/FR) - Ini bukan bug bounty dan publik tidak didorong atau diizinkan untuk secara aktif mencari kerentanan; laporan untuk temuan yang tidak sengaja dan harus dalam bahasa Inggris atau Prancis.
 - [**Verizon**](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) (EN) - Kanal pasif: laporan diterima tetapi pengujian tidak diizinkan; ada halaman CVE; HQ AS (New York/Basking Ridge)
+- [**Volkswagen Group**](https://www.volkswagen-group.com/.well-known/security.txt) (`cert-vw@volkswagen.de`, EN/DE) - Laporan terkait mobil dikirim ke vulnerability@volkswagen.de; laporan lain ke cert-vw@volkswagen.de. Sidik jari PGP dipublikasikan di security.txt.
 - [**WACREN CSIRT (West Africa)**](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) (EN) - CSIRT jaringan riset/pendidikan; kontak peneliti publik belum ditemukan.
 
 ## Universitas & institusi (1)

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**1 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 ## Pemerintah pusat (2)
 
@@ -13,6 +13,15 @@
 
 - [**GRNET CERT (CERT-GR)**](https://cert.grnet.gr/en/report) (`cert@grnet.gr`, EN/EL) - CERT nasional untuk jaringan riset dan pendidikan Yunani (GRNET). Halaman pelaporan insiden publik dengan kontak email cert@grnet.gr dan sidik jari kunci PGP AB282D0F01688D2938E5470AEF9BCF8F79CD0710. Tidak ada pernyataan safe harbor di halaman tersebut.
 - [**NCSA**](https://cyber.gov.gr) (`csirt@cyber.gov.gr`, EL) - Otoritas keamanan kompeten; kewajiban baru diperluas;. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder; konfirmasi live di portal resmi sebelum mengirim.
+
+## Pemerintah daerah (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**City of Athens (Municipality of Athens)**](https://cityofathens.gr) (`noc@noc.cityofathens.gr`, EL/EN) - security.txt yang diterbitkan Pemerintah Kota Athena: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. Tidak menyebut kebijakan dan tidak ada pernyataan safe harbor.
 
 ## Perusahaan & platform (1)
 

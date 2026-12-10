@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Perusahaan & platform (11)](#perusahaan--platform-11)
+**9 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Perusahaan & platform (13)](#perusahaan--platform-13) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (5)
 
@@ -17,7 +17,7 @@
 - [**Prime Minister's Office**](https://www.pmoffice.gov.lk/divisions/8) (`info@pmoffice.gov.lk`) - Kanal temuan pasif (juga secpm@pmoffice.gov.lk). Koreksi identitas: pmd.gov.lk adalah President's Media Division, bukan Prime Minister's Division; entri ini sebelumnya mencampur keduanya; PM Office adalah pmoffice.gov.lk.
 - [**Sri Lanka CERT**](https://www.cert.gov.lk/faqs) (`report@cert.gov.lk`, EN) - Tanpa pengakuan terjanji; jalur CERT nasional untuk temuan kampus (report@cert.gov.lk); LK Domain Registry di Moratuwa tanpa VDP.
 
-## Perusahaan & platform (11)
+## Perusahaan & platform (13)
 
 - [**AnyBanQ**](https://anybanq.lk/) · `info@anybanq.lk` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Halaman keamanan dan responsible disclosure dari layanan perbandingan suku bunga bank Sri Lanka yang dijalankan Clobe (Private) Limited, ditambah security.txt. Laporan dikirim ke info@anybanq.lk dengan subjek 'Security report'. Tidak ada pernyataan safe harbor dan tidak ada imbalan; peneliti dapat dicantumkan namanya.
@@ -60,15 +60,30 @@
 
   </details>
 
-### Kontak pelaporan pasif (4)
+- [**WinCore**](https://wincore.lk/) · `security@wincore.lk` · **Safe harbor:** Tidak ada · EN
+  Bagian pengungkapan bertanggung jawab dengan aturan pengujian; hotline darurat +94 77 747 0904. Halaman menyatakan tidak menawarkan pembayaran untuk laporan.
+
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Aitken Spence**](https://www.aitkenspence.com) (`itmanager@aitkenspence.lk`, EN) - Grup Sri Lanka yang salah satu bisnisnya adalah operasi hotel. security.txt-nya mencantumkan itmanager@aitkenspence.lk sebagai kontak keamanan dan berlaku hingga 2030; tidak ada halaman kebijakan, hadiah, atau pernyataan safe harbor yang dipublikasikan.
+- [**Cozy Hub Digital**](https://cozyhub.lk/) (`security@cozyhub.lk`, EN) - Bagian pengungkapan bertanggung jawab singkat di halaman keamanan; tidak ada cakupan, aturan, atau pernyataan safe harbor.
 - [**INVORG**](https://websitesdemo.invorg.com/security) (`security@invorg.com`, EN) - Subdomain demo; verifikasi legitimasi sebagai halaman produksi dulu.
 - [**Kapruka**](https://www.kapruka.com) (`gayathri@kapruka.com`, EN) - Pengecer e-commerce Sri Lanka. security.txt-nya mencantumkan dua kontak (gayathri@kapruka.com dan madushanka@kapruka.com) dan meminta pengungkapan secara privat sampai masalah diperbaiki; tidak ada halaman kebijakan, hadiah, atau safe harbor yang disebutkan.
 - [**Moneta (FinTech Hive)**](https://moneta.lk/) (`security@moneta.lk`, EN) - Bagian responsible disclosure di halaman keamanan perusahaan fintech Sri Lanka ini. Laporan dikirim ke security@moneta.lk, dan halaman meminta peneliti untuk tidak mengungkapkan temuan secara publik. Tidak ada pernyataan safe harbor dan tidak ada imbalan yang disebutkan.
+
+## Universitas & institusi (1)
+
+- [**Lyceum International School**](https://www.lyceum.lk/) · `web@zuse.lk` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Situs web dikelola Zuse Technologies yang menerima laporan di web@zuse.lk; cakupan hanya lyceum.lk.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and Lyceum International School will not recommend or pursue legal action related to your research."
+  - **Tautan Hall of Fame:** https://www.lyceum.lk/.well-known/credits.txt
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

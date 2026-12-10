@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**150 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (53)](#pemerintah-daerah-53) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
+**159 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (63)](#pemerintah-daerah-63) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 
 ## Pemerintah pusat (8)
 
@@ -50,7 +50,7 @@
 
   </details>
 
-## Pemerintah daerah (53)
+## Pemerintah daerah (63)
 
 - [**Alkmaar**](https://www.alkmaar.nl/responsible-disclosure/) · `security@alkmaar.nl` · **Safe harbor:** Eksplisit · NL
   Halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari.
@@ -136,6 +136,20 @@
 - [**Gelderland Province**](https://www.gelderland.nl/informatiebeveiliging) · `security@gelderland.nl` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · NL/EN
   Halaman resmi "Informatiebeveiliging" dengan bagian Responsible Disclosure (Inggris: https://www.gelderland.nl/en/informatiebeveiliging); buka bagian lipat Responsible Disclosure di browser untuk membaca prosedur pelaporan dan mengonfirmasi redaksi safe harbor sebelum uji aktif.
 
+- [**Gemeente Alphen aan den Rijn**](https://www.alphenaandenrijn.nl/Over_deze_website/Kwetsbaarheid_computersysteem_melden) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Imbalan opsional (Imbalan mulai dari ucapan terima kasih hingga sejumlah uang dapat diberikan, tergantung tingkat keparahan.) · NL
+  Coordinated Responsible disclosure. Sertakan deskripsi, langkah reproduksi dan alamat IP atau URL. Respons dalam 3 hari kerja.
+
+- [**Gemeente Amersfoort**](https://www.amersfoort.nl/over-deze-website) · `servicedesk@amersfoort.nl` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL
+  Bagian responsible disclosure di situs kota. Pemerintah kota menjanjikan respons dalam 3 hari dan penanganan rahasia atas laporan yang dikirim ke servicedesk@amersfoort.nl.
+
+- [**Gemeente Amstelveen**](https://www.amstelveen.nl/beveiligingslek-andere-kwetsbaarheid-melden-cvd) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Imbalan opsional (Imbalan dapat diberikan tergantung tingkat keparahan masalah yang belum diketahui dan kualitas laporan.) · NL
+  Laporan dikirim melalui sistem email aman Zivver. Konfirmasi dalam 2 hari kerja, penilaian dalam 3 hari kerja.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Doet u de melding zoals we hebben omschreven, dan doet de gemeente geen strafrechtelijke aangifte tegen u en spannen we geen civielrechtelijke zaak tegen u aan"
+
+  </details>
+
 - [**Gemeente Den Haag**](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) · **Safe harbor:** Eksplisit · **Imbalan:** Imbalan opsional · EN
   "onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden." Hadiah per laporan, berdasarkan keparahan dan kualitas. Laporan anonim diterima (tetapi tidak mungkin dihubungi). Penanganan rahasia; nama samaran diperbolehkan.
   <details><summary>Kutipan safe harbor</summary>
@@ -144,8 +158,51 @@
 
   </details>
 
+- [**Gemeente Deventer**](https://www.deventer.nl/responsible-disclosure) · `ciso@dowr.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Imbalan opsional (Imbalan diskresioner diberikan tergantung tingkat keparahan masalah dan kualitas laporan.) · NL
+  Laporkan temuan ke ciso@dowr.nl. Malware, brute force, social engineering, DDoS dan modifikasi data dilarang. Laporan dibagikan ke IBD.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Als je aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen je doen en ook geen civielrechtelijke zaak tegen je aanspannen."
+
+  </details>
+
+- [**Gemeente Dordrecht**](https://cms.dordrecht.nl/Configuratie/Footer/Over_de_website/Over_de_website/Zwakke_plek_in_onze_systemen) · `coordinatedvulnerabilitydisclosure@drechtsteden.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Imbalan opsional (Imbalan dapat diberikan tergantung tingkat keparahan masalah dan kualitas laporan, hanya untuk masalah keamanan serius yang belum diketahui.) · NL
+  Perjanjian Coordinated Vulnerability Disclosure. Pemerintah kota menargetkan perbaikan dalam 90 hari.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "als u zich houdt aan de genoemde voorwaarden, doen wij geen aangifte."
+
+  </details>
+
+- [**Gemeente Gouda**](https://www.gouda.nl/responsible-disclosure/) · `gemeente@gouda.nl` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
+  Laporkan celah atau kebocoran data ke gemeente@gouda.nl. CISO merespons dalam 3 hari kerja. Laporan dibagikan ke IBD.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Wij ondernemen geen juridische stappen tegen u als melder als u zich aan bovenstaande voorwaarden houdt."
+
+  </details>
+
+- [**Gemeente Heerlen**](https://www.heerlen.nl/coordinated-vulnerability-disclosure) · `informatiebeveiliging@heerlen.nl` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NL
+  Kirim temuan ke informatiebeveiliging@heerlen.nl, terenkripsi via Cryptshare jika memungkinkan. Pemerintah kota menargetkan perbaikan dalam 30 hari.
+
+- [**Gemeente Leeuwarden**](https://www.leeuwarden.nl/privacy-en-avg/datalek-of-ander-incident-melden/) · `wittehoed@leeuwarden.nl` · **Safe harbor:** Eksplisit · NL
+  Kirim temuan ke wittehoed@leeuwarden.nl, sebaiknya melalui tautan transfer file aman. Pemerintah kota menargetkan penyelesaian dalam 90 hari.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Wij doen geen strafrechtelijke aangifte tegen u en spannen ook geen civielrechtelijke zaak tegen u aan wanneer u aan alle bovenstaande voorwaarden voldoet."
+
+  </details>
+
 - [**Gemeente Raalte**](https://www.raalte.nl/kwetsbaarheid-melden) · **Safe harbor:** Parsial · **Imbalan:** Imbalan opsional · EN
   Formulir kontak / CISO. "Als dank voor je hulp kun je van ons een passende beloning krijgen" tergantung keparahan dan kualitas; pajak/biaya menjadi tanggungan penerima. Anonimitas dimungkinkan. Ketentuan responsible disclosure standar; tidak ada kalimat tegas tanpa tindakan hukum yang diambil.
+
+- [**Gemeente Sittard-Geleen**](https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/kwetsbaarheidsmelding/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · NL
+  Laporan dikirim melalui formulir kerentanan pemerintah kota. Respons dalam 5 hari kerja.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Als u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen."
+
+  </details>
 
 - [**Gemeente Sluis**](https://www.gemeentesluis.nl/responsible-disclosure/) · **Safe harbor:** Parsial · **Imbalan:** Suvenir / poin · EN
   Hadiah bervariasi dari cendera mata hingga voucher tergantung keparahan dan kualitas laporan; harus masalah serius yang belum diketahui. Ketentuan mewajibkan publikasi terkoordinasi dan tanpa penyalahgunaan data. Tidak ada kalimat tegas tanpa tindakan hukum dalam teks yang diambil.
@@ -354,12 +411,13 @@
 
   </details>
 
-### Kontak pelaporan pasif (6)
+### Kontak pelaporan pasif (7)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Drenthe Province**](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) (NL) - Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun ("bij het geringste vermoeden niet verder te zoeken") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan.
+- [**Gemeente Hilversum**](https://hilversum.nl/.well-known/security.txt) (`privacy@hilversum.nl`, NL/EN) - security.txt bertanda tangan PGP. Laporan juga dapat dikirim ke incident@IBDgemeenten.nl, layanan insiden bersama pemerintah kota.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Titik pelaporan kerentanan: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan.
 - [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok.
 - [**Veiligheidsregio Zeeland**](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) (`security@vrzeeland.nl`, NL) - Halaman resmi "Melden kwetsbaarheden"; tanpa safe harbor eksplisit (penyalahgunaan dapat berujung laporan polisi; eksplisit bukan undangan scan aktif); tanpa janji pengakuan; kontak balik ≤2 hari kerja.

@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**11 active VDPs/bounties** · **1 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (1)](#universities--institutions-1)
+**12 active VDPs/bounties** · **1 passive channels** · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (1)](#universities--institutions-1)
 
-## Subnational governments (3)
+## Subnational governments (4)
 
 - [**Antwerp city group / Digipolis**](https://www.antwerpen.be/info/responsible-disclosure-policy) · `soc@digipolis.be` · **Safe harbor:** Explicit · NL/EN
   Open to international researchers. Official City of Antwerp responsible-disclosure policy: explicit commitment to take no legal steps against good-faith reporters who follow the rules; response ≤5 workdays where possible; scope = all Antwerp city-group systems.
@@ -19,6 +19,14 @@
   <details><summary>Policy links</summary>
 
   - **Submission URL:** https://vdp.ugent.be
+
+  </details>
+
+- [**Stad Gent / District09**](https://stad.gent/nl/responsible-disclosure) · `security@district09.gent` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL
+  The Responsible Disclosure Policy applies to all systems of Stad Gent and District09. Contact for questions: security@district09.gent.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
 
   </details>
 

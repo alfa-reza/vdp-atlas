@@ -2,7 +2,16 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**0 active VDPs/bounties** · **2 passive channels** · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
+**0 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
+
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Internal Security Forces (ISF) - Cybercrime and Intellectual Property Bureau**](https://isf.gov.lb/internet-security-awareness/) (EN/AR/FR) - The ISF internet security awareness page directs cybercrime, online blackmail and cyber threat reports to the Cybercrime and Intellectual Property Bureau by telephone 01/293293 or the ISF Anonymous Complaints form. This is an incident-reporting channel, not an authorised testing programme.
 
 ## Companies & platforms (1)
 

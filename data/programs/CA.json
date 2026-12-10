@@ -188,6 +188,43 @@
     }
   },
   {
+    "id": "ca-chit-chats",
+    "name": "Chit Chats",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://admin.reinvent.com/security/security.policy.txt",
+    "policy_url": "https://admin.reinvent.com/security/security.policy.txt",
+    "contact_url": null,
+    "contact_email": "security@reinvent.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "admin.reinvent.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Chit Chats is a Canadian shipping platform owned by Reinvent, which hosts its security policy.",
+      "id": "Chit Chats adalah platform pengiriman Kanada milik Reinvent yang menghosting kebijakan keamanannya."
+    }
+  },
+  {
     "id": "ca-clinical-support-systems-cab-md-mend-md",
     "name": "Clinical Support Systems; cab.md/mend.md",
     "country_code": "CA",
@@ -259,6 +296,43 @@
     "notes": {
       "en": "LMS vendor. Scope: Brightspace/Course Merchant instances, supporting APIs and github.com/Brightspace. Customer instances require customer authorization. 3-business-day acknowledgement; no PGP. No participant limit.",
       "id": "Vendor LMS. Ruang lingkup: instance Brightspace/Course Merchant, API pendukung dan github.com/Brightspace. Instance pelanggan butuh izin pelanggan. Konfirmasi 3 hari kerja; tanpa PGP. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "ca-dmoj",
+    "name": "DMOJ",
+    "country_code": "CA",
+    "category": "open_source",
+    "program_type": "active",
+    "official_url": "https://dmoj.ca/security/",
+    "policy_url": "https://dmoj.ca/security/",
+    "contact_url": null,
+    "contact_email": "security@dmoj.ca",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dmoj.ca"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Canadian open-source competitive programming judge with a dedicated security policy page.",
+      "id": "Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus."
     }
   },
   {
@@ -334,6 +408,154 @@
     "notes": {
       "en": "Québec cybersecurity platform with strong explicit safe harbor commitments.",
       "id": "Platform keamanan siber Québec dengan komitmen safe harbor eksplisit yang kuat."
+    }
+  },
+  {
+    "id": "ca-shakepay",
+    "name": "Shakepay",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://legal.shakepay.com/bug-bounty-program",
+    "policy_url": "https://legal.shakepay.com/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "shakepay.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Shakepay's French bug bounty page covers shakepay.com, its API and mobile apps, pays up to CAD 4,000 for severe issues (CAD 5,000/month maximum) in Bitcoin or Interac, and takes reports at bugbounty@shakepay.com.",
+      "id": "Halaman bug bounty Shakepay berbahasa Prancis mencakup shakepay.com, API-nya, dan aplikasi mobile, membayar hingga CAD 4.000 untuk isu berat (maksimum CAD 5.000 per bulan) dalam Bitcoin atau Interac, dan menerima laporan di bugbounty@shakepay.com."
+    }
+  },
+  {
+    "id": "ca-silvergoldbull",
+    "name": "Silvergoldbull",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://silvergoldbull.com/bug-bounty/",
+    "policy_url": "https://silvergoldbull.com/bug-bounty/",
+    "contact_url": "https://silvergoldbull.com/bug-bounty/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "silvergoldbull.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified).",
+      "id": "Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "ca-skilledhub",
+    "name": "SkilledHub",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://skilledhub.com/responsible-disclosure-policy/",
+    "policy_url": "https://skilledhub.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "admin@skilledhub.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skilledhub.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Home improvement media and calculator site headquartered in Ottawa with a responsible disclosure policy.",
+      "id": "Situs panduan dan ulasan perbaikan rumah yang berbasis di Ottawa, Kanada, dengan kebijakan pengungkapan kerentanan."
+    }
+  },
+  {
+    "id": "ca-tealyra",
+    "name": "Tealyra",
+    "country_code": "CA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.tealyra.com/.well-known/policy.txt",
+    "policy_url": "https://www.tealyra.com/.well-known/policy.txt",
+    "contact_url": null,
+    "contact_email": "c.rideron@gmail.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tealyra.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Canadian tea retailer with a policy.txt disclosure file. Listed in diodb as full safe harbor (unverified).",
+      "id": "Pengecer teh Kanada dengan berkas pengungkapan policy.txt."
     }
   },
   {
@@ -596,191 +818,6 @@
     }
   },
   {
-    "id": "ca-chit-chats",
-    "name": "Chit Chats",
-    "country_code": "CA",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://admin.reinvent.com/security/security.policy.txt",
-    "policy_url": "https://admin.reinvent.com/security/security.policy.txt",
-    "contact_url": null,
-    "contact_email": "security@reinvent.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "admin.reinvent.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Chit Chats is a Canadian shipping platform owned by Reinvent, which hosts its security policy.",
-      "id": "Chit Chats adalah platform pengiriman Kanada milik Reinvent yang menghosting kebijakan keamanannya."
-    }
-  },
-  {
-    "id": "ca-dmoj",
-    "name": "DMOJ",
-    "country_code": "CA",
-    "category": "open_source",
-    "program_type": "active",
-    "official_url": "https://dmoj.ca/security/",
-    "policy_url": "https://dmoj.ca/security/",
-    "contact_url": null,
-    "contact_email": "security@dmoj.ca",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "dmoj.ca"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canadian open-source competitive programming judge with a dedicated security policy page.",
-      "id": "Platform juri pemrograman kompetitif open source asal Kanada dengan halaman kebijakan keamanan khusus."
-    }
-  },
-  {
-    "id": "ca-silvergoldbull",
-    "name": "Silvergoldbull",
-    "country_code": "CA",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://silvergoldbull.com/bug-bounty/",
-    "policy_url": "https://silvergoldbull.com/bug-bounty/",
-    "contact_url": "https://silvergoldbull.com/bug-bounty/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "silvergoldbull.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canadian online bullion dealer with a bug bounty program. Listed in diodb as full safe harbor (unverified).",
-      "id": "Pedagang logam mulia online Kanada dengan program bug bounty; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "ca-skilledhub",
-    "name": "SkilledHub",
-    "country_code": "CA",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://skilledhub.com/responsible-disclosure-policy/",
-    "policy_url": "https://skilledhub.com/responsible-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "admin@skilledhub.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "skilledhub.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Home improvement media and calculator site headquartered in Ottawa with a responsible disclosure policy.",
-      "id": "Situs panduan dan ulasan perbaikan rumah yang berbasis di Ottawa, Kanada, dengan kebijakan pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "ca-tealyra",
-    "name": "Tealyra",
-    "country_code": "CA",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.tealyra.com/.well-known/policy.txt",
-    "policy_url": "https://www.tealyra.com/.well-known/policy.txt",
-    "contact_url": null,
-    "contact_email": "c.rideron@gmail.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "tealyra.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Canadian tea retailer with a policy.txt disclosure file. Listed in diodb as full safe harbor (unverified).",
-      "id": "Pengecer teh Kanada dengan berkas pengungkapan policy.txt."
-    }
-  },
-  {
     "id": "ca-whatbox",
     "name": "Whatbox",
     "country_code": "CA",
@@ -819,40 +856,41 @@
     }
   },
   {
-    "id": "ca-shakepay",
-    "name": "Shakepay",
+    "id": "ca-yukon-vdp",
+    "name": "Yukon Government Information Security",
     "country_code": "CA",
-    "category": "company",
+    "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://legal.shakepay.com/bug-bounty-program",
-    "policy_url": "https://legal.shakepay.com/bug-bounty-program",
+    "official_url": "https://yukon.ca/en/information-technology/information-security",
+    "policy_url": "https://www.yukon.ca/.well-known/security.txt",
     "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
+    "contact_email": "itsecurity@yukon.ca",
+    "securitytxt_url": "https://www.yukon.ca/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "shakepay.com"
+      "yukon.ca"
     ],
     "channels": [
-      "email"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "reward": "paid",
+    "reward": "none",
     "reward_details": null,
     "languages": [
-      "FR"
+      "EN"
     ],
     "restriction": null,
-    "source": "public-bugbounty-programs",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Shakepay's French bug bounty page covers shakepay.com, its API and mobile apps, pays up to CAD 4,000 for severe issues (CAD 5,000/month maximum) in Bitcoin or Interac, and takes reports at bugbounty@shakepay.com.",
-      "id": "Halaman bug bounty Shakepay berbahasa Prancis mencakup shakepay.com, API-nya, dan aplikasi mobile, membayar hingga CAD 4.000 untuk isu berat (maksimum CAD 5.000 per bulan) dalam Bitcoin atau Interac, dan menerima laporan di bugbounty@shakepay.com."
+      "en": "Government of Yukon publishes security.txt at https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). The information security page (https://yukon.ca/en/information-technology/information-security) was verified via webfetch to return HTTP 301 redirect to same URL; the content could not be fetched (HTTP 403 on direct access earlier). No explicit VDP/CVD policy page found; security.txt is the primary disclosure channel. No safe harbor language found on accessible pages. Yukon is an active member of Canadian Centre for Cyber Security. Verified 2026-12-10.",
+      "id": "Pemerintah Yukon mempublikasikan security.txt di https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). Halaman keamanan informasi (https://yukon.ca/en/information-technology/information-security) diverifikasi via webfetch mengembalikan redirect HTTP 301 ke URL yang sama; konten tidak dapat diambil (HTTP 403 pada akses langsung sebelumnya). Halaman kebijakan VDP/CVD eksplisit tidak ditemukan; security.txt adalah saluran pengungkapan utama. Tidak ditemukan bahasa safe harbor di halaman yang dapat diakses. Yukon adalah anggota aktif Canadian Centre for Cyber Security. Diverifikasi 2026-12-10."
     }
   }
 ]

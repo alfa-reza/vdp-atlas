@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
+**5 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (8)](#perusahaan--platform-8)
 
 ## Pemerintah pusat (2)
 
@@ -14,13 +14,14 @@
 - [**NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)**](https://canhbao.ncsc.gov.vn/) (VI/EN) - Portal National Cyber Security Monitoring Centre (NCSC, Cục An toàn thông tin). Menerima peringatan kerentanan untuk situs .vn mana pun yang pemiliknya tidak merespons, serta laporan phishing, insiden serangan, dan lainnya. Tidak ada safe harbor, Hall of Fame, atau hadiah.
 - [**Vietnam Authority of Information Security (AIS) incident reporting**](https://ais.gov.vn/) (VI) - Halaman Cục An toàn thông tin (Kementerian Informasi dan Komunikasi) menyediakan pelaporan insiden keamanan informasi, berbagi IoC, penipuan identitas, malware, dan penipuan daring. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 
-## Pemerintah daerah (1)
+## Pemerintah daerah (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)**](https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man) (`anm.cat@hatinh.gov.vn`, VI) - Saluran darurat pelaporan insiden an toàn thông tin mạng cấp tỉnh Hà Tĩnh, dikelola Phòng An ninh mạng và phòng chống tội phạm công nghệ cao, Công an tỉnh. Kontak: telepon 069.292.6555, email anm.cat@hatinh.gov.vn, ponsel/Zalo/Telegram 099.338.6777.
 - [**Hung Yen Province**](https://hungyen.gov.vn/.well-known/security.txt) (`doanhuumanh@gmail.com`, VI/EN) - Satu-satunya security.txt provinsi di Vietnam; kontak berupa Gmail pribadi (doanhuumanh@gmail.com); sinyal profesionalisme lemah.
 
 ## Perusahaan & platform (8)

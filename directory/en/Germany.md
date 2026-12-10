@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**43 active VDPs/bounties** · **11 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (17)](#subnational-governments-17) · [Companies & platforms (30)](#companies--platforms-30) · [Universities & institutions (5)](#universities--institutions-5)
+**43 active VDPs/bounties** · **24 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (30)](#companies--platforms-30) · [Universities & institutions (5)](#universities--institutions-5)
 
 ## National government (2)
 
@@ -17,7 +17,7 @@
 
   </details>
 
-## Subnational governments (17)
+## Subnational governments (30)
 
 - [**Berlin**](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) · `security@berlinonline.net` · **Safe harbor:** None · **Recognition:** Thank-you credit · DE
   Public Dankesseite (description + name/alias); explicit no-prosecution; policy updated Aug 2025.
@@ -98,15 +98,28 @@
 
   </details>
 
-### Passive reporting channels (4)
+### Passive reporting channels (17)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Bayern-CERT / LSI Bayern**](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) (`cert@bayern.de`, DE/EN) - Constituency is Bavarian authorities; passive findings/coordination only.
+- [**CERT Mecklenburg-Vorpommern**](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) (`cert@mv-regierung.de`, DE) - Computer emergency team for municipal and state bodies in Mecklenburg-Vorpommern. A PGP key and an RFC2350 description are published.
+- [**CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)**](https://www.certnord.de) (`cert@certnord.de`, DE) - CERT for the state administrations of Schleswig-Holstein, Hamburg, Bremen and Sachsen-Anhalt, operated at Dataport. Incident reports by email or phone; a reporting form is published as PDF.
+- [**CERT NRW**](https://cert.nrw.de/disclosure.html) (`cert@it.nrw.de`, DE) - CERT of the North Rhine-Westphalia state administration. It publishes a coordinated disclosure policy and can be reached at cert@it.nrw.de.
+- [**CERT Rheinland-Pfalz (CERT-rlp)**](https://cert.rlp.de/) (`soc@cert.rlp.de`, DE/EN) - CERT of the Rhineland-Palatinate state administration. RFC2350 lists soc@cert.rlp.de; the rlp.de security.txt lists security@cert.rlp.de as contact.
 - [**CERT-Brandenburg / ZIT-BB**](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) (DE) - CERT-Brandenburg service page accepting passive vulnerability reports without safe harbor.
+- [**Landeshauptstadt Wiesbaden**](https://www.wiesbaden.de/.well-known/security.txt) (`it-sicherheit@wiesbaden.de`, DE/EN) - security.txt of the Hessian state capital Wiesbaden with a city IT security contact.
+- [**SachsenCERT / Freistaat Sachsen**](https://www.sachsen.de/.well-known/security.txt) (`sax.cert@cert.sachsen.de`, DE/EN) - security.txt of the Free State of Saxony for incident response contacts, including a phone number.
+- [**Stadt Aachen**](https://www.aachen.de/.well-known/security.txt) (`komcert@regioit.de`, DE/EN) - security.txt of the City of Aachen. Intake is handled by KomCERT of regio iT, the regional municipal IT provider, with a published PGP key.
+- [**Stadt Augsburg**](https://www.augsburg.de/.well-known/security.txt) (`sicherheit.it@augsburg.de`, DE/EN) - security.txt of the City of Augsburg with its own IT security contact address.
+- [**Stadt Freiburg im Breisgau**](https://www.freiburg.de/.well-known/security.txt) (`irt-ext@komm.one`, DE/EN) - security.txt of the City of Freiburg. Intake is handled by the incident response team of komm.one, the municipal IT service provider for Baden-Wuerttemberg municipalities.
+- [**Stadt Köln**](https://www.koeln.de/.well-known/security.txt) (`technik@koeln.de`, DE) - security.txt of the City of Cologne with a technical contact for security reports.
+- [**Stadt Leipzig**](https://www.leipzig.de/.well-known/security.txt) (`informationssicherheit@leipzig.de`, DE) - security.txt of the City of Leipzig pointing to its information security contact.
 - [**Stuttgart**](https://stuttgart.de/.well-known/security.txt) (DE/EN) - Open to international researchers. security.txt contact only; passive findings.
+- [**ThüringenCERT**](https://landesrechenzentrum.thueringen.de/cert) (`cert@tlrz.thueringen.de`, DE) - CERT of the Thuringian state administration at the Thüringer Landesrechenzentrum. External reports can be sent to cert@tlrz.thueringen.de.
 - [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) (`cert@uni-muenster.de`, DE/EN) - Dated acknowledgments list; latest entry 23 Nov 2026.
+- [**Wissenschaftsstadt Darmstadt**](https://www.darmstadt.de/.well-known/security.txt) (`abuse@darmstadt.de`, DE/EN) - security.txt of the City of Darmstadt with an abuse contact address.
 
 ## Companies & platforms (30)
 

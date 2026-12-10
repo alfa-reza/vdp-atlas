@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (3)](#companies--platforms-3)
+**4 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (5)](#companies--platforms-5)
 
 ## National government (2)
 
@@ -16,7 +16,7 @@
 
 - [**Tel Aviv-Yafo & Jerusalem via INCD 119**](https://www.gov.il/he/service/cyber-event-report) (HE) - 24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope.
 
-## Companies & platforms (3)
+## Companies & platforms (5)
 
 - [**7IT Solutions**](https://7it.co.il/security/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Named thanks after fix; short reports accepted.
@@ -31,6 +31,14 @@
 
 - [**Walla! Communication**](https://apps.walla.co.il/.well-known/security.txt) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · **Reward:** Paid bounty · EN/HE
   Walla's live security.txt at the corrected .well-known path states WE PAY BUG BOUNTY, gives support@walla.net.il as contact with preferred languages en and he, and lists named past researchers in a hall of fame, with no safe harbor text.
+
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Fiverr**](https://www.fiverr.com) (`security@fiverr.com`, EN) - security.txt publishes only a security contact email; no policy or programme terms are published on the site.
+- [**Wix**](https://www.wix.com) (`security-report@wix.com`, EN) - security.txt at the site root gives a security reporting email and points to a Wix support article about reporting a security issue.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

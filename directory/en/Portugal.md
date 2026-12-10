@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (2)](#universities--institutions-2)
+**5 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (5)](#universities--institutions-5)
 
 ## National government (1)
 
@@ -62,14 +62,17 @@
 
 - [**TAP Air Portugal**](https://www.flytap.com/) (`vdr@tap.pt`, EN/PT) - Portugal's flag carrier. Self-published VDP at flytap.com covering flytap.com, tapairportugal.com, tap.pt and related domains. Reports by email to vdr@tap.pt (PGP encouraged) or via the linked form. No financial rewards; TAP may name reporters as a reference with approval. No safe-harbor commitment.
 
-## Universities & institutions (2)
+## Universities & institutions (5)
 
-### Passive reporting channels (2)
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Instituto Politécnico de Bragança (IPB)**](https://ipb.pt) (`report.csirt@ipb.pt`, PT/EN) - The Polytechnic Institute of Bragança publishes a PGP-signed RFC 9116 security.txt: report.csirt@ipb.pt for incident response and csirt@ipb.pt as general contact, with a published encryption key. No policy page or safe harbor text is included.
 - [**IPV Viseu**](https://www.ipv.pt/csirtipv) (`csirt@sc.ipv.pt`, PT) - Permission first.
+- [**Universidade da Beira Interior**](https://ubi.pt) (`csirt@ubi.pt`, PT) - The University of Beira Interior publishes a minimal security.txt directing reports to its CSIRT at csirt@ubi.pt. No policy or safe harbor text is included.
+- [**Universidade de Aveiro**](https://www.ua.pt) (`csirt@ua.pt`, PT/EN) - security.txt published by the University of Aveiro routes reports to its CSIRT at csirt@ua.pt, with a PGP encryption key and Portuguese/English as preferred languages. No policy page or safe harbor text is included.
 - [**Universidade de Évora**](https://uevora.pt/.well-known/security.txt) (`csirt@uevora.pt`, EN/PT) - Contact csirt@uevora.pt; expires 2030-06-30. Contact channel only, no policy or testing permission.
 
 ---

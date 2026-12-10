@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**10 active VDPs/bounties** · **7 passive channels** · [National government (6)](#national-government-6) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (1)](#universities--institutions-1)
+**13 active VDPs/bounties** · **8 passive channels** · [National government (6)](#national-government-6) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (6)
 
@@ -20,7 +20,7 @@
 - [**ldtax**](https://ldtax.gov.bd/.well-known/security.txt) (BN/EN) - Land-tax service; developer Gmail contact; passive findings only; citizen data; extra care.
 - [**National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)**](https://ncsa.gov.bd/) (BN/EN) - National Cyber Security Agency (successor of the Digital Security Agency) runs the Cyber Incident Reporting System (CIRS) at report.ncsa.gov.bd, launched on 4 August 2026 for reporting cyber incidents. It is an incident-reporting channel, not a vulnerability disclosure or bug bounty program. The agency site blocks some datacenter networks, but the CIRS service is linked from the official NCSA homepage.
 
-## Companies & platforms (10)
+## Companies & platforms (13)
 
 - [**AIHR BD**](https://aihrbd.com/vulnerability-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · EN
   HoF + advisory credit; 24h ack; multi-tenant HR auth/billing/API surface.
@@ -43,6 +43,14 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "If you make a good-faith effort to comply with this policy during your research, we will not pursue legal action."
+
+  </details>
+
+- [**GSMTEL Bangladesh**](https://gsmtel.com.bd/) · `support@gsmtel.com.bd` · **Safe harbor:** Explicit · EN
+  Report to support@gsmtel.com.bd with subject '[SECURITY DISCLOSURE]'. Test only with accounts you own; no DoS, brute-force, social engineering or bulk scraping.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "GSMTEL will acknowledge valid reports promptly, investigate and patch confirmed issues on priority, and refrain from legal action against researchers who follow this policy in good faith and allow reasonable remediation time before public disclosure."
 
   </details>
 
@@ -76,6 +84,9 @@
 
   </details>
 
+- [**Ucare**](https://ucare.com.bd/) · `it-security@ucare.com` · **Safe harbor:** None · **Recognition:** Certificate · EN
+  No cash bounty, but a certificate of recognition is offered; Contributors list is published. No explicit safe-harbor statement.
+
 - [**ZeroDay Test**](https://www.zerodaytest.com/contact) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Global Hall of Fame; "we will not take any legal action" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition.
   <details><summary>Safe harbor quote</summary>
@@ -84,14 +95,23 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Grameenphone**](https://www.grameenphone.com/.well-known/security.txt) (`informationsecurity@grameenphone.com`, EN) - RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.
+- [**SYSSOLUTION**](https://syssolution.com.bd/) (`security@syssolution.net`, EN) - Security policy includes a responsible-disclosure section: reports acknowledged within 2 business days and coordinated. No paid bug bounty.
 
-## Universities & institutions (1)
+## Universities & institutions (2)
+
+- [**NUSAIFA IT**](https://nusaifait.edu.bd/) · `info.nusaifaitbd@gmail.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Email with subject line SECURITY; credit given to reporters who wish to be named. Do not access or delete institutional data.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against good-faith security research"
+
+  </details>
 
 ### Passive reporting channels (1)
 

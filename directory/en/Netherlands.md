@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**150 active VDPs/bounties** · **11 passive channels** · [National government (8)](#national-government-8) · [Subnational governments (53)](#subnational-governments-53) · [Companies & platforms (75)](#companies--platforms-75) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
+**159 active VDPs/bounties** · **12 passive channels** · [National government (8)](#national-government-8) · [Subnational governments (63)](#subnational-governments-63) · [Companies & platforms (75)](#companies--platforms-75) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
 
 ## National government (8)
 
@@ -50,7 +50,7 @@
 
   </details>
 
-## Subnational governments (53)
+## Subnational governments (63)
 
 - [**Alkmaar**](https://www.alkmaar.nl/responsible-disclosure/) · `security@alkmaar.nl` · **Safe harbor:** Explicit · NL
   Official responsible-disclosure page; explicit safe harbor; explicitly no monetary reward; very strict scope (only new, substantially impactful vulnerabilities; known CVEs and missing DNSSEC/SPF/DKIM/DMARC are rejected); ack 5 days, response/solution target 60 days.
@@ -136,6 +136,20 @@
 - [**Gelderland Province**](https://www.gelderland.nl/informatiebeveiliging) · `security@gelderland.nl` · **Safe harbor:** None · **Recognition:** Hall of Fame · NL/EN
   Official "Informatiebeveiliging" page with a Responsible Disclosure section (English: https://www.gelderland.nl/en/informatiebeveiliging); open the collapsible Responsible Disclosure section in a browser to read the reporting procedure and confirm safe-harbor wording before active testing.
 
+- [**Gemeente Alphen aan den Rijn**](https://www.alphenaandenrijn.nl/Over_deze_website/Kwetsbaarheid_computersysteem_melden) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Discretionary reward (A reward ranging from a thank-you to a cash amount may be offered, depending on severity.) · NL
+  Coordinated Responsible disclosure. Include a description, reproduction steps and the IP address or URL. Response within 3 working days.
+
+- [**Gemeente Amersfoort**](https://www.amersfoort.nl/over-deze-website) · `servicedesk@amersfoort.nl` · **Safe harbor:** None · **Recognition:** Thank-you credit · NL
+  Responsible disclosure section on the city website. The municipality promises a response within 3 days and a confidential handling of reports made to servicedesk@amersfoort.nl.
+
+- [**Gemeente Amstelveen**](https://www.amstelveen.nl/beveiligingslek-andere-kwetsbaarheid-melden-cvd) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Discretionary reward (A reward may be offered depending on the severity of the unknown issue and the quality of the report.) · NL
+  Reports are sent through the Zivver secure email system. Acknowledgement within 2 working days, assessment within 3 working days.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Doet u de melding zoals we hebben omschreven, dan doet de gemeente geen strafrechtelijke aangifte tegen u en spannen we geen civielrechtelijke zaak tegen u aan"
+
+  </details>
+
 - [**Gemeente Den Haag**](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) · **Safe harbor:** Explicit · **Reward:** Discretionary reward · EN
   "onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden." Reward per report, based on severity and quality. Anonymous reports accepted (but then no contact possible). Confidential handling; pseudonyms allowed.
   <details><summary>Safe harbor quote</summary>
@@ -144,8 +158,51 @@
 
   </details>
 
+- [**Gemeente Deventer**](https://www.deventer.nl/responsible-disclosure) · `ciso@dowr.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Discretionary reward (A discretionary reward is offered depending on the severity of the issue and the quality of the report.) · NL
+  Report findings to ciso@dowr.nl. Malware, brute force, social engineering, DDoS and data modification are prohibited. Reports are shared with the IBD.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Als je aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen je doen en ook geen civielrechtelijke zaak tegen je aanspannen."
+
+  </details>
+
+- [**Gemeente Dordrecht**](https://cms.dordrecht.nl/Configuratie/Footer/Over_de_website/Over_de_website/Zwakke_plek_in_onze_systemen) · `coordinatedvulnerabilitydisclosure@drechtsteden.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Discretionary reward (A reward may be offered depending on the severity of the issue and the quality of the report, only for a still unknown and serious security issue.) · NL
+  Coordinated Vulnerability Disclosure agreements. The municipality aims to fix issues within 90 days.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "als u zich houdt aan de genoemde voorwaarden, doen wij geen aangifte."
+
+  </details>
+
+- [**Gemeente Gouda**](https://www.gouda.nl/responsible-disclosure/) · `gemeente@gouda.nl` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
+  Report weak spots or data leaks to gemeente@gouda.nl. The CISO responds within 3 working days. Reports are shared with the IBD.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Wij ondernemen geen juridische stappen tegen u als melder als u zich aan bovenstaande voorwaarden houdt."
+
+  </details>
+
+- [**Gemeente Heerlen**](https://www.heerlen.nl/coordinated-vulnerability-disclosure) · `informatiebeveiliging@heerlen.nl` · **Safe harbor:** None · **Recognition:** Thank-you credit · NL
+  Mail findings to informatiebeveiliging@heerlen.nl, encrypted via Cryptshare if possible. The municipality aims to fix issues within 30 days.
+
+- [**Gemeente Leeuwarden**](https://www.leeuwarden.nl/privacy-en-avg/datalek-of-ander-incident-melden/) · `wittehoed@leeuwarden.nl` · **Safe harbor:** Explicit · NL
+  Email findings to wittehoed@leeuwarden.nl, preferably via the secure file transfer link. The municipality aims to resolve issues within 90 days.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Wij doen geen strafrechtelijke aangifte tegen u en spannen ook geen civielrechtelijke zaak tegen u aan wanneer u aan alle bovenstaande voorwaarden voldoet."
+
+  </details>
+
 - [**Gemeente Raalte**](https://www.raalte.nl/kwetsbaarheid-melden) · **Safe harbor:** Partial · **Reward:** Discretionary reward · EN
   Contact form / CISO. "Als dank voor je hulp kun je van ons een passende beloning krijgen" depending on severity and quality; taxes/costs are the recipient's. Anonymity possible. Standard responsible-disclosure conditions; no distinct no-action sentence retrieved.
+
+- [**Gemeente Sittard-Geleen**](https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/kwetsbaarheidsmelding/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · NL
+  Reports are submitted through the municipality's vulnerability form. Response within 5 working days.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Als u aan alle bovenstaande voorwaarden voldoet, zullen wij geen strafrechtelijke aangifte tegen u doen en ook geen civielrechtelijke zaak tegen u aanspannen."
+
+  </details>
 
 - [**Gemeente Sluis**](https://www.gemeentesluis.nl/responsible-disclosure/) · **Safe harbor:** Partial · **Reward:** Swag / points · EN
   Reward varies from a relationship gift to gift vouchers depending on severity and report quality; must be a previously unknown, serious issue. Conditions require coordinated publication and no data misuse. No explicit no-action sentence in the retrieved text.
@@ -354,12 +411,13 @@
 
   </details>
 
-### Passive reporting channels (6)
+### Passive reporting channels (7)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Drenthe Province**](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) (NL) - Passive reporting channel: the province asks reporters not to search further at the slightest suspicion of a weakness ("bij het geringste vermoeden niet verder te zoeken") and to report incidental findings via the general contact form or anonymously via NCSC. Its legal sentence is defective as published (it states legal consequences will in principle attach to a report), so no safe harbor is recorded; do not test. A fitting token of appreciation may be offered.
+- [**Gemeente Hilversum**](https://hilversum.nl/.well-known/security.txt) (`privacy@hilversum.nl`, NL/EN) - PGP-signed security.txt. Reports can also go to incident@IBDgemeenten.nl, the shared municipal incident service.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Reporting point for vulnerabilities: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." No testing rules or no-action promise retrieved; treat as a reporting channel.
 - [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Safety region; recognition not promised; passive findings fit best.
 - [**Veiligheidsregio Zeeland**](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) (`security@vrzeeland.nl`, NL) - Official "Melden kwetsbaarheden" page; no explicit safe harbor (abuse may lead to a police report; explicitly not an invitation for active scanning); contact back ≤2 workdays.
