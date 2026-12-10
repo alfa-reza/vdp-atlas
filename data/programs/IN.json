@@ -1316,7 +1316,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Licious commits not to pursue legal action against security researchers who conduct testing within the defined scope, avoid privacy violations and service disruption, report promptly with sufficient detail, act in good faith and comply with the disclosure policy.",
+    "safe_harbor_evidence": "Licious commits not to pursue legal action against security researchers who: 1. Conduct testing within the defined scope. 2. Avoid privacy violations, data destruction, or service disruption. 3. Promptly report vulnerabilities with sufficient detail. 4. Act in good faith to avoid harm to Licious and its users. 5. Fully comply with this Disclosure Policy and all Program Terms.",
     "recognition": [
       "none"
     ],
@@ -1618,7 +1618,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "MoEngage states that research conducted in good faith and in compliance with the policy is authorised and that it will not pursue legal action for such research.",
+    "safe_harbor_evidence": "MoEngage considers research conducted under this policy to be authorized and protected. We will not initiate legal action against you if you: Conduct research in good faith and in compliance with this policy. Report the vulnerability to us without making it public. Do not compromise the privacy or safety of our customers or the operation of our services.",
     "recognition": [
       "hall_of_fame"
     ],
