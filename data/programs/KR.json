@@ -42,22 +42,22 @@
     }
   },
   {
-    "id": "kr-skku-sungkyunkwan-university-program",
-    "name": "SKKU (Sungkyunkwan University) program",
+    "id": "kr-lg-uplus-bug-bounty",
+    "name": "LG U+ Bug Bounty",
     "country_code": "KR",
-    "category": "university",
-    "program_type": "active",
-    "official_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
-    "policy_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
-    "contact_url": null,
-    "contact_email": "skku.secu@skku.edu",
+    "category": "company",
+    "official_url": "https://bugbounty.lguplus.com/",
+    "policy_url": "https://bugbounty.lguplus.com/",
+    "contact_url": "https://knvd.krcert.or.kr/dashboard",
+    "contact_email": "bugbounty@lguplus.co.kr",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "bugbounty.skku.edu"
+      "lguplus.com"
     ],
     "channels": [
+      "portal",
       "email"
     ],
     "safe_harbor": "none",
@@ -66,21 +66,70 @@
       "none"
     ],
     "reward": "paid",
-    "reward_details": null,
+    "reward_details": {
+      "en": "Monetary bounties are paid quarterly; amounts are set by LG U+'s internal evaluation criteria and are not published.",
+      "id": "Hadiah uang dibayarkan setiap kuartal; besaran ditetapkan menurut kriteria penilaian internal LG U+ dan tidak dipublikasikan."
+    },
     "languages": [
       "KO"
     ],
     "restriction": {
-      "type": "students_staff",
-      "en": "SKKU students & staff only",
-      "id": "khusus mahasiswa dan staf SKKU"
+      "type": "other",
+      "en": "Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public.",
+      "id": "Pembayaran hadiah dapat dibatasi bagi penduduk yurisdiksi tertentu sesuai hukum yang berlaku; jalur HackerOne hanya melalui undangan privat, sedangkan portal KISA terbuka untuk umum."
     },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Periodic competition restricted to university members.",
-      "id": "Kompetisi berkala yang dibatasi untuk anggota universitas."
-    }
+      "en": "Self-published bug bounty policy on LG U+'s own domain. Reports are accepted through the KISA vulnerability portal (public) or HackerOne (private invitation).",
+      "id": "Kebijakan bug bounty yang diterbitkan sendiri di domain resmi LG U+. Laporan diterima melalui portal kerentanan KISA (publik) atau HackerOne (undangan privat)."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "kr-naver-bug-bounty",
+    "name": "NAVER Bug Bounty",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "https://bugbounty.naver.com/",
+    "policy_url": "https://bugbounty.naver.com/contents?type=TERM_OF_SERVICE",
+    "contact_url": "https://bugbounty.naver.com/ko/",
+    "contact_email": "bugbounty@navercorp.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "naver.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Rewards are scaled by severity. Published examples on the official page: account takeover via authentication bypass up to about USD 20,000; remote code execution about USD 5,000; SQL injection about USD 3,000; XSS about USD 500; logic bugs about USD 500; other vulnerabilities about USD 500.",
+      "id": "Hadiah diberikan menurut tingkat keparahan. Contoh yang dipublikasikan di halaman resmi: pengambilalihan akun melalui bypass autentikasi hingga sekitar USD 20.000; eksekusi kode jarak jauh sekitar USD 5.000; SQL injection sekitar USD 3.000; XSS sekitar USD 500; bug logika sekitar USD 500; kerentanan lain sekitar USD 500."
+    },
+    "languages": [
+      "KO",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Participants must be 18 or older, be able to communicate in Korean or English, and not reside in sanctioned countries; employees and former employees with less than 2 years since departure are excluded.",
+      "id": "Peserta harus berusia 18 tahun ke atas, mampu berkomunikasi dalam bahasa Korea atau Inggris, dan tidak berdomisili di negara yang dikenai sanksi; karyawan serta mantan karyawan yang belum 2 tahun keluar tidak diperbolehkan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NAVER's own public bug bounty portal covers major NAVER services such as Naver Pay, Blog, Cafe, Shopping, Webtoon and others. It is separate from the existing Naver Whale program.",
+      "id": "Portal bug bounty publik milik NAVER mencakup layanan NAVER utama seperti Naver Pay, Blog, Cafe, Shopping, dan Webtoon. Program ini terpisah dari program Naver Whale yang sudah terdaftar."
+    },
+    "program_type": "active"
   },
   {
     "id": "kr-naver-whale",
@@ -192,5 +241,157 @@
       "en": "Samsung Smart TV bug bounty program with a dedicated reporting site.",
       "id": "Program bug bounty Samsung Smart TV dengan situs pelaporan khusus."
     }
+  },
+  {
+    "id": "kr-sk-telecom-security-center",
+    "name": "SK Telecom Security Center",
+    "country_code": "KR",
+    "category": "company",
+    "official_url": "https://security.sktelecom.com/",
+    "policy_url": null,
+    "contact_url": "https://security.sktelecom.com/",
+    "contact_email": "securityreport@sktelecom.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sktelecom.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SK Telecom's official security center lists securityreport@sktelecom.com as the channel for reporting security vulnerabilities. The separate SK Telecom Bug Bounty is a closed, invitation-only program that requires an NDA.",
+      "id": "Pusat keamanan resmi SK Telecom mencantumkan securityreport@sktelecom.com sebagai saluran pelaporan kerentanan keamanan. Program Bug Bounty SK Telecom terpisah dan bersifat tertutup: hanya untuk peserta yang diundang dan wajib menandatangani NDA."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "kr-skku-sungkyunkwan-university-program",
+    "name": "SKKU (Sungkyunkwan University) program",
+    "country_code": "KR",
+    "category": "university",
+    "program_type": "active",
+    "official_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "policy_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "contact_url": null,
+    "contact_email": "skku.secu@skku.edu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bugbounty.skku.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "SKKU students & staff only",
+      "id": "khusus mahasiswa dan staf SKKU"
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Periodic competition restricted to university members.",
+      "id": "Kompetisi berkala yang dibatasi untuk anggota universitas."
+    }
+  },
+  {
+    "id": "kr-snu-cert",
+    "name": "SNUCERT (Seoul National University)",
+    "country_code": "KR",
+    "category": "university",
+    "official_url": "https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/",
+    "policy_url": null,
+    "contact_url": "https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/",
+    "contact_email": "snucert@snu.ac.kr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "snu.ac.kr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Seoul National University's Information Technology Center page lists snucert@snu.ac.kr as a security contact, and the same address appears on the SNUCERT subdomain. No public VDP policy or safe harbor statement was found.",
+      "id": "Halaman Pusat Teknologi Informasi Universitas Nasional Seoul mencantumkan snucert@snu.ac.kr sebagai kontak keamanan, dan alamat yang sama muncul di subdomain SNUCERT. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "kr-yonsei-university-security-team",
+    "name": "Yonsei University Information Security Team",
+    "country_code": "KR",
+    "category": "university",
+    "official_url": "https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do",
+    "policy_url": null,
+    "contact_url": "https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do",
+    "contact_email": "security@yonsei.ac.kr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yonsei.ac.kr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "KO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Yonsei University's official IT security page lists security@yonsei.ac.kr as the contact of the information security team, which handles security monitoring and intrusion incident response. No public VDP policy or safe harbor statement was found.",
+      "id": "Halaman keamanan TI resmi Universitas Yonsei mencantumkan security@yonsei.ac.kr sebagai kontak tim keamanan informasi, yang juga menangani pemantauan dan respons insiden penyusupan. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor."
+    },
+    "program_type": "passive"
   }
 ]

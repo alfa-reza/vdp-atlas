@@ -2,7 +2,16 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**0 active VDPs/bounties** · **1 passive channels** · [Companies & platforms (1)](#companies--platforms-1)
+**0 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Cybersecurity Incident Alert and Response Centre (CARIC)**](https://www.gov.mo/zh-hant/apm-entity-page/237359-2/apm-7527/) (`caric@pj.gov.mo`, ZH/PT) - Official Macau government page for the Cybersecurity Incident Alert and Response Centre (CARIC / 網絡安全事故預警及應急中心), coordinated by the Judiciary Police under Cybersecurity Law 13/2019. Phone (853) 8800 6600; email caric@pj.gov.mo. It is separate from the existing MOCERT entry.
 
 ## Companies & platforms (1)
 

@@ -2,29 +2,55 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (5)](#companies--platforms-5)
+**11 active VDPs/bounties** · **4 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (8)](#companies--platforms-8)
 
-## National government (2)
+## National government (6)
+
+- [**Ministry of Education (New Zealand)**](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) · `security.reports@education.govt.nz` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · EN
+  Ministry of Education responsible disclosure standards: report to security.reports@education.govt.nz. The security.txt states there is no bug bounty and no financial rewards; contributors can be recognised in the hall of fame or with a letter of acknowledgement.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you act in accordance with these standards, we will not: initiate legal action by way of a complaint to the police or any other responsible enforcement agency"
+
+  </details>
 
 - [**msd.govt.nz**](http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html) · `it_security@msd.govt.nz` · **Safe harbor:** Unknown
   New Zealand Ministry of Social Development. Listed in diodb as partial safe harbor (unverified)
 
-### Passive reporting channels (1)
+- [**Reserve Bank of New Zealand (RBNZ) Responsible Disclosure**](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) · `info@rbnz.govt.nz` · **Safe harbor:** Explicit · **Recognition:** Letter · EN
+  Reserve Bank of New Zealand responsible disclosure guidelines. Scope is rbnz.govt.nz, bankdashboard.rbnz.govt.nz and cofr.govt.nz. Reports go by email to info@rbnz.govt.nz; the page commits to an initial confirmation within seven days and says no legal action will be taken if the guidelines are followed. Recognition may be a letter of acknowledgement; no monetary reward is offered.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against you or suspend or terminate your access to RBNZ services when you follow these guidelines when reporting the issue to us."
+
+  </details>
+
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Ministry of Health (New Zealand), Manatu Hauora**](https://health.govt.nz/.well-known/security.txt) (`vulnerability-disclosures@health.govt.nz`, EN) - Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page.
 - [**NCSC NZ**](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) (EN) - Intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details.
+- [**NZITF Coordinated Disclosure**](https://nzitf.org.nz/coordinated-disclosure) (`disclosure@nzitf.org.nz`, EN) - NZITF (New Zealand Internet Task Force) coordinated disclosure service. It accepts vulnerability reports by email at disclosure@nzitf.org.nz (PGP key available) and provides a coordination route for getting them to affected organisations. It is an industry coordination channel, not a CERT or incident response team, and it does not grant safe harbour itself.
 
 ## Subnational governments (1)
 
 - [**University of Canterbury**](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Bugcrowd; HoF (100 names); confirm exact engagement URL live.
 
-## Companies & platforms (5)
+## Companies & platforms (8)
 
 - [**.nz Registry**](https://internetnz.nz/report-a-vulnerability/) · `security@internetnz.net.nz` · **Safe harbor:** Unknown
   Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**2degrees Coordinated Vulnerability Disclosure**](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) · `sec.notify@2degrees.nz` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  2degrees coordinated vulnerability disclosure policy, based on the NZITF guidelines. Reports go to sec.notify@2degrees.nz and the domain publishes an RFC 9116 security.txt with a PGP key. The policy promises not to sue or refer researchers to law enforcement when reports are made in good faith and given reasonable time before disclosure. Acknowledgement is by name on the policy page; no money is offered.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you give us reasonable time to respond to your report before making any information public, and make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our service during your research, we will not bring any lawsuit against you, or ask law enforcement to investigate you."
+
+  </details>
 
 - [**Air New Zealand**](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) · **Safe harbor:** Explicit · EN
   Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated.
@@ -33,6 +59,9 @@
   - **Safe harbor quote:** "We will not initiate legal action against people attempting to find vulnerabilities within our systems who adhere to this policy."
 
   </details>
+
+- [**ASB Bank Responsible Disclosure Programme**](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) · `vulnerability@asb.co.nz` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  ASB Bank responsible disclosure programme. Reports go by email to vulnerability@asb.co.nz; researchers may report anonymously or under a pseudonym. A PGP key is offered for encrypted email. ASB states it does not compensate reporters, and the page contains no safe-harbour commitment, though it says security research on its products and services is encouraged.
 
 - [**loans.cashconverters.co.nz**](https://loans.cashconverters.co.nz/.well-known/security.txt) · `appdev@cashconverters.co.nz` · **Safe harbor:** Unknown
   New Zealand lending arm of Cash Converters with a security policy.
@@ -47,6 +76,13 @@
   - **Submission URL:** https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines
 
   </details>
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Kiwibank Responsible Disclosure Programme**](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) (EN) - Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

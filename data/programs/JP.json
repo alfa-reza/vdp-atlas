@@ -78,6 +78,44 @@
     }
   },
   {
+    "id": "jp-jpcert-cc-vulnerability-coordination",
+    "name": "JPCERT/CC Vulnerability Coordination",
+    "country_code": "JP",
+    "category": "national_government",
+    "official_url": "https://www.jpcert.or.jp/english/vh/guidelines.html",
+    "policy_url": "https://www.jpcert.or.jp/english/vh/vul-coordination-disclosure-policy_2019.pdf",
+    "contact_url": null,
+    "contact_email": "vuls@jpcert.or.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.jpcert.or.jp/english/pgp/",
+    "hall_of_fame_url": null,
+    "domains": [
+      "jpcert.or.jp"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Japan's computer emergency response team coordination center. Vulnerability reports are accepted by email at vuls@jpcert.or.jp (PGP recommended); JPCERT/CC coordinates with vendors and publishes advisories on JVN. The policy states an initial response within 5 business days and closes unresolved reports 120 days after initial developer contact.",
+      "id": "Pusat koordinasi tim tanggap darurat komputer Jepang. Laporan kerentanan diterima melalui email di vuls@jpcert.or.jp (PGP disarankan); JPCERT/CC berkoordinasi dengan vendor dan menerbitkan saran di JVN. Kebijakan ini menjanjikan respons awal dalam 5 hari kerja dan menutup laporan yang tak terselesaikan 120 hari setelah kontak pertama dengan pengembang."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "jp-kadoma-city-csirt",
     "name": "Kadoma City CSIRT",
     "country_code": "JP",
@@ -226,6 +264,127 @@
     }
   },
   {
+    "id": "jp-keio-csirt",
+    "name": "Keio CSIRT (Keio University)",
+    "country_code": "JP",
+    "category": "university",
+    "official_url": "https://www.csirt.keio.ac.jp/",
+    "policy_url": null,
+    "contact_url": "https://www.csirt.keio.ac.jp/contact/index.html",
+    "contact_email": "csirt@info.keio.ac.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "keio.ac.jp"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Keio CSIRT is the incident response team for Keio University's information systems and networks. It asks anyone who finds a security incident affecting Keio services or data to report it to csirt@info.keio.ac.jp; an on-campus report form also exists but requires keio.jp authentication.",
+      "id": "Keio CSIRT adalah tim tanggap insiden untuk sistem informasi dan jaringan Universitas Keio. Tim meminta siapa pun yang menemukan insiden keamanan pada layanan atau data Keio untuk melapor ke csirt@info.keio.ac.jp; tersedia pula formulir laporan internal yang memerlukan autentikasi keio.jp."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "jp-kyoto-university-iimc-security-txt",
+    "name": "Kyoto University Information Security (IIMC)",
+    "country_code": "JP",
+    "category": "university",
+    "official_url": "https://www.iimc.kyoto-u.ac.jp/ja/services/ismo",
+    "policy_url": null,
+    "contact_url": "https://www.iimc.kyoto-u.ac.jp/ja/inquiry?q=k&q_detail=k-ismo",
+    "contact_email": null,
+    "securitytxt_url": "https://www.iimc.kyoto-u.ac.jp/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kyoto-u.ac.jp",
+      "iimc.kyoto-u.ac.jp"
+    ],
+    "channels": [
+      "security_txt",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kyoto University's Information Environment Organization publishes a security.txt (Expires 2027-03-31, Preferred-Languages ja, en) whose Contact is an inquiry form for information security matters. The security pages are operated by the Institute for Information Management and Communication (IIMC). No safe harbor or reward statement is published.",
+      "id": "Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "jp-mercari-vulnerability-disclosure",
+    "name": "Mercari Vulnerability Disclosure",
+    "country_code": "JP",
+    "category": "company",
+    "official_url": "https://about.mercari.com/en/security/vulnerability/",
+    "policy_url": "https://about.mercari.com/en/security/vulnerability/",
+    "contact_url": "https://about.mercari.com/en/security/vulnerability/",
+    "contact_email": "vulnerability@ml.mercari.com",
+    "securitytxt_url": "https://jp.mercari.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mercari.com",
+      "jp.mercari.com"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Mercari Group will not pursue legal action related to your activities of identifying vulnerabilities as long as you follow the responsible disclosure guidelines outlined above.",
+    "recognition": [
+      "swag"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No monetary reward. Mercari may offer swag or novelty goods such as t-shirts for valid reports, subject to shipping and import limits.",
+      "id": "Tidak ada imbalan uang. Mercari dapat memberikan swag atau suvenir seperti kaus untuk laporan yang valid, tergantung batasan pengiriman dan impor."
+    },
+    "languages": [
+      "EN",
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-hosted disclosure policy with a report form and email (PGP key embedded). It sets program rules and out-of-scope lists, asks reporters not to disclose before remediation, and states that Mercari will not pursue legal action for research that follows the guidelines. jp.mercari.com also publishes a security.txt pointing to security@mercari.com and this policy.",
+      "id": "Kebijakan pengungkapan yang dikelola sendiri, dengan formulir laporan dan email (kunci PGP tertanam). Kebijakan memuat aturan program dan daftar di luar cakupan, meminta pelapor tidak mengungkapkan temuan sebelum perbaikan, dan menyatakan Mercari tidak akan menempuh tindakan hukum atas riset yang mengikuti pedoman. jp.mercari.com juga menerbitkan security.txt yang mengarah ke security@mercari.com dan kebijakan ini."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "jp-nagareyama-city-csirt-chiba-prefecture",
     "name": "Nagareyama City CSIRT (Chiba Prefecture)",
     "country_code": "JP",
@@ -300,6 +459,80 @@
     }
   },
   {
+    "id": "jp-osaka-university-information-security-contact",
+    "name": "Osaka University Information Security Contact",
+    "country_code": "JP",
+    "category": "university",
+    "official_url": "https://www.osaka-u.ac.jp/ja/contact/info_security",
+    "policy_url": null,
+    "contact_url": "https://www.osaka-u.ac.jp/ja/contact/info_security",
+    "contact_email": "security-admin@ml.office.osaka-u.ac.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "osaka-u.ac.jp"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public contact for information security failures or incidents at Osaka University, run by the Information Security Group of the Information Infrastructure Division. The page lists phone 06-6879-4482 and uses a full-width @ in the address, asking senders to rewrite it as a half-width @. The same address appears in the university contact list.",
+      "id": "Kontak publik untuk gangguan atau insiden keamanan informasi di Universitas Osaka, dikelola Grup Keamanan Informasi dari Divisi Infrastruktur Informasi. Halaman mencantumkan telepon 06-6879-4482 dan memakai tanda @ lebar penuh yang harus diubah menjadi @ biasa. Alamat yang sama muncul di daftar kontak universitas."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "jp-panasonic",
+    "name": "Panasonic",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html",
+    "policy_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html",
+    "contact_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/inquiry.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "panasonic.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy.",
+      "id": "Panasonic, grup elektronik Jepang yang berbasis di Osaka, menerbitkan kebijakan PSIRT ini."
+    }
+  },
+  {
     "id": "jp-saitama-prefecture-csirt",
     "name": "Saitama Prefecture CSIRT",
     "country_code": "JP",
@@ -335,6 +568,46 @@
       "en": "PoC channel; passive findings only",
       "id": "kanal PoC; temuan pasif saja"
     }
+  },
+  {
+    "id": "jp-softbank-csirt-vulnerability-reporting",
+    "name": "SoftBank CSIRT Vulnerability Reporting",
+    "country_code": "JP",
+    "category": "company",
+    "official_url": "https://www.softbank.jp/corp/aboutus/governance/security/cooperation/",
+    "policy_url": null,
+    "contact_url": "https://www.softbank.jp/corp/aboutus/governance/security/cooperation/",
+    "contact_email": "GRP-PSIRT@g.softbank.co.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "softbank.jp"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "SoftBank states that it does not currently operate a bug bounty or reward program.",
+      "id": "SoftBank menyatakan belum menjalankan program bug bounty atau hadiah."
+    },
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SoftBank CSIRT accepts vulnerability reports about SoftBank websites and services by email. The address is obfuscated by JavaScript on the page; decoding it gives GRP-PSIRT@g.softbank.co.jp, which matches the PGP key user ID published there. The page states that no bug bounty or reward program is currently operated and contains no safe harbor statement.",
+      "id": "SoftBank CSIRT menerima laporan kerentanan situs dan layanan SoftBank melalui email. Alamatnya disamarkan dengan JavaScript di halaman; hasil dekodenya adalah GRP-PSIRT@g.softbank.co.jp, sama dengan ID pengguna kunci PGP yang diterbitkan di sana. Halaman menyatakan belum ada program bug bounty atau hadiah dan tidak memuat pernyataan perlindungan hukum (safe harbor)."
+    },
+    "program_type": "passive"
   },
   {
     "id": "jp-suwa-city-csirt-nagano-prefecture",
@@ -408,6 +681,43 @@
     "notes": {
       "en": "Municipal PoC run by Takeo City CSIRT (Digital Policy Division, Information System Section). Email digital@city.takeo.lg.jp, phone 0954-27-7107, weekdays 8:30-17:15. Accepts outage, cyber-attack, data-leak and similar reports. No VDP terms, safe harbor, HoF or reward.",
       "id": "PoC kota yang dijalankan Takeo City CSIRT (Divisi Kebijakan Digital, Seksi Sistem Informasi). Email digital@city.takeo.lg.jp, telepon 0954-27-7107, hari kerja 8:30-17:15. Menerima laporan gangguan, serangan siber, kebocoran data, dan sejenisnya. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "jp-the-pok-mon-company",
+    "name": "The Pokémon Company",
+    "country_code": "JP",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
+    "policy_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
+    "contact_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pokemon.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Japanese company managing the Pokémon franchise with a vulnerability disclosure program.",
+      "id": "Perusahaan Jepang pengelola waralaba Pokémon dengan program pengungkapan kerentanan."
     }
   },
   {
@@ -559,77 +869,40 @@
     }
   },
   {
-    "id": "jp-panasonic",
-    "name": "Panasonic",
+    "id": "jp-university-of-tokyo-utokyo-cert",
+    "name": "UTokyo-CERT (University of Tokyo)",
     "country_code": "JP",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html",
-    "policy_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html",
-    "contact_url": "https://www.panasonic.com/global/corporate/product-security/sec/psirt/inquiry.html",
-    "contact_email": null,
+    "category": "university",
+    "official_url": "https://cert.u-tokyo.ac.jp/",
+    "policy_url": null,
+    "contact_url": "https://cert.u-tokyo.ac.jp/contact/index.html",
+    "contact_email": "office@cert.u-tokyo.ac.jp",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "panasonic.com"
+      "u-tokyo.ac.jp"
     ],
     "channels": [
-      "form"
+      "email"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "none"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "JA"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy.",
-      "id": "Panasonic, grup elektronik Jepang yang berbasis di Osaka, menerbitkan kebijakan PSIRT ini."
-    }
-  },
-  {
-    "id": "jp-the-pok-mon-company",
-    "name": "The Pokémon Company",
-    "country_code": "JP",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
-    "policy_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
-    "contact_url": "https://www.pokemon.com/us/vulnerability-disclosure-program/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "pokemon.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Japanese company managing the Pokémon franchise with a vulnerability disclosure program.",
-      "id": "Perusahaan Jepang pengelola waralaba Pokémon dengan program pengungkapan kerentanan."
-    }
+      "en": "UTokyo-CERT handles security incidents involving the university's information systems. Its contact page has a section addressed to people outside the university and gives office@cert.u-tokyo.ac.jp (written with a space on the page to deter spam). Reporters can ask that their details not be forwarded to the handling department.",
+      "id": "UTokyo-CERT menangani insiden keamanan yang melibatkan sistem informasi universitas. Halaman kontaknya memuat bagian khusus untuk pihak di luar universitas dan mencantumkan office@cert.u-tokyo.ac.jp (ditulis dengan spasi di halaman untuk mencegah spam). Pelapor dapat meminta datanya tidak diteruskan ke departemen penanganan."
+    },
+    "program_type": "passive"
   }
 ]

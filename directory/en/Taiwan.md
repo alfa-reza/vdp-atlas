@@ -2,18 +2,19 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **4 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10)
+**9 active VDPs/bounties** · **6 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (1)](#universities--institutions-1)
 
-## National government (2)
+## National government (3)
 
 - [**TWCERT/CC Coordinated Vulnerability Disclosure**](https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html) · `cve@cert.org.tw` · **Safe harbor:** None · **Recognition:** CVE credit, Thank-you credit · EN/ZH
   Open to international researchers. Official CVE credit (CNA since 2018) + Taiwan Vulnerability Note publication naming the reporter (nickname/organisation allowed, anonymous on request); publish ≤90 calendar days; scope is product vulnerabilities within CNA scope; website/SaaS-only findings receive no CVE; test products you own, government sites go via HITCON ZeroDay.
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Financial Information Sharing and Analysis Center (F-ISAC Taiwan)**](https://www.fisac.tw/) (`notice@fisac.tw`, ZH/EN) - Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw.
 - [**TANet CERT**](https://info.cert.tanet.edu.tw/) (`service@cert.tanet.edu.tw`) - Education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply.
 
 ## Subnational governments (1)
@@ -62,6 +63,15 @@
 - [**D-Link Security**](http://securityadvisories.dlink.com/security/) (`security@dlink.com`, EN) - Advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit.
 - [**ZyTemp / Radiant Innovation**](https://www.zytemp.com/support/security/) (`inbound-psirt-v26@radiantek.com.tw`, EN) - No recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition.
 - [**Zyxel PSIRT**](https://www.zyxel.com/global/en/support/security-psirt-policy) (`security@zyxel.com.tw`, EN) - Public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed)
+
+## Universities & institutions (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**NTU Information Security Center (臺大資訊安全中心)**](https://cert.ntu.edu.tw/) (`security@ntu.edu.tw`, ZH) - National Taiwan University's Information Security Center lists security@ntu.edu.tw and abuse@ntu.edu.tw plus a phone number for security incident reports. The isms.ntu.edu.tw page documents the reporting procedure via scyteam@ntu.edu.tw. No VDP policy or safe harbor statement was found.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

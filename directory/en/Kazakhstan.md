@@ -2,18 +2,27 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3)
+**3 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (4)](#companies--platforms-4)
 
-## National government (1)
+## National government (2)
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**KZ-CERT**](https://www.cert.gov.kz/) (`team@cert.gov.kz`) - Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID)
+- [**KZ-FinCERT (Agency for Regulation and Development of the Financial Market)**](https://www.gov.kz/org/ardfm/activities/15506?lang=en) (`cyberalarm@finreg.kz`, EN/RU) - The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.
 
-## Companies & platforms (3)
+## Companies & platforms (4)
+
+- [**Beeline Kazakhstan (KaR-Tel LLP)**](https://beeline.kz/) · `security@beeline.kz` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/RU
+  KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Beeline will not take legal action against users for disclosing vulnerabilities where the following rules have been complied with in the disclosure."
+
+  </details>
 
 - [**Freedom Bank Kazakhstan Vulnerability Reporting Policy**](https://bankffin.kz/en/vulnerability-reporting-policy) · **Safe harbor:** Explicit · EN/NO
   Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling.

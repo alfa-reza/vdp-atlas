@@ -2,29 +2,55 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**11 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (6)
+
+- [**Ministry of Education (New Zealand)**](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) · `security.reports@education.govt.nz` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
+  Standar pengungkapan yang bertanggung jawab Kementerian Pendidikan: lapor ke security.reports@education.govt.nz. security.txt menyatakan tidak ada bug bounty dan tidak ada imbalan uang; kontributor dapat diakui di hall of fame atau lewat surat pengakuan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you act in accordance with these standards, we will not: initiate legal action by way of a complaint to the police or any other responsible enforcement agency"
+
+  </details>
 
 - [**msd.govt.nz**](http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html) · `it_security@msd.govt.nz` · **Safe harbor:** Belum diketahui
   Kementerian Pembangunan Sosial Selandia Baru. Terdaftar di diodb sebagai safe harbor partial (belum diverifikasi)
 
-### Kontak pelaporan pasif (1)
+- [**Reserve Bank of New Zealand (RBNZ) Responsible Disclosure**](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) · `info@rbnz.govt.nz` · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · EN
+  Pedoman pengungkapan yang bertanggung jawab dari Reserve Bank of New Zealand. Cakupannya rbnz.govt.nz, bankdashboard.rbnz.govt.nz, dan cofr.govt.nz. Laporan dikirim lewat email ke info@rbnz.govt.nz; halaman ini menjanjikan konfirmasi awal dalam tujuh hari dan menyatakan tidak akan ada tindakan hukum bila pedoman diikuti. Pengakuan dapat berupa surat penghargaan; tidak ada imbalan uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take legal action against you or suspend or terminate your access to RBNZ services when you follow these guidelines when reporting the issue to us."
+
+  </details>
+
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Ministry of Health (New Zealand), Manatu Hauora**](https://health.govt.nz/.well-known/security.txt) (`vulnerability-disclosures@health.govt.nz`, EN) - security.txt Kementerian Kesehatan mengarahkan laporan ke vulnerability-disclosures@health.govt.nz dan merujuk panduan pengungkapan yang bertanggung jawab. Halaman panduan menolak akses otomatis (HTTP 403), sehingga isinya tidak dapat dibaca.
 - [**NCSC NZ**](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) (EN) - Perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya.
+- [**NZITF Coordinated Disclosure**](https://nzitf.org.nz/coordinated-disclosure) (`disclosure@nzitf.org.nz`, EN) - Layanan pengungkapan terkoordinasi NZITF (New Zealand Internet Task Force). Laporan kerentanan diterima lewat email di disclosure@nzitf.org.nz (tersedia kunci PGP) dan menjadi jalur koordinasi untuk meneruskannya ke organisasi yang terdampak. Ini kanal koordinasi industri, bukan CERT atau tim respons insiden, dan tidak memberikan perlindungan hukum dengan sendirinya.
 
 ## Pemerintah daerah (1)
 
 - [**University of Canterbury**](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live.
 
-## Perusahaan & platform (5)
+## Perusahaan & platform (8)
 
 - [**.nz Registry**](https://internetnz.nz/report-a-vulnerability/) · `security@internetnz.net.nz` · **Safe harbor:** Belum diketahui
   Operator registri kode negara .nz dengan kebijakan pengungkapan kerentanan yang dipublikasikan.
+
+- [**2degrees Coordinated Vulnerability Disclosure**](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) · `sec.notify@2degrees.nz` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Kebijakan pengungkapan kerentanan terkoordinasi 2degrees, mengacu pada pedoman NZITF. Laporan dikirim ke sec.notify@2degrees.nz dan domain ini menerbitkan security.txt sesuai RFC 9116 beserta kunci PGP. Kebijakan ini menjanjikan tidak akan menuntut atau melaporkan peneliti ke penegak hukum bila laporan dibuat dengan iktikad baik dan diberi waktu wajar sebelum pengungkapan. Pengakuan diberikan dengan mencantumkan nama di halaman kebijakan; tidak ada imbalan uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you give us reasonable time to respond to your report before making any information public, and make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our service during your research, we will not bring any lawsuit against you, or ask law enforcement to investigate you."
+
+  </details>
 
 - [**Air New Zealand**](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · EN
   Maskapai; ruang lingkup domain airnewzealand.* serta properti Airpoints/Grabaseat; target konfirmasi 3 hari kerja; PGP atas permintaan. Tidak ada batas peserta atau aturan AI.
@@ -33,6 +59,9 @@
   - **Kutipan safe harbor:** "We will not initiate legal action against people attempting to find vulnerabilities within our systems who adhere to this policy."
 
   </details>
+
+- [**ASB Bank Responsible Disclosure Programme**](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) · `vulnerability@asb.co.nz` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Program pengungkapan yang bertanggung jawab dari ASB Bank. Laporan dikirim lewat email ke vulnerability@asb.co.nz; peneliti boleh melapor secara anonim atau memakai nama samaran. Kunci PGP tersedia untuk email terenkripsi. ASB menyatakan tidak memberi kompensasi kepada pelapor, dan halaman ini tidak memuat jaminan perlindungan hukum, meskipun disebutkan bahwa riset keamanan atas produk dan layanan mereka didorong.
 
 - [**loans.cashconverters.co.nz**](https://loans.cashconverters.co.nz/.well-known/security.txt) · `appdev@cashconverters.co.nz` · **Safe harbor:** Belum diketahui
   Cabang pinjaman Cash Converters di Selandia Baru dengan kebijakan keamanan.
@@ -47,6 +76,13 @@
   - **Formulir laporan:** https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines
 
   </details>
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Kiwibank Responsible Disclosure Programme**](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) (EN) - Program pengungkapan yang bertanggung jawab dari Kiwibank, mencakup kiwibank.co.nz dan aplikasi seluler Kiwibank. Laporan dikirim melalui formulir online yang ditautkan dari halaman kebijakan. Kiwibank berjanji mengonfirmasi laporan dalam 10 hari kerja, tidak menawarkan bug bounty atau insentif finansial, dan halaman ini tidak memuat pernyataan perlindungan hukum.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

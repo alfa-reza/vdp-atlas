@@ -1,5 +1,43 @@
 [
   {
+    "id": "nz-2degrees",
+    "name": "2degrees Coordinated Vulnerability Disclosure",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy",
+    "policy_url": "https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "sec.notify@2degrees.nz",
+    "securitytxt_url": "https://www.2degrees.nz/.well-known/security.txt",
+    "pgp_key_url": "https://www.2degrees.nz/.well-known/pgp-key-E24A7B33.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "2degrees.nz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you give us reasonable time to respond to your report before making any information public, and make a good faith effort to avoid privacy violations, destruction of data, and interruption or degradation of our service during your research, we will not bring any lawsuit against you, or ask law enforcement to investigate you.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "2degrees coordinated vulnerability disclosure policy, based on the NZITF guidelines. Reports go to sec.notify@2degrees.nz and the domain publishes an RFC 9116 security.txt with a PGP key. The policy promises not to sue or refer researchers to law enforcement when reports are made in good faith and given reasonable time before disclosure. Acknowledgement is by name on the policy page; no money is offered.",
+      "id": "Kebijakan pengungkapan kerentanan terkoordinasi 2degrees, mengacu pada pedoman NZITF. Laporan dikirim ke sec.notify@2degrees.nz dan domain ini menerbitkan security.txt sesuai RFC 9116 beserta kunci PGP. Kebijakan ini menjanjikan tidak akan menuntut atau melaporkan peneliti ke penegak hukum bila laporan dibuat dengan iktikad baik dan diberi waktu wajar sebelum pengungkapan. Pengakuan diberikan dengan mencantumkan nama di halaman kebijakan; tidak ada imbalan uang."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "nz-air-new-zealand",
     "name": "Air New Zealand",
     "country_code": "NZ",
@@ -37,23 +75,59 @@
     }
   },
   {
-    "id": "nz-new-zealand-ncsc-nz",
-    "name": "New Zealand; NCSC NZ",
+    "id": "nz-asb-bank",
+    "name": "ASB Bank Responsible Disclosure Programme",
     "country_code": "NZ",
-    "category": "national_government",
-    "program_type": "passive",
-    "official_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
-    "policy_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+    "category": "company",
+    "official_url": "https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html",
+    "policy_url": "https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html",
     "contact_url": null,
+    "contact_email": "vulnerability@asb.co.nz",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.asb.co.nz/content/dam/asb/documents/banking-with-asb/2023/pgp-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "asb.co.nz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ASB Bank responsible disclosure programme. Reports go by email to vulnerability@asb.co.nz; researchers may report anonymously or under a pseudonym. A PGP key is offered for encrypted email. ASB states it does not compensate reporters, and the page contains no safe-harbour commitment, though it says security research on its products and services is encouraged.",
+      "id": "Program pengungkapan yang bertanggung jawab dari ASB Bank. Laporan dikirim lewat email ke vulnerability@asb.co.nz; peneliti boleh melapor secara anonim atau memakai nama samaran. Kunci PGP tersedia untuk email terenkripsi. ASB menyatakan tidak memberi kompensasi kepada pelapor, dan halaman ini tidak memuat jaminan perlindungan hukum, meskipun disebutkan bahwa riset keamanan atas produk dan layanan mereka didorong."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "nz-kiwibank",
+    "name": "Kiwibank Responsible Disclosure Programme",
+    "country_code": "NZ",
+    "category": "company",
+    "official_url": "https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/",
+    "policy_url": "https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/",
+    "contact_url": "https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/#report-a-vulnerability",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "ncsc.govt.nz"
+      "kiwibank.co.nz"
     ],
     "channels": [
-      "unknown"
+      "form"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -69,47 +143,10 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details",
-      "id": "perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya"
-    }
-  },
-  {
-    "id": "nz-university-of-canterbury",
-    "name": "University of Canterbury",
-    "country_code": "NZ",
-    "category": "subnational_government",
-    "program_type": "active",
-    "official_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
-    "policy_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "canterbury.ac.nz"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
-      "id": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
-    }
+      "en": "Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.",
+      "id": "Program pengungkapan yang bertanggung jawab dari Kiwibank, mencakup kiwibank.co.nz dan aplikasi seluler Kiwibank. Laporan dikirim melalui formulir online yang ditautkan dari halaman kebijakan. Kiwibank berjanji mengonfirmasi laporan dalam 10 hari kerja, tidak menawarkan bug bounty atau insentif finansial, dan halaman ini tidak memuat pernyataan perlindungan hukum."
+    },
+    "program_type": "passive"
   },
   {
     "id": "nz-loans-cashconverters-co-nz",
@@ -147,6 +184,83 @@
       "en": "New Zealand lending arm of Cash Converters with a security policy.",
       "id": "Cabang pinjaman Cash Converters di Selandia Baru dengan kebijakan keamanan."
     }
+  },
+  {
+    "id": "nz-ministry-of-education",
+    "name": "Ministry of Education (New Zealand)",
+    "country_code": "NZ",
+    "category": "national_government",
+    "official_url": "https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards",
+    "policy_url": "https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards",
+    "contact_url": "https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards",
+    "contact_email": "security.reports@education.govt.nz",
+    "securitytxt_url": "https://www.education.govt.nz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "education.govt.nz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in accordance with these standards, we will not: initiate legal action by way of a complaint to the police or any other responsible enforcement agency",
+    "recognition": [
+      "hall_of_fame",
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ministry of Education responsible disclosure standards: report to security.reports@education.govt.nz. The security.txt states there is no bug bounty and no financial rewards; contributors can be recognised in the hall of fame or with a letter of acknowledgement.",
+      "id": "Standar pengungkapan yang bertanggung jawab Kementerian Pendidikan: lapor ke security.reports@education.govt.nz. security.txt menyatakan tidak ada bug bounty dan tidak ada imbalan uang; kontributor dapat diakui di hall of fame atau lewat surat pengakuan."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "nz-ministry-of-health",
+    "name": "Ministry of Health (New Zealand), Manatu Hauora",
+    "country_code": "NZ",
+    "category": "national_government",
+    "official_url": "https://health.govt.nz/.well-known/security.txt",
+    "policy_url": "https://www.health.govt.nz/about-this-site/responsible-disclosure-guidelines",
+    "contact_url": null,
+    "contact_email": "vulnerability-disclosures@health.govt.nz",
+    "securitytxt_url": "https://health.govt.nz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "health.govt.nz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page returned HTTP 403 to automated clients, so its terms could not be read.",
+      "id": "security.txt Kementerian Kesehatan mengarahkan laporan ke vulnerability-disclosures@health.govt.nz dan merujuk panduan pengungkapan yang bertanggung jawab. Halaman panduan menolak akses otomatis (HTTP 403), sehingga isinya tidak dapat dibaca."
+    },
+    "program_type": "passive"
   },
   {
     "id": "nz-moviexchange",
@@ -223,6 +337,43 @@
     }
   },
   {
+    "id": "nz-new-zealand-ncsc-nz",
+    "name": "New Zealand; NCSC NZ",
+    "country_code": "NZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+    "policy_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsc.govt.nz"
+    ],
+    "channels": [
+      "unknown"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details",
+      "id": "perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya"
+    }
+  },
+  {
     "id": "nz-nz-registry",
     "name": ".nz Registry",
     "country_code": "NZ",
@@ -260,6 +411,82 @@
     }
   },
   {
+    "id": "nz-nzitf",
+    "name": "NZITF Coordinated Disclosure",
+    "country_code": "NZ",
+    "category": "national_government",
+    "official_url": "https://nzitf.org.nz/coordinated-disclosure",
+    "policy_url": "https://nzitf.org.nz/coordinated-disclosure",
+    "contact_url": null,
+    "contact_email": "disclosure@nzitf.org.nz",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://pgp.key-server.io/0x64510C5E06A8A214",
+    "hall_of_fame_url": null,
+    "domains": [
+      "nzitf.org.nz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NZITF (New Zealand Internet Task Force) coordinated disclosure service. It accepts vulnerability reports by email at disclosure@nzitf.org.nz (PGP key available) and provides a coordination route for getting them to affected organisations. It is an industry coordination channel, not a CERT or incident response team, and it does not grant safe harbour itself.",
+      "id": "Layanan pengungkapan terkoordinasi NZITF (New Zealand Internet Task Force). Laporan kerentanan diterima lewat email di disclosure@nzitf.org.nz (tersedia kunci PGP) dan menjadi jalur koordinasi untuk meneruskannya ke organisasi yang terdampak. Ini kanal koordinasi industri, bukan CERT atau tim respons insiden, dan tidak memberikan perlindungan hukum dengan sendirinya."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "nz-reserve-bank-of-new-zealand",
+    "name": "Reserve Bank of New Zealand (RBNZ) Responsible Disclosure",
+    "country_code": "NZ",
+    "category": "national_government",
+    "official_url": "https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines",
+    "policy_url": "https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines",
+    "contact_url": null,
+    "contact_email": "info@rbnz.govt.nz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rbnz.govt.nz",
+      "bankdashboard.rbnz.govt.nz",
+      "cofr.govt.nz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you or suspend or terminate your access to RBNZ services when you follow these guidelines when reporting the issue to us.",
+    "recognition": [
+      "letter"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Reserve Bank of New Zealand responsible disclosure guidelines. Scope is rbnz.govt.nz, bankdashboard.rbnz.govt.nz and cofr.govt.nz. Reports go by email to info@rbnz.govt.nz; the page commits to an initial confirmation within seven days and says no legal action will be taken if the guidelines are followed. Recognition may be a letter of acknowledgement; no monetary reward is offered.",
+      "id": "Pedoman pengungkapan yang bertanggung jawab dari Reserve Bank of New Zealand. Cakupannya rbnz.govt.nz, bankdashboard.rbnz.govt.nz, dan cofr.govt.nz. Laporan dikirim lewat email ke info@rbnz.govt.nz; halaman ini menjanjikan konfirmasi awal dalam tujuh hari dan menyatakan tidak akan ada tindakan hukum bila pedoman diikuti. Pengakuan dapat berupa surat penghargaan; tidak ada imbalan uang."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "nz-sky-tv",
     "name": "Sky TV",
     "country_code": "NZ",
@@ -294,6 +521,44 @@
     "notes": {
       "en": "New Zealand pay television broadcaster with responsible disclosure guidelines hosted on its customer help site.",
       "id": "Penyiar televisi berbayar Selandia Baru dengan panduan pengungkapan kerentanan di situs bantuan pelanggan."
+    }
+  },
+  {
+    "id": "nz-university-of-canterbury",
+    "name": "University of Canterbury",
+    "country_code": "NZ",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
+    "policy_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "canterbury.ac.nz"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
+      "id": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
     }
   }
 ]

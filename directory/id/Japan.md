@@ -2,12 +2,19 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **14 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (13)](#pemerintah-daerah-13) · [Perusahaan & platform (3)](#perusahaan--platform-3)
+**4 VDP & bounty aktif** · **20 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (13)](#pemerintah-daerah-13) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (4)](#universitas--institusi-4)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (2)
 
 - [**IPA/JPCERT/CC Early Warning Partnership**](https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · JA
   ⚠️ Scope terbatas; hanya produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp; formulir dalam bahasa Jepang, tanpa safe harbor; kredit penemu dalam dokumen countermeasure/advisory (JVN). **Batasan:** scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp.
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**JPCERT/CC Vulnerability Coordination**](https://www.jpcert.or.jp/english/vh/guidelines.html) (`vuls@jpcert.or.jp`, JA/EN) - Pusat koordinasi tim tanggap darurat komputer Jepang. Laporan kerentanan diterima melalui email di vuls@jpcert.or.jp (PGP disarankan); JPCERT/CC berkoordinasi dengan vendor dan menerbitkan saran di JVN. Kebijakan ini menjanjikan respons awal dalam 5 hari kerja dan menutup laporan yang tak terselesaikan 120 hari setelah kontak pertama dengan pengembang.
 
 ## Pemerintah daerah (13)
 
@@ -30,7 +37,15 @@
 - [**Tottori Prefecture CSIRT**](https://www.pref.tottori.lg.jp/265496.htm) (JA) - Kanal PoC resmi.
 - [**Toyonaka City CSIRT**](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) (JA) - Terakhir diperbarui Apr 2023.
 
-## Perusahaan & platform (3)
+## Perusahaan & platform (5)
+
+- [**Mercari Vulnerability Disclosure**](https://about.mercari.com/en/security/vulnerability/) · `vulnerability@ml.mercari.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Suvenir · **Imbalan:** Suvenir / poin (Tidak ada imbalan uang. Mercari dapat memberikan swag atau suvenir seperti kaus untuk laporan yang valid, tergantung batasan pengiriman dan impor.) · EN/JA
+  Kebijakan pengungkapan yang dikelola sendiri, dengan formulir laporan dan email (kunci PGP tertanam). Kebijakan memuat aturan program dan daftar di luar cakupan, meminta pelapor tidak mengungkapkan temuan sebelum perbaikan, dan menyatakan Mercari tidak akan menempuh tindakan hukum atas riset yang mengikuti pedoman. jp.mercari.com juga menerbitkan security.txt yang mengarah ke security@mercari.com dan kebijakan ini.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Mercari Group will not pursue legal action related to your activities of identifying vulnerabilities as long as you follow the responsible disclosure guidelines outlined above."
+
+  </details>
 
 - [**Panasonic**](https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html) · **Safe harbor:** Belum diketahui
   Panasonic, grup elektronik Jepang yang berbasis di Osaka, menerbitkan kebijakan PSIRT ini.
@@ -43,12 +58,25 @@
 - [**The Pokémon Company**](https://www.pokemon.com/us/vulnerability-disclosure-program/) · **Safe harbor:** Belum diketahui
   Perusahaan Jepang pengelola waralaba Pokémon dengan program pengungkapan kerentanan.
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**SoftBank CSIRT Vulnerability Reporting**](https://www.softbank.jp/corp/aboutus/governance/security/cooperation/) (`GRP-PSIRT@g.softbank.co.jp`, JA) - SoftBank CSIRT menerima laporan kerentanan situs dan layanan SoftBank melalui email. Alamatnya disamarkan dengan JavaScript di halaman; hasil dekodenya adalah GRP-PSIRT@g.softbank.co.jp, sama dengan ID pengguna kunci PGP yang diterbitkan di sana. Halaman menyatakan belum ada program bug bounty atau hadiah dan tidak memuat pernyataan perlindungan hukum (safe harbor)
 - [**Tokyo Kyosai**](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) (JA) - Temuan pasif saja.
+
+## Universitas & institusi (4)
+
+### Kontak pelaporan pasif (4)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Keio CSIRT (Keio University)**](https://www.csirt.keio.ac.jp/) (`csirt@info.keio.ac.jp`, JA) - Keio CSIRT adalah tim tanggap insiden untuk sistem informasi dan jaringan Universitas Keio. Tim meminta siapa pun yang menemukan insiden keamanan pada layanan atau data Keio untuk melapor ke csirt@info.keio.ac.jp; tersedia pula formulir laporan internal yang memerlukan autentikasi keio.jp.
+- [**Kyoto University Information Security (IIMC)**](https://www.iimc.kyoto-u.ac.jp/ja/services/ismo) (JA/EN) - Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah.
+- [**Osaka University Information Security Contact**](https://www.osaka-u.ac.jp/ja/contact/info_security) (`security-admin@ml.office.osaka-u.ac.jp`, JA) - Kontak publik untuk gangguan atau insiden keamanan informasi di Universitas Osaka, dikelola Grup Keamanan Informasi dari Divisi Infrastruktur Informasi. Halaman mencantumkan telepon 06-6879-4482 dan memakai tanda @ lebar penuh yang harus diubah menjadi @ biasa. Alamat yang sama muncul di daftar kontak universitas.
+- [**UTokyo-CERT (University of Tokyo)**](https://cert.u-tokyo.ac.jp/) (`office@cert.u-tokyo.ac.jp`, JA) - UTokyo-CERT menangani insiden keamanan yang melibatkan sistem informasi universitas. Halaman kontaknya memuat bagian khusus untuk pihak di luar universitas dan mencantumkan office@cert.u-tokyo.ac.jp (ditulis dengan spasi di halaman untuk mencegah spam). Pelapor dapat meminta datanya tidak diteruskan ke departemen penanganan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

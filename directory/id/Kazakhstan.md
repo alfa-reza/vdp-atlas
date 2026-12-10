@@ -2,18 +2,27 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3)
+**3 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (4)](#perusahaan--platform-4)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**KZ-CERT**](https://www.cert.gov.kz/) (`team@cert.gov.kz`) - Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID)
+- [**KZ-FinCERT (Agency for Regulation and Development of the Financial Market)**](https://www.gov.kz/org/ardfm/activities/15506?lang=en) (`cyberalarm@finreg.kz`, EN/RU) - Departemen Informasi dan Keamanan Siber dari Badan Regulasi dan Pengembangan Pasar Keuangan menjalankan KZ-FinCERT untuk sektor keuangan Kazakhstan. Halaman resminya mencantumkan e-mail kontak cyberalarm@finreg.kz dan telepon +7 (727) 237-10-28. Tidak ditemukan VDP publik, imbalan, atau pernyataan safe harbor.
 
-## Perusahaan & platform (3)
+## Perusahaan & platform (4)
+
+- [**Beeline Kazakhstan (KaR-Tel LLP)**](https://beeline.kz/) · `security@beeline.kz` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/RU
+  KaR-Tel LLP mengoperasikan merek Beeline di Kazakhstan. security.txt miliknya mengarah ke kebijakan pengungkapan bertanggung jawab yang menerima laporan di security@beeline.kz, menyatakan tidak akan menempuh jalur hukum bila aturan dipatuhi, tidak memberikan imbalan uang, dan berterima kasih kepada pelapor sebelumnya.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Beeline will not take legal action against users for disclosing vulnerabilities where the following rules have been complied with in the disclosure."
+
+  </details>
 
 - [**Freedom Bank Kazakhstan Vulnerability Reporting Policy**](https://bankffin.kz/en/vulnerability-reporting-policy) · **Safe harbor:** Eksplisit · EN/NO
   Kanal pelaporan kerentanan lembaga keuangan; kontak keamanan dan pedoman pengungkapan terkoordinasi; penanganan kerentanan operasional.

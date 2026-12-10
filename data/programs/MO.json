@@ -1,5 +1,44 @@
 [
   {
+    "id": "mo-caric",
+    "name": "Cybersecurity Incident Alert and Response Centre (CARIC)",
+    "country_code": "MO",
+    "category": "national_government",
+    "official_url": "https://www.gov.mo/zh-hant/apm-entity-page/237359-2/apm-7527/",
+    "policy_url": null,
+    "contact_url": "https://www.gov.mo/zh-hant/apm-entity-page/237359-2/apm-7527/",
+    "contact_email": "caric@pj.gov.mo",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.mo",
+      "pj.gov.mo"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official Macau government page for the Cybersecurity Incident Alert and Response Centre (CARIC / 網絡安全事故預警及應急中心), coordinated by the Judiciary Police under Cybersecurity Law 13/2019. Phone (853) 8800 6600; email caric@pj.gov.mo. It is separate from the existing MOCERT entry.",
+      "id": "Halaman resmi pemerintah Makau untuk Pusat Peringatan dan Tanggap Insiden Keamanan Siber (CARIC / 網絡安全事故預警及應急中心), dikoordinasikan oleh Kepolisian Yudisial berdasarkan UU Keamanan Siber 13/2019. Telepon (853) 8800 6600; surel caric@pj.gov.mo. Berbeda dari entri MOCERT yang sudah ada."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "mo-mocert",
     "name": "MOCERT",
     "country_code": "MO",

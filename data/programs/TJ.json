@@ -1,0 +1,41 @@
+[
+  {
+    "id": "tj-cert-tj",
+    "name": "CERT.TJ",
+    "country_code": "TJ",
+    "category": "national_government",
+    "official_url": "https://cert.tj/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@cert.tj",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.tj"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "TJ"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT.TJ is the national computer emergency response team for the Tajik Internet segment. Its official site asks incidents to be reported by e-mail to info@cert.tj and lists phone +992 44 610 53 53. No disclosure policy, reward or safe-harbor statement is published.",
+      "id": "CERT.TJ adalah tim tanggap darurat komputer nasional untuk segmen internet Tajikistan. Situs resminya meminta insiden dilaporkan melalui e-mail ke info@cert.tj dan mencantumkan telepon +992 44 610 53 53. Tidak ada kebijakan pengungkapan, imbalan, atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  }
+]

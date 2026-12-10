@@ -1,21 +1,15 @@
 [
   {
-    "country_code": "AL",
-    "slug": "Albania",
-    "name_en": "Albania",
-    "name_id": "Albania"
-  },
-  {
-    "country_code": "DZ",
-    "slug": "Algeria",
-    "name_en": "Algeria",
-    "name_id": "Aljazair"
-  },
-  {
     "country_code": "AD",
     "slug": "Andorra",
     "name_en": "Andorra",
     "name_id": "Andorra"
+  },
+  {
+    "country_code": "AE",
+    "slug": "United-Arab-Emirates",
+    "name_en": "United Arab Emirates",
+    "name_id": "Uni Emirat Arab"
   },
   {
     "country_code": "AG",
@@ -24,10 +18,10 @@
     "name_id": "Antigua dan Barbuda"
   },
   {
-    "country_code": "AR",
-    "slug": "Argentina",
-    "name_en": "Argentina",
-    "name_id": "Argentina"
+    "country_code": "AL",
+    "slug": "Albania",
+    "name_en": "Albania",
+    "name_id": "Albania"
   },
   {
     "country_code": "AM",
@@ -36,10 +30,10 @@
     "name_id": "Armenia"
   },
   {
-    "country_code": "AU",
-    "slug": "Australia",
-    "name_en": "Australia",
-    "name_id": "Australia"
+    "country_code": "AR",
+    "slug": "Argentina",
+    "name_en": "Argentina",
+    "name_id": "Argentina"
   },
   {
     "country_code": "AT",
@@ -48,64 +42,16 @@
     "name_id": "Austria"
   },
   {
+    "country_code": "AU",
+    "slug": "Australia",
+    "name_en": "Australia",
+    "name_id": "Australia"
+  },
+  {
     "country_code": "AZ",
     "slug": "Azerbaijan",
     "name_en": "Azerbaijan",
     "name_id": "Azerbaijan"
-  },
-  {
-    "country_code": "BS",
-    "slug": "Bahamas",
-    "name_en": "Bahamas",
-    "name_id": "Bahamas"
-  },
-  {
-    "country_code": "BH",
-    "slug": "Bahrain",
-    "name_en": "Bahrain",
-    "name_id": "Bahrain"
-  },
-  {
-    "country_code": "BD",
-    "slug": "Bangladesh",
-    "name_en": "Bangladesh",
-    "name_id": "Bangladesh"
-  },
-  {
-    "country_code": "BB",
-    "slug": "Barbados",
-    "name_en": "Barbados",
-    "name_id": "Barbados"
-  },
-  {
-    "country_code": "BE",
-    "slug": "Belgium",
-    "name_en": "Belgium",
-    "name_id": "Belgia"
-  },
-  {
-    "country_code": "BZ",
-    "slug": "Belize",
-    "name_en": "Belize",
-    "name_id": "Belize"
-  },
-  {
-    "country_code": "BJ",
-    "slug": "Benin",
-    "name_en": "Benin",
-    "name_id": "Benin"
-  },
-  {
-    "country_code": "BT",
-    "slug": "Bhutan",
-    "name_en": "Bhutan",
-    "name_id": "Bhutan"
-  },
-  {
-    "country_code": "BO",
-    "slug": "Bolivia",
-    "name_en": "Bolivia",
-    "name_id": "Bolivia"
   },
   {
     "country_code": "BA",
@@ -114,28 +60,22 @@
     "name_id": "Bosnia dan Herzegovina"
   },
   {
-    "country_code": "BW",
-    "slug": "Botswana",
-    "name_en": "Botswana",
-    "name_id": "Botswana"
+    "country_code": "BB",
+    "slug": "Barbados",
+    "name_en": "Barbados",
+    "name_id": "Barbados"
   },
   {
-    "country_code": "BR",
-    "slug": "Brazil",
-    "name_en": "Brazil",
-    "name_id": "Brasil"
+    "country_code": "BD",
+    "slug": "Bangladesh",
+    "name_en": "Bangladesh",
+    "name_id": "Bangladesh"
   },
   {
-    "country_code": "BN",
-    "slug": "Brunei",
-    "name_en": "Brunei",
-    "name_id": "Brunei"
-  },
-  {
-    "country_code": "BG",
-    "slug": "Bulgaria",
-    "name_en": "Bulgaria",
-    "name_id": "Bulgaria"
+    "country_code": "BE",
+    "slug": "Belgium",
+    "name_en": "Belgium",
+    "name_id": "Belgia"
   },
   {
     "country_code": "BF",
@@ -144,22 +84,64 @@
     "name_id": "Burkina Faso"
   },
   {
-    "country_code": "CV",
-    "slug": "Cabo-Verde",
-    "name_en": "Cabo Verde",
-    "name_id": "Tanjung Verde"
+    "country_code": "BG",
+    "slug": "Bulgaria",
+    "name_en": "Bulgaria",
+    "name_id": "Bulgaria"
   },
   {
-    "country_code": "KH",
-    "slug": "Cambodia",
-    "name_en": "Cambodia",
-    "name_id": "Kamboja"
+    "country_code": "BH",
+    "slug": "Bahrain",
+    "name_en": "Bahrain",
+    "name_id": "Bahrain"
   },
   {
-    "country_code": "CM",
-    "slug": "Cameroon",
-    "name_en": "Cameroon",
-    "name_id": "Kamerun"
+    "country_code": "BJ",
+    "slug": "Benin",
+    "name_en": "Benin",
+    "name_id": "Benin"
+  },
+  {
+    "country_code": "BN",
+    "slug": "Brunei",
+    "name_en": "Brunei",
+    "name_id": "Brunei"
+  },
+  {
+    "country_code": "BO",
+    "slug": "Bolivia",
+    "name_en": "Bolivia",
+    "name_id": "Bolivia"
+  },
+  {
+    "country_code": "BR",
+    "slug": "Brazil",
+    "name_en": "Brazil",
+    "name_id": "Brasil"
+  },
+  {
+    "country_code": "BS",
+    "slug": "Bahamas",
+    "name_en": "Bahamas",
+    "name_id": "Bahamas"
+  },
+  {
+    "country_code": "BT",
+    "slug": "Bhutan",
+    "name_en": "Bhutan",
+    "name_id": "Bhutan"
+  },
+  {
+    "country_code": "BW",
+    "slug": "Botswana",
+    "name_en": "Botswana",
+    "name_id": "Botswana"
+  },
+  {
+    "country_code": "BZ",
+    "slug": "Belize",
+    "name_en": "Belize",
+    "name_id": "Belize"
   },
   {
     "country_code": "CA",
@@ -168,16 +150,40 @@
     "name_id": "Kanada"
   },
   {
-    "country_code": "TD",
-    "slug": "Chad",
-    "name_en": "Chad",
-    "name_id": "Chad"
+    "country_code": "CD",
+    "slug": "DR-Congo",
+    "name_en": "DR Congo",
+    "name_id": "RD Kongo"
+  },
+  {
+    "country_code": "CG",
+    "slug": "Congo",
+    "name_en": "Republic of the Congo",
+    "name_id": "Kongo"
+  },
+  {
+    "country_code": "CH",
+    "slug": "Switzerland",
+    "name_en": "Switzerland",
+    "name_id": "Swiss"
+  },
+  {
+    "country_code": "CI",
+    "slug": "Cote-d-Ivoire",
+    "name_en": "Côte d'Ivoire",
+    "name_id": "Pantai Gading"
   },
   {
     "country_code": "CL",
     "slug": "Chile",
     "name_en": "Chile",
     "name_id": "Chili"
+  },
+  {
+    "country_code": "CM",
+    "slug": "Cameroon",
+    "name_en": "Cameroon",
+    "name_id": "Kamerun"
   },
   {
     "country_code": "CN",
@@ -192,28 +198,16 @@
     "name_id": "Kolombia"
   },
   {
-    "country_code": "CG",
-    "slug": "Congo",
-    "name_en": "Republic of the Congo",
-    "name_id": "Kongo"
-  },
-  {
     "country_code": "CR",
     "slug": "Costa-Rica",
     "name_en": "Costa Rica",
     "name_id": "Kosta Rika"
   },
   {
-    "country_code": "CI",
-    "slug": "Cote-d-Ivoire",
-    "name_en": "Côte d'Ivoire",
-    "name_id": "Pantai Gading"
-  },
-  {
-    "country_code": "HR",
-    "slug": "Croatia",
-    "name_en": "Croatia",
-    "name_id": "Kroasia"
+    "country_code": "CV",
+    "slug": "Cabo-Verde",
+    "name_en": "Cabo Verde",
+    "name_id": "Tanjung Verde"
   },
   {
     "country_code": "CW",
@@ -234,16 +228,10 @@
     "name_id": "Ceko"
   },
   {
-    "country_code": "CD",
-    "slug": "DR-Congo",
-    "name_en": "DR Congo",
-    "name_id": "RD Kongo"
-  },
-  {
-    "country_code": "DK",
-    "slug": "Denmark",
-    "name_en": "Denmark",
-    "name_id": "Denmark"
+    "country_code": "DE",
+    "slug": "Germany",
+    "name_en": "Germany",
+    "name_id": "Jerman"
   },
   {
     "country_code": "DJ",
@@ -252,10 +240,22 @@
     "name_id": "Djibouti"
   },
   {
+    "country_code": "DK",
+    "slug": "Denmark",
+    "name_en": "Denmark",
+    "name_id": "Denmark"
+  },
+  {
     "country_code": "DO",
     "slug": "Dominican-Republic",
     "name_en": "Dominican Republic",
     "name_id": "Republik Dominika"
+  },
+  {
+    "country_code": "DZ",
+    "slug": "Algeria",
+    "name_en": "Algeria",
+    "name_id": "Aljazair"
   },
   {
     "country_code": "EC",
@@ -264,28 +264,22 @@
     "name_id": "Ekuador"
   },
   {
-    "country_code": "EG",
-    "slug": "Egypt",
-    "name_en": "Egypt",
-    "name_id": "Mesir"
-  },
-  {
-    "country_code": "SV",
-    "slug": "El-Salvador",
-    "name_en": "El Salvador",
-    "name_id": "El Salvador"
-  },
-  {
     "country_code": "EE",
     "slug": "Estonia",
     "name_en": "Estonia",
     "name_id": "Estonia"
   },
   {
-    "country_code": "SZ",
-    "slug": "Eswatini",
-    "name_en": "Eswatini",
-    "name_id": "Eswatini"
+    "country_code": "EG",
+    "slug": "Egypt",
+    "name_en": "Egypt",
+    "name_id": "Mesir"
+  },
+  {
+    "country_code": "ES",
+    "slug": "Spain",
+    "name_en": "Spain",
+    "name_id": "Spanyol"
   },
   {
     "country_code": "ET",
@@ -294,16 +288,16 @@
     "name_id": "Etiopia"
   },
   {
-    "country_code": "FJ",
-    "slug": "Fiji",
-    "name_en": "Fiji",
-    "name_id": "Fiji"
-  },
-  {
     "country_code": "FI",
     "slug": "Finland",
     "name_en": "Finland",
     "name_id": "Finlandia"
+  },
+  {
+    "country_code": "FJ",
+    "slug": "Fiji",
+    "name_en": "Fiji",
+    "name_id": "Fiji"
   },
   {
     "country_code": "FR",
@@ -312,34 +306,10 @@
     "name_id": "Prancis"
   },
   {
-    "country_code": "GM",
-    "slug": "Gambia",
-    "name_en": "Gambia",
-    "name_id": "Gambia"
-  },
-  {
-    "country_code": "GE",
-    "slug": "Georgia",
-    "name_en": "Georgia",
-    "name_id": "Georgia"
-  },
-  {
-    "country_code": "DE",
-    "slug": "Germany",
-    "name_en": "Germany",
-    "name_id": "Jerman"
-  },
-  {
-    "country_code": "GH",
-    "slug": "Ghana",
-    "name_en": "Ghana",
-    "name_id": "Ghana"
-  },
-  {
-    "country_code": "GR",
-    "slug": "Greece",
-    "name_en": "Greece",
-    "name_id": "Yunani"
+    "country_code": "GB",
+    "slug": "United-Kingdom",
+    "name_en": "United Kingdom",
+    "name_id": "Inggris"
   },
   {
     "country_code": "GD",
@@ -348,10 +318,40 @@
     "name_id": "Grenada"
   },
   {
+    "country_code": "GE",
+    "slug": "Georgia",
+    "name_en": "Georgia",
+    "name_id": "Georgia"
+  },
+  {
+    "country_code": "GH",
+    "slug": "Ghana",
+    "name_en": "Ghana",
+    "name_id": "Ghana"
+  },
+  {
+    "country_code": "GLOBAL",
+    "slug": "global",
+    "name_en": "Global & Multi-Country Programs",
+    "name_id": "Program Global & Lintas Negara"
+  },
+  {
+    "country_code": "GM",
+    "slug": "Gambia",
+    "name_en": "Gambia",
+    "name_id": "Gambia"
+  },
+  {
     "country_code": "GN",
     "slug": "Guinea",
     "name_en": "Guinea",
     "name_id": "Guinea"
+  },
+  {
+    "country_code": "GR",
+    "slug": "Greece",
+    "name_en": "Greece",
+    "name_id": "Yunani"
   },
   {
     "country_code": "GY",
@@ -360,16 +360,22 @@
     "name_id": "Guyana"
   },
   {
+    "country_code": "HK",
+    "slug": "Hong-Kong",
+    "name_en": "Hong Kong",
+    "name_id": "Hong Kong"
+  },
+  {
     "country_code": "HN",
     "slug": "Honduras",
     "name_en": "Honduras",
     "name_id": "Honduras"
   },
   {
-    "country_code": "HK",
-    "slug": "Hong-Kong",
-    "name_en": "Hong Kong",
-    "name_id": "Hong Kong"
+    "country_code": "HR",
+    "slug": "Croatia",
+    "name_en": "Croatia",
+    "name_id": "Kroasia"
   },
   {
     "country_code": "HU",
@@ -378,34 +384,10 @@
     "name_id": "Hongaria"
   },
   {
-    "country_code": "IS",
-    "slug": "Iceland",
-    "name_en": "Iceland",
-    "name_id": "Islandia"
-  },
-  {
-    "country_code": "IN",
-    "slug": "India",
-    "name_en": "India",
-    "name_id": "India"
-  },
-  {
     "country_code": "ID",
     "slug": "Indonesia",
     "name_en": "Indonesia",
     "name_id": "Indonesia"
-  },
-  {
-    "country_code": "IR",
-    "slug": "Iran",
-    "name_en": "Iran",
-    "name_id": "Iran"
-  },
-  {
-    "country_code": "IQ",
-    "slug": "Iraq",
-    "name_en": "Iraq",
-    "name_id": "Irak"
   },
   {
     "country_code": "IE",
@@ -420,6 +402,30 @@
     "name_id": "Israel"
   },
   {
+    "country_code": "IN",
+    "slug": "India",
+    "name_en": "India",
+    "name_id": "India"
+  },
+  {
+    "country_code": "IQ",
+    "slug": "Iraq",
+    "name_en": "Iraq",
+    "name_id": "Irak"
+  },
+  {
+    "country_code": "IR",
+    "slug": "Iran",
+    "name_en": "Iran",
+    "name_id": "Iran"
+  },
+  {
+    "country_code": "IS",
+    "slug": "Iceland",
+    "name_en": "Iceland",
+    "name_id": "Islandia"
+  },
+  {
     "country_code": "IT",
     "slug": "Italy",
     "name_en": "Italy",
@@ -432,22 +438,16 @@
     "name_id": "Jamaica"
   },
   {
-    "country_code": "JP",
-    "slug": "Japan",
-    "name_en": "Japan",
-    "name_id": "Jepang"
-  },
-  {
     "country_code": "JO",
     "slug": "Jordan",
     "name_en": "Jordan",
     "name_id": "Yordania"
   },
   {
-    "country_code": "KZ",
-    "slug": "Kazakhstan",
-    "name_en": "Kazakhstan",
-    "name_id": "Kazakhstan"
+    "country_code": "JP",
+    "slug": "Japan",
+    "name_en": "Japan",
+    "name_id": "Jepang"
   },
   {
     "country_code": "KE",
@@ -456,16 +456,34 @@
     "name_id": "Kenya"
   },
   {
+    "country_code": "KG",
+    "slug": "Kyrgyzstan",
+    "name_en": "Kyrgyzstan",
+    "name_id": "Kyrgyzstan"
+  },
+  {
+    "country_code": "KH",
+    "slug": "Cambodia",
+    "name_en": "Cambodia",
+    "name_id": "Kamboja"
+  },
+  {
+    "country_code": "KR",
+    "slug": "South-Korea",
+    "name_en": "South Korea",
+    "name_id": "Korea Selatan"
+  },
+  {
     "country_code": "KW",
     "slug": "Kuwait",
     "name_en": "Kuwait",
     "name_id": "Kuwait"
   },
   {
-    "country_code": "KG",
-    "slug": "Kyrgyzstan",
-    "name_en": "Kyrgyzstan",
-    "name_id": "Kyrgyzstan"
+    "country_code": "KZ",
+    "slug": "Kazakhstan",
+    "name_en": "Kazakhstan",
+    "name_id": "Kazakhstan"
   },
   {
     "country_code": "LA",
@@ -474,22 +492,22 @@
     "name_id": "Laos"
   },
   {
-    "country_code": "LV",
-    "slug": "Latvia",
-    "name_en": "Latvia",
-    "name_id": "Latvia"
-  },
-  {
     "country_code": "LB",
     "slug": "Lebanon",
     "name_en": "Lebanon",
     "name_id": "Lebanon"
   },
   {
-    "country_code": "LS",
-    "slug": "Lesotho",
-    "name_en": "Lesotho",
-    "name_id": "Lesotho"
+    "country_code": "LI",
+    "slug": "Liechtenstein",
+    "name_en": "Liechtenstein",
+    "name_id": "Liechtenstein"
+  },
+  {
+    "country_code": "LK",
+    "slug": "Sri-Lanka",
+    "name_en": "Sri Lanka",
+    "name_id": "Sri Lanka"
   },
   {
     "country_code": "LR",
@@ -498,16 +516,10 @@
     "name_id": "Liberia"
   },
   {
-    "country_code": "LY",
-    "slug": "Libya",
-    "name_en": "Libya",
-    "name_id": "Libya"
-  },
-  {
-    "country_code": "LI",
-    "slug": "Liechtenstein",
-    "name_en": "Liechtenstein",
-    "name_id": "Liechtenstein"
+    "country_code": "LS",
+    "slug": "Lesotho",
+    "name_en": "Lesotho",
+    "name_id": "Lesotho"
   },
   {
     "country_code": "LT",
@@ -522,10 +534,40 @@
     "name_id": "Luksemburg"
   },
   {
-    "country_code": "MO",
-    "slug": "Macau",
-    "name_en": "Macau",
-    "name_id": "Macau"
+    "country_code": "LV",
+    "slug": "Latvia",
+    "name_en": "Latvia",
+    "name_id": "Latvia"
+  },
+  {
+    "country_code": "LY",
+    "slug": "Libya",
+    "name_en": "Libya",
+    "name_id": "Libya"
+  },
+  {
+    "country_code": "MA",
+    "slug": "Morocco",
+    "name_en": "Morocco",
+    "name_id": "Maroko"
+  },
+  {
+    "country_code": "MC",
+    "slug": "Monaco",
+    "name_en": "Monaco",
+    "name_id": "Monaco"
+  },
+  {
+    "country_code": "MD",
+    "slug": "Moldova",
+    "name_en": "Moldova",
+    "name_id": "Moldova"
+  },
+  {
+    "country_code": "ME",
+    "slug": "Montenegro",
+    "name_en": "Montenegro",
+    "name_id": "Montenegro"
   },
   {
     "country_code": "MG",
@@ -534,28 +576,34 @@
     "name_id": "Madagascar"
   },
   {
-    "country_code": "MW",
-    "slug": "Malawi",
-    "name_en": "Malawi",
-    "name_id": "Malawi"
-  },
-  {
-    "country_code": "MY",
-    "slug": "Malaysia",
-    "name_en": "Malaysia",
-    "name_id": "Malaysia"
-  },
-  {
-    "country_code": "MV",
-    "slug": "Maldives",
-    "name_en": "Maldives",
-    "name_id": "Maladewa"
+    "country_code": "MK",
+    "slug": "North-Macedonia",
+    "name_en": "North Macedonia",
+    "name_id": "Makedonia Utara"
   },
   {
     "country_code": "ML",
     "slug": "Mali",
     "name_en": "Mali",
     "name_id": "Mali"
+  },
+  {
+    "country_code": "MM",
+    "slug": "Myanmar",
+    "name_en": "Myanmar",
+    "name_id": "Myanmar"
+  },
+  {
+    "country_code": "MN",
+    "slug": "Mongolia",
+    "name_en": "Mongolia",
+    "name_id": "Mongolia"
+  },
+  {
+    "country_code": "MO",
+    "slug": "Macau",
+    "name_en": "Macau",
+    "name_id": "Macau"
   },
   {
     "country_code": "MT",
@@ -570,40 +618,28 @@
     "name_id": "Mauritius"
   },
   {
+    "country_code": "MV",
+    "slug": "Maldives",
+    "name_en": "Maldives",
+    "name_id": "Maladewa"
+  },
+  {
+    "country_code": "MW",
+    "slug": "Malawi",
+    "name_en": "Malawi",
+    "name_id": "Malawi"
+  },
+  {
     "country_code": "MX",
     "slug": "Mexico",
     "name_en": "Mexico",
     "name_id": "Meksiko"
   },
   {
-    "country_code": "MD",
-    "slug": "Moldova",
-    "name_en": "Moldova",
-    "name_id": "Moldova"
-  },
-  {
-    "country_code": "MC",
-    "slug": "Monaco",
-    "name_en": "Monaco",
-    "name_id": "Monaco"
-  },
-  {
-    "country_code": "MN",
-    "slug": "Mongolia",
-    "name_en": "Mongolia",
-    "name_id": "Mongolia"
-  },
-  {
-    "country_code": "ME",
-    "slug": "Montenegro",
-    "name_en": "Montenegro",
-    "name_id": "Montenegro"
-  },
-  {
-    "country_code": "MA",
-    "slug": "Morocco",
-    "name_en": "Morocco",
-    "name_id": "Maroko"
+    "country_code": "MY",
+    "slug": "Malaysia",
+    "name_en": "Malaysia",
+    "name_id": "Malaysia"
   },
   {
     "country_code": "MZ",
@@ -612,34 +648,10 @@
     "name_id": "Mozambique"
   },
   {
-    "country_code": "MM",
-    "slug": "Myanmar",
-    "name_en": "Myanmar",
-    "name_id": "Myanmar"
-  },
-  {
     "country_code": "NA",
     "slug": "Namibia",
     "name_en": "Namibia",
     "name_id": "Namibia"
-  },
-  {
-    "country_code": "NP",
-    "slug": "Nepal",
-    "name_en": "Nepal",
-    "name_id": "Nepal"
-  },
-  {
-    "country_code": "NL",
-    "slug": "Netherlands",
-    "name_en": "Netherlands",
-    "name_id": "Belanda"
-  },
-  {
-    "country_code": "NZ",
-    "slug": "New-Zealand",
-    "name_en": "New Zealand",
-    "name_id": "Selandia Baru"
   },
   {
     "country_code": "NG",
@@ -648,10 +660,10 @@
     "name_id": "Nigeria"
   },
   {
-    "country_code": "MK",
-    "slug": "North-Macedonia",
-    "name_en": "North Macedonia",
-    "name_id": "Makedonia Utara"
+    "country_code": "NL",
+    "slug": "Netherlands",
+    "name_en": "Netherlands",
+    "name_id": "Belanda"
   },
   {
     "country_code": "NO",
@@ -660,22 +672,22 @@
     "name_id": "Norwegia"
   },
   {
+    "country_code": "NP",
+    "slug": "Nepal",
+    "name_en": "Nepal",
+    "name_id": "Nepal"
+  },
+  {
+    "country_code": "NZ",
+    "slug": "New-Zealand",
+    "name_en": "New Zealand",
+    "name_id": "Selandia Baru"
+  },
+  {
     "country_code": "OM",
     "slug": "Oman",
     "name_en": "Oman",
     "name_id": "Oman"
-  },
-  {
-    "country_code": "PK",
-    "slug": "Pakistan",
-    "name_en": "Pakistan",
-    "name_id": "Pakistan"
-  },
-  {
-    "country_code": "PS",
-    "slug": "Palestine",
-    "name_en": "Palestine",
-    "name_id": "Palestina"
   },
   {
     "country_code": "PA",
@@ -684,22 +696,16 @@
     "name_id": "Panama"
   },
   {
-    "country_code": "PG",
-    "slug": "Papua-New-Guinea",
-    "name_en": "Papua New Guinea",
-    "name_id": "Papua Nugini"
-  },
-  {
-    "country_code": "PY",
-    "slug": "Paraguay",
-    "name_en": "Paraguay",
-    "name_id": "Paraguay"
-  },
-  {
     "country_code": "PE",
     "slug": "Peru",
     "name_en": "Peru",
     "name_id": "Peru"
+  },
+  {
+    "country_code": "PG",
+    "slug": "Papua-New-Guinea",
+    "name_en": "Papua New Guinea",
+    "name_id": "Papua Nugini"
   },
   {
     "country_code": "PH",
@@ -708,16 +714,34 @@
     "name_id": "Filipina"
   },
   {
+    "country_code": "PK",
+    "slug": "Pakistan",
+    "name_en": "Pakistan",
+    "name_id": "Pakistan"
+  },
+  {
     "country_code": "PL",
     "slug": "Poland",
     "name_en": "Poland",
     "name_id": "Polandia"
   },
   {
+    "country_code": "PS",
+    "slug": "Palestine",
+    "name_en": "Palestine",
+    "name_id": "Palestina"
+  },
+  {
     "country_code": "PT",
     "slug": "Portugal",
     "name_en": "Portugal",
     "name_id": "Portugal"
+  },
+  {
+    "country_code": "PY",
+    "slug": "Paraguay",
+    "name_en": "Paraguay",
+    "name_id": "Paraguay"
   },
   {
     "country_code": "QA",
@@ -732,6 +756,12 @@
     "name_id": "Romania"
   },
   {
+    "country_code": "RS",
+    "slug": "Serbia",
+    "name_en": "Serbia",
+    "name_id": "Serbia"
+  },
+  {
     "country_code": "RU",
     "slug": "Russia",
     "name_en": "Russia",
@@ -744,28 +774,16 @@
     "name_id": "Rwanda"
   },
   {
-    "country_code": "WS",
-    "slug": "Samoa",
-    "name_en": "Samoa",
-    "name_id": "Samoa"
-  },
-  {
     "country_code": "SA",
     "slug": "Saudi-Arabia",
     "name_en": "Saudi Arabia",
     "name_id": "Arab Saudi"
   },
   {
-    "country_code": "SN",
-    "slug": "Senegal",
-    "name_en": "Senegal",
-    "name_id": "Senegal"
-  },
-  {
-    "country_code": "RS",
-    "slug": "Serbia",
-    "name_en": "Serbia",
-    "name_id": "Serbia"
+    "country_code": "SB",
+    "slug": "Solomon-Islands",
+    "name_en": "Solomon Islands",
+    "name_id": "Kepulauan Solomon"
   },
   {
     "country_code": "SC",
@@ -774,10 +792,16 @@
     "name_id": "Seychelles"
   },
   {
-    "country_code": "SL",
-    "slug": "Sierra-Leone",
-    "name_en": "Sierra Leone",
-    "name_id": "Sierra Leone"
+    "country_code": "SD",
+    "slug": "Sudan",
+    "name_en": "Sudan",
+    "name_id": "Sudan"
+  },
+  {
+    "country_code": "SE",
+    "slug": "Sweden",
+    "name_en": "Sweden",
+    "name_id": "Swedia"
   },
   {
     "country_code": "SG",
@@ -792,10 +816,16 @@
     "name_id": "Slovenia"
   },
   {
-    "country_code": "SB",
-    "slug": "Solomon-Islands",
-    "name_en": "Solomon Islands",
-    "name_id": "Kepulauan Solomon"
+    "country_code": "SL",
+    "slug": "Sierra-Leone",
+    "name_en": "Sierra Leone",
+    "name_id": "Sierra Leone"
+  },
+  {
+    "country_code": "SN",
+    "slug": "Senegal",
+    "name_en": "Senegal",
+    "name_id": "Senegal"
   },
   {
     "country_code": "SO",
@@ -804,16 +834,10 @@
     "name_id": "Somalia"
   },
   {
-    "country_code": "ZA",
-    "slug": "South-Africa",
-    "name_en": "South Africa",
-    "name_id": "Afrika Selatan"
-  },
-  {
-    "country_code": "KR",
-    "slug": "South-Korea",
-    "name_en": "South Korea",
-    "name_id": "Korea Selatan"
+    "country_code": "SR",
+    "slug": "Suriname",
+    "name_en": "Suriname",
+    "name_id": "Suriname"
   },
   {
     "country_code": "SS",
@@ -822,46 +846,76 @@
     "name_id": "Sudan Selatan"
   },
   {
-    "country_code": "ES",
-    "slug": "Spain",
-    "name_en": "Spain",
-    "name_id": "Spanyol"
-  },
-  {
-    "country_code": "LK",
-    "slug": "Sri-Lanka",
-    "name_en": "Sri Lanka",
-    "name_id": "Sri Lanka"
-  },
-  {
-    "country_code": "SD",
-    "slug": "Sudan",
-    "name_en": "Sudan",
-    "name_id": "Sudan"
-  },
-  {
-    "country_code": "SR",
-    "slug": "Suriname",
-    "name_en": "Suriname",
-    "name_id": "Suriname"
-  },
-  {
-    "country_code": "SE",
-    "slug": "Sweden",
-    "name_en": "Sweden",
-    "name_id": "Swedia"
-  },
-  {
-    "country_code": "CH",
-    "slug": "Switzerland",
-    "name_en": "Switzerland",
-    "name_id": "Swiss"
+    "country_code": "SV",
+    "slug": "El-Salvador",
+    "name_en": "El Salvador",
+    "name_id": "El Salvador"
   },
   {
     "country_code": "SY",
     "slug": "Syria",
     "name_en": "Syria",
     "name_id": "Suriah"
+  },
+  {
+    "country_code": "SZ",
+    "slug": "Eswatini",
+    "name_en": "Eswatini",
+    "name_id": "Eswatini"
+  },
+  {
+    "country_code": "TD",
+    "slug": "Chad",
+    "name_en": "Chad",
+    "name_id": "Chad"
+  },
+  {
+    "country_code": "TG",
+    "slug": "Togo",
+    "name_en": "Togo",
+    "name_id": "Togo"
+  },
+  {
+    "country_code": "TH",
+    "slug": "Thailand",
+    "name_en": "Thailand",
+    "name_id": "Thailand"
+  },
+  {
+    "country_code": "TJ",
+    "slug": "Tajikistan",
+    "name_en": "Tajikistan",
+    "name_id": "Tajikistan"
+  },
+  {
+    "country_code": "TL",
+    "slug": "Timor-Leste",
+    "name_en": "Timor-Leste",
+    "name_id": "Timor-Leste"
+  },
+  {
+    "country_code": "TN",
+    "slug": "Tunisia",
+    "name_en": "Tunisia",
+    "name_id": "Tunisia"
+  },
+  {
+    "country_code": "TO",
+    "slug": "Tonga",
+    "name_en": "Tonga",
+    "name_id": "Tonga"
+  },
+  {
+    "country_code": "TR",
+    "slug": "Turkey",
+    "name_en": "Turkey",
+    "name_id": "Turki"
+  },
+  {
+    "country_code": "TT",
+    "slug": "Trinidad-and-Tobago",
+    "name_en": "Trinidad and Tobago",
+    "name_id": "Trinidad dan Tobago"
   },
   {
     "country_code": "TW",
@@ -876,70 +930,16 @@
     "name_id": "Tanzania"
   },
   {
-    "country_code": "TH",
-    "slug": "Thailand",
-    "name_en": "Thailand",
-    "name_id": "Thailand"
-  },
-  {
-    "country_code": "TL",
-    "slug": "Timor-Leste",
-    "name_en": "Timor-Leste",
-    "name_id": "Timor-Leste"
-  },
-  {
-    "country_code": "TG",
-    "slug": "Togo",
-    "name_en": "Togo",
-    "name_id": "Togo"
-  },
-  {
-    "country_code": "TO",
-    "slug": "Tonga",
-    "name_en": "Tonga",
-    "name_id": "Tonga"
-  },
-  {
-    "country_code": "TT",
-    "slug": "Trinidad-and-Tobago",
-    "name_en": "Trinidad and Tobago",
-    "name_id": "Trinidad dan Tobago"
-  },
-  {
-    "country_code": "TN",
-    "slug": "Tunisia",
-    "name_en": "Tunisia",
-    "name_id": "Tunisia"
-  },
-  {
-    "country_code": "TR",
-    "slug": "Turkey",
-    "name_en": "Turkey",
-    "name_id": "Turki"
-  },
-  {
-    "country_code": "UG",
-    "slug": "Uganda",
-    "name_en": "Uganda",
-    "name_id": "Uganda"
-  },
-  {
     "country_code": "UA",
     "slug": "Ukraine",
     "name_en": "Ukraine",
     "name_id": "Ukraina"
   },
   {
-    "country_code": "AE",
-    "slug": "United-Arab-Emirates",
-    "name_en": "United Arab Emirates",
-    "name_id": "Uni Emirat Arab"
-  },
-  {
-    "country_code": "GB",
-    "slug": "United-Kingdom",
-    "name_en": "United Kingdom",
-    "name_id": "Inggris"
+    "country_code": "UG",
+    "slug": "Uganda",
+    "name_en": "Uganda",
+    "name_id": "Uganda"
   },
   {
     "country_code": "US",
@@ -960,12 +960,6 @@
     "name_id": "Uzbekistan"
   },
   {
-    "country_code": "VU",
-    "slug": "Vanuatu",
-    "name_en": "Vanuatu",
-    "name_id": "Vanuatu"
-  },
-  {
     "country_code": "VE",
     "slug": "Venezuela",
     "name_en": "Venezuela",
@@ -978,10 +972,28 @@
     "name_id": "Vietnam"
   },
   {
+    "country_code": "VU",
+    "slug": "Vanuatu",
+    "name_en": "Vanuatu",
+    "name_id": "Vanuatu"
+  },
+  {
+    "country_code": "WS",
+    "slug": "Samoa",
+    "name_en": "Samoa",
+    "name_id": "Samoa"
+  },
+  {
     "country_code": "YE",
     "slug": "Yemen",
     "name_en": "Yemen",
     "name_id": "Yaman"
+  },
+  {
+    "country_code": "ZA",
+    "slug": "South-Africa",
+    "name_en": "South Africa",
+    "name_id": "Afrika Selatan"
   },
   {
     "country_code": "ZM",
@@ -994,11 +1006,5 @@
     "slug": "Zimbabwe",
     "name_en": "Zimbabwe",
     "name_id": "Zimbabwe"
-  },
-  {
-    "country_code": "GLOBAL",
-    "slug": "global",
-    "name_en": "Global & Multi-Country Programs",
-    "name_id": "Program Global & Lintas Negara"
   }
 ]

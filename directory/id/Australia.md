@@ -2,19 +2,25 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**30 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (20)](#perusahaan--platform-20) · [Universitas & institusi (2)](#universitas--institusi-2)
+**32 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (23)](#perusahaan--platform-23) · [Universitas & institusi (4)](#universitas--institusi-4)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (6)
 
 - [**Department of Health, Disability and Ageing**](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kebijakan disclosure tersendiri di bawah kerangka ACSC: akses sah dengan itikad baik, tanpa eksploitasi/exfiltration; kredit penemu terbukti (daftar 30+ nama); laporan via formulir ASD/ACSC; ⚠️ layanan kredit publik kesehatan; PoC minimal.
 
-### Kontak pelaporan pasif (1)
+- [**Department of Home Affairs (Australia)**](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/vulnerability-disclosure-program) · `VulnerabilityDisclosure@homeaffairs.gov.au` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Program Pengungkapan Kerentanan Departemen Home Affairs: email VulnerabilityDisclosure@homeaffairs.gov.au. Departemen tidak membayar laporan dan menerbitkan ucapan terima kasih dengan izin. Tanggal kedaluwarsa security.txt sudah lewat saat penelitian, tetapi halaman VDP masih aktif.
+
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**ASD/ACSC**](https://www.cyber.gov.au/report-a-vulnerability) (EN) - Intake CVD formal ASD: formulir "Report a vulnerability" di cyber.gov.au menerima kerentanan sistem/produk Australia berdampak tinggi yang belum diketahui vendor (scope produk/sistem; bukan lisensi umum menguji sistem pemerintah; agency menjalankan VDP mereka sendiri di bawah kerangka ini); tanpa kredit publik dijanjikan.
+- [**Australian Securities and Investments Commission (ASIC)**](https://www.asic.gov.au/about-asic/dealing-with-asic/vulnerability-disclosure-program) (`vulnerability.disclosures@asic.gov.au`, EN) - Program Pengungkapan Kerentanan ASIC menerima laporan lewat email vulnerability.disclosures@asic.gov.au. Tidak ada kompensasi; ASIC mencantumkan nama atau alias pelapor atas permintaan. Cakupan mencakup asic.gov.au, moneysmart.gov.au, dan layanan ASIC lainnya.
+- [**Department of the Treasury (Australia)**](https://treasury.gov.au/.well-known/security.txt) (`itsecurity@treasury.gov.au`, EN) - security.txt Perbendaharaan Pemerintah Australia mencantumkan itsecurity@treasury.gov.au sebagai kontak. Tanggal kedaluwarsa (2026-06-30) sudah lewat saat penelitian, jadi kontaknya mungkin tidak lagi aktif.
+- [**Services Australia (myGov, Centrelink, Medicare, Child Support)**](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) (`public.disclosure@servicesaustralia.gov.au`, EN) - Kebijakan Pengungkapan Risiko Sistem Keamanan Siber untuk Centrelink, Medicare, Child Support, dan myGov. Laporan dikirim ke public.disclosure@servicesaustralia.gov.au; halaman ini menjanjikan konfirmasi dalam 5 hari kerja, balasan dalam 21 hari kerja bila risiko terkonfirmasi, kredit publik yang bersifat opsional, dan menyatakan tidak ada kompensasi. **Batasan:** Kebijakan ini tidak mengizinkan pengujian terhadap sistem Services Australia. Potensi risiko dilaporkan lewat email tanpa melakukan pengujian atau mencoba mengakses sistem..
 
 ## Pemerintah daerah (10)
 
@@ -58,7 +64,7 @@
 - [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit penemu; ack ≤5 hari; scope transportasi luas.
 
-## Perusahaan & platform (20)
+## Perusahaan & platform (23)
 
 - [**Ausgrid**](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · EN
   Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik.
@@ -92,6 +98,9 @@
 
 - [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. HoF Bugcrowd; tanpa reward moneter; non-disclosure ketat; ⚠️ data kesehatan.
+
+- [**Commonwealth Bank of Australia (CommBank)**](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) · `vulnerability@cba.com.au` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Program pengungkapan kerentanan yang diterbitkan sendiri. Laporan dikirim lewat email ke vulnerability@cba.com.au (tersedia kunci PGP). Halaman ini memuat daftar aktivitas riset yang dilarang dan menyatakan CommBank tidak melepaskan haknya; mereka berterima kasih tetapi tidak memberi kompensasi.
 
 - [**Finder**](https://www.finder.com.au/vulnerability-disclosure-policy) · `security@finder.com` · **Safe harbor:** Belum diketahui
   Kebijakan pengungkapan kerentanan situs perbandingan Australia Finder. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -145,25 +154,29 @@
 
   </details>
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Cricket Australia**](https://www.cricket.com.au/vulnerability-disclosure-program) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Register pengakuan publik (38 nama, peneliti internasional terbukti); program tidak mengizinkan pengujian aktif; laporkan temuan insidental saja atau minta izin tertulis dulu; ack ≤5 hari kerja.
 - [**Education Services Australia**](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) (EN) - Temuan non-invasif saja; tidak ada safe harbor formal.
+- [**TPG Telecom**](https://www.tpgtelecom.com.au/) (`vulnerability@tpgtelecom.com.au`, EN) - Saluran pasif: TPG Telecom menerbitkan security.txt sesuai RFC 9116 di tpgtelecom.com.au/.well-known/security.txt (terverifikasi aktif, berlaku hingga 2027-01-01) dengan kontak keamanan vulnerability@tpgtelecom.com.au. Tidak ada tautan kebijakan publik atau teks safe harbor di dalamnya.
+- [**Westpac**](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) (`VulnDisclosure@westpac.com.au`, EN) - Halaman pengungkapan bertanggung jawab di situs Westpac sendiri. Masalah teknis dapat dikirim ke VulnDisclosure@westpac.com.au atau melalui formulir pengungkapan kerentanan yang ditautkan (dikelola di Bugcrowd). Halaman ini tidak memuat pernyataan safe harbor dan tidak menyebut imbalan.
 
-## Universitas & institusi (2)
+## Universitas & institusi (4)
 
 - [**Museum of Australian Democracy**](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta.
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Macquarie University**](https://policies.mq.edu.au/document/view.php?id=414) (EN) - Izin dulu.
+- [**Southern Cross University**](https://scu.edu.au/.well-known/security.txt) (`csec-reports+bugbounty@scu.edu.au`, EN) - Southern Cross University menerbitkan security.txt RFC 9116 yang ditandatangani PGP, mengarahkan laporan ke csec-reports+bugbounty@scu.edu.au. Tidak ada halaman kebijakan publik yang dirujuk dalam berkas tersebut.
+- [**The University of Western Australia (UWA)**](https://www.uwa.edu.au/.well-known/security.txt) (`hostmaster@uwa.edu.au`, EN) - security.txt UWA mencantumkan hostmaster@uwa.edu.au, nomor telepon, dan halaman keamanan siber sebagai kontak. Tautan Policy-nya mengarah ke perpustakaan kebijakan umum universitas, bukan VDP khusus.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -1,5 +1,45 @@
 [
   {
+    "id": "uz-beeline-unitel",
+    "name": "Beeline Uzbekistan (LLC Unitel)",
+    "country_code": "UZ",
+    "category": "company",
+    "official_url": "https://beeline.uz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersecurity@beeline.uz",
+    "securitytxt_url": "https://beeline.uz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "beeline.uz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "UZ",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "LLC Unitel publishes an RFC 9116 security.txt for beeline.uz with the contact cybersecurity@beeline.uz and preferred languages ru, uz and en. No separate policy page, reward or recognition scheme is published.",
+      "id": "LLC Unitel menerbitkan security.txt RFC 9116 untuk beeline.uz dengan kontak cybersecurity@beeline.uz dan bahasa pilihan ru, uz, dan en. Tidak ada halaman kebijakan terpisah, skema imbalan, atau pengakuan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "uz-birinchi-shop",
     "name": "Birinchi Shop",
     "country_code": "UZ",
@@ -77,6 +117,47 @@
     }
   },
   {
+    "id": "uz-cert-cbu",
+    "name": "CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)",
+    "country_code": "UZ",
+    "category": "national_government",
+    "official_url": "https://cbu.uz/en/cert/about/",
+    "policy_url": null,
+    "contact_url": "https://cert.cbu.uz/report",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cbu.uz",
+      "cert.cbu.uz"
+    ],
+    "channels": [
+      "portal",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "UZ",
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT-CBU was founded in July 2021 under the Central Bank of Uzbekistan to handle cybersecurity for payment system operators, credit and payment organizations. UZCERT's official Q&A lists its report form at cert.cbu.uz/report and phone +998 (71) 232-10-13; the report form could not be opened from this network (connection reset), so safe harbor is unknown. The Central Bank page gives the CERT phone 71-212-60-88.",
+      "id": "CERT-CBU didirikan pada Juli 2021 di bawah Bank Sentral Uzbekistan untuk menangani keamanan siber operator sistem pembayaran serta organisasi kredit dan pembayaran. Halaman tanya-jawab resmi UZCERT mencantumkan formulir laporannya di cert.cbu.uz/report dan telepon +998 (71) 232-10-13; formulir tersebut tidak dapat dibuka dari jaringan ini (koneksi terputus), sehingga safe harbor tidak diketahui. Halaman Bank Sentral mencantumkan telepon CERT 71-212-60-88."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "uz-eywa-responsible-disclosure-policy-alcyone-technologies",
     "name": "EYWA Responsible Disclosure Policy (Alcyone Technologies)",
     "country_code": "UZ",
@@ -115,6 +196,44 @@
       "en": "Policy edition 2026-04-01. Scope: eywa.uz and owned subdomains, web app, public APIs, mobile and Telegram clients, inference infrastructure; third-party integrations and customer systems excluded. Reports to security@eywa.uz. Safe harbor in section 8: no civil or other legal action for good-faith compliance, with exclusions for illegal acts, excess personal-data handling, extortion, DoS and premature public disclosure. Discretionary rewards only until a public bounty launches.",
       "id": "Edisi kebijakan 2026-04-01. Cakupan: eywa.uz dan subdomain miliknya, aplikasi web, API publik, klien seluler dan Telegram, infrastruktur inferensi; integrasi pihak ketiga dan sistem pelanggan dikecualikan. Laporan ke security@eywa.uz. Safe harbor di bagian 8: tidak ada gugatan perdata atau tindakan hukum lain bagi kepatuhan beriktikad baik, dengan pengecualian tindakan ilegal, penanganan data pribadi berlebihan, pemerasan, DoS, dan pengungkapan publik dini. Hadiah hanya diskresioner sampai bounty publik diluncurkan."
     }
+  },
+  {
+    "id": "uz-payme",
+    "name": "Payme",
+    "country_code": "UZ",
+    "category": "company",
+    "official_url": "https://payme.uz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@payme.uz",
+    "securitytxt_url": "https://payme.uz/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "payme.uz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Payme publishes a short security.txt at /security.txt (not the standard well-known path) asking researchers to report security issues to info@payme.uz. The file has no Expires field, so it is not fully RFC 9116 compliant. No policy, reward or recognition scheme is published.",
+      "id": "Payme menerbitkan security.txt singkat di /security.txt (bukan jalur well-known standar) yang meminta peneliti melaporkan masalah keamanan ke info@payme.uz. Berkas ini tidak memiliki kolom Expires sehingga belum sepenuhnya sesuai RFC 9116. Tidak ada kebijakan, imbalan, atau skema pengakuan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "uz-turan-security-turansec-cna-vulnerability-disclosure-policy",

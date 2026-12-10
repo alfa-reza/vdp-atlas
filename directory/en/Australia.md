@@ -2,19 +2,25 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**30 active VDPs/bounties** · **4 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (20)](#companies--platforms-20) · [Universities & institutions (2)](#universities--institutions-2)
+**32 active VDPs/bounties** · **11 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (23)](#companies--platforms-23) · [Universities & institutions (4)](#universities--institutions-4)
 
-## National government (2)
+## National government (6)
 
 - [**Department of Health, Disability and Ageing**](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Open to international researchers. Department policy invites researchers to share findings on department/public credit systems accessed lawfully; reports via the ACSC form; public finder-credit list (30+ names, many international); no compensation; ⚠️ health-public credit services; minimal PoC.
 
-### Passive reporting channels (1)
+- [**Department of Home Affairs (Australia)**](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/vulnerability-disclosure-program) · `VulnerabilityDisclosure@homeaffairs.gov.au` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  Department of Home Affairs Vulnerability Disclosure Program: email VulnerabilityDisclosure@homeaffairs.gov.au. The department does not pay for reports and publishes acknowledgements with permission. The security.txt Expires date had passed at the time of research but the VDP page is live.
+
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**ASD/ACSC**](https://www.cyber.gov.au/report-a-vulnerability) (EN) - Formal CVD intake: ASD's ACSC accepts reports of not-yet-public vulnerabilities (high-impact, critical-infrastructure, and major business/government systems) through a secure reporting process and coordinates disclosure with vendors; no safe harbor, testing scope, or public credit promised on the program page.
+- [**Australian Securities and Investments Commission (ASIC)**](https://www.asic.gov.au/about-asic/dealing-with-asic/vulnerability-disclosure-program) (`vulnerability.disclosures@asic.gov.au`, EN) - ASIC's Vulnerability Disclosure Program accepts reports by email at vulnerability.disclosures@asic.gov.au. No compensation is offered; ASIC publishes reporter names or aliases on request. Scope includes asic.gov.au, moneysmart.gov.au and other ASIC services.
+- [**Department of the Treasury (Australia)**](https://treasury.gov.au/.well-known/security.txt) (`itsecurity@treasury.gov.au`, EN) - Australian Government Treasury security.txt gives itsecurity@treasury.gov.au as the contact. The Expires date (2026-06-30) had passed at the time of research, so the contact may be stale.
+- [**Services Australia (myGov, Centrelink, Medicare, Child Support)**](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) (`public.disclosure@servicesaustralia.gov.au`, EN) - Cyber Security System Risk Disclosure Policy for Centrelink, Medicare, Child Support and myGov. Reports go to public.disclosure@servicesaustralia.gov.au; the page promises acknowledgement within 5 business days, a reply within 21 business days if the risk is confirmed, optional public credit, and states that no compensation is provided. **Restriction:** The policy does not allow testing of Services Australia systems. Potential risks are to be reported by email without testing or trying to access systems..
 
 ## Subnational governments (10)
 
@@ -58,7 +64,7 @@
 - [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Open to international researchers. Finder credit; ack ≤5 days; broad transport scope.
 
-## Companies & platforms (20)
+## Companies & platforms (23)
 
 - [**Ausgrid**](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program) · **Safe harbor:** None · EN
   Electricity distribution network operator (NSW). Physical access, data exfiltration, social engineering and DoS prohibited. Employees and engaged contractors are excluded from participating. No participant limit for the public.
@@ -92,6 +98,9 @@
 
 - [**Bupa Australia**](https://www.bupa.com.au/help/privacy-and-security-trust-centre) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. Bugcrowd HoF; no monetary reward; strict non-disclosure; ⚠️ health data.
+
+- [**Commonwealth Bank of Australia (CommBank)**](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) · `vulnerability@cba.com.au` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  Self-published vulnerability disclosure program. Reports go by email to vulnerability@cba.com.au (PGP key available). The page lists prohibited research activities and states CommBank does not waive any rights; it offers thanks but no compensation.
 
 - [**Finder**](https://www.finder.com.au/vulnerability-disclosure-policy) · `security@finder.com` · **Safe harbor:** Unknown
   Australian comparison site Finder vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -145,25 +154,29 @@
 
   </details>
 
-### Passive reporting channels (2)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Cricket Australia**](https://www.cricket.com.au/vulnerability-disclosure-program) (EN) - ⚠️ Testing prohibited; passive/incidental findings only. Public acknowledgement register (38 names, international researchers proven); program does not authorize active testing; report incidental findings only, or get written permission first; ack ≤5 workdays.
 - [**Education Services Australia**](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) (EN) - Non-invasive findings only; no formal safe harbor.
+- [**TPG Telecom**](https://www.tpgtelecom.com.au/) (`vulnerability@tpgtelecom.com.au`, EN) - Passive channel: TPG Telecom publishes an RFC 9116 security.txt at tpgtelecom.com.au/.well-known/security.txt (verified live, expires 2027-01-01) with the security contact vulnerability@tpgtelecom.com.au. No public policy or safe-harbor text is linked from it.
+- [**Westpac**](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) (`VulnDisclosure@westpac.com.au`, EN) - Responsible disclosure page on Westpac's own site. Technical issues can be sent to VulnDisclosure@westpac.com.au or through the linked vulnerability disclosure form (hosted on Bugcrowd). The page gives no safe-harbor statement and does not mention rewards.
 
-## Universities & institutions (2)
+## Universities & institutions (4)
 
 - [**Museum of Australian Democracy**](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Museum at Old Parliament House, Canberra. Covers systems it owns and third-party services used as part of its services; no automated scanners, no reverse engineering, no data exfiltration. Initial response within 4 business days. No participant limit.
 
-### Passive reporting channels (1)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Macquarie University**](https://policies.mq.edu.au/document/view.php?id=414) (EN) - Permission first.
+- [**Southern Cross University**](https://scu.edu.au/.well-known/security.txt) (`csec-reports+bugbounty@scu.edu.au`, EN) - Southern Cross University publishes an RFC 9116 security.txt signed with PGP, directing reports to csec-reports+bugbounty@scu.edu.au. No public policy page is referenced in the file.
+- [**The University of Western Australia (UWA)**](https://www.uwa.edu.au/.well-known/security.txt) (`hostmaster@uwa.edu.au`, EN) - UWA's security.txt lists hostmaster@uwa.edu.au, a phone number and a cyber security page as contacts. Its Policy link points to the university's generic policy library, not a dedicated VDP.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

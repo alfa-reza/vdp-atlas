@@ -1,5 +1,84 @@
 [
   {
+    "id": "kz-ardfm-kz-fincert",
+    "name": "KZ-FinCERT (Agency for Regulation and Development of the Financial Market)",
+    "country_code": "KZ",
+    "category": "national_government",
+    "official_url": "https://www.gov.kz/org/ardfm/activities/15506?lang=en",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cyberalarm@finreg.kz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "finreg.kz",
+      "gov.kz"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.",
+      "id": "Departemen Informasi dan Keamanan Siber dari Badan Regulasi dan Pengembangan Pasar Keuangan menjalankan KZ-FinCERT untuk sektor keuangan Kazakhstan. Halaman resminya mencantumkan e-mail kontak cyberalarm@finreg.kz dan telepon +7 (727) 237-10-28. Tidak ditemukan VDP publik, imbalan, atau pernyataan safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "kz-beeline-kar-tel",
+    "name": "Beeline Kazakhstan (KaR-Tel LLP)",
+    "country_code": "KZ",
+    "category": "company",
+    "official_url": "https://beeline.kz/",
+    "policy_url": "https://beeline.kz/binaries/content/assets/example/responsible-disclosure-policy.pdf",
+    "contact_url": null,
+    "contact_email": "security@beeline.kz",
+    "securitytxt_url": "https://beeline.kz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "beeline.kz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Beeline will not take legal action against users for disclosing vulnerabilities where the following rules have been complied with in the disclosure.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters.",
+      "id": "KaR-Tel LLP mengoperasikan merek Beeline di Kazakhstan. security.txt miliknya mengarah ke kebijakan pengungkapan bertanggung jawab yang menerima laporan di security@beeline.kz, menyatakan tidak akan menempuh jalur hukum bila aturan dipatuhi, tidak memberikan imbalan uang, dan berterima kasih kepada pelapor sebelumnya."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "kz-freedom-bank-kazakhstan-vulnerability-reporting-policy",
     "name": "Freedom Bank Kazakhstan Vulnerability Reporting Policy",
     "country_code": "KZ",

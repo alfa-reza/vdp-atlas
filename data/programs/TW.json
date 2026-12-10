@@ -112,6 +112,44 @@
     }
   },
   {
+    "id": "tw-fisac",
+    "name": "Financial Information Sharing and Analysis Center (F-ISAC Taiwan)",
+    "country_code": "TW",
+    "category": "national_government",
+    "official_url": "https://www.fisac.tw/",
+    "policy_url": null,
+    "contact_url": "https://www.fisac.tw/ORG/QueryOrgIntroduce/Query",
+    "contact_email": "notice@fisac.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fisac.tw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw.",
+      "id": "Didirikan oleh Komisi Pengawas Keuangan Taiwan pada 2017, F-ISAC berbagi intelijen ancaman siber dengan lembaga keuangan anggota dari sektor perbankan, sekuritas, dan asuransi. Kontak publiknya service@fisac.tw dan kotak surat berbagi intelijen/pelaporan notice@fisac.tw."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "tw-hitcon-zeroday",
     "name": "HITCON ZeroDay",
     "country_code": "TW",
@@ -147,6 +185,43 @@
     "notes": {
       "en": "trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition",
       "id": "perantara tepercaya situs pemerintah termasuk kota; publikasi terbuka + ID ZD-xxxx; kompetisi tinggi"
+    }
+  },
+  {
+    "id": "tw-htc",
+    "name": "HTC",
+    "country_code": "TW",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.htc.com/us/terms/product-security/",
+    "policy_url": "https://www.htc.com/us/terms/product-security/",
+    "contact_url": null,
+    "contact_email": "security@htc.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "htc.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Taiwanese consumer electronics maker with a product security page.",
+      "id": "Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk."
     }
   },
   {
@@ -258,6 +333,80 @@
     "notes": {
       "en": "Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit",
       "id": "halaman Acknowledgements + buletin bulanan mencantumkan sumber laporan (mayoritas External); halaman kebijakan disclosure belum terverifikasi; kompetisi tinggi dan hambatan riset chipset besar; prioritas rendah untuk kredit publik awal"
+    }
+  },
+  {
+    "id": "tw-ntu-information-security-center",
+    "name": "NTU Information Security Center (臺大資訊安全中心)",
+    "country_code": "TW",
+    "category": "university",
+    "official_url": "https://cert.ntu.edu.tw/",
+    "policy_url": "https://isms.ntu.edu.tw/notification.html",
+    "contact_url": "https://isms.ntu.edu.tw/notification.html",
+    "contact_email": "security@ntu.edu.tw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ntu.edu.tw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Taiwan University's Information Security Center lists security@ntu.edu.tw and abuse@ntu.edu.tw plus a phone number for security incident reports. The isms.ntu.edu.tw page documents the reporting procedure via scyteam@ntu.edu.tw. No VDP policy or safe harbor statement was found.",
+      "id": "Pusat Keamanan Informasi Universitas Nasional Taiwan mencantumkan security@ntu.edu.tw dan abuse@ntu.edu.tw beserta nomor telepon untuk pelaporan insiden keamanan. Halaman isms.ntu.edu.tw menjelaskan prosedur pelaporan melalui scyteam@ntu.edu.tw. Tidak ditemukan kebijakan VDP maupun pernyataan safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "tw-synology",
+    "name": "Synology",
+    "country_code": "TW",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "policy_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "contact_url": null,
+    "contact_email": "bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "synology.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Taiwanese NAS and storage vendor with a security bounty program.",
+      "id": "Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan."
     }
   },
   {
@@ -408,80 +557,6 @@
     "notes": {
       "en": "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw",
       "id": "advisory keamanan publik; kredit pelapor belum terkonfirmasi; tanyakan saat melapor; eksplisit tanpa bug bounty/reward; laporan wajib Bahasa Inggris dan didemonstrasikan pada perangkat fisik dengan firmware terbaru (emulasi/analisis statis saja tidak dinilai); security@zyxel.com.tw"
-    }
-  },
-  {
-    "id": "tw-htc",
-    "name": "HTC",
-    "country_code": "TW",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.htc.com/us/terms/product-security/",
-    "policy_url": "https://www.htc.com/us/terms/product-security/",
-    "contact_url": null,
-    "contact_email": "security@htc.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "htc.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Taiwanese consumer electronics maker with a product security page.",
-      "id": "Produsen elektronik konsumen asal Taiwan dengan halaman keamanan produk."
-    }
-  },
-  {
-    "id": "tw-synology",
-    "name": "Synology",
-    "country_code": "TW",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
-    "policy_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
-    "contact_url": null,
-    "contact_email": "bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "synology.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Taiwanese NAS and storage vendor with a security bounty program.",
-      "id": "Vendor penyimpanan dan NAS asal Taiwan dengan program bounty keamanan."
     }
   }
 ]

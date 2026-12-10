@@ -2,18 +2,19 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (10)](#perusahaan--platform-10)
+**9 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (3)
 
 - [**TWCERT/CC Coordinated Vulnerability Disclosure**](https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html) · `cve@cert.org.tw` · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN/ZH
   Terbuka untuk peneliti internasional. Kredit CVE resmi (CNA sejak 2018) + publikasi Taiwan Vulnerability Note mencantumkan pelapor; publikasi ≤90 hari kalender; CVD produk saja; uji produk milik sendiri, situs pemerintah lewat HITCON ZeroDay; kerentanan situs web/SaaS tidak diterbitkan CVE.
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Financial Information Sharing and Analysis Center (F-ISAC Taiwan)**](https://www.fisac.tw/) (`notice@fisac.tw`, ZH/EN) - Didirikan oleh Komisi Pengawas Keuangan Taiwan pada 2017, F-ISAC berbagi intelijen ancaman siber dengan lembaga keuangan anggota dari sektor perbankan, sekuritas, dan asuransi. Kontak publiknya service@fisac.tw dan kotak surat berbagi intelijen/pelaporan notice@fisac.tw.
 - [**TANet CERT**](https://info.cert.tanet.edu.tw/) (`service@cert.tanet.edu.tw`) - CERT jaringan pendidikan yang meneruskan alert TWCERT/CC ke kampus; laporkan temuan situs kampus ke kampus terkait dan minta balasan tertulis.
 
 ## Pemerintah daerah (1)
@@ -62,6 +63,15 @@
 - [**D-Link Security**](http://securityadvisories.dlink.com/security/) (`security@dlink.com`, EN) - Advisory dengan referensi pelapor/CVE (pola lama); kanal lemah, halaman kebijakan terkini belum terverifikasi; lebih baik laporkan kerentanan produk D-Link via TWCERT/CC untuk kredit CVE/TVN.
 - [**ZyTemp / Radiant Innovation**](https://www.zytemp.com/support/security/) (`inbound-psirt-v26@radiantek.com.tw`, EN) - Pengakuan tidak dinyatakan; cakupan mencakup websites + products + services sehingga temuan web tanpa perangkat keras; program ramping/tampak baru, kompetisi sangat rendah.
 - [**Zyxel PSIRT**](https://www.zyxel.com/global/en/support/security-psirt-policy) (`security@zyxel.com.tw`, EN) - Advisory keamanan publik; kredit pelapor belum terkonfirmasi; tanyakan saat melapor; eksplisit tanpa bug bounty/reward; laporan wajib Bahasa Inggris dan didemonstrasikan pada perangkat fisik dengan firmware terbaru (emulasi/analisis statis saja tidak dinilai)
+
+## Universitas & institusi (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**NTU Information Security Center (臺大資訊安全中心)**](https://cert.ntu.edu.tw/) (`security@ntu.edu.tw`, ZH) - Pusat Keamanan Informasi Universitas Nasional Taiwan mencantumkan security@ntu.edu.tw dan abuse@ntu.edu.tw beserta nomor telepon untuk pelaporan insiden keamanan. Halaman isms.ntu.edu.tw menjelaskan prosedur pelaporan melalui scyteam@ntu.edu.tw. Tidak ditemukan kebijakan VDP maupun pernyataan safe harbor.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

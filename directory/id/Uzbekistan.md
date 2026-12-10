@@ -2,18 +2,19 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (4)](#perusahaan--platform-4)
+**4 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (6)](#perusahaan--platform-6)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)**](https://cbu.uz/en/cert/about/) (UZ/RU/EN) - CERT-CBU didirikan pada Juli 2021 di bawah Bank Sentral Uzbekistan untuk menangani keamanan siber operator sistem pembayaran serta organisasi kredit dan pembayaran. Halaman tanya-jawab resmi UZCERT mencantumkan formulir laporannya di cert.cbu.uz/report dan telepon +998 (71) 232-10-13; formulir tersebut tidak dapat dibuka dari jaringan ini (koneksi terputus), sehingga safe harbor tidak diketahui. Halaman Bank Sentral mencantumkan telepon CERT 71-212-60-88.
 - [**UZCERT**](https://uzcert.uz/) (`info@uzcert.uz`) - Kanal temuan pasif saja.
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (6)
 
 - [**Birinchi Shop**](https://birinchishop.uz/en/vulnerability-disclosure) · **Safe harbor:** Eksplisit · EN/RU/UZ
   Tanpa Hall of Fame yang dijanjikan; respons SLA tertulis adalah buktinya; akui ≤3 hari, penilaian ≤10 hari; cakupan: web, /api/v1, server MCP, OAuth, aplikasi Android, bot Telegram (@birinchishop_support); eksplisit tanpa bounty berbayar; ⚠️ jangan pernah membuat pesanan sungguhan (call center menelepon orang asli)
@@ -41,6 +42,14 @@
 
 - [**Turan Security (TuranSec) CNA Vulnerability Disclosure Policy**](https://cve.turansec.uz/disclosure) · `security@turansec.uz` · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Ucapan terima kasih · EN
   CNA riset di bawah CVE Program (CNA Rules v4.1). Laporan ke security@turansec.uz atau formulir https://cve.turansec.uz/submit; kunci PGP dipublikasikan. Cakupan terbatas pada kerentanan dari riset independen TuranSec sendiri. Memberi ID CVE dan menerbitkan advisory di https://cve.turansec.uz/cve. Tidak ditemukan hadiah atau pernyataan safe harbor.
+
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Beeline Uzbekistan (LLC Unitel)**](https://beeline.uz/) (`cybersecurity@beeline.uz`, RU/UZ/EN) - LLC Unitel menerbitkan security.txt RFC 9116 untuk beeline.uz dengan kontak cybersecurity@beeline.uz dan bahasa pilihan ru, uz, dan en. Tidak ada halaman kebijakan terpisah, skema imbalan, atau pengakuan yang dipublikasikan.
+- [**Payme**](https://payme.uz/) (`info@payme.uz`, EN) - Payme menerbitkan security.txt singkat di /security.txt (bukan jalur well-known standar) yang meminta peneliti melaporkan masalah keamanan ke info@payme.uz. Berkas ini tidak memiliki kolom Expires sehingga belum sepenuhnya sesuai RFC 9116. Tidak ada kebijakan, imbalan, atau skema pengakuan yang dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
