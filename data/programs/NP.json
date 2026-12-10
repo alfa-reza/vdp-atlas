@@ -39,6 +39,46 @@
     }
   },
   {
+    "id": "np-ganga-offensive-ops-vdp",
+    "name": "GANGA Offensive Ops",
+    "country_code": "NP",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.gangaoffensiveops.com.np/",
+    "policy_url": "https://www.gangaoffensiveops.com.np/bug-report/",
+    "contact_url": "https://www.gangaoffensiveops.com.np/bug-report/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gangaoffensiveops.com.np"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Good-faith research within program scope is legally protected under ISO/IEC 29147 coordinated disclosure.",
+    "recognition": [
+      "leaderboard"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "Platform credit bounties (CR), up to 2,000 CR; no cash stated.",
+      "id": "Hadiah kredit platform (CR), hingga 2.000 CR; tidak disebutkan pembayaran tunai."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "22 in-scope assets; anonymous public intake without authentication; ISO/IEC 29147 aligned.",
+      "id": "22 aset dalam cakupan; pengiriman publik anonim tanpa autentikasi; selaras ISO/IEC 29147."
+    }
+  },
+  {
     "id": "np-ip-sewa",
     "name": "IP Sewa",
     "country_code": "NP",
@@ -265,6 +305,44 @@
       "id": "Halaman pengungkapan keamanan dan formulir laporan di portal deklarasi aset Pemerintah Nepal, dilengkapi security.txt. Kebijakan berbahasa Nepal menyatakan tidak ada tindakan hukum terhadap riset dengan niat baik, meminta agar data pribadi tidak dilihat atau diubah, dan sistem tidak diganggu. Email: security@nvc.gov.np."
     },
     "program_type": "active"
+  },
+  {
+    "id": "np-npcert-incident-report",
+    "name": "NPCERT (Information Security Response Team Nepal)",
+    "country_code": "NP",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://npcert.org/",
+    "policy_url": null,
+    "contact_url": "https://npcert.org/report",
+    "contact_email": "info@npcert.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "npcert.org"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Non-profit CERT-style team; incident reports are filed through an osTicket support system.",
+      "id": "Tim bergaya CERT nirlaba; laporan insiden diajukan melalui sistem dukungan osTicket."
+    }
   },
   {
     "id": "np-stockyatra",

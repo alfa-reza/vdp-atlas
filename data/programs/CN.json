@@ -1,5 +1,80 @@
 [
   {
+    "id": "cn-cncert-cc",
+    "name": "CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)",
+    "country_code": "CN",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm",
+    "policy_url": null,
+    "contact_url": "https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm",
+    "contact_email": "cncert@cert.org.cn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.org.cn"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CERT contact page with Chinese and English phone lines, fax and email for reporting cybersecurity incidents.",
+      "id": "Halaman kontak CERT nasional dengan saluran telepon Tiongkok dan Inggris, faks, dan email untuk melaporkan insiden keamanan siber."
+    }
+  },
+  {
+    "id": "cn-guangdong-cncert-branch",
+    "name": "CNCERT Guangdong Branch (广东分中心)",
+    "country_code": "CN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm",
+    "policy_url": null,
+    "contact_url": "https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm",
+    "contact_email": "gd@cert.org.cn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Guangdong branch of CNCERT; phone 020-85651919, fax 020-85557770 and email published in the CNCERT branch contact directory.",
+      "id": "Cabang CNCERT Guangdong; telepon 020-85651919, faks 020-85557770, dan email dipublikasikan di direktori kontak cabang CNCERT."
+    }
+  },
+  {
     "id": "cn-meituan",
     "name": "Meituan",
     "country_code": "CN",

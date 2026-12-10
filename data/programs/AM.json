@@ -35,5 +35,82 @@
       "en": "no recognition promised; cert@am-cert.am; FIRST/TF-CSIRT-accredited, critical-infrastructure constituency; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; cert@am-cert.am; terakreditasi FIRST/TF-CSIRT, konstituensi infrastruktur kritis; kanal temuan pasif"
     }
+  },
+  {
+    "id": "am-keri-responsible-disclosure",
+    "name": "KERI",
+    "country_code": "AM",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://keri.am/",
+    "policy_url": "https://keri.am/en/security",
+    "contact_url": null,
+    "contact_email": "security@keri.am",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "keri.am"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Food delivery platform; short responsible-disclosure note asks reporters not to publish personal data or secrets. No safe-harbor statement.",
+      "id": "Platform pesan antar makanan; catatan pengungkapan bertanggung jawab singkat meminta pelapor tidak mempublikasikan data pribadi atau rahasia. Tidak ada pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "am-stp-securitytxt",
+    "name": "STP",
+    "country_code": "AM",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://stp.am/",
+    "policy_url": "https://stp.am/trust/",
+    "contact_url": "https://stp.am/contact/",
+    "contact_email": "website@stp.am",
+    "securitytxt_url": "https://stp.am/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stp.am"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HY",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt invites reports; the trust page describes security practice but sets no testing rules or safe harbor.",
+      "id": "security.txt mengundang laporan; halaman trust menjelaskan praktik keamanan tetapi tidak menetapkan aturan pengujian atau safe harbor."
+    }
   }
 ]

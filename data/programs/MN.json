@@ -1,5 +1,43 @@
 [
   {
+    "id": "mn-dreamon-vulnerability-disclosure",
+    "name": "DreamOn",
+    "country_code": "MN",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://dreamon.mn/",
+    "policy_url": "https://dream.mn/compliance",
+    "contact_url": null,
+    "contact_email": "security@dreamon.mn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dream.mn",
+      "dreamon.mn"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Compliance page invites responsible disclosure to security@dreamon.mn; acknowledges within one business day and aims to triage within five. No safe-harbor pledge.",
+      "id": "Halaman kepatuhan mengundang pengungkapan bertanggung jawab ke security@dreamon.mn; konfirmasi dalam satu hari kerja dan triase dalam lima hari. Tidak ada janji safe harbor."
+    }
+  },
+  {
     "id": "mn-mncert-cc-mongolia",
     "name": "MNCERT/CC (Mongolia)",
     "country_code": "MN",

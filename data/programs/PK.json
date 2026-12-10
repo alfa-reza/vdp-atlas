@@ -37,6 +37,43 @@
     }
   },
   {
+    "id": "pk-meri-pharmacy-vdp",
+    "name": "Meri Pharmacy",
+    "country_code": "PK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://meripharmacy.pk/",
+    "policy_url": "https://meripharmacy.pk/pages/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "contact@meripharmacy.pk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meripharmacy.pk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Meri Pharmacy will not initiate or recommend legal action related to your research.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope limited to meripharmacy.pk web properties; DoS, social engineering and physical testing are not authorised. No bounty is offered.",
+      "id": "Cakupan terbatas pada properti web meripharmacy.pk; DoS, rekayasa sosial, dan pengujian fisik tidak diizinkan. Tidak ada bounty."
+    }
+  },
+  {
     "id": "pk-nayapay-responsible-disclosure",
     "name": "NayaPay Responsible Disclosure Program",
     "country_code": "PK",
@@ -263,6 +300,47 @@
       "id": "CERT sektoral yang dijalankan Pakistan Telecommunication Authority untuk sektor telekomunikasi. Insiden dapat dilaporkan melalui email cert@pta.gov.pk atau telepon; tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau imbalan yang dipublikasikan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "pk-rozee-vdp",
+    "name": "ROZEE.PK",
+    "country_code": "PK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.rozee.pk/",
+    "policy_url": "https://www.rozee.pk/bug-bounty",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@rozee.pk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rozee.pk"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "However, if you observe the rules while reporting vulnerabilities, we'll not report your offence to the authorities or submit a claim.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Rs. 1,000 to Rs. 30,000 per security bug; amount not fixed in advance.",
+      "id": "Rs. 1.000 hingga Rs. 30.000 per bug keamanan; jumlahnya tidak ditetapkan di muka."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Page states the public prosecutor's office, not ROZEE.PK, decides on prosecution, so the no-action promise is limited.",
+      "id": "Halaman menyatakan kantor jaksa penuntut umum, bukan ROZEE.PK, yang memutuskan penuntutan, sehingga janji tidak menempuh hukum bersifat terbatas."
+    }
   },
   {
     "id": "pk-scatter-instruments",

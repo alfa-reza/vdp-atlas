@@ -457,6 +457,43 @@
     }
   },
   {
+    "id": "id-bandarlampungkota-csirt",
+    "name": "BandarLampung-CSIRT (Pemerintah Kota Bandar Lampung)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.bandarlampungkota.go.id/",
+    "policy_url": null,
+    "contact_url": "https://helpdesk.bandarlampungkota.go.id/lapor/aduan-siber",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bandarlampungkota.go.id"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Incident-response team of the Bandar Lampung city government. Cyber incident reports are accepted through the city helpdesk form; the site publishes an RFC 2350 team profile. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Tim tanggap insiden siber Pemerintah Kota Bandar Lampung. Laporan insiden siber diterima melalui formulir helpdesk kota; situs menyediakan profil tim RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang dipublikasikan."
+    }
+  },
+  {
     "id": "id-bandungkota-csirt",
     "name": "BandungKota-CSIRT",
     "country_code": "ID",
@@ -530,6 +567,44 @@
       "id": "Helpdesk CSIRT-Bjm untuk Banjarmasin menerima laporan insiden siber melalui formulir web tamu. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "id-banjarnegarakab-csirt",
+    "name": "BanjarnegaraKab-CSIRT (Pemerintah Kabupaten Banjarnegara)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.banjarnegarakab.go.id/",
+    "policy_url": null,
+    "contact_url": "https://aduan-csirt.banjarnegarakab.go.id/",
+    "contact_email": "csirt@banjarnegarakab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "banjarnegarakab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of the Banjarnegara regency government (Central Java), established by Regent decision in 2023. Incident reports go to the aduan-csirt portal or csirt@banjarnegarakab.go.id; an RFC 2350 profile and PGP key are published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Pemerintah Kabupaten Banjarnegara (Jawa Tengah), dibentuk melalui keputusan Bupati tahun 2023. Laporan insiden melalui portal aduan-csirt atau csirt@banjarnegarakab.go.id; tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
   },
   {
     "id": "id-bank-jatim-csirt",
@@ -715,6 +790,43 @@
     "notes": {
       "en": "Banten provincial CSIRT incident-reporting channel (helpdesk portal, csirt@ and abuse@ emails). Passive channel; no public VDP found.",
       "id": "Kanal pelaporan insiden CSIRT Provinsi Banten (portal helpdesk, email csirt@ dan abuse@). Kanal pasif; tidak ditemukan VDP publik."
+    }
+  },
+  {
+    "id": "id-bantulkab-csirt",
+    "name": "BANTUL-CSIRT (Pemerintah Kabupaten Bantul)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.bantulkab.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bantulkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bantulkab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Bantul regency (Yogyakarta Special Region). Security incident contact is csirt@bantulkab.go.id (phone 0274-367509). The site publishes an RFC 2350 document, a PGP public key and a security assessment SOP. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Bantul (DIY). Kontak insiden keamanan: csirt@bantulkab.go.id (telepon 0274-367509). Situs menyediakan dokumen RFC 2350, kunci publik PGP dan SOP asesmen keamanan. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {
@@ -1255,6 +1367,44 @@
     "program_type": "passive"
   },
   {
+    "id": "id-bojonegorokab-csirt",
+    "name": "CSIRT Bojonegoro (Pemerintah Kabupaten Bojonegoro)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.bojonegorokab.go.id/",
+    "policy_url": "https://csirt.bojonegorokab.go.id/rfc2350",
+    "contact_url": "https://csirt.bojonegorokab.go.id/incident",
+    "contact_email": "ttis@bojonegorokab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bojonegorokab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Bojonegoro regency (East Java). Cyber incident reports can be filed through the incident form or ttis@bojonegorokab.go.id; the team also runs a 24/7 emergency line (0353) 881826 and publishes an RFC 2350 profile. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Bojonegoro (Jawa Timur). Laporan insiden siber melalui formulir insiden atau ttis@bojonegorokab.go.id; tim juga menyediakan saluran darurat 24/7 (0353) 881826 dan profil RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-bolmongkab-csirt",
     "name": "BolmongKab-CSIRT",
     "country_code": "ID",
@@ -1327,6 +1477,43 @@
       "id": "Bondowoso-CSIRT melayani Kabupaten Bondowoso; kontak csirt@bondowosokab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "id-boyolalikab-csirt",
+    "name": "BoyolaliKab-CSIRT (Pemerintah Kabupaten Boyolali)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.boyolali.go.id/",
+    "policy_url": "https://csirt.boyolali.go.id/file",
+    "contact_url": "https://csirt.boyolali.go.id/submission",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.boyolali.go.id/storage/public-key/BoyolaliKab-CSIRT-pgp-public-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "boyolali.go.id"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Boyolali regency (Central Java). Incident reports are submitted through the online submission form; the site publishes an RFC 2350 document and PGP key. The contact email is obfuscated on the page. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Boyolali (Jawa Tengah). Laporan insiden dikirim melalui formulir submission daring; situs menyediakan dokumen RFC 2350 dan kunci PGP. Email kontak disamarkan pada halaman. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
   },
   {
     "id": "id-bpk-csirt",
@@ -1715,6 +1902,44 @@
     "notes": {
       "en": "bounty suspended; responsible disclosure to security@bukalapak.com still accepted; ⚠️ account-holder testing only",
       "id": "bounty disuspend; responsible disclosure ke security@bukalapak.com tetap diterima; ⚠️ pengujian pemegang akun saja"
+    }
+  },
+  {
+    "id": "id-bulelengkab-csirt",
+    "name": "CSIRT Kabupaten Buleleng (Pemerintah Kabupaten Buleleng)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.bulelengkab.go.id/",
+    "policy_url": "https://csirt.bulelengkab.go.id/rfc2350",
+    "contact_url": "https://aduansiber.bulelengkab.go.id/",
+    "contact_email": "csirt@bulelengkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.bulelengkab.go.id/public_key_buleleng_csirt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bulelengkab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Buleleng regency (Bali), run by the Communication, Informatics, Encryption and Statistics Office. Incidents can be reported through the aduan siber portal, csirt@bulelengkab.go.id, WhatsApp +62 896-6786-7007 or phone (0362) 21146; an RFC 2350 profile and PGP key are published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Buleleng (Bali) di bawah Dinas Komunikasi, Informatika, Persandian dan Statistik. Insiden dapat dilaporkan melalui portal aduan siber, csirt@bulelengkab.go.id, WhatsApp +62 896-6786-7007 atau telepon (0362) 21146; tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {
@@ -2213,6 +2438,44 @@
     "program_type": "passive"
   },
   {
+    "id": "id-demakkab-csirt",
+    "name": "DemakKab-CSIRT (Pemerintah Kabupaten Demak)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.demakkab.go.id/",
+    "policy_url": null,
+    "contact_url": "https://tiket-csirt.demakkab.go.id",
+    "contact_email": "csirt@demakkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.demakkab.go.id/storage/public-key/DemakKab-CSIRT_0xFC0B3947_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "demakkab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Demak regency (Central Java), formed by Regent decision 555/133 of 2024. Incident reports go to the ticket portal or csirt@demakkab.go.id; the site publishes an RFC 2350 document and PGP key. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Demak (Jawa Tengah), dibentuk dengan Keputusan Bupati 555/133 tahun 2024. Laporan insiden melalui portal tiket atau csirt@demakkab.go.id; situs menyediakan dokumen RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-denpasar-csirt",
     "name": "Denpasar-CSIRT",
     "country_code": "ID",
@@ -2558,6 +2821,44 @@
     "notes": {
       "en": "Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is stated for registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.",
       "id": "Cakupan *.madiunkab.go.id. Peneliti wajib mendaftar dan mengikuti RoE/T&C; safe harbor dinyatakan untuk akun terdaftar yang melakukan pengujian etis dan non-destruktif. Rekognisi: poin reputasi, Hall of Fame, dan sertifikat bertanda tangan digital. Dasbor menampilkan 5 laporan terdokumentasi, 3 selesai, 9 peneliti terverifikasi. Tidak ada hadiah uang dan tidak ditemukan kebijakan berbahasa Inggris."
+    }
+  },
+  {
+    "id": "id-grobogankab-csirt",
+    "name": "GroboganKab-CSIRT (Pemerintah Kabupaten Grobogan)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.grobogan.go.id/",
+    "policy_url": "https://csirt.grobogan.go.id/file",
+    "contact_url": "http://lapor.csirt.grobogan.go.id/",
+    "contact_email": "csirt@grobogan.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grobogan.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Grobogan regency (Central Java). Incident reports via the lapor portal or csirt@grobogan.go.id (phone 0292-421059); RFC 2350 profile published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Grobogan (Jawa Tengah). Laporan insiden melalui portal lapor atau csirt@grobogan.go.id (telepon 0292-421059); tersedia profil RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {
@@ -4026,6 +4327,44 @@
     "program_type": "passive"
   },
   {
+    "id": "id-jogjakota-csirt",
+    "name": "Jogjakota-CSIRT (Pemerintah Kota Yogyakarta)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.jogjakota.go.id/",
+    "policy_url": "https://csirt.jogjakota.go.id/page/index/rfc2350",
+    "contact_url": "https://csirt.jogjakota.go.id/page/index/lapor-insiden",
+    "contact_email": "csirt@jogjakota.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jogjakota.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Yogyakarta city. Incident reports via the online form or csirt@jogjakota.go.id; RFC 2350 profile and incident-handling guide published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Pemerintah Kota Yogyakarta. Laporan insiden melalui formulir daring atau csirt@jogjakota.go.id; tersedia profil RFC 2350 dan panduan penanganan insiden. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-jogjaprovcsirt-yogyakarta",
     "name": "JogjaprovCSIRT, Yogyakarta",
     "country_code": "ID",
@@ -4060,6 +4399,43 @@
     "notes": {
       "en": "coordinated-disclosure contact",
       "id": "kontak coordinated disclosure"
+    }
+  },
+  {
+    "id": "id-jombangkab-csirt",
+    "name": "JombangKab-CSIRT (Pemerintah Kabupaten Jombang)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.jombangkab.go.id/",
+    "policy_url": "https://csirt.jombangkab.go.id/file",
+    "contact_url": "https://csirt.jombangkab.go.id/kontak",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.jombangkab.go.id/storage/public-key/jombangkab-publickey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "jombangkab.go.id"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Jombang regency (East Java), established by Regent decision. The site publishes an RFC 2350 profile, a contact page and a PGP key (0321-879913). The contact email is obfuscated on the page. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Jombang (Jawa Timur), ditetapkan dengan keputusan Bupati. Situs menyediakan profil RFC 2350, halaman kontak dan kunci PGP (0321-879913). Email kontak disamarkan pada halaman. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {
@@ -4785,6 +5161,44 @@
     "program_type": "passive"
   },
   {
+    "id": "id-kendalkab-csirt",
+    "name": "KendalKab-CSIRT (Pemerintah Kabupaten Kendal)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.kendalkab.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.kendalkab.go.id/lapor",
+    "contact_email": "csirt@kendalkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kendalkab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of the Kendal regency government. Reports of incidents or security gaps can be submitted by OPD system managers, civil servants, security practitioners and the general public through the ticket form or csirt@kendalkab.go.id. The FAQ states critical/high incidents are triaged within 1-2 hours.",
+      "id": "CSIRT Pemerintah Kabupaten Kendal. Laporan insiden atau celah keamanan dapat dikirim oleh pengelola sistem OPD, ASN, praktisi keamanan maupun masyarakat umum melalui formulir tiket atau csirt@kendalkab.go.id. FAQ menyatakan insiden kritis/tinggi ditriase dalam 1-2 jam."
+    }
+  },
+  {
     "id": "id-kepriprov-csirt",
     "name": "KepriProv-CSIRT",
     "country_code": "ID",
@@ -4906,6 +5320,44 @@
     "notes": {
       "en": "West Kotawaringin regency CSIRT incident-reporting channel. Incident reports must include an ID card photo/scan, evidence, chronology, and impact statement. Passive channel; no public VDP found.",
       "id": "Kanal pelaporan insiden CSIRT Kabupaten Kotawaringin Barat. Laporan insiden wajib menyertakan foto/scan kartu identitas, bukti, kronologi, dan pernyataan dampak. Kanal pasif; tidak ditemukan VDP publik."
+    }
+  },
+  {
+    "id": "id-kotimkab-csirt",
+    "name": "KOTIMKAB-CSIRT (Pemerintah Kabupaten Kotawaringin Timur)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.kotimkab.go.id/",
+    "policy_url": null,
+    "contact_url": "https://helpdesk.kotimkab.go.id",
+    "contact_email": "csirt@kotimkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.kotimkab.go.id/pgp",
+    "hall_of_fame_url": null,
+    "domains": [
+      "kotimkab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cyber incident response team of Kotawaringin Timur regency (Central Kalimantan). Incident reports are filed through the helpdesk ticket system or csirt@kotimkab.go.id; the site publishes an RFC 2350 profile and PGP key. A separate vulnerability disclosure policy page exists on the regency portal but could not be opened during verification.",
+      "id": "Tim tanggap insiden siber Kabupaten Kotawaringin Timur (Kalimantan Tengah). Laporan insiden melalui sistem tiket helpdesk atau csirt@kotimkab.go.id; situs menyediakan profil RFC 2350 dan kunci PGP. Halaman kebijakan pengungkapan kerentanan terpisah ada di portal kabupaten namun tidak dapat dibuka saat verifikasi."
     }
   },
   {
@@ -5177,6 +5629,43 @@
     }
   },
   {
+    "id": "id-lamongankab-csirt",
+    "name": "CSIRT Lamongan (Pemerintah Kabupaten Lamongan)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.lamongankab.go.id/",
+    "policy_url": "https://csirt.lamongankab.go.id/file",
+    "contact_url": null,
+    "contact_email": "csirt@lamongankab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.lamongankab.go.id/storage/public-key/public_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "lamongankab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Lamongan regency (East Java). Contact csirt@lamongankab.go.id (phone 0322-321168); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Lamongan (Jawa Timur). Kontak csirt@lamongankab.go.id (telepon 0322-321168); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-lampungprov-csirt",
     "name": "LampungProv-CSIRT",
     "country_code": "ID",
@@ -5403,6 +5892,44 @@
     "program_type": "passive"
   },
   {
+    "id": "id-madiunkota-csirt",
+    "name": "MadiunKota-CSIRT (Pemerintah Kota Madiun)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.madiunkota.go.id/",
+    "policy_url": "https://csirt.madiunkota.go.id/file",
+    "contact_url": "https://awaksigap.madiunkota.go.id",
+    "contact_email": "csirt@madiunkota.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.madiunkota.go.id/storage/public-key/madiunkotacsirtpublickey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "madiunkota.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Madiun city (East Java). Incident reports via the Awak Sigap portal or csirt@madiunkota.go.id (phone 0351-467327); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Pemerintah Kota Madiun (Jawa Timur). Laporan insiden melalui portal Awak Sigap atau csirt@madiunkota.go.id (telepon 0351-467327); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-magelangkab-csirt",
     "name": "MagelangKab-CSIRT",
     "country_code": "ID",
@@ -5514,6 +6041,44 @@
       "id": "Makassar-CSIRT melayani Kota Makassar; kontak csirt@makassarkota.go.id dan tersedia PGP untuk email terenkripsi. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "id-malangkab-csirt",
+    "name": "MALANGKAB-CSIRT (Pemerintah Kabupaten Malang)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.malangkab.go.id/",
+    "policy_url": "https://csirt.malangkab.go.id/file",
+    "contact_url": "https://e-tiket.malangkab.go.id",
+    "contact_email": "csirt@malangkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.malangkab.go.id/storage/public-key/MALANGKAB-CSIRT_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "malangkab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Malang regency (East Java). Incident reports via the e-ticket system or csirt@malangkab.go.id (phone 0341-408788); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Malang (Jawa Timur). Laporan insiden melalui sistem e-tiket atau csirt@malangkab.go.id (telepon 0341-408788); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
   },
   {
     "id": "id-maybank-indonesia-csirt",
@@ -6063,6 +6628,81 @@
     }
   },
   {
+    "id": "id-palembang-csirt",
+    "name": "CSIRT Kota Palembang (Pemerintah Kota Palembang)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.palembang.go.id/",
+    "policy_url": "https://csirt.palembang.go.id/rcf2350",
+    "contact_url": "https://csirt.palembang.go.id/kontak#hubungi-kami",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "palembang.go.id"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cyber incident response team of Palembang city (South Sumatra). Incident reports are sent through the contact form on the CSIRT portal; an RFC 2350 profile and technical guidance are published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Tim tanggap insiden siber Pemerintah Kota Palembang (Sumatera Selatan). Laporan insiden melalui formulir kontak di portal CSIRT; tersedia profil RFC 2350 dan panduan teknis. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "id-pamekasankab-csirt",
+    "name": "PamekasanKab-CSIRT (Pemerintah Kabupaten Pamekasan)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.pamekasankab.go.id/",
+    "policy_url": "https://csirt.pamekasankab.go.id/file",
+    "contact_url": "https://helpdesk.pamekasankab.go.id",
+    "contact_email": "csirt@pamekasankab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.pamekasankab.go.id/storage/public-key/PamekasanKabCSIRT_0xC29C6B2C_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "pamekasankab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Pamekasan regency (East Java), established by Regent decision 188/211/432.013/2022. Incident reports via the helpdesk or csirt@pamekasankab.go.id; RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Pamekasan (Jawa Timur), ditetapkan dengan Keputusan Bupati 188/211/432.013/2022. Laporan insiden melalui helpdesk atau csirt@pamekasankab.go.id; tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-pasuruan-kota",
     "name": "Pasuruan Kota",
     "country_code": "ID",
@@ -6098,6 +6738,44 @@
     "notes": {
       "en": "security.txt only; passive findings only.",
       "id": "hanya security.txt; hanya temuan pasif."
+    }
+  },
+  {
+    "id": "id-pasuruankab-csirt",
+    "name": "Kabupaten Pasuruan-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.pasuruankab.go.id/",
+    "policy_url": "https://csirt.pasuruankab.go.id/file",
+    "contact_url": null,
+    "contact_email": "csirt@pasuruankab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pasuruankab.go.id"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Pasuruan regency (East Java). Contact csirt@pasuruankab.go.id (phone 0343-429064) or the WhatsApp report link on the site; RFC 2350 profile published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Pasuruan (Jawa Timur). Kontak csirt@pasuruankab.go.id (telepon 0343-429064) atau tautan laporan WhatsApp di situs; tersedia profil RFC 2350. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {
@@ -6710,6 +7388,44 @@
     }
   },
   {
+    "id": "id-rembangkab-csirt",
+    "name": "RembangKab-CSIRT (Pemerintah Kabupaten Rembang)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.rembangkab.go.id/",
+    "policy_url": "https://csirt.rembangkab.go.id/file",
+    "contact_url": "https://servicedesk.rembangkab.go.id/",
+    "contact_email": "csirt@rembangkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.rembangkab.go.id/storage/public-key/rembangkab-csirt-public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "rembangkab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Rembang regency (Central Java). Incident reports via the service desk or csirt@rembangkab.go.id (phone 0295-6980754); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Rembang (Jawa Tengah). Laporan insiden melalui service desk atau csirt@rembangkab.go.id (telepon 0295-6980754); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-riauprov-csirt",
     "name": "RiauProv-CSIRT",
     "country_code": "ID",
@@ -7052,6 +7768,81 @@
     }
   },
   {
+    "id": "id-sidoarjokab-ttis",
+    "name": "SidoarjoKab-TTIS (Pemerintah Kabupaten Sidoarjo)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.sidoarjokab.go.id/",
+    "policy_url": "https://csirt.sidoarjokab.go.id/file",
+    "contact_url": null,
+    "contact_email": "csirt@sidoarjokab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.sidoarjokab.go.id/storage/public-key/KunciPublik-sidoarjokab-csirt_0x3872E2EF_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "sidoarjokab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cyber incident response team of Sidoarjo regency (East Java). Incident reports by email to csirt@sidoarjokab.go.id (phone 031-8071604); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Tim tanggap insiden siber Kabupaten Sidoarjo (Jawa Timur). Laporan insiden via email csirt@sidoarjokab.go.id (telepon 031-8071604); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
+    "id": "id-sintang-csirt",
+    "name": "SintangKab-CSIRT (Pemerintah Kabupaten Sintang)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://ttis.sintang.go.id/",
+    "policy_url": "https://ttis.sintang.go.id/rfc2350",
+    "contact_url": "https://ttis.sintang.go.id/lapor",
+    "contact_email": "csirt@sintang.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://ttis.sintang.go.id/sintangkab-csirt-keys.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "sintang.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cyber incident response team of Sintang regency (West Kalimantan). The site offers an incident report form, an RFC 2350 profile and a PGP key. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Tim tanggap insiden siber Kabupaten Sintang (Kalimantan Barat). Situs menyediakan formulir laporan insiden, profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "id-sirclo",
     "name": "SIRCLO",
     "country_code": "ID",
@@ -7356,6 +8147,43 @@
     "notes": {
       "en": "official \"Kebijakan Safe Harbor\" (Safe Harbor Policy) grants legal protection to researchers who do not exploit beyond proof-of-concept, do not damage or modify data, do not leak data, and do not perform DoS/phishing; permanent HoF + digital certificate + reputation points",
       "id": "\"Kebijakan Safe Harbor\" resmi memberi perlindungan hukum bagi peneliti yang tidak mengeksploitasi melebihi proof-of-concept, tidak merusak/mengubah data, tidak membocorkan data, dan tidak melakukan DoS/phishing; HoF permanen + sertifikat digital + poin reputasi"
+    }
+  },
+  {
+    "id": "id-sumenepkab-csirt",
+    "name": "Sumenepkab-CSIRT (Pemerintah Kabupaten Sumenep)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.sumenepkab.go.id/",
+    "policy_url": "https://csirt.sumenepkab.go.id/file",
+    "contact_url": null,
+    "contact_email": "csirt@sumenepkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.sumenepkab.go.id/storage/public-key/SumenepKab-CSIRT_0x1B0AB05F_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "sumenepkab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Sumenep regency (East Java), established by Regent decision 188/60/KEP/435.013/2023. Contact csirt@sumenepkab.go.id (phone 0328-662635); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Sumenep (Jawa Timur), ditetapkan Keputusan Bupati 188/60/KEP/435.013/2023. Kontak csirt@sumenepkab.go.id (telepon 0328-662635); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {
@@ -7889,6 +8717,43 @@
     "notes": {
       "en": "tiered appreciation + certificate + HoF (recognition stated in the official-page verification; submissions via https://ttis.kukarkab.go.id/aduan); requires valid national ID (NIK), signed NDA, PoC PDF templates; **AI testing/report-writing banned** (AI only for grammar/translation of self-written reports)",
       "id": "apresiasi bertingkat + sertifikat + HoF (pengakuan tercatat pada verifikasi halaman resmi; pengajuan via https://ttis.kukarkab.go.id/aduan); wajib NIK valid, NDA, template PoC PDF; **pengujian & penulisan laporan dengan AI dilarang** (AI hanya untuk tata bahasa/terjemahan tulisan sendiri)"
+    }
+  },
+  {
+    "id": "id-tubankab-ttis",
+    "name": "TiTIS-TubanKab (Pemerintah Kabupaten Tuban)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.tubankab.go.id/",
+    "policy_url": "https://csirt.tubankab.go.id/rcf2350",
+    "contact_url": "https://insec.tubankab.go.id/lapor-insiden/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tubankab.go.id"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Information security and CSIRT portal of Tuban regency (East Java). Cyber incident reports are filed through the insec.tubankab.go.id helpdesk; the site also publishes an RFC 2350 profile and a real-time attack map. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Portal persandian dan CSIRT Kabupaten Tuban (Jawa Timur). Laporan insiden siber melalui helpdesk insec.tubankab.go.id; situs juga menyediakan profil RFC 2350 dan peta serangan real-time. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {
@@ -9317,6 +10182,44 @@
     "notes": {
       "en": "Paid bug bounty with explicit no-legal-action wording for rule-compliant researchers and a populated Hall of Fame. Reports to security@vidio.com with image or video PoC. Automated scanners are prohibited.",
       "id": "Bug bounty berbayar dengan rumusan tanpa tindakan hukum untuk peneliti yang patuh aturan dan Hall of Fame yang terisi. Laporan ke security@vidio.com dengan PoC gambar atau video. Pemindai otomatis dilarang."
+    }
+  },
+  {
+    "id": "id-wonogirikab-csirt",
+    "name": "Wonogiri-CSIRT (Pemerintah Kabupaten Wonogiri)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.wonogirikab.go.id/",
+    "policy_url": "https://csirt.wonogirikab.go.id/file",
+    "contact_url": "https://helpdesk.wonogirikab.go.id",
+    "contact_email": "csirt@wonogirikab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.wonogirikab.go.id/storage/public-key/wonogirikabcsirtpub-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "wonogirikab.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Wonogiri regency (Central Java). Incident reports via the helpdesk or csirt@wonogirikab.go.id (phone 0273-321002); RFC 2350 profile and PGP key published. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "CSIRT Kabupaten Wonogiri (Jawa Tengah). Laporan insiden melalui helpdesk atau csirt@wonogirikab.go.id (telepon 0273-321002); tersedia profil RFC 2350 dan kunci PGP. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
     }
   },
   {

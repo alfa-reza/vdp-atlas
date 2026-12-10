@@ -410,6 +410,44 @@
     }
   },
   {
+    "id": "tw-taipei-city-cybersecurity-center",
+    "name": "Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)",
+    "country_code": "TW",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE",
+    "policy_url": null,
+    "contact_url": "https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gov.taipei",
+      "doit.gov.taipei"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official contact page of the Taipei City cybersecurity team; reachable by phone through the 1999 hotline or 02-27208889 (security center extension 51501). Internal incident reporting only, no public vulnerability intake is published.",
+      "id": "Halaman kontak resmi tim keamanan siber Pemerintah Kota Taipei; dapat dihubungi melalui hotline 1999 atau 02-27208889 (ekstensi pusat keamanan 51501). Hanya pelaporan insiden internal, tidak ada saluran publik untuk melaporkan kerentanan."
+    }
+  },
+  {
     "id": "tw-tanet-cert",
     "name": "TANet CERT",
     "country_code": "TW",

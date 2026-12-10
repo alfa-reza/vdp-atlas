@@ -158,6 +158,87 @@
     "program_type": "passive"
   },
   {
+    "id": "uz-clary-responsible-disclosure",
+    "name": "Clary",
+    "country_code": "UZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://clary.uz/",
+    "policy_url": "https://clary.uz/legal/security/",
+    "contact_url": null,
+    "contact_email": "clarysupport@gmail.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clary.uz"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bug bounty listed: Critical $500-$2000, High $200-$500, Medium $50-$200.",
+      "id": "Bug bounty tercantum: Kritis $500-$2000, Tinggi $200-$500, Sedang $50-$200."
+    },
+    "languages": [
+      "UZ"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Short notice only: security reports to clarysupport@gmail.com or Telegram. No scope, rules or safe-harbor wording are published.",
+      "id": "Hanya pemberitahuan singkat: laporan keamanan ke clarysupport@gmail.com atau Telegram. Tidak ada cakupan, aturan, atau pernyataan safe harbor yang dipublikasikan."
+    }
+  },
+  {
+    "id": "uz-cybernode-securitytxt",
+    "name": "Cybernode LLC",
+    "country_code": "UZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cybernode.uz/",
+    "policy_url": "https://cybernode.uz/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@cybernode.uz",
+    "securitytxt_url": "https://cybernode.uz/.well-known/security.txt",
+    "pgp_key_url": "https://cybernode.uz/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://cybernode.uz/hall-of-fame",
+    "domains": [
+      "cybernode.uz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "UZ",
+      "RU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy page renders only with JavaScript and could not be read; security.txt itself lists policy, PGP key and hall of fame.",
+      "id": "Halaman kebijakan hanya tampil dengan JavaScript dan tidak dapat dibaca; security.txt sendiri mencantumkan kebijakan, kunci PGP, dan hall of fame."
+    }
+  },
+  {
     "id": "uz-eywa-responsible-disclosure-policy-alcyone-technologies",
     "name": "EYWA Responsible Disclosure Policy (Alcyone Technologies)",
     "country_code": "UZ",
@@ -234,6 +315,81 @@
       "id": "Payme menerbitkan security.txt singkat di /security.txt (bukan jalur well-known standar) yang meminta peneliti melaporkan masalah keamanan ke info@payme.uz. Berkas ini tidak memiliki kolom Expires sehingga belum sepenuhnya sesuai RFC 9116. Tidak ada kebijakan, imbalan, atau skema pengakuan yang dipublikasikan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "uz-rdc-responsible-disclosure",
+    "name": "RDC (Ravshanov Digital)",
+    "country_code": "UZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://rdc.uz/",
+    "policy_url": "https://rdc.uz/legal/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@rdc.uz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rdc.uz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Policy commits to acknowledge and investigate reports and asks for reasonable time before public disclosure, but makes no safe-harbor or no-legal-action statement.",
+      "id": "Kebijakan berjanji mengakui dan menyelidiki laporan serta meminta waktu wajar sebelum pengungkapan publik, tetapi tidak menyatakan safe harbor atau tidak menempuh jalur hukum."
+    }
+  },
+  {
+    "id": "uz-temurid-responsible-disclosure",
+    "name": "Temurid",
+    "country_code": "UZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://timurid.uz/",
+    "policy_url": "https://timurid.uz/security",
+    "contact_url": null,
+    "contact_email": "amir@timurid.uz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "timurid.uz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "UZ",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Page states it is not a public bug bounty programme and promises no reward ('Bu sahifa ommaviy bug bounty dasturi emas va mukofot va'da qilmaydi'). Testing only on accounts and devices you own.",
+      "id": "Halaman menyatakan ini bukan program bug bounty publik dan tidak menjanjikan hadiah ('Bu sahifa ommaviy bug bounty dasturi emas va mukofot va'da qilmaydi'). Pengujian hanya pada akun dan perangkat milik sendiri."
+    }
   },
   {
     "id": "uz-turan-security-turansec-cna-vulnerability-disclosure-policy",

@@ -114,6 +114,83 @@
     "program_type": "passive"
   },
   {
+    "id": "ge-foxlab-responsible-disclosure",
+    "name": "FoxLab",
+    "country_code": "GE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://foxlab.ge/",
+    "policy_url": "https://foxlab.ge/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "info@foxlab.ge",
+    "securitytxt_url": "https://foxlab.ge/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "foxlab.ge"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow these rules, we won't take legal action against you for your research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "KA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope foxlab.ge and subdomains; client systems out of scope. Credit given with permission; no paid bounty at the moment.",
+      "id": "Cakupan foxlab.ge dan subdomain; sistem klien di luar cakupan. Kredit diberikan dengan izin; tidak ada bounty berbayar saat ini."
+    }
+  },
+  {
+    "id": "ge-prosecutor-general-office-securitytxt",
+    "name": "Prosecutor General's Office of Georgia",
+    "country_code": "GE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://pog.gov.ge/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "report@proservice.ge",
+    "securitytxt_url": "https://pog.gov.ge/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pog.gov.ge"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "KA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt names the service provider Proservice as contact and publishes no policy or scope.",
+      "id": "security.txt mencantumkan penyedia layanan Proservice sebagai kontak dan tidak menerbitkan kebijakan atau cakupan."
+    }
+  },
+  {
     "id": "ge-tbc-insurance",
     "name": "TBC Insurance",
     "country_code": "GE",

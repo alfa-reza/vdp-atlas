@@ -1,5 +1,386 @@
 [
   {
+    "id": "jp-atsugi-city-poc",
+    "name": "Atsugi City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.atsugi.kanagawa.jp/soshiki/johoseisakuka/14/35550.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.atsugi.kanagawa.jp/soshiki/johoseisakuka/14/35550.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.atsugi.kanagawa.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the DX Promotion Division of Atsugi City; contact by phone, fax or the mail form.",
+      "id": "PoC di Divisi Promosi DX Pemerintah Kota Atsugi; kontak melalui telepon, faks, atau formulir email."
+    }
+  },
+  {
+    "id": "jp-ayase-city-poc",
+    "name": "Ayase City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.ayase.kanagawa.jp/soshiki/johoseisakuka/johoka/23847.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.ayase.kanagawa.jp/soshiki/johoseisakuka/johoka/23847.html",
+    "contact_email": "wm.705639@city.ayase.kanagawa.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.ayase.kanagawa.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC run by the Ayase City CSIRT; contact by email, fax or phone on weekdays.",
+      "id": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Ayase; kontak melalui email, faks, atau telepon pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-choshi-city-poc",
+    "name": "Choshi City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.choshi.chiba.jp/kurashi/PoC.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.choshi.chiba.jp/kurashi/PoC.html",
+    "contact_email": "joho@city.choshi.lg.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.choshi.chiba.jp"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the Information Policy Office of Choshi City; reports by email, online form or phone, with an emergency number outside office hours.",
+      "id": "PoC di Kantor Kebijakan Informasi Pemerintah Kota Choshi; laporan melalui email, formulir online, atau telepon, dengan nomor darurat di luar jam kerja."
+    }
+  },
+  {
+    "id": "jp-fujimi-city-poc",
+    "name": "Fujimi City PoC",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.fujimi.saitama.jp/shisei/03sisaku/ictsuishin/FJM_PoC.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.fujimi.saitama.jp/shisei/03sisaku/ictsuishin/FJM_PoC.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.fujimi.saitama.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the ICT Promotion Division of Fujimi City; contact by phone or the page mail form on weekdays.",
+      "id": "PoC di Divisi Promosi TIK Pemerintah Kota Fujimi; kontak melalui telepon atau formulir email halaman pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-fukagawa-city-poc",
+    "name": "Fukagawa City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.fukagawa.lg.jp/cms/section/soumu/uo2pli0000017i6s.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.fukagawa.lg.jp/cms/section/soumu/uo2pli0000017i6s.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.fukagawa.lg.jp"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the Digital Promotion Section of Fukagawa City; reports by phone or fax on weekdays.",
+      "id": "PoC di Bagian Promosi Digital Pemerintah Kota Fukagawa; laporan melalui telepon atau faks pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-funabashi-city-poc",
+    "name": "Funabashi City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.funabashi.lg.jp/shisei/jouhoukoukai/001/p075767.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.funabashi.lg.jp/shisei/jouhoukoukai/001/p075767.html",
+    "contact_email": "funa-csirt@city.funabashi.lg.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.funabashi.lg.jp"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for information security incidents on Funabashi City systems; reports by email, web form or phone during business hours.",
+      "id": "PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Funabashi; laporan melalui email, formulir web, atau telepon pada jam kerja."
+    }
+  },
+  {
+    "id": "jp-hachinohe-city-poc",
+    "name": "Hachinohe City PoC",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/johosystemka/johokokai/1/2581.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/johosystemka/johokokai/1/2581.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.hachinohe.aomori.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for information security incidents on Hachinohe City systems; contact by phone, fax or the inquiry form on weekdays.",
+      "id": "PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Hachinohe; kontak melalui telepon, faks, atau formulir pertanyaan pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-hakusan-city-poc",
+    "name": "Hakusan City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.hakusan.lg.jp/shisei/opendate/1010704.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.hakusan.lg.jp/shisei/opendate/1010704.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.hakusan.lg.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for incident information on Hakusan City systems; contact by phone or the city inquiry form on weekdays.",
+      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Hakusan; kontak melalui telepon atau formulir pertanyaan kota pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-higashihiroshima-city-poc",
+    "name": "Higashihiroshima City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.higashihiroshima.lg.jp/soshiki/somu/5_1/kanri/21966.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.higashihiroshima.lg.jp/soshiki/somu/5_1/kanri/21966.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.higashihiroshima.lg.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC run by the Higashihiroshima City CSIRT for incidents on city systems; contact by phone or email on weekdays, with an emergency line outside office hours.",
+      "id": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Higashihiroshima untuk insiden pada sistem kota; kontak melalui telepon atau email pada hari kerja, dengan saluran darurat di luar jam kerja."
+    }
+  },
+  {
+    "id": "jp-hiratsuka-city-poc",
+    "name": "Hiratsuka City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.hiratsuka.kanagawa.jp/keikaku/page81_00014.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.hiratsuka.kanagawa.jp/keikaku/page81_00014.html",
+    "contact_email": "joho@city.hiratsuka.kanagawa.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.hiratsuka.kanagawa.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for incident information on Hiratsuka City systems; reports by email, fax or phone on weekdays.",
+      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Hiratsuka; laporan melalui email, faks, atau telepon pada hari kerja."
+    }
+  },
+  {
     "id": "jp-hiroshima-kouiki-rengo",
     "name": "Hiroshima Kouiki Rengo",
     "country_code": "JP",
@@ -34,6 +415,44 @@
     "notes": {
       "en": "wide-area municipal union; passive findings only",
       "id": "union municipal wilayah luas; temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-ichinoseki-city-poc",
+    "name": "Ichinoseki City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.ichinoseki.iwate.jp/archive/contents-190502",
+    "policy_url": null,
+    "contact_url": "https://www.city.ichinoseki.iwate.jp/archive/contents-190502",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.ichinoseki.iwate.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC inside the Ichinoseki City CSIRT; reports accepted by phone, fax or the city form.",
+      "id": "PoC di dalam CSIRT Pemerintah Kota Ichinoseki; laporan diterima melalui telepon, faks, atau formulir kota."
     }
   },
   {
@@ -227,6 +646,82 @@
     }
   },
   {
+    "id": "jp-kakogawa-city-poc",
+    "name": "Kakogawa City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/jouhouseisakuka/jouhou_security/1469063200071.html",
+    "policy_url": null,
+    "contact_url": "https://www.smilemail-kakogawa.jp/form/index.php?section_cd=1006",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.kakogawa.lg.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for incident information on Kakogawa City systems; reports through the city web form, phone or fax on weekdays.",
+      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kakogawa; laporan melalui formulir web kota, telepon, atau faks pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-kasaoka-city-poc",
+    "name": "Kasaoka City Digital Promotion Division",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.kasaoka.okayama.jp/soshiki/58/64862.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.kasaoka.okayama.jp/soshiki/58/64862.html",
+    "contact_email": "digital@city.kasaoka.lg.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.kasaoka.okayama.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Information security contact point of Kasaoka City; reports by email or phone on weekdays.",
+      "id": "Titik kontak keamanan informasi Pemerintah Kota Kasaoka; laporan melalui email atau telepon pada hari kerja."
+    }
+  },
+  {
     "id": "jp-kashiwa-city",
     "name": "Kashiwa City",
     "country_code": "JP",
@@ -301,6 +796,82 @@
     "program_type": "passive"
   },
   {
+    "id": "jp-kitami-city-poc",
+    "name": "Kitami City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=11633",
+    "policy_url": null,
+    "contact_url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=11633",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.kitami.lg.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for incident information on Kitami City systems; contact by phone or the web form on weekdays.",
+      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kitami; kontak melalui telepon atau formulir web pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-kofu-city-poc",
+    "name": "Kofu City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.kofu.yamanashi.jp/joho/shise/shisaku/shisekekaku/poc.html",
+    "policy_url": null,
+    "contact_url": "https://city.kofu.yamanashi.jp/joho/pocaddress.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.kofu.yamanashi.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for incident information on Kofu City systems; reports through the contact form, phone or fax on weekdays.",
+      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Kofu; laporan melalui formulir kontak, telepon, atau faks pada hari kerja."
+    }
+  },
+  {
     "id": "jp-kyoto-university-iimc-security-txt",
     "name": "Kyoto University Information Security (IIMC)",
     "country_code": "JP",
@@ -339,6 +910,43 @@
       "id": "Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "jp-memuro-town-poc",
+    "name": "Memuro Town CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.memuro.net/administration/soshiki/soumu/security_PoC.html",
+    "policy_url": null,
+    "contact_url": "https://www.memuro.net/administration/soshiki/soumu/security_PoC.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "memuro.net"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the General Affairs Division of Memuro Town; reports by phone or fax, including evenings and holidays.",
+      "id": "PoC di Divisi Urusan Umum Kota Memuro; laporan melalui telepon atau faks, termasuk malam hari dan hari libur."
+    }
   },
   {
     "id": "jp-mercari-vulnerability-disclosure",
@@ -383,6 +991,159 @@
       "id": "Kebijakan pengungkapan yang dikelola sendiri, dengan formulir laporan dan email (kunci PGP tertanam). Kebijakan memuat aturan program dan daftar di luar cakupan, meminta pelapor tidak mengungkapkan temuan sebelum perbaikan, dan menyatakan Mercari tidak akan menempuh tindakan hukum atas riset yang mengikuti pedoman. jp.mercari.com juga menerbitkan security.txt yang mengarah ke security@mercari.com dan kebijakan ini."
     },
     "program_type": "active"
+  },
+  {
+    "id": "jp-mobara-city-poc",
+    "name": "Mobara City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.mobara.chiba.jp/0000008873.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.mobara.chiba.jp/0000008873.html",
+    "contact_email": "soumu@city.mobara.chiba.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.mobara.chiba.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the General Affairs Division of Mobara City; reports by email or phone on weekdays.",
+      "id": "PoC di Divisi Urusan Umum Pemerintah Kota Mobara; laporan melalui email atau telepon pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-morimachi-town-poc",
+    "name": "Morimachi CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/systemkanrigakari/1/6435.html",
+    "policy_url": null,
+    "contact_url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/systemkanrigakari/1/6435.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "town.morimachi.shizuoka.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the System Management Section of Morimachi for incident information on town systems; contact by phone or the inquiry form.",
+      "id": "PoC di Bagian Manajemen Sistem Kota Morimachi untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan."
+    }
+  },
+  {
+    "id": "jp-nagano-city-poc",
+    "name": "Nagano City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.nagano.nagano.jp/n023500/contents/p006316.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.nagano.nagano.jp/n023500/contents/p006316.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.nagano.nagano.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for incident information on Nagano City systems; contact by phone or the inquiry form, with an emergency phone line outside office hours.",
+      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Nagano; kontak melalui telepon atau formulir pertanyaan, dengan saluran telepon darurat di luar jam kerja."
+    }
+  },
+  {
+    "id": "jp-naganuma-town-poc",
+    "name": "Naganuma Town CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.maoi-net.jp/gyosei/IT/renrakusaki.html",
+    "policy_url": null,
+    "contact_url": "https://www.maoi-net.jp/gyosei/IT/renrakusaki.html",
+    "contact_email": "it-info@ad.maoi-net.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "maoi-net.jp",
+      "town.hokkaido-naganuma.lg.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the Public Relations and Information Section of Naganuma Town; internet email and a LGWAN address are published, plus phone and fax.",
+      "id": "PoC di Bagian Humas dan Informasi Kota Naganuma; email internet dan alamat LGWAN dipublikasikan, ditambah telepon dan faks."
+    }
   },
   {
     "id": "jp-nagareyama-city-csirt-chiba-prefecture",
@@ -459,6 +1220,82 @@
     }
   },
   {
+    "id": "jp-nagoya-city-poc",
+    "name": "Nagoya City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.nagoya.jp/shisei/keikaku/1009809/1009817.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.nagoya.jp/shisei/keikaku/1009809/1009817.html",
+    "contact_email": "a2257@somu.city.nagoya.lg.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.nagoya.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public Point of Contact for information security incidents affecting Nagoya City systems; reports accepted by phone or email on weekdays.",
+      "id": "Point of Contact publik untuk insiden keamanan informasi pada sistem Pemerintah Kota Nagoya; laporan diterima melalui telepon atau email pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-obihiro-city-poc",
+    "name": "Obihiro City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.obihiro.hokkaido.jp/shisei/seisaku/toshi/1023233.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.obihiro.hokkaido.jp/shisei/seisaku/toshi/1023233.html",
+    "contact_email": "csirt@city.obihiro.hokkaido.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.obihiro.hokkaido.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC for incident information on Obihiro City systems; reports by email, fax or phone on weekdays.",
+      "id": "PoC untuk informasi insiden pada sistem Pemerintah Kota Obihiro; laporan melalui email, faks, atau telepon pada hari kerja."
+    }
+  },
+  {
     "id": "jp-osaka-university-information-security-contact",
     "name": "Osaka University Information Security Contact",
     "country_code": "JP",
@@ -494,6 +1331,44 @@
       "id": "Kontak publik untuk gangguan atau insiden keamanan informasi di Universitas Osaka, dikelola Grup Keamanan Informasi dari Divisi Infrastruktur Informasi. Halaman mencantumkan telepon 06-6879-4482 dan memakai tanda @ lebar penuh yang harus diubah menjadi @ biasa. Alamat yang sama muncul di daftar kontak universitas."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "jp-oshu-city-poc",
+    "name": "Oshu City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.oshu.iwate.jp/soshiki/1/1002/9/2/3009.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.oshu.iwate.jp/soshiki/1/1002/9/2/3009.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.oshu.iwate.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC inside the Oshu City CSIRT; contact by phone or the city inquiry form.",
+      "id": "PoC di dalam CSIRT Pemerintah Kota Oshu; kontak melalui telepon atau formulir pertanyaan kota."
+    }
   },
   {
     "id": "jp-panasonic",
@@ -567,6 +1442,82 @@
     "notes": {
       "en": "PoC channel; passive findings only",
       "id": "kanal PoC; temuan pasif saja"
+    }
+  },
+  {
+    "id": "jp-shinshinotsu-village-poc",
+    "name": "Shinshinotsu Village CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00000954.html",
+    "policy_url": null,
+    "contact_url": "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00000954.html",
+    "contact_email": "csirt@vill.shinshinotsu.hokkaido.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vill.shinshinotsu.hokkaido.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the General Affairs Section of Shinshinotsu Village; reports by email, phone or fax.",
+      "id": "PoC di Bagian Urusan Umum Desa Shinshinotsu; laporan melalui email, telepon, atau faks."
+    }
+  },
+  {
+    "id": "jp-shirakawa-city-poc",
+    "name": "Shirakawa City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.shirakawa.fukushima.jp/sp/page/page010842.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.shirakawa.fukushima.jp/sp/page/page010842.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.shirakawa.fukushima.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the Administrative Management Division of Shirakawa City for serious incidents involving city systems and data; contact by phone, fax or the inquiry form.",
+      "id": "PoC di Divisi Manajemen Administrasi Pemerintah Kota Shirakawa untuk insiden serius pada sistem dan data kota; kontak melalui telepon, faks, atau formulir pertanyaan."
     }
   },
   {
@@ -681,6 +1632,44 @@
     "notes": {
       "en": "Municipal PoC run by Takeo City CSIRT (Digital Policy Division, Information System Section). Email digital@city.takeo.lg.jp, phone 0954-27-7107, weekdays 8:30-17:15. Accepts outage, cyber-attack, data-leak and similar reports. No VDP terms, safe harbor, HoF or reward.",
       "id": "PoC kota yang dijalankan Takeo City CSIRT (Divisi Kebijakan Digital, Seksi Sistem Informasi). Email digital@city.takeo.lg.jp, telepon 0954-27-7107, hari kerja 8:30-17:15. Menerima laporan gangguan, serangan siber, kebocoran data, dan sejenisnya. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "jp-takikawa-city-poc",
+    "name": "Takikawa City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.takikawa.lg.jp/page/1670.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.takikawa.lg.jp/page/1670.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.takikawa.lg.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC run by the Takikawa City CSIRT; contact by phone or the inquiry form.",
+      "id": "PoC yang dijalankan oleh CSIRT Pemerintah Kota Takikawa; kontak melalui telepon atau formulir pertanyaan."
     }
   },
   {
@@ -904,5 +1893,119 @@
       "id": "UTokyo-CERT menangani insiden keamanan yang melibatkan sistem informasi universitas. Halaman kontaknya memuat bagian khusus untuk pihak di luar universitas dan mencantumkan office@cert.u-tokyo.ac.jp (ditulis dengan spasi di halaman untuk mencegah spam). Pelapor dapat meminta datanya tidak diteruskan ke departemen penanganan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "jp-urasoe-city-poc",
+    "name": "Urasoe City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.urasoe.lg.jp/doc/2025071500097",
+    "policy_url": null,
+    "contact_url": "https://www.city.urasoe.lg.jp/doc/2025071500097",
+    "contact_email": "joho@city.urasoe.lg.jp",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.urasoe.lg.jp"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC operated by the Urasoe City CSIRT for incident information on city systems; contact by email or phone on weekdays.",
+      "id": "PoC yang dioperasikan oleh CSIRT Pemerintah Kota Urasoe untuk informasi insiden pada sistem kota; kontak melalui email atau telepon pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-yatsushiro-city-poc",
+    "name": "Yatsushiro City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.yatsushiro.lg.jp/kiji00320449/index.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.yatsushiro.lg.jp/kiji00320449/index.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.yatsushiro.lg.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC in the Digital Promotion Division of Yatsushiro City; the dedicated form accepts reports 24 hours, phone support on weekdays.",
+      "id": "PoC di Divisi Promosi Digital Pemerintah Kota Yatsushiro; formulir khusus menerima laporan 24 jam, dukungan telepon pada hari kerja."
+    }
+  },
+  {
+    "id": "jp-yokosuka-city-poc",
+    "name": "Yokosuka City CSIRT",
+    "country_code": "JP",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.city.yokosuka.kanagawa.jp/0835/security/poc.html",
+    "policy_url": null,
+    "contact_url": "https://www.city.yokosuka.kanagawa.jp/0835/security/poc.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "city.yokosuka.kanagawa.jp"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "JA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PoC operated by the Yokosuka City CSIRT for incident information on city systems; contact by phone or the inquiry form.",
+      "id": "PoC yang dioperasikan oleh CSIRT Pemerintah Kota Yokosuka untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan."
+    }
   }
 ]

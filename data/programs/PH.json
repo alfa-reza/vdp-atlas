@@ -270,6 +270,43 @@
     }
   },
   {
+    "id": "ph-iligan-city-cirs",
+    "name": "Iligan City Cyber Incident Response System (CIRS)",
+    "country_code": "PH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://ictc.iligan.gov.ph/iims/cirs/",
+    "policy_url": null,
+    "contact_url": "https://ictc.iligan.gov.ph/iims/cirs/report.php",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iligan.gov.ph"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cyber incident reporting portal run by the Iligan City Information and Communications Technology Center. Citizens and city employees can report phishing, malware, ransomware, data breaches, unauthorised access and similar incidents without an account; reports are handled confidentially under the Data Privacy Act.",
+      "id": "Portal pelaporan insiden siber yang dikelola Pusat Teknologi Informasi dan Komunikasi Kota Iligan. Warga dan pegawai kota dapat melaporkan phishing, malware, ransomware, kebocoran data, akses tidak sah dan sejenisnya tanpa akun; laporan ditangani secara rahasia sesuai Data Privacy Act."
+    }
+  },
+  {
     "id": "ph-national-computer-emergency-response-team-ncert-cert-ph-incident-su",
     "name": "National Computer Emergency Response Team (NCERT / CERT-PH) incident submission",
     "country_code": "PH",

@@ -149,6 +149,44 @@
     "program_type": "passive"
   },
   {
+    "id": "vn-ha-tinh-csirt-hotline",
+    "name": "Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)",
+    "country_code": "VN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "anm.cat@hatinh.gov.vn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hatinh.gov.vn"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "VI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Provincial hotline for reporting network safety and security incidents in Ha Tinh, operated by the Cyber Security and High-Tech Crime Prevention Division of the provincial police. Contacts: phone 069.292.6555, email anm.cat@hatinh.gov.vn, mobile/Zalo/Telegram 099.338.6777.",
+      "id": "Saluran darurat pelaporan insiden an toàn thông tin mạng cấp tỉnh Hà Tĩnh, dikelola Phòng An ninh mạng và phòng chống tội phạm công nghệ cao, Công an tỉnh. Kontak: telepon 069.292.6555, email anm.cat@hatinh.gov.vn, ponsel/Zalo/Telegram 099.338.6777."
+    }
+  },
+  {
     "id": "vn-hung-yen-province",
     "name": "Hung Yen Province",
     "country_code": "VN",

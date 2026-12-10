@@ -77,6 +77,43 @@
     "program_type": "active"
   },
   {
+    "id": "az-azerlotereya-responsible-disclosure",
+    "name": "Azərlotereya (Misli.az)",
+    "country_code": "AZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.misli.az/",
+    "policy_url": "https://www.misli.az/mesuliyyetli-aciqlama-siyaseti/",
+    "contact_url": null,
+    "contact_email": "info@azerlotereya.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "misli.az"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AZ"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reports are invited but the page warns that interfering with personal data could lead to criminal liability, and it promises no legal protection.",
+      "id": "Laporan diundang tetapi halaman memperingatkan bahwa mengakses data pribadi dapat menimbulkan tanggung jawab pidana, dan tidak menjanjikan perlindungan hukum."
+    }
+  },
+  {
     "id": "az-cert-gov-az",
     "name": "CERT.GOV.AZ",
     "country_code": "AZ",
@@ -112,6 +149,84 @@
     "notes": {
       "en": "no recognition promised; hotline 1654; government testing only inside Qarabug rounds (see PAID); passive-findings channel. Identity note: this is CERT.GOV.AZ (FIRST-listed team, info@cert.gov.az); distinct from CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), which this entry previously conflated",
       "id": "tanpa pengakuan yang dijanjikan; hotline 1654; pengujian pemerintah hanya di dalam putaran Qarabug (lihat PAID); kanal temuan pasif. Catatan identitas: ini CERT.GOV.AZ (tim tercantum di FIRST, info@cert.gov.az); berbeda dari CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), yang sebelumnya tercampur di entri ini"
+    }
+  },
+  {
+    "id": "az-cyberstar-security-disclosure",
+    "name": "CyberStar",
+    "country_code": "AZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://cyberstar.az/",
+    "policy_url": "https://cyberstar.az/en/security-txt",
+    "contact_url": null,
+    "contact_email": "security@cyberstar.az",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyberstar.az"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We do not take legal action against researchers acting in good faith.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AZ"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope is the cyberstar.az domain and subdomains. Confirmed reporters can be credited by name; no paid bounty programme.",
+      "id": "Cakupan adalah domain cyberstar.az dan subdomainnya. Pelapor yang terkonfirmasi dapat dikreditkan namanya; tidak ada program bounty berbayar."
+    }
+  },
+  {
+    "id": "az-tendir-vdp",
+    "name": "Təndir",
+    "country_code": "AZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://tendir.fun/",
+    "policy_url": "https://tendir.fun/vdp",
+    "contact_url": null,
+    "contact_email": "security@tendir.fun",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tendir.fun"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Bu siyasətə uyğun, niyyəti yaxşı olan (good-faith) təhlükəsizlik tədqiqatını qanuni hesab edirik.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Cash rewards or special gifts for critical and high severity findings.",
+      "id": "Hadiah uang atau hadiah khusus untuk temuan keparahan kritis dan tinggi."
+    },
+    "languages": [
+      "AZ"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope: *.tendir.fun, mobile apps and API; no DoS, social engineering or data tampering. Reports acknowledged within 48 hours.",
+      "id": "Cakupan: *.tendir.fun, aplikasi mobile, dan API; dilarang DoS, rekayasa sosial, atau perusakan data. Laporan dikonfirmasi dalam 48 jam."
     }
   }
 ]

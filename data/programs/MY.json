@@ -448,6 +448,43 @@
     "program_type": "active"
   },
   {
+    "id": "my-pahang-csirt",
+    "name": "CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)",
+    "country_code": "MY",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.pahang.gov.my/sukpahang.php/pages/view/398",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@pahang.gov.my",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pahang.gov.my"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "MS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cyber Security Incident Response Team of the Pahang state government. Incident reports are emailed to csirt@pahang.gov.my and recorded in the state ICT security system at cert.pahang.gov.my. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Tim Tanggap Insiden Keamanan Siber pemerintah negara bagian Pahang. Laporan insiden dikirim ke csirt@pahang.gov.my dan dicatat di sistem keamanan ICT negara bagian cert.pahang.gov.my. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "my-peripamo",
     "name": "Peripamo",
     "country_code": "MY",

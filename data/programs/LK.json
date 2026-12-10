@@ -150,6 +150,43 @@
     }
   },
   {
+    "id": "lk-cozyhub-responsible-disclosure",
+    "name": "Cozy Hub Digital",
+    "country_code": "LK",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://cozyhub.lk/",
+    "policy_url": "https://cozyhub.lk/security",
+    "contact_url": null,
+    "contact_email": "security@cozyhub.lk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cozyhub.lk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Short responsible-disclosure section on the security page; no scope, rules or safe-harbor wording.",
+      "id": "Bagian pengungkapan bertanggung jawab singkat di halaman keamanan; tidak ada cakupan, aturan, atau pernyataan safe harbor."
+    }
+  },
+  {
     "id": "lk-digital-trust-alliance-digit-portal-responsible-disclosure",
     "name": "Digital Trust Alliance (DigiT Portal) Responsible Disclosure",
     "country_code": "LK",
@@ -260,6 +297,44 @@
       "id": "Pengecer e-commerce Sri Lanka. security.txt-nya mencantumkan dua kontak (gayathri@kapruka.com dan madushanka@kapruka.com) dan meminta pengungkapan secara privat sampai masalah diperbaiki; tidak ada halaman kebijakan, hadiah, atau safe harbor yang disebutkan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "lk-lyceum-international-school-vdp",
+    "name": "Lyceum International School",
+    "country_code": "LK",
+    "category": "university",
+    "program_type": "active",
+    "official_url": "https://www.lyceum.lk/",
+    "policy_url": "https://www.lyceum.lk/legal/security",
+    "contact_url": null,
+    "contact_email": "web@zuse.lk",
+    "securitytxt_url": "https://www.lyceum.lk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.lyceum.lk/.well-known/credits.txt",
+    "domains": [
+      "lyceum.lk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and Lyceum International School will not recommend or pursue legal action related to your research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website maintained by Zuse Technologies, which receives reports at web@zuse.lk; scope is lyceum.lk only.",
+      "id": "Situs web dikelola Zuse Technologies yang menerima laporan di web@zuse.lk; cakupan hanya lyceum.lk."
+    }
   },
   {
     "id": "lk-moneta",
@@ -599,5 +674,42 @@
       "id": "Kebijakan keamanan dan pengungkapan kerentanan yang diterbitkan sendiri oleh perusahaan perangkat lunak bisnis Sri Lanka ini. Pelaporan lewat email security@tryso.lk. Halaman menyatakan tidak akan menempuh jalur hukum terhadap peneliti yang mengikuti aturannya, tetapi pengujian dibatasi pada akun Anda sendiri atau organisasi uji. Tidak ada bounty berbayar, kredit peneliti ditawarkan."
     },
     "program_type": "active"
+  },
+  {
+    "id": "lk-wincore-responsible-disclosure",
+    "name": "WinCore",
+    "country_code": "LK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://wincore.lk/",
+    "policy_url": "https://wincore.lk/security",
+    "contact_url": null,
+    "contact_email": "security@wincore.lk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wincore.lk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure section with testing rules; emergency hotline +94 77 747 0904. Page states it does not offer payment for reports.",
+      "id": "Bagian pengungkapan bertanggung jawab dengan aturan pengujian; hotline darurat +94 77 747 0904. Halaman menyatakan tidak menawarkan pembayaran untuk laporan."
+    }
   }
 ]

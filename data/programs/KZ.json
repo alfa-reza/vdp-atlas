@@ -117,6 +117,45 @@
     }
   },
   {
+    "id": "kz-gamechanger-responsible-disclosure",
+    "name": "Gamechanger (ТОО «Gamechanger»)",
+    "country_code": "KZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://gamechanger.kz/",
+    "policy_url": "https://gamechangercraft.kz/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "Developers@Gamechanger.kz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gamechanger.kz",
+      "gamechangercraft.kz",
+      "gamechangerweb.kz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Detailed policy with scope, prohibited actions and AI/prompt-injection rules. It explicitly says it does not grant permission for acts prohibited by Kazakh law and does not override legislation.",
+      "id": "Kebijakan terperinci dengan cakupan, tindakan terlarang, dan aturan AI/prompt injection. Dinyatakan secara eksplisit bahwa kebijakan tidak memberi izin atas tindakan yang dilarang hukum Kazakhstan dan tidak menggantikan peraturan perundang-undangan."
+    }
+  },
+  {
     "id": "kz-kazakhstan-invest-gov-kz-cluster",
     "name": "Kazakhstan invest.gov.kz cluster",
     "country_code": "KZ",
@@ -189,6 +228,46 @@
     "notes": {
       "en": "no recognition promised; team@cert.gov.kz, Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID); passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; team@cert.gov.kz, Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID); kanal temuan pasif"
+    }
+  },
+  {
+    "id": "kz-presidential-affairs-medical-center-securitytxt",
+    "name": "Medical Center of the Presidential Affairs Administration (bmcudp.kz)",
+    "country_code": "KZ",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://bmcudp.kz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@kazinsys.kz",
+    "securitytxt_url": "https://bmcudp.kz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bmcudp.kz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RU",
+      "KK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "State hospital; its security.txt is maintained with developer Kazinsys and has no policy page.",
+      "id": "Rumah sakit negara; security.txt-nya dikelola bersama pengembang Kazinsys dan tidak memiliki halaman kebijakan."
     }
   },
   {

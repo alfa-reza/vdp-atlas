@@ -37,6 +37,120 @@
     }
   },
   {
+    "id": "th-arpon-sao",
+    "name": "Arphon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลอาโพน), Surin",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.arpon.go.th/policy/security",
+    "policy_url": "https://www.arpon.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban_06321306@dla.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arpon.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Arphon subdistrict administrative organization (Surin province) with a responsible disclosure section. Reports go to saraban_06321306@dla.go.th, the LINE account @assystem or phone 044-558959. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Arphon (provinsi Surin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06321306@dla.go.th, akun LINE @assystem atau telepon 044-558959. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "th-bandong-sao",
+    "name": "Ban Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลบ้านดง), Phitsanulok",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.bandong.go.th/policy/security",
+    "policy_url": "https://www.bandong.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban_06650306@dla.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bandong.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Ban Dong subdistrict administrative organization (Phitsanulok province) with a responsible disclosure section. Reports go to saraban_06650306@dla.go.th, the LINE account @assystem or phone 055-009-820. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Ban Dong (provinsi Phitsanulok) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06650306@dla.go.th, akun LINE @assystem atau telepon 055-009-820. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "th-chomsa-at-municipality",
+    "name": "Chom Sa-at Subdistrict Municipality (เทศบาลตำบลชมสะอาด), Roi Et",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.chomsa-at.go.th/policy/security",
+    "policy_url": "https://www.chomsa-at.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban_05451503@dla.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "chomsa-at.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Chom Sa-at subdistrict municipality (Roi Et province) with a responsible disclosure section. Reports go to saraban_05451503@dla.go.th, the LINE account @assystem or phone 043-577330. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web kotamadya kecamatan Chom Sa-at (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05451503@dla.go.th, akun LINE @assystem atau telepon 043-577330. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
+    }
+  },
+  {
     "id": "th-dot-knowledge",
     "name": "DOT Knowledge",
     "country_code": "TH",
@@ -109,6 +223,82 @@
     "program_type": "passive"
   },
   {
+    "id": "th-itue-municipality",
+    "name": "Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.itue.go.th/policy/security",
+    "policy_url": "https://www.itue.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban@itue.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itue.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Itue subdistrict municipality (Kalasin province) with a responsible disclosure section. Reports go to saraban@itue.go.th, the LINE account @assystem or phone 043840637. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web kotamadya kecamatan Itue (provinsi Kalasin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban@itue.go.th, akun LINE @assystem atau telepon 043840637. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "th-naanloei-municipality",
+    "name": "Na An Subdistrict Municipality (เทศบาลตำบลนาอาน), Loei",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.naanloei.go.th/policy/security",
+    "policy_url": "https://www.naanloei.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban_05420107@dla.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "naanloei.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Na An subdistrict municipality (Loei province) with a responsible disclosure section. Reports go to saraban_05420107@dla.go.th, the LINE account @assystem or phone 042-833514; the page promises a response within 24-48 hours. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web kotamadya kecamatan Na An (provinsi Loei) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05420107@dla.go.th, akun LINE @assystem atau telepon 042-833514; halaman menjanjikan respons dalam 24-48 jam. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
+    }
+  },
+  {
     "id": "th-nabc-national-agricultural-big-data-center",
     "name": "NABC; National Agricultural Big Data Center",
     "country_code": "TH",
@@ -143,6 +333,44 @@
     "notes": {
       "en": "no recognition promised; privacy policy explicitly instructs vulnerability reports to nabc@oae.go.th; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; kebijakan privasi secara eksplisit menginstruksikan laporan kerentanan ke nabc@oae.go.th; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "th-nadong-sao",
+    "name": "Na Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลนาดง), Bueng Kan",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://nadong.go.th/policy/security",
+    "policy_url": "https://nadong.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban_06380505@dla.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nadong.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Na Dong subdistrict administrative organization (Bueng Kan province) with a responsible disclosure section. Reports go to saraban_06380505@dla.go.th, the LINE account @assystem or phone 042-490-864. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Na Dong (provinsi Bueng Kan) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06380505@dla.go.th, akun LINE @assystem atau telepon 042-490-864. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
     }
   },
   {
@@ -261,6 +489,82 @@
     "notes": {
       "en": "National CERT under NCSA. Contact thaicert@ncsa.or.th, hotline 0-2114-3531, LINE official and THCert HelpDesk app. Handles incident reports and coordination. No VDP terms, safe harbor, HoF or reward are published.",
       "id": "CERT nasional di bawah NCSA. Kontak thaicert@ncsa.or.th, hotline 0-2114-3531, LINE resmi, dan aplikasi THCert HelpDesk. Menangani laporan insiden dan koordinasi. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah."
+    }
+  },
+  {
+    "id": "th-thasongkhon-sao",
+    "name": "Tha Song Khon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลท่าสองคอน), Maha Sarakham",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://thasongkhon.go.th/policy/security",
+    "policy_url": "https://thasongkhon.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban_06440106@dla.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thasongkhon.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Tha Song Khon subdistrict administrative organization (Maha Sarakham province) with a responsible disclosure section. Reports go to saraban_06440106@dla.go.th, the LINE account @assystem or phone 043-758099. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Tha Song Khon (provinsi Maha Sarakham) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06440106@dla.go.th, akun LINE @assystem atau telepon 043-758099. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "th-tklsao",
+    "name": "Thung Khao Luang Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลทุ่งเขาหลวง), Roi Et",
+    "country_code": "TH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.tklsao.go.th/policy/security",
+    "policy_url": "https://www.tklsao.go.th/policy/security",
+    "contact_url": null,
+    "contact_email": "saraban_06452001@dla.go.th",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tklsao.go.th"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Website security policy of Thung Khao Luang subdistrict administrative organization (Roi Et province) with a responsible disclosure section. Reports go to saraban_06452001@dla.go.th, the LINE account @assystem or phone 043-658044. No scope, bounty or safe-harbor terms are stated.",
+      "id": "Kebijakan keamanan situs web organisasi administratif kecamatan Thung Khao Luang (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06452001@dla.go.th, akun LINE @assystem atau telepon 043-658044. Tidak ada cakupan, hadiah atau ketentuan safe harbor."
     }
   },
   {

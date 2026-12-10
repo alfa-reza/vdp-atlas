@@ -226,6 +226,43 @@
     "program_type": "passive"
   },
   {
+    "id": "bd-gsmtel-vdp",
+    "name": "GSMTEL Bangladesh",
+    "country_code": "BD",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://gsmtel.com.bd/",
+    "policy_url": "https://gsmtel.com.bd/security-disclosure",
+    "contact_url": null,
+    "contact_email": "support@gsmtel.com.bd",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gsmtel.com.bd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "GSMTEL will acknowledge valid reports promptly, investigate and patch confirmed issues on priority, and refrain from legal action against researchers who follow this policy in good faith and allow reasonable remediation time before public disclosure.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Report to support@gsmtel.com.bd with subject '[SECURITY DISCLOSURE]'. Test only with accounts you own; no DoS, brute-force, social engineering or bulk scraping.",
+      "id": "Laporkan ke support@gsmtel.com.bd dengan subjek '[SECURITY DISCLOSURE]'. Uji hanya dengan akun milik sendiri; dilarang DoS, brute-force, rekayasa sosial, atau scraping massal."
+    }
+  },
+  {
     "id": "bd-land-gov-bd",
     "name": "land.gov.bd",
     "country_code": "BD",
@@ -414,6 +451,43 @@
       "id": "security.txt sesuai RFC 9116 dipublikasikan di /.well-known/security.txt dengan kontak infosec khusus; tidak ada teks kebijakan, safe harbor, atau imbalan yang dipublikasikan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "bd-nusaifa-it-responsible-disclosure",
+    "name": "NUSAIFA IT",
+    "country_code": "BD",
+    "category": "university",
+    "program_type": "active",
+    "official_url": "https://nusaifait.edu.bd/",
+    "policy_url": "https://nusaifait.edu.bd/security.html",
+    "contact_url": null,
+    "contact_email": "info.nusaifaitbd@gmail.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nusaifait.edu.bd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against good-faith security research",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Email with subject line SECURITY; credit given to reporters who wish to be named. Do not access or delete institutional data.",
+      "id": "Kirim email dengan subjek SECURITY; kredit diberikan kepada pelapor yang ingin disebutkan namanya. Jangan mengakses atau menghapus data institusi."
+    }
   },
   {
     "id": "bd-nvdp-national-vulnerability-disclosure-program-bcsi",
@@ -615,6 +689,80 @@
       "id": "Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak keamanan khusus. Halaman tersebut menyatakan bahwa riset dengan itikad baik tidak akan dituntut secara hukum dan menawarkan pengakuan publik dengan persetujuan peneliti."
     },
     "program_type": "active"
+  },
+  {
+    "id": "bd-syssolution-responsible-disclosure",
+    "name": "SYSSOLUTION",
+    "country_code": "BD",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://syssolution.com.bd/",
+    "policy_url": "https://syssolution.com.bd/security-policy",
+    "contact_url": null,
+    "contact_email": "security@syssolution.net",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "syssolution.com.bd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security policy includes a responsible-disclosure section: reports acknowledged within 2 business days and coordinated. No paid bug bounty.",
+      "id": "Kebijakan keamanan mencakup bagian pengungkapan bertanggung jawab: laporan dikonfirmasi dalam 2 hari kerja dan dikoordinasikan. Tidak ada bug bounty berbayar."
+    }
+  },
+  {
+    "id": "bd-ucare-responsible-disclosure",
+    "name": "Ucare",
+    "country_code": "BD",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ucare.com.bd/",
+    "policy_url": "https://ucare.com.bd/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "it-security@ucare.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ucare.com.bd"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "No cash bounty, but a certificate of recognition is offered; Contributors list is published. No explicit safe-harbor statement.",
+      "id": "Tidak ada hadiah uang, tetapi sertifikat penghargaan ditawarkan; daftar Kontributor dipublikasikan. Tidak ada pernyataan safe harbor eksplisit."
+    }
   },
   {
     "id": "bd-zeroday-test",

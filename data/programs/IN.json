@@ -544,6 +544,44 @@
     "program_type": "active"
   },
   {
+    "id": "in-cybercrime-portal",
+    "name": "National Cyber Crime Reporting Portal (cybercrime.gov.in)",
+    "country_code": "IN",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.cybercrime.gov.in/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.cybercrime.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cybercrime.gov.in"
+    ],
+    "channels": [
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Central government portal operated by the Ministry of Home Affairs for reporting cybercrime incidents/complaints; citizen-facing incident reporting intake, not an authorised-testing program. Does not invite good-faith security testing and has no safe-harbor statement on the page verified.",
+      "id": "Central government portal operated by the Ministry of Home Affairs for reporting cybercrime incidents/complaints; citizen-facing incident reporting intake, not an authorised-testing program. Does not invite good-faith security testing and has no safe-harbor statement on the page verified."
+    }
+  },
+  {
     "id": "in-devi-prime-care",
     "name": "Devi Prime Care",
     "country_code": "IN",
@@ -840,6 +878,44 @@
     "notes": {
       "en": "Groww's own security-practices page directs bug submitters to its security.groww.in portal, but the live page read gives no reward, scope, or safe-harbor terms.",
       "id": "Halaman praktik keamanan Groww di domain sendiri mengarahkan pelapor bug ke portal security.groww.in, tetapi halaman yang terbaca tidak mencantumkan hadiah, cakupan, atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "in-haryana-government-vdp",
+    "name": "Government of Haryana (haryana.gov.in)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://haryana.gov.in/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "haryana.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Subnational state government portal with robots.txt reachable (301 www->non-www). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.",
+      "id": "Subnational state government portal with robots.txt reachable (301 www->non-www). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path."
     }
   },
   {
@@ -1142,6 +1218,44 @@
     "notes": {
       "en": "Responsible disclosure policy published through a machine readable security.txt at the site root that points to the policy page. In scope: ixigo.com, its subdomains and the latest ixigo mobile apps. The policy warns that non-compliance may result in legal action, so there is no safe harbour statement.",
       "id": "Kebijakan responsible disclosure yang diumumkan lewat security.txt terbaca mesin di root situs yang menunjuk ke halaman kebijakan. Cakupan: ixigo.com, subdomainnya, dan aplikasi mobile ixigo terbaru. Kebijakan memperingatkan pelanggaran dapat berujung tindakan hukum, jadi tidak ada pernyataan safe harbour."
+    }
+  },
+  {
+    "id": "in-jharkhand-government-vdp",
+    "name": "Government of Jharkhand (Jharkhand portal)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://jharkhand.gov.in/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jharkhand.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Subnational state government portal with a reachable robots.txt but no verified security.txt or disclosure policy page openable server-side; flagged passive as an incidental-contact category placeholder pending a real verified intake path.",
+      "id": "Subnational state government portal with a reachable robots.txt but no verified security.txt or disclosure policy page openable server-side; flagged passive as an incidental-contact category placeholder pending a real verified intake path."
     }
   },
   {
@@ -1561,6 +1675,43 @@
     }
   },
   {
+    "id": "in-meghalaya-government-vdp",
+    "name": "Government of Meghalaya (meghalaya.gov.in)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://meghalaya.gov.in/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meghalaya.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.",
+      "id": "Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path."
+    }
+  },
+  {
     "id": "in-mjp-maharashtra-jeevan-pradhikaran",
     "name": "MJP; Maharashtra Jeevan Pradhikaran",
     "country_code": "IN",
@@ -1750,6 +1901,43 @@
     "notes": {
       "en": "Myntra is an Indian online fashion retailer with a whitehat security page.",
       "id": "Myntra adalah peritel mode daring India dengan halaman keamanan whitehat."
+    }
+  },
+  {
+    "id": "in-nagaland-government-vdp",
+    "name": "Government of Nagaland (nagaland.gov.in)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://nagaland.gov.in/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nagaland.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.",
+      "id": "Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path."
     }
   },
   {
