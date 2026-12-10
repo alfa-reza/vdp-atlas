@@ -37,6 +37,46 @@
     }
   },
   {
+    "id": "lb-internal-security-forces-isf",
+    "name": "Internal Security Forces (ISF) - Cybercrime and Intellectual Property Bureau",
+    "country_code": "LB",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://isf.gov.lb/internet-security-awareness/",
+    "policy_url": "https://isf.gov.lb/internet-security-awareness/",
+    "contact_url": "https://isf.gov.lb/anonymous-complaints/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "isf.gov.lb"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The ISF internet security awareness page directs cybercrime, online blackmail and cyber threat reports to the Cybercrime and Intellectual Property Bureau by telephone 01/293293 or the ISF Anonymous Complaints form. This is an incident-reporting channel, not an authorised testing programme.",
+      "id": "Halaman kesadaran keamanan internet ISF mengarahkan laporan kejahatan siber, pemerasan online dan ancaman siber ke Biro Kejahatan Siber dan Kekayaan Intelektual melalui telepon 01/293293 atau formulir Pengaduan Anonim ISF. Ini adalah saluran pelaporan insiden, bukan program pengujian resmi."
+    }
+  },
+  {
     "id": "lb-lebanon-cert",
     "name": "Lebanon CERT",
     "country_code": "LB",

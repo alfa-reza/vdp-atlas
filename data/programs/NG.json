@@ -420,6 +420,47 @@
     "program_type": "passive"
   },
   {
+    "id": "ng-ospre-vdp",
+    "name": "OSPRE Nigeria (Office for Strategic Preparedness and Resilience) Responsible Disclosure",
+    "country_code": "NG",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://osprenigeria.gov.ng/",
+    "policy_url": "https://osprenigeria.gov.ng/acceptable-use",
+    "contact_url": null,
+    "contact_email": "security@osprenigeria.gov.ng",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "osprenigeria.gov.ng"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng.",
+      "id": "Probing, pemindaian, atau pengujian kerentanan tanpa otorisasi dilarang; laporkan kerentanan yang ditemukan ke security@osprenigeria.gov.ng."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only.",
+      "id": "Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only."
+    }
+  },
+  {
     "id": "ng-whitehat-ng",
     "name": "WhiteHat NG",
     "country_code": "NG",

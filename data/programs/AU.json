@@ -1,5 +1,42 @@
 [
   {
+    "id": "au-abc",
+    "name": "Australian Broadcasting Corporation (ABC)",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.abc.net.au",
+    "policy_url": "https://help.abc.net.au/hc/en-us/articles/11387346006159-ABC-Responsible-Disclosure-Guideline",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.abc.net.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "abc.net.au"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt names a security contact and a Responsible Disclosure Guideline. The guideline page was behind a bot challenge when checked, so its terms could not be read.",
+      "id": "security.txt mencantumkan kontak keamanan dan Pedoman Pengungkapan Bertanggung Jawab. Halaman pedoman berada di balik tantangan bot saat diperiksa, sehingga ketentuannya tidak dapat dibaca."
+    }
+  },
+  {
     "id": "au-act-government-vdp",
     "name": "ACT Government VDP",
     "country_code": "AU",
@@ -34,6 +71,85 @@
     "notes": {
       "en": "ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor.",
       "id": "VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor."
+    }
+  },
+  {
+    "id": "au-airtasker",
+    "name": "Airtasker",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.airtasker.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@airtasker.com",
+    "securitytxt_url": "https://www.airtasker.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "airtasker.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a security contact address. Its Expires field is in the past, so the file may be stale.",
+      "id": "security.txt memuat alamat kontak keamanan. Kolom Expires sudah lewat, sehingga berkas mungkin kedaluwarsa."
+    }
+  },
+  {
+    "id": "au-airwallex",
+    "name": "Airwallex",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules",
+    "policy_url": "https://help.airwallex.com/hc/en-gb/articles/900004502526-Bug-Bounty-Program-Rules",
+    "contact_url": null,
+    "contact_email": "bugbounty@airwallex.com",
+    "securitytxt_url": "https://www.airwallex.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "airwallex.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Monetary rewards at the discretion of the reward panel; amounts vary with severity and originality.",
+      "id": "Hadiah uang sesuai kebijakan panel hadiah; jumlahnya bervariasi menurut tingkat keparahan dan orisinalitas."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope is essentially all Airwallex-owned web services on *.airwallex.com that handle sensitive user data. Automated scanners, DoS, social engineering and listed low-impact findings are excluded.",
+      "id": "Cakupan pada dasarnya semua layanan web milik Airwallex di *.airwallex.com yang menangani data pengguna sensitif. Pemindai otomatis, DoS, rekayasa sosial, dan temuan berdampak rendah yang tercantum dikecualikan."
     }
   },
   {
@@ -110,6 +226,44 @@
       "id": "Program Pengungkapan Kerentanan ASIC menerima laporan lewat email vulnerability.disclosures@asic.gov.au. Tidak ada kompensasi; ASIC mencantumkan nama atau alias pelapor atas permintaan. Cakupan mencakup asic.gov.au, moneysmart.gov.au, dan layanan ASIC lainnya."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "au-athena-home-loans",
+    "name": "Athena Home Loans",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.athena.com.au",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@athena.com.au",
+    "securitytxt_url": "https://www.athena.com.au/.well-known/security.txt",
+    "pgp_key_url": "https://www.athena.com.au/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "athena.com.au"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a security email address and PGP key; no policy page is published.",
+      "id": "security.txt mencantumkan email keamanan dan kunci PGP; tidak ada halaman kebijakan yang dipublikasikan."
+    }
   },
   {
     "id": "au-ausgrid",
@@ -373,6 +527,44 @@
     }
   },
   {
+    "id": "au-city-of-bendigo",
+    "name": "City of Bendigo (Greater Bendigo City Council)",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.bendigo.vic.gov.au",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability@bendigo.vic.gov.au",
+    "securitytxt_url": "https://www.bendigo.vic.gov.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bendigo.vic.gov.au"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a vulnerability-reporting email address for the council. No policy page, scope or safe-harbour statement is published.",
+      "id": "security.txt memuat alamat email pelaporan kerentanan untuk dewan kota. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour."
+    }
+  },
+  {
     "id": "au-commbank",
     "name": "Commonwealth Bank of Australia (CommBank)",
     "country_code": "AU",
@@ -519,6 +711,49 @@
       "id": "Program Pengungkapan Kerentanan Departemen Home Affairs: email VulnerabilityDisclosure@homeaffairs.gov.au. Departemen tidak membayar laporan dan menerbitkan ucapan terima kasih dengan izin. Tanggal kedaluwarsa security.txt sudah lewat saat penelitian, tetapi halaman VDP masih aktif."
     },
     "program_type": "active"
+  },
+  {
+    "id": "au-digital-surge",
+    "name": "Digital Surge",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.digitalsurge.com.au/bug-bounty/",
+    "policy_url": "https://www.digitalsurge.com.au/bug-bounty/",
+    "contact_url": null,
+    "contact_email": "contact@digitalsurge.com.au",
+    "securitytxt_url": "https://www.digitalsurge.com.au/.well-known/security.txt",
+    "pgp_key_url": "https://digitalsurge.com.au/.well-known/pgp-key.txt",
+    "hall_of_fame_url": "https://www.digitalsurge.com.au/bug-bounty/thanks/",
+    "domains": [
+      "digitalsurge.com.au",
+      "app.digitalsurge.com.au",
+      "mcp.digitalsurge.com.au"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these rules in good faith, we consider your research authorised. We will not pursue or support legal action against you for it.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Bounties paid in USDT on Ethereum for valid, previously unknown, in-scope findings, graded by severity and real-world impact.",
+      "id": "Hadiah dibayarkan dalam USDT di Ethereum untuk temuan valid, belum diketahui sebelumnya, dan dalam cakupan, dinilai berdasarkan keparahan dan dampak nyata."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-run programme, no platform. Scope: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au and the current iOS/Android apps. Test with your own accounts; reports by email with the subject starting 'Security report'.",
+      "id": "Program yang dijalankan sendiri, tanpa platform. Cakupan: digitalsurge.com.au, app.digitalsurge.com.au, mcp.digitalsurge.com.au dan aplikasi iOS/Android terbaru. Uji dengan akun sendiri; laporan lewat email dengan subjek diawali 'Security report'."
+    }
   },
   {
     "id": "au-education-services-australia",
@@ -706,6 +941,82 @@
     }
   },
   {
+    "id": "au-halaxy",
+    "name": "Halaxy",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.halaxy.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@halaxy.com",
+    "securitytxt_url": "https://www.halaxy.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "halaxy.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a security contact email only.",
+      "id": "security.txt hanya memuat email kontak keamanan."
+    }
+  },
+  {
+    "id": "au-healthengine",
+    "name": "HealthEngine",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.healthengine.com.au",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@healthengine.com.au",
+    "securitytxt_url": "https://www.healthengine.com.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "healthengine.com.au"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Signed security.txt with a security contact address and PGP key reference.",
+      "id": "security.txt bertanda tangan dengan alamat kontak keamanan dan referensi kunci PGP."
+    }
+  },
+  {
     "id": "au-heidi-health",
     "name": "Heidi Health",
     "country_code": "AU",
@@ -743,6 +1054,44 @@
     }
   },
   {
+    "id": "au-lake-macquarie-city-council",
+    "name": "Lake Macquarie City Council",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://security.lakemac.com.au",
+    "policy_url": null,
+    "contact_url": "https://security.lakemac.com.au",
+    "contact_email": null,
+    "securitytxt_url": "https://www.lakemac.com.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lakemac.com.au"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt points to a 'Bug or vulnerability report' form at security.lakemac.com.au. The form requires JavaScript, so its terms could not be read; no policy page is published.",
+      "id": "security.txt mengarah ke formulir 'Bug or vulnerability report' di security.lakemac.com.au. Formulir memerlukan JavaScript, sehingga ketentuannya tidak dapat dibaca; tidak ada halaman kebijakan."
+    }
+  },
+  {
     "id": "au-macquarie-university",
     "name": "Macquarie University",
     "country_code": "AU",
@@ -777,6 +1126,44 @@
     "notes": {
       "en": "permission first",
       "id": "izin dulu"
+    }
+  },
+  {
+    "id": "au-megaport",
+    "name": "Megaport",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.megaport.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability.disclosure@megaport.com",
+    "securitytxt_url": "https://www.megaport.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.megaport.com/.well-known/security.pgp",
+    "hall_of_fame_url": null,
+    "domains": [
+      "megaport.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt provides a vulnerability disclosure email address and PGP key.",
+      "id": "security.txt menyediakan alamat email pengungkapan kerentanan dan kunci PGP."
     }
   },
   {
@@ -928,6 +1315,44 @@
     }
   },
   {
+    "id": "au-prospa",
+    "name": "Prospa",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.prospa.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability.disclosure@prospa.com",
+    "securitytxt_url": "https://www.prospa.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prospa.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a vulnerability disclosure email address only.",
+      "id": "security.txt hanya memuat alamat email pengungkapan kerentanan."
+    }
+  },
+  {
     "id": "au-queensland",
     "name": "Queensland",
     "country_code": "AU",
@@ -999,6 +1424,82 @@
     "notes": {
       "en": "QUT vulnerability disclosure statement providing explicit safe harbor and adherence to ISO/IEC 29147.",
       "id": "Pernyataan pengungkapan kerentanan QUT yang memberikan safe harbor eksplisit dan mematuhi ISO/IEC 29147."
+    }
+  },
+  {
+    "id": "au-service-nsw",
+    "name": "Service NSW",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures",
+    "policy_url": "https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures",
+    "contact_url": "https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures/report-a-security-vulnerability",
+    "contact_email": null,
+    "securitytxt_url": "https://www.service.nsw.gov.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "service.nsw.gov.au"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Covers Service NSW-owned assets including service.nsw.gov.au websites and the Service NSW app. Submission form on the official site; recognition list published.",
+      "id": "Mencakup aset milik Service NSW termasuk situs service.nsw.gov.au dan aplikasi Service NSW. Formulir pengiriman di situs resmi; daftar pengakuan dipublikasikan."
+    }
+  },
+  {
+    "id": "au-servicem8",
+    "name": "ServiceM8",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.servicem8.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@servicem8.com",
+    "securitytxt_url": "https://www.servicem8.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "servicem8.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a security contact email only.",
+      "id": "security.txt hanya memuat email kontak keamanan."
     }
   },
   {
@@ -1190,6 +1691,44 @@
     "notes": {
       "en": "Australian bank St. George runs a responsible disclosure program through its security centre.",
       "id": "Bank Australia St. George menjalankan program pengungkapan bertanggung jawab melalui pusat keamanannya."
+    }
+  },
+  {
+    "id": "au-stirling-city-of-stirling",
+    "name": "City of Stirling",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.stirling.wa.gov.au/privacy",
+    "policy_url": "https://www.stirling.wa.gov.au/privacy",
+    "contact_url": null,
+    "contact_email": "cybersecurity@stirling.wa.gov.au",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stirling.wa.gov.au",
+      "stirling.net.au"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability Disclosure Process published in the council's privacy page. Scope is stirling.wa.gov.au and subdomains plus stirling.net.au. Reports in English only. No compensation.",
+      "id": "Proses Pengungkapan Kerentanan dipublikasikan di halaman privasi dewan. Cakupan stirling.wa.gov.au dan subdomainnya serta stirling.net.au. Laporan hanya dalam bahasa Inggris. Tidak ada kompensasi."
     }
   },
   {
@@ -1533,6 +2072,47 @@
     }
   },
   {
+    "id": "au-western-australia-department-of-education",
+    "name": "Department of Education (Western Australia)",
+    "country_code": "AU",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.education.wa.edu.au/en/website-security",
+    "policy_url": "https://www.education.wa.edu.au/en/website-security",
+    "contact_url": "https://www.education.wa.edu.au/web/form/submit/-/form/pws/website-vulnerability-report",
+    "contact_email": null,
+    "securitytxt_url": "https://www.education.wa.edu.au/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "education.wa.edu.au",
+      "connect.det.wa.edu.au",
+      "ikon.education.wa.edu.au",
+      "myresources.education.wa.edu.au"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Encourages researchers to report vulnerabilities on four in-scope websites via an official form. No compensation is provided. No safe harbour statement is published.",
+      "id": "Mendorong peneliti melaporkan kerentanan pada empat situs dalam cakupan melalui formulir resmi. Tidak ada kompensasi. Tidak ada pernyataan safe harbour yang dipublikasikan."
+    }
+  },
+  {
     "id": "au-western-australia-dtmi-transport",
     "name": "Western Australia; DTMI Transport",
     "country_code": "AU",
@@ -1606,5 +2186,44 @@
       "id": "Halaman pengungkapan bertanggung jawab di situs Westpac sendiri. Masalah teknis dapat dikirim ke VulnDisclosure@westpac.com.au atau melalui formulir pengungkapan kerentanan yang ditautkan (dikelola di Bugcrowd). Halaman ini tidak memuat pernyataan safe harbor dan tidak menyebut imbalan."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "au-wisetech-global",
+    "name": "WiseTech Global",
+    "country_code": "AU",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wisetechglobal.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@wisetechglobal.com",
+    "securitytxt_url": "https://www.wisetechglobal.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wisetechglobal.com",
+      "cargowise.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Signed security.txt pointing to the CSIRT email address, with canonical copies on wisetechglobal.com and cargowise.com.",
+      "id": "security.txt bertanda tangan yang mengarah ke alamat email CSIRT, dengan salinan kanonik di wisetechglobal.com dan cargowise.com."
+    }
   }
 ]

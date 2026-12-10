@@ -37,6 +37,44 @@
     }
   },
   {
+    "id": "il-fiverr",
+    "name": "Fiverr",
+    "country_code": "IL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fiverr.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@fiverr.com",
+    "securitytxt_url": "https://www.fiverr.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fiverr.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes only a security contact email; no policy or programme terms are published on the site.",
+      "id": "security.txt hanya memuat email kontak keamanan; tidak ada kebijakan atau ketentuan program yang dipublikasikan di situs."
+    }
+  },
+  {
     "id": "il-incd-cvd-cna",
     "name": "INCD CVD/CNA",
     "country_code": "IL",
@@ -185,6 +223,44 @@
     "notes": {
       "en": "Walla's live security.txt at the corrected .well-known path states WE PAY BUG BOUNTY, gives support@walla.net.il as contact with preferred languages en and he, and lists named past researchers in a hall of fame, with no safe harbor text.",
       "id": "File security.txt Walla yang aktif di jalur .well-known yang diperbaiki menyatakan WE PAY BUG BOUNTY, memberikan support@walla.net.il sebagai kontak dengan bahasa pilihan en dan he, dan mencantumkan nama peneliti terdahulu dalam hall of fame, tanpa teks safe harbor."
+    }
+  },
+  {
+    "id": "il-wix",
+    "name": "Wix",
+    "country_code": "IL",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.wix.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-report@wix.com",
+    "securitytxt_url": "https://www.wix.com/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wix.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt at the site root gives a security reporting email and points to a Wix support article about reporting a security issue.",
+      "id": "security.txt di akar situs memberikan email pelaporan keamanan dan mengarah ke artikel dukungan Wix tentang pelaporan masalah keamanan."
     }
   }
 ]

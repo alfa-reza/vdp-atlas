@@ -1,5 +1,122 @@
 [
   {
+    "id": "za-aquilla-training-vdp",
+    "name": "Aquilla Training Responsible Disclosure Policy",
+    "country_code": "ZA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.aquilla.co.za/",
+    "policy_url": "https://www.aquilla.co.za/disclosure-policy/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aquilla.co.za"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AF"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Aquilla Training (part of Aquilla Group, education/training company) has a verified Responsible Disclosure Policy page at aquilla.co.za/disclosure-policy/. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact form on website. No monetary rewards. Hall of Fame not mentioned. Contact not specified separately from general contact. Policy last updated 20/11/2018. Sister company Aquilla Wellness Solutions has separate but similar policy at aquillasa.co.za/disclosure-policy.",
+      "id": "Aquilla Training (part of Aquilla Group, education/training company) has a verified Responsible Disclosure Policy page at aquilla.co.za/disclosure-policy/. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact form on website. No monetary rewards. Hall of Fame not mentioned. Contact not specified separately from general contact. Policy last updated 20/11/2018. Sister company Aquilla Wellness Solutions has separate but similar policy at aquillasa.co.za/disclosure-policy."
+    }
+  },
+  {
+    "id": "za-aquilla-wellness-vdp",
+    "name": "Aquilla Wellness Solutions Responsible Disclosure Policy",
+    "country_code": "ZA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.aquillasa.co.za/",
+    "policy_url": "https://www.aquillasa.co.za/disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aquillasa.co.za"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AF"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Aquilla Wellness Solutions (Pty) Ltd (AWS) - wellness/counselling company, part of Aquilla Group. Has verified Responsible Disclosure Policy page at aquillasa.co.za/disclosure-policy. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact on website. No monetary rewards. Policy last updated 30 August 2020. Sister company Aquilla Training has separate but similar policy at aquilla.co.za/disclosure-policy.",
+      "id": "Aquilla Wellness Solutions (Pty) Ltd (AWS) - wellness/counselling company, part of Aquilla Group. Has verified Responsible Disclosure Policy page at aquillasa.co.za/disclosure-policy. Explicit safe harbor confirmed: 'We will not take legal action against you or terminate your access to the Service if you discover and report security vulnerabilities responsibly in compliance with this policy.' Active program - invites white hat researchers. Submission via contact on website. No monetary rewards. Policy last updated 30 August 2020. Sister company Aquilla Training has separate but similar policy at aquilla.co.za/disclosure-policy."
+    }
+  },
+  {
+    "id": "za-bkb-vdp",
+    "name": "BKB Limited Vulnerability Disclosure",
+    "country_code": "ZA",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.bkb.co.za/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bkb.co.za",
+    "securitytxt_url": "https://www.bkb.co.za/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bkb.co.za"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AF"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BKB Limited (agriculture company - beef, livestock, wool, mohair, dairy) has a RFC 9116-compliant security.txt at bkb.co.za/.well-known/security.txt with Contact mailto:security@bkb.co.za, Expires 2027-08-19, Preferred-Languages: en, af (Afrikaans). No policy page, no safe harbor statement found. Basic security.txt-only disclosure channel - passive classification.",
+      "id": "BKB Limited (agriculture company - beef, livestock, wool, mohair, dairy) has a RFC 9116-compliant security.txt at bkb.co.za/.well-known/security.txt with Contact mailto:security@bkb.co.za, Expires 2027-08-19, Preferred-Languages: en, af (Afrikaans). No policy page, no safe harbor statement found. Basic security.txt-only disclosure channel - passive classification."
+    }
+  },
+  {
     "id": "za-bob-shop-bidorbuy",
     "name": "Bob Shop (bidorbuy) Vulnerability Disclosure",
     "country_code": "ZA",
@@ -37,6 +154,45 @@
       "id": "Bob Shop (dahulu bidorbuy), marketplace Afrika Selatan yang dikelola Bob Group. security.txt di bidorbuy.co.za mencantumkan tech+vulnerability@bobshop.co.za, kunci PGP, dan kebijakan pengungkapan kerentanan di bobshop.co.za; halaman kebijakan terlindung dari bot sehingga safe harbor tidak dapat dibaca."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "za-capetown-safety",
+    "name": "City of Cape Town Safety and Security Directorate",
+    "country_code": "ZA",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.capetown.gov.za/",
+    "policy_url": null,
+    "contact_url": "https://www.capetown.gov.za/departments/safety-and-security/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "capetown.gov.za"
+    ],
+    "channels": [
+      "other",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AF"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "City of Cape Town metro police and emergency services. Public Emergency Communication Centre: 021 480 7700 (24 hours). City App allows reporting of by-law and criminal acts in 17 sub-categories. Has Open Data Policy and Disaster Risk Management Plan but no public vulnerability disclosure channel for external researchers.",
+      "id": "City of Cape Town metro police and emergency services. Public Emergency Communication Centre: 021 480 7700 (24 hours). City App allows reporting of by-law and criminal acts in 17 sub-categories. Has Open Data Policy and Disaster Risk Management Plan but no public vulnerability disclosure channel for external researchers."
+    }
   },
   {
     "id": "za-capitec-vulnerability-disclosure-policy",
@@ -148,6 +304,46 @@
     "notes": {
       "en": "recognition unstated; request credit explicitly (full policy PDF unread); public payment-tech surface; customer-device testing needs customer permission; very low competition",
       "id": "pengakuan tidak dinyatakan; minta kredit eksplisit (PDF kebijakan penuh belum dibaca); permukaan teknologi pembayaran publik; pengujian perangkat pelanggan butuh izin pelanggan; kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "za-gauteng-hotline",
+    "name": "Gauteng Provincial Government Hotline / Incident Reporting",
+    "country_code": "ZA",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.gauteng.gov.za/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "hotline@gauteng.gov.za",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gauteng.gov.za"
+    ],
+    "channels": [
+      "email",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AF",
+      "ZU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Gauteng Provincial Government hotline for reporting issues including security concerns. Departments have internal IT security policies but no public VDP found. Premier's office contact: 0800 22 88 27. Department of e-Government has R1.7 billion budget for cybersecurity including Provincial Cybersecurity Strategy and Gauteng Security Operations Centre. info.gdcs@gauteng.gov.za for Department of Community Safety.",
+      "id": "Gauteng Provincial Government hotline for reporting issues including security concerns. Departments have internal IT security policies but no public VDP found. Premier's office contact: 0800 22 88 27. Department of e-Government has R1.7 billion budget for cybersecurity including Provincial Cybersecurity Strategy and Gauteng Security Operations Centre. info.gdcs@gauteng.gov.za for Department of Community Safety."
     }
   },
   {
@@ -413,6 +609,44 @@
     "program_type": "active"
   },
   {
+    "id": "za-pepkor-vdp",
+    "name": "Pepkor Holdings Vulnerability Disclosure Policy",
+    "country_code": "ZA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.pepkor.co.za/",
+    "policy_url": "https://pepkor.co.za/wp-content/uploads/Pepkor-Public-Vulnerability-Disclosure-Policy.pdf",
+    "contact_url": null,
+    "contact_email": "infosec@pepkor.co.za",
+    "securitytxt_url": "https://pepkor.co.za/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.pepkor.co.za/hall-of-fame.html",
+    "domains": [
+      "pepkor.co.za"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pepkor Holdings (retail group: Pep, Cascade, Ackermans, Budget Clothing, Markdoen, Jambos, etc.) has a security.txt at pepkor.co.za/.well-known/security.txt with contact infosec@pepkor.co.za, policy URL to public VDP PDF, acknowledgment URL to hall-of-fame page, Preferred-Languages: en. VDP PDF could not be opened (PDF rejection by webfetch). No safe harbor language confirmed. Acknowledgment via hall-of-fame page. No PGP encryption supported.",
+      "id": "Pepkor Holdings (retail group: Pep, Cascade, Ackermans, Budget Clothing, Markdoen, Jambos, etc.) has a security.txt at pepkor.co.za/.well-known/security.txt with contact infosec@pepkor.co.za, policy URL to public VDP PDF, acknowledgment URL to hall-of-fame page, Preferred-Languages: en. VDP PDF could not be opened (PDF rejection by webfetch). No safe harbor language confirmed. Acknowledgment via hall-of-fame page. No PGP encryption supported."
+    }
+  },
+  {
     "id": "za-sanren-csirt-tenet-south-africa",
     "name": "SANReN CSIRT / TENET (South Africa)",
     "country_code": "ZA",
@@ -634,6 +868,43 @@
     "notes": {
       "en": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated.",
       "id": "Policy effective July 2026, issued by WSU BrandShop (retail channel of Walter Sisulu University). Acknowledgement within 5 business days; remediation timeline shared confidentially. No participant limit stated."
+    }
+  },
+  {
+    "id": "za-westerncape-vdp",
+    "name": "Western Cape Provincial Government VDP",
+    "country_code": "ZA",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.westerncape.gov.za/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@westerncape.gov.za",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "westerncape.gov.za"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Email-only disclosure channel for provincial government systems. UNVERIFIED - policy_url null, contact_email assumed. WCG has internal Information Security Incident and Vulnerability Management Policy (Ref: 8/7/2/1/6/9, Version 3.0, 15/12/2021) found via eTenders, but this is not a public VDP. ictpolicies@westerncape.gov.za is the policy contact.",
+      "id": "Email-only disclosure channel for provincial government systems. UNVERIFIED - policy_url null, contact_email assumed. WCG has internal Information Security Incident and Vulnerability Management Policy (Ref: 8/7/2/1/6/9, Version 3.0, 15/12/2021) found via eTenders, but this is not a public VDP. ictpolicies@westerncape.gov.za is the policy contact."
     }
   },
   {

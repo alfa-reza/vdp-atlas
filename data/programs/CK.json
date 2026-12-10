@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ck-cook-islands-opm-ict",
+    "name": "Cook Islands Office of the Prime Minister - ICT Division",
+    "country_code": "CK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.pmoffice.gov.ck/our-work/ict/",
+    "policy_url": "https://www.pmoffice.gov.ck/our-work/national-security/",
+    "contact_url": null,
+    "contact_email": "pmoffice@cookislands.gov.ck",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pmoffice.gov.ck"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The ICT Division of the Office of the Prime Minister provides security oversight of government IT infrastructure. No dedicated security-reporting address is published; the office contact is pmoffice@cookislands.gov.ck. The National Security page publishes the Cook Islands Cyber Security Policy 2024.",
+      "id": "Divisi TIK Kantor Perdana Menteri menyediakan pengawasan keamanan infrastruktur TI pemerintah. Tidak ada alamat pelaporan keamanan khusus; kontak kantor adalah pmoffice@cookislands.gov.ck. Halaman Keamanan Nasional memublikasikan Kebijakan Keamanan Siber Kepulauan Cook 2024."
+    }
+  }
+]

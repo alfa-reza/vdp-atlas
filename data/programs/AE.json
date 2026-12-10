@@ -1,5 +1,45 @@
 [
   {
+    "id": "ae-abu-dhabi-police-aman",
+    "name": "Abu Dhabi Police - Aman Service",
+    "country_code": "AE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.adpolice.gov.ae/en/ContactUs",
+    "policy_url": null,
+    "contact_url": "https://aman.adpolice.gov.ae/",
+    "contact_email": "aman@adpolice.gov.ae",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "adpolice.gov.ae"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The official contact page lists the Aman Service (phone 8002626, aman@adpolice.gov.ae) for security and cybercrime reports. This is an incident-reporting channel, not an authorised vulnerability testing programme.",
+      "id": "Halaman kontak resmi mencantumkan Layanan Aman (telepon 8002626, aman@adpolice.gov.ae) untuk laporan keamanan dan kejahatan siber. Ini adalah saluran pelaporan insiden, bukan program pengujian kerentanan resmi."
+    }
+  },
+  {
     "id": "ae-alabrish-technologies",
     "name": "ALAbrish Technologies",
     "country_code": "AE",
@@ -164,6 +204,45 @@
     }
   },
   {
+    "id": "ae-dubai-desc-incident-reporting",
+    "name": "Dubai Electronic Security Center (DESC) - Incident Reporting",
+    "country_code": "AE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.desc.gov.ae/incident-reporting/",
+    "policy_url": "https://www.desc.gov.ae/incident-reporting/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "desc.gov.ae"
+    ],
+    "channels": [
+      "portal",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Dubai government incident-reporting page. Cybercrimes are reported to the Dubai Police eCrime portal at ecrimehub.gov.ae; no vulnerability testing scope or safe harbour is published. The portal itself could not be opened by this checker.",
+      "id": "Halaman pelaporan insiden Pemerintah Dubai. Kejahatan siber dilaporkan ke portal eCrime Kepolisian Dubai di ecrimehub.gov.ae; tidak ada cakupan pengujian kerentanan atau safe harbour. Portal itu sendiri tidak dapat dibuka oleh pemeriksa ini."
+    }
+  },
+  {
     "id": "ae-emirates-nbd-vdp",
     "name": "Emirates NBD",
     "country_code": "AE",
@@ -284,6 +363,43 @@
     "notes": {
       "en": "The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated.",
       "id": "Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan."
+    }
+  },
+  {
+    "id": "ae-majid-al-futtaim",
+    "name": "Majid Al Futtaim",
+    "country_code": "AE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+    "policy_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+    "contact_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "majidalfuttaim.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Majid Al Futtaim, the Dubai-based retail and leisure group, runs a responsible disclosure policy and offers a bounty.",
+      "id": "Majid Al Futtaim, grup ritel dan gaya hidup asal Dubai, menjalankan kebijakan pengungkapan yang bertanggung jawab dan menawarkan bounty."
     }
   },
   {
@@ -445,43 +561,6 @@
     "notes": {
       "en": "public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)",
       "id": "HoF publik + surat rekomendasi LinkedIn + koordinasi CVE; bounty berbayar direncanakan Q1 2027"
-    }
-  },
-  {
-    "id": "ae-majid-al-futtaim",
-    "name": "Majid Al Futtaim",
-    "country_code": "AE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
-    "policy_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
-    "contact_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "majidalfuttaim.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Majid Al Futtaim, the Dubai-based retail and leisure group, runs a responsible disclosure policy and offers a bounty.",
-      "id": "Majid Al Futtaim, grup ritel dan gaya hidup asal Dubai, menjalankan kebijakan pengungkapan yang bertanggung jawab dan menawarkan bounty."
     }
   },
   {

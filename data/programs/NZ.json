@@ -112,6 +112,161 @@
     "program_type": "active"
   },
   {
+    "id": "nz-fisher-paykel",
+    "name": "Fisher & Paykel Appliances",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.fisherpaykel.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "is@fisherpaykel.com",
+    "securitytxt_url": "https://www.fisherpaykel.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.fisherpaykel.com/global/it_at_fisherpaykel_com_PGP.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "fisherpaykel.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes an information-security email address and an OpenPGP key. No policy page, scope or safe-harbour statement is published.",
+      "id": "security.txt memuat alamat email keamanan informasi dan kunci OpenPGP. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour."
+    }
+  },
+  {
+    "id": "nz-gcsb-new-zealand-intelligence-community",
+    "name": "GCSB / New Zealand Intelligence Community",
+    "country_code": "NZ",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://www.gcsb.govt.nz/responsible-disclosure-guidelines",
+    "policy_url": "https://www.gcsb.govt.nz/responsible-disclosure-guidelines",
+    "contact_url": null,
+    "contact_email": "web@nzic.govt.nz",
+    "securitytxt_url": "https://www.gcsb.govt.nz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gcsb.govt.nz",
+      "nzic.govt.nz",
+      "nzsis.govt.nz",
+      "protectivesecurity.govt.nz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you, suspend or terminate your access to our services as long as you follow these guidelines when reporting the issue to us.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible Disclosure Guidelines for NZIC websites including gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz and protectivesecurity.govt.nz. Reports in English by email; acknowledgement within seven days. Third-party hosted services and other agencies are out of scope.",
+      "id": "Pedoman Pengungkapan Bertanggung Jawab untuk situs NZIC termasuk gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz dan protectivesecurity.govt.nz. Laporan dalam bahasa Inggris melalui email; konfirmasi dalam tujuh hari. Layanan pihak ketiga dan instansi lain di luar cakupan."
+    }
+  },
+  {
+    "id": "nz-genesis-energy",
+    "name": "Genesis Energy",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.genesisenergy.co.nz",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@genesisenergy.co.nz",
+    "securitytxt_url": "https://www.genesisenergy.co.nz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "genesisenergy.co.nz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a security contact email only; no policy, scope or reward information is published.",
+      "id": "security.txt hanya memuat email kontak keamanan; tidak ada kebijakan, cakupan, atau informasi hadiah."
+    }
+  },
+  {
+    "id": "nz-heartland-bank",
+    "name": "Heartland Bank",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.heartland.co.nz",
+    "policy_url": "https://www.heartland.co.nz/fraud-scams-and-security/online-security",
+    "contact_url": null,
+    "contact_email": "security@heartland.co.nz",
+    "securitytxt_url": "https://www.heartland.co.nz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "heartland.co.nz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published.",
+      "id": "security.txt mencantumkan email dan telepon keamanan. Halaman online-security yang ditautkan menjelaskan cara melaporkan aktivitas mencurigakan, bukan program pengujian; tidak ada cakupan atau safe harbour."
+    }
+  },
+  {
     "id": "nz-kiwibank",
     "name": "Kiwibank Responsible Disclosure Programme",
     "country_code": "NZ",
@@ -448,6 +603,44 @@
     "program_type": "passive"
   },
   {
+    "id": "nz-pushpay",
+    "name": "Pushpay",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.pushpay.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@pushpay.com",
+    "securitytxt_url": "https://www.pushpay.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pushpay.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt gives a security email and states that Pushpay does not pay bug bounties.",
+      "id": "security.txt memberikan email keamanan dan menyatakan bahwa Pushpay tidak membayar bug bounty."
+    }
+  },
+  {
     "id": "nz-reserve-bank-of-new-zealand",
     "name": "Reserve Bank of New Zealand (RBNZ) Responsible Disclosure",
     "country_code": "NZ",
@@ -524,6 +717,44 @@
     }
   },
   {
+    "id": "nz-trade-me",
+    "name": "Trade Me",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.trademe.co.nz",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sitesecurity@trademe.co.nz",
+    "securitytxt_url": "https://www.trademe.co.nz/.well-known/security.txt",
+    "pgp_key_url": "https://keyserver.ubuntu.com/pks/lookup?search=E2BB542E0D06716081704D9E206E45416DD2D5B7&fingerprint=on&op=index",
+    "hall_of_fame_url": null,
+    "domains": [
+      "trademe.co.nz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a security contact and PGP key only; no disclosure policy or programme terms are published.",
+      "id": "security.txt hanya memuat kontak keamanan dan kunci PGP; tidak ada kebijakan pengungkapan atau ketentuan program yang dipublikasikan."
+    }
+  },
+  {
     "id": "nz-university-of-canterbury",
     "name": "University of Canterbury",
     "country_code": "NZ",
@@ -559,6 +790,50 @@
     "notes": {
       "en": "Bugcrowd; HoF (100 names); confirm exact engagement URL live",
       "id": "Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live"
+    }
+  },
+  {
+    "id": "nz-vend",
+    "name": "Vend",
+    "country_code": "NZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.vend.com/responsible-disclosure-policy.txt",
+    "policy_url": "https://www.vend.com/responsible-disclosure-policy.txt",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@vend.com",
+    "securitytxt_url": "https://www.vend.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.vend.com/security-hall-of-fame.txt",
+    "domains": [
+      "vend.com",
+      "finn.no",
+      "dba.dk",
+      "bilbasen.dk",
+      "blocket.se",
+      "tori.fi",
+      "oikotie.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy;",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible Disclosure Policy covering *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi and *.oikotie.fi. No money or swag; recognition in the Security Hall of Fame.",
+      "id": "Kebijakan Pengungkapan Bertanggung Jawab mencakup *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi dan *.oikotie.fi. Tidak ada uang atau swag; pengakuan di Security Hall of Fame."
     }
   }
 ]

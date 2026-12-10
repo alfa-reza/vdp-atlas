@@ -76,6 +76,45 @@
     }
   },
   {
+    "id": "tr-btcturk",
+    "name": "BtcTurk",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.btcturk.com/odul-avciligi",
+    "policy_url": "https://www.btcturk.com/odul-avciligi",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "btcturk.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "TR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BtcTurk publishes a reward program page; reports reach security@btcturk.com via its security.txt.",
+      "id": "BtcTurk menerbitkan halaman program imbalan; laporan disampaikan ke security@btcturk.com melalui security.txt-nya."
+    }
+  },
+  {
     "id": "tr-denizbank",
     "name": "DenizBank",
     "country_code": "TR",
@@ -111,6 +150,45 @@
     "notes": {
       "en": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap.",
       "id": "Bank Türkiye (grup Emirates NBD). Cakupan: aplikasi web/mobile, API, web/mobile Wina dan Moskwa, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Daftar di luar cakupan panjang. Tanpa SLA atau hadiah yang dipublikasikan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "tr-dream-games",
+    "name": "Dream Games",
+    "country_code": "TR",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://www.dreamgames.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersecurity@dreamgames.com",
+    "securitytxt_url": "https://www.dreamgames.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dreamgames.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt publishes a cybersecurity contact email only; no policy, scope or safe-harbour statement is published.",
+      "id": "security.txt hanya memuat email kontak keamanan siber; tidak ada kebijakan, cakupan, atau pernyataan safe harbour."
     }
   },
   {
@@ -416,45 +494,6 @@
     "notes": {
       "en": "municipal asset contact",
       "id": "kontak aset pemkot"
-    }
-  },
-  {
-    "id": "tr-btcturk",
-    "name": "BtcTurk",
-    "country_code": "TR",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.btcturk.com/odul-avciligi",
-    "policy_url": "https://www.btcturk.com/odul-avciligi",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "btcturk.com"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "TR",
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "BtcTurk publishes a reward program page; reports reach security@btcturk.com via its security.txt.",
-      "id": "BtcTurk menerbitkan halaman program imbalan; laporan disampaikan ke security@btcturk.com melalui security.txt-nya."
     }
   }
 ]
