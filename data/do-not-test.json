@@ -1,105 +1,5 @@
 [
   {
-    "id": "global-afghanistan",
-    "entity": "Afghanistan",
-    "country_code": "GLOBAL",
-    "category": "closed_channel",
-    "summary_en": "Afghanistan lacks a formal national CERT or functional vulnerability disclosure mechanisms.",
-    "summary_id": "Afghanistan tidak memiliki CERT nasional formal atau mekanisme pengungkapan kerentanan yang berfungsi.",
-    "source_url": "https://mcit.gov.af/en/node/6938",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "au-apra",
-    "entity": "APRA",
-    "country_code": "AU",
-    "category": "testing_prohibited",
-    "summary_en": "The Australian Prudential Regulation Authority does not authorize external security testing on its systems.",
-    "summary_id": "Australian Prudential Regulation Authority tidak mengizinkan pengujian keamanan eksternal pada sistem mereka.",
-    "source_url": "https://www.apra.gov.au/security",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "in-bajaj-life-insurance",
-    "entity": "Bajaj Life Insurance",
-    "country_code": "IN",
-    "category": "policy_conflict",
-    "summary_en": "Recognition list exists without safe harbor provisions and with restrictive terms regarding exploit actions.",
-    "summary_id": "Daftar pengakuan tersedia tanpa ketentuan safe harbor dan dengan batasan ketat terkait tindakan eksploitasi.",
-    "source_url": "https://www.bajajlifeinsurance.com/Responsible-disclosure-Security-bugs.html",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "global-bugcrowd-hack-me",
-    "entity": "Bugcrowd Hack Me",
-    "country_code": "GLOBAL",
-    "category": "closed_channel",
-    "summary_en": "The Bugcrowd Hack Me program is an unmonitored testing sandbox that is not reviewed or triaged and yields no credits or rewards. Real platform vulnerabilities must be submitted through Bugcrowd's official bug bounty program.",
-    "summary_id": "Program Bugcrowd Hack Me adalah sandbox pengujian yang tidak dimonitor atau ditriase serta tidak memberikan kredit atau imbalan. Kerentanan platform yang sebenarnya harus dilaporkan melalui program bug bounty resmi Bugcrowd.",
-    "source_url": "https://www.bugcrowd.com/hackme-external-form/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "id-bukuwarung",
-    "entity": "BukuWarung",
-    "country_code": "ID",
-    "category": "policy_conflict",
-    "summary_en": "Program terms lack formal safe harbor and impose strict confidentiality and artifact destruction requirements.",
-    "summary_id": "Ketentuan program tidak mencantumkan safe harbor dan memberlakukan persyaratan kerahasiaan serta pemusnahan artifak yang ketat.",
-    "source_url": "https://www.bukuwarung.com/vulnerability-disclosure-program/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "et-chapa",
-    "entity": "Chapa",
-    "country_code": "ET",
-    "category": "invite_only",
-    "summary_en": "Program policy restricts vulnerability submissions to local testers only, excluding international researchers.",
-    "summary_id": "Kebijakan program membatasi pengiriman kerentanan hanya untuk penguji lokal, mengecualikan peneliti internasional.",
-    "source_url": "https://chapa.co/bug-bounty",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "fr-chu-de-la-guadeloupe",
-    "entity": "CHU de la Guadeloupe",
-    "country_code": "FR",
-    "category": "active_incident",
-    "summary_en": "CHU de la Guadeloupe experienced active operational disruptions, and active testing is strictly prohibited during incident response.",
-    "summary_id": "CHU de la Guadeloupe mengalami gangguan operasional aktif, dan pengujian aktif dilarang keras selama penanganan insiden.",
-    "source_url": "https://www.guadeloupe.ars.sante.fr/cyberattaque-au-chu-de-guadeloupe-organisation-de-la-prise-en-charge-des-patients",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "ci-cinetpay",
-    "entity": "CinetPay",
-    "country_code": "CI",
-    "category": "active_incident",
-    "summary_en": "Entity does not publish a public VDP and recently experienced an active cyberattack incident.",
-    "summary_id": "Entitas tidak mempublikasikan VDP publik dan baru mengalami insiden serangan siber aktif.",
-    "source_url": "https://www.aip.ci/cote-divoire-aip-fintech-le-pdg-de-cinetpay-sexprime-pour-la-premiere-fois-sur-une-cyberattaque/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "au-cricket-australia",
-    "entity": "Cricket Australia",
-    "country_code": "AU",
-    "category": "policy_conflict",
-    "summary_en": "Recognition register exists without providing explicit safe harbor or authorization for active hacking.",
-    "summary_id": "Daftar pengakuan tersedia tanpa memberikan safe harbor eksplisit atau izin untuk pengujian aktif.",
-    "source_url": "https://www.cricket.com.au/vulnerability-disclosure-program",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "th-csi3-forensic-police",
-    "entity": "CSI3 Forensic Police",
-    "country_code": "TH",
-    "category": "testing_prohibited",
-    "summary_en": "CSI3 Forensic Police publishes a security.txt contact without a public vulnerability disclosure policy or testing authorization.",
-    "summary_id": "CSI3 Forensic Police hanya mempublikasikan kontak security.txt tanpa kebijakan pengungkapan kerentanan publik atau izin pengujian.",
-    "source_url": "https://csi3.forensic.police.go.th/.well-known/security.txt",
-    "last_checked": "2026-12-08"
-  },
-  {
     "id": "ae-department-of-municipalities-and-transport-abu-dhabi",
     "entity": "Department of Municipalities and Transport Abu Dhabi",
     "country_code": "AE",
@@ -107,26 +7,6 @@
     "summary_en": "DMT Abu Dhabi does not publish a public VDP, and its portal terms state that network traffic is monitored to identify unauthorized attempts to access or modify information.",
     "summary_id": "DMT Abu Dhabi tidak mempublikasikan VDP publik, dan ketentuan portalnya menyatakan bahwa lalu lintas jaringan dipantau untuk mengidentifikasi upaya akses atau perubahan informasi tanpa izin.",
     "source_url": "https://www.dmt.gov.ae/en/adm/Terms-and-Conditions",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "ca-desjardins",
-    "entity": "Desjardins",
-    "country_code": "CA",
-    "category": "policy_conflict",
-    "summary_en": "Desjardins provides a vulnerability reporting page without safe harbor and cautions against unauthorized testing.",
-    "summary_id": "Desjardins menyediakan halaman pelaporan kerentanan tanpa safe harbor dan melarang pengujian tanpa izin.",
-    "source_url": "https://www.desjardins.com/en/security/report-potential-vulnerability.html",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "id-dfi-nusantara",
-    "entity": "DFI Nusantara",
-    "country_code": "ID",
-    "category": "policy_conflict",
-    "summary_en": "Policy acts as a reporting channel for suspected issues while explicitly prohibiting active exploitation or testing.",
-    "summary_id": "Kebijakan bertindak sebagai saluran pelaporan untuk dugaan masalah sambil secara tegas melarang eksploitasi atau pengujian aktif.",
-    "source_url": "https://dfinusantara.co.id/terms-of-use/",
     "last_checked": "2026-12-08"
   },
   {
@@ -140,144 +20,34 @@
     "last_checked": "2026-12-08"
   },
   {
-    "id": "global-duckduckgo",
-    "entity": "DuckDuckGo",
-    "country_code": "GLOBAL",
-    "category": "no_safe_harbor",
-    "summary_en": "DuckDuckGo operates a vulnerability disclosure program on HackerOne without a stated safe harbor commitment.",
-    "summary_id": "DuckDuckGo mengoperasikan program pengungkapan kerentanan di HackerOne tanpa komitmen safe harbor tertulis.",
-    "source_url": "https://hackerone.com/duckduckgo",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "tg-ecobank",
-    "entity": "Ecobank",
-    "country_code": "TG",
-    "category": "closed_channel",
-    "summary_en": "Channels are restricted to customer fraud reporting rather than security research vulnerability disclosure.",
-    "summary_id": "Saluran terbatas pada pelaporan penipuan pelanggan alih-alih pengungkapan kerentanan penelitian keamanan.",
-    "source_url": "https://hackerone.com/groupecobank",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "gm-gamswitch",
-    "entity": "GamSwitch",
-    "country_code": "GM",
+    "id": "au-apra",
+    "entity": "APRA",
+    "country_code": "AU",
     "category": "testing_prohibited",
-    "summary_en": "Critical payment infrastructure terms prohibit unauthorized access; passive reporting via national CSIRT only.",
-    "summary_id": "Ketentuan infrastruktur pembayaran kritis melarang akses tanpa izin; pelaporan pasif hanya melalui CSIRT nasional.",
-    "source_url": "https://www.gamswitch.com/terms-of-use",
+    "summary_en": "The Australian Prudential Regulation Authority does not authorize external security testing on its systems.",
+    "summary_id": "Australian Prudential Regulation Authority tidak mengizinkan pengujian keamanan eksternal pada sistem mereka.",
+    "source_url": "https://www.apra.gov.au/security",
     "last_checked": "2026-12-08"
   },
   {
-    "id": "us-georgia-state-operations-group",
-    "entity": "Georgia State Operations Group",
-    "country_code": "US",
-    "category": "invite_only",
-    "summary_en": "Program participation requires invitation and formal memorandum of understanding registration, excluding independent researchers.",
-    "summary_id": "Partisipasi program memerlukan undangan dan pendaftaran nota kesepahaman formal, mengecualikan peneliti independen.",
-    "source_url": "https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "sg-govtech-singapore",
-    "entity": "GovTech Singapore",
-    "country_code": "SG",
-    "category": "testing_prohibited",
-    "summary_en": "Singapore GovTech permits observe-and-report submissions only and explicitly prohibits active testing, without safe harbor.",
-    "summary_id": "GovTech Singapura hanya mengizinkan pelaporan pengamatan pasif dan secara eksplisit melarang pengujian aktif, tanpa safe harbor.",
-    "source_url": "https://www.tech.gov.sg/report-vulnerability/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "gr-greek-government-ministries-gov-gr",
-    "entity": "Greek Government Ministries / gov.gr",
-    "country_code": "GR",
-    "category": "active_incident",
-    "summary_en": "Greek government ministries and gov.gr infrastructure are under active cyberattack investigation and heightened monitoring by national cybersecurity authorities; unauthorized active testing is prohibited.",
-    "summary_id": "Kementerian pemerintah Yunani dan infrastruktur gov.gr sedang dalam investigasi serangan siber aktif serta pemantauan ketat oleh otoritas keamanan siber nasional; pengujian aktif tanpa izin dilarang.",
-    "source_url": "https://cyber.gov.gr/eak-oi-aytomatopoiimenes-kyvernoepitheseis-me-chrisi-technitis-noimosynis-epanaprosdiorizoyn-tis-amynes/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "sg-handshakes",
-    "entity": "Handshakes",
-    "country_code": "SG",
-    "category": "testing_prohibited",
-    "summary_en": "Handshakes does not authorize external security testing.",
-    "summary_id": "Handshakes tidak mengizinkan pengujian keamanan eksternal.",
-    "source_url": "https://www.handshakes.ai/report-vulnerability/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "ie-hse-ireland",
-    "entity": "HSE Ireland",
-    "country_code": "IE",
-    "category": "testing_prohibited",
-    "summary_en": "The Health Service Executive in Ireland lacks a formal vulnerability disclosure program, and active testing is discouraged.",
-    "summary_id": "Health Service Executive di Irlandia tidak memiliki program pengungkapan kerentanan formal, dan pengujian aktif tidak disarankan.",
-    "source_url": "https://www.rte.ie/news/ireland/2024/0313/1437740-hse-misconfigure-database/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "uy-intendencia-de-montevideo",
-    "entity": "Intendencia de Montevideo",
-    "country_code": "UY",
-    "category": "testing_prohibited",
-    "summary_en": "Montevideo municipal policy explicitly prohibits unauthorized vulnerability testing.",
-    "summary_id": "Kebijakan kota Montevideo secara eksplisit melarang pengujian kerentanan tanpa izin.",
-    "source_url": "https://normativa.montevideo.gub.uy/articulo/54540",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "do-junta-central-electoral",
-    "entity": "Junta Central Electoral",
-    "country_code": "DO",
+    "id": "au-cricket-australia",
+    "entity": "Cricket Australia",
+    "country_code": "AU",
     "category": "policy_conflict",
-    "summary_en": "In a November 10, 2026 official communique, Junta Central Electoral stated that external security audits of national identity systems are not authorized.",
-    "summary_id": "Dalam komunike resmi tanggal 10 November 2026, Junta Central Electoral menyatakan bahwa audit keamanan eksternal terhadap sistem identitas nasional tidak diizinkan.",
-    "source_url": "https://proceso.com.do/wp-content/uploads/2026/11/Comunicado-JCE-10-11-26.pdf",
+    "summary_en": "Recognition register exists without providing explicit safe harbor or authorization for active hacking.",
+    "summary_id": "Daftar pengakuan tersedia tanpa memberikan safe harbor eksplisit atau izin untuk pengujian aktif.",
+    "source_url": "https://www.cricket.com.au/vulnerability-disclosure-program",
     "last_checked": "2026-12-08"
   },
   {
-    "id": "ke-m-pesa-africa",
-    "entity": "M-Pesa Africa",
-    "country_code": "KE",
-    "category": "policy_conflict",
-    "summary_en": "Program policy prohibits public disclosure of vulnerability findings.",
-    "summary_id": "Kebijakan program melarang pengungkapan publik atas temuan kerentanan.",
-    "source_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "global-mozilla",
-    "entity": "Mozilla",
-    "country_code": "GLOBAL",
-    "category": "closed_channel",
-    "summary_en": "Mozilla's web security bug bounty program is temporarily paused.",
-    "summary_id": "Program bug bounty keamanan web Mozilla untuk sementara dihentikan.",
-    "source_url": "https://www.mozilla.org/en-US/security/web-bug-bounty/",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "id-oikn-csirt",
-    "entity": "OIKN-CSIRT",
-    "country_code": "ID",
+    "id": "au-uts-dnt",
+    "entity": "University of Technology Sydney (UTS)",
+    "country_code": "AU",
     "category": "testing_prohibited",
-    "summary_en": "OIKN CSIRT requires prior written permission or a cooperation agreement before any security testing.",
-    "summary_id": "OIKN CSIRT mewajibkan izin tertulis atau perjanjian kerja sama sebelumnya untuk pengujian keamanan.",
-    "source_url": "https://csirt.ikn.go.id/file",
-    "last_checked": "2026-12-08"
-  },
-  {
-    "id": "eg-qadaya-misr",
-    "entity": "Qadaya Misr",
-    "country_code": "EG",
-    "category": "policy_conflict",
-    "summary_en": "Information security policy explicitly prohibits unauthorized scanning and testing without prior written authorization.",
-    "summary_id": "Kebijakan keamanan informasi secara tegas melarang pemindaian dan pengujian tanpa izin tertulis sebelumnya.",
-    "source_url": "https://www.qadayamisr.com/information-security-policy/",
-    "last_checked": "2026-12-08"
+    "summary_en": "UTS's Acceptable Use of Information Technology Resources Policy says users must not \"exploit any vulnerabilities in systems, use any technology designed to locate such vulnerabilities or circumvent security systems\" or \"seek to gain unauthorised access or engage in hacking\".",
+    "summary_id": "Kebijakan Penggunaan Sumber Daya Teknologi Informasi UTS menyatakan pengguna tidak boleh \"exploit any vulnerabilities in systems, use any technology designed to locate such vulnerabilities or circumvent security systems\" atau \"seek to gain unauthorised access or engage in hacking\".",
+    "source_url": "https://www.uts.edu.au/about/leadership-governance/policies/a-z/acceptable-use-information-technology-resources-policy",
+    "last_checked": "2026-12-10"
   },
   {
     "id": "az-qarabug-government-of-azerbaijan",
@@ -287,6 +57,26 @@
     "summary_en": "The Qarabug testing window for `*.gov.az` domains concluded in July 2025. Testing outside active program periods is unprotected.",
     "summary_id": "Jendela pengujian Qarabug untuk domain `*.gov.az` telah berakhir pada Juli 2025.",
     "source_url": "https://cert.gov.az/en/news/the-bug-bounty-program-was-successfully-completed",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "be-uliege-dnt",
+    "entity": "University of Liège (ULiège)",
+    "country_code": "BE",
+    "category": "policy_conflict",
+    "summary_en": "ULiège runs a CVD policy with a conditional good-faith clause, but warns researchers: \"This Coordinated Vulnerability Disclosure policy is not an invitation to actively scan our networks or systems for vulnerabilities.\" Scanning may be investigated by its security teams.",
+    "summary_id": "ULiège menjalankan kebijakan CVD dengan klausul itikad baik bersyarat, tetapi memperingatkan peneliti: \"This Coordinated Vulnerability Disclosure policy is not an invitation to actively scan our networks or systems for vulnerabilities.\" Pemindaian dapat diselidiki tim keamanannya.",
+    "source_url": "https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "ca-desjardins",
+    "entity": "Desjardins",
+    "country_code": "CA",
+    "category": "policy_conflict",
+    "summary_en": "Desjardins provides a vulnerability reporting page without safe harbor and cautions against unauthorized testing.",
+    "summary_id": "Desjardins menyediakan halaman pelaporan kerentanan tanpa safe harbor dan melarang pengujian tanpa izin.",
+    "source_url": "https://www.desjardins.com/en/security/report-potential-vulnerability.html",
     "last_checked": "2026-12-08"
   },
   {
@@ -300,24 +90,44 @@
     "last_checked": "2026-12-08"
   },
   {
-    "id": "id-tokopedia",
-    "entity": "Tokopedia",
-    "country_code": "ID",
-    "category": "closed_channel",
-    "summary_en": "The Tokopedia Bug Bounty program is officially closed to new submissions as of May 2024.",
-    "summary_id": "Program Bug Bounty Tokopedia secara resmi ditutup untuk pengajuan baru.",
-    "source_url": "https://bounty.tokopedia.net/",
+    "id": "ci-cinetpay",
+    "entity": "CinetPay",
+    "country_code": "CI",
+    "category": "active_incident",
+    "summary_en": "Entity does not publish a public VDP and recently experienced an active cyberattack incident.",
+    "summary_id": "Entitas tidak mempublikasikan VDP publik dan baru mengalami insiden serangan siber aktif.",
+    "source_url": "https://www.aip.ci/cote-divoire-aip-fintech-le-pdg-de-cinetpay-sexprime-pour-la-premiere-fois-sur-une-cyberattaque/",
     "last_checked": "2026-12-08"
   },
   {
-    "id": "fr-totalenergies",
-    "entity": "TotalEnergies",
-    "country_code": "FR",
-    "category": "policy_conflict",
-    "summary_en": "Policy prohibits active vulnerability hunting, restricting submissions to incidental passive discoveries.",
-    "summary_id": "Kebijakan melarang pencarian kerentanan aktif, membatasi pengiriman pada penemuan pasif insidental.",
-    "source_url": "https://totalenergies.com/cert",
-    "last_checked": "2026-12-08"
+    "id": "cn-scut-dnt",
+    "entity": "South China University of Technology",
+    "country_code": "CN",
+    "category": "testing_prohibited",
+    "summary_en": "South China University of Technology's network security measures prohibit \"利用校园网从事任何无授权的扫描、渗透、破坏、信息窃取等网络攻击活动\" and forbid \"在未经学校同意的情况下对外公布、测试或利用所发现的安全漏洞或安全隐患\" (publishing, testing or exploiting discovered vulnerabilities without the school's consent).",
+    "summary_id": "Peraturan keamanan jaringan Universitas Teknologi Tiongkok Selatan melarang \"利用校园网从事任何无授权的扫描、渗透、破坏、信息窃取等网络攻击活动\" dan melarang \"在未经学校同意的情况下对外公布、测试或利用所发现的安全漏洞或安全隐患\" (mengumumkan, menguji, atau memanfaatkan kerentanan yang ditemukan tanpa persetujuan sekolah).",
+    "source_url": "https://web.scut.edu.cn/_upload/article/files/6d/ab/1542bb6745b3955c8650ab9c53f0/e6642b60-177a-4910-80b3-90a1156a90aa.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "cn-xaut-dnt",
+    "entity": "Xi'an University of Technology",
+    "country_code": "CN",
+    "category": "testing_prohibited",
+    "summary_en": "The Xi'an University of Technology campus network measures state: \"严禁在未经授权的情况下利用校园网进行扫描、渗透等行为\" (scanning, penetration and similar activities on the campus network without authorization are strictly prohibited).",
+    "summary_id": "Peraturan jaringan kampus Universitas Teknologi Xi'an menyatakan: \"严禁在未经授权的情况下利用校园网进行扫描、渗透等行为\" (kegiatan pemindaian, penetrasi, dan sejenisnya di jaringan kampus tanpa otorisasi dilarang keras).",
+    "source_url": "https://nic.xaut.edu.cn/__local/E/83/E8/BA431D625054D6CCDC9C34F0306_C857A902_2BCE6.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "co-utch-dnt",
+    "entity": "Universidad Tecnológica del Chocó",
+    "country_code": "CO",
+    "category": "testing_prohibited",
+    "summary_en": "The university's Information Security Incident Management Policy says that reporting weaknesses does not authorise proactive security analysis: \"Esto no implica que están autorizados a iniciar proactivamente análisis de seguridad de sus entornos o aplicativos, pues mientras el whitehacking no se encuentre regulado en nuestra legislación, será considerado como una acción hostil y eventualmente como un delito informático.\"",
+    "summary_id": "Kebijakan Pengelolaan Insiden Keamanan Informasi universitas menyatakan bahwa pelaporan kelemahan tidak memberi izin analisis keamanan proaktif: \"Esto no implica que están autorizados a iniciar proactivamente análisis de seguridad de sus entornos o aplicativos, pues mientras el whitehacking no se encuentre regulado en nuestra legislación, será considerado como una acción hostil y eventualmente como un delito informático.\"",
+    "source_url": "https://www.utch.edu.co/nueva/images/Acerca-de-la-utch/gestiontic/Politica-de-Gestion-de-Incidentes-de-SeguridadUTCH.pdf",
+    "last_checked": "2026-12-10"
   },
   {
     "id": "cy-trnc-entities",
@@ -330,13 +140,33 @@
     "last_checked": "2026-12-08"
   },
   {
-    "id": "ug-uganda-civil-aviation-authority",
-    "entity": "Uganda Civil Aviation Authority",
-    "country_code": "UG",
-    "category": "vendor_default",
-    "summary_en": "The security.txt file on caa.go.ug lists an external Gmail contact rather than an institutional security channel; active testing is prohibited and passive findings should be routed via UG-CERT.",
-    "summary_id": "File security.txt pada caa.go.ug mencantumkan kontak Gmail eksternal alih-alih saluran keamanan institusional; pengujian aktif dilarang dan temuan pasif harus diteruskan melalui UG-CERT.",
-    "source_url": "https://caa.go.ug/.well-known/security.txt",
+    "id": "do-junta-central-electoral",
+    "entity": "Junta Central Electoral",
+    "country_code": "DO",
+    "category": "policy_conflict",
+    "summary_en": "In a November 10, 2026 official communique, Junta Central Electoral stated that external security audits of national identity systems are not authorized.",
+    "summary_id": "Dalam komunike resmi tanggal 10 November 2026, Junta Central Electoral menyatakan bahwa audit keamanan eksternal terhadap sistem identitas nasional tidak diizinkan.",
+    "source_url": "https://proceso.com.do/wp-content/uploads/2026/11/Comunicado-JCE-10-11-26.pdf",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ee-dnt-bolt",
+    "entity": "Bolt Technology OÜ",
+    "country_code": "EE",
+    "category": "closed_channel",
+    "summary_en": "Rejected as a program entry: Bolt's public vulnerability page contains no policy terms, only a pointer to a third-party platform. Verbatim: \"please submit it to our bug bounty program on Bugcrowd\".",
+    "summary_id": "Ditolak sebagai entri program: halaman kerentanan publik Bolt tidak memuat ketentuan kebijakan, hanya penunjuk ke platform pihak ketiga. Kutipan verbatim: \"please submit it to our bug bounty program on Bugcrowd\".",
+    "source_url": "https://www.bolt.eu/security/public-vulnerability/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "eg-qadaya-misr",
+    "entity": "Qadaya Misr",
+    "country_code": "EG",
+    "category": "policy_conflict",
+    "summary_en": "Information security policy explicitly prohibits unauthorized scanning and testing without prior written authorization.",
+    "summary_id": "Kebijakan keamanan informasi secara tegas melarang pemindaian dan pengujian tanpa izin tertulis sebelumnya.",
+    "source_url": "https://www.qadayamisr.com/information-security-policy/",
     "last_checked": "2026-12-08"
   },
   {
@@ -350,6 +180,76 @@
     "last_checked": "2026-12-08"
   },
   {
+    "id": "et-chapa",
+    "entity": "Chapa",
+    "country_code": "ET",
+    "category": "invite_only",
+    "summary_en": "Program policy restricts vulnerability submissions to local testers only, excluding international researchers.",
+    "summary_id": "Kebijakan program membatasi pengiriman kerentanan hanya untuk penguji lokal, mengecualikan peneliti internasional.",
+    "source_url": "https://chapa.co/bug-bounty",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fi-dnt-vero",
+    "entity": "Verohallinto (Finnish Tax Administration)",
+    "country_code": "FI",
+    "category": "closed_channel",
+    "summary_en": "Rejected as a program entry: the VDP at vdp.vero.fi is a YesWeHack-hosted standard charter, not a policy published by Vero. Verbatim from the page: \"VDP Infrastructure powered by YesWeHack\".",
+    "summary_id": "Ditolak sebagai entri program: VDP di vdp.vero.fi adalah piagam standar yang dihosting YesWeHack, bukan kebijakan yang diterbitkan Vero. Kutipan verbatim dari halaman: \"VDP Infrastructure powered by YesWeHack\".",
+    "source_url": "https://vdp.vero.fi",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "fi-dnt-wolt",
+    "entity": "Wolt",
+    "country_code": "FI",
+    "category": "closed_channel",
+    "summary_en": "Rejected as a program entry: the security.txt contact is a third-party platform only. Verbatim from security.txt: \"Contact: https://hackerone.com/wolt\".",
+    "summary_id": "Ditolak sebagai entri program: kontak di security.txt hanya platform pihak ketiga. Kutipan verbatim dari security.txt: \"Contact: https://hackerone.com/wolt\".",
+    "source_url": "https://wolt.com/.well-known/security.txt",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "fi-turkuamk-dnt",
+    "entity": "Turku University of Applied Sciences",
+    "country_code": "FI",
+    "category": "testing_prohibited",
+    "summary_en": "The rules for the use of information systems prohibit probing for weaknesses: \"It is prohibited to look for weaknesses and deficiencies in information systems by means of vulnerability scans or other technical methods...\" Reporting observations from normal use is still allowed.",
+    "summary_id": "Aturan penggunaan sistem informasi melarang mencari kelemahan: \"It is prohibited to look for weaknesses and deficiencies in information systems by means of vulnerability scans or other technical methods...\" Pelaporan temuan dari pemakaian normal tetap diperbolehkan.",
+    "source_url": "https://www.turkuamk.fi/wp-content/uploads/2025/04/tuas_information__systems_usage_rules.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "fi-university-of-oulu-dnt",
+    "entity": "University of Oulu",
+    "country_code": "FI",
+    "category": "testing_prohibited",
+    "summary_en": "The University of Oulu IT rules state: \"Bypassing information security mechanisms is forbidden. Usage rights must never be used for any illegal or forbidden activities, such as searching for vulnerabilities in information security, unauthorised decryption of data, copying or modifying network communications, or unauthorised access to IT systems.\" Passive reports are still accepted at security@oulu.fi, which is why the university also appears in entries.json.",
+    "summary_id": "Aturan TI University of Oulu menyatakan: \"Bypassing information security mechanisms is forbidden. Usage rights must never be used for any illegal or forbidden activities, such as searching for vulnerabilities in information security, unauthorised decryption of data, copying or modifying network communications, or unauthorised access to IT systems.\" Laporan pasif tetap diterima di security@oulu.fi, karena itu universitas ini juga muncul di entries.json.",
+    "source_url": "https://ict.oulu.fi/16762?lang=en&page",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "fr-chu-de-la-guadeloupe",
+    "entity": "CHU de la Guadeloupe",
+    "country_code": "FR",
+    "category": "active_incident",
+    "summary_en": "CHU de la Guadeloupe experienced active operational disruptions, and active testing is strictly prohibited during incident response.",
+    "summary_id": "CHU de la Guadeloupe mengalami gangguan operasional aktif, dan pengujian aktif dilarang keras selama penanganan insiden.",
+    "source_url": "https://www.guadeloupe.ars.sante.fr/cyberattaque-au-chu-de-guadeloupe-organisation-de-la-prise-en-charge-des-patients",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "fr-totalenergies",
+    "entity": "TotalEnergies",
+    "country_code": "FR",
+    "category": "policy_conflict",
+    "summary_en": "Policy prohibits active vulnerability hunting, restricting submissions to incidental passive discoveries.",
+    "summary_id": "Kebijakan melarang pencarian kerentanan aktif, membatasi pengiriman pada penemuan pasif insidental.",
+    "source_url": "https://totalenergies.com/cert",
+    "last_checked": "2026-12-08"
+  },
+  {
     "id": "fr-ville-de-strasbourg",
     "entity": "Ville de Strasbourg",
     "country_code": "FR",
@@ -357,6 +257,76 @@
     "summary_en": "Strasbourg local government assets lack a written safe harbor policy for security researchers.",
     "summary_id": "Aset pemerintah lokal Strasbourg tidak memiliki kebijakan safe harbor tertulis bagi peneliti keamanan.",
     "source_url": "https://www.strasbourg.eu/donnees-personnelles",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "gb-aston-dnt",
+    "entity": "Aston University",
+    "country_code": "GB",
+    "category": "testing_prohibited",
+    "summary_en": "Aston University's IT Security Policy treats unauthorised penetration testing or vulnerability scanning of University systems as unacceptable use: \"Any attempt to undermine the security of the University's facilities which includes undertaking any unauthorised penetration testing or vulnerability scanning of any University systems.\" Section 22 adds that \"Any unauthorised user attempting to conduct any security relating testing will be subject to disciplinary measures.\"",
+    "summary_id": "Kebijakan Keamanan IT Aston University menganggap pengujian penetrasi atau pemindaian kerentanan tanpa izin pada sistem universitas sebagai penggunaan yang tidak dapat diterima: \"Any attempt to undermine the security of the University's facilities which includes undertaking any unauthorised penetration testing or vulnerability scanning of any University systems.\" Bagian 22 menambahkan bahwa \"Any unauthorised user attempting to conduct any security relating testing will be subject to disciplinary measures.\"",
+    "source_url": "https://www.aston.ac.uk/sites/default/files/2026-10/it-security-policy-2026.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "gb-loughborough-dnt",
+    "entity": "Loughborough University",
+    "country_code": "GB",
+    "category": "testing_prohibited",
+    "summary_en": "Loughborough's Acceptable Use Policy tells users not to \"Undertake any unauthorised penetration testing or vulnerability scanning or the monitoring or inception of network traffic unless approved by the Director of IT Services.\"",
+    "summary_id": "Kebijakan Penggunaan yang Wajar Loughborough melarang pengguna \"Undertake any unauthorised penetration testing or vulnerability scanning or the monitoring or inception of network traffic unless approved by the Director of IT Services.\"",
+    "source_url": "https://www.lboro.ac.uk/services/it/topics/acceptable-use-policy/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "gb-oxford-brookes-dnt",
+    "entity": "Oxford Brookes University",
+    "country_code": "GB",
+    "category": "testing_prohibited",
+    "summary_en": "The IT Acceptable Use Policy prohibits \"Port scanning or security scanning unless being conducted by authorised members of the University's IT Services (or third parties specifically authorised by IT Services.)\"",
+    "summary_id": "Kebijakan Penggunaan IT yang Wajar melarang \"Port scanning or security scanning unless being conducted by authorised members of the University's IT Services (or third parties specifically authorised by IT Services.)\"",
+    "source_url": "https://www.brookes.ac.uk/it/acceptable-use-policy",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "global-afghanistan",
+    "entity": "Afghanistan",
+    "country_code": "GLOBAL",
+    "category": "closed_channel",
+    "summary_en": "Afghanistan lacks a formal national CERT or functional vulnerability disclosure mechanisms.",
+    "summary_id": "Afghanistan tidak memiliki CERT nasional formal atau mekanisme pengungkapan kerentanan yang berfungsi.",
+    "source_url": "https://mcit.gov.af/en/node/6938",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "global-bugcrowd-hack-me",
+    "entity": "Bugcrowd Hack Me",
+    "country_code": "GLOBAL",
+    "category": "closed_channel",
+    "summary_en": "The Bugcrowd Hack Me program is an unmonitored testing sandbox that is not reviewed or triaged and yields no credits or rewards. Real platform vulnerabilities must be submitted through Bugcrowd's official bug bounty program.",
+    "summary_id": "Program Bugcrowd Hack Me adalah sandbox pengujian yang tidak dimonitor atau ditriase serta tidak memberikan kredit atau imbalan. Kerentanan platform yang sebenarnya harus dilaporkan melalui program bug bounty resmi Bugcrowd.",
+    "source_url": "https://www.bugcrowd.com/hackme-external-form/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "global-duckduckgo",
+    "entity": "DuckDuckGo",
+    "country_code": "GLOBAL",
+    "category": "no_safe_harbor",
+    "summary_en": "DuckDuckGo operates a vulnerability disclosure program on HackerOne without a stated safe harbor commitment.",
+    "summary_id": "DuckDuckGo mengoperasikan program pengungkapan kerentanan di HackerOne tanpa komitmen safe harbor tertulis.",
+    "source_url": "https://hackerone.com/duckduckgo",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "global-mozilla",
+    "entity": "Mozilla",
+    "country_code": "GLOBAL",
+    "category": "closed_channel",
+    "summary_en": "Mozilla's web security bug bounty program is temporarily paused.",
+    "summary_id": "Program bug bounty keamanan web Mozilla untuk sementara dihentikan.",
+    "source_url": "https://www.mozilla.org/en-US/security/web-bug-bounty/",
     "last_checked": "2026-12-08"
   },
   {
@@ -370,13 +340,43 @@
     "last_checked": "2026-12-08"
   },
   {
-    "id": "ye-yemen-targets",
-    "entity": "Yemen Targets",
-    "country_code": "YE",
-    "category": "closed_channel",
-    "summary_en": "Absence of formal VDP structures and active conflict conditions preclude active vulnerability testing.",
-    "summary_id": "Ketiadaan struktur VDP formal dan kondisi konflik aktif mencegah pengujian kerentanan aktif.",
-    "source_url": "https://cyberdatabase.unidir.org/en/entity/0mqgatsxrtxh/info",
+    "id": "gm-gamswitch",
+    "entity": "GamSwitch",
+    "country_code": "GM",
+    "category": "testing_prohibited",
+    "summary_en": "Critical payment infrastructure terms prohibit unauthorized access; passive reporting via national CSIRT only.",
+    "summary_id": "Ketentuan infrastruktur pembayaran kritis melarang akses tanpa izin; pelaporan pasif hanya melalui CSIRT nasional.",
+    "source_url": "https://www.gamswitch.com/terms-of-use",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "gr-greek-government-ministries-gov-gr",
+    "entity": "Greek Government Ministries / gov.gr",
+    "country_code": "GR",
+    "category": "active_incident",
+    "summary_en": "Greek government ministries and gov.gr infrastructure are under active cyberattack investigation and heightened monitoring by national cybersecurity authorities; unauthorized active testing is prohibited.",
+    "summary_id": "Kementerian pemerintah Yunani dan infrastruktur gov.gr sedang dalam investigasi serangan siber aktif serta pemantauan ketat oleh otoritas keamanan siber nasional; pengujian aktif tanpa izin dilarang.",
+    "source_url": "https://cyber.gov.gr/eak-oi-aytomatopoiimenes-kyvernoepitheseis-me-chrisi-technitis-noimosynis-epanaprosdiorizoyn-tis-amynes/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "id-bukuwarung",
+    "entity": "BukuWarung",
+    "country_code": "ID",
+    "category": "policy_conflict",
+    "summary_en": "Program terms lack formal safe harbor and impose strict confidentiality and artifact destruction requirements.",
+    "summary_id": "Ketentuan program tidak mencantumkan safe harbor dan memberlakukan persyaratan kerahasiaan serta pemusnahan artifak yang ketat.",
+    "source_url": "https://www.bukuwarung.com/vulnerability-disclosure-program/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "id-dfi-nusantara",
+    "entity": "DFI Nusantara",
+    "country_code": "ID",
+    "category": "policy_conflict",
+    "summary_en": "Policy acts as a reporting channel for suspected issues while explicitly prohibiting active exploitation or testing.",
+    "summary_id": "Kebijakan bertindak sebagai saluran pelaporan untuk dugaan masalah sambil secara tegas melarang eksploitasi atau pengujian aktif.",
+    "source_url": "https://dfinusantara.co.id/terms-of-use/",
     "last_checked": "2026-12-08"
   },
   {
@@ -387,6 +387,406 @@
     "summary_en": "Terms of use accept vulnerability reports by email but forbid testing: \"You must not attempt to exfiltrate any data from our IT Infrastructure, publish any details of the suspected vulnerability, or take any actions to exploit, test or use any suspected vulnerability.\" Passive reports only.",
     "summary_id": "Ketentuan penggunaan menerima laporan kerentanan lewat email tetapi melarang pengujian: \"You must not attempt to exfiltrate any data from our IT Infrastructure, publish any details of the suspected vulnerability, or take any actions to exploit, test or use any suspected vulnerability.\" Hanya laporan pasif.",
     "source_url": "https://dfinusantara.co.id/terms-of-use/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "id-oikn-csirt",
+    "entity": "OIKN-CSIRT",
+    "country_code": "ID",
+    "category": "testing_prohibited",
+    "summary_en": "OIKN CSIRT requires prior written permission or a cooperation agreement before any security testing.",
+    "summary_id": "OIKN CSIRT mewajibkan izin tertulis atau perjanjian kerja sama sebelumnya untuk pengujian keamanan.",
+    "source_url": "https://csirt.ikn.go.id/file",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "id-tokopedia",
+    "entity": "Tokopedia",
+    "country_code": "ID",
+    "category": "closed_channel",
+    "summary_en": "The Tokopedia Bug Bounty program is officially closed to new submissions as of May 2024.",
+    "summary_id": "Program Bug Bounty Tokopedia secara resmi ditutup untuk pengajuan baru.",
+    "source_url": "https://bounty.tokopedia.net/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "id-ugm-dnt",
+    "entity": "Universitas Gadjah Mada (UGM)",
+    "country_code": "ID",
+    "category": "testing_prohibited",
+    "summary_en": "The UGM Data Center service page states 'Tidak diperkenankan kegiatan hacker' and 'Tidak boleh melakukan scan jaringan', so active security testing or network scanning is not allowed. UGM does run a CSIRT that accepts incident complaints, so passive reporting remains possible.",
+    "summary_id": "Halaman layanan Datacenter UGM menyatakan 'Tidak diperkenankan kegiatan hacker' dan 'Tidak boleh melakukan scan jaringan', sehingga pengujian keamanan aktif atau pemindaian jaringan tidak diperbolehkan. UGM memiliki CSIRT yang menerima aduan insiden, sehingga pelaporan pasif tetap dimungkinkan.",
+    "source_url": "https://datacenter.dssdi.ugm.ac.id/2018/10/08/keamanan-jaringan-dan-server/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "id-unej-dnt",
+    "entity": "Universitas Jember (UNEJ)",
+    "country_code": "ID",
+    "category": "no_safe_harbor",
+    "summary_en": "The UPA TIK UNEJ code of conduct states 'Tidak diperbolehkan melakukan peretasan, penyalahgunaan akses, atau aktivitas yang membahayakan sistem dan data'. It offers no testing authorization or safe harbor, only a general IT contact (upttik@unej.ac.id) for questions and ethics reports.",
+    "summary_id": "Kode etik UPA TIK UNEJ menyatakan 'Tidak diperbolehkan melakukan peretasan, penyalahgunaan akses, atau aktivitas yang membahayakan sistem dan data'. Tidak ada otorisasi pengujian atau safe harbor, hanya kontak TIK umum (upttik@unej.ac.id) untuk pertanyaan dan pelaporan pelanggaran etika.",
+    "source_url": "https://tik.unej.ac.id/kode-etik/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "id-untad-dnt",
+    "entity": "Universitas Tadulako (UNTAD)",
+    "country_code": "ID",
+    "category": "no_safe_harbor",
+    "summary_en": "The UPA TIK UNTAD terms of service prohibit users from 'peretasan (hacking), pemindaian kerentanan tanpa izin' and DDoS attacks, and the policy provides no public authorization or safe-harbor route for security testing. The only public contact is the general IT helpdesk (tik.helpdesk@untad.ac.id).",
+    "summary_id": "Syarat dan ketentuan layanan UPA TIK UNTAD melarang pengguna melakukan 'peretasan (hacking), pemindaian kerentanan tanpa izin', atau serangan DDoS, dan kebijakan ini tidak menyediakan jalur otorisasi publik atau safe harbor untuk pengujian keamanan. Satu-satunya kontak publik adalah helpdesk TIK umum (tik.helpdesk@untad.ac.id).",
+    "source_url": "https://tik.untad.ac.id/syarat-ketentuan/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "ie-hse-ireland",
+    "entity": "HSE Ireland",
+    "country_code": "IE",
+    "category": "testing_prohibited",
+    "summary_en": "The Health Service Executive in Ireland lacks a formal vulnerability disclosure program, and active testing is discouraged.",
+    "summary_id": "Health Service Executive di Irlandia tidak memiliki program pengungkapan kerentanan formal, dan pengujian aktif tidak disarankan.",
+    "source_url": "https://www.rte.ie/news/ireland/2024/0313/1437740-hse-misconfigure-database/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "ie-tcd-dnt",
+    "entity": "Trinity College Dublin",
+    "country_code": "IE",
+    "category": "testing_prohibited",
+    "summary_en": "Trinity's IT and Cyber Security Policy forbids users from trying to prove a suspected weakness: \"In no instance should any User attempt to prove a suspected weakness as this could lead to a potential misuse of the system.\" It also bans hacking tools outside approved coursework.",
+    "summary_id": "Kebijakan IT dan Keamanan Siber Trinity melarang pengguna mencoba membuktikan kelemahan yang dicurigai: \"In no instance should any User attempt to prove a suspected weakness as this could lead to a potential misuse of the system.\" Alat peretas juga dilarang kecuali untuk mata kuliah yang disetujui.",
+    "source_url": "https://www.tcd.ie/media/tcd/about/policies/pdfs/IT-and-Cyber-Security-Policy.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "in-bajaj-life-insurance",
+    "entity": "Bajaj Life Insurance",
+    "country_code": "IN",
+    "category": "policy_conflict",
+    "summary_en": "Recognition list exists without safe harbor provisions and with restrictive terms regarding exploit actions.",
+    "summary_id": "Daftar pengakuan tersedia tanpa ketentuan safe harbor dan dengan batasan ketat terkait tindakan eksploitasi.",
+    "source_url": "https://www.bajajlifeinsurance.com/Responsible-disclosure-Security-bugs.html",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "in-christ-university-dnt",
+    "entity": "CHRIST (Deemed to be University)",
+    "country_code": "IN",
+    "category": "testing_prohibited",
+    "summary_en": "CHRIST's Information Security Policy says students are \"strictly prohibited\" from causing security breaches and from \"Port scanning or security scanning on a production network unless authorized in advance by Information Security\".",
+    "summary_id": "Kebijakan Keamanan Informasi CHRIST menyatakan mahasiswa \"strictly prohibited\" melakukan pelanggaran keamanan dan \"Port scanning or security scanning on a production network unless authorized in advance by Information Security\".",
+    "source_url": "https://christuniversity.in/center/C/Services/information-security-policy",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "jp-kyoto-university-dnt",
+    "entity": "Kyoto University",
+    "country_code": "JP",
+    "category": "testing_prohibited",
+    "summary_en": "Kyoto University's Rules for Information Asset Use prohibit \"Unauthorized detection of security vulnerability of systems without request from the administrator\" (Article 5, item 4); Chapter 3 sets out investigations and measures against offenders.",
+    "summary_id": "Aturan Penggunaan Aset Informasi Universitas Kyoto melarang \"Unauthorized detection of security vulnerability of systems without request from the administrator\" (Pasal 5 butir 4); Bab 3 mengatur investigasi dan tindakan terhadap pelanggar.",
+    "source_url": "https://www.iimc.kyoto-u.ac.jp/sites/default/files/2025-11/kyoto-u-johoshisan-riyo-rule_en_20251001.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "ke-m-pesa-africa",
+    "entity": "M-Pesa Africa",
+    "country_code": "KE",
+    "category": "policy_conflict",
+    "summary_en": "Program policy prohibits public disclosure of vulnerability findings.",
+    "summary_id": "Kebijakan program melarang pengungkapan publik atas temuan kerentanan.",
+    "source_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "kr-krcert-first-team-dnt",
+    "entity": "KISA / KrCERT/CC",
+    "country_code": "KR",
+    "category": "closed_channel",
+    "summary_en": "The KrCERT/CC contact page states that first-team@krcert.or.kr is reserved for cooperation between CERT/CSIRT teams and does not accept general reports or tips. Vulnerability reports must go through the KNVD portal.",
+    "summary_id": "Halaman kontak KrCERT/CC menyatakan: \"본 메일(first-team@krcert.or.kr)은 CERT/CSIRT 간 협력 전용 주소입니다.\" dan \"일반 신고‧제보 및 기타 요청은 접수하지 않으며, 회신하거나 담당 부서로 전달되지 않을 수 있습니다.\" Laporan kerentanan harus dikirim melalui portal KNVD.",
+    "source_url": "https://krcert.or.kr/kr/subPage.do?menuNo=205030",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "kz-dnt-activ-securitytxt",
+    "entity": "activ.kz",
+    "country_code": "KZ",
+    "category": "closed_channel",
+    "summary_en": "activ.kz publishes only a security.txt that routes every report to the third-party TumarOne platform: \"you may report it to us on TumarOne.\" No policy is hosted on activ.kz itself.",
+    "summary_id": "activ.kz hanya menerbitkan security.txt yang mengarahkan semua laporan ke platform pihak ketiga TumarOne: \"you may report it to us on TumarOne.\" Tidak ada kebijakan yang dihosting di activ.kz sendiri.",
+    "source_url": "https://activ.kz/security.txt",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "lt-dnt-vinted",
+    "entity": "Vinted",
+    "country_code": "LT",
+    "category": "closed_channel",
+    "summary_en": "Rejected as a program entry: the security.txt contact is a third-party platform only. Verbatim from security.txt: \"Contact: https://bugcrowd.com/engagements/vinted-uab-mbb\".",
+    "summary_id": "Ditolak sebagai entri program: kontak di security.txt hanya platform pihak ketiga. Kutipan verbatim dari security.txt: \"Contact: https://bugcrowd.com/engagements/vinted-uab-mbb\".",
+    "source_url": "https://vinted.com/.well-known/security.txt",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "ng-unilag-dnt",
+    "entity": "University of Lagos",
+    "country_code": "NG",
+    "category": "testing_prohibited",
+    "summary_en": "The UNILAG ICT Policy prohibits port scanning and network monitoring of UNILAG or any external network unless it is part of the person's normal job functions: \"No member of the University community shall: a. Use a port scanning tool targeting either UNILAG's network or any other external network, unless this activity is a part of the individual's normal job functions...\". No public vulnerability disclosure channel or safe harbor is published.",
+    "summary_id": "Kebijakan TIK UNILAG melarang pemindaian port dan pemantauan jaringan terhadap jaringan UNILAG atau jaringan eksternal mana pun kecuali merupakan bagian dari fungsi kerja normal orang tersebut: \"No member of the University community shall: a. Use a port scanning tool targeting either UNILAG's network or any other external network, unless this activity is a part of the individual's normal job functions...\". Tidak ada kanal pengungkapan kerentanan publik atau safe harbor yang dipublikasikan.",
+    "source_url": "https://unilag.edu.ng/wp-content/uploads/2026/03/UNILAG-ICTPolicy-2025-1.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "pk-dnt-nadra",
+    "entity": "NADRA (National Database and Registration Authority)",
+    "country_code": "PK",
+    "category": "testing_prohibited",
+    "summary_en": "NADRA's disclosure policy prohibits unauthorised testing: \"NADRA strictly prohibits any form of unauthorized security research or testing on its systems, applications, or infrastructure defined within the scope of this policy\" and \"Unauthorized testing is strictly prohibited and may lead to legal action.\" It still runs a reporting channel at cert@nadra.gov.pk.",
+    "summary_id": "Kebijakan pengungkapan NADRA melarang pengujian tanpa izin: \"NADRA strictly prohibits any form of unauthorized security research or testing on its systems, applications, or infrastructure defined within the scope of this policy\" dan \"Unauthorized testing is strictly prohibited and may lead to legal action.\" NADRA tetap menyediakan kanal pelaporan di cert@nadra.gov.pk.",
+    "source_url": "https://www.nadra.gov.pk/disclosurePolicy",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "pl-dnt-allegro",
+    "entity": "Allegro",
+    "country_code": "PL",
+    "category": "closed_channel",
+    "summary_en": "Rejected as a program entry: the security.txt contact is a third-party platform only. Verbatim from security.txt: \"Contact: https://app.intigriti.com/programs/allegro/allegrobugbounty/detail\".",
+    "summary_id": "Ditolak sebagai entri program: kontak di security.txt hanya platform pihak ketiga. Kutipan verbatim dari security.txt: \"Contact: https://app.intigriti.com/programs/allegro/allegrobugbounty/detail\".",
+    "source_url": "https://allegro.pl/.well-known/security.txt",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "sa-riyadh-municipality-dnt",
+    "entity": "Riyadh Municipality (Amanat Riyadh)",
+    "country_code": "SA",
+    "category": "testing_prohibited",
+    "summary_en": "Riyadh Municipality's Secure Usage of Applications policy forbids unauthorised security testing: \"Access to or investigation of any service or system must not be used without authorization, including, but not limited to, violations, security vulnerability scanning, or penetration testing.\" Do not test; there is no public testing programme.",
+    "summary_id": "Kebijakan Penggunaan Aman Aplikasi Kotamadya Riyadh melarang pengujian keamanan tanpa izin: \"Access to or investigation of any service or system must not be used without authorization, including, but not limited to, violations, security vulnerability scanning, or penetration testing.\" Jangan menguji; tidak ada program pengujian publik.",
+    "source_url": "https://www.alriyadh.gov.sa/en/old/content/secure-usage-of-applications-policy",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "se-dnt-spotify",
+    "entity": "Spotify AB",
+    "country_code": "SE",
+    "category": "closed_channel",
+    "summary_en": "Rejected as a program entry: Spotify's own bounty page publishes no policy terms and sends researchers to a third-party platform. Verbatim: \"If you have discovered a vulnerability in Spotify or another serious security issue, please submit it to our bounty program hosted by HackerOne.\"",
+    "summary_id": "Ditolak sebagai entri program: halaman bounty resmi Spotify tidak memuat ketentuan kebijakan dan mengarahkan peneliti ke platform pihak ketiga. Kutipan verbatim: \"If you have discovered a vulnerability in Spotify or another serious security issue, please submit it to our bounty program hosted by HackerOne.\"",
+    "source_url": "https://www.spotify.com/bounty",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "sg-govtech-singapore",
+    "entity": "GovTech Singapore",
+    "country_code": "SG",
+    "category": "testing_prohibited",
+    "summary_en": "Singapore GovTech permits observe-and-report submissions only and explicitly prohibits active testing, without safe harbor.",
+    "summary_id": "GovTech Singapura hanya mengizinkan pelaporan pengamatan pasif dan secara eksplisit melarang pengujian aktif, tanpa safe harbor.",
+    "source_url": "https://www.tech.gov.sg/report-vulnerability/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "sg-handshakes",
+    "entity": "Handshakes",
+    "country_code": "SG",
+    "category": "testing_prohibited",
+    "summary_en": "Handshakes does not authorize external security testing.",
+    "summary_id": "Handshakes tidak mengizinkan pengujian keamanan eksternal.",
+    "source_url": "https://www.handshakes.ai/report-vulnerability/",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tg-ecobank",
+    "entity": "Ecobank",
+    "country_code": "TG",
+    "category": "closed_channel",
+    "summary_en": "Channels are restricted to customer fraud reporting rather than security research vulnerability disclosure.",
+    "summary_id": "Saluran terbatas pada pelaporan penipuan pelanggan alih-alih pengungkapan kerentanan penelitian keamanan.",
+    "source_url": "https://hackerone.com/groupecobank",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "th-csi3-forensic-police",
+    "entity": "CSI3 Forensic Police",
+    "country_code": "TH",
+    "category": "testing_prohibited",
+    "summary_en": "CSI3 Forensic Police publishes a security.txt contact without a public vulnerability disclosure policy or testing authorization.",
+    "summary_id": "CSI3 Forensic Police hanya mempublikasikan kontak security.txt tanpa kebijakan pengungkapan kerentanan publik atau izin pengujian.",
+    "source_url": "https://csi3.forensic.police.go.th/.well-known/security.txt",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "tw-taipei-internal-incident-procedure-dnt",
+    "entity": "Taipei City Government (臺北市政府)",
+    "country_code": "TW",
+    "category": "closed_channel",
+    "summary_en": "Taipei City's cyber security incident notification and response procedure applies only to city agencies, schools and supervised administrative corporations. It is an internal reporting process toward the national security authority, not a public vulnerability intake.",
+    "summary_id": "Prosedur notifikasi dan respons insiden keamanan siber Pemerintah Kota Taipei hanya berlaku bagi instansi kota: \"本作業程序適用對象（以下簡稱各機關）如下：（一）依臺北市政府組織自治條例第六條至第八條規定設置之局、處、委員會、區公所，及該等機關所轄機關、機構。（二）臺北市依自治條例設置之行政法人。\" Ini adalah proses pelaporan internal, bukan saluran publik untuk melaporkan kerentanan.",
+    "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL103996",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "ug-makerere-dnt",
+    "entity": "Makerere University",
+    "country_code": "UG",
+    "category": "testing_prohibited",
+    "summary_en": "Makerere University's ICT Policy Framework lists among activities \"strictly prohibited, with no exceptions\": \"Any password cracking, software spying, privilege escalation, unauthorized network port scanning and network reconnaissance, network and/or software penetration.\"",
+    "summary_id": "Kerangka Kebijakan TIK Makerere University mencantumkan kegiatan yang \"strictly prohibited, with no exceptions\" (dilarang keras, tanpa pengecualian): \"Any password cracking, software spying, privilege escalation, unauthorized network port scanning and network reconnaissance, network and/or software penetration.\"",
+    "source_url": "https://policies.mak.ac.ug/sites/default/files/policies/Makerere-University-Information-and-Communication-Technology-Policy-Framework-March%202020.pdf",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "ug-uganda-civil-aviation-authority",
+    "entity": "Uganda Civil Aviation Authority",
+    "country_code": "UG",
+    "category": "vendor_default",
+    "summary_en": "The security.txt file on caa.go.ug lists an external Gmail contact rather than an institutional security channel; active testing is prohibited and passive findings should be routed via UG-CERT.",
+    "summary_id": "File security.txt pada caa.go.ug mencantumkan kontak Gmail eksternal alih-alih saluran keamanan institusional; pengujian aktif dilarang dan temuan pasif harus diteruskan melalui UG-CERT.",
+    "source_url": "https://caa.go.ug/.well-known/security.txt",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "us-caltech-dnt",
+    "entity": "California Institute of Technology (Caltech)",
+    "country_code": "US",
+    "category": "testing_prohibited",
+    "summary_en": "Caltech's IMSS vulnerability scan policy states: \"Please note that unauthorized scanning to or from Caltech systems is not permitted. It is a violation of our acceptable use policy. In addition, since scanning is often either an indication of system compromise or of malicious intent, we treat it as such.\"",
+    "summary_id": "Kebijakan pemindaian kerentanan IMSS Caltech menyatakan: \"Please note that unauthorized scanning to or from Caltech systems is not permitted. It is a violation of our acceptable use policy. In addition, since scanning is often either an indication of system compromise or of malicious intent, we treat it as such.\"",
+    "source_url": "http://www.imss.caltech.edu/services/security/policies/vulnerability-scan-policy",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "us-dnt-city-of-elgin-illinois",
+    "entity": "City of Elgin, Illinois",
+    "country_code": "US",
+    "category": "testing_prohibited",
+    "summary_en": "The City's vulnerability reporting page invites reports by email but states that the channel does not authorize security testing of City systems.",
+    "summary_id": "Halaman pelaporan kerentanan Kota menerima laporan melalui email tetapi menyatakan bahwa saluran tersebut tidak mengizinkan pengujian keamanan sistem Kota. \"This reporting channel does not authorize security testing of City systems.\"",
+    "source_url": "https://elginil.gov/2978/Report-a-Cybersecurity-Vulnerability",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "us-dnt-schwab",
+    "entity": "Charles Schwab",
+    "country_code": "US",
+    "category": "testing_prohibited",
+    "summary_en": "Schwab publishes a vulnerability report email but explicitly does not permit security testing: \"Schwab does not grant permission to hack, penetrate or adversely impact Charles Schwab software or systems in any way. Schwab maintains all rights and claims with respect to illegal or tortious activities.\"",
+    "summary_id": "Schwab mempublikasikan email pelaporan kerentanan tetapi secara tegas tidak mengizinkan pengujian keamanan: \"Schwab does not grant permission to hack, penetrate or adversely impact Charles Schwab software or systems in any way. Schwab maintains all rights and claims with respect to illegal or tortious activities.\"",
+    "source_url": "https://www.schwab.com/schwabsafe/report-a-vulnerability",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "us-georgia-state-operations-group",
+    "entity": "Georgia State Operations Group",
+    "country_code": "US",
+    "category": "invite_only",
+    "summary_en": "Program participation requires invitation and formal memorandum of understanding registration, excluding independent researchers.",
+    "summary_id": "Partisipasi program memerlukan undangan dan pendaftaran nota kesepahaman formal, mengecualikan peneliti independen.",
+    "source_url": "https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "us-murray-state-dnt",
+    "entity": "Murray State University",
+    "country_code": "US",
+    "category": "testing_prohibited",
+    "summary_en": "Murray State University's Information Security Audit Policy says security audits are performed by the university and: \"Other persons or entities, unless authorized, are prohibited from performing any such audits.\"",
+    "summary_id": "Kebijakan Audit Keamanan Informasi Murray State University menyatakan audit keamanan dilakukan oleh universitas dan: \"Other persons or entities, unless authorized, are prohibited from performing any such audits.\"",
+    "source_url": "https://sites.google.com/a/murraystate.edu/information-security/policy/audit",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "us-university-of-minnesota-dnt",
+    "entity": "University of Minnesota",
+    "country_code": "US",
+    "category": "no_safe_harbor",
+    "summary_en": "UMN's reporting page does not authorize automated scanning and warns: \"If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action.\" It also states the responsibility \"does not apply to external parties.\" No safe-harbor assurance is offered.",
+    "summary_id": "Halaman pelaporan UMN tidak mengizinkan pemindaian otomatis dan memperingatkan: \"If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action.\" Halaman itu juga menyatakan kewajiban ini \"does not apply to external parties.\" Tidak ada jaminan safe harbor.",
+    "source_url": "https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "us-university-of-pennsylvania-dnt",
+    "entity": "University of Pennsylvania",
+    "country_code": "US",
+    "category": "testing_prohibited",
+    "summary_en": "Penn states: \"The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities.\" Third-party reports are accepted only by email at security@isc.upenn.edu; there is no bug bounty, compensation, or acknowledgment.",
+    "summary_id": "Penn menyatakan: \"The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities.\" Laporan pihak ketiga hanya diterima melalui email di security@isc.upenn.edu; tidak ada bug bounty, kompensasi, atau pengakuan.",
+    "source_url": "https://isc.upenn.edu/security/bounties",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "uy-intendencia-de-montevideo",
+    "entity": "Intendencia de Montevideo",
+    "country_code": "UY",
+    "category": "testing_prohibited",
+    "summary_en": "Montevideo municipal policy explicitly prohibits unauthorized vulnerability testing.",
+    "summary_id": "Kebijakan kota Montevideo secara eksplisit melarang pengujian kerentanan tanpa izin.",
+    "source_url": "https://normativa.montevideo.gub.uy/articulo/54540",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "uz-dnt-tashkent-city",
+    "entity": "Tashkent city government (tashkent.uz)",
+    "country_code": "UZ",
+    "category": "closed_channel",
+    "summary_en": "The official Tashkent city site blocks access from outside Uzbekistan: \"Your country is not allowed to access this site.\" No reporting channel could be reached from abroad.",
+    "summary_id": "Situs resmi kota Tashkent memblokir akses dari luar Uzbekistan: \"Your country is not allowed to access this site.\" Tidak ada kanal pelaporan yang dapat diakses dari luar negeri.",
+    "source_url": "https://tashkent.uz/",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "ye-yemen-targets",
+    "entity": "Yemen Targets",
+    "country_code": "YE",
+    "category": "closed_channel",
+    "summary_en": "Absence of formal VDP structures and active conflict conditions preclude active vulnerability testing.",
+    "summary_id": "Ketiadaan struktur VDP formal dan kondisi konflik aktif mencegah pengujian kerentanan aktif.",
+    "source_url": "https://cyberdatabase.unidir.org/en/entity/0mqgatsxrtxh/info",
+    "last_checked": "2026-12-08"
+  },
+  {
+    "id": "za-dnt-1life-vdp",
+    "entity": "1Life Insurance Vulnerability Disclosure",
+    "country_code": "ZA",
+    "category": "closed_channel",
+    "summary_en": "1Life Insurance has a security.txt at 1life.co.za/.well-known/security.txt with contact mailto:report-vulnerability@tihsa.co.za (TIHSA - an unknown third entity), no policy URL, no safe harbor statement. The contact email domain tihsa.co.za is not the same as 1life.co.za, suggesting the disclosure channel routes through an unspecified third party. No verified policy page found.",
+    "summary_id": "1Life Insurance has a security.txt at 1life.co.za/.well-known/security.txt with contact mailto:report-vulnerability@tihsa.co.za (TIHSA - an unknown third entity), no policy URL, no safe harbor statement. The contact email domain tihsa.co.za is not the same as 1life.co.za, suggesting the disclosure channel routes through an unspecified third party. No verified policy page found.",
+    "source_url": "https://1life.co.za/.well-known/security.txt",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "za-dnt-arm-vdp",
+    "entity": "Arm (ARM Holdings) Vulnerability Reporting",
+    "country_code": "GB",
+    "category": "closed_channel",
+    "summary_en": "Arm has a security.txt with only a contact link to support.arm.com/arm-product-security-center, no policy URL, no safe harbor statement. This is a default vendor security.txt template without a substantive VDP. No verified policy page found on arm.com. Inclusion would be based solely on a minimal security.txt contact - rejected as not a proper verified VDP entry.",
+    "summary_id": "Arm has a security.txt with only a contact link to support.arm.com/arm-product-security-center, no policy URL, no safe harbor statement. This is a default vendor security.txt template without a substantive VDP. No verified policy page found on arm.com. Inclusion would be based solely on a minimal security.txt contact - rejected as not a proper verified VDP entry.",
+    "source_url": "https://www.arm.com/.well-known/security.txt",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "za-dnt-buco-vdp",
+    "entity": "BUCO Responsible Disclosure",
+    "country_code": "ZA",
+    "category": "closed_channel",
+    "summary_en": "BUCO security.txt contact is security@vaimo.com (Vaimo e-commerce platform provider), not BUCO itself. Policy page at buco.co.za/search?q=responsible+disclosure returns 403. The channel is effectively a third-party platform provider's contact, making it a closed/unreliable disclosure channel for the actual BUCO organization.",
+    "summary_id": "BUCO security.txt contact is security@vaimo.com (Vaimo e-commerce platform provider), not BUCO itself. Policy page at buco.co.za/search?q=responsible+disclosure returns 403. The channel is effectively a third-party platform provider's contact, making it a closed/unreliable disclosure channel for the actual BUCO organization.",
+    "source_url": "https://buco.co.za/.well-known/security.txt",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "za-uct-dnt",
+    "entity": "University of Cape Town",
+    "country_code": "ZA",
+    "category": "no_safe_harbor",
+    "summary_en": "UCT CSIRT accepts vulnerability reports but explicitly warns that its page does not authorise security testing: \"This page does not authorise security testing of UCT systems. If you are unsure whether an activity is permitted, please contact UCT CSIRT before proceeding.\" It offers no safe harbor and no reward.",
+    "summary_id": "UCT CSIRT menerima laporan kerentanan tetapi secara tegas memperingatkan bahwa halamannya tidak memberi izin pengujian keamanan: \"This page does not authorise security testing of UCT systems. If you are unsure whether an activity is permitted, please contact UCT CSIRT before proceeding.\" Tidak ada safe harbor dan tidak ada hadiah.",
+    "source_url": "https://csirt.uct.ac.za/vulnerability-disclosure",
     "last_checked": "2026-12-10"
   }
 ]
