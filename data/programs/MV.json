@@ -1,5 +1,44 @@
 [
   {
+    "id": "mv-fahipay",
+    "name": "Fahipay",
+    "country_code": "MV",
+    "category": "company",
+    "official_url": "https://fahipay.mv/",
+    "policy_url": "https://fahipay.mv/policies/disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "admin@fahipay.mv",
+    "securitytxt_url": "https://fahipay.mv/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fahipay.mv"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "DV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Disclosure policy and security.txt of the Maldivian payment service. Reports go by email to admin@fahipay.mv and receipt is acknowledged within 48 hours. No safe harbor statement and no reward.",
+      "id": "Kebijakan pengungkapan dan security.txt dari layanan pembayaran Maladewa. Laporan dikirim lewat email ke admin@fahipay.mv dan tanda terima dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor dan tidak ada imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "mv-maldives-ncsa",
     "name": "Maldives; NCSA",
     "country_code": "MV",
@@ -35,5 +74,42 @@
       "en": "non-commercial program inviting vulnerability reports on NCSA/national digital systems (CVSS v3.1 scoring); verifiable official certificate after identity verification, explicitly no monetary reward; only safe verification without impact is tolerated; exploitation, exfiltration, or intrusive testing can lead to disqualification and legal action",
       "id": "sertifikat resmi terverifikasi untuk disclosure valid (skala CVSS v3.1); verifikasi aman saja; tanpa eksploitasi, exfiltration, atau modifikasi; scope situs pemerintah Maladewa terverifikasi"
     }
+  },
+  {
+    "id": "mv-one-gov",
+    "name": "One.gov.mv (Maldives ONE platform)",
+    "country_code": "MV",
+    "category": "national_government",
+    "official_url": "https://one.gov.mv/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@mindco.mv",
+    "securitytxt_url": "https://one.gov.mv/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "one.gov.mv"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security.txt only. It points reports to security@mindco.mv, the team that runs the one.gov.mv platform; the same contact is published at www.gov.mv. No policy page and no reward information.",
+      "id": "Hanya security.txt. Kontak mengarahkan laporan ke security@mindco.mv, tim yang menjalankan platform one.gov.mv; kontak yang sama juga dipublikasikan di www.gov.mv. Tidak ada halaman kebijakan dan tidak ada informasi imbalan."
+    },
+    "program_type": "passive"
   }
 ]

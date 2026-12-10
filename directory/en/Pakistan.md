@@ -2,27 +2,36 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (4)](#companies--platforms-4)
+**6 active VDPs/bounties** · **2 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (5)](#companies--platforms-5)
 
-## National government (2)
+## National government (3)
 
 - [**PKCERT Cyber Patriot VDP**](https://pkcert.gov.pk/cyber-patriot-program) · **Safe harbor:** None · **Recognition:** Certificate, Thank-you credit · EN
   National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework.
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**NCCIA**](https://nccia.gov.pk/.well-known/security.txt) (`admin@nccia.gov.pk`) - security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test.
+- [**Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)**](https://ntcert.pta.gov.pk/) (`cert@pta.gov.pk`, EN) - Sectoral CERT run by the Pakistan Telecommunication Authority for the telecom sector. Incidents can be reported by email to cert@pta.gov.pk or by phone; no vulnerability disclosure policy, safe harbor, or rewards are published.
 
-## Companies & platforms (4)
+## Companies & platforms (5)
 
 - [**Malkiyat Responsible Disclosure Policy**](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (see the live page for the contact address); PGP key available. 90-day confidentiality commitment.
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Additionally, we will not initiate legal action against you as long as you adhere, in good-faith, to responsible disclosure practices, including the processes and principles described herein."
+
+  </details>
+
+- [**NayaPay Responsible Disclosure Program**](https://www.nayapay.com/responsible-disclosure-program) · `security@nayapay.com` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  NayaPay is a State Bank of Pakistan-licensed electronic money institution. Its responsible disclosure program covers all *.nayapay.com subdomains plus the Android and iOS apps; reports go to security@nayapay.com (PGP supported). The policy sets confidentiality and testing rules but contains no safe-harbor statement and no monetary reward; researchers are credited in a hall of fame.
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://www.nayapay.com/hall-of-fame
 
   </details>
 

@@ -76,6 +76,43 @@
     }
   },
   {
+    "id": "np-khepee",
+    "name": "Khepee",
+    "country_code": "NP",
+    "category": "company",
+    "official_url": "https://khepee.com",
+    "policy_url": "https://khepee.com/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@khepee.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "khepee.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against anyone who acts in good faith and follows this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Lending-infrastructure platform operated by Lacspace Corporation in Kathmandu, Nepal. Report to security@khepee.com; the policy states an explicit safe harbour, asks testers to use a test environment rather than production data, and says there is no paid bounty at present.",
+      "id": "Platform infrastruktur pinjaman yang dijalankan Lacspace Corporation di Kathmandu, Nepal. Laporkan ke security@khepee.com; kebijakan menyatakan safe harbour secara eksplisit, meminta penguji menggunakan lingkungan uji alih-alih data produksi, dan menyebut belum ada bounty berbayar saat ini."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "np-madhesh-province",
     "name": "Madhesh Province",
     "country_code": "NP",
@@ -190,6 +227,46 @@
     }
   },
   {
+    "id": "np-national-vigilance-centre",
+    "name": "National Vigilance Centre (NVC) Asset Declaration Portal",
+    "country_code": "NP",
+    "category": "national_government",
+    "official_url": "https://bibaran.nvc.gov.np/",
+    "policy_url": "https://bibaran.nvc.gov.np/security-disclosure",
+    "contact_url": null,
+    "contact_email": "security@nvc.gov.np",
+    "securitytxt_url": "https://bibaran.nvc.gov.np/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bibaran.nvc.gov.np"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "सद्भावनापूर्वक गरिएको अनुसन्धानविरुद्ध कानुनी कारबाही गरिने छैन।",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security disclosure page and report form on the Government of Nepal's asset declaration portal, with a security.txt. The Nepali policy says no legal action will be taken against good-faith research, asks not to view or alter personal data, and not to disrupt the system. Email: security@nvc.gov.np.",
+      "id": "Halaman pengungkapan keamanan dan formulir laporan di portal deklarasi aset Pemerintah Nepal, dilengkapi security.txt. Kebijakan berbahasa Nepal menyatakan tidak ada tindakan hukum terhadap riset dengan niat baik, meminta agar data pribadi tidak dilihat atau diubah, dan sistem tidak diganggu. Email: security@nvc.gov.np."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "np-stockyatra",
     "name": "StockYatra",
     "country_code": "NP",
@@ -227,6 +304,43 @@
     }
   },
   {
+    "id": "np-tech-integrators",
+    "name": "Tech Integrators",
+    "country_code": "NP",
+    "category": "company",
+    "official_url": "https://techintegrators.com.np/",
+    "policy_url": "https://techintegrators.com.np/report-a-vulnerability/",
+    "contact_url": null,
+    "contact_email": "security@tech-integrators.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "techintegrators.com.np"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability reporting page of the Kathmandu IT services company. Reports go by email to security@tech-integrators.com with the subject 'Security Vulnerability Report'; receipt is acknowledged within 48 hours. No safe harbor statement and no reward; public acknowledgement is possible.",
+      "id": "Halaman pelaporan kerentanan dari perusahaan layanan TI di Kathmandu. Laporan dikirim lewat email ke security@tech-integrators.com dengan subjek 'Security Vulnerability Report'; tanda terima dikonfirmasi dalam 48 jam. Tidak ada pernyataan safe harbor dan tidak ada imbalan; pengakuan publik dimungkinkan."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "np-techpsc",
     "name": "TechPSC",
     "country_code": "NP",
@@ -262,6 +376,44 @@
       "en": "Hall of Fame with only 3 names (2026); \"recognition, not bounty\"; scope: Android app com.techpsc.nepal + web; get written safe-harbor confirmation before active testing; official@techpsc.com",
       "id": "Hall of Fame baru 3 nama (2026); \"recognition, not bounty\"; cakupan: aplikasi Android com.techpsc.nepal + web; minta konfirmasi safe harbor tertulis sebelum pengujian aktif; official@techpsc.com"
     }
+  },
+  {
+    "id": "np-trinity-technology",
+    "name": "Trinity Technology",
+    "country_code": "NP",
+    "category": "company",
+    "official_url": "https://trinitytech.com.np/",
+    "policy_url": "https://trinitytech.com.np/security",
+    "contact_url": null,
+    "contact_email": "security@trinitytech.com.np",
+    "securitytxt_url": "https://trinitytech.com.np/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trinitytech.com.np"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy, we consider your research authorized and will not pursue legal action against you for it.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy of the Kathmandu cybersecurity consultancy, with email intake and a security.txt. Good-faith research that follows the policy is treated as authorized with no legal action. No monetary bounty; researchers may be thanked by name.",
+      "id": "Kebijakan pengungkapan kerentanan dari konsultan keamanan siber di Kathmandu, dengan pelaporan lewat email dan security.txt. Riset dengan niat baik yang mengikuti kebijakan dianggap sah dan tidak akan dituntut secara hukum. Tidak ada bounty uang; peneliti dapat dicantumkan namanya sebagai terima kasih."
+    },
+    "program_type": "active"
   },
   {
     "id": "np-yatra-for-fun",

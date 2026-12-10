@@ -37,474 +37,27 @@
     }
   },
   {
-    "id": "in-cert-kerala-cert-k",
-    "name": "CERT-Kerala (CERT-K)",
-    "country_code": "IN",
-    "category": "subnational_government",
-    "program_type": "passive",
-    "official_url": "https://www.eitd.kerala.gov.in/en/cert-k/",
-    "policy_url": "https://www.eitd.kerala.gov.in/en/cert-k/",
-    "contact_url": null,
-    "contact_email": "secy.itd@kerala.gov.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "eitd.kerala.gov.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.",
-      "id": "CERT negara bagian Kerala, berdiri Mei 2010 di bawah Departemen Elektronika & TI. Nomor kontak bagian E&IT dan secy.itd@kerala.gov.in. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah; ini kanal respons/pelaporan insiden."
-    }
-  },
-  {
-    "id": "in-cognoshift-sanad",
-    "name": "CognoShift Sanad",
+    "id": "in-apna",
+    "name": "Apna",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.cognoshift.in/security",
-    "policy_url": "https://www.cognoshift.in/security",
+    "official_url": "https://apna.co/vulnerability-disclosure-policy",
+    "policy_url": "https://apna.co/vulnerability-disclosure-policy",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "cognoshift.in"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "We will not pursue legal action against good-faith security research that follows this disclosure programme.",
-    "recognition": [
-      "hall_of_fame",
-      "thanks"
-    ],
-    "reward": "token",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Hall of fame with token rewards for first 10 reports; SLA 2 workdays for response and 5 workdays for triage.",
-      "id": "Hall of fame dengan reward token untuk 10 laporan pertama; SLA 2 hari kerja untuk respons dan 5 hari kerja untuk triase."
-    }
-  },
-  {
-    "id": "in-csirt-tamil-nadu-csirt-tn",
-    "name": "CSIRT Tamil Nadu (CSIRT TN)",
-    "country_code": "IN",
-    "category": "subnational_government",
-    "program_type": "passive",
-    "official_url": "https://csirt.tn.gov.in/index.html",
-    "policy_url": "https://csirt.tn.gov.in/index.html",
-    "contact_url": null,
-    "contact_email": "info.csatn@tn.gov.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "csirt.tn.gov.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.",
-      "id": "CSIRT negara bagian Tamil Nadu dengan pelaporan insiden ke info.csatn@tn.gov.in dan nomor telepon yang dipublikasikan. Formulir pelaporan kerentanan tersedia di https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. Tidak ditemukan safe harbor, Hall of Fame, atau hadiah publik. Entri Tamil Nadu lain (TTFC) sudah ada di direktori."
-    }
-  },
-  {
-    "id": "in-devi-prime-care",
-    "name": "Devi Prime Care",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://deviprimecare.com/vulnerability-report.php",
-    "policy_url": "https://deviprimecare.com/vulnerability-report.php",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "deviprimecare.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "We appreciate reports submitted in good faith and do not pursue legal action against individuals who comply with these guidelines.",
-    "recognition": [
-      "discretionary",
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure policy with explicit safe harbor and discretionary Hall of Fame.",
-      "id": "Kebijakan pengungkapan kerentanan dengan safe harbor eksplisit dan Hall of Fame diskresioner."
-    }
-  },
-  {
-    "id": "in-digit-egov-foundation",
-    "name": "DIGIT; eGov Foundation",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md",
-    "policy_url": "https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Security policy for DIGIT core services with private disclosure via GitHub or email.",
-      "id": "Kebijakan keamanan untuk layanan inti DIGIT dengan pengungkapan pribadi melalui GitHub atau email."
-    }
-  },
-  {
-    "id": "in-hrtc-himachal-pradesh",
-    "name": "HRTC Himachal Pradesh",
-    "country_code": "IN",
-    "category": "subnational_government",
-    "program_type": "active",
-    "official_url": "https://hrtchp.com/security.txt",
-    "policy_url": "https://hrtchp.com/security.txt",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hrtchp.com"
-    ],
-    "channels": [
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "explicitly no monetary compensation; web + mobile booking scope; detailed qualifying list",
-      "id": "eksplisit tanpa kompensasi uang; scope web + aplikasi booking mobile; daftar qualifying rinci"
-    }
-  },
-  {
-    "id": "in-iisc",
-    "name": "IISc",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
-    "policy_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
-    "contact_url": null,
-    "contact_email": "ciso@iisc.ac.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "iso.iisc.ac.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Not pursue legal action for good faith research that is in compliance to this Policy.",
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "ack ≤5 workdays; recognition discretionary; request it explicitly; automated-tool findings rejected",
-      "id": "ack ≤5 hari kerja; pengakuan diskresioner; minta eksplisit; temuan tool otomatis ditolak"
-    }
-  },
-  {
-    "id": "in-intucate",
-    "name": "Intucate",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.intucate.com/vdp/",
-    "policy_url": "https://www.intucate.com/vdp/",
-    "contact_url": null,
-    "contact_email": "security@intucate.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "intucate.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "certificate",
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "VDP published August 2026 offering Hall of Fame and certificate for valid submissions.",
-      "id": "VDP diterbitkan Agustus 2026 menawarkan Hall of Fame dan sertifikat untuk pengiriman yang valid."
-    }
-  },
-  {
-    "id": "in-layers-education",
-    "name": "Layers Education",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://layers.education/responsible-disclosure-policy",
-    "policy_url": "https://layers.education/responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "layers.education"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Provided you comply with this Responsible Disclosure Policy, Layers Education will not initiate legal action against you for good-faith security research.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.",
-      "id": "SaaS pendidikan; ruang lingkup *.layers.education dan *.layers.digital, aplikasi resmi dan API terdokumentasi. Scanning otomatis tanpa verifikasi manual dikecualikan. Tanpa batas peserta."
-    }
-  },
-  {
-    "id": "in-magdox",
-    "name": "MAGDOX",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://magdox.io/responsible-disclosure/",
-    "policy_url": "https://magdox.io/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "magdox.io"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "No legal action for research under this policy",
-    "recognition": [
-      "hall_of_fame",
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy with explicit safe harbor and hall of fame credit.",
-      "id": "Kebijakan pengungkapan bertanggung jawab dengan safe harbor eksplisit dan kredit hall of fame."
-    }
-  },
-  {
-    "id": "in-mata-sundri-college-for-women-univ-of-delhi",
-    "name": "Mata Sundri College for Women, Univ. of Delhi",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
-    "policy_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
-    "contact_url": null,
-    "contact_email": "support@mscw.ac.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mail.mscw.ac.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "disciplinary safe-harbour only (weak); no recognition promised",
-      "id": "safe-harbour disipliner saja (lemah); tanpa pengakuan dijanjikan"
-    }
-  },
-  {
-    "id": "in-mjp-maharashtra-jeevan-pradhikaran",
-    "name": "MJP; Maharashtra Jeevan Pradhikaran",
-    "country_code": "IN",
-    "category": "subnational_government",
-    "program_type": "passive",
-    "official_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
-    "policy_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
-    "contact_url": null,
-    "contact_email": "admin@mjp.gov.in",
-    "securitytxt_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mjp.maharashtra.gov.in"
+      "apna.co"
     ],
     "channels": [
       "email",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "admin@mjp.gov.in; security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target",
-      "id": "admin@mjp.gov.in; security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target"
-    }
-  },
-  {
-    "id": "in-nppa-national-positive-psychology-association",
-    "name": "NPPA; National Positive Psychology Association",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://nppassociation.org/page/responsible-disclosure",
-    "policy_url": "https://nppassociation.org/page/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "admin@nppassociation.org",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nppassociation.org"
-    ],
-    "channels": [
-      "email"
+      "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you follow these rules in good faith, NPPA will not take legal action against you or report you to the authorities for your research.",
+    "safe_harbor_evidence": "we will not initiate or support legal action against you for accidental, good-faith violations of this policy.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -514,346 +67,11 @@
       "EN"
     ],
     "restriction": null,
-    "source": "vdp-atlas",
+    "source": "public-bugbounty-programs",
     "featured_beginner": false,
     "notes": {
-      "en": "Hall of Fame empty (\"Be the first\"); confirmation ≤5 workdays; self-made test accounts explicitly allowed; IIT Delhi-based association",
-      "id": "Hall of Fame kosong (\"Be the first\"); konfirmasi ≤5 hari kerja; akun uji buatan sendiri diizinkan eksplisit; asosiasi berbasis IIT Delhi"
-    }
-  },
-  {
-    "id": "in-oziva",
-    "name": "OZiva",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.oziva.com/pages/oziva-responsible-disclosure-program",
-    "policy_url": "https://www.oziva.com/pages/oziva-responsible-disclosure-program",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "oziva.com"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure program with Hall of Fame for critical and high findings.",
-      "id": "Program pengungkapan bertanggung jawab dengan Hall of Fame untuk temuan kritikal dan tinggi."
-    }
-  },
-  {
-    "id": "in-pharmeasy",
-    "name": "PharmEasy",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
-    "policy_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "infosec@pharmeasy.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "pharmeasy.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Pharmeasy will not initiate or recommend legal action related to your research.",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "public recognition, Hall of Fame for Critical/High only; scope pharmeasy.in + blog + api only; ⚠️ stop-and-notify immediately on PII/financial data; automated-scanner reports rejected",
-      "id": "pengakuan publik, Hall of Fame hanya Critical/High; scope hanya pharmeasy.in + blog + api; ⚠️ berhenti-dan-lapor segera bila menemukan PII/finansial; laporan scanner otomatis ditolak"
-    }
-  },
-  {
-    "id": "in-pingovo",
-    "name": "Pingovo",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://pingovo.com/responsible-disclosure",
-    "policy_url": "https://pingovo.com/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "pingovo.com"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Saproh will not initiate or pursue civil or criminal action against researchers who discover and report security vulnerabilities in good faith and in full compliance with this Policy.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Critical ack 24h; scanner-only reports rejected",
-      "id": "ack Critical 24 jam; laporan scanner-saja ditolak"
-    }
-  },
-  {
-    "id": "in-sbte-bihar",
-    "name": "SBTE Bihar",
-    "country_code": "IN",
-    "category": "subnational_government",
-    "program_type": "active",
-    "official_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
-    "policy_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "sbte.bihar.gov.in"
-    ],
-    "channels": [
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "HI"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "official Acknowledgements + Policy pages exist (verify Policy text live before active testing)",
-      "id": "halaman Acknowledgements + Policy resmi ada (verifikasi teks Policy live sebelum uji aktif)"
-    }
-  },
-  {
-    "id": "in-teenfounders",
-    "name": "TeenFounders",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://teenfounders.in/security",
-    "policy_url": "https://teenfounders.in/security",
-    "contact_url": null,
-    "contact_email": "hello@teenfounders.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "teenfounders.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "permanent Security Hall of Fame for verified submissions; ⚠️ teen users + camera age-verification; own account only, minimal proof, get written safe-harbor confirmation before active testing; ack 24-48h",
-      "id": "Security Hall of Fame permanen untuk submission terverifikasi; ⚠️ pengguna remaja + verifikasi usia kamera; hanya akun sendiri, bukti minimal, minta konfirmasi safe harbor tertulis sebelum uji aktif; ack 24-48 jam"
-    }
-  },
-  {
-    "id": "in-thyrocare",
-    "name": "Thyrocare",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
-    "policy_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "infosec@thyrocare.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "archive.thyrocare.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly and Thyrocare will not initiate or recommend legal action related to your research.",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "public recognition, Hall of Fame for Critical/High only; scope thyrocare.com + thyronxt only; ⚠️ diagnostic patient data; stop-and-notify; confirm archive.-hosted policy still current on main site",
-      "id": "pengakuan publik, Hall of Fame hanya Critical/High; scope hanya thyrocare.com + thyronxt; ⚠️ data diagnostik pasien; berhenti-dan-lapor; konfirmasi kebijakan di subdomain archive. masih berlaku di situs utama"
-    }
-  },
-  {
-    "id": "in-ttfc-tamil-nadu",
-    "name": "TTFC; Tamil Nadu",
-    "country_code": "IN",
-    "category": "subnational_government",
-    "program_type": "passive",
-    "official_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
-    "policy_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
-    "contact_url": null,
-    "contact_email": "info@q-tether.com",
-    "securitytxt_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ttfc.tn.gov.in"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "vendor contact info@q-tether.com; entity identity unconfirmed; verify live; passive findings only",
-      "id": "kontak vendor info@q-tether.com; identitas entitas belum terkonfirmasi; verifikasi live; temuan pasif saja"
-    }
-  },
-  {
-    "id": "in-ulhasnagar-municipal-corporation",
-    "name": "Ulhasnagar Municipal Corporation",
-    "country_code": "IN",
-    "category": "subnational_government",
-    "program_type": "passive",
-    "official_url": "https://library.umc.gov.in/.well-known/security.txt",
-    "policy_url": "https://library.umc.gov.in/.well-known/security.txt",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": "https://library.umc.gov.in/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "library.umc.gov.in"
-    ],
-    "channels": [
-      "security_txt"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "security contact",
-      "id": "kontak keamanan"
-    }
-  },
-  {
-    "id": "in-yubi",
-    "name": "Yubi",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.go-yubi.com/responsible-disclosure-policy",
-    "policy_url": "https://www.go-yubi.com/responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "disclosure@go-yubi.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "go-yubi.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Yubi will not engage in legal action against individuals or entities that submit vulnerability reports that cover in scope of products and services (as defined above), through the approved channels (defined below).",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Security Hall of Fame (only 2 names); decision ≤72h (silence = rejected); scope go-yubi.com + pool login/API/SSO; scanners/fuzzers banned; include X-CAPL-CVD header on test traffic",
-      "id": "Security Hall of Fame (hanya 2 nama); keputusan ≤72 jam (diam = ditolak); scope go-yubi.com + pool login/API/SSO; scanner/fuzzer dilarang; sertakan header X-CAPL-CVD pada trafik uji"
+      "en": "Apna publishes a VDP covering apna.co, employer.apna.co and its mobile apps, with explicit safe harbor, email and form reporting, a hall of fame and no cash rewards.",
+      "id": "Apna menerbitkan VDP yang mencakup apna.co, employer.apna.co, dan aplikasi selulernya, dengan safe harbor eksplisit, pelaporan melalui email dan formulir, hall of fame, serta tanpa imbalan uang tunai."
     }
   },
   {
@@ -931,6 +149,93 @@
     }
   },
   {
+    "id": "in-browserstack",
+    "name": "BrowserStack",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.browserstack.com/vulnerability-disclosure-program",
+    "policy_url": "https://www.browserstack.com/vulnerability-disclosure-program",
+    "contact_url": null,
+    "contact_email": "security@browserstack.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "browserstack.com",
+      "percy.io"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "BrowserStack will not initiate a lawsuit or law enforcement investigation against you in response to reporting a vulnerability if you fully comply with this Policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Rewards are paid according to BrowserStack's HackerOne rewards structure; no amounts are published in the policy.",
+      "id": "Imbalan dibayarkan sesuai struktur imbalan HackerOne BrowserStack; tidak ada nominal yang dipublikasikan dalam kebijakan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "invite_only",
+      "en": "Submission runs through BrowserStack's HackerOne program; researchers first email a summary to security@browserstack.com to receive an invite. The policy itself is published on browserstack.com.",
+      "id": "Pengiriman laporan melalui program HackerOne BrowserStack; peneliti terlebih dahulu mengirim ringkasan ke security@browserstack.com untuk menerima undangan. Kebijakannya sendiri diterbitkan di browserstack.com."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-published VDP on BrowserStack's own site. Intake is through the HackerOne program page after an email request to security@browserstack.com; the policy itself defines scope and an explicit safe-harbor statement. Rewards follow BrowserStack's HackerOne rewards structure.",
+      "id": "VDP yang diterbitkan sendiri di situs BrowserStack. Pengiriman melalui halaman program HackerOne setelah permintaan email ke security@browserstack.com; kebijakan itu sendiri menetapkan ruang lingkup dan pernyataan safe harbor yang eksplisit. Imbalan mengikuti struktur imbalan HackerOne BrowserStack."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-byjus",
+    "name": "BYJU'S",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://byjus.com/reporting-issues-on-byjus-website/",
+    "policy_url": "https://byjus.com/reporting-issues-on-byjus-website/",
+    "contact_url": null,
+    "contact_email": "bugreport@byjus.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://byjus.com/reporting-issues-on-byjus-website/hall-of-fame/",
+    "domains": [
+      "byjus.com",
+      "blog.byjus.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary reward; reporters can be listed in the BYJU'S Hall of Fame.",
+      "id": "Tanpa hadiah uang; pelapor dapat masuk daftar Hall of Fame BYJU'S."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible Vulnerability Disclosure Program published in December 2020 and last updated in January 2022. In scope only byjus.com, www.byjus.com and blog.byjus.com; other subdomains and all mobile apps are out of scope. Reports need a mandatory video proof of concept.",
+      "id": "Responsible Vulnerability Disclosure Program terbit Desember 2020 dan terakhir diperbarui Januari 2022. Cakupan hanya byjus.com, www.byjus.com dan blog.byjus.com; subdomain lain dan semua aplikasi mobile di luar cakupan. Laporan wajib menyertakan video proof of concept."
+    }
+  },
+  {
     "id": "in-cert-in",
     "name": "CERT-In",
     "country_code": "IN",
@@ -965,6 +270,351 @@
     "notes": {
       "en": "Indian national computer emergency response team with a vulnerability reporting process.",
       "id": "Tim tanggap darurat komputer nasional India dengan proses pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "in-cert-kerala-cert-k",
+    "name": "CERT-Kerala (CERT-K)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.eitd.kerala.gov.in/en/cert-k/",
+    "policy_url": "https://www.eitd.kerala.gov.in/en/cert-k/",
+    "contact_url": null,
+    "contact_email": "secy.itd@kerala.gov.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eitd.kerala.gov.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.",
+      "id": "CERT negara bagian Kerala, berdiri Mei 2010 di bawah Departemen Elektronika & TI. Nomor kontak bagian E&IT dan secy.itd@kerala.gov.in. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah; ini kanal respons/pelaporan insiden."
+    }
+  },
+  {
+    "id": "in-cleartax",
+    "name": "ClearTax (Clear Finance Technology)",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://cleartax.in/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security-reports@cleartax.in",
+    "securitytxt_url": "https://cleartax.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cleartax.in",
+      "cleartax.co.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian tax and compliance fintech (ClearTax) publishes a security.txt reporting contact for its products. No standalone policy page, safe harbor statement or reward structure was found at verification time.",
+      "id": "Fintech pajak dan kepatuhan India (ClearTax) menerbitkan kontak pelaporan security.txt untuk produknya. Tidak ditemukan halaman kebijakan terpisah, pernyataan safe harbor, atau struktur reward saat verifikasi."
+    }
+  },
+  {
+    "id": "in-cognoshift-sanad",
+    "name": "CognoShift Sanad",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.cognoshift.in/security",
+    "policy_url": "https://www.cognoshift.in/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cognoshift.in"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against good-faith security research that follows this disclosure programme.",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "token",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of fame with token rewards for first 10 reports; SLA 2 workdays for response and 5 workdays for triage.",
+      "id": "Hall of fame dengan reward token untuk 10 laporan pertama; SLA 2 hari kerja untuk respons dan 5 hari kerja untuk triase."
+    }
+  },
+  {
+    "id": "in-coinswitch",
+    "name": "CoinSwitch",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://coinswitch.co/bug-bounty",
+    "policy_url": "https://coinswitch.co/bug-bounty",
+    "contact_url": "https://docs.google.com/forms/d/1ZAA4fJQVa7I_eLScyBynAjLWSIWVeopaqHcjlgKZ3gU",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "coinswitch.co"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Security researchers who engage responsibly and in good faith within the bug bounty program will not face legal consequences.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Bounty amounts are decided by the CoinSwitch bug bounty team based on criticality and impact, with no obligation to pay.",
+      "id": "Besaran bounty ditentukan tim bug bounty CoinSwitch berdasarkan tingkat kritis dan dampak, tanpa kewajiban membayar."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public bug bounty page for coinswitch.co and the CoinSwitch Android and iOS apps. Reports are submitted through a Google Form, and there is no Hall of Fame.",
+      "id": "Halaman bug bounty publik untuk coinswitch.co serta aplikasi Android dan iOS CoinSwitch. Laporan dikirim lewat Google Form, dan tidak ada Hall of Fame."
+    }
+  },
+  {
+    "id": "in-cred",
+    "name": "CRED (Dreamplug Technologies)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://cred.club/security",
+    "policy_url": "https://cred.club/security",
+    "contact_url": null,
+    "contact_email": "security@cred.club",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cred.club"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CRED asks researchers to send bug reports with reproduction steps to security@cred.club and requests that issues not be publicly disclosed. No scope, safe-harbor statement, or reward is published.",
+      "id": "CRED meminta peneliti mengirim laporan bug beserta langkah reproduksi ke security@cred.club dan meminta masalah tersebut tidak dipublikasikan. Tidak ada ruang lingkup, pernyataan safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-csirt-tamil-nadu-csirt-tn",
+    "name": "CSIRT Tamil Nadu (CSIRT TN)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.tn.gov.in/index.html",
+    "policy_url": "https://csirt.tn.gov.in/index.html",
+    "contact_url": null,
+    "contact_email": "info.csatn@tn.gov.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.tn.gov.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.",
+      "id": "CSIRT negara bagian Tamil Nadu dengan pelaporan insiden ke info.csatn@tn.gov.in dan nomor telepon yang dipublikasikan. Formulir pelaporan kerentanan tersedia di https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. Tidak ditemukan safe harbor, Hall of Fame, atau hadiah publik. Entri Tamil Nadu lain (TTFC) sudah ada di direktori."
+    }
+  },
+  {
+    "id": "in-cultfit",
+    "name": "cult.fit (Curefit Healthcare)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.cult.fit/security",
+    "policy_url": "https://www.cult.fit/security",
+    "contact_url": null,
+    "contact_email": "security@curefit.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.cult.fit/security",
+    "domains": [
+      "cult.fit",
+      "curefit.co",
+      "cultsport.com",
+      "curefit.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Rewards and awards are based on severity and impact and are at the Security Team's discretion; no amounts are published.",
+      "id": "Imbalan dan penghargaan didasarkan pada tingkat keparahan dan dampak serta menjadi kebijaksanaan Tim Keamanan; tidak ada nominal yang dipublikasikan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "cult.fit's public security page lists in-scope domains (*.cult.fit, *.curefit.co, *.cultsport.com, *.curefit.com), a Hall of Fame, and discretionary rewards. Reports go to security@curefit.com. The disclaimer notes the company may take legal recourse for unlawful exploitation, and no safe-harbor statement is given.",
+      "id": "Halaman keamanan publik cult.fit mencantumkan domain dalam cakupan (*.cult.fit, *.curefit.co, *.cultsport.com, *.curefit.com), Hall of Fame, dan imbalan sesuai kebijaksanaan. Laporan dikirim ke security@curefit.com. Disclaimer menyebut perusahaan dapat menempuh jalur hukum atas eksploitasi yang melanggar hukum, dan tidak ada pernyataan safe harbor."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-devi-prime-care",
+    "name": "Devi Prime Care",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://deviprimecare.com/vulnerability-report.php",
+    "policy_url": "https://deviprimecare.com/vulnerability-report.php",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "deviprimecare.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We appreciate reports submitted in good faith and do not pursue legal action against individuals who comply with these guidelines.",
+    "recognition": [
+      "discretionary",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy with explicit safe harbor and discretionary Hall of Fame.",
+      "id": "Kebijakan pengungkapan kerentanan dengan safe harbor eksplisit dan Hall of Fame diskresioner."
+    }
+  },
+  {
+    "id": "in-digit-egov-foundation",
+    "name": "DIGIT; eGov Foundation",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md",
+    "policy_url": "https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security policy for DIGIT core services with private disclosure via GitHub or email.",
+      "id": "Kebijakan keamanan untuk layanan inti DIGIT dengan pengungkapan pribadi melalui GitHub atau email."
     }
   },
   {
@@ -1005,6 +655,120 @@
     }
   },
   {
+    "id": "in-fingpay",
+    "name": "Fingpay (Tapits Technologies)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.fingpay.co.in/responsible_disclosure_policy/",
+    "policy_url": "https://www.fingpay.co.in/responsible_disclosure_policy/",
+    "contact_url": null,
+    "contact_email": "info@tapits.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fingpay.co.in",
+      "tapits.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Security research conducted in strict compliance with this Policy constitutes “authorised” conduct under Fingpay’s interpretation of applicable computer access laws.",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Detailed responsible disclosure policy from Tapits Technologies (Fingpay), an RBI-authorised payment aggregator. Reports go to info@tapits.in. The policy includes an explicit safe harbor and a public Hall of Fame, but promises no monetary reward.",
+      "id": "Kebijakan pengungkapan bertanggung jawab yang rinci dari Tapits Technologies (Fingpay), penyelenggara pembayaran yang diizinkan RBI. Laporan dikirim ke info@tapits.in. Kebijakan mencakup safe harbor eksplisit dan Hall of Fame publik, tetapi tidak menjanjikan imbalan uang."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-flipkart",
+    "name": "Flipkart",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.flipkart.com/pages/security",
+    "policy_url": "https://www.flipkart.com/pages/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flipkart.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "discretionary"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Flipkart's own responsible disclosure page describes its public HackerOne bug bounty, impact-tied payouts with possible extra-mile bonuses, and Hall of Fame acknowledgement for approved public disclosures.",
+      "id": "Halaman responsible disclosure Flipkart sendiri menjelaskan bug bounty HackerOne publiknya, pembayaran yang terkait dampak dengan kemungkinan bonus ekstra, dan pengakuan Hall of Fame untuk pengungkapan publik yang disetujui."
+    }
+  },
+  {
+    "id": "in-fssai",
+    "name": "FSSAI (Food Safety and Standards Authority of India)",
+    "country_code": "IN",
+    "category": "national_government",
+    "official_url": "https://fssai.gov.in/.well-known/security.txt",
+    "policy_url": "https://fssai.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "cito@fssai.gov.in",
+    "securitytxt_url": "https://fssai.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fssai.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Institutional RFC 9116 security.txt of the Food Safety and Standards Authority of India with a security contact (cito@fssai.gov.in). No policy, safe harbor, hall of fame or reward stated.",
+      "id": "security.txt (RFC 9116) institusional milik Food Safety and Standards Authority of India dengan kontak keamanan (cito@fssai.gov.in). Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "in-grofers",
     "name": "Grofers",
     "country_code": "IN",
@@ -1042,6 +806,916 @@
     }
   },
   {
+    "id": "in-groww",
+    "name": "Groww",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://groww.in/p/security/",
+    "policy_url": "https://groww.in/p/security/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "groww.in"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Groww's own security-practices page directs bug submitters to its security.groww.in portal, but the live page read gives no reward, scope, or safe-harbor terms.",
+      "id": "Halaman praktik keamanan Groww di domain sendiri mengarahkan pelapor bug ke portal security.groww.in, tetapi halaman yang terbaca tidak mencantumkan hadiah, cakupan, atau ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "in-hindustan-petroleum",
+    "name": "Hindustan Petroleum Corporation Limited (HPCL)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://hindustanpetroleum.com/.well-known/security.txt",
+    "policy_url": "https://hindustanpetroleum.com/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "support@teckat.com",
+    "securitytxt_url": "https://hindustanpetroleum.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hindustanpetroleum.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Institutional RFC 9116 security.txt of Hindustan Petroleum Corporation Limited (oil PSU); the contact is the IT support mailbox support@teckat.com. No policy, safe harbor, hall of fame or reward stated.",
+      "id": "security.txt (RFC 9116) institusional milik Hindustan Petroleum Corporation Limited (BUMN minyak); kontaknya adalah kotak surat dukungan TI support@teckat.com. Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-hrtc-himachal-pradesh",
+    "name": "HRTC Himachal Pradesh",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://hrtchp.com/security.txt",
+    "policy_url": "https://hrtchp.com/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hrtchp.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "explicitly no monetary compensation; web + mobile booking scope; detailed qualifying list",
+      "id": "eksplisit tanpa kompensasi uang; scope web + aplikasi booking mobile; daftar qualifying rinci"
+    }
+  },
+  {
+    "id": "in-iisc",
+    "name": "IISc",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
+    "policy_url": "https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf",
+    "contact_url": null,
+    "contact_email": "ciso@iisc.ac.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iso.iisc.ac.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Not pursue legal action for good faith research that is in compliance to this Policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ack ≤5 workdays; recognition discretionary; request it explicitly; automated-tool findings rejected",
+      "id": "ack ≤5 hari kerja; pengakuan diskresioner; minta eksplisit; temuan tool otomatis ditolak"
+    }
+  },
+  {
+    "id": "in-impactguru",
+    "name": "ImpactGuru",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.impactguru.com/bug-bounty",
+    "policy_url": "https://www.impactguru.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "impactguru.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate",
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ImpactGuru's Responsible Disclosure Bug Bounty offers a monetary reward by severity plus a certificate and Hall of Fame mention for reports emailed to bugbounty@impactguru.com, scoped to whitehat.impactguru.com and its mobile apps.",
+      "id": "Program Bug Bounty Pengungkapan Bertanggung Jawab ImpactGuru menawarkan hadiah uang berdasarkan tingkat keparahan plus sertifikat dan penyebutan di Hall of Fame untuk laporan yang dikirim ke bugbounty@impactguru.com, dengan cakupan whitehat.impactguru.com dan aplikasi selulernya."
+    }
+  },
+  {
+    "id": "in-indmoney",
+    "name": "INDmoney",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.indmoney.com/page/bug-bounty",
+    "policy_url": "https://www.indmoney.com/page/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "indmoney.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "INDmoney's private bug bounty page offers case-by-case monetary rewards and possible Hall of Fame listing for reports emailed to BugBounty@indmoney.com, scoped to indmoney.com and the indiawealth.in API.",
+      "id": "Halaman bug bounty privat INDmoney menawarkan hadiah uang per kasus dan kemungkinan tercantum di Hall of Fame untuk laporan yang dikirim ke BugBounty@indmoney.com, dengan cakupan indmoney.com dan API indiawealth.in."
+    }
+  },
+  {
+    "id": "in-instamojo",
+    "name": "Instamojo",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy",
+    "policy_url": "https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "instamojo.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Instamojo's help-center Bug Bounty Policy takes reports at bugbounty@instamojo.com for its listed domains and apps but states bounty transfers are temporarily paused.",
+      "id": "Kebijakan Bug Bounty Instamojo di pusat bantuannya menerima laporan ke bugbounty@instamojo.com untuk domain dan aplikasi yang tercantum, tetapi menyatakan transfer bounty sementara dihentikan."
+    }
+  },
+  {
+    "id": "in-intucate",
+    "name": "Intucate",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.intucate.com/vdp/",
+    "policy_url": "https://www.intucate.com/vdp/",
+    "contact_url": null,
+    "contact_email": "security@intucate.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "intucate.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VDP published August 2026 offering Hall of Fame and certificate for valid submissions.",
+      "id": "VDP diterbitkan Agustus 2026 menawarkan Hall of Fame dan sertifikat untuk pengiriman yang valid."
+    }
+  },
+  {
+    "id": "in-ixigo",
+    "name": "ixigo",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ixigo.com/responsible-disclosure-policy",
+    "policy_url": "https://www.ixigo.com/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@ixigo.com",
+    "securitytxt_url": "https://www.ixigo.com/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ixigo.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "The minimum reward value for eligible submissions is monetary or other goodies, as determined by ixigo.",
+      "id": "Nilai hadiah minimum untuk kiriman yang memenuhi syarat berupa uang atau goodies lain sesuai penentuan ixigo."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy published through a machine readable security.txt at the site root that points to the policy page. In scope: ixigo.com, its subdomains and the latest ixigo mobile apps. The policy warns that non-compliance may result in legal action, so there is no safe harbour statement.",
+      "id": "Kebijakan responsible disclosure yang diumumkan lewat security.txt terbaca mesin di root situs yang menunjuk ke halaman kebijakan. Cakupan: ixigo.com, subdomainnya, dan aplikasi mobile ixigo terbaru. Kebijakan memperingatkan pelanggaran dapat berujung tindakan hukum, jadi tidak ada pernyataan safe harbour."
+    }
+  },
+  {
+    "id": "in-jupiter-money",
+    "name": "Jupiter Money (Amica Financial Technologies)",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://jupiter.money/security/",
+    "policy_url": "https://jupiter.money/security/",
+    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLScXVc6s5jUayx9HaizOLDpfz9c8y_sBEDkuvnKsgqvPezLMzg/viewform",
+    "contact_email": "security@jupiter.money",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jupiter.money"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jupiter's public vulnerability disclosure program covers *.jupiter.money plus the Android and iOS apps. Reports are accepted through a Google Form or security@jupiter.money. The page lists scope and rules of engagement but no safe-harbor statement or rewards.",
+      "id": "Program pengungkapan kerentanan publik Jupiter mencakup *.jupiter.money serta aplikasi Android dan iOS. Laporan diterima melalui Google Form atau security@jupiter.money. Halaman ini memuat ruang lingkup dan aturan keterlibatan, tetapi tidak ada pernyataan safe harbor atau imbalan."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-juspay-hyperswitch",
+    "name": "Juspay Hyperswitch",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://hyperswitch.io/vulnerability-disclosure-policy",
+    "policy_url": "https://hyperswitch.io/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@juspay.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hyperswitch.io"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Unless prescribed by law otherwise, not pursue or take legal action against you or the person who reported such security vulnerabilities",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-hosted Vulnerability Disclosure Program for Juspay's Hyperswitch; scope covers hyperswitch.io, live.hyperswitch.io, api.hyperswitch.io and the open-source repositories. Reports go to security@juspay.in; the policy commits not to pursue legal action against compliant researchers and mentions a Hall of Fame. No monetary reward.",
+      "id": "Program Pengungkapan Kerentanan (VDP) mandiri untuk Hyperswitch milik Juspay; cakupannya meliputi hyperswitch.io, live.hyperswitch.io, api.hyperswitch.io, dan repositori open source. Laporan dikirim ke security@juspay.in; kebijakan berjanji tidak menuntut secara hukum peneliti yang patuh dan menyebut Hall of Fame. Tidak ada hadiah uang."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-keka",
+    "name": "Keka HR",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.keka.com/security",
+    "policy_url": "https://www.keka.com/security",
+    "contact_url": null,
+    "contact_email": "bugbounty@keka.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "keka.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Valid findings may be eligible for a reward at Keka's discretion; no amounts are published.",
+      "id": "Temuan yang valid berpotensi mendapat imbalan sesuai kebijaksanaan Keka; tidak ada nominal yang dipublikasikan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Keka's security page asks researchers to email bugbounty@keka.com and states that valid findings may be eligible for a reward. No scope, safe-harbor statement, or reward amount is published.",
+      "id": "Halaman keamanan Keka meminta peneliti mengirim email ke bugbounty@keka.com dan menyatakan temuan yang valid berpotensi mendapat imbalan. Tidak ada ruang lingkup, pernyataan safe harbor, atau nominal imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-layers-education",
+    "name": "Layers Education",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://layers.education/responsible-disclosure-policy",
+    "policy_url": "https://layers.education/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "layers.education"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Provided you comply with this Responsible Disclosure Policy, Layers Education will not initiate legal action against you for good-faith security research.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.",
+      "id": "SaaS pendidikan; ruang lingkup *.layers.education dan *.layers.digital, aplikasi resmi dan API terdokumentasi. Scanning otomatis tanpa verifikasi manual dikecualikan. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "in-licious",
+    "name": "Licious",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.licious.in/bug-bounty-guidelines",
+    "policy_url": "https://www.licious.in/bug-bounty-guidelines",
+    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSerotlL7b2HoUZAKCkN0DOtJlbjK73leB0hqqICW5ase0MnXA/viewform",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "licious.in"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Licious commits not to pursue legal action against security researchers who conduct testing within the defined scope, avoid privacy violations and service disruption, report promptly with sufficient detail, act in good faith and comply with the disclosure policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Reward amounts are tied to severity, exploitability and report quality; no fixed payout table is published.",
+      "id": "Besaran hadiah terkait severity, kemudahan eksploitasi, dan kualitas laporan; tidak ada tabel hadiah tetap yang dipublikasikan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bug bounty guidelines with a Google Form reporting channel and triage SLAs by severity. Public disclosure is prohibited. In scope: the Licious web application, the Android and iOS apps and Licious APIs.",
+      "id": "Panduan bug bounty dengan kanal laporan Google Form dan SLA triase per severity. Pengungkapan publik dilarang. Cakupan: aplikasi web Licious, aplikasi Android dan iOS, serta API Licious."
+    }
+  },
+  {
+    "id": "in-m2p-fintech",
+    "name": "M2P Fintech",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://m2pfintech.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "isoc@m2pfintech.com",
+    "securitytxt_url": "https://m2pfintech.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "m2pfintech.com",
+      "idflow.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 security.txt served from M2P Fintech's domain (its Canonical field points to the company's idflow.com product) with the contact isoc@m2pfintech.com. No policy page or safe-harbor statement is included.",
+      "id": "security.txt RFC 9116 di domain M2P Fintech (kolom Canonical mengarah ke produk idflow.com milik perusahaan) dengan kontak isoc@m2pfintech.com. Tidak ada halaman kebijakan atau pernyataan safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-magdox",
+    "name": "MAGDOX",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://magdox.io/responsible-disclosure/",
+    "policy_url": "https://magdox.io/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "magdox.io"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "No legal action for research under this policy",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy with explicit safe harbor and hall of fame credit.",
+      "id": "Kebijakan pengungkapan bertanggung jawab dengan safe harbor eksplisit dan kredit hall of fame."
+    }
+  },
+  {
+    "id": "in-maharashtra-cet-cell",
+    "name": "State Common Entrance Test Cell, Government of Maharashtra",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "official_url": "https://cet.maharashtra.gov.in/security-policy/",
+    "policy_url": "https://cet.maharashtra.gov.in/security-policy/",
+    "contact_url": null,
+    "contact_email": "cetcell@mahacet.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cet.maharashtra.gov.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security policy of the State Common Entrance Test Cell, Government of Maharashtra; asks for vulnerabilities to be reported to cetcell@mahacet.org with the subject 'Website security'. Unauthorized testing is prohibited; no safe harbor, hall of fame or reward.",
+      "id": "Kebijakan keamanan State Common Entrance Test Cell, Pemerintah Maharashtra; meminta kerentanan dilaporkan ke cetcell@mahacet.org dengan subjek 'Website security'. Pengujian tanpa izin dilarang; tidak ada safe harbor, hall of fame, atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-makemytrip",
+    "name": "MakeMyTrip",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.makemytrip.com/pwa-hlp/mmtbb/report",
+    "policy_url": "https://www.makemytrip.com/pwa-hlp/mmtbb/report",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "makemytrip.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MakeMyTrip's vulnerability disclosure page on its own domain takes reports via its web form without expectation of reward and lists past responsible-disclosure contributors in a Thanks section.",
+      "id": "Halaman pengungkapan kerentanan MakeMyTrip di domain sendiri menerima laporan lewat formulir web tanpa mengharapkan hadiah dan mencantumkan kontributor pengungkapan bertanggung jawab sebelumnya di bagian Thanks."
+    }
+  },
+  {
+    "id": "in-mata-sundri-college-for-women-univ-of-delhi",
+    "name": "Mata Sundri College for Women, Univ. of Delhi",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
+    "policy_url": "https://mail.mscw.ac.in/gallery/terms-and-conditions",
+    "contact_url": null,
+    "contact_email": "support@mscw.ac.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mail.mscw.ac.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "disciplinary safe-harbour only (weak); no recognition promised",
+      "id": "safe-harbour disipliner saja (lemah); tanpa pengakuan dijanjikan"
+    }
+  },
+  {
+    "id": "in-mcdelivery-mcdonald-s-india-west-and-south",
+    "name": "McDelivery (McDonald's India West & South)",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://mcdelivery.co.in/bug-bounty",
+    "policy_url": "https://mcdelivery.co.in/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mcdelivery.co.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hardcastle Restaurants' McDelivery bug bounty pays Rs 2,500 in McDonald's India West & South coupons per valid bug, takes reports at bugbounty@mcdonaldsindia.com, and lists 2024 reporter names.",
+      "id": "Program bug bounty McDelivery milik Hardcastle Restaurants membayar Rs 2.500 dalam bentuk kupon McDonald's India Barat & Selatan untuk setiap bug valid, menerima laporan ke bugbounty@mcdonaldsindia.com, dan mencantumkan nama pelapor tahun 2024."
+    }
+  },
+  {
+    "id": "in-mjp-maharashtra-jeevan-pradhikaran",
+    "name": "MJP; Maharashtra Jeevan Pradhikaran",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
+    "policy_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "admin@mjp.gov.in",
+    "securitytxt_url": "https://mjp.maharashtra.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mjp.maharashtra.gov.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "admin@mjp.gov.in; security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target",
+      "id": "admin@mjp.gov.in; security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target"
+    }
+  },
+  {
+    "id": "in-moengage",
+    "name": "MoEngage",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.moengage.com/responsible-disclosure/",
+    "policy_url": "https://www.moengage.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "security@moengage.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.moengage.com/security/moengage_security_public_key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "moengage.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "MoEngage states that research conducted in good faith and in compliance with the policy is authorised and that it will not pursue legal action for such research.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary bug bounty; valid unique reports can be listed in the Security Hall of Fame.",
+      "id": "Tidak ada bug bounty berbayar; laporan valid dan unik dapat masuk Security Hall of Fame."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure policy for *.moengage.com with a published PGP key, acknowledgement within 24 hours and triage in 3 business days. The policy forbids public disclosure of reported issues even after they are fixed.",
+      "id": "Kebijakan responsible disclosure untuk *.moengage.com dengan kunci PGP publik, konfirmasi dalam 24 jam dan triase 3 hari kerja. Kebijakan melarang pengungkapan publik isu yang dilaporkan bahkan setelah diperbaiki."
+    }
+  },
+  {
+    "id": "in-mp-cert",
+    "name": "MP-CERT (Madhya Pradesh Computer Emergency Response Team)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "official_url": "https://cert.mp.gov.in/",
+    "policy_url": null,
+    "contact_url": "https://cert.mp.gov.in/contact-us",
+    "contact_email": "mpcert@cert.mp.gov.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.mp.gov.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Madhya Pradesh state CERT under the Department of Science and Technology; the contact page lists mpcert@cert.mp.gov.in for incident reporting. No published VDP terms, safe harbor, hall of fame or reward.",
+      "id": "CERT negara bagian Madhya Pradesh di bawah Departemen Sains dan Teknologi; halaman kontak mencantumkan mpcert@cert.mp.gov.in untuk pelaporan insiden. Tidak ada ketentuan VDP, safe harbor, hall of fame, atau hadiah yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-mpl",
+    "name": "MPL (Mobile Premier League)",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.mpl.live/bug-bounty",
+    "policy_url": "https://www.mpl.live/bug-bounty",
+    "contact_url": "https://forms.gle/igWfggRQA7ToSg5x5",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.mpl.live/bug-bounty-hall-of-fame",
+    "domains": [
+      "mpl.live"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Reward per valid report based on severity and report quality, paid by wire transfer within 14 business days.",
+      "id": "Hadiah per laporan valid berdasarkan severity dan kualitas laporan, dibayar via transfer bank dalam 14 hari kerja."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public bug bounty page for MPL apps and poker web, published 13 March 2025. Reports go through a Google Form and the programme asks researchers to use a real email address. No safe harbour clause on the page.",
+      "id": "Halaman bug bounty publik untuk aplikasi MPL dan poker web, terbit 13 Maret 2025. Laporan lewat Google Form dan program meminta peneliti memakai email asli. Tidak ada klausul safe harbour di halaman ini."
+    }
+  },
+  {
     "id": "in-myntra",
     "name": "Myntra",
     "country_code": "IN",
@@ -1076,6 +1750,156 @@
     "notes": {
       "en": "Myntra is an Indian online fashion retailer with a whitehat security page.",
       "id": "Myntra adalah peritel mode daring India dengan halaman keamanan whitehat."
+    }
+  },
+  {
+    "id": "in-niis-nagaland",
+    "name": "NIIS Nagaland (Department of Information & Public Relations)",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "official_url": "https://niisnagaland.in/security",
+    "policy_url": "https://niisnagaland.in/security",
+    "contact_url": null,
+    "contact_email": "support@niisnagaland.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "niisnagaland.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security policy of the Nagaland Department of Information & Public Relations platform; asks researchers to report weaknesses to support@niisnagaland.in and not to disclose them publicly until fixed. No safe harbor, hall of fame or reward.",
+      "id": "Kebijakan keamanan platform Departemen Informasi dan Humas Nagaland; meminta peneliti melaporkan celah ke support@niisnagaland.in dan tidak mengungkapkannya ke publik sebelum diperbaiki. Tidak ada safe harbor, hall of fame, atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-nit-andhra-pradesh",
+    "name": "NIT Andhra Pradesh",
+    "country_code": "IN",
+    "category": "university",
+    "official_url": "https://nitandhra.ac.in/main/wan.php",
+    "policy_url": null,
+    "contact_url": "https://nitandhra.ac.in/main/wan.php",
+    "contact_email": "ciso@nitandhra.ac.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nitandhra.ac.in"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Web, Network and Teleservices Centre page of NIT Andhra Pradesh lists the institute CISO and a security contact (ciso@nitandhra.ac.in). No published VDP terms, safe harbor, recognition or reward.",
+      "id": "Halaman Pusat Web, Jaringan, dan Teleservices NIT Andhra Pradesh mencantumkan CISO institut dan kontak keamanan (ciso@nitandhra.ac.in). Tidak ada ketentuan VDP, safe harbor, pengakuan, atau hadiah yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-nixi",
+    "name": "NIXI (National Internet Exchange of India)",
+    "country_code": "IN",
+    "category": "national_government",
+    "program_type": "active",
+    "official_url": "https://nixi.in/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itadmin@nixi.in",
+    "securitytxt_url": "https://nixi.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nixi.in",
+      "registry.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Internet Exchange of India (MeitY-recognized section 8 company operating .in and Bharat domains) publishes a security.txt (Expires 2027-09-21) with an email reporting contact. No detailed vulnerability disclosure policy page found at verification time.",
+      "id": "National Internet Exchange of India (perusahaan section 8 yang diakui MeitY, mengoperasikan domain .in dan Bharat) menerbitkan security.txt (kedaluwarsa 2027-09-21) dengan kontak pelaporan via email. Tidak ditemukan halaman kebijakan disclosure yang rinci saat verifikasi."
+    }
+  },
+  {
+    "id": "in-nppa-national-positive-psychology-association",
+    "name": "NPPA; National Positive Psychology Association",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://nppassociation.org/page/responsible-disclosure",
+    "policy_url": "https://nppassociation.org/page/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "admin@nppassociation.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nppassociation.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow these rules in good faith, NPPA will not take legal action against you or report you to the authorities for your research.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hall of Fame empty (\"Be the first\"); confirmation ≤5 workdays; self-made test accounts explicitly allowed; IIT Delhi-based association",
+      "id": "Hall of Fame kosong (\"Be the first\"); konfirmasi ≤5 hari kerja; akun uji buatan sendiri diizinkan eksplisit; asosiasi berbasis IIT Delhi"
     }
   },
   {
@@ -1153,6 +1977,117 @@
     }
   },
   {
+    "id": "in-openforge",
+    "name": "OpenForge",
+    "country_code": "IN",
+    "category": "national_government",
+    "official_url": "https://openforge.gov.in/.well-known/security.txt",
+    "policy_url": "https://openforge.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "openforge.support@digitalindia.gov.in",
+    "securitytxt_url": "https://openforge.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "openforge.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Institutional RFC 9116 security.txt of OpenForge, the Government of India open-source collaboration platform, with contact openforge.support@digitalindia.gov.in. No policy, safe harbor, hall of fame or reward stated.",
+      "id": "security.txt (RFC 9116) institusional milik OpenForge, platform kolaborasi open source Pemerintah India, dengan kontak openforge.support@digitalindia.gov.in. Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "in-oyo",
+    "name": "OYO",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.oyorooms.com",
+    "policy_url": "https://www.oyorooms.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "cybersecurity@prismlife.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.oyorooms.com/hall-of-fame",
+    "domains": [
+      "oyorooms.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian hotel and hospitality group. Reports go to cybersecurity@prismlife.com, an OYO Group affiliate contact named in the policy; a hall of fame is published. The policy has no safe-harbor statement and includes an indemnification clause.",
+      "id": "Grup hotel dan perhotelan India. Laporan dikirim ke cybersecurity@prismlife.com, kontak afiliasi Grup OYO yang tercantum dalam kebijakan; tersedia hall of fame. Kebijakan ini tidak memuat pernyataan safe harbor dan menyertakan klausul ganti rugi."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-oziva",
+    "name": "OZiva",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.oziva.com/pages/oziva-responsible-disclosure-program",
+    "policy_url": "https://www.oziva.com/pages/oziva-responsible-disclosure-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oziva.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure program with Hall of Fame for critical and high findings.",
+      "id": "Program pengungkapan bertanggung jawab dengan Hall of Fame untuk temuan kritikal dan tinggi."
+    }
+  },
+  {
     "id": "in-paytm",
     "name": "PayTm",
     "country_code": "IN",
@@ -1227,249 +2162,26 @@
     }
   },
   {
-    "id": "in-practo",
-    "name": "Practo",
+    "id": "in-pharmeasy",
+    "name": "PharmEasy",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.practo.com/company/responsible-disclosure-policy",
-    "policy_url": "https://www.practo.com/company/responsible-disclosure-policy",
+    "official_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
+    "policy_url": "https://pharmeasy.in/vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": "secure@practo.com",
+    "contact_email": "infosec@pharmeasy.in",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "practo.com"
+      "pharmeasy.in"
     ],
     "channels": [
       "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Practo is an Indian digital healthcare platform with a published responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Practo adalah platform kesehatan digital asal India yang memiliki kebijakan pengungkapan kerentanan yang dipublikasikan."
-    }
-  },
-  {
-    "id": "in-secure-cyber-future",
-    "name": "Secure Cyber Future",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.securecyberfuture.com/responsible-disclosure",
-    "policy_url": "https://www.securecyberfuture.com/responsible-disclosure",
-    "contact_url": null,
-    "contact_email": "contact@securecyberfuture.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "securecyberfuture.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Cybersecurity consultancy headquartered in Mumbai, India, offering penetration testing and breach response.",
-      "id": "Konsultan keamanan siber yang berkantor pusat di Mumbai, India, dan menyediakan pentest serta respons insiden."
-    }
-  },
-  {
-    "id": "in-swiggy",
-    "name": "Swiggy",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.swiggy.com/bug-bounty",
-    "policy_url": "https://www.swiggy.com/bug-bounty",
-    "contact_url": null,
-    "contact_email": "security@swiggy.in",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "swiggy.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indian food delivery platform with a bug bounty page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Platform pengiriman makanan asal India dengan halaman bug bounty. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "in-winni",
-    "name": "Winni",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.winni.in/bug-bounty",
-    "policy_url": "https://www.winni.in/bug-bounty",
-    "contact_url": "https://www.winni.in/bug-bounty",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "winni.in"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Winni is an Indian online retailer with a bug bounty page for reporting vulnerabilities.",
-      "id": "Winni adalah pengecer daring India dengan halaman bug bounty untuk melaporkan kerentanan."
-    }
-  },
-  {
-    "id": "in-yatra",
-    "name": "YATRA",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.yatra.com/online/bug-bounty",
-    "policy_url": "https://www.yatra.com/online/bug-bounty",
-    "contact_url": "https://www.yatra.com/online/bug-report-issue",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "yatra.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Yatra is an Indian online travel company that runs a bug bounty page for security reports.",
-      "id": "Yatra adalah perusahaan perjalanan daring India yang menjalankan halaman bug bounty untuk laporan keamanan."
-    }
-  },
-  {
-    "id": "in-zomato",
-    "name": "Zomato",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.zomato.com/security",
-    "policy_url": "https://www.zomato.com/security",
-    "contact_url": null,
-    "contact_email": "security@zomato.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "zomato.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Zomato is an Indian food delivery platform with a security page for vulnerability reports. Listed in diodb as full safe harbor (unverified).",
-      "id": "Zomato adalah platform pengiriman makanan India dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "in-apna",
-    "name": "Apna",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://apna.co/vulnerability-disclosure-policy",
-    "policy_url": "https://apna.co/vulnerability-disclosure-policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "apna.co"
-    ],
-    "channels": [
-      "email",
-      "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "we will not initiate or support legal action against you for accidental, good-faith violations of this policy.",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Pharmeasy will not initiate or recommend legal action related to your research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -1479,383 +2191,11 @@
       "EN"
     ],
     "restriction": null,
-    "source": "public-bugbounty-programs",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Apna publishes a VDP covering apna.co, employer.apna.co and its mobile apps, with explicit safe harbor, email and form reporting, a hall of fame and no cash rewards.",
-      "id": "Apna menerbitkan VDP yang mencakup apna.co, employer.apna.co, dan aplikasi selulernya, dengan safe harbor eksplisit, pelaporan melalui email dan formulir, hall of fame, serta tanpa imbalan uang tunai."
-    }
-  },
-  {
-    "id": "in-flipkart",
-    "name": "Flipkart",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.flipkart.com/pages/security",
-    "policy_url": "https://www.flipkart.com/pages/security",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "flipkart.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame",
-      "discretionary"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Flipkart's own responsible disclosure page describes its public HackerOne bug bounty, impact-tied payouts with possible extra-mile bonuses, and Hall of Fame acknowledgement for approved public disclosures.",
-      "id": "Halaman responsible disclosure Flipkart sendiri menjelaskan bug bounty HackerOne publiknya, pembayaran yang terkait dampak dengan kemungkinan bonus ekstra, dan pengakuan Hall of Fame untuk pengungkapan publik yang disetujui."
-    }
-  },
-  {
-    "id": "in-impactguru",
-    "name": "ImpactGuru",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.impactguru.com/bug-bounty",
-    "policy_url": "https://www.impactguru.com/bug-bounty",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "impactguru.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "certificate",
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "ImpactGuru's Responsible Disclosure Bug Bounty offers a monetary reward by severity plus a certificate and Hall of Fame mention for reports emailed to bugbounty@impactguru.com, scoped to whitehat.impactguru.com and its mobile apps.",
-      "id": "Program Bug Bounty Pengungkapan Bertanggung Jawab ImpactGuru menawarkan hadiah uang berdasarkan tingkat keparahan plus sertifikat dan penyebutan di Hall of Fame untuk laporan yang dikirim ke bugbounty@impactguru.com, dengan cakupan whitehat.impactguru.com dan aplikasi selulernya."
-    }
-  },
-  {
-    "id": "in-instamojo",
-    "name": "Instamojo",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy",
-    "policy_url": "https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "instamojo.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Instamojo's help-center Bug Bounty Policy takes reports at bugbounty@instamojo.com for its listed domains and apps but states bounty transfers are temporarily paused.",
-      "id": "Kebijakan Bug Bounty Instamojo di pusat bantuannya menerima laporan ke bugbounty@instamojo.com untuk domain dan aplikasi yang tercantum, tetapi menyatakan transfer bounty sementara dihentikan."
-    }
-  },
-  {
-    "id": "in-makemytrip",
-    "name": "MakeMyTrip",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.makemytrip.com/pwa-hlp/mmtbb/report",
-    "policy_url": "https://www.makemytrip.com/pwa-hlp/mmtbb/report",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "makemytrip.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "MakeMyTrip's vulnerability disclosure page on its own domain takes reports via its web form without expectation of reward and lists past responsible-disclosure contributors in a Thanks section.",
-      "id": "Halaman pengungkapan kerentanan MakeMyTrip di domain sendiri menerima laporan lewat formulir web tanpa mengharapkan hadiah dan mencantumkan kontributor pengungkapan bertanggung jawab sebelumnya di bagian Thanks."
-    }
-  },
-  {
-    "id": "in-shopclues",
-    "name": "ShopClues",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.shopclues.com/wall-of-fame.html",
-    "policy_url": "https://www.shopclues.com/wall-of-fame.html",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "shopclues.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "ShopClues' Wall of Fame page thanks responsible-disclosure reporters by year from 2017 to 2023 and asks for vulnerability details by email to security@shopclues.com, with no monetary reward stated.",
-      "id": "Halaman Wall of Fame ShopClues berterima kasih kepada pelapor responsible disclosure berdasarkan tahun dari 2017 hingga 2023 dan meminta detail kerentanan melalui email ke security@shopclues.com, tanpa hadiah uang yang dinyatakan."
-    }
-  },
-  {
-    "id": "in-upstox",
-    "name": "Upstox",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://upstox.com/bug-bounty/",
-    "policy_url": "https://upstox.com/bug-bounty/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "upstox.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Upstox's bug bounty page lists severity categories from Critical+ to Informational+, in-scope subdomains including smallcases and streak, requires a Gmail account to submit via its form, decides monetary rewards case by case, and contains no safe harbor statement.",
-      "id": "Halaman bug bounty Upstox mencantumkan kategori keparahan dari Critical+ hingga Informational+, subdomain dalam cakupan termasuk smallcases dan streak, mewajibkan akun Gmail untuk mengirim lewat formulirnya, menentukan hadiah uang kasus per kasus, dan tidak memuat pernyataan safe harbor."
-    }
-  },
-  {
-    "id": "in-zerodha",
-    "name": "Zerodha",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://zerodha.com/bug-bounty/",
-    "policy_url": "https://zerodha.com/bug-bounty/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "zerodha.com"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Zerodha's own-domain bug bounty page is only for valid security bugs, routes reports to Com Olho's Zerodha Bug Bounty Program, and says valid issues spotted are fairly rewarded, with program terms held on the external portal.",
-      "id": "Halaman bug bounty domain sendiri Zerodha hanya untuk bug keamanan yang valid, mengarahkan laporan ke Program Bug Bounty Zerodha milik Com Olho, dan menyatakan masalah valid yang ditemukan akan diberi hadiah secara adil, dengan ketentuan program berada di portal eksternal."
-    }
-  },
-  {
-    "id": "in-groww",
-    "name": "Groww",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://groww.in/p/security/",
-    "policy_url": "https://groww.in/p/security/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "groww.in"
-    ],
-    "channels": [
-      "portal"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Groww's own security-practices page directs bug submitters to its security.groww.in portal, but the live page read gives no reward, scope, or safe-harbor terms.",
-      "id": "Halaman praktik keamanan Groww di domain sendiri mengarahkan pelapor bug ke portal security.groww.in, tetapi halaman yang terbaca tidak mencantumkan hadiah, cakupan, atau ketentuan safe harbor."
-    }
-  },
-  {
-    "id": "in-indmoney",
-    "name": "INDmoney",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.indmoney.com/page/bug-bounty",
-    "policy_url": "https://www.indmoney.com/page/bug-bounty",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "indmoney.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "INDmoney's private bug bounty page offers case-by-case monetary rewards and possible Hall of Fame listing for reports emailed to BugBounty@indmoney.com, scoped to indmoney.com and the indiawealth.in API.",
-      "id": "Halaman bug bounty privat INDmoney menawarkan hadiah uang per kasus dan kemungkinan tercantum di Hall of Fame untuk laporan yang dikirim ke BugBounty@indmoney.com, dengan cakupan indmoney.com dan API indiawealth.in."
-    }
-  },
-  {
-    "id": "in-mcdelivery-mcdonald-s-india-west-and-south",
-    "name": "McDelivery (McDonald's India West & South)",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://mcdelivery.co.in/bug-bounty",
-    "policy_url": "https://mcdelivery.co.in/bug-bounty",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mcdelivery.co.in"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Hardcastle Restaurants' McDelivery bug bounty pays Rs 2,500 in McDonald's India West & South coupons per valid bug, takes reports at bugbounty@mcdonaldsindia.com, and lists 2024 reporter names.",
-      "id": "Program bug bounty McDelivery milik Hardcastle Restaurants membayar Rs 2.500 dalam bentuk kupon McDonald's India Barat & Selatan untuk setiap bug valid, menerima laporan ke bugbounty@mcdonaldsindia.com, dan mencantumkan nama pelapor tahun 2024."
+      "en": "public recognition, Hall of Fame for Critical/High only; scope pharmeasy.in + blog + api only; ⚠️ stop-and-notify immediately on PII/financial data; automated-scanner reports rejected",
+      "id": "pengakuan publik, Hall of Fame hanya Critical/High; scope hanya pharmeasy.in + blog + api; ⚠️ berhenti-dan-lapor segera bila menemukan PII/finansial; laporan scanner otomatis ditolak"
     }
   },
   {
@@ -1899,6 +2239,162 @@
     }
   },
   {
+    "id": "in-pine-labs",
+    "name": "Pine Labs",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.pinelabs.com/vulnerability-disclosure-policy",
+    "policy_url": "https://www.pinelabs.com/vulnerability-disclosure-policy",
+    "contact_url": "https://www.pinelabs.com/vulnerability-disclosure-policy",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pinelabs.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Should legal action be initiated by a third party against a researcher, and the researcher has been compliant with this policy, Pine Labs will take the necessary measures to make it known that the researcher's activities are authorized.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-hosted Vulnerability Disclosure Policy for Pine Labs; reports via the form on the policy page. The policy includes a Legal Safe Harbor section for compliant researchers and states reports are made without expectation of reward.",
+      "id": "Kebijakan Pengungkapan Kerentanan mandiri untuk Pine Labs; laporan melalui formulir di halaman kebijakan. Kebijakan memuat bagian Legal Safe Harbor bagi peneliti yang patuh dan menyatakan laporan dibuat tanpa mengharapkan hadiah."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-pingovo",
+    "name": "Pingovo",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://pingovo.com/responsible-disclosure",
+    "policy_url": "https://pingovo.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pingovo.com"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Saproh will not initiate or pursue civil or criminal action against researchers who discover and report security vulnerabilities in good faith and in full compliance with this Policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Critical ack 24h; scanner-only reports rejected",
+      "id": "ack Critical 24 jam; laporan scanner-saja ditolak"
+    }
+  },
+  {
+    "id": "in-policybazaar",
+    "name": "Policybazaar",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf",
+    "policy_url": "https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf",
+    "contact_url": null,
+    "contact_email": "infosec@policybazaar.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "policybazaar.com",
+      "pbpartners.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Critical PII findings pay $500-2000 and high findings $100-500, at Policybazaar's discretion.",
+      "id": "Temuan PII critical dibayar $500-2000 dan temuan high $100-500, sesuai diskresi Policybazaar."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Researchers must register as an applicant and obtain written authorization before testing.",
+      "id": "Peneliti wajib mendaftar sebagai applicant dan mendapat otorisasi tertulis sebelum menguji."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PII Bug Bounty Guidelines version 5.0, document code Policybazaar-PII-BBG-V5.0, released 25 October 2026 and published as a PDF on the Policybazaar CDN. Personal data findings on *.policybazaar.com and *.pbpartners.com plus the mobile apps are in scope.",
+      "id": "PII Bug Bounty Guidelines versi 5.0, kode dokumen Policybazaar-PII-BBG-V5.0, terbit 25 Oktober 2026 dan dipublikasikan sebagai PDF di CDN Policybazaar. Temuan data pribadi pada *.policybazaar.com dan *.pbpartners.com serta aplikasi mobile masuk cakupan."
+    }
+  },
+  {
+    "id": "in-practo",
+    "name": "Practo",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.practo.com/company/responsible-disclosure-policy",
+    "policy_url": "https://www.practo.com/company/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "secure@practo.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "practo.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Practo is an Indian digital healthcare platform with a published responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Practo adalah platform kesehatan digital asal India yang memiliki kebijakan pengungkapan kerentanan yang dipublikasikan."
+    }
+  },
+  {
     "id": "in-rangde",
     "name": "Rang De",
     "country_code": "IN",
@@ -1939,34 +2435,181 @@
     }
   },
   {
-    "id": "in-licious",
-    "name": "Licious",
+    "id": "in-sbte-bihar",
+    "name": "SBTE Bihar",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
+    "policy_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://sbte.bihar.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sbte.bihar.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "HI"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "official Acknowledgements + Policy pages exist (verify Policy text live before active testing)",
+      "id": "halaman Acknowledgements + Policy resmi ada (verifikasi teks Policy live sebelum uji aktif)"
+    }
+  },
+  {
+    "id": "in-secure-cyber-future",
+    "name": "Secure Cyber Future",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.licious.in/bug-bounty-guidelines",
-    "policy_url": "https://www.licious.in/bug-bounty-guidelines",
-    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSerotlL7b2HoUZAKCkN0DOtJlbjK73leB0hqqICW5ase0MnXA/viewform",
+    "official_url": "https://www.securecyberfuture.com/responsible-disclosure",
+    "policy_url": "https://www.securecyberfuture.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "contact@securecyberfuture.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "securecyberfuture.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cybersecurity consultancy headquartered in Mumbai, India, offering penetration testing and breach response.",
+      "id": "Konsultan keamanan siber yang berkantor pusat di Mumbai, India, dan menyediakan pentest serta respons insiden."
+    }
+  },
+  {
+    "id": "in-shopclues",
+    "name": "ShopClues",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.shopclues.com/wall-of-fame.html",
+    "policy_url": "https://www.shopclues.com/wall-of-fame.html",
+    "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "licious.in"
+      "shopclues.com"
     ],
     "channels": [
-      "form"
+      "email"
     ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Licious commits not to pursue legal action against security researchers who conduct testing within the defined scope, avoid privacy violations and service disruption, report promptly with sufficient detail, act in good faith and comply with the disclosure policy.",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ShopClues' Wall of Fame page thanks responsible-disclosure reporters by year from 2017 to 2023 and asks for vulnerability details by email to security@shopclues.com, with no monetary reward stated.",
+      "id": "Halaman Wall of Fame ShopClues berterima kasih kepada pelapor responsible disclosure berdasarkan tahun dari 2017 hingga 2023 dan meminta detail kerentanan melalui email ke security@shopclues.com, tanpa hadiah uang yang dinyatakan."
+    }
+  },
+  {
+    "id": "in-swiggy",
+    "name": "Swiggy",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.swiggy.com/bug-bounty",
+    "policy_url": "https://www.swiggy.com/bug-bounty",
+    "contact_url": null,
+    "contact_email": "security@swiggy.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "swiggy.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indian food delivery platform with a bug bounty page. Listed in diodb as full safe harbor (unverified).",
+      "id": "Platform pengiriman makanan asal India dengan halaman bug bounty. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "in-tata-1mg",
+    "name": "Tata 1mg",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.1mg.com/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugbounty@1mg.com",
+    "securitytxt_url": "https://www.1mg.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "1mg.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Reward amounts are tied to severity, exploitability and report quality; no fixed payout table is published.",
-      "id": "Besaran hadiah terkait severity, kemudahan eksploitasi, dan kualitas laporan; tidak ada tabel hadiah tetap yang dipublikasikan."
-    },
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
@@ -1974,146 +2617,25 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Bug bounty guidelines with a Google Form reporting channel and triage SLAs by severity. Public disclosure is prohibited. In scope: the Licious web application, the Android and iOS apps and Licious APIs.",
-      "id": "Panduan bug bounty dengan kanal laporan Google Form dan SLA triase per severity. Pengungkapan publik dilarang. Cakupan: aplikasi web Licious, aplikasi Android dan iOS, serta API Licious."
+      "en": "Indian digital healthcare platform (Tata Group) publishes a security.txt (Expires 2027-07-21) pointing to a dedicated bug bounty mailbox. No self-hosted policy page was found at verification time; rewards and safe harbor status unknown.",
+      "id": "Platform kesehatan digital India (Tata Group) menerbitkan security.txt (kedaluwarsa 2027-07-21) yang mengarah ke mailbox bug bounty khusus. Tidak ditemukan halaman kebijakan self-hosted saat verifikasi; reward dan status safe harbor tidak diketahui."
     }
   },
   {
-    "id": "in-mpl",
-    "name": "MPL (Mobile Premier League)",
+    "id": "in-teenfounders",
+    "name": "TeenFounders",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.mpl.live/bug-bounty",
-    "policy_url": "https://www.mpl.live/bug-bounty",
-    "contact_url": "https://forms.gle/igWfggRQA7ToSg5x5",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": "https://www.mpl.live/bug-bounty-hall-of-fame",
-    "domains": [
-      "mpl.live"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Reward per valid report based on severity and report quality, paid by wire transfer within 14 business days.",
-      "id": "Hadiah per laporan valid berdasarkan severity dan kualitas laporan, dibayar via transfer bank dalam 14 hari kerja."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Public bug bounty page for MPL apps and poker web, published 13 March 2025. Reports go through a Google Form and the programme asks researchers to use a real email address. No safe harbour clause on the page.",
-      "id": "Halaman bug bounty publik untuk aplikasi MPL dan poker web, terbit 13 Maret 2025. Laporan lewat Google Form dan program meminta peneliti memakai email asli. Tidak ada klausul safe harbour di halaman ini."
-    }
-  },
-  {
-    "id": "in-moengage",
-    "name": "MoEngage",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.moengage.com/responsible-disclosure/",
-    "policy_url": "https://www.moengage.com/responsible-disclosure/",
+    "official_url": "https://teenfounders.in/security",
+    "policy_url": "https://teenfounders.in/security",
     "contact_url": null,
-    "contact_email": "security@moengage.com",
-    "securitytxt_url": null,
-    "pgp_key_url": "https://www.moengage.com/security/moengage_security_public_key.asc",
-    "hall_of_fame_url": null,
-    "domains": [
-      "moengage.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "MoEngage states that research conducted in good faith and in compliance with the policy is authorised and that it will not pursue legal action for such research.",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": {
-      "en": "No monetary bug bounty; valid unique reports can be listed in the Security Hall of Fame.",
-      "id": "Tidak ada bug bounty berbayar; laporan valid dan unik dapat masuk Security Hall of Fame."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy for *.moengage.com with a published PGP key, acknowledgement within 24 hours and triage in 3 business days. The policy forbids public disclosure of reported issues even after they are fixed.",
-      "id": "Kebijakan responsible disclosure untuk *.moengage.com dengan kunci PGP publik, konfirmasi dalam 24 jam dan triase 3 hari kerja. Kebijakan melarang pengungkapan publik isu yang dilaporkan bahkan setelah diperbaiki."
-    }
-  },
-  {
-    "id": "in-whatfix",
-    "name": "Whatfix",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://whatfix.com/trust/vulnerability-disclosure-program/",
-    "policy_url": "https://whatfix.com/trust/vulnerability-disclosure-program/",
-    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSe9qYtzyB4i-EwBgJ7kdDZwJIja2p58OKWhuSoeoAa9nXJOQA/viewform?usp=sf_link",
-    "contact_email": null,
+    "contact_email": "hello@teenfounders.in",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "whatfix.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "When conducting vulnerability research according to this policy, we consider this research to be authorized in accordance with the Computer Fraud and Abuse Act (CFAA) and we will not initiate or support legal action against you for accidental, good faith violations of this policy.",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "P1 $1000, P2 $500, P3 $250, P4 $100 based on the initial CVSS-based rating.",
-      "id": "P1 $1000, P2 $500, P3 $250, P4 $100 berdasarkan penilaian awal berbasis CVSS."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Vulnerability disclosure programme with public rules, a safe harbour section and a Hall of Fame. Researchers register through a Google Form and receive access to two bug bounty tenants on the Whatfix dashboard, the editor extension and the embed flow.",
-      "id": "Program pengungkapan kerentanan dengan aturan publik, bagian safe harbour, dan Hall of Fame. Peneliti mendaftar lewat Google Form dan mendapat akses ke dua tenant bug bounty di dashboard Whatfix, ekstensi editor, dan alur embed."
-    }
-  },
-  {
-    "id": "in-byjus",
-    "name": "BYJU'S",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://byjus.com/reporting-issues-on-byjus-website/",
-    "policy_url": "https://byjus.com/reporting-issues-on-byjus-website/",
-    "contact_url": null,
-    "contact_email": "bugreport@byjus.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": "https://byjus.com/reporting-issues-on-byjus-website/hall-of-fame/",
-    "domains": [
-      "byjus.com",
-      "blog.byjus.com"
+      "teenfounders.in"
     ],
     "channels": [
       "email"
@@ -2124,10 +2646,7 @@
       "hall_of_fame"
     ],
     "reward": "none",
-    "reward_details": {
-      "en": "No monetary reward; reporters can be listed in the BYJU'S Hall of Fame.",
-      "id": "Tanpa hadiah uang; pelapor dapat masuk daftar Hall of Fame BYJU'S."
-    },
+    "reward_details": null,
     "languages": [
       "EN"
     ],
@@ -2135,8 +2654,237 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Responsible Vulnerability Disclosure Program published in December 2020 and last updated in January 2022. In scope only byjus.com, www.byjus.com and blog.byjus.com; other subdomains and all mobile apps are out of scope. Reports need a mandatory video proof of concept.",
-      "id": "Responsible Vulnerability Disclosure Program terbit Desember 2020 dan terakhir diperbarui Januari 2022. Cakupan hanya byjus.com, www.byjus.com dan blog.byjus.com; subdomain lain dan semua aplikasi mobile di luar cakupan. Laporan wajib menyertakan video proof of concept."
+      "en": "permanent Security Hall of Fame for verified submissions; ⚠️ teen users + camera age-verification; own account only, minimal proof, get written safe-harbor confirmation before active testing; ack 24-48h",
+      "id": "Security Hall of Fame permanen untuk submission terverifikasi; ⚠️ pengguna remaja + verifikasi usia kamera; hanya akun sendiri, bukti minimal, minta konfirmasi safe harbor tertulis sebelum uji aktif; ack 24-48 jam"
+    }
+  },
+  {
+    "id": "in-thyrocare",
+    "name": "Thyrocare",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
+    "policy_url": "https://archive.thyrocare.com/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "infosec@thyrocare.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "archive.thyrocare.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly and Thyrocare will not initiate or recommend legal action related to your research.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public recognition, Hall of Fame for Critical/High only; scope thyrocare.com + thyronxt only; ⚠️ diagnostic patient data; stop-and-notify; confirm archive.-hosted policy still current on main site",
+      "id": "pengakuan publik, Hall of Fame hanya Critical/High; scope hanya thyrocare.com + thyronxt; ⚠️ data diagnostik pasien; berhenti-dan-lapor; konfirmasi kebijakan di subdomain archive. masih berlaku di situs utama"
+    }
+  },
+  {
+    "id": "in-times-internet",
+    "name": "Times Internet",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://timesinternet.in/responsible-disclosure/policy.html",
+    "policy_url": "https://timesinternet.in/responsible-disclosure/policy.html",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@timesinternet.in",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "timesinternet.in",
+      "indiatimes.com",
+      "timesofindia.indiatimes.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Permission-first: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing.",
+      "id": "Permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "India's largest digital media company (The Times of India, Economic Times). Permission-first policy: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing. The same policy is referenced from mirchi.in.",
+      "id": "Perusahaan media digital terbesar India (The Times of India, Economic Times). Kebijakan permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian. Kebijakan yang sama dirujuk dari mirchi.in."
+    }
+  },
+  {
+    "id": "in-treebo-hotels",
+    "name": "Treebo Hotels",
+    "country_code": "IN",
+    "category": "company",
+    "official_url": "https://www.treebo.com",
+    "policy_url": "https://www.treebo.com/security/",
+    "contact_url": null,
+    "contact_email": "engg.security@treebohotels.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "treebo.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We would not take legal action against or suspend or terminate access to the Services for those who discover and report security vulnerabilities.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Indian hotel chain. Reports go by email to engg.security@treebohotels.com; the policy states Treebo will not take legal action against good-faith reporters and will publicly acknowledge valid reports. No monetary rewards.",
+      "id": "Jaringan hotel India. Laporan dikirim lewat email ke engg.security@treebohotels.com; kebijakannya menyatakan Treebo tidak akan menempuh tindakan hukum terhadap pelapor yang beritikad baik dan akan mengakui laporan yang valid secara publik. Tidak ada imbalan uang."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "in-ttfc-tamil-nadu",
+    "name": "TTFC; Tamil Nadu",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
+    "policy_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": "info@q-tether.com",
+    "securitytxt_url": "https://ttfc.tn.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ttfc.tn.gov.in"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "vendor contact info@q-tether.com; entity identity unconfirmed; verify live; passive findings only",
+      "id": "kontak vendor info@q-tether.com; identitas entitas belum terkonfirmasi; verifikasi live; temuan pasif saja"
+    }
+  },
+  {
+    "id": "in-ulhasnagar-municipal-corporation",
+    "name": "Ulhasnagar Municipal Corporation",
+    "country_code": "IN",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://library.umc.gov.in/.well-known/security.txt",
+    "policy_url": "https://library.umc.gov.in/.well-known/security.txt",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://library.umc.gov.in/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "library.umc.gov.in"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security contact",
+      "id": "kontak keamanan"
+    }
+  },
+  {
+    "id": "in-upstox",
+    "name": "Upstox",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://upstox.com/bug-bounty/",
+    "policy_url": "https://upstox.com/bug-bounty/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "upstox.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Upstox's bug bounty page lists severity categories from Critical+ to Informational+, in-scope subdomains including smallcases and streak, requires a Gmail account to submit via its form, decides monetary rewards case by case, and contains no safe harbor statement.",
+      "id": "Halaman bug bounty Upstox mencantumkan kategori keparahan dari Critical+ hingga Informational+, subdomain dalam cakupan termasuk smallcases dan streak, mewajibkan akun Gmail untuk mengirim lewat formulirnya, menentukan hadiah uang kasus per kasus, dan tidak memuat pernyataan safe harbor."
     }
   },
   {
@@ -2221,119 +2969,33 @@
     }
   },
   {
-    "id": "in-ixigo",
-    "name": "ixigo",
+    "id": "in-whatfix",
+    "name": "Whatfix",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ixigo.com/responsible-disclosure-policy",
-    "policy_url": "https://www.ixigo.com/responsible-disclosure-policy",
-    "contact_url": null,
-    "contact_email": "security@ixigo.com",
-    "securitytxt_url": "https://www.ixigo.com/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "ixigo.com"
-    ],
-    "channels": [
-      "security_txt",
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "discretionary",
-    "reward_details": {
-      "en": "The minimum reward value for eligible submissions is monetary or other goodies, as determined by ixigo.",
-      "id": "Nilai hadiah minimum untuk kiriman yang memenuhi syarat berupa uang atau goodies lain sesuai penentuan ixigo."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Responsible disclosure policy published through a machine readable security.txt at the site root that points to the policy page. In scope: ixigo.com, its subdomains and the latest ixigo mobile apps. The policy warns that non-compliance may result in legal action, so there is no safe harbour statement.",
-      "id": "Kebijakan responsible disclosure yang diumumkan lewat security.txt terbaca mesin di root situs yang menunjuk ke halaman kebijakan. Cakupan: ixigo.com, subdomainnya, dan aplikasi mobile ixigo terbaru. Kebijakan memperingatkan pelanggaran dapat berujung tindakan hukum, jadi tidak ada pernyataan safe harbour."
-    }
-  },
-  {
-    "id": "in-policybazaar",
-    "name": "Policybazaar",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf",
-    "policy_url": "https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf",
-    "contact_url": null,
-    "contact_email": "infosec@policybazaar.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "policybazaar.com",
-      "pbpartners.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "Critical PII findings pay $500-2000 and high findings $100-500, at Policybazaar's discretion.",
-      "id": "Temuan PII critical dibayar $500-2000 dan temuan high $100-500, sesuai diskresi Policybazaar."
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "permission_first",
-      "en": "Researchers must register as an applicant and obtain written authorization before testing.",
-      "id": "Peneliti wajib mendaftar sebagai applicant dan mendapat otorisasi tertulis sebelum menguji."
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "PII Bug Bounty Guidelines version 5.0, document code Policybazaar-PII-BBG-V5.0, released 25 October 2026 and published as a PDF on the Policybazaar CDN. Personal data findings on *.policybazaar.com and *.pbpartners.com plus the mobile apps are in scope.",
-      "id": "PII Bug Bounty Guidelines versi 5.0, kode dokumen Policybazaar-PII-BBG-V5.0, terbit 25 Oktober 2026 dan dipublikasikan sebagai PDF di CDN Policybazaar. Temuan data pribadi pada *.policybazaar.com dan *.pbpartners.com serta aplikasi mobile masuk cakupan."
-    }
-  },
-  {
-    "id": "in-coinswitch",
-    "name": "CoinSwitch",
-    "country_code": "IN",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://coinswitch.co/bug-bounty",
-    "policy_url": "https://coinswitch.co/bug-bounty",
-    "contact_url": "https://docs.google.com/forms/d/1ZAA4fJQVa7I_eLScyBynAjLWSIWVeopaqHcjlgKZ3gU",
+    "official_url": "https://whatfix.com/trust/vulnerability-disclosure-program/",
+    "policy_url": "https://whatfix.com/trust/vulnerability-disclosure-program/",
+    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSe9qYtzyB4i-EwBgJ7kdDZwJIja2p58OKWhuSoeoAa9nXJOQA/viewform?usp=sf_link",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "coinswitch.co"
+      "whatfix.com"
     ],
     "channels": [
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Security researchers who engage responsibly and in good faith within the bug bounty program will not face legal consequences.",
+    "safe_harbor_evidence": "When conducting vulnerability research according to this policy, we consider this research to be authorized in accordance with the Computer Fraud and Abuse Act (CFAA) and we will not initiate or support legal action against you for accidental, good faith violations of this policy.",
     "recognition": [
-      "none"
+      "hall_of_fame"
     ],
-    "reward": "discretionary",
+    "reward": "paid",
     "reward_details": {
-      "en": "Bounty amounts are decided by the CoinSwitch bug bounty team based on criticality and impact, with no obligation to pay.",
-      "id": "Besaran bounty ditentukan tim bug bounty CoinSwitch berdasarkan tingkat kritis dan dampak, tanpa kewajiban membayar."
+      "en": "P1 $1000, P2 $500, P3 $250, P4 $100 based on the initial CVSS-based rating.",
+      "id": "P1 $1000, P2 $500, P3 $250, P4 $100 berdasarkan penilaian awal berbasis CVSS."
     },
     "languages": [
       "EN"
@@ -2342,167 +3004,193 @@
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Public bug bounty page for coinswitch.co and the CoinSwitch Android and iOS apps. Reports are submitted through a Google Form, and there is no Hall of Fame.",
-      "id": "Halaman bug bounty publik untuk coinswitch.co serta aplikasi Android dan iOS CoinSwitch. Laporan dikirim lewat Google Form, dan tidak ada Hall of Fame."
+      "en": "Vulnerability disclosure programme with public rules, a safe harbour section and a Hall of Fame. Researchers register through a Google Form and receive access to two bug bounty tenants on the Whatfix dashboard, the editor extension and the embed flow.",
+      "id": "Program pengungkapan kerentanan dengan aturan publik, bagian safe harbour, dan Hall of Fame. Peneliti mendaftar lewat Google Form dan mendapat akses ke dua tenant bug bounty di dashboard Whatfix, ekstensi editor, dan alur embed."
     }
   },
   {
-    "id": "in-times-internet",
-    "name": "Times Internet",
+    "id": "in-winni",
+    "name": "Winni",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://timesinternet.in/responsible-disclosure/policy.html",
-    "policy_url": "https://timesinternet.in/responsible-disclosure/policy.html",
-    "contact_url": null,
-    "contact_email": "responsible-disclosure@timesinternet.in",
+    "official_url": "https://www.winni.in/bug-bounty",
+    "policy_url": "https://www.winni.in/bug-bounty",
+    "contact_url": "https://www.winni.in/bug-bounty",
+    "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "timesinternet.in",
-      "indiatimes.com",
-      "timesofindia.indiatimes.com"
+      "winni.in"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Winni is an Indian online retailer with a bug bounty page for reporting vulnerabilities.",
+      "id": "Winni adalah pengecer daring India dengan halaman bug bounty untuk melaporkan kerentanan."
+    }
+  },
+  {
+    "id": "in-yatra",
+    "name": "YATRA",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.yatra.com/online/bug-bounty",
+    "policy_url": "https://www.yatra.com/online/bug-bounty",
+    "contact_url": "https://www.yatra.com/online/bug-report-issue",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yatra.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Yatra is an Indian online travel company that runs a bug bounty page for security reports.",
+      "id": "Yatra adalah perusahaan perjalanan daring India yang menjalankan halaman bug bounty untuk laporan keamanan."
+    }
+  },
+  {
+    "id": "in-yubi",
+    "name": "Yubi",
+    "country_code": "IN",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.go-yubi.com/responsible-disclosure-policy",
+    "policy_url": "https://www.go-yubi.com/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "disclosure@go-yubi.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "go-yubi.com"
     ],
     "channels": [
       "email"
     ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Yubi will not engage in legal action against individuals or entities that submit vulnerability reports that cover in scope of products and services (as defined above), through the approved channels (defined below).",
     "recognition": [
-      "none"
+      "hall_of_fame"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
       "EN"
     ],
-    "restriction": {
-      "type": "permission_first",
-      "en": "Permission-first: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing.",
-      "id": "Permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian."
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "India's largest digital media company (The Times of India, Economic Times). Permission-first policy: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing. The same policy is referenced from mirchi.in.",
-      "id": "Perusahaan media digital terbesar India (The Times of India, Economic Times). Kebijakan permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian. Kebijakan yang sama dirujuk dari mirchi.in."
-    }
-  },
-  {
-    "id": "in-nixi",
-    "name": "NIXI (National Internet Exchange of India)",
-    "country_code": "IN",
-    "category": "national_government",
-    "program_type": "active",
-    "official_url": "https://nixi.in/.well-known/security.txt",
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "itadmin@nixi.in",
-    "securitytxt_url": "https://nixi.in/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nixi.in",
-      "registry.in"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
     "restriction": null,
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "National Internet Exchange of India (MeitY-recognized section 8 company operating .in and Bharat domains) publishes a security.txt (Expires 2027-09-21) with an email reporting contact. No detailed vulnerability disclosure policy page found at verification time.",
-      "id": "National Internet Exchange of India (perusahaan section 8 yang diakui MeitY, mengoperasikan domain .in dan Bharat) menerbitkan security.txt (kedaluwarsa 2027-09-21) dengan kontak pelaporan via email. Tidak ditemukan halaman kebijakan disclosure yang rinci saat verifikasi."
+      "en": "Security Hall of Fame (only 2 names); decision ≤72h (silence = rejected); scope go-yubi.com + pool login/API/SSO; scanners/fuzzers banned; include X-CAPL-CVD header on test traffic",
+      "id": "Security Hall of Fame (hanya 2 nama); keputusan ≤72 jam (diam = ditolak); scope go-yubi.com + pool login/API/SSO; scanner/fuzzer dilarang; sertakan header X-CAPL-CVD pada trafik uji"
     }
   },
   {
-    "id": "in-cleartax",
-    "name": "ClearTax (Clear Finance Technology)",
+    "id": "in-zerodha",
+    "name": "Zerodha",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://cleartax.in/.well-known/security.txt",
-    "policy_url": null,
+    "official_url": "https://zerodha.com/bug-bounty/",
+    "policy_url": "https://zerodha.com/bug-bounty/",
     "contact_url": null,
-    "contact_email": "security-reports@cleartax.in",
-    "securitytxt_url": "https://cleartax.in/.well-known/security.txt",
+    "contact_email": null,
+    "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "cleartax.in",
-      "cleartax.co.in"
+      "zerodha.com"
     ],
     "channels": [
-      "email",
-      "security_txt"
+      "portal"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
     "recognition": [
-      "none"
+      "unknown"
     ],
-    "reward": "unknown",
+    "reward": "paid",
     "reward_details": null,
     "languages": [
       "EN"
     ],
     "restriction": null,
-    "source": "vdp-atlas",
+    "source": "public-bugbounty-programs",
     "featured_beginner": false,
     "notes": {
-      "en": "Indian tax and compliance fintech (ClearTax) publishes a security.txt reporting contact for its products. No standalone policy page, safe harbor statement or reward structure was found at verification time.",
-      "id": "Fintech pajak dan kepatuhan India (ClearTax) menerbitkan kontak pelaporan security.txt untuk produknya. Tidak ditemukan halaman kebijakan terpisah, pernyataan safe harbor, atau struktur reward saat verifikasi."
+      "en": "Zerodha's own-domain bug bounty page is only for valid security bugs, routes reports to Com Olho's Zerodha Bug Bounty Program, and says valid issues spotted are fairly rewarded, with program terms held on the external portal.",
+      "id": "Halaman bug bounty domain sendiri Zerodha hanya untuk bug keamanan yang valid, mengarahkan laporan ke Program Bug Bounty Zerodha milik Com Olho, dan menyatakan masalah valid yang ditemukan akan diberi hadiah secara adil, dengan ketentuan program berada di portal eksternal."
     }
   },
   {
-    "id": "in-tata-1mg",
-    "name": "Tata 1mg",
+    "id": "in-zomato",
+    "name": "Zomato",
     "country_code": "IN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.1mg.com/.well-known/security.txt",
-    "policy_url": null,
+    "official_url": "https://www.zomato.com/security",
+    "policy_url": "https://www.zomato.com/security",
     "contact_url": null,
-    "contact_email": "bugbounty@1mg.com",
-    "securitytxt_url": "https://www.1mg.com/.well-known/security.txt",
+    "contact_email": "security@zomato.com",
+    "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "1mg.com"
+      "zomato.com"
     ],
     "channels": [
-      "email",
-      "security_txt"
+      "email"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
     "recognition": [
-      "none"
+      "unknown"
     ],
-    "reward": "unknown",
+    "reward": "paid",
     "reward_details": null,
     "languages": [
-      "EN"
+      "unknown"
     ],
     "restriction": null,
-    "source": "vdp-atlas",
+    "source": "diodb",
     "featured_beginner": false,
     "notes": {
-      "en": "Indian digital healthcare platform (Tata Group) publishes a security.txt (Expires 2027-07-21) pointing to a dedicated bug bounty mailbox. No self-hosted policy page was found at verification time; rewards and safe harbor status unknown.",
-      "id": "Platform kesehatan digital India (Tata Group) menerbitkan security.txt (kedaluwarsa 2027-07-21) yang mengarah ke mailbox bug bounty khusus. Tidak ditemukan halaman kebijakan self-hosted saat verifikasi; reward dan status safe harbor tidak diketahui."
+      "en": "Zomato is an Indian food delivery platform with a security page for vulnerability reports. Listed in diodb as full safe harbor (unverified).",
+      "id": "Zomato adalah platform pengiriman makanan India dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
   }
 ]

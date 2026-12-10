@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**60 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (7)](#pemerintah-daerah-7) · [Perusahaan & platform (57)](#perusahaan--platform-57)
+**68 VDP & bounty aktif** · **16 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (69)](#perusahaan--platform-69) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (4)
 
 - [**CERT-In**](https://www.cert-in.org.in/PDF/Vul_Report.pdf) · `info@cert-in.org.in` · **Safe harbor:** Belum diketahui
   Tim tanggap darurat komputer nasional India dengan proses pelaporan kerentanan.
@@ -12,7 +12,15 @@
 - [**NIXI (National Internet Exchange of India)**](https://nixi.in/.well-known/security.txt) · `itadmin@nixi.in` · **Safe harbor:** Belum diketahui · EN
   National Internet Exchange of India (perusahaan section 8 yang diakui MeitY, mengoperasikan domain .in dan Bharat) menerbitkan security.txt (kedaluwarsa 2027-09-21) dengan kontak pelaporan via email. Tidak ditemukan halaman kebijakan disclosure yang rinci saat verifikasi.
 
-## Pemerintah daerah (7)
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**FSSAI (Food Safety and Standards Authority of India)**](https://fssai.gov.in/.well-known/security.txt) (`cito@fssai.gov.in`, EN) - security.txt (RFC 9116) institusional milik Food Safety and Standards Authority of India dengan kontak keamanan (cito@fssai.gov.in). Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan.
+- [**OpenForge**](https://openforge.gov.in/.well-known/security.txt) (`openforge.support@digitalindia.gov.in`, EN) - security.txt (RFC 9116) institusional milik OpenForge, platform kolaborasi open source Pemerintah India, dengan kontak openforge.support@digitalindia.gov.in. Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan.
+
+## Pemerintah daerah (10)
 
 - [**HRTC Himachal Pradesh**](https://hrtchp.com/security.txt) · **Safe harbor:** Tidak ada · EN
   Eksplisit tanpa kompensasi uang; scope web + aplikasi booking mobile; daftar qualifying rinci.
@@ -20,7 +28,7 @@
 - [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN/HI
   Halaman Acknowledgements + Policy resmi ada (verifikasi teks Policy live sebelum uji aktif)
 
-### Kontak pelaporan pasif (5)
+### Kontak pelaporan pasif (8)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -28,10 +36,13 @@
 - [**CERT-Kerala (CERT-K)**](https://www.eitd.kerala.gov.in/en/cert-k/) (`secy.itd@kerala.gov.in`, EN) - CERT negara bagian Kerala, berdiri Mei 2010 di bawah Departemen Elektronika & TI. Nomor kontak bagian E&IT dan secy.itd@kerala.gov.in. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah; ini kanal respons/pelaporan insiden.
 - [**CSIRT Tamil Nadu (CSIRT TN)**](https://csirt.tn.gov.in/index.html) (`info.csatn@tn.gov.in`, EN) - CSIRT negara bagian Tamil Nadu dengan pelaporan insiden ke info.csatn@tn.gov.in dan nomor telepon yang dipublikasikan. Formulir pelaporan kerentanan tersedia di https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. Tidak ditemukan safe harbor, Hall of Fame, atau hadiah publik. Entri Tamil Nadu lain (TTFC) sudah ada di direktori.
 - [**MJP - Maharashtra Jeevan Pradhikaran**](https://mjp.maharashtra.gov.in/.well-known/security.txt) (`admin@mjp.gov.in`, EN) - security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target.
+- [**MP-CERT (Madhya Pradesh Computer Emergency Response Team)**](https://cert.mp.gov.in/) (`mpcert@cert.mp.gov.in`, EN) - CERT negara bagian Madhya Pradesh di bawah Departemen Sains dan Teknologi; halaman kontak mencantumkan mpcert@cert.mp.gov.in untuk pelaporan insiden. Tidak ada ketentuan VDP, safe harbor, hall of fame, atau hadiah yang dipublikasikan.
+- [**NIIS Nagaland (Department of Information & Public Relations)**](https://niisnagaland.in/security) (`support@niisnagaland.in`, EN) - Kebijakan keamanan platform Departemen Informasi dan Humas Nagaland; meminta peneliti melaporkan celah ke support@niisnagaland.in dan tidak mengungkapkannya ke publik sebelum diperbaiki. Tidak ada safe harbor, hall of fame, atau hadiah.
+- [**State Common Entrance Test Cell, Government of Maharashtra**](https://cet.maharashtra.gov.in/security-policy/) (`cetcell@mahacet.org`, EN) - Kebijakan keamanan State Common Entrance Test Cell, Pemerintah Maharashtra; meminta kerentanan dilaporkan ke cetcell@mahacet.org dengan subjek 'Website security'. Pengujian tanpa izin dilarang; tidak ada safe harbor, hall of fame, atau hadiah.
 - [**TTFC - Tamil Nadu**](https://ttfc.tn.gov.in/.well-known/security.txt) (`info@q-tether.com`, EN) - Kontak vendor info@q-tether.com; identitas entitas belum terkonfirmasi; verifikasi live; temuan pasif saja.
 - [**Ulhasnagar Municipal Corporation**](https://library.umc.gov.in/.well-known/security.txt) (EN) - Kontak keamanan.
 
-## Perusahaan & platform (57)
+## Perusahaan & platform (69)
 
 - [**Apna**](https://apna.co/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Apna menerbitkan VDP yang mencakup apna.co, employer.apna.co, dan aplikasi selulernya, dengan safe harbor eksplisit, pelaporan melalui email dan formulir, hall of fame, serta tanpa imbalan uang tunai.
@@ -46,6 +57,14 @@
 
 - [**Brisk Infosec**](https://www.briskinfosec.com/responsibledisclosure) · `contact@briskinfosec.com` · **Safe harbor:** Belum diketahui
   Brisk Infosec adalah perusahaan layanan keamanan siber yang berkantor pusat di Chennai, India, dengan kebijakan pengungkapan bertanggung jawab.
+
+- [**BrowserStack**](https://www.browserstack.com/vulnerability-disclosure-program) · `security@browserstack.com` · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar (Imbalan dibayarkan sesuai struktur imbalan HackerOne BrowserStack; tidak ada nominal yang dipublikasikan dalam kebijakan.) · EN
+  VDP yang diterbitkan sendiri di situs BrowserStack. Pengiriman melalui halaman program HackerOne setelah permintaan email ke security@browserstack.com; kebijakan itu sendiri menetapkan ruang lingkup dan pernyataan safe harbor yang eksplisit. Imbalan mengikuti struktur imbalan HackerOne BrowserStack. **Batasan:** Pengiriman laporan melalui program HackerOne BrowserStack; peneliti terlebih dahulu mengirim ringkasan ke security@browserstack.com untuk menerima undangan. Kebijakannya sendiri diterbitkan di browserstack.com..
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "BrowserStack will not initiate a lawsuit or law enforcement investigation against you in response to reporting a vulnerability if you fully comply with this Policy."
+
+  </details>
 
 - [**BYJU'S**](https://byjus.com/reporting-issues-on-byjus-website/) · `bugreport@byjus.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Responsible Vulnerability Disclosure Program terbit Desember 2020 dan terakhir diperbarui Januari 2022. Cakupan hanya byjus.com, www.byjus.com dan blog.byjus.com; subdomain lain dan semua aplikasi mobile di luar cakupan. Laporan wajib menyertakan video proof of concept.
@@ -75,6 +94,14 @@
 
   </details>
 
+- [**cult.fit (Curefit Healthcare)**](https://www.cult.fit/security) · `security@curefit.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional (Imbalan dan penghargaan didasarkan pada tingkat keparahan dan dampak serta menjadi kebijaksanaan Tim Keamanan; tidak ada nominal yang dipublikasikan.) · EN
+  Halaman keamanan publik cult.fit mencantumkan domain dalam cakupan (*.cult.fit, *.curefit.co, *.cultsport.com, *.curefit.com), Hall of Fame, dan imbalan sesuai kebijaksanaan. Laporan dikirim ke security@curefit.com. Disclaimer menyebut perusahaan dapat menempuh jalur hukum atas eksploitasi yang melanggar hukum, dan tidak ada pernyataan safe harbor.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://www.cult.fit/security
+
+  </details>
+
 - [**Devi Prime Care**](https://deviprimecare.com/vulnerability-report.php) · **Safe harbor:** Eksplisit · **Pengakuan:** Opsional, Hall of Fame · EN
   Kebijakan pengungkapan kerentanan dengan safe harbor eksplisit dan Hall of Fame diskresioner.
   <details><summary>Kutipan safe harbor</summary>
@@ -88,6 +115,14 @@
 
 - [**Droom**](https://droom.in/bugbounty) · `Bugbounty@droom.in` · **Safe harbor:** Belum diketahui
   Halaman bug bounty pasar mobil bekas India Droom.
+
+- [**Fingpay (Tapits Technologies)**](https://www.fingpay.co.in/responsible_disclosure_policy/) · `info@tapits.in` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Ucapan terima kasih · EN
+  Kebijakan pengungkapan bertanggung jawab yang rinci dari Tapits Technologies (Fingpay), penyelenggara pembayaran yang diizinkan RBI. Laporan dikirim ke info@tapits.in. Kebijakan mencakup safe harbor eksplisit dan Hall of Fame publik, tetapi tidak menjanjikan imbalan uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Security research conducted in strict compliance with this Policy constitutes “authorised” conduct under Fingpay’s interpretation of applicable computer access laws."
+
+  </details>
 
 - [**Flipkart**](https://www.flipkart.com/pages/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Opsional · **Imbalan:** Berbayar · EN
   Halaman responsible disclosure Flipkart sendiri menjelaskan bug bounty HackerOne publiknya, pembayaran yang terkait dampak dengan kemungkinan bonus ekstra, dan pengakuan Hall of Fame untuk pengungkapan publik yang disetujui.
@@ -120,6 +155,22 @@
 
 - [**ixigo**](https://www.ixigo.com/responsible-disclosure-policy) · `security@ixigo.com` · **Safe harbor:** Tidak ada · **Imbalan:** Imbalan opsional (Nilai hadiah minimum untuk kiriman yang memenuhi syarat berupa uang atau goodies lain sesuai penentuan ixigo.) · EN
   Kebijakan responsible disclosure yang diumumkan lewat security.txt terbaca mesin di root situs yang menunjuk ke halaman kebijakan. Cakupan: ixigo.com, subdomainnya, dan aplikasi mobile ixigo terbaru. Kebijakan memperingatkan pelanggaran dapat berujung tindakan hukum, jadi tidak ada pernyataan safe harbour.
+
+- [**Jupiter Money (Amica Financial Technologies)**](https://jupiter.money/security/) · `security@jupiter.money` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Program pengungkapan kerentanan publik Jupiter mencakup *.jupiter.money serta aplikasi Android dan iOS. Laporan diterima melalui Google Form atau security@jupiter.money. Halaman ini memuat ruang lingkup dan aturan keterlibatan, tetapi tidak ada pernyataan safe harbor atau imbalan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://docs.google.com/forms/d/e/1FAIpQLScXVc6s5jUayx9HaizOLDpfz9c8y_sBEDkuvnKsgqvPezLMzg/viewform
+
+  </details>
+
+- [**Juspay Hyperswitch**](https://hyperswitch.io/vulnerability-disclosure-policy) · `security@juspay.in` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+  Program Pengungkapan Kerentanan (VDP) mandiri untuk Hyperswitch milik Juspay; cakupannya meliputi hyperswitch.io, live.hyperswitch.io, api.hyperswitch.io, dan repositori open source. Laporan dikirim ke security@juspay.in; kebijakan berjanji tidak menuntut secara hukum peneliti yang patuh dan menyebut Hall of Fame. Tidak ada hadiah uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Unless prescribed by law otherwise, not pursue or take legal action against you or the person who reported such security vulnerabilities"
+
+  </details>
 
 - [**Layers Education**](https://layers.education/responsible-disclosure-policy) · **Safe harbor:** Eksplisit · EN
   SaaS pendidikan; ruang lingkup *.layers.education dan *.layers.digital, aplikasi resmi dan API terdokumentasi. Scanning otomatis tanpa verifikasi manual dikecualikan. Tanpa batas peserta.
@@ -194,6 +245,14 @@
 
   </details>
 
+- [**OYO**](https://www.oyorooms.com) · `cybersecurity@prismlife.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  Grup hotel dan perhotelan India. Laporan dikirim ke cybersecurity@prismlife.com, kontak afiliasi Grup OYO yang tercantum dalam kebijakan; tersedia hall of fame. Kebijakan ini tidak memuat pernyataan safe harbor dan menyertakan klausul ganti rugi.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://www.oyorooms.com/hall-of-fame
+
+  </details>
+
 - [**OZiva**](https://www.oziva.com/pages/oziva-responsible-disclosure-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Program pengungkapan bertanggung jawab dengan Hall of Fame untuk temuan kritikal dan tinggi.
 
@@ -222,6 +281,14 @@
 
   - **Tautan Hall of Fame:** https://www.phonepe.com/report-vulnerability/#hall-of-fame
   - **Formulir laporan:** https://www.phonepe.com/report-vulnerability/report/
+
+  </details>
+
+- [**Pine Labs**](https://www.pinelabs.com/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · EN
+  Kebijakan Pengungkapan Kerentanan mandiri untuk Pine Labs; laporan melalui formulir di halaman kebijakan. Kebijakan memuat bagian Legal Safe Harbor bagi peneliti yang patuh dan menyatakan laporan dibuat tanpa mengharapkan hadiah.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Should legal action be initiated by a third party against a researcher, and the researcher has been compliant with this policy, Pine Labs will take the necessary measures to make it known that the researcher's activities are authorized."
 
   </details>
 
@@ -267,6 +334,14 @@
 
 - [**Times Internet**](https://timesinternet.in/responsible-disclosure/policy.html) · `responsible-disclosure@timesinternet.in` · **Safe harbor:** Tidak ada · EN
   Perusahaan media digital terbesar India (The Times of India, Economic Times). Kebijakan permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian. Kebijakan yang sama dirujuk dari mirchi.in. **Batasan:** Permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian..
+
+- [**Treebo Hotels**](https://www.treebo.com) · `engg.security@treebohotels.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Jaringan hotel India. Laporan dikirim lewat email ke engg.security@treebohotels.com; kebijakannya menyatakan Treebo tidak akan menempuh tindakan hukum terhadap pelapor yang beritikad baik dan akan mengakui laporan yang valid secara publik. Tidak ada imbalan uang.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We would not take legal action against or suspend or terminate access to the Services for those who discover and report security vulnerabilities."
+
+  </details>
 
 - [**Upstox**](https://upstox.com/bug-bounty/) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
   Halaman bug bounty Upstox mencantumkan kategori keparahan dari Critical+ hingga Informational+, subdomain dalam cakupan termasuk smallcases dan streak, mewajibkan akun Gmail untuk mengirim lewat formulirnya, menentukan hadiah uang kasus per kasus, dan tidak memuat pernyataan safe harbor.
@@ -316,12 +391,25 @@
 - [**Zomato**](https://www.zomato.com/security) · `security@zomato.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Zomato adalah platform pengiriman makanan India dengan halaman keamanan untuk laporan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**AMUL**](https://amul.com/.well-known/security.txt) (EN) - Saluran pelaporan pasif melalui kontak security.txt tanpa izin pengujian aktif.
+- [**CRED (Dreamplug Technologies)**](https://cred.club/security) (`security@cred.club`, EN) - CRED meminta peneliti mengirim laporan bug beserta langkah reproduksi ke security@cred.club dan meminta masalah tersebut tidak dipublikasikan. Tidak ada ruang lingkup, pernyataan safe harbor, atau imbalan yang dipublikasikan.
+- [**Hindustan Petroleum Corporation Limited (HPCL)**](https://hindustanpetroleum.com/.well-known/security.txt) (`support@teckat.com`, EN) - security.txt (RFC 9116) institusional milik Hindustan Petroleum Corporation Limited (BUMN minyak); kontaknya adalah kotak surat dukungan TI support@teckat.com. Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan.
+- [**Keka HR**](https://www.keka.com/security) (`bugbounty@keka.com`, EN) - Halaman keamanan Keka meminta peneliti mengirim email ke bugbounty@keka.com dan menyatakan temuan yang valid berpotensi mendapat imbalan. Tidak ada ruang lingkup, pernyataan safe harbor, atau nominal imbalan yang dipublikasikan.
+- [**M2P Fintech**](https://m2pfintech.com/) (`isoc@m2pfintech.com`, EN) - security.txt RFC 9116 di domain M2P Fintech (kolom Canonical mengarah ke produk idflow.com milik perusahaan) dengan kontak isoc@m2pfintech.com. Tidak ada halaman kebijakan atau pernyataan safe harbor.
+
+## Universitas & institusi (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**NIT Andhra Pradesh**](https://nitandhra.ac.in/main/wan.php) (`ciso@nitandhra.ac.in`, EN) - Halaman Pusat Web, Jaringan, dan Teleservices NIT Andhra Pradesh mencantumkan CISO institut dan kontak keamanan (ciso@nitandhra.ac.in). Tidak ada ketentuan VDP, safe harbor, pengakuan, atau hadiah yang dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -2,14 +2,14 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **4 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (6)](#companies--platforms-6)
+**10 active VDPs/bounties** · **7 passive channels** · [National government (6)](#national-government-6) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (1)](#universities--institutions-1)
 
-## National government (5)
+## National government (6)
 
 - [**NVDP - National Vulnerability Disclosure Program (BCSI)**](https://bcsi.gov.bd/nvdp/) · **Safe harbor:** Unknown · **Reward:** Paid bounty (likely paid) · EN
   National Vulnerability Disclosure Program portal is invite-only, live page details unverified. **Restriction:** invite-only.
 
-### Passive reporting channels (4)
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -18,8 +18,9 @@
 - [**gems.gov.bd**](https://gems.gov.bd/.well-known/security.txt) - Government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT.
 - [**land.gov.bd**](https://land.gov.bd/.well-known/security.txt) (BN/EN) - security.txt expired; ask first.
 - [**ldtax**](https://ldtax.gov.bd/.well-known/security.txt) (BN/EN) - Land-tax service; developer Gmail contact; passive findings only; citizen data; extra care.
+- [**National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)**](https://ncsa.gov.bd/) (BN/EN) - National Cyber Security Agency (successor of the Digital Security Agency) runs the Cyber Incident Reporting System (CIRS) at report.ncsa.gov.bd, launched on 4 August 2026 for reporting cyber incidents. It is an incident-reporting channel, not a vulnerability disclosure or bug bounty program. The agency site blocks some datacenter networks, but the CIRS service is linked from the official NCSA homepage.
 
-## Companies & platforms (6)
+## Companies & platforms (10)
 
 - [**AIHR BD**](https://aihrbd.com/vulnerability-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · EN
   HoF + advisory credit; 24h ack; multi-tenant HR auth/billing/API surface.
@@ -45,11 +46,35 @@
 
   </details>
 
+- [**MeetPure Bangladesh**](https://meetpure.com.bd/security) · `compliance@meetpure.com.bd` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Security page and RFC 9116 security.txt with a compliance officer contact. The page promises no legal action against good-faith reporters who follow the guidelines and offers credit if the reporter wishes.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against anyone who reports a vulnerability in good faith and follows these guidelines."
+
+  </details>
+
+- [**Oi Technologies**](https://oitech.com.bd/vulnerability-disclosure-program/) · `support@oitech.com.bd` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Swag, Certificate, Letter · **Reward:** Swag / points (No paid bug bounty. Qualifying reports can earn Hall of Fame recognition, Oi swag, and a certificate or appreciation letter.) · EN
+  Self-published VDP with a report form, an email contact, and explicit safe harbor. It offers no money, but recognition includes a Hall of Fame, swag, and a certificate or appreciation letter.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you report a vulnerability to us in line with this Policy, we will not take legal action against you or ask law enforcement to investigate you, provided that you: Follow the guidelines in this Policy."
+
+  </details>
+
 - [**Pathao**](https://pathao.com/np/bug-bounty/) · `security@pathao.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page.
 
 - [**ShopUp**](https://shopup.com.bd/web/vulnerability-disclosure-policy) · `security@shopup.org` · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN
   Hall of Fame + occasional swag, explicitly no money; confirm safe harbor in writing first (Bangladesh DSA/CSA risk); ack ≤5 workdays; automated scanners banned; public disclosure banned.
+
+- [**SOHUB Connect (Solution Hub Technologies)**](https://connect.sohub.com.bd/security) · `security@sohub.com.bd` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/BN
+  Security page and RFC 9116 security.txt with a dedicated security contact. The page states that good-faith research will not face legal action and offers public acknowledgment with consent.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We do not pursue legal action against good-faith security research"
+
+  </details>
 
 - [**ZeroDay Test**](https://www.zerodaytest.com/contact) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Global Hall of Fame; "we will not take any legal action" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition.
@@ -58,6 +83,22 @@
   - **Safe harbor quote:** "If you report a bug in accordance with our policy, we will not take any legal action against you."
 
   </details>
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Grameenphone**](https://www.grameenphone.com/.well-known/security.txt) (`informationsecurity@grameenphone.com`, EN) - RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.
+
+## Universities & institutions (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**North South University**](https://northsouth.edu/.well-known/security.txt) (`infosec.it@northsouth.edu`, EN) - RFC 9116 security.txt published at /.well-known/security.txt with a dedicated infosec contact; no policy, safe harbor, or reward text is published.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

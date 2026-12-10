@@ -188,6 +188,44 @@
     }
   },
   {
+    "id": "bd-grameenphone",
+    "name": "Grameenphone",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://www.grameenphone.com/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informationsecurity@grameenphone.com",
+    "securitytxt_url": "https://www.grameenphone.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grameenphone.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.",
+      "id": "security.txt sesuai RFC 9116 dengan kontak keamanan informasi khusus. Tanggal Expires (2025-12-29) sudah lewat sehingga berkas ini kedaluwarsa, tetapi masih disajikan secara aktif."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "bd-land-gov-bd",
     "name": "land.gov.bd",
     "country_code": "BD",
@@ -264,6 +302,120 @@
     }
   },
   {
+    "id": "bd-meetpure",
+    "name": "MeetPure Bangladesh",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://meetpure.com.bd/security",
+    "policy_url": "https://meetpure.com.bd/security",
+    "contact_url": "https://meetpure.com.bd/security",
+    "contact_email": "compliance@meetpure.com.bd",
+    "securitytxt_url": "https://meetpure.com.bd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "meetpure.com.bd"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against anyone who reports a vulnerability in good faith and follows these guidelines.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security page and RFC 9116 security.txt with a compliance officer contact. The page promises no legal action against good-faith reporters who follow the guidelines and offers credit if the reporter wishes.",
+      "id": "Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak petugas kepatuhan. Halaman tersebut menjanjikan tidak ada tindakan hukum terhadap pelapor beritikad baik yang mengikuti panduan dan menawarkan kredit jika pelapor menginginkannya."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "bd-ncsa-cirs",
+    "name": "National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)",
+    "country_code": "BD",
+    "category": "national_government",
+    "official_url": "https://ncsa.gov.bd/",
+    "policy_url": null,
+    "contact_url": "https://report.ncsa.gov.bd/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncsa.gov.bd"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "BN",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National Cyber Security Agency (successor of the Digital Security Agency) runs the Cyber Incident Reporting System (CIRS) at report.ncsa.gov.bd, launched on 4 August 2026 for reporting cyber incidents. It is an incident-reporting channel, not a vulnerability disclosure or bug bounty program. The agency site blocks some datacenter networks, but the CIRS service is linked from the official NCSA homepage.",
+      "id": "Badan Keamanan Siber Nasional (penerus Badan Keamanan Digital) mengoperasikan Sistem Pelaporan Insiden Siber (CIRS) di report.ncsa.gov.bd, yang diluncurkan pada 4 Agustus 2026 untuk melaporkan insiden siber. Ini adalah saluran pelaporan insiden, bukan program pengungkapan kerentanan atau bug bounty. Situs lembaga ini memblokir sebagian jaringan datacenter, tetapi layanan CIRS ditautkan dari beranda resmi NCSA."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "bd-north-south-university",
+    "name": "North South University",
+    "country_code": "BD",
+    "category": "university",
+    "official_url": "https://northsouth.edu/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "infosec.it@northsouth.edu",
+    "securitytxt_url": "https://northsouth.edu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "northsouth.edu"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 security.txt published at /.well-known/security.txt with a dedicated infosec contact; no policy, safe harbor, or reward text is published.",
+      "id": "security.txt sesuai RFC 9116 dipublikasikan di /.well-known/security.txt dengan kontak infosec khusus; tidak ada teks kebijakan, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "bd-nvdp-national-vulnerability-disclosure-program-bcsi",
     "name": "NVDP; National Vulnerability Disclosure Program (BCSI)",
     "country_code": "BD",
@@ -308,6 +460,87 @@
     }
   },
   {
+    "id": "bd-oi-technologies",
+    "name": "Oi Technologies",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://oitech.com.bd/vulnerability-disclosure-program/",
+    "policy_url": "https://oitech.com.bd/legal/vulnerability-disclosure-policy/",
+    "contact_url": "https://oitech.com.bd/vulnerability-disclosure-program/",
+    "contact_email": "support@oitech.com.bd",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oitech.com.bd"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you report a vulnerability to us in line with this Policy, we will not take legal action against you or ask law enforcement to investigate you, provided that you: Follow the guidelines in this Policy.",
+    "recognition": [
+      "hall_of_fame",
+      "swag",
+      "certificate",
+      "letter"
+    ],
+    "reward": "token",
+    "reward_details": {
+      "en": "No paid bug bounty. Qualifying reports can earn Hall of Fame recognition, Oi swag, and a certificate or appreciation letter.",
+      "id": "Tidak ada bug bounty berbayar. Laporan yang memenuhi syarat dapat memperoleh pengakuan Hall of Fame, swag Oi, serta sertifikat atau surat penghargaan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-published VDP with a report form, an email contact, and explicit safe harbor. It offers no money, but recognition includes a Hall of Fame, swag, and a certificate or appreciation letter.",
+      "id": "VDP yang diterbitkan sendiri dengan formulir laporan, kontak email, dan safe harbor eksplisit. Tidak ada imbalan uang, tetapi pengakuan mencakup Hall of Fame, swag, serta sertifikat atau surat penghargaan."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "bd-pathao",
+    "name": "Pathao",
+    "country_code": "BD",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://pathao.com/np/bug-bounty/",
+    "policy_url": "https://pathao.com/np/bug-bounty/",
+    "contact_url": null,
+    "contact_email": "security@pathao.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pathao.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page.",
+      "id": "Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty."
+    }
+  },
+  {
     "id": "bd-shopup",
     "name": "ShopUp",
     "country_code": "BD",
@@ -345,6 +578,45 @@
     }
   },
   {
+    "id": "bd-sohub-connect",
+    "name": "SOHUB Connect (Solution Hub Technologies)",
+    "country_code": "BD",
+    "category": "company",
+    "official_url": "https://connect.sohub.com.bd/security",
+    "policy_url": "https://connect.sohub.com.bd/security",
+    "contact_url": "https://connect.sohub.com.bd/security",
+    "contact_email": "security@sohub.com.bd",
+    "securitytxt_url": "https://connect.sohub.com.bd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sohub.com.bd"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We do not pursue legal action against good-faith security research",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "BN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security page and RFC 9116 security.txt with a dedicated security contact. The page states that good-faith research will not face legal action and offers public acknowledgment with consent.",
+      "id": "Halaman keamanan dan security.txt sesuai RFC 9116 dengan kontak keamanan khusus. Halaman tersebut menyatakan bahwa riset dengan itikad baik tidak akan dituntut secara hukum dan menawarkan pengakuan publik dengan persetujuan peneliti."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "bd-zeroday-test",
     "name": "ZeroDay Test",
     "country_code": "BD",
@@ -379,43 +651,6 @@
     "notes": {
       "en": "global Hall of Fame; \"we will not take any legal action\" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition",
       "id": "Hall of Fame global; \"we will not take any legal action\" untuk laporan sesuai kebijakan; cakupan terbatas *.zerodaytest.com; platform baru/niche, kompetisi rendah"
-    }
-  },
-  {
-    "id": "bd-pathao",
-    "name": "Pathao",
-    "country_code": "BD",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://pathao.com/np/bug-bounty/",
-    "policy_url": "https://pathao.com/np/bug-bounty/",
-    "contact_url": null,
-    "contact_email": "security@pathao.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "pathao.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page.",
-      "id": "Pathao adalah platform ride-sharing dan pengiriman asal Bangladesh dengan halaman bug bounty."
     }
   }
 ]

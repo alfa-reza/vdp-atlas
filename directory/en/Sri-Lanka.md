@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **6 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (6)](#companies--platforms-6)
+**7 active VDPs/bounties** · **9 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (11)](#companies--platforms-11)
 
 ## National government (5)
 
@@ -17,7 +17,10 @@
 - [**Prime Minister's Office**](https://www.pmoffice.gov.lk/divisions/8) (`info@pmoffice.gov.lk`) - Passive-findings channel (also secpm@pmoffice.gov.lk). Identity correction: pmd.gov.lk is the President's Media Division, not the Prime Minister's Division; this entry previously conflated the two; the PM Office is pmoffice.gov.lk.
 - [**Sri Lanka CERT**](https://www.cert.gov.lk/faqs) (`report@cert.gov.lk`, EN) - National CERT pathway for campus findings (report@cert.gov.lk); LK Domain Registry at Moratuwa has no VDP.
 
-## Companies & platforms (6)
+## Companies & platforms (11)
+
+- [**AnyBanQ**](https://anybanq.lk/) · `info@anybanq.lk` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  Security and responsible disclosure page of the Sri Lankan bank rate comparison service operated by Clobe (Private) Limited, plus a security.txt. Reports go to info@anybanq.lk with 'Security report' in the subject. No safe harbor statement and no reward; researchers can be credited.
 
 - [**Arimac Vulnerability Disclosure Policy**](https://arimac.digital/vulnerability-disclosure-policy/) · `soc@arimaclanka.com` · **Safe harbor:** Explicit · EN
   Reports to soc@arimaclanka.com. Guidelines exclude social engineering, physical testing, DoS/DDoS, spam and attacks on third-party services. Safe harbor: no legal action for good-faith research that complies with the policy. Acknowledgment "as soon as reasonably possible"; no HoF, bounty or fixed SLA.
@@ -49,12 +52,23 @@
 - [**SunLicense**](https://docs.sunlicense.com/legal/vulnerability-disclosure) · `hello@sundevs.net` · **Safe harbor:** Unknown · EN
   Sri Lankan software vendor SunDevs publishing a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
 
-### Passive reporting channels (1)
+- [**Tryso**](https://tryso.lk/) · `security@tryso.lk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
+  Self-published security and vulnerability disclosure policy for the Sri Lankan business software company. Email intake at security@tryso.lk. The page says it will not pursue legal action against researchers who follow its rules, but testing is limited to your own account or a test organization. No paid bounty, credit offered. **Restriction:** Testing is limited to your own account and organization, or a test organization you create..
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against, or ask authorities to investigate, researchers who: test only against their own account and organization, or a test organization they created; do not access, modify or delete other customers' data, and stop and report immediately if they encounter it;"
+
+  </details>
+
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Aitken Spence**](https://www.aitkenspence.com) (`itmanager@aitkenspence.lk`, EN) - Sri Lankan group whose businesses include hotel operations. Its security.txt lists itmanager@aitkenspence.lk as the security contact and expires in 2030; no policy page, reward or safe-harbor statement is published.
 - [**INVORG**](https://websitesdemo.invorg.com/security) (`security@invorg.com`, EN) - Demo subdomain; verify legitimacy as a production page first.
+- [**Kapruka**](https://www.kapruka.com) (`gayathri@kapruka.com`, EN) - Sri Lankan e-commerce retailer. Its security.txt lists two named contacts (gayathri@kapruka.com and madushanka@kapruka.com) and asks for private disclosure until the issue is remediated; no policy page, reward or safe harbor is mentioned.
+- [**Moneta (FinTech Hive)**](https://moneta.lk/) (`security@moneta.lk`, EN) - Responsible disclosure section on the security page of the Sri Lankan fintech. Reports go to security@moneta.lk, and the page asks researchers not to disclose publicly. No safe harbor statement and no reward is mentioned.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

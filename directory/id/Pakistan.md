@@ -2,27 +2,36 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (4)](#perusahaan--platform-4)
+**6 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (3)
 
 - [**PKCERT Cyber Patriot VDP**](https://pkcert.gov.pk/cyber-patriot-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Ucapan terima kasih · EN
   Inisiatif VDP CERT nasional; kanal pelaporan terstruktur; kerangka penanganan kerentanan operasional.
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**NCCIA**](https://nccia.gov.pk/.well-known/security.txt) (`admin@nccia.gov.pk`) - Kontak security.txt admin@nccia.gov.pk; lembaga siber pemerintah; temuan pasif saja, jangan pernah menguji aktif.
+- [**Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)**](https://ntcert.pta.gov.pk/) (`cert@pta.gov.pk`, EN) - CERT sektoral yang dijalankan Pakistan Telecommunication Authority untuk sektor telekomunikasi. Insiden dapat dilaporkan melalui email cert@pta.gov.pk atau telepon; tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau imbalan yang dipublikasikan.
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (5)
 
 - [**Malkiyat Responsible Disclosure Policy**](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Secara eksplisit bukan bug bounty; tanpa hadiah atau kompensasi. Peneliti pertama yang melaporkan kerentanan terkonfirmasi dicantumkan di Hall of Fame kecuali anonim. Janji tidak menempuh tindakan hukum bagi kepatuhan beriktikad baik. Laporan melalui email (lihat halaman resmi untuk alamat kontak); tersedia kunci PGP. Komitmen kerahasiaan 90 hari.
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Additionally, we will not initiate legal action against you as long as you adhere, in good-faith, to responsible disclosure practices, including the processes and principles described herein."
+
+  </details>
+
+- [**NayaPay Responsible Disclosure Program**](https://www.nayapay.com/responsible-disclosure-program) · `security@nayapay.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  NayaPay adalah lembaga uang elektronik berlisensi State Bank of Pakistan. Program pengungkapan bertanggung jawabnya mencakup seluruh subdomain *.nayapay.com serta aplikasi Android dan iOS; laporan dikirim ke security@nayapay.com (mendukung PGP). Kebijakannya memuat aturan kerahasiaan dan pengujian, tetapi tidak mencantumkan pernyataan safe harbor maupun imbalan uang; peneliti dicantumkan di hall of fame.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://www.nayapay.com/hall-of-fame
 
   </details>
 

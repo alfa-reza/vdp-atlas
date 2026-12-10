@@ -37,6 +37,44 @@
     }
   },
   {
+    "id": "pk-nayapay-responsible-disclosure",
+    "name": "NayaPay Responsible Disclosure Program",
+    "country_code": "PK",
+    "category": "company",
+    "official_url": "https://www.nayapay.com/responsible-disclosure-program",
+    "policy_url": "https://www.nayapay.com/responsible-disclosure-program",
+    "contact_url": null,
+    "contact_email": "security@nayapay.com",
+    "securitytxt_url": "https://www.nayapay.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.nayapay.com/security/pgp.txt",
+    "hall_of_fame_url": "https://www.nayapay.com/hall-of-fame",
+    "domains": [
+      "nayapay.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NayaPay is a State Bank of Pakistan-licensed electronic money institution. Its responsible disclosure program covers all *.nayapay.com subdomains plus the Android and iOS apps; reports go to security@nayapay.com (PGP supported). The policy sets confidentiality and testing rules but contains no safe-harbor statement and no monetary reward; researchers are credited in a hall of fame.",
+      "id": "NayaPay adalah lembaga uang elektronik berlisensi State Bank of Pakistan. Program pengungkapan bertanggung jawabnya mencakup seluruh subdomain *.nayapay.com serta aplikasi Android dan iOS; laporan dikirim ke security@nayapay.com (mendukung PGP). Kebijakannya memuat aturan kerahasiaan dan pengujian, tetapi tidak mencantumkan pernyataan safe harbor maupun imbalan uang; peneliti dicantumkan di hall of fame."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "pk-nccia",
     "name": "NCCIA",
     "country_code": "PK",
@@ -187,6 +225,44 @@
       "en": "National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework.",
       "id": "Inisiatif VDP CERT nasional; kanal pelaporan terstruktur; kerangka penanganan kerentanan operasional."
     }
+  },
+  {
+    "id": "pk-pta-ntcert",
+    "name": "Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)",
+    "country_code": "PK",
+    "category": "national_government",
+    "official_url": "https://ntcert.pta.gov.pk/",
+    "policy_url": null,
+    "contact_url": "https://ntcert.pta.gov.pk/contact.html",
+    "contact_email": "cert@pta.gov.pk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pta.gov.pk"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sectoral CERT run by the Pakistan Telecommunication Authority for the telecom sector. Incidents can be reported by email to cert@pta.gov.pk or by phone; no vulnerability disclosure policy, safe harbor, or rewards are published.",
+      "id": "CERT sektoral yang dijalankan Pakistan Telecommunication Authority untuk sektor telekomunikasi. Insiden dapat dilaporkan melalui email cert@pta.gov.pk atau telepon; tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "pk-scatter-instruments",

@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-2433-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1730-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-369-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-2470-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1748-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-380-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-10**, this directory tracks **2,433 entries** (**1,730 active VDPs & bug bounties** and **703 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-10**, this directory tracks **2,470 entries** (**1,748 active VDPs & bug bounties** and **722 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
@@ -31,7 +31,7 @@
 
 ## Beginner-Friendly Targets
 
-All **17 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
+All **19 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
 
 | Program | Country | Recognition | Language |
 |---|---|---|---|
@@ -42,6 +42,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [**Five Digital Solutions**](https://five.sa/bug-bounty) | [Saudi Arabia](directory/en/Saudi-Arabia.md) | Hall of Fame | AR/EN |
 | [**Global IT Firm**](https://www.globalitfirm.net/security.html) | [Liberia](directory/en/Liberia.md) | Thank-you credit | EN |
 | [**GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)**](https://govhunter.madiunkab.go.id/) | [Indonesia](directory/en/Indonesia.md) | Hall of Fame | ID |
+| [**Khepee**](https://khepee.com) | [Nepal](directory/en/Nepal.md) | Thank-you credit | EN |
 | [**Lexxen**](https://www.lexxen.com/pt-br/security) | [Brazil](directory/en/Brazil.md) | Letter | PT/EN |
 | [**ONGSEC**](https://www.ongsec.com/en/security.html) | [Turkey](directory/en/Turkey.md) | CVE credit, Letter, Thank-you credit | TR/EN |
 | [**QUT - Queensland University of Technology**](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) | [Australia](directory/en/Australia.md) | Hall of Fame | EN |
@@ -52,6 +53,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [**Súdwest-Fryslân**](https://sudwestfryslan.nl/responsible-disclosure/) | [Netherlands](directory/en/Netherlands.md) | Hall of Fame | NL/EN |
 | [**The Alan Turing Institute**](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) | [United Kingdom](directory/en/United-Kingdom.md) | Hall of Fame | EN |
 | [**TicketDaddy**](https://ticketdaddy.io/security/disclosure) | [Global](directory/en/global.md) | Hall of Fame, Letter | EN |
+| [**Treebo Hotels**](https://www.treebo.com) | [India](directory/en/India.md) | Thank-you credit | EN |
 
 ## Browse by Country
 
@@ -64,7 +66,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [Netherlands](directory/en/Netherlands.md) | 150 | 11 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 88 | 30 |
 | [Indonesia](directory/en/Indonesia.md) | 79 | 168 |
-| [India](directory/en/India.md) | 60 | 6 |
+| [India](directory/en/India.md) | 68 | 16 |
 | [Germany](directory/en/Germany.md) | 43 | 11 |
 | [Australia](directory/en/Australia.md) | 32 | 11 |
 | [Canada](directory/en/Canada.md) | 17 | 6 |
@@ -80,7 +82,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [Australia](directory/en/Australia.md) | 32 | 11 |
 | [Austria](directory/en/Austria.md) | 5 | 6 |
 | [Bahrain](directory/en/Bahrain.md) | 2 | 1 |
-| [Bangladesh](directory/en/Bangladesh.md) | 7 | 4 |
+| [Bangladesh](directory/en/Bangladesh.md) | 10 | 7 |
 | [Belgium](directory/en/Belgium.md) | 11 | 1 |
 | [Belize](directory/en/Belize.md) | 1 | 0 |
 | [Bhutan](directory/en/Bhutan.md) | 1 | 1 |
@@ -106,7 +108,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [Guinea](directory/en/Guinea.md) | 1 | 1 |
 | [Hungary](directory/en/Hungary.md) | 1 | 0 |
 | [Iceland](directory/en/Iceland.md) | 3 | 1 |
-| [India](directory/en/India.md) | 60 | 6 |
+| [India](directory/en/India.md) | 68 | 16 |
 | [Indonesia](directory/en/Indonesia.md) | 79 | 168 |
 | [Iraq](directory/en/Iraq.md) | 3 | 4 |
 | [Ireland](directory/en/Ireland.md) | 1 | 1 |
@@ -125,20 +127,20 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [Luxembourg](directory/en/Luxembourg.md) | 2 | 1 |
 | [Madagascar](directory/en/Madagascar.md) | 1 | 0 |
 | [Malaysia](directory/en/Malaysia.md) | 7 | 11 |
-| [Maldives](directory/en/Maldives.md) | 1 | 0 |
+| [Maldives](directory/en/Maldives.md) | 1 | 2 |
 | [Malta](directory/en/Malta.md) | 1 | 0 |
 | [Mauritius](directory/en/Mauritius.md) | 1 | 0 |
 | [Mexico](directory/en/Mexico.md) | 2 | 3 |
 | [Morocco](directory/en/Morocco.md) | 7 | 10 |
 | [Myanmar](directory/en/Myanmar.md) | 1 | 3 |
-| [Nepal](directory/en/Nepal.md) | 4 | 4 |
+| [Nepal](directory/en/Nepal.md) | 8 | 4 |
 | [Netherlands](directory/en/Netherlands.md) | 150 | 11 |
 | [New Zealand](directory/en/New-Zealand.md) | 11 | 4 |
 | [Nigeria](directory/en/Nigeria.md) | 4 | 3 |
 | [North Macedonia](directory/en/North-Macedonia.md) | 1 | 1 |
 | [Norway](directory/en/Norway.md) | 8 | 4 |
 | [Oman](directory/en/Oman.md) | 4 | 2 |
-| [Pakistan](directory/en/Pakistan.md) | 5 | 1 |
+| [Pakistan](directory/en/Pakistan.md) | 6 | 2 |
 | [Palestine](directory/en/Palestine.md) | 1 | 1 |
 | [Panama](directory/en/Panama.md) | 1 | 1 |
 | [Peru](directory/en/Peru.md) | 3 | 1 |
@@ -156,7 +158,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [South Africa](directory/en/South-Africa.md) | 10 | 4 |
 | [South Korea](directory/en/South-Korea.md) | 7 | 3 |
 | [Spain](directory/en/Spain.md) | 6 | 7 |
-| [Sri Lanka](directory/en/Sri-Lanka.md) | 5 | 6 |
+| [Sri Lanka](directory/en/Sri-Lanka.md) | 7 | 9 |
 | [Sudan](directory/en/Sudan.md) | 1 | 4 |
 | [Sweden](directory/en/Sweden.md) | 9 | 3 |
 | [Switzerland](directory/en/Switzerland.md) | 14 | 2 |

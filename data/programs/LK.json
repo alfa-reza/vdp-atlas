@@ -1,5 +1,81 @@
 [
   {
+    "id": "lk-aitken-spence",
+    "name": "Aitken Spence",
+    "country_code": "LK",
+    "category": "company",
+    "official_url": "https://www.aitkenspence.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itmanager@aitkenspence.lk",
+    "securitytxt_url": "https://www.aitkenspence.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aitkenspence.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sri Lankan group whose businesses include hotel operations. Its security.txt lists itmanager@aitkenspence.lk as the security contact and expires in 2030; no policy page, reward or safe-harbor statement is published.",
+      "id": "Grup Sri Lanka yang salah satu bisnisnya adalah operasi hotel. security.txt-nya mencantumkan itmanager@aitkenspence.lk sebagai kontak keamanan dan berlaku hingga 2030; tidak ada halaman kebijakan, hadiah, atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "lk-anybanq",
+    "name": "AnyBanQ",
+    "country_code": "LK",
+    "category": "company",
+    "official_url": "https://anybanq.lk/",
+    "policy_url": "https://anybanq.lk/security",
+    "contact_url": null,
+    "contact_email": "info@anybanq.lk",
+    "securitytxt_url": "https://anybanq.lk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anybanq.lk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security and responsible disclosure page of the Sri Lankan bank rate comparison service operated by Clobe (Private) Limited, plus a security.txt. Reports go to info@anybanq.lk with 'Security report' in the subject. No safe harbor statement and no reward; researchers can be credited.",
+      "id": "Halaman keamanan dan responsible disclosure dari layanan perbandingan suku bunga bank Sri Lanka yang dijalankan Clobe (Private) Limited, ditambah security.txt. Laporan dikirim ke info@anybanq.lk dengan subjek 'Security report'. Tidak ada pernyataan safe harbor dan tidak ada imbalan; peneliti dapat dicantumkan namanya."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "lk-arimac-vulnerability-disclosure-policy",
     "name": "Arimac Vulnerability Disclosure Policy",
     "country_code": "LK",
@@ -146,6 +222,81 @@
       "en": "no recognition promised; security@invorg.com; demo subdomain; verify legitimacy as a production page first; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; security@invorg.com; subdomain demo; verifikasi legitimasi sebagai halaman produksi dulu; kanal temuan pasif"
     }
+  },
+  {
+    "id": "lk-kapruka",
+    "name": "Kapruka",
+    "country_code": "LK",
+    "category": "company",
+    "official_url": "https://www.kapruka.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "gayathri@kapruka.com",
+    "securitytxt_url": "https://www.kapruka.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kapruka.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sri Lankan e-commerce retailer. Its security.txt lists two named contacts (gayathri@kapruka.com and madushanka@kapruka.com) and asks for private disclosure until the issue is remediated; no policy page, reward or safe harbor is mentioned.",
+      "id": "Pengecer e-commerce Sri Lanka. security.txt-nya mencantumkan dua kontak (gayathri@kapruka.com dan madushanka@kapruka.com) dan meminta pengungkapan secara privat sampai masalah diperbaiki; tidak ada halaman kebijakan, hadiah, atau safe harbor yang disebutkan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "lk-moneta",
+    "name": "Moneta (FinTech Hive)",
+    "country_code": "LK",
+    "category": "company",
+    "official_url": "https://moneta.lk/",
+    "policy_url": "https://www.moneta.lk/security",
+    "contact_url": null,
+    "contact_email": "security@moneta.lk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moneta.lk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Responsible disclosure section on the security page of the Sri Lankan fintech. Reports go to security@moneta.lk, and the page asks researchers not to disclose publicly. No safe harbor statement and no reward is mentioned.",
+      "id": "Bagian responsible disclosure di halaman keamanan perusahaan fintech Sri Lanka ini. Laporan dikirim ke security@moneta.lk, dan halaman meminta peneliti untuk tidak mengungkapkan temuan secara publik. Tidak ada pernyataan safe harbor dan tidak ada imbalan yang disebutkan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "lk-pdasl",
@@ -407,5 +558,46 @@
       "en": "Sri Lankan software vendor SunDevs publishing a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified).",
       "id": "Vendor perangkat lunak SunDevs asal Sri Lanka yang menerbitkan kebijakan pengungkapan kerentanan. Tercatat di diodb sebagai full safe harbor (belum diverifikasi)."
     }
+  },
+  {
+    "id": "lk-tryso",
+    "name": "Tryso",
+    "country_code": "LK",
+    "category": "company",
+    "official_url": "https://tryso.lk/",
+    "policy_url": "https://tryso.lk/legal/lk/security",
+    "contact_url": null,
+    "contact_email": "security@tryso.lk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tryso.lk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "We will not pursue legal action against, or ask authorities to investigate, researchers who: test only against their own account and organization, or a test organization they created; do not access, modify or delete other customers' data, and stop and report immediately if they encounter it;",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Testing is limited to your own account and organization, or a test organization you create.",
+      "id": "Pengujian dibatasi pada akun dan organisasi Anda sendiri, atau organisasi uji yang Anda buat."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-published security and vulnerability disclosure policy for the Sri Lankan business software company. Email intake at security@tryso.lk. The page says it will not pursue legal action against researchers who follow its rules, but testing is limited to your own account or a test organization. No paid bounty, credit offered.",
+      "id": "Kebijakan keamanan dan pengungkapan kerentanan yang diterbitkan sendiri oleh perusahaan perangkat lunak bisnis Sri Lanka ini. Pelaporan lewat email security@tryso.lk. Halaman menyatakan tidak akan menempuh jalur hukum terhadap peneliti yang mengikuti aturannya, tetapi pengujian dibatasi pada akun Anda sendiri atau organisasi uji. Tidak ada bounty berbayar, kredit peneliti ditawarkan."
+    },
+    "program_type": "active"
   }
 ]
