@@ -4,6 +4,7 @@
     "name": "Devs Nepal / Gurkha SDOC Security Hall of Fame",
     "country_code": "NP",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://gurkha.sdoc.online/security/hall-of-fame",
     "policy_url": "https://gurkha.sdoc.online/security/hall-of-fame",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your research, we will not initiate or recommend any legal action against you.",
     "recognition": [
       "hall_of_fame",
       "leaderboard"
@@ -41,7 +42,8 @@
     "id": "np-ip-sewa",
     "name": "IP Sewa",
     "country_code": "NP",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://ipsewa.com/security",
     "policy_url": "https://ipsewa.com/security",
     "contact_url": null,
@@ -77,7 +79,8 @@
     "id": "np-madhesh-province",
     "name": "Madhesh Province",
     "country_code": "NP",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://p2.gov.np/.well-known/security.txt",
     "policy_url": "https://p2.gov.np/.well-known/security.txt",
     "contact_url": null,
@@ -114,7 +117,8 @@
     "id": "np-nagarik-app-helpdesk",
     "name": "Nagarik App helpdesk",
     "country_code": "NP",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://nagarikapp.gov.np/.well-known/security.txt",
     "policy_url": "https://nagarikapp.gov.np/.well-known/security.txt",
     "contact_url": null,
@@ -151,7 +155,8 @@
     "id": "np-national-cyber-security-center-ncsc-contact-channel",
     "name": "National Cyber Security Center (NCSC) contact channel",
     "country_code": "NP",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://ncsc.gov.np/contact-us/",
     "policy_url": "https://ncsc.gov.np/contact-us/",
     "contact_url": null,
@@ -185,47 +190,11 @@
     }
   },
   {
-    "id": "np-skillshikshya",
-    "name": "SkillShikshya",
-    "country_code": "NP",
-    "category": "company",
-    "official_url": "https://platform.encryptsec.com/programs/skillshikshya",
-    "policy_url": "https://platform.encryptsec.com/programs/skillshikshya",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "platform.encryptsec.com"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "token",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": {
-      "en": "credit + swag; 0-day median triage; 10 researchers, 3 reports",
-      "id": "kredit + swag; median triase 0 hari; 10 peneliti, 3 laporan"
-    }
-  },
-  {
     "id": "np-stockyatra",
     "name": "StockYatra",
     "country_code": "NP",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.stockyatra.com/legal/responsible-disclosure",
     "policy_url": "https://www.stockyatra.com/legal/responsible-disclosure",
     "contact_url": null,
@@ -240,7 +209,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue or support legal action against you for security research carried out in good faith that follows this policy. We consider such research to be authorised, and we will not treat it as a breach of our Acceptable Use Policy or Terms of Use.",
     "recognition": [
       "none"
     ],
@@ -262,6 +231,7 @@
     "name": "TechPSC",
     "country_code": "NP",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://techpsc.com/hall-of-fame/",
     "policy_url": "https://techpsc.com/hall-of-fame/",
     "contact_url": null,
@@ -298,6 +268,7 @@
     "name": "Yatra For Fun",
     "country_code": "NP",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://yatraforfun.com/security",
     "policy_url": "https://yatraforfun.com/security",
     "contact_url": null,
@@ -312,7 +283,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "When your research is conducted in good faith and stays within the Scope and Rules of Engagement above, Yatra will: Not pursue legal action against you under the Electronic Transactions Act, 2063 (2006), the Banking Offences and Punishment Act, 2064 (2008), or under any civil cause of action, including contract, trespass, or intellectual property.",
     "recognition": [
       "none"
     ],

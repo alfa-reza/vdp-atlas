@@ -4,6 +4,7 @@
     "name": "CERT-EE / RIA",
     "country_code": "EE",
     "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
     "policy_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
     "contact_url": null,
@@ -37,46 +38,11 @@
     }
   },
   {
-    "id": "ee-omnios-vultax",
-    "name": "OmniOS / VulTax",
-    "country_code": "EE",
-    "category": "company",
-    "official_url": "https://bugbounty.fyi/programs/vultax-com",
-    "policy_url": "https://bugbounty.fyi/programs/vultax-com",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bugbounty.fyi"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you follow the rules below, we will not pursue legal action against you, and we will say so in writing to anyone who asks.",
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "VulTax bug bounty program featuring explicit safe harbor terms and researcher thanks.",
-      "id": "Program bug bounty VulTax yang menampilkan ketentuan safe harbor eksplisit dan ucapan terima kasih."
-    }
-  },
-  {
     "id": "ee-bigbank",
     "name": "Bigbank",
     "country_code": "EE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://ca.bigbank.eu/security",
     "policy_url": "https://ca.bigbank.eu/security",
     "contact_url": null,

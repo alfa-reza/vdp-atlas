@@ -2,34 +2,54 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**5 active VDPs/bounties** · **4 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (1)](#universities--institutions-1)
+
+## Subnational governments (3)
+
+### Passive reporting channels (3)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Aalborg Kommune**](https://www.aalborg.dk/.well-known/security.txt) (`sikkerhed@aalborg.dk`, EN/DA) - Contact addresses sikkerhed@aalborg.dk and security@aalborg.dk. No published policy or testing rules in the file.
+- [**Københavns Kommune**](https://www.kk.dk/.well-known/security.txt) (`security@kk.dk`, EN) - City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.
+- [**Lolland Kommune**](https://www.lolland.dk/.well-known/security.txt) (EN/DA) - security.txt says it is for "security findings only" and warns vendors that sales mail will be marked spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." No testing permission or safe-harbor language; expires 2026-12-31.
 
 ## Companies & platforms (5)
 
 - [**Danske Bank**](https://danskebank.com/responsible-disclosure) · `soc_itops@danskebank.com` · **Safe harbor:** Unknown
   Danish bank with a responsible disclosure policy.
 
-- [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · **Safe harbor:** None · EN
+- [**DFDS**](https://www.dfds.com/en/legal/responsible-disclosure-policy) · `security@dfds.com` · **Safe harbor:** None · EN
   No HoF promised; request written credit; coordinated disclosure welcomed; response ≤5 workdays, triage ≤15; ask permission before active testing; high-intensity scanning banned.
 
 - [**Enkelt Overblik**](https://enkeltoverblik.dk/security) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/DA
   Name/alias credit after fix on request; good-faith research under the policy is treated as authorized (no civil action, no police referral by Enkelt Overblik); ack ≤3 workdays, assessment ≤10, 90-day embargo; housing-association platform (not a kommune); ask for a test account in the first message; scanner output without CIA impact rejected.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you follow this policy in good faith, we will treat your research as authorised by Enkelt Overblik. We will not bring a civil claim against you for that research, and we will not ask the police or a prosecutor to pursue you for it."
+
+  </details>
 
 - [**Punktum dk - .dk registry**](https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl) · `disclosure@punktum.dk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · DA
   Name credit on request in an agreed publication; reply ≤1 workday, investigation result ≤5 workdays, fix always ≤3 months; page is Danish only; English acceptance not stated in writing.
 
-- [**Saxo Bank / Saxo Group**](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+- [**Saxo Bank / Saxo Group**](https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy) · `security@saxobank.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame for first reporter triggering a fix; confirmation ≤72h, patch target ≤90 days; Simulation SaxoInvestor/Trader/OpenAPI in scope; test trading/API flows without real funds; scanner results not accepted.
+  <details><summary>Safe harbor quote</summary>
 
-## Passive reporting channels (4)
+  - **Safe harbor quote:** "Not pursue or support any legal action related to your research"
+
+  </details>
+
+## Universities & institutions (1)
+
+### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Aalborg Kommune**](https://www.aalborg.dk/.well-known/security.txt) (`sikkerhed@aalborg.dk`, EN/DA) - Contact addresses sikkerhed@aalborg.dk and security@aalborg.dk. No published policy or testing rules in the file.
 - [**Aarhus University**](https://au.dk/.well-known/security.txt) (`security@au.dk`, EN/DA) - Contact security@au.dk and the @aarhusunicyber X account; expires 2027-11-24. Contact channel only; the university's "Report security breach" page is incident guidance, not a testing program.
-- [**Københavns Kommune**](https://www.kk.dk/.well-known/security.txt) (`security@kk.dk`, EN) - City of Copenhagen publishes security@kk.dk and a borger.dk reporting form. An independent scan (2026-11-26) found no coordinated vulnerability disclosure policy on the domain; treat as a contact channel only.
-- [**Lolland Kommune**](https://www.lolland.dk/.well-known/security.txt) (EN/DA) - security.txt says it is for "security findings only" and warns vendors that sales mail will be marked spam. "Lolland Kommune does not have a bug bounty/reward program and will therefore not offer paid bug/security rewards. We might however offer a token of our appreciation..." No testing permission or safe-harbor language; expires 2026-12-31.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

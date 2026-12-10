@@ -2,9 +2,11 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**0 active VDPs/bounties** · **3 passive channels** · [Passive reporting channels (3)](#passive-reporting-channels-3)
+**0 active VDPs/bounties** · **3 passive channels** · [National government (3)](#national-government-3)
 
-## Passive reporting channels (3)
+## National government (3)
+
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.

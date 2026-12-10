@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**2 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (1)](#companies--platforms-1)
 
 ## National government (2)
 
@@ -17,7 +17,9 @@
 - [**GOVCERT.LU**](https://govcert.lu/report/) · `soc@govcert.etat.lu` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. National CVD contact under Responsible Disclosure Policy POL-226: report via the Report Assistant (anonymous possible) or PGP email to soc@govcert.etat.lu; opt-in Hall of Fame after fix or 90-day grace period; no safe harbor stated; read live policy before testing.
 
-## Passive reporting channels (1)
+## Companies & platforms (1)
+
+### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.

@@ -3,7 +3,8 @@
     "id": "ci-ci-cert-anssi",
     "name": "CI-CERT / ANSSI",
     "country_code": "CI",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://signalement.anssi.gouv.ci/",
     "policy_url": "https://signalement.anssi.gouv.ci/",
     "contact_url": null,
@@ -40,6 +41,7 @@
     "name": "CLINIK Africa Responsible Disclosure",
     "country_code": "CI",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://clinik.africa/legal/responsible-disclosure",
     "policy_url": "https://clinik.africa/legal/responsible-disclosure",
     "contact_url": null,
@@ -54,7 +56,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Pas de poursuites judiciaires contre les chercheurs respectant ce processus (Safe Harbor)",
     "recognition": [
       "hall_of_fame"
     ],
@@ -77,6 +79,7 @@
     "name": "Inopay Responsible Disclosure",
     "country_code": "CI",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://getinopay.com/fr/legal/responsible-disclosure",
     "policy_url": "https://getinopay.com/fr/legal/responsible-disclosure",
     "contact_url": null,
@@ -91,7 +94,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Vous êtes autorisé à tester sur la sandbox publique et les domaines getinopay.com / api.getinopay.com / app.getinopay.com, sans extraire de données réelles ni perturber le service.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -113,7 +116,8 @@
     "id": "ci-jelogo",
     "name": "JELOGO",
     "country_code": "CI",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://www.jelogo.net/securite.html",
     "policy_url": "https://www.jelogo.net/securite.html",
     "contact_url": null,

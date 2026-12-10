@@ -2,31 +2,27 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**33 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (12)](#pemerintah-daerah-12) · [Perusahaan & platform (18)](#perusahaan--platform-18) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**30 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (20)](#perusahaan--platform-20) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (2)
-
-- [**ASD/ACSC**](https://www.cyber.gov.au/report-a-vulnerability) · **Safe harbor:** Tidak ada · EN
-  Intake CVD formal ASD: formulir "Report a vulnerability" di cyber.gov.au menerima kerentanan sistem/produk Australia berdampak tinggi yang belum diketahui vendor (scope produk/sistem; bukan lisensi umum menguji sistem pemerintah; agency menjalankan VDP mereka sendiri di bawah kerangka ini); tanpa kredit publik dijanjikan.
 
 - [**Department of Health, Disability and Ageing**](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kebijakan disclosure tersendiri di bawah kerangka ACSC: akses sah dengan itikad baik, tanpa eksploitasi/exfiltration; kredit penemu terbukti (daftar 30+ nama); laporan via formulir ASD/ACSC; ⚠️ layanan kredit publik kesehatan; PoC minimal.
 
-## Pemerintah daerah (12)
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**ASD/ACSC**](https://www.cyber.gov.au/report-a-vulnerability) (EN) - Intake CVD formal ASD: formulir "Report a vulnerability" di cyber.gov.au menerima kerentanan sistem/produk Australia berdampak tinggi yang belum diketahui vendor (scope produk/sistem; bukan lisensi umum menguji sistem pemerintah; agency menjalankan VDP mereka sendiri di bawah kerangka ini); tanpa kredit publik dijanjikan.
+
+## Pemerintah daerah (10)
 
 - [**ACT Government VDP**](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor.
 
 - [**CEnet Limited**](https://cenet.catholic.edu.au/vulnerabilitydisclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Pengakuan dijanjikan, daftar kosong; email izin dulu.
-
-- [**NSW / Service NSW**](https://bugcrowd.com/engagements/service-nsw-vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
-  VDP platform Bugcrowd dengan ketentuan safe harbor eksplisit Bugcrowd dan pengakuan Hall of Fame.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "Bugcrowd engagement lists 'Safe harbor' badge and scope for Service NSW VDP."
-
-  </details>
 
 - [**Queensland**](https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Tanpa tindakan hukum untuk riset good-faith yang patuh; kontak ≤3 hari kerja.
@@ -38,9 +34,6 @@
   - **Kutipan safe harbor:** "We will not take legal action against security researchers acting in good faith in relation to the discovery and reporting of a potential security vulnerability."
 
   </details>
-
-- [**RMIT University**](https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
-  VDP Bugcrowd Universitas RMIT tercatat dengan safe harbor parsial di bugbounty.fyi; ketentuan Bugcrowd langsung perlu diperiksa.
 
 - [**South Australia**](https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Kebijakan v1.1 (Nov 2025); tanpa SLA.
@@ -65,16 +58,26 @@
 - [**Western Australia - DTMI Transport**](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit penemu; ack ≤5 hari; scope transportasi luas.
 
-## Perusahaan & platform (18)
+## Perusahaan & platform (20)
 
 - [**Ausgrid**](https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · EN
   Operator distribusi listrik (NSW). Akses fisik, eksfiltrasi data, social engineering dan DoS dilarang. Karyawan dan kontraktor yang terlibat dikecualikan. Tanpa batas peserta untuk publik.
 
 - [**Aussie Broadband**](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Hall of Fame (2 nama); eksplisit tanpa kompensasi moneter.
+  <details><summary>Kutipan safe harbor</summary>
 
-- [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+  - **Kutipan safe harbor:** "We won’t take legal action if: You follow this policy; You avoid unauthorised access; You act in good faith; You stop testing once a vulnerability is confirmed"
+
+  </details>
+
+- [**Australia Post**](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) · `security@auspost.com.au` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Pengakuan publik di halaman resmi (daftar tampak kosong; verifikasi live); kontak awal ≤72 jam; scanner otomatis dilarang dan laporan scanner ditolak; hanya akun sendiri.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "To encourage responsible disclosure, we will not take legal action against security researchers in relation to the discovery and reporting of a potential security vulnerability. This is provided that all such potential security vulnerabilities are discovered and reported strictly in accordance with this Responsible Disclosure Program."
+
+  </details>
 
 - [**BankSA**](https://www.banksa.com.au/online-services/security-centre/responsible-disclosure) · `vulnerability@banksa.com.au` · **Safe harbor:** Belum diketahui
   Bank Australia (grup Westpac) dengan halaman pengungkapan yang bertanggung jawab.
@@ -104,11 +107,16 @@
 
 - [**Heidi Health**](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Imbalan:** Imbalan opsional · EN
   Platform kesehatan/AI medical scribe. Termasuk lingkup: prompt injection dan manipulasi model AI, persistensi AI. Target triase 5 hari kerja, pengungkapan terkoordinasi maksimal 90 hari. Tanpa batas peserta.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Heidi Health will not pursue civil or criminal action, and will not refer matters to law enforcement, against any individual who:"
+
+  </details>
 
 - [**Myob**](https://www.myob.com/au/about/security/report-security-vulnerability) · `securityteam@myob.com` · **Safe harbor:** Belum diketahui
   MYOB adalah penyedia perangkat lunak bisnis Australia yang menerbitkan panduan pelaporan kerentanan.
 
-- [**OpenBook Clinical**](https://www.openbookclinical.com.au/security/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+- [**OpenBook Clinical**](https://www.openbookclinical.com.au/security/vulnerability-disclosure) · `enquiries@openbookclinical.com.au` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   VDP OpenBook Clinical yang menawarkan safe harbor dan pengakuan Hall of Fame.
   <details><summary>Kutipan safe harbor</summary>
 
@@ -119,7 +127,7 @@
 - [**Oz Lotteries**](https://jumbointeractive.com/security-reporting) · **Safe harbor:** Belum diketahui
   Operator lotere digital Australia Jumbo Interactive dengan halaman pelaporan keamanan.
 
-- [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+- [**Shell Energy Powershop**](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) · `security@shellenergy.com.au` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Pengakuan publik kasus per kasus, tanpa reward; target ack ≤3 hari kerja; minta konfirmasi tertulis sebelum uji aktif; scanning otomatis agresif dilarang.
 
 - [**St. George**](https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure) · `vulnerability@stgeorge.com.au` · **Safe harbor:** Belum diketahui
@@ -137,18 +145,24 @@
 
   </details>
 
-## Universitas & institusi (1)
-
-- [**Museum of Australian Democracy**](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
-  Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta.
-
-## Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Cricket Australia**](https://www.cricket.com.au/vulnerability-disclosure-program) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Register pengakuan publik (38 nama, peneliti internasional terbukti); program tidak mengizinkan pengujian aktif; laporkan temuan insidental saja atau minta izin tertulis dulu; ack ≤5 hari kerja.
 - [**Education Services Australia**](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) (EN) - Temuan non-invasif saja; tidak ada safe harbor formal.
+
+## Universitas & institusi (2)
+
+- [**Museum of Australian Democracy**](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta.
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
 - [**Macquarie University**](https://policies.mq.edu.au/document/view.php?id=414) (EN) - Izin dulu.
 
 ---

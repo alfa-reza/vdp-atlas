@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**82 VDP & bounty aktif** · **26 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (27)](#pemerintah-daerah-27) · [Perusahaan & platform (47)](#perusahaan--platform-47) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (26)](#kontak-pelaporan-pasif-26)
+**81 VDP & bounty aktif** · **27 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (50)](#pemerintah-daerah-50) · [Perusahaan & platform (48)](#perusahaan--platform-48) · [Universitas & institusi (2)](#universitas--institusi-2) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
-## Pemerintah pusat (6)
+## Pemerintah pusat (7)
 
 - [**GC3 / NCSC Government Vulnerability Reporting Service**](https://vulnerability-reporting.service.security.gov.uk/) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Halaman acknowledgement atas permintaan; jalur se-UK yang meneruskan laporan ke pemilik sistem pemerintah lain atas nama peneliti; jalur resmi untuk temuan situs parish/town council dan badan publik kecil; respons ≤5 hari kerja, triase ≤10 hari kerja; layanan pelaporan murni; temuan pasif saja, tanpa otorisasi pengujian.
@@ -29,12 +29,19 @@
 
   </details>
 
-## Pemerintah daerah (27)
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Pengakuan profil HackerOne.
+
+## Pemerintah daerah (50)
 
 - [**ACE Learning - multi-academy trust**](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) · `security@ace-learning.org.uk` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
-  Ucapan terima kasih publik atas permintaan setelah perbaikan; laporan itikad baik sesuai kebijakan "tidak akan menempuh tindakan hukum atau merujuk Anda ke polisi", tetapi pengujian aktif/penetration testing butuh izin tertulis di muka; temuan pasif adalah jalur aman; tanda terima ≤5 hari kerja, triase ≤10, target perbaikan ≤90 hari; trust kecil (3 situs); data pupil = safeguarding; berhenti dan lapor segera.
+  Ucapan terima kasih publik atas permintaan setelah perbaikan; laporan itikad baik sesuai kebijakan "tidak akan menempuh tindakan hukum atau merujuk Anda ke polisi", tetapi pengujian aktif/penetration testing butuh izin tertulis di muka; temuan pasif adalah jalur aman; tanda terima ≤5 hari kerja, triase ≤10, target perbaikan ≤90 hari; trust kecil (3 situs); data pupil = safeguarding; berhenti dan lapor segera. **Batasan:** Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik.
 
-- [**Brunel University London**](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+- [**Brunel University London**](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) · `vulnerability@brunel.ac.uk` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF intranet (kredit publik lemah); respons 5 hari kerja.
 
 - [**Calderdale Council**](https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy) · `ithelpdesk@calderdale.gov.uk` · **Safe harbor:** Tidak ada · EN
@@ -43,7 +50,7 @@
 - [**Christleton Parish Council**](https://christleton-pc.gov.uk/vulnerability-disclosure-policy/) · `clerk@christleton-pc.gov.uk` · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Dewan paroki lokal kecil; SLA 10/10 hari; konfirmasi email laporan via clerk@christleton-pc.gov.uk.
 
-- [**Coventry City Council**](https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print) · **Safe harbor:** Tidak ada · EN
+- [**Coventry City Council**](https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print) · `vulnerability@coventry.gov.uk` · **Safe harbor:** Tidak ada · EN
   Menyambut temuan non-eksploitatif (header keamanan, TLS lemah); paling ramah pemula.
 
 - [**Dartmoor National Park Authority**](https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy) · `dataprotectionofficer@dartmoor.gov.uk` · **Safe harbor:** Tidak ada · EN
@@ -92,6 +99,11 @@
 
 - [**Scottish Public Pensions Agency**](https://pensions.gov.scot/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · EN
   Terbuka untuk peneliti internasional. Acknowledgement tercepat (24 jam kerja); agensi kecil.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "The Scottish Government affirms that it will not seek prosecution of any security researcher who reports any security vulnerability on an Scottish Government service or system, where the researcher has acted in good faith and in accordance with this disclosure policy."
+
+  </details>
 
 - [**Senedd / Welsh Parliament**](https://senedd.wales/vulnerability-reporting) · **Safe harbor:** Parsial · EN
   Terbuka untuk peneliti internasional. HackerOne; SLA 5/10 hari.
@@ -99,16 +111,13 @@
 - [**Sheffield Children's NHS Foundation Trust**](https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Disclosure terkoordinasi setelah perbaikan, tanpa Hall of Fame yang dinyatakan; kebijakan trust sendiri; laporan exploitable via HackerOne, respons ≤5 hari kerja, asesmen ≤10; ⚠️ data kesehatan anak; PoC minimal, jangan akses data pasien.
 
-- [**UK Parliament**](https://www.parliament.uk/.well-known/security.txt) · **Safe harbor:** Tidak ada · EN
-  Terbuka untuk peneliti internasional. Formulir HackerOne di seluruh *.parliament.uk; syarat di formulir; baca sebelum menguji.
-
-- [**University of Chichester**](https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/) · **Safe harbor:** Tidak ada · EN
+- [**University of Chichester**](https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/) · `SecOps@chi.ac.uk` · **Safe harbor:** Tidak ada · EN
   VDP universitas dengan ketentuan pengungkapan bertanggung jawab tetapi tanpa janji non-penuntutan atau safe harbor.
 
-- [**University of Sheffield**](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+- [**University of Sheffield**](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) · `info-security@sheffield.ac.uk` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Kredit publik (37 nama); ack ≤5 hari kerja; ⚠️ scanner otomatis dilarang; berhenti setelah vuln pertama.
 
-- [**University of York**](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+- [**University of York**](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) · `cert@york.ac.uk` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   VDP universitas dengan safe harbor eksplisit dan hall of fame.
   <details><summary>Kutipan safe harbor</summary>
 
@@ -122,7 +131,37 @@
 - [**West Suffolk Council**](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) · `cyber.security@westsuffolk.gov.uk` · **Safe harbor:** Parsial · EN
   Terbuka untuk peneliti internasional. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 hari.
 
-## Perusahaan & platform (47)
+### Kontak pelaporan pasif (24)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Argyll and Bute Council**](https://argyll-bute.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt tersegar saat pengecekan (diperbarui 2026-12-04, kedaluwarsa 2027-03-04) via BigBlueDoor; council Skotlandia kepulauan/pesisir barat.
+- [**Barnsley Hospital NHS Foundation Trust**](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC; ⚠️ data kesehatan.
+- [**Causeway Coast and Glens Borough Council**](https://causewaycoastandglens.gov.uk/.well-known/security.txt) (EN) - Kontak security.txt hanya untuk temuan insidental.
+- [**City of Wolverhampton Council**](https://www.wolverhampton.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
+- [**City of York Council**](https://www.york.gov.uk/security) (EN) - Saluran pelaporan pasif tanpa izin pengujian aktif.
+- [**Derby City Council**](https://www.derby.gov.uk/.well-known/security.txt) (`security@derby.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
+- [**Epping Forest District Council**](https://www.eppingforestdc.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
+- [**Erewash Borough Council**](https://www.erewash.gov.uk/.well-known/security.txt) (`cybersecurity@erewash.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
+- [**Essex County Council**](https://www.essex.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt via BigBlueDoor, berlaku s.d. 2027-02-21; county besar; perhatian relatif lebih tinggi, tetap tanpa reward.
+- [**Harlow District Council**](https://www.harlow.gov.uk/.well-known/security.txt) (`it.security@harlow.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
+- [**Islington Council**](https://www.islington.gov.uk/.well-known/security.txt) (`cybersecurity@islington.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
+- [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
+- [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif.
+- [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
+- [**Sheffield City Council**](https://www.sheffield.gov.uk/.well-known/security.txt) (`security@sheffield.gov.uk`, EN) - Terbuka untuk peneliti internasional. Website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC.
+- [**Somerset Council**](https://www.somerset.gov.uk/.well-known/security.txt) (`cybersecurity@somerset.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
+- [**South Kesteven District Council**](https://www.southkesteven.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
+- [**South Staffordshire Council**](https://www.sstaffs.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah.
+- [**UK Parliament**](https://www.parliament.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Formulir HackerOne di seluruh *.parliament.uk; syarat di formulir; baca sebelum menguji.
+- [**Vale of White Horse District Council**](https://www.whitehorsedc.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
+- [**Wealden District Council**](https://wealden.gov.uk/.well-known/security.txt) (`security@wealden.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
+- [**West Yorkshire Fire & Rescue Service**](https://www.westyorksfire.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); layanan pemadam kebakaran terverifikasi (via BigBlueDoor); security.txt tanpa field Expires/Last-Updated.
+- [**Westminster City Council**](https://www.westminster.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via agensi web Big Blue Door; baseline NCSC.
+- [**Worcestershire County Council**](https://www.worcestershire.gov.uk/.well-known/security.txt) (`cybersecurity@worcestershire.gov.uk`, EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21.
+
+## Perusahaan & platform (48)
 
 - [**AGS Airports**](https://www.agsairports.co.uk/report-a-vulnerability/) · **Safe harbor:** Parsial · EN
   Operator bandara Aberdeen, Glasgow, Southampton; respons 5 hari kerja, triase 10 hari; tanpa DoS, tanpa laporan TLS/header, tanpa tuntutan kompensasi. Tidak ada batas peserta.
@@ -180,7 +219,7 @@
 - [**Elive**](https://elvie.com/pages/security) · `security@elvie.com` · **Safe harbor:** Belum diketahui
   Elvie, perusahaan femtech asal London, menerbitkan kebijakan pengungkapan kerentanan yang sah. Tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)
 
-- [**EMBL-EBI**](https://www.ebi.ac.uk/security/) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
+- [**EMBL-EBI**](https://www.ebi.ac.uk/security/) · `csirt@ebi.ac.uk` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Hall of Fame aktif dengan tautan LinkedIn/GitHub (peneliti Indonesia terbukti); ack ≤3 hari kerja; permukaan bioinformatika luas; hapus data terambil ≤1 bulan setelah resolusi.
 
 - [**Global**](https://global.com/bug-bounty-policy/) · `bugbounty@global.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
@@ -231,7 +270,7 @@
 
   </details>
 
-- [**National Farmers' Union / NFU**](https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/) · **Safe harbor:** Tidak ada · EN
+- [**National Farmers' Union / NFU**](https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/) · `itsupport@nfu.org.uk` · **Safe harbor:** Tidak ada · EN
   VDP perusahaan dengan panduan pengungkapan, tanpa safe harbor eksplisit atau komitmen non-penuntutan.
 
 - [**News UK**](https://www.news.co.uk/vulnerability-disclosure/) · `responsible-disclosure@news.co.uk` · **Safe harbor:** Belum diketahui
@@ -300,6 +339,13 @@
 
   </details>
 
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live.
+
 ## Universitas & institusi (2)
 
 - [**Bournemouth University BU-CERT**](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) · `cert@bournemouth.ac.uk` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
@@ -307,38 +353,20 @@
 
 - [**The Alan Turing Institute**](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Cakupan: situs, sistem, dan layanan milik Institute (platform pihak ketiga dikecualikan). "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy." Konfirmasi penerimaan dalam 7 hari kerja; tanpa NDA; tanpa bug bounty. Pengakuan publik dengan persetujuan.
+  <details><summary>Kutipan safe harbor</summary>
 
-## Kontak pelaporan pasif (26)
+  - **Kutipan safe harbor:** "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy."
+
+  </details>
+
+## Open-source & infrastruktur (1)
+
+### Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Argyll and Bute Council**](https://argyll-bute.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt tersegar saat pengecekan (diperbarui 2026-12-04, kedaluwarsa 2027-03-04) via BigBlueDoor; council Skotlandia kepulauan/pesisir barat.
-- [**Barnsley Hospital NHS Foundation Trust**](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC; ⚠️ data kesehatan.
-- [**Causeway Coast and Glens Borough Council**](https://causewaycoastandglens.gov.uk/.well-known/security.txt) (EN) - Kontak security.txt hanya untuk temuan insidental.
-- [**City of Wolverhampton Council**](https://www.wolverhampton.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
-- [**City of York Council**](https://www.york.gov.uk/security) (EN) - Saluran pelaporan pasif tanpa izin pengujian aktif.
-- [**Derby City Council**](https://www.derby.gov.uk/.well-known/security.txt) (`security@derby.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
-- [**Epping Forest District Council**](https://www.eppingforestdc.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
-- [**Erewash Borough Council**](https://www.erewash.gov.uk/.well-known/security.txt) (`cybersecurity@erewash.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
-- [**Essex County Council**](https://www.essex.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt via BigBlueDoor, berlaku s.d. 2027-02-21; county besar; perhatian relatif lebih tinggi, tetap tanpa reward.
-- [**Harlow District Council**](https://www.harlow.gov.uk/.well-known/security.txt) (`it.security@harlow.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
-- [**Islington Council**](https://www.islington.gov.uk/.well-known/security.txt) (`cybersecurity@islington.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
 - [**Jamieweb**](https://www.jamieweb.net/contact/) (`security@jamieweb.net`) - Jamieweb adalah situs pribadi bertema keamanan yang hanya menyediakan halaman kontak dan email keamanan sebagai saluran pengungkapan.
-- [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
-- [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif.
-- [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live.
-- [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Pengakuan profil HackerOne.
-- [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
-- [**Sheffield City Council**](https://www.sheffield.gov.uk/.well-known/security.txt) (`security@sheffield.gov.uk`, EN) - Terbuka untuk peneliti internasional. Website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC.
-- [**Somerset Council**](https://www.somerset.gov.uk/.well-known/security.txt) (`cybersecurity@somerset.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
-- [**South Kesteven District Council**](https://www.southkesteven.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
-- [**South Staffordshire Council**](https://www.sstaffs.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah.
-- [**Vale of White Horse District Council**](https://www.whitehorsedc.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
-- [**Wealden District Council**](https://wealden.gov.uk/.well-known/security.txt) (`security@wealden.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
-- [**West Yorkshire Fire & Rescue Service**](https://www.westyorksfire.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); layanan pemadam kebakaran terverifikasi (via BigBlueDoor); security.txt tanpa field Expires/Last-Updated.
-- [**Westminster City Council**](https://www.westminster.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via agensi web Big Blue Door; baseline NCSC.
-- [**Worcestershire County Council**](https://www.worcestershire.gov.uk/.well-known/security.txt) (`cybersecurity@worcestershire.gov.uk`, EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

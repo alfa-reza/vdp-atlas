@@ -2,11 +2,11 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (2)](#subnational-governments-2) · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (2)](#passive-reporting-channels-2)
+**4 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (2)](#subnational-governments-2) · [Universities & institutions (3)](#universities--institutions-3)
 
 ## National government (1)
 
-- [**CERT Polska CVD**](https://cert.pl/en/cvd) · **Safe harbor:** None · **Recognition:** CVE credit · EN/PL
+- [**CERT Polska CVD**](https://cert.pl/en/cvd) · `cvd@cert.pl` · **Safe harbor:** None · **Recognition:** CVE credit · EN/PL
   Coordination; CVE possible for multi-system software.
 
 ## Subnational governments (2)
@@ -19,15 +19,15 @@
 
   </details>
 
-- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · `security@uzc.edu.pl` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Acknowledgment publishable with consent; very new institution.
 
-## Universities & institutions (1)
+## Universities & institutions (3)
 
 - [**Poznań University of Technology: hackPP**](https://hackpp.put.poznan.pl/) · `hackpp@put.poznan.pl` · **Safe harbor:** Partial · **Recognition:** Hall of Fame · **Reward:** Discretionary reward · EN
   "Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!" Rewards are risk-based; a 3-month internship is offered to PUT students for serious bugs. First reporter only; testing limited to PUT systems/domains; DoS, social engineering, brute force and data extraction prohibited; no public disclosure without approval. Reports to hackpp@put.poznan.pl (24/7)
 
-## Passive reporting channels (2)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.

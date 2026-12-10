@@ -4,6 +4,7 @@
     "name": "Bankart",
     "country_code": "SI",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.bankart.si/responsible-disclosure",
     "policy_url": "https://www.bankart.si/responsible-disclosure",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Zoper raziskovalce, ki ravnajo v dobri veri in v skladu s politiko, ne bomo sprožili pravnih postopkov niti podpirali uveljavljanja kakršnih koli pravnih sredstev.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -28,7 +29,11 @@
       "SL",
       "EN"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "All security testing must be communicated to the security team in advance and approved in writing (responsible-disclosure@bankart.si); only passive or accidental discoveries may be reported without prior notice",
+      "id": "Semua pengujian keamanan harus dikomunikasikan kepada tim keamanan terlebih dahulu dan disetujui secara tertulis (responsible-disclosure@bankart.si); hanya temuan pasif atau tidak sengaja yang boleh dilaporkan tanpa pemberitahuan awal"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {

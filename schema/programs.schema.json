@@ -10,6 +10,7 @@
       "name",
       "country_code",
       "category",
+      "program_type",
       "official_url",
       "channels",
       "safe_harbor",
@@ -39,8 +40,14 @@
           "subnational_government",
           "company",
           "university",
-          "open_source",
-          "passive_channel"
+          "open_source"
+        ]
+      },
+      "program_type": {
+        "type": "string",
+        "enum": [
+          "active",
+          "passive"
         ]
       },
       "official_url": {
@@ -109,11 +116,6 @@
             "email",
             "form",
             "portal",
-            "hackerone",
-            "bugcrowd",
-            "intigriti",
-            "yeswehack",
-            "hackenproof",
             "security_txt",
             "cert",
             "other",

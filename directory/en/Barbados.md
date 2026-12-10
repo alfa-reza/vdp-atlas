@@ -2,14 +2,11 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**1 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (1)](#companies--platforms-1) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**0 active VDPs/bounties** · **4 passive channels** · [National government (4)](#national-government-4)
 
-## Companies & platforms (1)
+## National government (4)
 
-- [**CIBC VDP / FirstCaribbean FCIB**](https://bugcrowd.com/engagements/cibc-vdp) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
-  Open to international researchers. Bugcrowd profile credit only, public disclosure prohibited; unauthenticated Bugcrowd VDP incl. FirstCaribbean (FCIB) Caribbean assets; check the Bugcrowd safe-harbor badge live before testing.
-
-## Passive reporting channels (4)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.

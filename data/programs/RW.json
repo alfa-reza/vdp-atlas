@@ -4,10 +4,11 @@
     "name": "CMU-Africa",
     "country_code": "RW",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.cmu.edu/computing/safe/report-concerns/index.html",
     "policy_url": "https://www.cmu.edu/computing/safe/report-concerns/index.html",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "iso-ir@andrew.cmu.edu",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -15,7 +16,7 @@
       "cmu.edu"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "CMU will not pursue legal action against researchers who act in good faith and follow the CVD guidelines.",
@@ -39,7 +40,8 @@
     "id": "rw-rw-csirt",
     "name": "Rw-CSIRT",
     "country_code": "RW",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://cyber.gov.rw",
     "policy_url": "https://cyber.gov.rw",
     "contact_url": null,

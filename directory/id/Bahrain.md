@@ -2,7 +2,16 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+
+## Pemerintah pusat (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Capital & Muharraq via NCSC-BH**](https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html) (`cert@ncsc.gov.bh`, AR/EN) - Temuan pasif saja; dewan Utara/Selatan dan lembaga rute yang sama; VOC stc Bahrain khusus bisnis (watchlist, bukan program publik)
 
 ## Perusahaan & platform (2)
 
@@ -11,13 +20,6 @@
 
 - [**Sirati**](https://security.sirati.bh/) · `security@sirati.bh` · **Safe harbor:** Tidak ada · EN
   Sirati, perusahaan AI enterprise asal Bahrain, menjalankan portal keamanan di security.sirati.bh dengan formulir pelaporan kerentanan, saluran terenkripsi, dan sistem pelacakan bug. Peneliti juga dapat mengirim email ke security@sirati.bh. Portal tersebut tidak menerbitkan ketentuan safe harbor, hadiah, atau pengakuan.
-
-## Kontak pelaporan pasif (1)
-
-> [!WARNING]
-> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
-
-- [**Capital & Muharraq via NCSC-BH**](https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html) (`cert@ncsc.gov.bh`, AR/EN) - Temuan pasif saja; dewan Utara/Selatan dan lembaga rute yang sama; VOC stc Bahrain khusus bisnis (watchlist, bukan program publik)
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

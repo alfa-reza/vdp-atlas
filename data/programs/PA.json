@@ -3,7 +3,8 @@
     "id": "pa-csirt-panam",
     "name": "CSIRT-Panamá",
     "country_code": "PA",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://cert.pa/",
     "policy_url": "https://cert.pa/",
     "contact_url": null,
@@ -40,6 +41,7 @@
     "name": "MGPanel",
     "country_code": "PA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.mgpanel.co/seguridad",
     "policy_url": "https://www.mgpanel.co/seguridad",
     "contact_url": null,
@@ -54,7 +56,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Si usted actúa de buena fe, respeta el alcance y las reglas de prueba de esta política, y nos da un plazo razonable para corregir antes de divulgar, consideraremos su investigación como autorizada y no iniciaremos ni apoyaremos acciones legales en su contra por ella.",
     "recognition": [
       "none"
     ],

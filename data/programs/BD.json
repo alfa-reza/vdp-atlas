@@ -4,6 +4,7 @@
     "name": "AIHR BD",
     "country_code": "BD",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://aihrbd.com/vulnerability-disclosure",
     "policy_url": "https://aihrbd.com/vulnerability-disclosure",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Research conducted in accordance with this policy is considered authorised. We will not pursue or support any legal action related to good-faith research, and we will work to make sure you are not penalised by anti-hacking laws or our Terms of Service for activity that complies with these rules.",
     "recognition": [
       "hall_of_fame",
       "thanks"
@@ -41,6 +42,7 @@
     "name": "BangladeshExport.com",
     "country_code": "BD",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://bangladeshexport.com/vdp",
     "policy_url": "https://bangladeshexport.com/vdp",
     "contact_url": null,
@@ -55,7 +57,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who:",
     "recognition": [
       "hall_of_fame"
     ],
@@ -76,7 +78,8 @@
     "id": "bd-bgd-e-gov-cirt-incident-reporting",
     "name": "BGD e-GOV CIRT incident reporting",
     "country_code": "BD",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://cirt.gov.bd/report-incident",
     "policy_url": "https://cirt.gov.bd/report-incident",
     "contact_url": null,
@@ -114,6 +117,7 @@
     "name": "civic.bd Vulnerability Disclosure Policy",
     "country_code": "BD",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://civic.bd/legal/vdp",
     "policy_url": "https://civic.bd/legal/vdp",
     "contact_url": null,
@@ -128,7 +132,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your research, we will not pursue legal action.",
     "recognition": [
       "none"
     ],
@@ -150,7 +154,8 @@
     "id": "bd-gems-gov-bd",
     "name": "gems.gov.bd",
     "country_code": "BD",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://gems.gov.bd/.well-known/security.txt",
     "policy_url": "https://gems.gov.bd/.well-known/security.txt",
     "contact_url": null,
@@ -183,84 +188,11 @@
     }
   },
   {
-    "id": "bd-khulna-university",
-    "name": "Khulna University",
-    "country_code": "BD",
-    "category": "company",
-    "official_url": "https://hackzar.com/programs/khulna-university",
-    "policy_url": "https://hackzar.com/programs/khulna-university",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hackzar.com"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "HoF; 48 reports; 50% accept rate",
-      "id": "HoF; 48 laporan; accept rate 50%"
-    }
-  },
-  {
-    "id": "bd-kisc",
-    "name": "KISC",
-    "country_code": "BD",
-    "category": "company",
-    "official_url": "https://hackzar.com/programs/kisc",
-    "policy_url": "https://hackzar.com/programs/kisc",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hackzar.com"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "public recognition promised; HoF: 1 researcher / 1 report (easiest credit, lowest prestige)",
-      "id": "janji pengakuan publik; HoF: 1 peneliti / 1 laporan (kredit termudah, prestise terendah)"
-    }
-  },
-  {
     "id": "bd-land-gov-bd",
     "name": "land.gov.bd",
     "country_code": "BD",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://land.gov.bd/.well-known/security.txt",
     "policy_url": "https://land.gov.bd/.well-known/security.txt",
     "contact_url": null,
@@ -297,7 +229,8 @@
     "id": "bd-ldtax",
     "name": "ldtax",
     "country_code": "BD",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://ldtax.gov.bd/.well-known/security.txt",
     "policy_url": "https://ldtax.gov.bd/.well-known/security.txt",
     "contact_url": null,
@@ -331,47 +264,11 @@
     }
   },
   {
-    "id": "bd-nubtk",
-    "name": "NUBTK",
-    "country_code": "BD",
-    "category": "company",
-    "official_url": "https://hackzar.com/programs/nubtk",
-    "policy_url": "https://hackzar.com/programs/nubtk",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "hackzar.com"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "HoF; 5 reports; 80% accept rate",
-      "id": "HoF; 5 laporan; accept rate 80%"
-    }
-  },
-  {
     "id": "bd-nvdp-national-vulnerability-disclosure-program-bcsi",
     "name": "NVDP; National Vulnerability Disclosure Program (BCSI)",
     "country_code": "BD",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://bcsi.gov.bd/nvdp/",
     "policy_url": "https://bcsi.gov.bd/nvdp/",
     "contact_url": null,
@@ -415,6 +312,7 @@
     "name": "ShopUp",
     "country_code": "BD",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://shopup.com.bd/web/vulnerability-disclosure-policy",
     "policy_url": "https://shopup.com.bd/web/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -451,6 +349,7 @@
     "name": "ZeroDay Test",
     "country_code": "BD",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.zerodaytest.com/contact",
     "policy_url": "https://www.zerodaytest.com/contact",
     "contact_url": null,
@@ -465,7 +364,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you report a bug in accordance with our policy, we will not take any legal action against you.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -487,6 +386,7 @@
     "name": "Pathao",
     "country_code": "BD",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://pathao.com/np/bug-bounty/",
     "policy_url": "https://pathao.com/np/bug-bounty/",
     "contact_url": null,

@@ -4,10 +4,11 @@
     "name": "NAM-CSIRT",
     "country_code": "NA",
     "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://nam-csirt.na/wp-content/uploads/2024/12/NAMCSIRT-Disclosure-Policy-2.pdf",
     "policy_url": "https://nam-csirt.na/wp-content/uploads/2024/12/NAMCSIRT-Disclosure-Policy-2.pdf",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "info@nam-csirt.na",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -15,7 +16,7 @@
       "nam-csirt.na"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "partial",
     "safe_harbor_evidence": null,

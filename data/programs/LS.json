@@ -3,7 +3,8 @@
     "id": "ls-ls-comcsirt",
     "name": "Ls ComCSIRT",
     "country_code": "LS",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://comcsirt.ls/",
     "policy_url": "https://comcsirt.ls/",
     "contact_url": null,
@@ -40,10 +41,11 @@
     "name": "Vodacom Lesotho M-PESA Bug Bounty",
     "country_code": "LS",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
     "policy_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "bugbounty@m-pesa.africa",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -51,9 +53,10 @@
       "vodacom.co.ls"
     ],
     "channels": [
-      "hackerone"
+      "email",
+      "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"

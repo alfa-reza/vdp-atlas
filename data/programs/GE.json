@@ -4,6 +4,7 @@
     "name": "Bitsec",
     "country_code": "GE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://bitsec.ge/responsible-disclosure",
     "policy_url": "https://bitsec.ge/responsible-disclosure",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will acknowledge your report, keep you informed about the fix, and will not take legal action against researchers who act in good faith and follow these guidelines.",
     "recognition": [
       "thanks"
     ],
@@ -39,7 +40,8 @@
     "id": "ge-cert-dga",
     "name": "CERT.DGA",
     "country_code": "GE",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://cert.dga.gov.ge",
     "policy_url": "https://cert.dga.gov.ge",
     "contact_url": null,

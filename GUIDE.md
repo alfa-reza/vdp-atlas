@@ -7,11 +7,13 @@
 
 ## 30-Second Check: Can I Test This Target?
 
+Every entry in the directory is described along two axes: **category** (what kind of organisation it is) and **program_type** (whether the program authorises active testing). Use the flowchart below to decide what you may do.
+
 ```mermaid
 flowchart TD
     A[Pick a target] --> B{In Do-Not-Test list?}
     B -- Yes --> STOP1[STOP: Do not test]
-    B -- No --> C{Passive channel only?}
+    B -- No --> C{program_type = passive?}
     C -- Yes --> PASSIVE[Observe and report only: NO active scanning]
     C -- No --> D{Safe Harbor = Explicit?}
     D -- Yes --> GO[Open official page, read live rules & scope, then test strictly in-scope]
@@ -19,7 +21,10 @@ flowchart TD
 ```
 
 > [!WARNING]
-> **Passive reporting channels (`security.txt` or CSIRT contacts without a VDP) are NOT authorization to test.** Never scan or probe passive targets; report only vulnerabilities discovered incidentally.
+> **Passive programs (`program_type: "passive"`) are NOT authorization to test.** These are contact-only channels such as CSIRTs or `security.txt` entries with no VDP or bug bounty. Never scan or probe passive targets; report only vulnerabilities discovered incidentally.
+
+### Anti-platform policy
+The directory only lists programs whose disclosure page is hosted on the organisation's own website. Programs that exist solely on a third-party bug bounty platform (HackerOne, Bugcrowd, Intigriti, YesWeHack, HackenProof, and other platforms listed in `scripts/platforms.py`) are not included. When a program's official page is the organisation's own but reporting also runs through a platform, the platform is recorded as a channel of type `portal` so the listing remains tied to the organisation's own page.
 
 ---
 
@@ -34,7 +39,7 @@ flowchart TD
 | **Unknown** | Safe harbor status is not yet confirmed from a readable public page | Open the official page directly and read its rules yourself before acting |
 
 ### 2. Rewards & Metadata
-- **Paid bounty:** Monetary rewards when publicly offered; unmarked entries are unpaid VDPs or passive channels.
+- **Paid bounty:** Monetary rewards when publicly offered; unmarked entries are unpaid VDPs or passive programs (`program_type: "passive"`).
 - **Swag / points:** Non-monetary rewards like points or swag.
 - **Discretionary reward:** Rewards given at program discretion.
 - **Recognition:** Public credit options such as `Hall of Fame`, `Thank-you credit`, `Letter`, `Certificate`, `CVE credit`, `Leaderboard`, `Swag`, or `Discretionary`.
@@ -46,7 +51,7 @@ flowchart TD
 
 | Do | Don't |
 |---|---|
-| Prioritize targets with **Explicit** safe harbor | Scan or probe **Passive channels** or **Do-Not-Test** entries |
+| Prioritize targets with **Explicit** safe harbor and `program_type: "active"` | Scan or probe **passive programs** or **Do-Not-Test** entries |
 | Test strictly with your own accounts and stop at minimal PoC | Access, modify, or download other users' data |
 | Follow per-program scanner, rate-limit, and AI policies | Submit raw automated scanner output or unverified AI reports |
 | Respect confidentiality and disclosure embargoes | Publish vulnerability details without written permission |

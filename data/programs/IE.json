@@ -4,6 +4,7 @@
     "name": "Ireland; NCSC CVD",
     "country_code": "IE",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://www.ncsc.gov.ie/NCSC_CVD/",
     "policy_url": "https://www.ncsc.gov.ie/NCSC_CVD/",
     "contact_url": null,
@@ -19,7 +20,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "The National Cyber Security Centre will not initiate legal action against any individual or entity that conducts security research and discloses vulnerabilities to us in accordance with this policy.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -40,7 +41,8 @@
     "id": "ie-irish-centre-for-high-end-computing-ichec",
     "name": "Irish Centre for High-End Computing (ICHEC)",
     "country_code": "IE",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.ichec.ie/itsecurity/responsible-disclosure",
     "policy_url": "https://www.ichec.ie/itsecurity/responsible-disclosure",
     "contact_url": null,

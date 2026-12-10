@@ -2,20 +2,51 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
+**5 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-## Pemerintah daerah (1)
+## Pemerintah pusat (2)
 
-- [**OsTigerLab**](https://ostigerlab.com/seguridad.php) · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Hall of Fame, Surat apresiasi, Ucapan terima kasih · ES
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form**](https://servicioscf.arca.gob.ar/vdp/) (ES) - Intake minimal. Halaman hanya menyediakan formulir laporan kerentanan untuk layanan ARCA; laporan anonim dimungkinkan dengan alias dan email. Tidak ada cakupan, safe harbor, tenggat pengungkapan, atau pengakuan yang dipublikasikan. Anggap kanal notifikasi, bukan program pengujian resmi.
+- [**CERT.ar**](https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente) (ES) - Tanpa pengakuan dijanjikan; formulir publik menerima laporan kerentanan, bisa anonim; kanal pemerintah terbaik jalur Amerika Selatan.
+
+## Pemerintah daerah (6)
+
+- [**OsTigerLab**](https://ostigerlab.com/seguridad.php) · `security@ostigerlab.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Sertifikat, Hall of Fame, Surat apresiasi, Ucapan terima kasih · ES
   Kebijakan keamanan resmi dengan SLA respons dan berbagai bentuk pengakuan, tetapi tanpa klausul safe harbor hukum eksplisit.
 
-## Perusahaan & platform (4)
+### Kontak pelaporan pasif (5)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**BA-CSIRT CABA**](https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos) (`ciberseguridad@ba-csirt.gob.ar`, ES) - Kanal izin-dulu; temuan pasif saja.
+- [**CSIRT-NQN Neuquén**](https://csirt-nqn.neuquen.gov.ar/) (ES) - Formulir insiden berorientasi instansi provinsi; kanal izin-dulu.
+- [**CSIRT-PBA Buenos Aires Province**](https://www.ciberseguridad.gba.gob.ar/) (ES) - Isi portal belum terverifikasi (429); kanal izin-dulu.
+- [**Entre Ríos - Dirección General de Informática**](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) (ES) - Tanpa pengakuan dijanjikan; provinsi, berorientasi internal; permission-first.
+- [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES) - ⚠️ Pengujian dilarang; kanal belum aktif. Program belum aktif (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji.
+
+## Perusahaan & platform (6)
 
 - [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; SaaS penagihan/CRM multi-tenant dengan security.txt; periksa security.txt live untuk SLA/pengakuan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "No iniciamos acciones legales contra quien investigue siguiendo esta política."
+
+  </details>
 
 - [**InvGate**](https://www.invgate.com/vulnerability-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/ES
   Kredit changelog produk; akun demo disediakan; verifikasi SLA triase live.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "To encourage security research and responsible disclosure of security-related vulnerabilities, hereby InvGate states that will not pursue civil or criminal action nor send notice to law enforcement forces for accidental or good faith violations of InvGate's Responsible Vulnerability Disclosure Program's Terms and Conditions ("the RVDP policy")."
+
+  </details>
 
 - [**Tech del Fuego**](https://www.techdelfuego.com/legal/divulgacion/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES
   Pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja.
@@ -23,21 +54,22 @@
 - [**Vanthal**](https://vanthal.com/seguridad/divulgacion) · `contacto@vanthal.com` · **Safe harbor:** Belum diketahui · ES/EN
   Platform manajemen bisnis Argentina untuk UKM dengan halaman pengungkapan berbahasa Spanyol. Terdaftar di diodb sebagai full safe harbor (belum terverifikasi)
 
-## Kontak pelaporan pasif (10)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form**](https://servicioscf.arca.gob.ar/vdp/) (ES) - Intake minimal. Halaman hanya menyediakan formulir laporan kerentanan untuk layanan ARCA; laporan anonim dimungkinkan dengan alias dan email. Tidak ada cakupan, safe harbor, tenggat pengungkapan, atau pengakuan yang dipublikasikan. Anggap kanal notifikasi, bukan program pengujian resmi.
-- [**BA-CSIRT CABA**](https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos) (`ciberseguridad@ba-csirt.gob.ar`, ES) - Kanal izin-dulu; temuan pasif saja.
 - [**Boldt / B-Gaming**](https://www.boldt.com.ar/category/uncategorised/) (ES) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Tanpa pengakuan dijanjikan; temuan pasif saja: pemindaian kerentanan eksplisit di luar scope, eksplisit tanpa reward ekonomi; operator sistem lotere provinsi; jangan uji aktif.
-- [**CERT.ar**](https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente) (ES) - Tanpa pengakuan dijanjikan; formulir publik menerima laporan kerentanan, bisa anonim; kanal pemerintah terbaik jalur Amerika Selatan.
-- [**CERTUNLP (Universidad Nacional de La Plata): CSIRT**](https://www.cert.unlp.edu.ar/) (ES) - CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif.
 - [**CSIRT Córdoba**](https://csirtcordoba.ar/) (ES) - Email publik belum ditemukan; kanal izin-dulu.
-- [**CSIRT-NQN Neuquén**](https://csirt-nqn.neuquen.gov.ar/) (ES) - Formulir insiden berorientasi instansi provinsi; kanal izin-dulu.
-- [**CSIRT-PBA Buenos Aires Province**](https://www.ciberseguridad.gba.gob.ar/) (ES) - Isi portal belum terverifikasi (429); kanal izin-dulu.
-- [**Entre Ríos - Dirección General de Informática**](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) (ES) - Tanpa pengakuan dijanjikan; provinsi, berorientasi internal; permission-first.
-- [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES) - ⚠️ Pengujian dilarang; kanal belum aktif. Program belum aktif (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji.
+
+## Universitas & institusi (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**CERTUNLP (Universidad Nacional de La Plata): CSIRT**](https://www.cert.unlp.edu.ar/) (ES) - CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

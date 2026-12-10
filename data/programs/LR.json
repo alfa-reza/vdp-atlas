@@ -4,6 +4,7 @@
     "name": "Global IT Firm",
     "country_code": "LR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.globalitfirm.net/security.html",
     "policy_url": "https://www.globalitfirm.net/security.html",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you act in good faith and follow this policy, we will consider your research authorised, we will not take or support legal action against you for it, and we will not report you to law enforcement.",
     "recognition": [
       "thanks"
     ],

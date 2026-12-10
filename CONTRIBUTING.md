@@ -21,7 +21,8 @@ Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction tem
 | Accepted | Rejected |
 |---|---|
 | Public VDPs / bug bounties with an active official URL and intake channel | Unverified claims, rumors, or subjective labels |
-| Official passive CSIRTs or institutional `security.txt` tagged `passive_channel` | Private/invite-only programs without a public policy URL |
+| Official passive CSIRTs or institutional `security.txt` tagged `program_type: "passive"` (contact only, no testing authorization) | Private/invite-only programs without a public policy URL |
+| Programs whose official URL is the organisation's own page (even if intake also runs through a platform, recorded as channel `portal`) | Programs hosted entirely on a third-party bug bounty platform (HackerOne, Bugcrowd, Intigriti, YesWeHack, HackenProof, and other platforms listed in `scripts/platforms.py`) with no organisation-owned disclosure page |
 | Setting `safe_harbor` after reading the live official page | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
 | Verified `do-not-test.json` warnings with primary source URLs | Unreviewed AI-generated bulk PRs without live source quotes |
 
@@ -34,6 +35,7 @@ Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`
   "name": "Example Municipality",
   "country_code": "NL",
   "category": "subnational_government",
+  "program_type": "active",
   "official_url": "https://example.nl/security",
   "policy_url": "https://example.nl/security",
   "contact_url": null,
@@ -61,7 +63,11 @@ Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`
 
 Key enum rules (checked automatically by [`scripts/validate.py`](scripts/validate.py)):
 - **`official_url` vs `contact_email`:** Every program requires a valid `https?://` `official_url`, or `null` when an email-only channel supplies `contact_email`.
-- **`category`:** `national_government`, `subnational_government`, `company`, `university`, `open_source`, `passive_channel`.
+- **`category`:** the organisation type. One of five values: `national_government`, `subnational_government`, `company`, `university`, `open_source`. This field no longer carries passive-reporting semantics (those moved to `program_type`).
+- **`program_type`:** whether the program authorises active testing. One of two values:
+  - `"active"`: a public VDP or bug bounty that allows good-faith testing (the default for most entries).
+  - `"passive"`: a contact-only channel such as a CSIRT or `security.txt` with no testing authorization. Passive entries are for reporting incidental findings only; never scan or probe them.
+- **`channels`:** how intake is received. Platform-specific tokens (`hackerone`, `bugcrowd`, `intigriti`, `yeswehack`, `hackenproof`) are no longer accepted. When a program's only intake runs through a third-party platform and there is no organisation-owned channel, use `portal` to record that the reporting path goes via the platform. Use `email`, `form`, `security_txt`, `cert`, or `other` for direct organisation channels.
 - **`safe_harbor`:** use exactly one of four values, based on the live official page:
   - `explicit`: the page states safe harbor or authorizes good-faith testing.
   - `partial`: the page grants only conditional or narrow permission.

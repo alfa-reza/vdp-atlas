@@ -3,7 +3,8 @@
     "id": "kh-camcert",
     "name": "CamCERT",
     "country_code": "KH",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.camcert.gov.kh/en/report-incident/",
     "policy_url": "https://www.camcert.gov.kh/en/report-incident/",
     "contact_url": null,
@@ -40,6 +41,7 @@
     "name": "TrueMoney Cambodia / Ascend Money",
     "country_code": "KH",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/",
     "policy_url": "https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/",
     "contact_url": null,
@@ -54,7 +56,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "As long as you adhere to and comply with this Policy when performing your security research, we will consider your research and report to be authorized and will work with you in order to understand and resolve the reported vulnerability on a timely basis. In this regard, your report will be maintained as confidential and no legal action will be taken against you in relation to your report.",
     "recognition": [
       "hall_of_fame"
     ],

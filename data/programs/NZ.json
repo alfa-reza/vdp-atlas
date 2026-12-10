@@ -4,6 +4,7 @@
     "name": "Air New Zealand",
     "country_code": "NZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
     "policy_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not initiate legal action against people attempting to find vulnerabilities within our systems who adhere to this policy.",
     "recognition": [
       "none"
     ],
@@ -36,49 +37,11 @@
     }
   },
   {
-    "id": "nz-anz-vdp",
-    "name": "ANZ VDP",
-    "country_code": "NZ",
-    "category": "company",
-    "official_url": "https://bugcrowd.com/engagements/anz-vdp",
-    "policy_url": "https://bugcrowd.com/engagements/anz-vdp",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "bugcrowd",
-      "form"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "local_only",
-      "en": "local eligibility restrictions (see notes)",
-      "id": "pembatasan kelayakan lokal (lihat catatan)"
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "no monetary payment; public disclosure banned; unauthenticated program; ⚠️ banking; account-holder testing only",
-      "id": "tanpa pembayaran moneter; disclosure publik dilarang; program unauthenticated; ⚠️ perbankan; pengujian pemegang akun saja"
-    }
-  },
-  {
     "id": "nz-new-zealand-ncsc-nz",
     "name": "New Zealand; NCSC NZ",
     "country_code": "NZ",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
     "policy_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
     "contact_url": null,
@@ -115,6 +78,7 @@
     "name": "University of Canterbury",
     "country_code": "NZ",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
     "policy_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
     "contact_url": null,
@@ -152,6 +116,7 @@
     "name": "loans.cashconverters.co.nz",
     "country_code": "NZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
     "policy_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
     "contact_url": null,
@@ -188,6 +153,7 @@
     "name": "movieXchange",
     "country_code": "NZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://moviexchange.com/responsible-disclosure-policy/",
     "policy_url": "https://moviexchange.com/responsible-disclosure-policy/",
     "contact_url": null,
@@ -224,6 +190,7 @@
     "name": "msd.govt.nz",
     "country_code": "NZ",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
     "policy_url": "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
     "contact_url": null,
@@ -260,6 +227,7 @@
     "name": ".nz Registry",
     "country_code": "NZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://internetnz.nz/report-a-vulnerability/",
     "policy_url": "https://internetnz.nz/report-a-vulnerability/",
     "contact_url": null,
@@ -296,6 +264,7 @@
     "name": "Sky TV",
     "country_code": "NZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://help.sky.co.nz/s/coordinated-vulnerability",
     "policy_url": "https://help.sky.co.nz/s/coordinated-vulnerability",
     "contact_url": "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",

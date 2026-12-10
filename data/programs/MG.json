@@ -4,6 +4,7 @@
     "name": "CIRT-MG",
     "country_code": "MG",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://www.cirt.gov.mg/rfc2350",
     "policy_url": "https://www.cirt.gov.mg/rfc2350",
     "contact_url": null,

@@ -3,7 +3,8 @@
     "id": "no-bergen-kommune",
     "name": "Bergen kommune",
     "country_code": "NO",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.bergen.kommune.no/.well-known/security.txt",
     "policy_url": "https://www.bergen.kommune.no/.well-known/security.txt",
     "contact_url": null,
@@ -42,6 +43,7 @@
     "name": "itslearning",
     "country_code": "NO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://itslearning.com/privacy-commitment/responsible-disclosure",
     "policy_url": "https://itslearning.com/privacy-commitment/responsible-disclosure",
     "contact_url": null,
@@ -78,6 +80,7 @@
     "name": "Kahoot!",
     "country_code": "NO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://kahoot.com/disclosure-policy.txt",
     "policy_url": "https://kahoot.com/disclosure-policy.txt",
     "contact_url": null,
@@ -92,7 +95,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "For responsible disclosure submitted in accordance with and respecting our Responsible Disclosure Policy, related to systems that are configured by or operated by Kahoot, we will not take legal action against you.",
     "recognition": [
       "none"
     ],
@@ -113,7 +116,8 @@
     "id": "no-ntnu-norwegian-university-of-science-and-technology",
     "name": "NTNU (Norwegian University of Science and Technology)",
     "country_code": "NO",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.ntnu.no/.well-known/security.txt",
     "policy_url": "https://www.ntnu.no/.well-known/security.txt",
     "contact_url": null,
@@ -151,10 +155,11 @@
     "name": "Oslo",
     "country_code": "NO",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.oslo.kommune.no/security-policy/",
     "policy_url": "https://www.oslo.kommune.no/security-policy/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "abuse@oslo.kommune.no",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -162,7 +167,8 @@
       "oslo.kommune.no"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -188,6 +194,7 @@
     "name": "Qbee",
     "country_code": "NO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://docs.qbee.io/security/vulnerability-disclosure-policy",
     "policy_url": "https://docs.qbee.io/security/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -222,45 +229,11 @@
     }
   },
   {
-    "id": "no-signicat",
-    "name": "Signicat",
-    "country_code": "NO",
-    "category": "company",
-    "official_url": "https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail",
-    "policy_url": "https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "intigriti"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. code/config-changing reports may earn a private paid-program invite",
-      "id": "Terbuka untuk peneliti internasional. laporan pengubah kode/konfigurasi bisa membuka undangan program berbayar privat"
-    }
-  },
-  {
     "id": "no-stavanger-kommune",
     "name": "Stavanger kommune",
     "country_code": "NO",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.stavanger.kommune.no/.well-known/security.txt",
     "policy_url": "https://www.stavanger.kommune.no/.well-known/security.txt",
     "contact_url": "https://www.stavanger.kommune.no/kontakt-oss/",
@@ -297,7 +270,8 @@
     "id": "no-university-of-bergen",
     "name": "University of Bergen",
     "country_code": "NO",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.uib.no/en/about-uib/organization/it-division",
     "policy_url": "https://www.uib.no/en/about-uib/organization/it-division",
     "contact_url": null,
@@ -335,10 +309,11 @@
     "name": "University of Oslo",
     "country_code": "NO",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
     "policy_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cert@uio.no",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -346,7 +321,7 @@
       "uio.no"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -373,6 +348,7 @@
     "name": "NRK",
     "country_code": "NO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
     "policy_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
     "contact_url": null,
@@ -409,6 +385,7 @@
     "name": "OSLO BORS",
     "country_code": "NO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
     "policy_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
     "contact_url": null,
@@ -445,6 +422,7 @@
     "name": "Vipps AS",
     "country_code": "NO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
     "policy_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
     "contact_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",

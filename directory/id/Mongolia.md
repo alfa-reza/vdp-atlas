@@ -2,9 +2,11 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**0 VDP & bounty aktif** · **3 kontak pasif** · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**0 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3)
 
-## Kontak pelaporan pasif (3)
+## Pemerintah pusat (3)
+
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.

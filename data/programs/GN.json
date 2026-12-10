@@ -3,7 +3,8 @@
     "id": "gn-gn-cert-anssi",
     "name": "GN-CERT / ANSSI",
     "country_code": "GN",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://anssi.gov.gn",
     "policy_url": "https://anssi.gov.gn",
     "contact_url": null,
@@ -40,10 +41,11 @@
     "name": "Sadikou",
     "country_code": "GN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.sadikou.com/politique-vulnerabilites",
     "policy_url": "https://www.sadikou.com/politique-vulnerabilites",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "camara.mamy@arpt.gov.gn",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -51,10 +53,10 @@
       "sadikou.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Ne pas engager de poursuites contre les recherches menées de bonne foi et respectant cette politique",
     "recognition": [
       "none"
     ],

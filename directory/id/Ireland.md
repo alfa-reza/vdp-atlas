@@ -2,14 +2,21 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (1)
 
 - [**NCSC CVD**](https://www.ncsc.gov.ie/NCSC_CVD/) · `cvdreport@ncsc.gov.ie` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Kontak CVD National Cyber Security Centre; laporan ditangani via email / kontak keamanan; kerangka pengungkapan terkoordinasi; panduan operasional pelaporan kerentanan.
+  <details><summary>Kutipan safe harbor</summary>
 
-## Kontak pelaporan pasif (1)
+  - **Kutipan safe harbor:** "The National Cyber Security Centre will not initiate legal action against any individual or entity that conducts security research and discloses vulnerabilities to us in accordance with this policy."
+
+  </details>
+
+## Universitas & institusi (1)
+
+### Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.

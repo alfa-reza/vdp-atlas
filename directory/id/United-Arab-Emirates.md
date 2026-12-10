@@ -2,9 +2,9 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**12 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**12 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Perusahaan & platform (10)](#perusahaan--platform-10)
 
-## Pemerintah pusat (2)
+## Pemerintah pusat (5)
 
 - [**Central Bank of the UAE (CBUAE)**](https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/) · `information.security@cbuae.gov.ae` · **Safe harbor:** Eksplisit · EN/AR
   Bank Sentral UEA menjalankan Program Pengungkapan Kerentanan yang mencakup *.centralbank.ae dan *.cbuae.gov.ae. Laporan dikirim ke information.security@cbuae.gov.ae atau formulir daring di halaman VDP, dengan tanda terima dalam tiga hari kerja. PDF kebijakan yang tertaut memberikan perlindungan hukum (safe harbor) untuk riset yang mengikuti aturannya; tidak ada hadiah atau pengakuan publik.
@@ -21,6 +21,15 @@
   - **Kutipan safe harbor:** "the VD Policy intends to give conditional access to ethical and authorized testers"
 
   </details>
+
+### Kontak pelaporan pasif (3)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**aeCERT / TDRA**](https://tdra.gov.ae/en/Services/report-a-cyber-incident) (EN/AR) - AeCERT adalah tim tanggap darurat komputer nasional UEA yang dijalankan TDRA dan menawarkan remediasi insiden, analisis IoC, serta bantuan penurunan situs web penipuan atau berbahaya. Insiden dilaporkan melalui portal digital TDRA dengan UAE Pass, atau dengan menelepon 800 12. Layanan daring ini ditujukan untuk entitas pemerintah, dan tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah yang dipublikasikan di halaman yang dibaca. **Batasan:** Layanan respons insiden siber ini hanya untuk entitas pemerintah dan memerlukan login UAE Pass..
+- [**General Commercial Gaming Regulatory Authority (GCGRA)**](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) (`security@gcgra.gov.ae`, EN/AR) - Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan.
+- [**General Secretariat of the NAMLCFTPFC (UAE)**](https://namlcftc.gov.ae/.well-known/security.txt) (`INFO@AMLCTF.GOV.AE`, EN/AR) - security.txt milik sekretariat Komite Nasional Anti-Pencucian Uang dan Pendanaan Terorisme UEA mengarah ke INFO@AMLCTF.GOV.AE dan mencantumkan kebijakan privasi situs sebagai kebijakannya. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan.
 
 ## Perusahaan & platform (10)
 
@@ -62,6 +71,11 @@
 
 - [**Mowazaf**](https://mowazaf.com/security/disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Kredit publik setelah perbaikan (atas permintaan); perusahaan uji sendiri saja.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you follow these rules in good faith, we will not pursue legal action against you for your research."
+
+  </details>
 
 - [**noon**](https://www.noon.com/uae-en/security/) · `appsec@noon.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional (Bug yang dapat direproduksi dengan tingkat keparahan tinggi atau lebih memenuhi syarat untuk hadiah; tingkat sedang dan lebih rendah dinilai kasus per kasus. Jumlahnya tidak diterbitkan.) · EN
   Noon menjalankan Kebijakan Pengungkapan yang Bertanggung Jawab untuk *.noon.com dan *.sivvi.com, tidak termasuk subdomain pihak ketiga. Laporan dikirim ke appsec@noon.com; bug dengan keparahan tinggi yang dapat direproduksi memenuhi syarat mendapat hadiah, laporan kritis atau tinggi yang valid dapat memperoleh undangan HackerOne privat, dan peneliti dapat dicantumkan di Hall of Fame publik. Kebijakan menyatakan noon dapat menempuh jalur hukum atas eksploitasi yang melanggar hukum dan tidak menerbitkan pernyataan safe harbor. **Batasan:** Temuan harus tetap rahasia sampai noon memiliki waktu untuk menyelesaikannya, dan pengakuan publik hanya dilakukan dengan izin peneliti..
@@ -71,15 +85,14 @@
 
   </details>
 
-- [**NovaLink**](https://novalink.technology) · **Safe harbor:** Eksplisit · **Pengakuan:** Kredit CVE, Hall of Fame, Surat apresiasi · EN
+- [**NovaLink**](https://novalink.technology) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE, Hall of Fame, Surat apresiasi · EN
   HoF publik + surat rekomendasi LinkedIn + koordinasi CVE; bounty berbayar direncanakan Q1 2027.
 
 - [**Wio Bank**](https://wio.io/vulnerability-disclosure-program) · `RVD@wio.io` · **Safe harbor:** Eksplisit · EN
   Wio Bank PJSC, bank digital yang berkantor pusat di Abu Dhabi, menerbitkan VDP yang mencakup *.wio.io dan aplikasi selulernya yang resmi. Laporan dikirim ke RVD@wio.io atau formulir HackerOne yang tertanam; bank menyatakan tidak ada hadiah dan berjanji tidak menempuh tindakan hukum untuk riset yang sesuai kebijakan. Pengungkapan publik sebaiknya ditunggu hingga perbaikan dikomunikasikan kepada pelanggan yang terdampak. **Batasan:** Tidak ada pengungkapan publik sampai perbaikan tersedia dan dikomunikasikan kepada pelanggan yang terdampak..
-  <details><summary>Tautan kebijakan</summary>
+  <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Provided that you adhere to this policy’s provisions in the course of your security research, we will guarantee our co-operation with you to gain an insight into the issues, and to resolve them as soon as possible. In such cases, your research will be viewed as authorised, and the WIO will neither pursue nor recommend initiating legal action pertaining to the conducted research."
-  - **Formulir laporan:** https://hackerone.com/839ff2f1-efe0-42b7-860a-d2305510cab1/embedded_submissions/new?locale=en
 
   </details>
 
@@ -90,15 +103,6 @@
   - **Kutipan safe harbor:** "ZAND Bank considers vulnerability research conducted in good faith, in accordance with this policy, as authorized. ZAND Bank will not pursue legal action against individuals who comply with this policy, applicable UAE laws, and do not exploit vulnerabilities beyond proof-of-concept validation."
 
   </details>
-
-## Kontak pelaporan pasif (3)
-
-> [!WARNING]
-> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
-
-- [**aeCERT / TDRA**](https://tdra.gov.ae/en/Services/report-a-cyber-incident) (EN/AR) - AeCERT adalah tim tanggap darurat komputer nasional UEA yang dijalankan TDRA dan menawarkan remediasi insiden, analisis IoC, serta bantuan penurunan situs web penipuan atau berbahaya. Insiden dilaporkan melalui portal digital TDRA dengan UAE Pass, atau dengan menelepon 800 12. Layanan daring ini ditujukan untuk entitas pemerintah, dan tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah yang dipublikasikan di halaman yang dibaca. **Batasan:** Layanan respons insiden siber ini hanya untuk entitas pemerintah dan memerlukan login UAE Pass..
-- [**General Commercial Gaming Regulatory Authority (GCGRA)**](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) (`security@gcgra.gov.ae`, EN/AR) - Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan.
-- [**General Secretariat of the NAMLCFTPFC (UAE)**](https://namlcftc.gov.ae/.well-known/security.txt) (`INFO@AMLCTF.GOV.AE`, EN/AR) - security.txt milik sekretariat Komite Nasional Anti-Pencucian Uang dan Pendanaan Terorisme UEA mengarah ke INFO@AMLCTF.GOV.AE dan mencantumkan kebijakan privasi situs sebagai kebijakannya. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

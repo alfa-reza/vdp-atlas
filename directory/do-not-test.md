@@ -3,7 +3,7 @@
 [Back to Home (EN)](../README.md) · [Researcher Guide](../GUIDE.md)
 
 > [!CAUTION]
-> **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources (last reviewed **2026-12-08**).
+> **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources (last reviewed **2026-12-10**).
 
 ## Active Incidents - Do Not Test (3)
 
@@ -13,7 +13,7 @@
 | [CinetPay](https://www.aip.ci/cote-divoire-aip-fintech-le-pdg-de-cinetpay-sexprime-pour-la-premiere-fois-sur-une-cyberattaque/) | Côte d'Ivoire | Entity does not publish a public VDP and recently experienced an active cyberattack incident. |
 | [Greek Government Ministries / gov.gr](https://cyber.gov.gr/eak-oi-aytomatopoiimenes-kyvernoepitheseis-me-chrisi-technitis-noimosynis-epanaprosdiorizoyn-tis-amynes/) | Greece | Greek government ministries and gov.gr infrastructure are under active cyberattack investigation and heightened monitoring by national cybersecurity authorities; unauthorized active testing is prohibited. |
 
-## Testing Explicitly Prohibited (9)
+## Testing Explicitly Prohibited (10)
 
 | Entity (Source) | Country | Reason |
 |---|---|---|
@@ -26,6 +26,7 @@
 | [Intendencia de Montevideo](https://normativa.montevideo.gub.uy/articulo/54540) | Uruguay | Montevideo municipal policy explicitly prohibits unauthorized vulnerability testing. |
 | [OIKN-CSIRT](https://csirt.ikn.go.id/file) | Indonesia | OIKN CSIRT requires prior written permission or a cooperation agreement before any security testing. |
 | [Universitat Politècnica de València](https://www.upv.es/.well-known/policy.txt) | Spain | UPV policy explicitly prohibits unauthorized vulnerability testing without prior explicit authorization, rendering active scanning impermissible. |
+| [DFI Nusantara](https://dfinusantara.co.id/terms-of-use/) | Indonesia | Terms of use accept vulnerability reports by email but forbid testing: "You must not attempt to exfiltrate any data from our IT Infrastructure, publish any details of the suspected vulnerability, or take any actions to exploit, test or use any suspected vulnerability." Passive reports only. |
 
 ## No Safe Harbor / Restrictive Policy (13)
 

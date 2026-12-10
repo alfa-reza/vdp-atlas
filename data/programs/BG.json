@@ -4,6 +4,7 @@
     "name": "CERT Bulgaria",
     "country_code": "BG",
     "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.govcert.bg/en/csirt-handbook/",
     "policy_url": "https://www.govcert.bg/en/csirt-handbook/",
     "contact_url": null,

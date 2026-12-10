@@ -2,9 +2,27 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **5 passive channels** · [Companies & platforms (5)](#companies--platforms-5) · [Passive reporting channels (5)](#passive-reporting-channels-5)
+**5 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2)
 
-## Companies & platforms (5)
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**NPI / mojeedu (National Pedagogical Institute of the Czech Republic)**](https://www.npi.cz/.well-known/security.txt) (`security@npi.cz`, EN/CS) - RFC 9116 file: "Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below." Contact security@npi.cz; expires 2027-06-11. No policy or testing permission.
+
+## Subnational governments (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS) - Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.
+
+## Companies & platforms (6)
 
 - [**Active24**](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) · `csirt@active24.cz` · **Safe harbor:** Unknown
   Czech hosting provider publishing a security vulnerability reporting FAQ.
@@ -21,16 +39,22 @@
 - [**Václav Havel Airport Prague / Letiště Praha**](https://www.prg.aero/en/vulnerability-disclosure-policy) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN/CS
   Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.
 
-## Passive reporting channels (5)
+### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**CESNET**](https://csirt.cesnet.cz/en/vulnerability_report) - CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.
+
+## Universities & institutions (2)
+
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
 - [**Charles University Prague**](https://cuni.cz/.well-known/security.txt) (`abuse@cuni.cz`, EN/CS) - Researcher recognition evidenced (security.txt program); ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; official policy page unverified.
 - [**Masaryk University**](https://it.muni.cz/en/services/security-incidents-reporting) (`csirt@muni.cz`, EN/CS) - Practically community-limited; confirm foreign eligibility.
-- [**NPI / mojeedu (National Pedagogical Institute of the Czech Republic)**](https://www.npi.cz/.well-known/security.txt) (`security@npi.cz`, EN/CS) - RFC 9116 file: "Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below." Contact security@npi.cz; expires 2027-06-11. No policy or testing permission.
-- [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS) - Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

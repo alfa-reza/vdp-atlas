@@ -2,11 +2,11 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (2)](#kontak-pelaporan-pasif-2)
+**4 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 ## Pemerintah pusat (1)
 
-- [**CERT Polska CVD**](https://cert.pl/en/cvd) · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE · EN/PL
+- [**CERT Polska CVD**](https://cert.pl/en/cvd) · `cvd@cert.pl` · **Safe harbor:** Tidak ada · **Pengakuan:** Kredit CVE · EN/PL
   Koordinasi; CVE dimungkinkan untuk perangkat lunak multi-sistem.
 
 ## Pemerintah daerah (2)
@@ -19,15 +19,15 @@
 
   </details>
 
-- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+- [**University of Częstochowa Land**](https://www.uzc.edu.pl/en/bezpieczenstwo) · `security@uzc.edu.pl` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Acknowledgment dapat diterbitkan dengan persetujuan; institusi sangat baru.
 
-## Universitas & institusi (1)
+## Universitas & institusi (3)
 
 - [**Poznań University of Technology: hackPP**](https://hackpp.put.poznan.pl/) · `hackpp@put.poznan.pl` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · EN
   "Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!" Hadiah berdasarkan risiko; mahasiswa PUT dapat magang 3 bulan untuk bug serius. Hanya pelapor pertama; pengujian terbatas pada sistem/domain PUT; DoS, social engineering, brute force dan ekstraksi data dilarang; tidak boleh mengungkap publik tanpa persetujuan. Laporan ke hackpp@put.poznan.pl (24/7)
 
-## Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.

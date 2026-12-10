@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
 ## Pemerintah pusat (2)
 
@@ -17,7 +17,9 @@
 - [**GOVCERT.LU**](https://govcert.lu/report/) · `soc@govcert.etat.lu` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Kontak CVD nasional di bawah Responsible Disclosure Policy POL-226: lapor via Report Assistant (anonim bisa) atau email PGP ke soc@govcert.etat.lu; Hall of Fame opt-in setelah perbaikan atau masa tenggang 90 hari; tanpa safe harbor tertulis; baca kebijakan resmi langsung sebelum menguji.
 
-## Kontak pelaporan pasif (1)
+## Perusahaan & platform (1)
+
+### Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.

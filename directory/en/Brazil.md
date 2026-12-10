@@ -2,31 +2,58 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **31 passive channels** · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (6)](#companies--platforms-6) · [Passive reporting channels (31)](#passive-reporting-channels-31)
+**6 active VDPs/bounties** · **31 passive channels** · [National government (8)](#national-government-8) · [Subnational governments (9)](#subnational-governments-9) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (12)](#universities--institutions-12)
 
-## Subnational governments (3)
+## National government (8)
+
+### Passive reporting channels (8)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CNJ / ETIR-CNJ**](https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/) (`cptric@cnj.jus.br`, PT) - Open to international researchers. ETIR-CNJ also accepts reports from "qualquer pessoa" via abuse@cnj.jus.br per official FAQ.
+- [**CTIR Gov**](https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes) (`ctir@ctir.gov.br`, PT) - Report to the asset-owning ETIR first, CTIR as coordinator/fallback.
+- [**MAPA ETIR**](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes) (`etir@agro.gov.br`, PT) - Structured email report format.
+- [**MIDR ETIR**](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) (`etir@mdr.gov.br`, PT) - etir@mdr.gov.br + PGP.
+- **TRF1** (`clri@trf1.jus.br`, PT)
+- [**TRF3 CLRI**](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) (`security@trf3.jus.br`, PT) - CERT.br-registered.
+- [**TRT16**](https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744) (`sic@trt16.jus.br`, PT)
+- **TST** (`nssc@tst.jus.br`, PT)
+
+## Subnational governments (9)
 
 - [**Afya**](https://security.afya.com.br/vdp/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT/EN
   Public recognition with consent; policy updated Aug 2026.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you report a vulnerability in good faith and in accordance with this policy, Afya will not pursue legal action against you for that activity, and we will work to understand and remediate the issue promptly."
+
+  </details>
 
 - [**Network Education**](https://network.education/seguranca) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT
   Recognition promised; ack ≤5 workdays; verify security.txt live.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Comprometemo-nos a não tomar medidas legais contra pesquisadores que, de boa-fé:"
+
+  </details>
 
 - [**Santana de Parnaíba: Anna-IA Responsible Disclosure**](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) · **Safe harbor:** Partial · PT
   Municipal AI assistant. The security page (v1.1, June/July 2026) states that responsible disclosure reports are welcome through the institutional channels of the Municipal Secretariat of Digital Services / AI Department, and that good-faith vulnerability reporters face no retaliation. No dedicated security email, scope, SLA or formal legal authorization is published. Municipal target with a rare written no-retaliation statement.
 
-## Companies & platforms (6)
+### Passive reporting channels (6)
 
-- [**Hotmart VDP**](https://hackerone.com/hotmartvdp) · **Safe harbor:** None · EN
-  Open to international researchers. HackerOne; staging only, path to paid private program; public disclosure banned; fake CPF from a generator explicitly allowed.
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Inter & Co / Banco Inter**](https://hackerone.com/interco_vdp/hacktivity) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  HackerOne VDP for Banco Inter featuring platform safe harbor and researcher thanks.
-  <details><summary>Safe harbor quote</summary>
+- [**ATI-PE**](https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov) (`abuse@ati.pe.gov.br`, PT) - "any citizen may notify"; permission-first channel.
+- [**CSIRT Sefaz-SP**](https://www.sfp.sp.gov.br/sefaz/servicos/csirt) (`csirt@fazenda.sp.gov.br`, PT) - Email reply ≤2 workdays; permission-first channel.
+- **Itanhaém** (`tecnologia@itanhaem.sp.gov.br`, PT) - Municipal-level find.
+- [**TJDFT ETIR**](https://www.tjdft.jus.br/.well-known/security.txt) (`csirt@tjdft.jus.br`, PT) - Federal judiciary security.txt cluster; read the live security.txt before use.
+- [**TJGO**](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) (PT) - State judiciary security.txt/ETIR; verify public ETIR email directly on the live page.
+- [**TJRJ DESEG**](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) (`deseg.atendimento@tjrj.jus.br`, PT) - Weakest, internally oriented; permission-first channel.
 
-  - **Safe harbor quote:** "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
-
-  </details>
+## Companies & platforms (8)
 
 - [**Lexxen**](https://www.lexxen.com/pt-br/security) · **Safe harbor:** Explicit · **Recognition:** Letter · PT/EN
   Lexxen security policy offering explicit safe harbor.
@@ -38,40 +65,42 @@
 
 - [**Planton / Planton Genius**](https://planton.eco.br/es/seguridad) · **Safe harbor:** Explicit · PT/EN
   No HoF promised; request written credit / agreed publication date; ack ≤1 workday, English reports accepted; multi-tenant emissions-inventory SaaS.
+  <details><summary>Safe harbor quote</summary>
 
-- [**SentinelHub**](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · PT
+  - **Safe harbor quote:** "No tomaremos acciones legales contra quien investigue y reporte de buena fe, siguiendo estas reglas."
+
+  </details>
+
+- [**SentinelHub**](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · PT
   Discretionary public recognition; confirm SLA details directly on the live policy page.
+  <details><summary>Safe harbor quote</summary>
 
-- [**XP Inc**](https://bugbounty.fyi/programs/xp-inc-vulnerability-disclosure) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
-  Open to international researchers. Discretionary recognition; non-bank surfaces testable without CPF; public write-ups banned.
+  - **Safe harbor quote:** "Pesquisadores que cumprirem esta política e atuarem de boa-fé não serão tratados como responsáveis por acesso indevido decorrente exclusivamente dos testes autorizados por esta política."
 
-## Passive reporting channels (31)
+  </details>
+
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**ATI-PE**](https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov) (`abuse@ati.pe.gov.br`, PT) - "any citizen may notify"; permission-first channel.
 - [**CAIS/RNP**](https://plataforma.rnp.br/cais/rfc2350) (`cais@cais.rnp.br`, PT) - National academic-network coordinator; referral route for Brazilian universities without their own channel.
-- [**CEFET-RJ**](https://chamados.cefet-rj.br/open.php) (PT) - ETIR ticket system; permission first.
-- [**CNJ / ETIR-CNJ**](https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/) (`cptric@cnj.jus.br`, PT) - Open to international researchers. ETIR-CNJ also accepts reports from "qualquer pessoa" via abuse@cnj.jus.br per official FAQ.
 - **CSIRT PRODESP** (`csirt@sp.gov.br`, PT) - Permission-first channel.
-- [**CSIRT Sefaz-SP**](https://www.sfp.sp.gov.br/sefaz/servicos/csirt) (`csirt@fazenda.sp.gov.br`, PT) - Email reply ≤2 workdays; permission-first channel.
-- [**CTIR Gov**](https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes) (`ctir@ctir.gov.br`, PT) - Report to the asset-owning ETIR first, CTIR as coordinator/fallback.
+- [**Procempa TRI Porto Alegre**](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) (`seguranca@procempa.com.br`, PT) - Permission-first channel.
+- [**Prodam-AM**](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) (`abuse@prodam.am.gov.br`, PT) - Permission-first channel.
+- [**VTEX**](https://www.vtex.com/.well-known/security-disclosure-policy.txt) (EN) - Discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required.
+
+## Universities & institutions (12)
+
+### Passive reporting channels (12)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CEFET-RJ**](https://chamados.cefet-rj.br/open.php) (PT) - ETIR ticket system; permission first.
 - [**ETIR-UFGD (Universidade Federal da Grande Dourados)**](https://portal.ufgd.edu.br/coordenadoria/coin/etir) (PT) - University incident team created by Resolution 12/2023. Its duties include "tratamento de vulnerabilidades". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published.
 - [**IFAP**](https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) (PT) - Permission first.
 - [**IFRN**](https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) (PT) - Permission first.
-- **Itanhaém** (`tecnologia@itanhaem.sp.gov.br`, PT) - Municipal-level find.
-- [**MAPA ETIR**](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes) (`etir@agro.gov.br`, PT) - Structured email report format.
-- [**MIDR ETIR**](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) (`etir@mdr.gov.br`, PT) - etir@mdr.gov.br + PGP.
-- [**Procempa TRI Porto Alegre**](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) (`seguranca@procempa.com.br`, PT) - Permission-first channel.
-- [**Prodam-AM**](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) (`abuse@prodam.am.gov.br`, PT) - Permission-first channel.
-- [**TJDFT ETIR**](https://www.tjdft.jus.br/.well-known/security.txt) (`csirt@tjdft.jus.br`, PT) - Federal judiciary security.txt cluster; read the live security.txt before use.
-- [**TJGO**](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) (PT) - State judiciary security.txt/ETIR; verify public ETIR email directly on the live page.
-- [**TJRJ DESEG**](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) (`deseg.atendimento@tjrj.jus.br`, PT) - Weakest, internally oriented; permission-first channel.
-- **TRF1** (`clri@trf1.jus.br`, PT)
-- [**TRF3 CLRI**](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) (`security@trf3.jus.br`, PT) - CERT.br-registered.
-- [**TRT16**](https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744) (`sic@trt16.jus.br`, PT)
-- **TST** (`nssc@tst.jus.br`, PT)
 - [**UFCA**](https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/) (PT) - UFCA ETIR incident response page supporting passive reporting without testing permission or safe harbor.
 - [**UFG**](https://protic.ufg.br/p/etir) (PT) - ETIR channel; permission first.
 - [**UFOB**](https://ufob.edu.br) (PT) - UFOB institutional portal with passive reporting channel and no safe harbor or recognition policy.
@@ -80,7 +109,6 @@
 - [**UnB - Universidade de Brasília**](https://etir.unb.br/quem-somos/) (PT) - ETIR central contact; permission first.
 - [**Unifor**](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) (PT) - Open to international researchers. Security/data incident form open to anyone.
 - [**USP CSIRT**](https://CERT.br/csirts/brazil/) (`security@usp.br`, PT) - security@usp.br per CERT.br directory; verify the university's own page live before reporting.
-- [**VTEX**](https://www.vtex.com/.well-known/security-disclosure-policy.txt) (EN) - Discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

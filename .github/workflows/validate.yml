@@ -31,6 +31,59 @@ jobs:
       - name: Build directory listings & READMEs (dry-run on PRs)
         run: python3 scripts/build.py .
 
+      - name: Smoke-test exports (counts, views, schema version, domains)
+        run: |
+          python3 scripts/export.py --format all --out ${{ runner.temp }}/dist
+          python3 - "${{ runner.temp }}/dist" <<'PY'
+          import json, pathlib, sqlite3, sys
+
+          root = pathlib.Path(".")
+          out = pathlib.Path(sys.argv[1])
+
+          programs = []
+          for pfile in sorted((root / "data" / "programs").glob("*.json")):
+              programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
+          total = len(programs)
+          n_active = sum(1 for p in programs if p["program_type"] == "active")
+          n_passive = sum(1 for p in programs if p["program_type"] == "passive")
+
+          db = out / "vdp-atlas.sqlite"
+          conn = sqlite3.connect(db)
+          cur = conn.cursor()
+          db_total = cur.execute("SELECT COUNT(*) FROM programs").fetchone()[0]
+          db_active = cur.execute("SELECT COUNT(*) FROM v_active_programs").fetchone()[0]
+          db_passive = cur.execute("SELECT COUNT(*) FROM v_passive_programs").fetchone()[0]
+          schema_version = cur.execute("SELECT value FROM export_meta WHERE key='schema_version'").fetchone()[0]
+          conn.close()
+
+          sys.path.insert(0, str(root / "scripts"))
+          from platforms import is_platform_host
+
+          domain_hits = [d for d in (out / "domains.txt").read_text(encoding="utf-8").split() if is_platform_host(d)]
+
+          failures = []
+          if db_total != total:
+              failures.append(f"SQLite programs {db_total} != JSON total {total}")
+          if db_active != n_active:
+              failures.append(f"v_active_programs {db_active} != JSON active {n_active}")
+          if db_passive != n_passive:
+              failures.append(f"v_passive_programs {db_passive} != JSON passive {n_passive}")
+          if schema_version != "3":
+              failures.append(f"schema_version {schema_version} != 3")
+          if domain_hits:
+              failures.append(f"domains.txt contains platform hosts: {domain_hits}")
+
+          print(f"JSON total={total} active={n_active} passive={n_passive}")
+          print(f"SQLite total={db_total} v_active={db_active} v_passive={db_passive} schema_version={schema_version}")
+          print(f"domains.txt platform hosts: {domain_hits or 'none'}")
+          if failures:
+              print("SMOKE TEST FAILED:")
+              for f in failures:
+                  print(" -", f)
+              sys.exit(1)
+          print("Smoke test OK.")
+          PY
+
       - name: Auto-commit generated outputs on push to main
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |

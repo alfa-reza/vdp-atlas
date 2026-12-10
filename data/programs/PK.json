@@ -4,6 +4,7 @@
     "name": "Malkiyat Responsible Disclosure Policy",
     "country_code": "PK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/",
     "policy_url": "https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Additionally, we will not initiate legal action against you as long as you adhere, in good-faith, to responsible disclosure practices, including the processes and principles described herein.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -36,50 +37,11 @@
     }
   },
   {
-    "id": "pk-nadra-program",
-    "name": "NADRA program",
-    "country_code": "PK",
-    "category": "national_government",
-    "official_url": "https://www.iiu.edu.pk/iiui-cyber-hunters-secure-third-position-in-nadra-bug-bounty-challenge/",
-    "policy_url": "https://www.iiu.edu.pk/iiui-cyber-hunters-secure-third-position-in-nadra-bug-bounty-challenge/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "iiu.edu.pk"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "invite_only",
-      "en": "selected partner-university teams only",
-      "id": "khusus tim universitas mitra terpilih"
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Periodic paid bug bounty challenge for selected partner university teams.",
-      "id": "Tantangan bug bounty berbayar berkala untuk tim universitas mitra terpilih."
-    }
-  },
-  {
     "id": "pk-nccia",
     "name": "NCCIA",
     "country_code": "PK",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://nccia.gov.pk/.well-known/security.txt",
     "policy_url": "https://nccia.gov.pk/.well-known/security.txt",
     "contact_url": null,
@@ -117,6 +79,7 @@
     "name": "OTS Pakistan",
     "country_code": "PK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://otspk.com/vulnerability-disclosure-policy/",
     "policy_url": "https://otspk.com/vulnerability-disclosure-policy/",
     "contact_url": null,
@@ -131,7 +94,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action for responsible disclosure. We consider such research as authorized access under the law.",
     "recognition": [
       "hall_of_fame",
       "letter",
@@ -155,6 +118,7 @@
     "name": "Pak-LLM Coder",
     "country_code": "PK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://coder.pak-llm.com/security",
     "policy_url": "https://coder.pak-llm.com/security",
     "contact_url": null,
@@ -191,6 +155,7 @@
     "name": "Pakistan; PKCERT Cyber Patriot VDP",
     "country_code": "PK",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://pkcert.gov.pk/cyber-patriot-program",
     "policy_url": "https://pkcert.gov.pk/cyber-patriot-program",
     "contact_url": null,
@@ -228,6 +193,7 @@
     "name": "Scatter Instruments",
     "country_code": "PK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp",
     "policy_url": "https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp",
     "contact_url": null,
@@ -242,7 +208,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Scatter Instruments will not initiate legal action against individuals who discover and report security vulnerabilities in accordance with this policy.",
     "recognition": [
       "hall_of_fame"
     ],

@@ -4,6 +4,7 @@
     "name": "Birinchi Shop",
     "country_code": "UZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://birinchishop.uz/en/vulnerability-disclosure",
     "policy_url": "https://birinchishop.uz/en/vulnerability-disclosure",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We do not intend to pursue claims against anyone who tested in good faith, followed these rules and reported the finding to us first.",
     "recognition": [
       "none"
     ],
@@ -42,6 +43,7 @@
     "name": "cdCTF.uz",
     "country_code": "UZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.cdctf.uz/security",
     "policy_url": "https://www.cdctf.uz/security",
     "contact_url": null,
@@ -56,7 +58,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Any security research conducted in good faith, within designated scope, and following our responsible disclosure process will NOT be subjected to legal prosecution under Criminal Code Article 278.",
     "recognition": [
       "none"
     ],
@@ -79,6 +81,7 @@
     "name": "EYWA Responsible Disclosure Policy (Alcyone Technologies)",
     "country_code": "UZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://eywa.uz/legal/responsible-disclosure",
     "policy_url": "https://eywa.uz/legal/responsible-disclosure",
     "contact_url": null,
@@ -93,7 +96,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Исполнитель обязуется не инициировать гражданско-правовых и иных юридических действий против Исследователя, который добросовестно действовал в рамках настоящей Политики, а также не содействовать таким действиям третьих лиц.",
     "recognition": [
       "letter",
       "thanks"
@@ -118,6 +121,7 @@
     "name": "Turan Security (TuranSec) CNA Vulnerability Disclosure Policy",
     "country_code": "UZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://cve.turansec.uz/disclosure",
     "policy_url": "https://cve.turansec.uz/disclosure",
     "contact_url": null,
@@ -154,7 +158,8 @@
     "id": "uz-uzcert",
     "name": "UZCERT",
     "country_code": "UZ",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://uzcert.uz/",
     "policy_url": "https://uzcert.uz/",
     "contact_url": null,

@@ -378,5 +378,15 @@
     "summary_id": "Ketiadaan struktur VDP formal dan kondisi konflik aktif mencegah pengujian kerentanan aktif.",
     "source_url": "https://cyberdatabase.unidir.org/en/entity/0mqgatsxrtxh/info",
     "last_checked": "2026-12-08"
+  },
+  {
+    "id": "id-dfi-nusantara-dnt",
+    "entity": "DFI Nusantara",
+    "country_code": "ID",
+    "category": "testing_prohibited",
+    "summary_en": "Terms of use accept vulnerability reports by email but forbid testing: \"You must not attempt to exfiltrate any data from our IT Infrastructure, publish any details of the suspected vulnerability, or take any actions to exploit, test or use any suspected vulnerability.\" Passive reports only.",
+    "summary_id": "Ketentuan penggunaan menerima laporan kerentanan lewat email tetapi melarang pengujian: \"You must not attempt to exfiltrate any data from our IT Infrastructure, publish any details of the suspected vulnerability, or take any actions to exploit, test or use any suspected vulnerability.\" Hanya laporan pasif.",
+    "source_url": "https://dfinusantara.co.id/terms-of-use/",
+    "last_checked": "2026-12-10"
   }
 ]

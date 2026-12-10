@@ -4,6 +4,7 @@
     "name": "Capitec Vulnerability Disclosure Policy",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf",
     "policy_url": "https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf",
     "contact_url": null,
@@ -17,7 +18,7 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"
@@ -39,7 +40,8 @@
     "id": "za-cshub-csirt-report-an-incident",
     "name": "CSHUB-CSIRT Report an Incident",
     "country_code": "ZA",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.cybersecurityhub.gov.za/report-an-incident",
     "policy_url": "https://www.cybersecurityhub.gov.za/report-an-incident",
     "contact_url": null,
@@ -76,10 +78,11 @@
     "name": "Electrum",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "http://electrum.co.za/policies/vulnerability-disclosure",
     "policy_url": "http://electrum.co.za/policies/vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "vulnerability@electrum.co.za",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -87,10 +90,11 @@
       "electrum.co.za"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Electrum will not engage in legal action against security researchers or individuals who:",
     "recognition": [
       "none"
     ],
@@ -112,6 +116,7 @@
     "name": "Kief Skole",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://app.kiefskole.co.za/responsible-disclosure",
     "policy_url": "https://app.kiefskole.co.za/responsible-disclosure",
     "contact_url": null,
@@ -126,7 +131,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "When conducting vulnerability research according to this policy, we consider the following activities to be authorized and will not initiate legal action against you or report you to law enforcement:",
     "recognition": [
       "hall_of_fame",
       "letter"
@@ -149,6 +154,7 @@
     "name": "MultiChoice Responsible Disclosure Policy",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/",
     "policy_url": "https://www.dstv.com/business/en-sn/legal/multichoice-responsible-disclosure-policy/",
     "contact_url": null,
@@ -163,7 +169,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We won’t take legal action against or suspend or terminate access to the Service of those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy (This document).",
     "recognition": [
       "none"
     ],
@@ -185,6 +191,7 @@
     "name": "Naspers Responsible Disclosure",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.naspers.com/site-services/security",
     "policy_url": "https://www.naspers.com/site-services/security",
     "contact_url": null,
@@ -196,11 +203,10 @@
       "naspers.com"
     ],
     "channels": [
-      "bugcrowd",
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We are part of the Safe Harbour project. Therefore any vulnerability reported to us in good faith will not be penalised.",
     "recognition": [
       "none"
     ],
@@ -221,7 +227,8 @@
     "id": "za-ndlambe-local-municipality",
     "name": "Ndlambe Local Municipality",
     "country_code": "ZA",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://ndlambe.gov.za/.well-known/security.txt",
     "policy_url": "https://ndlambe.gov.za/.well-known/security.txt",
     "contact_url": null,
@@ -258,6 +265,7 @@
     "name": "Paystack",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://paystack.com/vulnerability-disclosure",
     "policy_url": "https://paystack.com/vulnerability-disclosure",
     "contact_url": null,
@@ -294,7 +302,8 @@
     "id": "za-sanren-csirt-tenet-south-africa",
     "name": "SANReN CSIRT / TENET (South Africa)",
     "country_code": "ZA",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://csirt.sanren.ac.za/",
     "policy_url": "https://csirt.sanren.ac.za/",
     "contact_url": null,
@@ -332,6 +341,7 @@
     "name": "skillSYMS",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://skillsyms.com/legal/security",
     "policy_url": "https://skillsyms.com/legal/security",
     "contact_url": null,
@@ -346,7 +356,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers acting in good faith",
     "recognition": [
       "hall_of_fame",
       "letter"
@@ -369,6 +379,7 @@
     "name": "Small Enterprise Foundation",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://security.sef.co.za",
     "policy_url": "https://security.sef.co.za",
     "contact_url": null,
@@ -404,7 +415,8 @@
     "id": "za-uct-csirt-university-of-cape-town",
     "name": "UCT CSIRT; University of Cape Town",
     "country_code": "ZA",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://csirt.uct.ac.za/report-incident",
     "policy_url": "https://csirt.uct.ac.za/report-incident",
     "contact_url": null,
@@ -441,6 +453,7 @@
     "name": "Walter Sisulu University BrandShop Responsible Disclosure",
     "country_code": "ZA",
     "category": "university",
+    "program_type": "active",
     "official_url": "https://brandshop.wsu.ac.za/ecommerce/public/docs/page.php?slug=responsible-disclosure",
     "policy_url": "https://brandshop.wsu.ac.za/ecommerce/public/docs/page.php?slug=responsible-disclosure",
     "contact_url": null,
@@ -455,7 +468,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Good-faith research without data exfiltration, service disruption or privacy violation will not attract legal action.",
     "recognition": [
       "none"
     ],
@@ -477,6 +490,7 @@
     "name": "Take A Lot",
     "country_code": "ZA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.takealot.com/help/responsible-disclosure-policy",
     "policy_url": "https://www.takealot.com/help/responsible-disclosure-policy",
     "contact_url": null,

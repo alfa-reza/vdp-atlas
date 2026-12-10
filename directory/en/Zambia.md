@@ -13,6 +13,11 @@
 
 - [**Devosec**](https://www.devosec.com/security) · **Safe harbor:** Explicit · EN
   Ack 3 workdays; client systems need client written permission.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against researchers who act in good faith, stay within scope, and avoid privacy violations, data destruction or service disruption."
+
+  </details>
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

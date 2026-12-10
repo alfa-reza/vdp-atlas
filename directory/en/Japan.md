@@ -2,35 +2,16 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **14 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Passive reporting channels (14)](#passive-reporting-channels-14)
+**3 active VDPs/bounties** · **14 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (13)](#subnational-governments-13) · [Companies & platforms (3)](#companies--platforms-3)
 
 ## National government (1)
 
 - [**IPA/JPCERT/CC Early Warning Partnership**](https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html) · **Safe harbor:** None · **Recognition:** Thank-you credit · JA
   ⚠️ Scope is limited to products/software widely used in Japan and web apps mainly accessed from Japan (Japanese-language, .jp domains); formal national CVD coordination (IPA receives reports, JPCERT/CC coordinates with developers, ISO/IEC 29147-aligned); discoverer credit in countermeasure documents/JVN; reporting form in Japanese; no written safe harbor. **Restriction:** scope limited to products/software widely used in Japan and Japanese-language/.jp web apps.
 
-## Companies & platforms (3)
+## Subnational governments (13)
 
-- [**Panasonic**](https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html) · **Safe harbor:** Unknown
-  Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy.
-  <details><summary>Policy links</summary>
-
-  - **Submission URL:** https://www.panasonic.com/global/corporate/product-security/sec/psirt/inquiry.html
-
-  </details>
-
-- [**SmartHP One**](https://bugbounty.fyi/programs/yamagatan-com) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Thank-you credit · JA
-  security.txt disclosure program tracked on bugbounty.fyi with full safe harbor and credit.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "善意の脆弱性調査および本ポリシーに沿ったご報告について、弊社は法的措置を行いません。(Full safe harbor on bugbounty.fyi)."
-
-  </details>
-
-- [**The Pokémon Company**](https://www.pokemon.com/us/vulnerability-disclosure-program/) · **Safe harbor:** Unknown
-  Japanese company managing the Pokémon franchise with a vulnerability disclosure program.
-
-## Passive reporting channels (14)
+### Passive reporting channels (13)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -46,9 +27,28 @@
 - [**Suwa City CSIRT (Nagano Prefecture)**](https://www.city.suwa.lg.jp/soshiki/5/4420.html) (`info2@city.suwa.lg.jp`, JA) - Municipal PoC operated by Suwa City CSIRT (Planning and Policy Division, Smart Promotion Section). Email info2@city.suwa.lg.jp or the city contact form; phone 0266-52-4141 (ext. 360/361), weekdays 8:30-17:15 with holiday/night reception. Accepts system outage, cyber-attack and data-leak reports. No VDP terms, safe harbor, HoF or reward.
 - [**Takeo City CSIRT (Saga Prefecture)**](https://www.city.takeo.lg.jp/shisei/sesaku/informationsecurityPoC.html) (`digital@city.takeo.lg.jp`, JA) - Municipal PoC run by Takeo City CSIRT (Digital Policy Division, Information System Section). Email digital@city.takeo.lg.jp, phone 0954-27-7107, weekdays 8:30-17:15. Accepts outage, cyber-attack, data-leak and similar reports. No VDP terms, safe harbor, HoF or reward.
 - [**Tokushima Prefecture CSIRT**](https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/) (JA) - Official PoC channel; passive findings only.
-- [**Tokyo Kyosai**](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) (JA) - Passive findings only.
 - [**Tottori Prefecture CSIRT**](https://www.pref.tottori.lg.jp/265496.htm) (JA) - Official PoC channel.
 - [**Toyonaka City CSIRT**](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) (JA) - Last updated Apr 2023.
+
+## Companies & platforms (3)
+
+- [**Panasonic**](https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html) · **Safe harbor:** Unknown
+  Panasonic, the Japanese electronics group headquartered in Osaka, publishes this PSIRT policy.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.panasonic.com/global/corporate/product-security/sec/psirt/inquiry.html
+
+  </details>
+
+- [**The Pokémon Company**](https://www.pokemon.com/us/vulnerability-disclosure-program/) · **Safe harbor:** Unknown
+  Japanese company managing the Pokémon franchise with a vulnerability disclosure program.
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Tokyo Kyosai**](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) (JA) - Passive findings only.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

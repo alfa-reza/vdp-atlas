@@ -3,7 +3,8 @@
     "id": "mm-mmcert",
     "name": "mmCERT",
     "country_code": "MM",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.mmcert.org.mm",
     "policy_url": "https://www.mmcert.org.mm",
     "contact_url": null,
@@ -40,6 +41,7 @@
     "name": "Wave Mobile Money",
     "country_code": "MM",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.wave.com/en/security/responsible_disclosure/index.html",
     "policy_url": "https://www.wave.com/en/security/responsible_disclosure/index.html",
     "contact_url": null,
@@ -48,13 +50,13 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "ave.com"
+      "wave.com"
     ],
     "channels": [
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this statement during your security research, we will consider your research to be authorized, and Wave agrees not to pursue or support any legal action related to your research.",
     "recognition": [
       "none"
     ],

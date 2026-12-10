@@ -4,6 +4,7 @@
     "name": "CERT-MU / NCVD",
     "country_code": "MU",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://tmkh.govmu.org/misp/?page_id=4761",
     "policy_url": "https://tmkh.govmu.org/misp/?page_id=4761",
     "contact_url": null,

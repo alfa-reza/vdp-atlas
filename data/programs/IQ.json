@@ -3,7 +3,8 @@
     "id": "iq-darculture-book-portal",
     "name": "DarCulture book portal",
     "country_code": "IQ",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://book.darculture.gov.iq/.well-known/security.txt",
     "policy_url": "https://book.darculture.gov.iq/.well-known/security.txt",
     "contact_url": null,
@@ -41,6 +42,7 @@
     "name": "DigiFort",
     "country_code": "IQ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://digifort.iq/en/legal/responsible-disclosure/",
     "policy_url": "https://digifort.iq/en/legal/responsible-disclosure/",
     "contact_url": null,
@@ -79,6 +81,7 @@
     "name": "Earthlink Iraq",
     "country_code": "IQ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://earthlink.iq/en/bug-bounty-program/",
     "policy_url": "https://earthlink.iq/en/bug-bounty-program/",
     "contact_url": null,
@@ -115,47 +118,11 @@
     }
   },
   {
-    "id": "iq-elite-pipe-iraq",
-    "name": "Elite Pipe Iraq",
-    "country_code": "IQ",
-    "category": "passive_channel",
-    "official_url": "https://bugbounty.fyi/companies/elitepipeiraq.com",
-    "policy_url": "https://bugbounty.fyi/companies/elitepipeiraq.com",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bugbounty.fyi"
-    ],
-    "channels": [
-      "unknown"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "AR"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "recognition unverified; passive-findings channel; directory lists a no-cash security.txt program for elitepipeiraq.com; exact contact unverified; verify the official page before any approach",
-      "id": "pengakuan belum terverifikasi; kanal temuan pasif; direktori mencantumkan program security.txt tanpa uang tunai untuk elitepipeiraq.com; kontak persis belum terverifikasi; verifikasi halaman resmi sebelum pendekatan apa pun"
-    }
-  },
-  {
     "id": "iq-industrial-bank-of-iraq",
     "name": "Industrial Bank of Iraq",
     "country_code": "IQ",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://indbk.gov.iq/.well-known/security.txt",
     "policy_url": "https://indbk.gov.iq/.well-known/security.txt",
     "contact_url": null,
@@ -190,86 +157,11 @@
     }
   },
   {
-    "id": "iq-iraq-bug-bounty-platform-host-programs",
-    "name": "Iraq Bug Bounty platform; host programs",
-    "country_code": "IQ",
-    "category": "company",
-    "official_url": "https://iraqbugbounty.com/",
-    "policy_url": "https://iraqbugbounty.com/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "iraqbugbounty.com"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame",
-      "leaderboard"
-    ],
-    "reward": "token",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "reputation points + possible host-org Hall of Fame on VDP track; platform ToS §6 obliges host organizations to grant safe harbor; watch for new public programs (esp. government VDPs); paid BBP track (USD 50-50,000+) exists alongside (only the VDP track is covered by this entry)",
-      "id": "poin reputasi + kemungkinan Hall of Fame organisasi tuan rumah pada jalur VDP; ToS platform §6 mewajibkan organisasi peserta memberi safe harbor; pantau program publik baru (terutama VDP pemerintah); jalur BBP berbayar (USD 50-50.000+) berjalan berdampingan (entri ini hanya mencakup jalur VDP)"
-    }
-  },
-  {
-    "id": "iq-iraq-bug-bounty-platform-vdp",
-    "name": "Iraq Bug Bounty; platform VDP",
-    "country_code": "IQ",
-    "category": "company",
-    "official_url": "https://iraqbugbounty.com/programs/ce0129ca-cdc8-4cc7-83e6-cc063cbcd5e7",
-    "policy_url": "https://iraqbugbounty.com/programs/ce0129ca-cdc8-4cc7-83e6-cc063cbcd5e7",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "iraqbugbounty.com"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame",
-      "letter"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": {
-      "en": "public Hall of Fame + personal appreciation letter; full written safe harbor; response ≤48h, triage ≤5 workdays; very early platform (homepage stats still placeholder) = very low competition; manual-first; high-volume scanners banned, scanner reports without verified PoC out of scope",
-      "id": "Hall of Fame publik + surat apresiasi personal; safe harbor penuh tertulis; respons ≤48 jam, triase ≤5 hari kerja; platform sangat awal (statistik beranda masih placeholder) = kompetisi sangat rendah; manual-first; scanner bervolume tinggi dilarang, laporan scanner tanpa PoC terverifikasi di luar scope"
-    }
-  },
-  {
     "id": "iq-ministry-of-communications-moc",
     "name": "Ministry of Communications; MOC",
     "country_code": "IQ",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://moc.gov.iq/security-policy.txt",
     "policy_url": "https://moc.gov.iq/security-policy.txt",
     "contact_url": null,
@@ -307,6 +199,7 @@
     "name": "Miswag",
     "country_code": "IQ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://miswag.com/.well-known/security.txt",
     "policy_url": "https://miswag.com/.well-known/security.txt",
     "contact_url": "https://misw.ag/srt",
@@ -319,7 +212,6 @@
     ],
     "channels": [
       "email",
-      "hackerone",
       "security_txt"
     ],
     "safe_harbor": "explicit",
@@ -351,7 +243,8 @@
     "id": "iq-national-cybersecurity-center",
     "name": "National CyberSecurity Center (Iraq)",
     "country_code": "IQ",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.ncc.gov.iq/",
     "policy_url": null,
     "contact_url": null,

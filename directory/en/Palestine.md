@@ -2,7 +2,16 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [Universities & institutions (1)](#universities--institutions-1) · [Passive reporting channels (1)](#passive-reporting-channels-1)
+**1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Universities & institutions (1)](#universities--institutions-1)
+
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Palestine Monetary Authority (PMA)**](https://www.pma.ps/news/--ml6bbpwu) (AR/EN) - Regulator. In October 2025 it formed a banking-sector cybersecurity monitoring/response advisory team toward a national CSIRT; 2022 instructions require banks and payment firms to report incidents. No public VDP. No national CERT is listed by FIRST. Passive only; do not test bank infrastructure.
 
 ## Universities & institutions (1)
 
@@ -13,13 +22,6 @@
   - **Submission URL:** https://security.ppu.edu/contact
 
   </details>
-
-## Passive reporting channels (1)
-
-> [!WARNING]
-> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
-
-- [**Palestine Monetary Authority (PMA)**](https://www.pma.ps/news/--ml6bbpwu) (AR/EN) - Regulator. In October 2025 it formed a banking-sector cybersecurity monitoring/response advisory team toward a national CSIRT; 2022 instructions require banks and payment firms to report incidents. No public VDP. No national CERT is listed by FIRST. Passive only; do not test bank infrastructure.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -4,6 +4,7 @@
     "name": "AFAP Itaú",
     "country_code": "UY",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.afapitau.com.uy/ciberseguridad",
     "policy_url": "https://www.afapitau.com.uy/ciberseguridad",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Al revelar vulnerabilidades de manera responsable, siguiendo las directrices aquí establecidas y siempre que no se verifique incompatibilidad entre las acciones del investigador de seguridad y la legislación local vigente, Itaú se compromete a no emprender acciones legales y/u otras medidas aplicables contra el investigador.",
     "recognition": [
       "none"
     ],
@@ -39,7 +40,8 @@
     "id": "uy-certuy",
     "name": "CERTuy",
     "country_code": "UY",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
     "policy_url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
     "contact_url": null,
@@ -76,6 +78,7 @@
     "name": "La Banca de Quinielas",
     "country_code": "UY",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable",
     "policy_url": "https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable",
     "contact_url": null,

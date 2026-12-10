@@ -4,6 +4,7 @@
     "name": "Devosec",
     "country_code": "ZM",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.devosec.com/security",
     "policy_url": "https://www.devosec.com/security",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who act in good faith, stay within scope, and avoid privacy violations, data destruction or service disruption.",
     "recognition": [
       "none"
     ],
@@ -40,6 +41,7 @@
     "name": "ZCSA CIRT",
     "country_code": "ZM",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://www.csa.gov.zm/cirt",
     "policy_url": "https://www.csa.gov.zm/cirt",
     "contact_url": null,

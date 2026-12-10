@@ -3,7 +3,8 @@
     "id": "ma-carcs",
     "name": "CARCS",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://carcs.gov.ma/.well-known/security.txt",
     "policy_url": "https://carcs.gov.ma/.well-known/security.txt",
     "contact_url": null,
@@ -40,7 +41,8 @@
     "id": "ma-cert-bam-bank-al-maghrib",
     "name": "CERT-BAM (Bank Al-Maghrib)",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.bkam.ma/fr/Cert-bam",
     "policy_url": "https://www.bkam.ma/fr/Cert-bam",
     "contact_url": null,
@@ -77,7 +79,8 @@
     "id": "ma-datasouv-ma",
     "name": "datasouv.ma",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://datasouv.ma/.well-known/security.txt",
     "policy_url": "https://datasouv.ma/.well-known/security.txt",
     "contact_url": null,
@@ -116,6 +119,7 @@
     "name": "delaware Morocco",
     "country_code": "MA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.delaware.pro/en-ma/responsible-disclosure",
     "policy_url": "https://www.delaware.pro/en-ma/responsible-disclosure",
     "contact_url": null,
@@ -130,7 +134,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you did follow the instructions as mentioned here above, we will not take any legal action against you in regard to the report,",
     "recognition": [
       "thanks"
     ],
@@ -151,7 +155,8 @@
     "id": "ma-edu-cert-marwan",
     "name": "EDU-CERT / MARWAN",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "http://www.educert.ma/",
     "policy_url": "http://www.educert.ma/",
     "contact_url": null,
@@ -188,7 +193,8 @@
     "id": "ma-envoisms-ma",
     "name": "EnvoiSMS.ma",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://envoisms.ma/en/security/",
     "policy_url": "https://envoisms.ma/en/security/",
     "contact_url": null,
@@ -226,6 +232,7 @@
     "name": "Harch Atelier",
     "country_code": "MA",
     "category": "company",
+    "program_type": "passive",
     "official_url": "https://atelier.harchcorp.com/atelier/trust",
     "policy_url": "https://atelier.harchcorp.com/atelier/trust",
     "contact_url": null,
@@ -261,7 +268,8 @@
     "id": "ma-hisab-ma",
     "name": "Hisab.ma",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://hisab.ma/en/security",
     "policy_url": "https://hisab.ma/en/security",
     "contact_url": null,
@@ -298,6 +306,7 @@
     "name": "Karizma Conseil / Karizma One",
     "country_code": "MA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.karizma.ma/centre-de-confiance",
     "policy_url": "https://www.karizma.ma/centre-de-confiance",
     "contact_url": null,
@@ -312,7 +321,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Nous ne poursuivons pas une recherche menée de bonne foi dans ces règles.",
     "recognition": [
       "none"
     ],
@@ -335,7 +344,8 @@
     "id": "ma-kfc-kfc-ma",
     "name": "KFC (kfc.ma)",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://www.kfc.ma/security",
     "policy_url": "https://www.kfc.ma/security",
     "contact_url": null,
@@ -371,7 +381,8 @@
     "id": "ma-macert-dgssi",
     "name": "maCERT / DGSSI",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.dgssi.gov.ma/",
     "policy_url": "https://www.dgssi.gov.ma/",
     "contact_url": null,
@@ -408,6 +419,7 @@
     "name": "Pathé Cinémas Maroc",
     "country_code": "MA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.pathe.ma/fr/info/cvd",
     "policy_url": "https://www.pathe.ma/fr/info/cvd",
     "contact_url": null,
@@ -422,7 +434,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Nous n'engagerons aucune action en justice contre vous à propos du signalement dès lors que vous respectez nos conditions.",
     "recognition": [
       "thanks"
     ],
@@ -443,7 +455,8 @@
     "id": "ma-sahha-ma",
     "name": "Sahha.ma",
     "country_code": "MA",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://sahha.ma/en/securite",
     "policy_url": "https://sahha.ma/en/securite",
     "contact_url": null,
@@ -481,6 +494,7 @@
     "name": "Sentinel Studio",
     "country_code": "MA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.sentinelstudio.ma/security-policy",
     "policy_url": "https://www.sentinelstudio.ma/security-policy",
     "contact_url": null,
@@ -495,7 +509,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who discover and report vulnerabilities in good faith, provided they adhere to the guidelines on this page.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -517,6 +531,7 @@
     "name": "Sisal Jeux Maroc",
     "country_code": "MA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.coteetsport.ma/politique-divulgation-responsable",
     "policy_url": "https://www.coteetsport.ma/politique-divulgation-responsable",
     "contact_url": null,
@@ -531,7 +546,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Ne pas engager d'actions légales contre les chercheurs en sécurité qui signalent des vulnérabilités en suivant cette politique",
     "recognition": [
       "none"
     ],
@@ -558,6 +573,7 @@
     "name": "Skyline IS",
     "country_code": "MA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.skylineis.com/en/security",
     "policy_url": "https://www.skylineis.com/en/security",
     "contact_url": null,
@@ -572,7 +588,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not initiate legal action against you solely for activity that fully complies with its terms.",
     "recognition": [
       "thanks"
     ],
@@ -595,6 +611,7 @@
     "name": "Webnox Gestion Cloud",
     "country_code": "MA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.webnox-gestion.com/mentions-legales",
     "policy_url": "https://www.webnox-gestion.com/mentions-legales",
     "contact_url": null,
@@ -603,13 +620,13 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "ebnox-gestion.com"
+      "webnox-gestion.com"
     ],
     "channels": [
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Aucune action légale ne sera engagée contre un chercheur agissant de bonne foi dans le cadre d'une divulgation responsable.",
     "recognition": [
       "none"
     ],

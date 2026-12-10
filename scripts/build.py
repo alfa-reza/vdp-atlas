@@ -13,7 +13,6 @@ CATEGORIES_EN = [
     ("company", "Companies & platforms"),
     ("university", "Universities & institutions"),
     ("open_source", "Open-source & infrastructure"),
-    ("passive_channel", "Passive reporting channels"),
 ]
 
 CATEGORIES_ID = [
@@ -22,7 +21,6 @@ CATEGORIES_ID = [
     ("company", "Perusahaan & platform"),
     ("university", "Universitas & institusi"),
     ("open_source", "Open-source & infrastruktur"),
-    ("passive_channel", "Kontak pelaporan pasif"),
 ]
 
 DNT_GROUPS_EN = [
@@ -280,7 +278,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             "# Do-Not-Test & High-Risk Targets",
             "[Back to Home (EN)](../README.md)",
             "[Researcher Guide](../GUIDE.md)",
-            "> [!CAUTION]\n> **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources (last reviewed **2026-12-08**).",
+            "> [!CAUTION]\n> **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources (last reviewed **2026-12-10**).",
             DNT_GROUPS_EN,
             "| Entity (Source) | Country | Reason |",
             "summary_en",
@@ -292,7 +290,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             "# Daftar Do-Not-Test & Kebijakan Berisiko Tinggi",
             "[Kembali ke Beranda (ID)](../README-id.md)",
             "[Panduan Peneliti](../GUIDE-id.md)",
-            "> [!CAUTION]\n> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik (peninjauan terakhir **2026-12-08**).",
+            "> [!CAUTION]\n> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik (peninjauan terakhir **2026-12-10**).",
             DNT_GROUPS_ID,
             "| Entitas (Sumber) | Negara | Alasan |",
             "summary_id",
@@ -340,7 +338,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             by_cat = defaultdict(list)
             for p in progs:
                 by_cat[p["category"]].append(p)
-            n_passive = len(by_cat.get("passive_channel", []))
+            n_passive = sum(1 for p in progs if p["program_type"] == "passive")
             n_active = len(progs) - n_passive
 
             out = [f"# {title}", ""]
@@ -367,18 +365,26 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     if not items:
                         continue
                     items.sort(key=lambda x: clean_display_name(x["name"], c["name_en"], is_global).lower())
+                    active_items = [p for p in items if p["program_type"] == "active"]
+                    passive_items = [p for p in items if p["program_type"] == "passive"]
                     out.append(f"## {clbl} ({len(items)})")
                     out.append("")
-                    if ck == "passive_channel":
+                    for p in active_items:
+                        out.append(format_active_card(p, c["name_en"], is_global, lang))
+                        out.append("")
+                    if passive_items:
+                        sub = (
+                            f"### Passive reporting channels ({len(passive_items)})"
+                            if lang == "en"
+                            else f"### Kontak pelaporan pasif ({len(passive_items)})"
+                        )
+                        out.append(sub)
+                        out.append("")
                         out.append(passive_warn)
                         out.append("")
-                        for p in items:
+                        for p in passive_items:
                             out.append(format_passive_line(p, c["name_en"], is_global, lang))
                         out.append("")
-                    else:
-                        for p in items:
-                            out.append(format_active_card(p, c["name_en"], is_global, lang))
-                            out.append("")
 
             content_str = "\n".join(out).rstrip() + notice
             (dir_root / lang / f"{c['slug']}.md").write_text(content_str, encoding="utf-8")
@@ -389,7 +395,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     by_country_passive = defaultdict(int)
     featured = []
     for p in programs:
-        if p["category"] == "passive_channel":
+        if p["program_type"] == "passive":
             by_country_passive[p["country_code"]] += 1
         else:
             by_country_vdp[p["country_code"]] += 1
@@ -406,7 +412,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     cnt_explicit = sum(1 for p in programs if p["safe_harbor"] == "explicit")
 
     active_countries = [c for c in countries if c["country_code"] != "GLOBAL" and by_country_vdp[c["country_code"]] > 0]
-    passive_countries = [c for c in countries if c["country_code"] != "GLOBAL" and by_country_vdp[c["country_code"]] == 0]
+    passive_countries = [c for c in countries if c["country_code"] != "GLOBAL" and by_country_vdp[c["country_code"]] == 0 and by_country_passive[c["country_code"]] > 0]
     top_hubs = sorted(active_countries, key=lambda c: (-by_country_vdp[c["country_code"]], c["name_en"].lower()))[:10]
 
     # English README
@@ -432,7 +438,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "> **Always read the live official policy before touching any target.**",
         "",
         "> [!NOTE]",
-        f"> As of **2026-12-08**, this directory tracks **{fmt_num(total, 'en')} entries** (**{fmt_num(total_vdp, 'en')} active VDPs & bug bounties** and **{fmt_num(total_passive, 'en')} passive reporting channels**). Human review PRs are welcome.",
+        f"> As of **2026-12-10**, this directory tracks **{fmt_num(total, 'en')} entries** (**{fmt_num(total_vdp, 'en')} active VDPs & bug bounties** and **{fmt_num(total_passive, 'en')} passive reporting channels**). Human review PRs are welcome.",
         "> **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.",
         "",
         "## Quick Links",
@@ -540,7 +546,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "> **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**",
         "",
         "> [!NOTE]",
-        f"> Per **2026-12-08**, direktori ini menghimpun **{fmt_num(total, 'id')} entri** (**{fmt_num(total_vdp, 'id')} VDP & bug bounty aktif** dan **{fmt_num(total_passive, 'id')} kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.",
+        f"> Per **2026-12-10**, direktori ini menghimpun **{fmt_num(total, 'id')} entri** (**{fmt_num(total_vdp, 'id')} VDP & bug bounty aktif** dan **{fmt_num(total_passive, 'id')} kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.",
         "> **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.",
         "",
         "## Navigasi Cepat",

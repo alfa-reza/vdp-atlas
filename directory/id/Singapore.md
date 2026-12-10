@@ -2,9 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **3 kontak pasif** · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2) · [Kontak pelaporan pasif (3)](#kontak-pelaporan-pasif-3)
+**8 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-## Perusahaan & platform (6)
+## Pemerintah pusat (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
+
+## Perusahaan & platform (8)
 
 - [**Aztech**](https://kylaconnect.com/vulnerability-disclosure-policy/) · `security@aztech.com` · **Safe harbor:** Belum diketahui
   Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect.
@@ -12,7 +21,7 @@
 - [**DBS Bank**](https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp) · **Safe harbor:** Belum diketahui · EN/ID
   DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus.
 
-- [**Ghost**](https://docs.ghost.org/security) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+- [**Ghost**](https://docs.ghost.org/security) · `security@ghost.org` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan.
 
 - [**Payboy**](https://payboy.biz/security) · `security@payboy.biz` · **Safe harbor:** Belum diketahui
@@ -23,6 +32,19 @@
 
 - [**Zinc**](https://www.zinc.sg/disclosure-policy) · **Safe harbor:** Eksplisit · EN
   Scanner otomatis dilarang; akun sendiri saja.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Zinc Group will not initiate legal action against anyone who makes a report in compliance with this policy."
+
+  </details>
+
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif.
+- [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
 
 ## Universitas & institusi (2)
 
@@ -31,15 +53,6 @@
 
 - [**SMU InterUni Hacking Challenge**](https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (hadiah kompetisi per edisi) · EN
   Tantangan peretasan antar-universitas yang diselenggarakan bersama NUS melalui HackerOne. **Batasan:** khusus mahasiswa dan staf.
-
-## Kontak pelaporan pasif (3)
-
-> [!WARNING]
-> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
-
-- [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif.
-- [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
-- [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

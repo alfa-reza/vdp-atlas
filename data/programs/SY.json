@@ -4,6 +4,7 @@
     "name": "CyberSyria",
     "country_code": "SY",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://cybersyria.org/en/security/",
     "policy_url": "https://cybersyria.org/en/security/",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Safe harbour: as long as you stay within the scope described on this page and follow the research rules in it, we will not pursue legal action against you and will not report you to any authority. No prior permission and no signed agreement are required.",
     "recognition": [
       "thanks"
     ],
@@ -40,7 +41,8 @@
     "id": "sy-nans-information-security-center",
     "name": "NANS Information Security Center",
     "country_code": "SY",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.nans.gov.sy/en/department/information_security_center",
     "policy_url": "https://www.nans.gov.sy/en/department/information_security_center",
     "contact_url": null,

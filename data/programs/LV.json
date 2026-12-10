@@ -4,6 +4,7 @@
     "name": "CERT.LV CVD Platform",
     "country_code": "LV",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://cvd.cert.lv/registration",
     "policy_url": "https://cvd.cert.lv/registration",
     "contact_url": null,
@@ -42,6 +43,7 @@
     "name": "Jūrmala City Administration (JKARTE)",
     "country_code": "LV",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://cvd.cert.lv/programs/view/11",
     "policy_url": "https://cvd.cert.lv/programs/view/11",
     "contact_url": null,
@@ -78,10 +80,11 @@
     "name": "Latvijas Banka",
     "country_code": "LV",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
     "policy_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cyber.web@bank.lv",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -89,10 +92,11 @@
       "bank.lv"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Latvijas Banka untertakes to perform no legal actions against honest cyber security researchers and persons who:",
     "recognition": [
       "thanks"
     ],
@@ -115,6 +119,7 @@
     "name": "Latvijas Universitāte (University of Latvia)",
     "country_code": "LV",
     "category": "university",
+    "program_type": "active",
     "official_url": "https://cvd.cert.lv/programs/view/117",
     "policy_url": "https://cvd.cert.lv/programs/view/117",
     "contact_url": null,
@@ -129,7 +134,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Ja pētnieks ir rīkojies atbilstoši šiem noteikumiem, LU neuzskatīs šādas darbības par ļaunprātīgu piekļuvi vai neatļautu sistēmu izmantošanu.",
     "recognition": [
       "letter"
     ],
@@ -138,7 +143,11 @@
     "languages": [
       "EN"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Participation requires prior registration on the CERT.LV CVD platform and compliance with the program rules",
+      "id": "Partisipasi memerlukan registrasi terlebih dahulu di platform CVD CERT.LV dan kepatuhan pada aturan program"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
@@ -151,6 +160,7 @@
     "name": "Liepāja City Municipality",
     "country_code": "LV",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://cvd.cert.lv/programs/view/18",
     "policy_url": "https://cvd.cert.lv/programs/view/18",
     "contact_url": null,
@@ -188,6 +198,7 @@
     "name": "LUMII (Latvian University Institute of Mathematics and Computer Science)",
     "country_code": "LV",
     "category": "university",
+    "program_type": "active",
     "official_url": "https://cvd.cert.lv/programs/view/113",
     "policy_url": "https://cvd.cert.lv/programs/view/113",
     "contact_url": null,
@@ -225,6 +236,7 @@
     "name": "NIC.LV; .lv registry",
     "country_code": "LV",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.nic.lv/en/nic-vulnerability-reporting-procedure",
     "policy_url": "https://www.nic.lv/en/nic-vulnerability-reporting-procedure",
     "contact_url": null,
@@ -261,6 +273,7 @@
     "name": "Ropaži Municipality",
     "country_code": "LV",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://cvd.cert.lv/programs/view/23",
     "policy_url": "https://cvd.cert.lv/programs/view/23",
     "contact_url": null,
@@ -296,7 +309,8 @@
     "id": "lv-mikrotik-com",
     "name": "mikrotik.com",
     "country_code": "LV",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://mikrotik.com/supportsec",
     "policy_url": "https://mikrotik.com/supportsec",
     "contact_url": "https://mikrotik.com/support",

@@ -2,7 +2,19 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**13 VDP & bounty aktif** · **4 kontak pasif** · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (4)](#universitas--institusi-4) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**10 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (4)](#universitas--institusi-4)
+
+## Pemerintah pusat (4)
+
+### Kontak pelaporan pasif (4)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**amanahs via NCA Haseen**](https://nca.gov.sa/en/services/report-a-security-vulnerability/) (`Support@haseen.gov.sa`, AR/EN) - E-form 24/7; temuan pasif saja.
+- [**General Authority for Media Regulation (GAMR)**](https://gmedia.gov.sa/.well-known/security.txt) (`sec.dp@gmedia.gov.sa`, AR/EN) - Otoritas Umum Regulasi Media Arab Saudi menerbitkan security.txt di gmedia.gov.sa yang mengarahkan laporan kerentanan ke sec.dp@gmedia.gov.sa, dengan preferensi bahasa Arab dan Inggris serta masa berlaku hingga Oktober 2027. Berkas itu tidak menyebut halaman kebijakan, safe harbor, pengakuan, atau hadiah.
+- [**Ministry of Tourism**](https://mt.gov.sa/.well-known/security.txt) (AR/EN) - security.txt polos (kedaluwarsa 2027-11-05). Tanpa kolom Policy, cakupan, atau SLA. Situs pemerintah Saudi juga tercakup BugBounty.sa dan NCA Haseen (Haseen sudah terkatalog). Kontak security.txt serupa ada di nelc.gov.sa, vision2030.gov.sa dan gmedia.gov.sa tetapi belum diverifikasi tersendiri. Pasif saja.
+- [**Vision 2030 (Saudi Arabia)**](https://www.vision2030.gov.sa/.well-known/security.txt) (`c.h.muhammad@ceda.cm.gov.sa`, EN/AR) - Situs web resmi Vision 2030 menerbitkan security.txt minimal yang mengirim laporan ke c.h.muhammad@ceda.cm.gov.sa, alamat pada domain Dewan Urusan Ekonomi dan Pembangunan, dengan masa berlaku hingga 2031. Tidak ada halaman kebijakan, safe harbor, pengakuan, atau hadiah yang disebutkan.
 
 ## Perusahaan & platform (9)
 
@@ -31,9 +43,19 @@
 
 - [**RatePro**](https://www.ratepro-sa.com/marketing/security) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Security Hall of Fame; tanya scope tertulis dulu.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We do not pursue legal action against researchers who follow responsible disclosure practices."
+
+  </details>
 
 - [**ReWhats**](https://rewhats.reit.sa/responsible-disclosure?lang=en) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · AR/EN
   Hall of Fame (1 nama); scope sangat sempit; konfirmasi kanal dulu.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Our commitment: Not to prosecute good-faith researchers, respond within 3-7 days, and acknowledge efforts (Hall of Fame)."
+
+  </details>
 
 - [**SAHM**](https://sahm.sa/security-policy) · `security@sahm.sa` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · AR/EN
   SAHM (EWAN) menerbitkan kebijakan pengungkapan yang bertanggung jawab dan security.txt dengan security@sahm.sa sebagai kotak masuk pelaporan. Perusahaan berkomitmen tidak mengambil tindakan hukum terhadap peneliti yang beriktikad baik dan mengikuti kebijakan ini, serta menetapkan target respons (2 hari kerja untuk konfirmasi, 5 hari untuk triase, 30 hari untuk perbaikan kritis). Tidak ada hadiah uang; kredit diberikan atas permintaan.
@@ -51,15 +73,6 @@
 
 ## Universitas & institusi (4)
 
-- [**King Abdulaziz University**](https://kau.edu.sa/ar/page/cybersecurity-center) · `cybersecurity@kau.edu.sa` · **Safe harbor:** Tidak ada · AR
-  Pusat Keamanan Siber Universitas King Abdulaziz menjelaskan perannya dalam kebijakan, respons insiden, dan kesadaran, serta mencantumkan cybersecurity@kau.edu.sa (telepon 0126400000) sebagai kontak. Halaman ini merupakan kontak departemen, bukan program pengungkapan formal, dan tidak menerbitkan hadiah, pengakuan, atau safe harbor.
-
-- [**King Saud University**](https://cyber.ksu.edu.sa/en/Reporting) · **Safe harbor:** Tidak ada · AR/EN
-  Departemen Umum Keamanan Siber Universitas King Saud menjalankan formulir publik untuk melaporkan insiden siber yang juga mencakup kerentanan pada situs dan aplikasi universitas, dengan pilihan jenis seperti SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization, dan salah konfigurasi. Formulir meminta detail insiden, prioritas, dan deskripsi. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang diterbitkan.
-
-- [**Qassim University**](https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/) · `IR@qu.edu.sa` · **Safe harbor:** Tidak ada · AR/EN
-  Manajemen Keamanan Siber Universitas Qassim menjalankan layanan pelaporan kerentanan dan insiden melalui alamat surel (IR@qu.edu.sa), hotline (0163022444), dan formulir pelaporan elektronik. Laporan sebaiknya menyertakan lokasi kerentanan, tingkat risiko, dan deskripsi. Halaman ini tidak menerbitkan kebijakan pengungkapan, safe harbor, pengakuan, atau hadiah.
-
 - [**Taibah University**](https://www.taibahu.edu.sa/information-security-alert) · `ISMS@taibahu.edu.sa` · **Safe harbor:** Parsial · AR
   Halaman keamanan informasi Universitas Taibah menjelaskan hal yang perlu dilaporkan (phishing, malware, kebocoran data, rekayasa sosial) dan meminta pelapor mengirim detail melalui surel ke ISMS@taibahu.edu.sa (telepon 0148618888 ekst. 2332). Halaman ini menyatakan bahwa laporan melalui saluran resmi yang disetujui tidak menimbulkan tanggung jawab bagi pelapor, tetapi tidak memberikan otorisasi pengujian, hadiah, atau pengakuan bagi peneliti.
   <details><summary>Kutipan safe harbor</summary>
@@ -68,15 +81,14 @@
 
   </details>
 
-## Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**amanahs via NCA Haseen**](https://nca.gov.sa/en/services/report-a-security-vulnerability/) (`Support@haseen.gov.sa`, AR/EN) - E-form 24/7; temuan pasif saja.
-- [**General Authority for Media Regulation (GAMR)**](https://gmedia.gov.sa/.well-known/security.txt) (`sec.dp@gmedia.gov.sa`, AR/EN) - Otoritas Umum Regulasi Media Arab Saudi menerbitkan security.txt di gmedia.gov.sa yang mengarahkan laporan kerentanan ke sec.dp@gmedia.gov.sa, dengan preferensi bahasa Arab dan Inggris serta masa berlaku hingga Oktober 2027. Berkas itu tidak menyebut halaman kebijakan, safe harbor, pengakuan, atau hadiah.
-- [**Ministry of Tourism**](https://mt.gov.sa/.well-known/security.txt) (AR/EN) - security.txt polos (kedaluwarsa 2027-11-05). Tanpa kolom Policy, cakupan, atau SLA. Situs pemerintah Saudi juga tercakup BugBounty.sa dan NCA Haseen (Haseen sudah terkatalog). Kontak security.txt serupa ada di nelc.gov.sa, vision2030.gov.sa dan gmedia.gov.sa tetapi belum diverifikasi tersendiri. Pasif saja.
-- [**Vision 2030 (Saudi Arabia)**](https://www.vision2030.gov.sa/.well-known/security.txt) (`c.h.muhammad@ceda.cm.gov.sa`, EN/AR) - Situs web resmi Vision 2030 menerbitkan security.txt minimal yang mengirim laporan ke c.h.muhammad@ceda.cm.gov.sa, alamat pada domain Dewan Urusan Ekonomi dan Pembangunan, dengan masa berlaku hingga 2031. Tidak ada halaman kebijakan, safe harbor, pengakuan, atau hadiah yang disebutkan.
+- [**King Abdulaziz University**](https://kau.edu.sa/ar/page/cybersecurity-center) (`cybersecurity@kau.edu.sa`, AR) - Pusat Keamanan Siber Universitas King Abdulaziz menjelaskan perannya dalam kebijakan, respons insiden, dan kesadaran, serta mencantumkan cybersecurity@kau.edu.sa (telepon 0126400000) sebagai kontak. Halaman ini merupakan kontak departemen, bukan program pengungkapan formal, dan tidak menerbitkan hadiah, pengakuan, atau safe harbor.
+- [**King Saud University**](https://cyber.ksu.edu.sa/en/Reporting) (AR/EN) - Departemen Umum Keamanan Siber Universitas King Saud menjalankan formulir publik untuk melaporkan insiden siber yang juga mencakup kerentanan pada situs dan aplikasi universitas, dengan pilihan jenis seperti SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization, dan salah konfigurasi. Formulir meminta detail insiden, prioritas, dan deskripsi. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang diterbitkan.
+- [**Qassim University**](https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/) (`IR@qu.edu.sa`, AR/EN) - Manajemen Keamanan Siber Universitas Qassim menjalankan layanan pelaporan kerentanan dan insiden melalui alamat surel (IR@qu.edu.sa), hotline (0163022444), dan formulir pelaporan elektronik. Laporan sebaiknya menyertakan lokasi kerentanan, tingkat risiko, dan deskripsi. Halaman ini tidak menerbitkan kebijakan pengungkapan, safe harbor, pengakuan, atau hadiah.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

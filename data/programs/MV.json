@@ -4,6 +4,7 @@
     "name": "Maldives; NCSA",
     "country_code": "MV",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://hub.ncsa.gov.mv/resources/bug-bounty-program",
     "policy_url": "https://hub.ncsa.gov.mv/resources/bug-bounty-program",
     "contact_url": null,

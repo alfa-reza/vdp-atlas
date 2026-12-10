@@ -4,6 +4,7 @@
     "name": "ACT Government VDP",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability",
     "policy_url": "https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability",
     "contact_url": null,
@@ -40,9 +41,10 @@
     "name": "ASD/ACSC",
     "country_code": "AU",
     "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.cyber.gov.au/report-a-vulnerability",
     "policy_url": "https://www.cyber.gov.au/report-a-vulnerability",
-    "contact_url": null,
+    "contact_url": "https://www.cyber.gov.au/report-a-vulnerability;",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -76,6 +78,7 @@
     "name": "Ausgrid",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program",
     "policy_url": "https://www.ausgrid.com.au/outages-and-issues/customer-support/ausgrid-vulnerability-disclosure-program",
     "contact_url": null,
@@ -112,6 +115,7 @@
     "name": "Aussie Broadband",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/",
     "policy_url": "https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/",
     "contact_url": null,
@@ -126,7 +130,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We won’t take legal action if: You follow this policy; You avoid unauthorised access; You act in good faith; You stop testing once a vulnerability is confirmed",
     "recognition": [
       "hall_of_fame"
     ],
@@ -148,10 +152,11 @@
     "name": "Australia Post",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://auspost.com.au/about-us/about-our-site/responsible-disclosure",
     "policy_url": "https://auspost.com.au/about-us/about-our-site/responsible-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@auspost.com.au",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -159,10 +164,10 @@
       "auspost.com.au"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "To encourage responsible disclosure, we will not take legal action against security researchers in relation to the discovery and reporting of a potential security vulnerability. This is provided that all such potential security vulnerabilities are discovered and reported strictly in accordance with this Responsible Disclosure Program.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -184,6 +189,7 @@
     "name": "Bendigo Bank",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/",
     "policy_url": "https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/",
     "contact_url": null,
@@ -221,6 +227,7 @@
     "name": "Bupa Australia",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.bupa.com.au/help/privacy-and-security-trust-centre",
     "policy_url": "https://www.bupa.com.au/help/privacy-and-security-trust-centre",
     "contact_url": null,
@@ -258,6 +265,7 @@
     "name": "CEnet Limited",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://cenet.catholic.edu.au/vulnerabilitydisclosure",
     "policy_url": "https://cenet.catholic.edu.au/vulnerabilitydisclosure",
     "contact_url": null,
@@ -293,7 +301,8 @@
     "id": "au-cricket-australia",
     "name": "Cricket Australia",
     "country_code": "AU",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://www.cricket.com.au/vulnerability-disclosure-program",
     "policy_url": "https://www.cricket.com.au/vulnerability-disclosure-program",
     "contact_url": null,
@@ -330,6 +339,7 @@
     "name": "Department of Health, Disability and Ageing",
     "country_code": "AU",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy",
     "policy_url": "https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -365,7 +375,8 @@
     "id": "au-education-services-australia",
     "name": "Education Services Australia",
     "country_code": "AU",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/",
     "policy_url": "https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/",
     "contact_url": null,
@@ -402,6 +413,7 @@
     "name": "Frollo",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://frollo.com.au/vulnerability-disclosures/",
     "policy_url": "https://frollo.com.au/vulnerability-disclosures/",
     "contact_url": null,
@@ -438,6 +450,7 @@
     "name": "Heidi Health",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy",
     "policy_url": "https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -452,7 +465,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Heidi Health will not pursue civil or criminal action, and will not refer matters to law enforcement, against any individual who:",
     "recognition": [
       "none"
     ],
@@ -473,7 +486,8 @@
     "id": "au-macquarie-university",
     "name": "Macquarie University",
     "country_code": "AU",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://policies.mq.edu.au/document/view.php?id=414",
     "policy_url": "https://policies.mq.edu.au/document/view.php?id=414",
     "contact_url": null,
@@ -510,6 +524,7 @@
     "name": "Museum of Australian Democracy",
     "country_code": "AU",
     "category": "university",
+    "program_type": "active",
     "official_url": "https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program",
     "policy_url": "https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program",
     "contact_url": null,
@@ -542,49 +557,15 @@
     }
   },
   {
-    "id": "au-nsw-service-nsw",
-    "name": "NSW / Service NSW",
-    "country_code": "AU",
-    "category": "subnational_government",
-    "official_url": "https://bugcrowd.com/engagements/service-nsw-vdp",
-    "policy_url": "https://bugcrowd.com/engagements/service-nsw-vdp",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "bugcrowd",
-      "form"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Bugcrowd engagement lists 'Safe harbor' badge and scope for Service NSW VDP.",
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Bugcrowd platform VDP with explicit Bugcrowd safe harbor terms and Hall of Fame recognition.",
-      "id": "VDP platform Bugcrowd dengan ketentuan safe harbor eksplisit Bugcrowd dan pengakuan Hall of Fame."
-    }
-  },
-  {
     "id": "au-openbook-clinical",
     "name": "OpenBook Clinical",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.openbookclinical.com.au/security/vulnerability-disclosure",
     "policy_url": "https://www.openbookclinical.com.au/security/vulnerability-disclosure",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "enquiries@openbookclinical.com.au",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -592,7 +573,7 @@
       "openbookclinical.com.au"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "If you conduct security research in good faith, in accordance with this policy, we will not: Initiate legal action against you under the Copyright Act 1968, Criminal Code Act 1995, or equivalent legislation; File a complaint with law enforcement.",
@@ -617,6 +598,7 @@
     "name": "Queensland",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement",
     "policy_url": "https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement",
     "contact_url": null,
@@ -653,6 +635,7 @@
     "name": "QUT; Queensland University of Technology",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf",
     "policy_url": "https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf",
     "contact_url": null,
@@ -685,51 +668,15 @@
     }
   },
   {
-    "id": "au-rmit-university",
-    "name": "RMIT University",
-    "country_code": "AU",
-    "category": "subnational_government",
-    "official_url": "https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program",
-    "policy_url": "https://bugbounty.fyi/programs/rmit-university-vulnerability-disclosure-program",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bugbounty.fyi"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "RMIT University Bugcrowd VDP listed with partial safe harbor on bugbounty.fyi; live Bugcrowd terms need direct check.",
-      "id": "VDP Bugcrowd Universitas RMIT tercatat dengan safe harbor parsial di bugbounty.fyi; ketentuan Bugcrowd langsung perlu diperiksa."
-    }
-  },
-  {
     "id": "au-shell-energy-powershop",
     "name": "Shell Energy Powershop",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy",
     "policy_url": "https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@shellenergy.com.au",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -737,7 +684,7 @@
       "powershop.com.au"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -762,6 +709,7 @@
     "name": "South Australia",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf",
     "policy_url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0003/956613/Vulnerability-Disclosure-Policy.pdf",
     "contact_url": null,
@@ -798,6 +746,7 @@
     "name": "Tasmania Department of Education",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://tracshelp.tasc.tas.gov.au/security/",
     "policy_url": "https://tracshelp.tasc.tas.gov.au/security/",
     "contact_url": null,
@@ -834,6 +783,7 @@
     "name": "University of Melbourne",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.unimelb.edu.au/cybersecurity/report/vdp",
     "policy_url": "https://www.unimelb.edu.au/cybersecurity/report/vdp",
     "contact_url": null,
@@ -871,6 +821,7 @@
     "name": "Victoria API Platform",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.developer.vic.gov.au/policy",
     "policy_url": "https://www.developer.vic.gov.au/policy",
     "contact_url": null,
@@ -907,6 +858,7 @@
     "name": "Victorian Chamber of Commerce and Industry / VCCI",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy",
     "policy_url": "https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -943,6 +895,7 @@
     "name": "Western Australia; CITS",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy",
     "policy_url": "https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy",
     "contact_url": null,
@@ -979,6 +932,7 @@
     "name": "Western Australia; DTMI Transport",
     "country_code": "AU",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement",
     "policy_url": "https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement",
     "contact_url": null,
@@ -1015,6 +969,7 @@
     "name": "BankSA",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.banksa.com.au/online-services/security-centre/responsible-disclosure",
     "policy_url": "https://www.banksa.com.au/online-services/security-centre/responsible-disclosure",
     "contact_url": null,
@@ -1051,6 +1006,7 @@
     "name": "Finder",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.finder.com.au/vulnerability-disclosure-policy",
     "policy_url": "https://www.finder.com.au/vulnerability-disclosure-policy",
     "contact_url": null,
@@ -1087,6 +1043,7 @@
     "name": "Flatmates",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.rea-group.com/security",
     "policy_url": "https://www.rea-group.com/security",
     "contact_url": null,
@@ -1123,6 +1080,7 @@
     "name": "Grok Learning",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://groklearning.com/policies/security/",
     "policy_url": "https://groklearning.com/policies/security/",
     "contact_url": null,
@@ -1159,6 +1117,7 @@
     "name": "Myob",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.myob.com/au/about/security/report-security-vulnerability",
     "policy_url": "https://www.myob.com/au/about/security/report-security-vulnerability",
     "contact_url": null,
@@ -1195,6 +1154,7 @@
     "name": "Oz Lotteries",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://jumbointeractive.com/security-reporting",
     "policy_url": "https://jumbointeractive.com/security-reporting",
     "contact_url": "https://jumbointeractive.com/security-reporting",
@@ -1231,6 +1191,7 @@
     "name": "St. George",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure",
     "policy_url": "https://www.stgeorge.com.au/online-services/security-centre/responsible-disclosure",
     "contact_url": null,
@@ -1267,6 +1228,7 @@
     "name": "Volkis",
     "country_code": "AU",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.volkis.com.au/vulnerability-disclosure/",
     "policy_url": "https://www.volkis.com.au/vulnerability-disclosure/",
     "contact_url": "https://www.volkis.com.au/vulnerability-disclosure/#official-communication-channels",

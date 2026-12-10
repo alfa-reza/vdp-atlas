@@ -4,6 +4,7 @@
     "name": "AAUA",
     "country_code": "NG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://aaua.edu.ng/newupload/security/",
     "policy_url": "https://aaua.edu.ng/newupload/security/",
     "contact_url": null,
@@ -39,7 +40,8 @@
     "id": "ng-ceva-efl-nigeria-responsible-disclosure",
     "name": "CEVA EFL Nigeria Responsible Disclosure",
     "country_code": "NG",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://efl.ng/en-ng/responsible-disclosure",
     "policy_url": "https://efl.ng/en-ng/responsible-disclosure",
     "contact_url": null,
@@ -75,7 +77,8 @@
     "id": "ng-covenant-university",
     "name": "Covenant University",
     "country_code": "NG",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
     "policy_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
     "contact_url": null,
@@ -112,6 +115,7 @@
     "name": "Devwalls Security",
     "country_code": "NG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.devwalls.com.ng/disclosure",
     "policy_url": "https://www.devwalls.com.ng/disclosure",
     "contact_url": null,
@@ -148,6 +152,7 @@
     "name": "Jumia Group Security Vulnerability Disclosure",
     "country_code": "NG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://group.jumia.com/security",
     "policy_url": "https://group.jumia.com/security",
     "contact_url": null,
@@ -161,7 +166,7 @@
     "channels": [
       "email"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "hall_of_fame"
@@ -184,6 +189,7 @@
     "name": "Moniepoint Vulnerability Disclosure Policy",
     "country_code": "NG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://moniepoint.com/report-a-vulnerability",
     "policy_url": "https://moniepoint.com/report-a-vulnerability",
     "contact_url": null,
@@ -195,9 +201,9 @@
       "moniepoint.com"
     ],
     "channels": [
-      "hackerone"
+      "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"
@@ -219,7 +225,8 @@
     "id": "ng-ngcert-vulnerability-report",
     "name": "ngCERT Vulnerability Report",
     "country_code": "NG",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://cert.gov.ng/vulnerability-report/individual",
     "policy_url": "https://cert.gov.ng/vulnerability-report/individual",
     "contact_url": null,

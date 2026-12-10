@@ -4,6 +4,7 @@
     "name": "City of Stockholm",
     "country_code": "SE",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
     "policy_url": "https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Vi kommer inte att vidta några rättsliga åtgärder mot dig som rapporterar i god tro och utan att orsaka skada.",
     "recognition": [
       "none"
     ],
@@ -39,7 +40,8 @@
     "id": "se-g-teborgs-stad",
     "name": "Göteborgs Stad",
     "country_code": "SE",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://goteborg.se/.well-known/security.txt",
     "policy_url": "https://goteborg.se/.well-known/security.txt",
     "contact_url": null,
@@ -77,7 +79,8 @@
     "id": "se-kth-royal-institute-of-technology",
     "name": "KTH Royal Institute of Technology",
     "country_code": "SE",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.kth.se/.well-known/security.txt",
     "policy_url": "https://www.kth.se/.well-known/security.txt",
     "contact_url": null,
@@ -115,7 +118,8 @@
     "id": "se-lund-university",
     "name": "Lund University",
     "country_code": "SE",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
     "policy_url": "https://www.lunduniversity.lu.se/.well-known/security.txt",
     "contact_url": null,
@@ -150,45 +154,11 @@
     }
   },
   {
-    "id": "se-swedavia",
-    "name": "Swedavia",
-    "country_code": "SE",
-    "category": "company",
-    "official_url": "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
-    "policy_url": "https://app.intigriti.com/programs/swedavia/swedaviavdp/detail",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "intigriti"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Open to international researchers. launched Jul 2026, near-zero traffic",
-      "id": "Terbuka untuk peneliti internasional. meluncur Jul 2026, nyaris tanpa trafik"
-    }
-  },
-  {
     "id": "se-t-by-kommun",
     "name": "Täby kommun",
     "country_code": "SE",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.taby.se/sakerhetsbrist",
     "policy_url": "https://www.taby.se/sakerhetsbrist",
     "contact_url": null,
@@ -203,7 +173,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.",
     "recognition": [
       "none"
     ],
@@ -226,6 +196,7 @@
     "name": "Trustly",
     "country_code": "SE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.trustly.com/security/disclosure",
     "policy_url": "https://www.trustly.com/security/disclosure",
     "contact_url": null,
@@ -262,6 +233,7 @@
     "name": "Vattenfall",
     "country_code": "SE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://group.vattenfall.com/site-assets/privacy-policy---general",
     "policy_url": "https://group.vattenfall.com/site-assets/privacy-policy---general",
     "contact_url": null,
@@ -299,6 +271,7 @@
     "name": "Accodeing",
     "country_code": "SE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://accodeing.com/security/policy",
     "policy_url": "https://accodeing.com/security/policy",
     "contact_url": null,
@@ -335,6 +308,7 @@
     "name": "Avanza",
     "country_code": "SE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
     "policy_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
     "contact_url": null,
@@ -371,6 +345,7 @@
     "name": "BankID",
     "country_code": "SE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.bankid.com/en/disclosure",
     "policy_url": "https://www.bankid.com/en/disclosure",
     "contact_url": null,
@@ -407,6 +382,7 @@
     "name": "Min Stora Dag",
     "country_code": "SE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://intl.betternow.org/security",
     "policy_url": "https://intl.betternow.org/security",
     "contact_url": null,
@@ -443,6 +419,7 @@
     "name": "SBAB",
     "country_code": "SE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
     "policy_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
     "contact_url": null,

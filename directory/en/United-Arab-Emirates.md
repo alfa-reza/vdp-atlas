@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**12 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (10)](#companies--platforms-10) · [Passive reporting channels (3)](#passive-reporting-channels-3)
+**12 active VDPs/bounties** · **3 passive channels** · [National government (5)](#national-government-5) · [Companies & platforms (10)](#companies--platforms-10)
 
-## National government (2)
+## National government (5)
 
 - [**Central Bank of the UAE (CBUAE)**](https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/) · `information.security@cbuae.gov.ae` · **Safe harbor:** Explicit · EN/AR
   The Central Bank of the UAE runs a Vulnerability Disclosure Programme covering *.centralbank.ae and *.cbuae.gov.ae. Reports go to information.security@cbuae.gov.ae or the online form on the VDP page, with receipt acknowledged within three business days. The linked policy PDF grants legal safe harbor for research that follows its rules; no reward or public recognition is offered.
@@ -21,6 +21,15 @@
   - **Safe harbor quote:** "the VD Policy intends to give conditional access to ethical and authorized testers"
 
   </details>
+
+### Passive reporting channels (3)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**aeCERT / TDRA**](https://tdra.gov.ae/en/Services/report-a-cyber-incident) (EN/AR) - AeCERT is the UAE national computer emergency response team, run by TDRA, and offers incident remediation, IoC analysis and takedown support for fraudulent or malicious websites. Incidents are reported through TDRA's digital portal with UAE Pass, or by calling 800 12. The online service is aimed at government entities, and no vulnerability disclosure policy, safe harbor or reward is published on the pages read. **Restriction:** The cyber incident response service is for government entities only and requires a UAE Pass login..
+- [**General Commercial Gaming Regulatory Authority (GCGRA)**](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) (`security@gcgra.gov.ae`, EN/AR) - The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated.
+- [**General Secretariat of the NAMLCFTPFC (UAE)**](https://namlcftc.gov.ae/.well-known/security.txt) (`INFO@AMLCTF.GOV.AE`, EN/AR) - The security.txt of the UAE National Anti-Money Laundering and Counter-Terrorism Financing Committee's secretariat points to INFO@AMLCTF.GOV.AE and lists the site's privacy policy as its policy. It states no safe harbor, recognition or reward.
 
 ## Companies & platforms (10)
 
@@ -62,6 +71,11 @@
 
 - [**Mowazaf**](https://mowazaf.com/security/disclosure/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Public credit after fix (on request); own test companies only.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you follow these rules in good faith, we will not pursue legal action against you for your research."
+
+  </details>
 
 - [**noon**](https://www.noon.com/uae-en/security/) · `appsec@noon.com` · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Discretionary reward (Reproducible bugs rated high severity or above are eligible for rewards; medium and lower severity are assessed case by case. Amounts are not published.) · EN
   Noon runs a Responsible Disclosure Policy for *.noon.com and *.sivvi.com, excluding third-party subdomains. Reports go to appsec@noon.com; high-severity reproducible bugs are eligible for rewards, valid critical or high reports may get a private HackerOne invitation, and researchers can be listed in the public Hall of Fame. The policy says noon may take legal recourse for unlawful exploitation and publishes no safe-harbor statement. **Restriction:** Findings must stay confidential until noon has had time to resolve them, and public acknowledgment happens only with the researcher's permission..
@@ -71,15 +85,14 @@
 
   </details>
 
-- [**NovaLink**](https://novalink.technology) · **Safe harbor:** Explicit · **Recognition:** CVE credit, Hall of Fame, Letter · EN
+- [**NovaLink**](https://novalink.technology) · **Safe harbor:** None · **Recognition:** CVE credit, Hall of Fame, Letter · EN
   Public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)
 
 - [**Wio Bank**](https://wio.io/vulnerability-disclosure-program) · `RVD@wio.io` · **Safe harbor:** Explicit · EN
   Wio Bank PJSC, a digital bank headquartered in Abu Dhabi, publishes a VDP covering *.wio.io and its official mobile apps. Reports go to RVD@wio.io or the embedded HackerOne form; the bank states no reward and promises not to pursue legal action for policy-compliant research. Public disclosure should wait until a fix has been communicated to affected customers. **Restriction:** No public disclosure until a fix has been made available and communicated to affected customers..
-  <details><summary>Policy links</summary>
+  <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Provided that you adhere to this policy’s provisions in the course of your security research, we will guarantee our co-operation with you to gain an insight into the issues, and to resolve them as soon as possible. In such cases, your research will be viewed as authorised, and the WIO will neither pursue nor recommend initiating legal action pertaining to the conducted research."
-  - **Submission URL:** https://hackerone.com/839ff2f1-efe0-42b7-860a-d2305510cab1/embedded_submissions/new?locale=en
 
   </details>
 
@@ -90,15 +103,6 @@
   - **Safe harbor quote:** "ZAND Bank considers vulnerability research conducted in good faith, in accordance with this policy, as authorized. ZAND Bank will not pursue legal action against individuals who comply with this policy, applicable UAE laws, and do not exploit vulnerabilities beyond proof-of-concept validation."
 
   </details>
-
-## Passive reporting channels (3)
-
-> [!WARNING]
-> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
-
-- [**aeCERT / TDRA**](https://tdra.gov.ae/en/Services/report-a-cyber-incident) (EN/AR) - AeCERT is the UAE national computer emergency response team, run by TDRA, and offers incident remediation, IoC analysis and takedown support for fraudulent or malicious websites. Incidents are reported through TDRA's digital portal with UAE Pass, or by calling 800 12. The online service is aimed at government entities, and no vulnerability disclosure policy, safe harbor or reward is published on the pages read. **Restriction:** The cyber incident response service is for government entities only and requires a UAE Pass login..
-- [**General Commercial Gaming Regulatory Authority (GCGRA)**](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) (`security@gcgra.gov.ae`, EN/AR) - The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated.
-- [**General Secretariat of the NAMLCFTPFC (UAE)**](https://namlcftc.gov.ae/.well-known/security.txt) (`INFO@AMLCTF.GOV.AE`, EN/AR) - The security.txt of the UAE National Anti-Money Laundering and Counter-Terrorism Financing Committee's secretariat points to INFO@AMLCTF.GOV.AE and lists the site's privacy policy as its policy. It states no safe harbor, recognition or reward.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

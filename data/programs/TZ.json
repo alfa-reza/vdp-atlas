@@ -3,7 +3,8 @@
     "id": "tz-tz-cert",
     "name": "TZ-CERT",
     "country_code": "TZ",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://tzcert.go.tz",
     "policy_url": "https://tzcert.go.tz",
     "contact_url": null,
@@ -40,10 +41,11 @@
     "name": "Vodacom Tanzania Bug Bounty",
     "country_code": "TZ",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.vodacom.co.tz/bug-bounty",
     "policy_url": "https://www.vodacom.co.tz/bug-bounty",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "bugbounty@vodacom.co.tz",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -51,9 +53,10 @@
       "vodacom.co.tz"
     ],
     "channels": [
-      "hackerone"
+      "email",
+      "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"

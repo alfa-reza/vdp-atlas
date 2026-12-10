@@ -4,6 +4,7 @@
     "name": "NKSC / CERT-LT",
     "country_code": "LT",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://www.nksc.lt/pranesti-spraga.html",
     "policy_url": "https://www.nksc.lt/pranesti-spraga.html",
     "contact_url": null,
@@ -19,7 +20,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Jeigu laikomasi šiu taisyklių - teisinė atsakomybė netaikoma.",
     "recognition": [
       "none"
     ],
@@ -41,7 +42,8 @@
     "id": "lt-vilnius-cyber-grid",
     "name": "Vilnius Cyber Grid",
     "country_code": "LT",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.first.org/members/teams/vcg",
     "policy_url": "https://www.first.org/members/teams/vcg",
     "contact_url": null,
@@ -78,7 +80,8 @@
     "id": "lt-vilnius-university-litnet",
     "name": "Vilnius University / LITNET",
     "country_code": "LT",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://litnet.lt/en/about-litnet/structure/",
     "policy_url": "https://litnet.lt/en/about-litnet/structure/",
     "contact_url": null,

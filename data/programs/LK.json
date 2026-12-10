@@ -4,6 +4,7 @@
     "name": "Arimac Vulnerability Disclosure Policy",
     "country_code": "LK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://arimac.digital/vulnerability-disclosure-policy/",
     "policy_url": "https://arimac.digital/vulnerability-disclosure-policy/",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you act in good faith, comply with this Vulnerability Disclosure Policy, make every effort to avoid privacy violations, data destruction, service interruption, or disruption to our systems, and promptly report any vulnerabilities you discover, we will not pursue legal action against you solely for your vulnerability research and disclosure activities conducted under this policy.",
     "recognition": [
       "none"
     ],
@@ -40,6 +41,7 @@
     "name": "Asyntax",
     "country_code": "LK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.asyntax.com/security",
     "policy_url": "https://www.asyntax.com/security",
     "contact_url": null,
@@ -54,7 +56,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who act in good faith, follow this policy, and avoid privacy violations, data destruction and service disruption.",
     "recognition": [
       "thanks"
     ],
@@ -76,6 +78,7 @@
     "name": "Digital Trust Alliance (DigiT Portal) Responsible Disclosure",
     "country_code": "LK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://portal.digitaltrust.lk/policies/vulnerability-disclosure",
     "policy_url": "https://portal.digitaltrust.lk/policies/vulnerability-disclosure",
     "contact_url": null,
@@ -90,7 +93,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you act in good faith and follow these rules, we will treat your research as authorised, work with you to understand and fix the problem, and will not pursue or support legal action against you for it.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -111,7 +114,8 @@
     "id": "lk-invorg",
     "name": "INVORG",
     "country_code": "LK",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://websitesdemo.invorg.com/security",
     "policy_url": "https://websitesdemo.invorg.com/security",
     "contact_url": null,
@@ -120,7 +124,7 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "ebsitesdemo.invorg.com"
+      "websitesdemo.invorg.com"
     ],
     "channels": [
       "email"
@@ -147,7 +151,8 @@
     "id": "lk-pdasl",
     "name": "PDASL",
     "country_code": "LK",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://pdasl.gov.lk/contact",
     "policy_url": "https://pdasl.gov.lk/contact",
     "contact_url": null,
@@ -183,7 +188,8 @@
     "id": "lk-president-s-fund-president-s-office",
     "name": "President's Fund / President's Office",
     "country_code": "LK",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.presidentsfund.gov.lk/.well-known/security.txt",
     "policy_url": "https://www.presidentsfund.gov.lk/.well-known/security.txt",
     "contact_url": null,
@@ -220,7 +226,8 @@
     "id": "lk-president-s-media-division-pmd",
     "name": "President's Media Division (PMD)",
     "country_code": "LK",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://pmd.gov.lk",
     "policy_url": "https://pmd.gov.lk",
     "contact_url": null,
@@ -256,7 +263,8 @@
     "id": "lk-prime-minister-s-office",
     "name": "Prime Minister's Office",
     "country_code": "LK",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.pmoffice.gov.lk/divisions/8",
     "policy_url": "https://www.pmoffice.gov.lk/divisions/8",
     "contact_url": null,
@@ -292,7 +300,8 @@
     "id": "lk-sri-lanka-cert",
     "name": "Sri Lanka CERT",
     "country_code": "LK",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.cert.gov.lk/faqs",
     "policy_url": "https://www.cert.gov.lk/faqs",
     "contact_url": null,
@@ -329,6 +338,7 @@
     "name": "SriLankan Airlines",
     "country_code": "LK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure",
     "policy_url": "https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure",
     "contact_url": null,
@@ -365,6 +375,7 @@
     "name": "SunLicense",
     "country_code": "LK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://docs.sunlicense.com/legal/vulnerability-disclosure",
     "policy_url": "https://docs.sunlicense.com/legal/vulnerability-disclosure",
     "contact_url": null,

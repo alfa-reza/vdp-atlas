@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**60 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (56)](#companies--platforms-56) · [Passive reporting channels (6)](#passive-reporting-channels-6)
+**60 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (7)](#subnational-governments-7) · [Companies & platforms (57)](#companies--platforms-57)
 
 ## National government (2)
 
@@ -12,7 +12,7 @@
 - [**NIXI (National Internet Exchange of India)**](https://nixi.in/.well-known/security.txt) · `itadmin@nixi.in` · **Safe harbor:** Unknown · EN
   National Internet Exchange of India (MeitY-recognized section 8 company operating .in and Bharat domains) publishes a security.txt (Expires 2027-09-21) with an email reporting contact. No detailed vulnerability disclosure policy page found at verification time.
 
-## Subnational governments (2)
+## Subnational governments (7)
 
 - [**HRTC Himachal Pradesh**](https://hrtchp.com/security.txt) · **Safe harbor:** None · EN
   Explicitly no monetary compensation; web + mobile booking scope; detailed qualifying list.
@@ -20,7 +20,18 @@
 - [**SBTE Bihar**](https://sbte.bihar.gov.in/.well-known/security.txt) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN/HI
   Official Acknowledgements + Policy pages exist (verify Policy text live before active testing)
 
-## Companies & platforms (56)
+### Passive reporting channels (5)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CERT-Kerala (CERT-K)**](https://www.eitd.kerala.gov.in/en/cert-k/) (`secy.itd@kerala.gov.in`, EN) - Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.
+- [**CSIRT Tamil Nadu (CSIRT TN)**](https://csirt.tn.gov.in/index.html) (`info.csatn@tn.gov.in`, EN) - Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.
+- [**MJP - Maharashtra Jeevan Pradhikaran**](https://mjp.maharashtra.gov.in/.well-known/security.txt) (`admin@mjp.gov.in`, EN) - security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target.
+- [**TTFC - Tamil Nadu**](https://ttfc.tn.gov.in/.well-known/security.txt) (`info@q-tether.com`, EN) - Vendor contact info@q-tether.com; entity identity unconfirmed; verify live; passive findings only.
+- [**Ulhasnagar Municipal Corporation**](https://library.umc.gov.in/.well-known/security.txt) (EN) - Security contact.
+
+## Companies & platforms (57)
 
 - [**Apna**](https://apna.co/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Apna publishes a VDP covering apna.co, employer.apna.co and its mobile apps, with explicit safe harbor, email and form reporting, a hall of fame and no cash rewards.
@@ -87,8 +98,13 @@
 - [**Groww**](https://groww.in/p/security/) · **Safe harbor:** Unknown · EN
   Groww's own security-practices page directs bug submitters to its security.groww.in portal, but the live page read gives no reward, scope, or safe-harbor terms.
 
-- [**IISc**](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+- [**IISc**](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) · `ciso@iisc.ac.in` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Ack ≤5 workdays; recognition discretionary; request it explicitly; automated-tool findings rejected.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Not pursue legal action for good faith research that is in compliance to this Policy."
+
+  </details>
 
 - [**ImpactGuru**](https://www.impactguru.com/bug-bounty) · **Safe harbor:** None · **Recognition:** Certificate, Hall of Fame · **Reward:** Paid bounty · EN
   ImpactGuru's Responsible Disclosure Bug Bounty offers a monetary reward by severity plus a certificate and Hall of Fame mention for reports emailed to bugbounty@impactguru.com, scoped to whitehat.impactguru.com and its mobile apps.
@@ -99,7 +115,7 @@
 - [**Instamojo**](https://support.instamojo.com/hc/en-us/articles/207758769-Instamojo-Bug-Bounty-Policy) · **Safe harbor:** None · EN
   Instamojo's help-center Bug Bounty Policy takes reports at bugbounty@instamojo.com for its listed domains and apps but states bounty transfers are temporarily paused.
 
-- [**Intucate**](https://www.intucate.com/vdp/) · **Safe harbor:** Unknown · **Recognition:** Certificate, Hall of Fame · EN
+- [**Intucate**](https://www.intucate.com/vdp/) · `security@intucate.com` · **Safe harbor:** Unknown · **Recognition:** Certificate, Hall of Fame · EN
   VDP published August 2026 offering Hall of Fame and certificate for valid submissions.
 
 - [**ixigo**](https://www.ixigo.com/responsible-disclosure-policy) · `security@ixigo.com` · **Safe harbor:** None · **Reward:** Discretionary reward (The minimum reward value for eligible submissions is monetary or other goodies, as determined by ixigo.) · EN
@@ -107,6 +123,11 @@
 
 - [**Layers Education**](https://layers.education/responsible-disclosure-policy) · **Safe harbor:** Explicit · EN
   Education SaaS; scope *.layers.education and *.layers.digital, official apps and documented APIs. Automated scanning without manual verification excluded. No participant limit.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Provided you comply with this Responsible Disclosure Policy, Layers Education will not initiate legal action against you for good-faith security research."
+
+  </details>
 
 - [**Licious**](https://www.licious.in/bug-bounty-guidelines) · **Safe harbor:** Explicit · **Reward:** Paid bounty (Reward amounts are tied to severity, exploitability and report quality; no fixed payout table is published.) · EN
   Bug bounty guidelines with a Google Form reporting channel and triage SLAs by severity. Public disclosure is prohibited. In scope: the Licious web application, the Android and iOS apps and Licious APIs.
@@ -128,7 +149,7 @@
 - [**MakeMyTrip**](https://www.makemytrip.com/pwa-hlp/mmtbb/report) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   MakeMyTrip's vulnerability disclosure page on its own domain takes reports via its web form without expectation of reward and lists past responsible-disclosure contributors in a Thanks section.
 
-- [**Mata Sundri College for Women, Univ. of Delhi**](https://mail.mscw.ac.in/gallery/terms-and-conditions) · **Safe harbor:** None · EN
+- [**Mata Sundri College for Women, Univ. of Delhi**](https://mail.mscw.ac.in/gallery/terms-and-conditions) · `support@mscw.ac.in` · **Safe harbor:** None · EN
   Disciplinary safe-harbour only (weak)
 
 - [**McDelivery (McDonald's India West & South)**](https://mcdelivery.co.in/bug-bounty) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty · EN
@@ -154,8 +175,13 @@
 - [**Myntra**](http://www.myntra.com/security/whitehat) · `security@myntra.com` · **Safe harbor:** Unknown
   Myntra is an Indian online fashion retailer with a whitehat security page.
 
-- [**NPPA - National Positive Psychology Association**](https://nppassociation.org/page/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+- [**NPPA - National Positive Psychology Association**](https://nppassociation.org/page/responsible-disclosure) · `admin@nppassociation.org` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame empty ("Be the first"); confirmation ≤5 workdays; self-made test accounts explicitly allowed; IIT Delhi-based association.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you follow these rules in good faith, NPPA will not take legal action against you or report you to the authorities for your research."
+
+  </details>
 
 - [**Nykaa**](https://www.nykaa.com/responsible-disclosure) · `it-security@nykaa.com` · **Safe harbor:** Unknown
   Indian beauty and fashion e-commerce company with a responsible disclosure program.
@@ -182,8 +208,13 @@
 - [**Pepperfry**](https://www.pepperfry.com/tnc/whitehat.html) · `security@pepperfry.com` · **Safe harbor:** Unknown
   Pepperfry is an Indian furniture e-commerce company with a whitehat disclosure page.
 
-- [**PharmEasy**](https://pharmeasy.in/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+- [**PharmEasy**](https://pharmeasy.in/vulnerability-disclosure-policy) · `infosec@pharmeasy.in` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public recognition, Hall of Fame for Critical/High only; scope pharmeasy.in + blog + api only; ⚠️ stop-and-notify immediately on PII/financial data; automated-scanner reports rejected.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, will work with you to understand and resolve the issue quickly, and Pharmeasy will not initiate or recommend legal action related to your research."
+
+  </details>
 
 - [**PhonePe**](https://www.phonepe.com/report-vulnerability/) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Responsible disclosure page with a public report form. Recognition is Hall of Fame only, and the team targets 3-5 business days for a first reply. In scope: PhonePe and Share.Market apps, phonepe.com, support/business/api subdomains and Indus OS products.
@@ -196,6 +227,11 @@
 
 - [**Pingovo**](https://pingovo.com/responsible-disclosure) · **Safe harbor:** Explicit · EN
   Critical ack 24h; scanner-only reports rejected.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Saproh will not initiate or pursue civil or criminal action against researchers who discover and report security vulnerabilities in good faith and in full compliance with this Policy."
+
+  </details>
 
 - [**Policybazaar**](https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf) · `infosec@policybazaar.com` · **Safe harbor:** None · **Reward:** Paid bounty (Critical PII findings pay $500-2000 and high findings $100-500, at Policybazaar's discretion.) · EN
   PII Bug Bounty Guidelines version 5.0, document code Policybazaar-PII-BBG-V5.0, released 25 October 2026 and published as a PDF on the Policybazaar CDN. Personal data findings on *.policybazaar.com and *.pbpartners.com plus the mobile apps are in scope. **Restriction:** Researchers must register as an applicant and obtain written authorization before testing..
@@ -218,11 +254,16 @@
 - [**Tata 1mg**](https://www.1mg.com/.well-known/security.txt) · `bugbounty@1mg.com` · **Safe harbor:** Unknown · EN
   Indian digital healthcare platform (Tata Group) publishes a security.txt (Expires 2027-07-21) pointing to a dedicated bug bounty mailbox. No self-hosted policy page was found at verification time; rewards and safe harbor status unknown.
 
-- [**TeenFounders**](https://teenfounders.in/security) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+- [**TeenFounders**](https://teenfounders.in/security) · `hello@teenfounders.in` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Permanent Security Hall of Fame for verified submissions; ⚠️ teen users + camera age-verification; own account only, minimal proof, get written safe-harbor confirmation before active testing; ack 24-48h.
 
-- [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+- [**Thyrocare**](https://archive.thyrocare.com/vulnerability-disclosure-policy) · `infosec@thyrocare.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Public recognition, Hall of Fame for Critical/High only; scope thyrocare.com + thyronxt only; ⚠️ diagnostic patient data; stop-and-notify; confirm archive.-hosted policy still current on main site.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized. We will work with you to understand and resolve the issue quickly and Thyrocare will not initiate or recommend legal action related to your research."
+
+  </details>
 
 - [**Times Internet**](https://timesinternet.in/responsible-disclosure/policy.html) · `responsible-disclosure@timesinternet.in` · **Safe harbor:** None · EN
   India's largest digital media company (The Times of India, Economic Times). Permission-first policy: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing. The same policy is referenced from mirchi.in. **Restriction:** Permission-first: unauthorized testing is prohibited and may result in legal action; researchers must email the security team with proposed scope and methods before testing..
@@ -261,8 +302,13 @@
 
   </details>
 
-- [**Yubi**](https://www.go-yubi.com/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+- [**Yubi**](https://www.go-yubi.com/responsible-disclosure-policy) · `disclosure@go-yubi.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Security Hall of Fame (only 2 names); decision ≤72h (silence = rejected); scope go-yubi.com + pool login/API/SSO; scanners/fuzzers banned; include X-CAPL-CVD header on test traffic.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Yubi will not engage in legal action against individuals or entities that submit vulnerability reports that cover in scope of products and services (as defined above), through the approved channels (defined below)."
+
+  </details>
 
 - [**Zerodha**](https://zerodha.com/bug-bounty/) · **Safe harbor:** Unknown · **Reward:** Paid bounty · EN
   Zerodha's own-domain bug bounty page is only for valid security bugs, routes reports to Com Olho's Zerodha Bug Bounty Program, and says valid issues spotted are fairly rewarded, with program terms held on the external portal.
@@ -270,17 +316,12 @@
 - [**Zomato**](https://www.zomato.com/security) · `security@zomato.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Zomato is an Indian food delivery platform with a security page for vulnerability reports. Listed in diodb as full safe harbor (unverified)
 
-## Passive reporting channels (6)
+### Passive reporting channels (1)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**AMUL**](https://amul.com/.well-known/security.txt) (EN) - Passive reporting channel via security.txt contacts without active testing permission.
-- [**CERT-Kerala (CERT-K)**](https://www.eitd.kerala.gov.in/en/cert-k/) (`secy.itd@kerala.gov.in`, EN) - Kerala state CERT, established May 2010 under the Electronics & IT Department. Contact numbers for E&IT sections and secy.itd@kerala.gov.in. No published VDP terms, safe harbor, HoF or reward; it is an incident-response/reporting channel.
-- [**CSIRT Tamil Nadu (CSIRT TN)**](https://csirt.tn.gov.in/index.html) (`info.csatn@tn.gov.in`, EN) - Tamil Nadu state CSIRT with incident reporting at info.csatn@tn.gov.in and published phone numbers. A vulnerability reporting form is published at https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. No public safe harbor, HoF or reward were found. A separate Tamil Nadu entry (TTFC) already exists in the directory.
-- [**MJP - Maharashtra Jeevan Pradhikaran**](https://mjp.maharashtra.gov.in/.well-known/security.txt) (`admin@mjp.gov.in`, EN) - security.txt expired 2023; passive-findings channel only; if you already hold a passive finding, a single polite report can confirm whether the mailbox is still monitored; do not probe or test the target.
-- [**TTFC - Tamil Nadu**](https://ttfc.tn.gov.in/.well-known/security.txt) (`info@q-tether.com`, EN) - Vendor contact info@q-tether.com; entity identity unconfirmed; verify live; passive findings only.
-- [**Ulhasnagar Municipal Corporation**](https://library.umc.gov.in/.well-known/security.txt) (EN) - Security contact.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

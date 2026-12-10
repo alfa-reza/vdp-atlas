@@ -1,44 +1,10 @@
 [
   {
-    "id": "gr-aegean-airlines",
-    "name": "Aegean Airlines",
-    "country_code": "GR",
-    "category": "company",
-    "official_url": "https://hackerone.com/aegean_airlines_vdp",
-    "policy_url": "https://hackerone.com/aegean_airlines_vdp",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "hackerone"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Adheres to Gold Standard Safe Harbor (HackerOne).",
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Aegean Airlines HackerOne VDP featuring platform safe harbor and researcher thanks.",
-      "id": "HackerOne VDP Aegean Airlines yang menampilkan platform safe harbor dan ucapan terima kasih."
-    }
-  },
-  {
     "id": "gr-ncsa",
     "name": "NCSA",
     "country_code": "GR",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://cyber.gov.gr",
     "policy_url": "https://cyber.gov.gr",
     "contact_url": null,

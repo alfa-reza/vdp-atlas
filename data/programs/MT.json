@@ -4,10 +4,11 @@
     "name": "Malta Government via govmtCSIRT",
     "country_code": "MT",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
     "policy_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "govmtCSIRT@gov.mt",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -15,10 +16,10 @@
       "maltaschoolgames.gov.mt"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "No legal action shall be taken by the Agent if the researcher(s) conform to the provisions of this Policy.",
     "recognition": [
       "none"
     ],

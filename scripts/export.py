@@ -6,7 +6,7 @@ Exports canonical JSON under `data/` to `dist/` (gitignored):
   - sqlite  : SQLite database (tables + indexes + views)
   - csv     : Excel-friendly CSV (UTF-8 BOM, includes country name)
   - jsonl   : Newline-delimited JSON (1 program per line, for jq/streaming)
-  - domains : Active target domains only (domains.txt, excludes passive_channel)
+  - domains : Active target domains only (domains.txt, excludes passive programs)
 
 Run with no arguments for a 3-step interactive prompt, or pass CLI flags.
 """
@@ -22,7 +22,16 @@ import sys
 from dataclasses import dataclass, field
 from typing import Any
 
+_SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+
+from platforms import is_platform_host  # noqa: E402
+from validate import _ENUMS  # noqa: E402
+
 FORMATS = ("json", "sqlite", "csv", "jsonl", "domains")
+VALID_CATEGORIES = _ENUMS["category"]
+VALID_PROGRAM_TYPES = _ENUMS["program_type"]
 
 
 @dataclass
@@ -34,6 +43,7 @@ class Config:
     active_only: bool = False
     countries: list[str] = field(default_factory=list)
     categories: list[str] = field(default_factory=list)
+    program_types: list[str] = field(default_factory=list)
     safe_harbor: list[str] = field(default_factory=list)
     reward: list[str] = field(default_factory=list)
     search: str = ""
@@ -53,6 +63,7 @@ def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]
 def filter_programs(programs: list[dict], cfg: Config) -> list[dict]:
     c_set = {c.upper() for c in cfg.countries}
     cat_set = set(cfg.categories)
+    ptype_set = set(cfg.program_types)
     sh_set = set(cfg.safe_harbor)
     rew_set = set(cfg.reward)
     q = cfg.search.strip().lower()
@@ -61,9 +72,11 @@ def filter_programs(programs: list[dict], cfg: Config) -> list[dict]:
     for p in programs:
         if c_set and p["country_code"].upper() not in c_set:
             continue
-        if cfg.active_only and p["category"] == "passive_channel":
+        if cfg.active_only and p["program_type"] != "active":
             continue
         if cat_set and p["category"] not in cat_set:
+            continue
+        if ptype_set and p["program_type"] not in ptype_set:
             continue
         if sh_set and p["safe_harbor"] not in sh_set:
             continue
@@ -148,6 +161,7 @@ def export_json(
 ) -> tuple[pathlib.Path, str]:
     payload = {
         "meta": {
+            "schema_version": "3",
             "exported_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "lang": cfg.lang,
             "total_programs": len(programs),
@@ -203,6 +217,7 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
 
     row.update({
         "category": p["category"],
+        "program_type": p["program_type"],
         "official_url": p.get("official_url") or (None if for_sqlite else ""),
         "policy_url": p.get("policy_url") or (None if for_sqlite else ""),
         "contact_url": p.get("contact_url") or (None if for_sqlite else ""),
@@ -293,7 +308,7 @@ def export_sqlite(
         CREATE TABLE programs (
             id TEXT PRIMARY KEY, name TEXT NOT NULL,
             country_code TEXT NOT NULL REFERENCES countries(country_code),
-            category TEXT NOT NULL, official_url TEXT, policy_url TEXT, contact_url TEXT,
+            category TEXT NOT NULL, program_type TEXT NOT NULL, official_url TEXT, policy_url TEXT, contact_url TEXT,
             contact_email TEXT, securitytxt_url TEXT, pgp_key_url TEXT, hall_of_fame_url TEXT,
             domains_json TEXT NOT NULL, channels_json TEXT NOT NULL, safe_harbor TEXT NOT NULL,
             safe_harbor_evidence TEXT, recognition_json TEXT NOT NULL, reward TEXT NOT NULL,
@@ -306,6 +321,7 @@ def export_sqlite(
         );
         CREATE INDEX idx_programs_country ON programs(country_code);
         CREATE INDEX idx_programs_category ON programs(category);
+        CREATE INDEX idx_programs_program_type ON programs(program_type);
         CREATE INDEX idx_programs_safe_harbor ON programs(safe_harbor);
         CREATE INDEX idx_programs_reward ON programs(reward);
         CREATE INDEX idx_dnt_country ON do_not_test(country_code);
@@ -313,10 +329,13 @@ def export_sqlite(
             SELECT p.*, {v_country}, c.slug AS country_slug
             FROM programs p JOIN countries c ON c.country_code = p.country_code;
         CREATE VIEW v_active_programs AS
-            SELECT * FROM v_programs_enriched WHERE category != 'passive_channel';
+            SELECT * FROM v_programs_enriched WHERE program_type = 'active';
+        CREATE VIEW v_passive_programs AS
+            SELECT * FROM v_programs_enriched WHERE program_type = 'passive';
     """)
 
     cur.executemany("INSERT INTO export_meta VALUES (?, ?)", [
+        ("schema_version", "3"),
         ("exported_at", dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")),
         ("lang", cfg.lang),
         ("total_programs", str(len(programs))),
@@ -330,8 +349,8 @@ def export_sqlite(
 
 
 def export_domains(out_dir: pathlib.Path, programs: list[dict]) -> tuple[pathlib.Path, str]:
-    active = [p for p in programs if p["category"] != "passive_channel"]
-    domains = sorted({d.strip().lower() for p in active for d in (p.get("domains") or []) if d.strip()})
+    active = [p for p in programs if p["program_type"] == "active"]
+    domains = sorted({d.strip().lower() for p in active for d in (p.get("domains") or []) if d.strip() and not is_platform_host(d.strip())})
     out_path = out_dir / "domains.txt"
     out_path.write_text("\n".join(domains) + ("\n" if domains else ""), encoding="utf-8")
     skipped = len(programs) - len(active)
@@ -349,8 +368,9 @@ def _ask(label: str, default: str = "") -> str:
 
 
 def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Config:
-    active_cnt = sum(1 for p in programs if p["category"] != "passive_channel")
-    print(f"\nVDP Atlas Exporter ({len(programs):,} entries: {active_cnt:,} active | {len(countries)} countries)\n")
+    active_cnt = sum(1 for p in programs if p["program_type"] == "active")
+    passive_cnt = len(programs) - active_cnt
+    print(f"\nVDP Atlas Exporter ({len(programs):,} entries: {active_cnt:,} active | {passive_cnt:,} passive | {len(countries)} countries)\n")
 
     print("1/3 Format (comma-separated, e.g. 1,2 or 'all'):")
     print("  1) json    - Full JSON (countries + programs + do-not-test)")
@@ -386,6 +406,7 @@ def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Conf
     print("  3) Explicit safe harbor only")
     print("  4) Paid bounties only")
     print("  5) Filter by country / keyword")
+    print(f"  6) Passive only ({passive_cnt:,} passive reporting channels)")
     fchoice = _ask("Filter", "1")
     if fchoice == "1":
         cfg.active_only = True
@@ -400,6 +421,8 @@ def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Conf
         if cc:
             cfg.countries = [x.strip().upper() for x in cc.split(",") if x.strip()]
         cfg.search = _ask("  Keyword search (blank = none)", "")
+    elif fchoice == "6":
+        cfg.program_types = ["passive"]
     print()
     return cfg
 
@@ -408,9 +431,10 @@ def parse_args(argv: list[str]) -> tuple[argparse.Namespace, bool]:
     p = argparse.ArgumentParser(description="Export VDP Atlas dataset locally into dist/.")
     p.add_argument("--format", dest="formats", default="json,sqlite", help="Comma-separated: json,sqlite,csv,jsonl,domains, or 'all'")
     p.add_argument("--lang", choices=("all", "en", "id"), default="all", help="Output language (default: all)")
-    p.add_argument("--active-only", action="store_true", help="Exclude passive_channel entries")
+    p.add_argument("--active-only", action="store_true", help="Only active programs (program_type=active); excludes passive reporting channels")
     p.add_argument("--country", default="", help="Filter country codes (e.g. ID,SG,GLOBAL)")
-    p.add_argument("--category", default="", help="Filter categories (comma-separated)")
+    p.add_argument("--category", default="", help="Filter categories (comma-separated: national_government,subnational_government,company,university,open_source)")
+    p.add_argument("--program-type", default="", help="Filter program type: active,passive")
     p.add_argument("--safe-harbor", default="", help="Filter safe_harbor: explicit,partial,none,unknown")
     p.add_argument("--reward", default="", help="Filter reward: paid,token,discretionary,none,unknown")
     p.add_argument("--search", default="", help="Search text in name, domains, or notes")
@@ -418,6 +442,20 @@ def parse_args(argv: list[str]) -> tuple[argparse.Namespace, bool]:
     p.add_argument("--out", default="dist", help="Output directory (default: dist)")
     p.add_argument("-i", "--interactive", action="store_true", help="Run interactive prompt")
     args = p.parse_args(argv)
+    cats = [x.strip() for x in args.category.split(",") if x.strip()]
+    for cat in cats:
+        if cat == "passive_channel":
+            p.error(
+                "passive_channel is no longer a category; use --program-type passive "
+                "to export passive reporting channels, or pick one of: "
+                + ", ".join(VALID_CATEGORIES)
+            )
+        if cat not in VALID_CATEGORIES:
+            p.error(f"unknown category {cat!r}; valid: {', '.join(VALID_CATEGORIES)}")
+    ptypes = [x.strip() for x in args.program_type.split(",") if x.strip()]
+    for pt in ptypes:
+        if pt not in VALID_PROGRAM_TYPES:
+            p.error(f"unknown program type {pt!r}; valid: {', '.join(VALID_PROGRAM_TYPES)}")
     return args, (args.interactive or (len(argv) == 0 and sys.stdin.isatty()))
 
 
@@ -451,10 +489,15 @@ def main(argv: list[str] | None = None) -> int:
         cfg.active_only = args.active_only
         cfg.countries = [x.strip().upper() for x in args.country.split(",") if x.strip()]
         cfg.categories = [x.strip() for x in args.category.split(",") if x.strip()]
+        cfg.program_types = [x.strip() for x in args.program_type.split(",") if x.strip()]
         cfg.safe_harbor = [x.strip() for x in args.safe_harbor.split(",") if x.strip()]
         cfg.reward = [x.strip() for x in args.reward.split(",") if x.strip()]
         cfg.search = args.search
         cfg.compact = args.compact
+
+    if cfg.active_only and "passive" in cfg.program_types:
+        print("error: --active-only cannot be combined with --program-type passive", file=sys.stderr)
+        return 2
 
     f_programs = filter_programs(programs, cfg)
     f_countries, f_dnt = filter_related(f_programs, countries, dnt, cfg)

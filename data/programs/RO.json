@@ -4,6 +4,7 @@
     "name": "Banca Transilvania",
     "country_code": "RO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.bancatransilvania.ro/responsible-disclosure-policy",
     "policy_url": "https://www.bancatransilvania.ro/responsible-disclosure-policy",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Given that the security researcher will comply with the following set of terms, Banca Transilvania will acknowledge that the vulnerability identification has been conducted in good faith and will not pursue any legal action.",
     "recognition": [
       "none"
     ],
@@ -41,6 +42,7 @@
     "name": "DNSC",
     "country_code": "RO",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://pnrisc.dnsc.ro",
     "policy_url": "https://pnrisc.dnsc.ro",
     "contact_url": null,
@@ -76,7 +78,8 @@
     "id": "ro-dsp-bihor-direc-ia-de-s-n-tate-public-bihor",
     "name": "DSP Bihor; Direcția de Sănătate Publică Bihor",
     "country_code": "RO",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://app.dspbihor.gov.ro",
     "policy_url": "https://app.dspbihor.gov.ro",
     "contact_url": null,
@@ -114,6 +117,7 @@
     "name": "Growee",
     "country_code": "RO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://growee.ai/trust",
     "policy_url": "https://growee.ai/trust",
     "contact_url": null,
@@ -128,7 +132,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Safe harbor: we will not pursue legal action against researchers who act in good faith, follow this policy, and avoid privacy violations or service disruption.",
     "recognition": [
       "thanks"
     ],
@@ -150,6 +154,7 @@
     "name": "VITAL S.A.",
     "country_code": "RO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati",
     "policy_url": "https://www.vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati",
     "contact_url": null,
@@ -164,7 +169,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Pentru o semnalare făcută cu bună-credință și cu respectarea acestor condiții nu vom iniția demersuri împotriva dumneavoastră.",
     "recognition": [
       "thanks"
     ],

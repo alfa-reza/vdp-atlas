@@ -3,7 +3,7 @@
 [Kembali ke Beranda (ID)](../README-id.md) · [Panduan Peneliti](../GUIDE-id.md)
 
 > [!CAUTION]
-> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik (peninjauan terakhir **2026-12-08**).
+> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik (peninjauan terakhir **2026-12-10**).
 
 ## Insiden Aktif - Dilarang Menguji (3)
 
@@ -13,7 +13,7 @@
 | [CinetPay](https://www.aip.ci/cote-divoire-aip-fintech-le-pdg-de-cinetpay-sexprime-pour-la-premiere-fois-sur-une-cyberattaque/) | Pantai Gading | Entitas tidak mempublikasikan VDP publik dan baru mengalami insiden serangan siber aktif. |
 | [Greek Government Ministries / gov.gr](https://cyber.gov.gr/eak-oi-aytomatopoiimenes-kyvernoepitheseis-me-chrisi-technitis-noimosynis-epanaprosdiorizoyn-tis-amynes/) | Yunani | Kementerian pemerintah Yunani dan infrastruktur gov.gr sedang dalam investigasi serangan siber aktif serta pemantauan ketat oleh otoritas keamanan siber nasional; pengujian aktif tanpa izin dilarang. |
 
-## Pengujian Dilarang Secara Eksplisit (9)
+## Pengujian Dilarang Secara Eksplisit (10)
 
 | Entitas (Sumber) | Negara | Alasan |
 |---|---|---|
@@ -26,6 +26,7 @@
 | [Intendencia de Montevideo](https://normativa.montevideo.gub.uy/articulo/54540) | Uruguay | Kebijakan kota Montevideo secara eksplisit melarang pengujian kerentanan tanpa izin. |
 | [OIKN-CSIRT](https://csirt.ikn.go.id/file) | Indonesia | OIKN CSIRT mewajibkan izin tertulis atau perjanjian kerja sama sebelumnya untuk pengujian keamanan. |
 | [Universitat Politècnica de València](https://www.upv.es/.well-known/policy.txt) | Spanyol | Kebijakan UPV secara tegas melarang pengujian kerentanan tanpa izin tertulis sebelumnya. |
+| [DFI Nusantara](https://dfinusantara.co.id/terms-of-use/) | Indonesia | Ketentuan penggunaan menerima laporan kerentanan lewat email tetapi melarang pengujian: "You must not attempt to exfiltrate any data from our IT Infrastructure, publish any details of the suspected vulnerability, or take any actions to exploit, test or use any suspected vulnerability." Hanya laporan pasif. |
 
 ## Tanpa Safe Harbor / Ketentuan Restriktif (13)
 

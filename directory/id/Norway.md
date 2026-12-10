@@ -2,23 +2,36 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Kontak pelaporan pasif (4)](#kontak-pelaporan-pasif-4)
+**8 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-## Pemerintah daerah (2)
+## Pemerintah daerah (4)
 
-- [**Oslo**](https://www.oslo.kommune.no/security-policy/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NO/EN
+- [**Oslo**](https://www.oslo.kommune.no/security-policy/) · `abuse@oslo.kommune.no` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · NO/EN
   Pengakuan publik severity tinggi (1 entri, Nov 2025)
 
-- [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NO
+- [**University of Oslo**](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) · `cert@uio.no` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN/NO
   Surat apresiasi dan/atau HoF; PoC wajib.
 
-## Perusahaan & platform (7)
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN) - Terbuka untuk peneliti internasional. Security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui.
+- [**Stavanger kommune**](https://www.stavanger.kommune.no/.well-known/security.txt) (NO) - Isi security.txt (dikoleksi 2026-10-23) menyambut "friendly bug report" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui.
+
+## Perusahaan & platform (6)
 
 - [**itslearning**](https://itslearning.com/privacy-commitment/responsible-disclosure) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · **Imbalan:** Imbalan opsional · EN
   Aplikasi web dan mobile LMS masuk lingkup; DoS, spam/social engineering dan laporan scanner mentah dikecualikan. Hall of Fame mensyaratkan laporan pertama yang baru, dapat dieksploitasi, dan jelas. Tanpa batas peserta.
 
 - [**Kahoot!**](https://kahoot.com/disclosure-policy.txt) · **Safe harbor:** Eksplisit · EN
   Platform pembelajaran global. Hanya konfigurasi yang dikelola Kahoot yang masuk lingkup; infrastruktur penyedia cloud dikecualikan. Kunci PGP tersedia (security_public_key.txt). Tanpa batas peserta.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "For responsible disclosure submitted in accordance with and respecting our Responsible Disclosure Policy, related to systems that are configured by or operated by Kahoot, we will not take legal action against you."
+
+  </details>
 
 - [**NRK**](https://info.nrk.no/hjem/responsible-disclosure-policy/) · `IT-Sikkerhetsgruppe@nrk.no` · **Safe harbor:** Belum diketahui
   Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)
@@ -34,9 +47,6 @@
 
   </details>
 
-- [**Signicat**](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail) · **Safe harbor:** Eksplisit · EN
-  Terbuka untuk peneliti internasional. Laporan pengubah kode/konfigurasi bisa membuka undangan program berbayar privat.
-
 - [**Vipps AS**](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) · `responsible-disclosure@vipps.no` · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame, Suvenir · EN
   Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP.
   <details><summary>Tautan kebijakan</summary>
@@ -45,14 +55,14 @@
 
   </details>
 
-## Kontak pelaporan pasif (4)
+## Universitas & institusi (2)
+
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Bergen kommune**](https://www.bergen.kommune.no/.well-known/security.txt) (`itsikkerhet@bergen.kommune.no`, NO/EN) - Terbuka untuk peneliti internasional. Security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui.
 - [**NTNU (Norwegian University of Science and Technology)**](https://www.ntnu.no/.well-known/security.txt) (`soc@ntnu.no`, EN) - File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak.
-- [**Stavanger kommune**](https://www.stavanger.kommune.no/.well-known/security.txt) (NO) - Isi security.txt (dikoleksi 2026-10-23) menyambut "friendly bug report" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui.
 - [**University of Bergen**](https://www.uib.no/en/about-uib/organization/it-division) (`it@uib.no`, EN/NO) - Izin dulu.
 
 ---

@@ -4,6 +4,7 @@
     "name": "Wamba",
     "country_code": "RU",
     "category": "company",
+    "program_type": "active",
     "official_url": "http://corp.wamba.com/en/developer/security/#form",
     "policy_url": "http://corp.wamba.com/en/developer/security/#form",
     "contact_url": "http://corp.wamba.com/en/developer/security/#form",

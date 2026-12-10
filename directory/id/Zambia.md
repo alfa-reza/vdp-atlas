@@ -13,6 +13,11 @@
 
 - [**Devosec**](https://www.devosec.com/security) · **Safe harbor:** Eksplisit · EN
   Ack 3 hari kerja; sistem klien memerlukan izin tertulis klien.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue legal action against researchers who act in good faith, stay within scope, and avoid privacy violations, data destruction or service disruption."
+
+  </details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

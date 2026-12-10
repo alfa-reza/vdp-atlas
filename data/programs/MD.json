@@ -4,6 +4,7 @@
     "name": "NCSC-MD / ASC",
     "country_code": "MD",
     "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://asc.gov.md",
     "policy_url": "https://asc.gov.md",
     "contact_url": null,

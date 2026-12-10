@@ -4,6 +4,7 @@
     "name": "GovTech Agency / BtCIRT Vulnerability Disclosure Policy",
     "country_code": "BT",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt",
     "policy_url": "https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt",
     "contact_url": null,
@@ -12,13 +13,13 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "eb.systems.gov.bt"
+      "web.systems.gov.bt"
     ],
     "channels": [
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Researchers who act in good faith and adhere strictly to the provisions of this policy will not be subject to legal action.",
     "recognition": [
       "none"
     ],
@@ -43,7 +44,8 @@
     "id": "bt-zhichar-systems-gov-bt",
     "name": "zhichar.systems.gov.bt",
     "country_code": "BT",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
     "policy_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
     "contact_url": null,

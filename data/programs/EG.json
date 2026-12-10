@@ -4,6 +4,7 @@
     "name": "AFDEI / Arab Unified Market",
     "country_code": "EG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://afdei.org/en/market/legal/security",
     "policy_url": "https://afdei.org/en/market/legal/security",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who comply with this policy, act in good faith, and avoid violating others' privacy, destroying data, or disrupting service.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -40,6 +41,7 @@
     "name": "Al-Azab Construction",
     "country_code": "EG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://alazab.com/security",
     "policy_url": "https://alazab.com/security",
     "contact_url": null,
@@ -54,7 +56,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "عدم اتخاذ إجراءات قانونية ضد الباحثين الملتزمين بهذه القواعد.",
     "recognition": [
       "thanks"
     ],
@@ -76,6 +78,7 @@
     "name": "AlZayat International Law Firm",
     "country_code": "EG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://alzayatfirm.com/security-policy/",
     "policy_url": "https://alzayatfirm.com/security-policy/",
     "contact_url": null,
@@ -100,7 +103,11 @@
       "EN",
       "AR"
     ],
-    "restriction": null,
+    "restriction": {
+      "type": "permission_first",
+      "en": "Policy does not grant permission to probe beyond what is necessary to demonstrate a finding; get written confirmation first",
+      "id": "Kebijakan tidak memberi izin untuk menyelidiki melebihi yang diperlukan untuk menunjukkan temuan; minta konfirmasi tertulis terlebih dahulu"
+    },
     "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
@@ -113,6 +120,7 @@
     "name": "The American University in Cairo",
     "country_code": "EG",
     "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.aucegypt.edu/digital-transformation/information-security",
     "policy_url": null,
     "contact_url": "https://www.aucegypt.edu/digital-transformation/information-security",
@@ -148,7 +156,8 @@
     "id": "eg-eg-cert",
     "name": "EG-CERT",
     "country_code": "EG",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://egcert.eg",
     "policy_url": "https://egcert.eg",
     "contact_url": null,
@@ -185,7 +194,8 @@
     "id": "eg-eg-fincirt",
     "name": "EG-FinCIRT (Central Bank of Egypt)",
     "country_code": "EG",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.egfincirt.org.eg/",
     "policy_url": null,
     "contact_url": "https://www.cbe.org.eg/en/cybersecurity/report-an-incident",
@@ -224,6 +234,7 @@
     "name": "My App Solutions / MAS",
     "country_code": "EG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://myappmas.com/en/responsible-disclosure",
     "policy_url": "https://myappmas.com/en/responsible-disclosure",
     "contact_url": null,
@@ -238,7 +249,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We won't take legal action against good-faith research that follows these rules.",
     "recognition": [
       "thanks"
     ],
@@ -261,6 +272,7 @@
     "name": "Nezam / Nomeda",
     "country_code": "EG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://nezam.nomeda.tech/security",
     "policy_url": "https://nezam.nomeda.tech/security",
     "contact_url": null,
@@ -297,6 +309,7 @@
     "name": "Nomakkin",
     "country_code": "EG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://nomakkin.com/security",
     "policy_url": "https://nomakkin.com/security",
     "contact_url": null,
@@ -311,7 +324,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "لن تتخذ Nomakkin اي اجراءات قانونية ضد الباحثين الذين يلتزمون بهذه السياسة ويعملون بحسن نية وضمن النطاق المسموح دون التسبب في ضرر او انتهاك للخصوصية او تعطيل للخدمات.",
     "recognition": [
       "thanks"
     ],
@@ -332,7 +345,8 @@
     "id": "eg-onebank",
     "name": "onebank",
     "country_code": "EG",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://onebank.eg/.well-known/security.txt",
     "policy_url": "https://onebank.eg/.well-known/security.txt",
     "contact_url": null,
@@ -370,6 +384,7 @@
     "name": "Rabbit",
     "country_code": "EG",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.rabbitmart.com/security/",
     "policy_url": "https://www.rabbitmart.com/security/",
     "contact_url": null,
@@ -414,7 +429,8 @@
     "id": "eg-tanta-university-security-txt",
     "name": "Tanta University security.txt",
     "country_code": "EG",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://tanta.edu.eg/.well-known/security.txt",
     "policy_url": "https://tanta.edu.eg/.well-known/security.txt",
     "contact_url": null,

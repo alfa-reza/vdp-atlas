@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**44 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (27)](#perusahaan--platform-27) · [Universitas & institusi (1)](#universitas--institusi-1) · [Kontak pelaporan pasif (10)](#kontak-pelaporan-pasif-10)
+**43 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (17)](#pemerintah-daerah-17) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 ## Pemerintah pusat (2)
 
@@ -11,32 +11,62 @@
 
 - [**BSI/CERT-Bund CVD**](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) · `vulnerability@bsi.bund.de` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN/DE
   Terbuka untuk peneliti internasional. Pedoman CVD BSI untuk sistem pemerintah Jerman: formulir CVD terenkripsi; BSI bertindak sebagai koordinator CVD nasional dan perantara tepercaya; safe harbor eksplisit tertulis di kebijakan; PoC + CWE + CVSS wajib (laporan pemindai otomatis mentah tidak valid); umpan balik tiap laporan, Hall of Fame/pengakuan atas permintaan.
+  <details><summary>Kutipan safe harbor</summary>
 
-## Pemerintah daerah (14)
+  - **Kutipan safe harbor:** "not to pursue criminal charges against you as long as you have complied with the Policy and Principles. This does not apply if recognizable criminal intentions have been or are being pursued."
 
-- [**Berlin**](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · DE
+  </details>
+
+## Pemerintah daerah (17)
+
+- [**Berlin**](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) · `security@berlinonline.net` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · DE
   Dankesseite publik (deskripsi + nama/alias); anti-tuntutan eksplisit; kebijakan diperbarui Agu 2025.
 
-- [**FH Münster**](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
+- [**FH Münster**](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) · `it-security@fh-muenster.de` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   HoF atau surat terima kasih.
+  <details><summary>Kutipan safe harbor</summary>
 
-- [**Fulda UAS**](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
+  - **Kutipan safe harbor:** "Not to take legal action against individuals who act in accordance with these rules and in good faith."
+
+  </details>
+
+- [**Fulda UAS**](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) · `it-sicherheit@hs-fulda.de` · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
   Surat terima kasih untuk vuln qualified; eksplisit unpaid.
 
 - [**Landkreis Miltenberg**](https://www.landkreis-miltenberg.de/vdp.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE
   HoF atas permintaan (ambang tinggi); "laporan langsung kami periksa"
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Wenn Sie diese Grundregeln einhalten, wird die Polizei nicht eingeschaltet. Bei erkennbaren kriminellen Absichten erfolgt jedoch eine Meldung an die Strafverfolgungsbehörden."
+
+  </details>
 
 - [**Main-Kinzig-Kreis**](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) · `it-sicherheit@mkk.de` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · DE
   Ucapan terima kasih atas permintaan, tanpa Hall of Fame; pedoman CVD resmi, eksplisit tanpa imbalan; kebijakan mencantumkan komitmen untuk laporan iktikad baik namun menyatakan bukan jaminan mengikat.
 
 - [**Mainz**](https://mainz.de/cvd-meldung-von-schwachstellen) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE
   HoF nama/alias + referensi; anonim/pseudonim boleh.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "leiten keine strafrechtlichen Schritte gegen Sie ein, solange Ihrerseits die Richtlinie und Grundsätze eingehalten wurden. Dies gilt nicht, wenn erkennbare kriminelle Absichten verfolgt wurden oder werden."
+
+  </details>
 
 - [**Munich**](https://lhm.muenchen.swm.de/infos/it-security-code-of-conduct.html) · **Safe harbor:** Tidak ada · EN/DE
   Eksplisit bukan bug bounty; tanpa pengakuan; ack ≤3 hari kerja; pemindaian otomatis dilarang.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://service.muenchen.de/intelliform/forms/01/01/01/meldungschwachstellen/index
+
+  </details>
 
 - [**Oberhausen**](https://www.oberhausen.de/vdp) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE
   HoF temuan signifikan + kemungkinan pengakuan dewan kota; program terlacak sejak Nov 2026, 0 CVE publik.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Sofern das Handeln von Sicherheitsforschenden den vorgenannten Vorgaben entspricht, erfolgt keine Einbindung von Strafverfolgungsbehörden. Dies gilt nicht, wenn erkennbar kriminelle Absichten verfolgt werden."
+
+  </details>
 
 - [**Ravensburg**](https://www.ravensburg.de/rv/security-policy.php) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · DE/EN
   Ringkasan Inggris untuk peneliti internasional; ack ≤3 hari, target perbaikan ≤90 hari; daftar pengakuan: 3 nama.
@@ -49,19 +79,36 @@
 
   </details>
 
-- [**THWS**](https://itsc.thws.de/en/itsc/white-hat-heroes/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+- [**THWS**](https://itsc.thws.de/en/itsc/white-hat-heroes/) · `security@thws.de` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Daftar White Hat Heroes (pseudonim ditolak); 7 entri 2025.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take legal action against you, nor will we ask the investigating authorities to take action against you."
+
+  </details>
 
 - [**TU Braunschweig**](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   HoF (9 entri, terbaru Okt 2026); tanpa tindakan hukum bila patuh; laporan utuh di body email.
 
-- [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · DE/EN
-  Daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026.
-
 - [**Wuppertal**](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · DE
   Surat terima kasih resmi (Dankesschreiben) untuk temuan relevan.
+  <details><summary>Kutipan safe harbor</summary>
 
-## Perusahaan & platform (27)
+  - **Kutipan safe harbor:** "Sofern das Handeln von Sicherheitsforschenden den vorgenannten Vorgaben entspricht, erfolgt keine Einbindung von Strafverfolgungsbehörden."
+
+  </details>
+
+### Kontak pelaporan pasif (4)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Bayern-CERT / LSI Bayern**](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) (`cert@bayern.de`, DE/EN) - Konstituensi otoritas Bayern; temuan pasif/koordinasi saja.
+- [**CERT-Brandenburg / ZIT-BB**](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) (DE) - Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor.
+- [**Stuttgart**](https://stuttgart.de/.well-known/security.txt) (DE/EN) - Terbuka untuk peneliti internasional. Kontak security.txt saja; temuan pasif.
+- [**University of Münster**](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) (`cert@uni-muenster.de`, DE/EN) - Daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026.
+
+## Perusahaan & platform (30)
 
 - [**Audi**](https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html) · `vulnerability@audi.de` · **Safe harbor:** Belum diketahui
   Produsen mobil Jerman dengan saluran pelaporan kerentanan keamanan siber.
@@ -116,6 +163,11 @@
 
 - [**Elevatry**](https://www.elevatry.ai/en/responsible-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE/EN
   HoF atas permintaan; kebijakan 31 Okt 2026.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you act within this Policy and in good faith, Elevatry will not take civil action against you or file a criminal complaint on that account."
+
+  </details>
 
 - [**Forgejo**](https://forgejo.org/faq/) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN
   Pelaporan keamanan Forgejo melalui email dengan penerbitan CVE untuk temuan instance lokal yang valid.
@@ -172,6 +224,11 @@
 
 - [**Stadtwerke Bielefeld-Gruppe**](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) · **Safe harbor:** Eksplisit · EN
   Kebijakan PDF mencakup seluruh grup Stadtwerke Bielefeld termasuk anak perusahaan. Laporan via formulir web di stadtwerke-bielefeld.de (IT security notices). "Sofern die Meldung in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten." Tidak ada kewajiban memberi remunerasi atau bonus; pengakuan atas kebijaksanaan perusahaan terdampak.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Sofern die Meldung: in gutem Glauben erfolgt, im Rahmen dieser Disclosure Policy bleibt und keine vorsätzliche rechtswidrige Nutzung der Schwachstelle beinhaltet, werden wir keine rechtlichen Schritte gegen die meldende Person einleiten."
+
+  </details>
 
 - [**WEB.DE**](https://bugbounty.web.de/english.html) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · EN
   Halaman bug bounty WEB.DE berbahasa Inggris mencakup aplikasi web terautentikasi yang memproses data pelanggan di WEB.DE, GMX dan mail.com sebagai satu produk, membayar jumlah bergantung dampak ke report@bugbounty.web.de berdasarkan aturan responsible disclosure, dan tidak memuat pernyataan safe harbor.
@@ -179,24 +236,27 @@
 - [**XING**](https://www.xing.com/rfc-2350.txt) · `security-reports@new-work.se` · **Safe harbor:** Belum diketahui
   Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350.
 
-## Universitas & institusi (1)
-
-- [**Universität Stuttgart (RUS-CERT)**](https://cert.uni-stuttgart.de/responsible-disclosure) · `mail@cert.uni-stuttgart.de` · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
-  Aturan melarang mengunduh/mengunggah/mengubah/menghapus data, eksekusi kode, DoS, social engineering, spam. "Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten." "Dankesschreiben" (surat terima kasih) dapat diterbitkan untuk kerentanan berkualitas atas permintaan. Tidak ada janji eksplisit tanpa tindakan hukum.
-
-## Kontak pelaporan pasif (10)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**AKDB**](https://www.akdb.de/service/schwachstelle-melden/) (DE) - Portal pelaporan kerentanan AKDB untuk temuan pasif tanpa safe harbor atau pengakuan.
-- [**Bayern-CERT / LSI Bayern**](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) (`cert@bayern.de`, DE/EN) - Konstituensi otoritas Bayern; temuan pasif/koordinasi saja.
-- [**CERT-Brandenburg / ZIT-BB**](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) (DE) - Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor.
 - [**Dataport / CERT Nord**](https://www.dataport.de/.well-known/security.txt) (DE/EN) - Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor.
+- [**Stadtwerke München (SWM)**](https://www.swm.de/.well-known/security.txt) (`security@swm.de`, EN/DE) - Kontak security@swm.de; berlaku hingga 2027-01-26. Perusahaan utilitas Kota Munich; file hanya saluran kontak. Berbeda dari entri Kota Munich yang sudah ada di katalog.
+
+## Universitas & institusi (5)
+
+- [**Universität Stuttgart (RUS-CERT)**](https://cert.uni-stuttgart.de/responsible-disclosure) · `mail@cert.uni-stuttgart.de` · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
+  Aturan melarang mengunduh/mengunggah/mengubah/menghapus data, eksekusi kode, DoS, social engineering, spam. "Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten." "Dankesschreiben" (surat terima kasih) dapat diterbitkan untuk kerentanan berkualitas atas permintaan. Tidak ada janji eksplisit tanpa tindakan hukum.
+
+### Kontak pelaporan pasif (4)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
 - [**FH Aachen**](https://www.fh-aachen.de/.well-known/security.txt) (`soc@fh-aachen.de`, EN/DE) - Izin dulu.
 - [**Goethe-Universität Frankfurt**](https://assets.uni-frankfurt.de/.well-known/security.txt) (`it-sicherheit@uni-frankfurt.de`, EN/DE) - Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri.
-- [**Stadtwerke München (SWM)**](https://www.swm.de/.well-known/security.txt) (`security@swm.de`, EN/DE) - Kontak security@swm.de; berlaku hingga 2027-01-26. Perusahaan utilitas Kota Munich; file hanya saluran kontak. Berbeda dari entri Kota Munich yang sudah ada di katalog.
-- [**Stuttgart**](https://stuttgart.de/.well-known/security.txt) (DE/EN) - Terbuka untuk peneliti internasional. Kontak security.txt saja; temuan pasif.
 - [**Universität Augsburg**](https://www.uni-augsburg.de/.well-known/security.txt) (`abuse@uni-augsburg.de`, EN) - Kontak abuse@uni-augsburg.de; merujuk halaman keamanan universitas (https://www.uni-augsburg.de/sicherheit) dan kebijakan privasi. Tidak ada izin pengujian di file tersebut.
 - [**Universität zu Köln**](https://uni-koeln.de/.well-known/security.txt) (`it-sicherheit@uni-koeln.de`, EN/DE) - Kontak it-sicherheit@uni-koeln.de plus halaman ITCC security operations; sertifikat S/MIME disediakan untuk email terenkripsi. Hanya saluran pelaporan.
 

@@ -4,6 +4,7 @@
     "name": "AgileTech",
     "country_code": "VN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://agiletech.vn/security/",
     "policy_url": "https://agiletech.vn/security/",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue you for reporting it in good faith.",
     "recognition": [
       "thanks"
     ],
@@ -39,7 +40,8 @@
     "id": "vn-hung-yen-province",
     "name": "Hung Yen Province",
     "country_code": "VN",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://hungyen.gov.vn/.well-known/security.txt",
     "policy_url": "https://hungyen.gov.vn/.well-known/security.txt",
     "contact_url": null,
@@ -77,7 +79,8 @@
     "id": "vn-ncsc-vietnam-vulnerability-warning-portal-canhbao-ncsc-gov-vn",
     "name": "NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)",
     "country_code": "VN",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://canhbao.ncsc.gov.vn/",
     "policy_url": "https://canhbao.ncsc.gov.vn/",
     "contact_url": null,
@@ -114,7 +117,8 @@
     "id": "vn-vietnam-authority-of-information-security-ais-incident-reporting",
     "name": "Vietnam Authority of Information Security (AIS) incident reporting",
     "country_code": "VN",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://ais.gov.vn/",
     "policy_url": "https://ais.gov.vn/",
     "contact_url": null,
@@ -151,6 +155,7 @@
     "name": "VNG Security Response Center / Zalo",
     "country_code": "VN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://vsrc.vng.com.vn/responsible-disclosure/",
     "policy_url": "https://vsrc.vng.com.vn/responsible-disclosure/",
     "contact_url": null,
@@ -165,7 +170,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy throughout your security research, we will consider it is authorized and VNG will not pursue legal action with your research.",
     "recognition": [
       "hall_of_fame"
     ],

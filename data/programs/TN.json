@@ -3,7 +3,8 @@
     "id": "tn-go2-tn",
     "name": "go2.tn",
     "country_code": "TN",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://www.go2.tn/security",
     "policy_url": "https://www.go2.tn/security",
     "contact_url": null,
@@ -40,6 +41,7 @@
     "name": "Idaraty Vulnerability Disclosure Program",
     "country_code": "TN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure",
     "policy_url": "https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure",
     "contact_url": null,
@@ -54,7 +56,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "En soumettant de manière responsable vos résultats à Idaraty conformément à ces directives, Idaraty accepte de ne pas engager de poursuites judiciaires contre vous. Idaraty se réserve tous les droits légaux en cas de non-respect de ces directives.",
     "recognition": [
       "none"
     ],
@@ -76,7 +78,8 @@
     "id": "tn-jortia",
     "name": "JORTIA",
     "country_code": "TN",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://jortia.tn/cgu",
     "policy_url": "https://jortia.tn/cgu",
     "contact_url": null,
@@ -114,6 +117,7 @@
     "name": "MYNTHISM",
     "country_code": "TN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://mynthism.vercel.app/security",
     "policy_url": "https://mynthism.vercel.app/security",
     "contact_url": null,
@@ -128,7 +132,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against researchers acting in good faith under this policy.",
     "recognition": [
       "thanks"
     ],
@@ -150,6 +154,7 @@
     "name": "Ooredoo Tunisia Security Report",
     "country_code": "TN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://espaceclient.ooredoo.tn/public/security-report",
     "policy_url": "https://espaceclient.ooredoo.tn/public/security-report",
     "contact_url": null,
@@ -163,7 +168,7 @@
     "channels": [
       "portal"
     ],
-    "safe_harbor": "explicit",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
       "none"
@@ -187,6 +192,7 @@
     "name": "Saraf.tn",
     "country_code": "TN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.saraf.tn/en/responsible-disclosure",
     "policy_url": "https://www.saraf.tn/en/responsible-disclosure",
     "contact_url": null,
@@ -201,7 +207,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not pursue legal action against a researcher acting in good faith and in compliance with this policy.",
     "recognition": [
       "thanks"
     ],
@@ -222,7 +228,8 @@
     "id": "tn-tuncert-ancs",
     "name": "tunCERT / ANCS",
     "country_code": "TN",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.ancs.tn/fr/tuncert",
     "policy_url": "https://www.ancs.tn/fr/tuncert",
     "contact_url": null,
@@ -259,6 +266,7 @@
     "name": "TuniCyberLabs Responsible Disclosure",
     "country_code": "TN",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://tunicyberlabs.com/ar/legal/responsible-disclosure",
     "policy_url": "https://tunicyberlabs.com/ar/legal/responsible-disclosure",
     "contact_url": null,
@@ -273,7 +281,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "بالنسبة إلى الأبحاث المُجراة بحسن نية والتي تتّبع هذه السياسة، لن نتّخذ أي إجراء قانوني وسنعاملك كشريك في الحفاظ على أمن الأنظمة.",
     "recognition": [
       "thanks"
     ],

@@ -4,6 +4,7 @@
     "name": "CNCS/CSIRT-RD VDP",
     "country_code": "DO",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://divulgacionresponsable.cncs.gob.do/",
     "policy_url": "https://divulgacionresponsable.cncs.gob.do/",
     "contact_url": null,
@@ -40,6 +41,7 @@
     "name": "VDP.DO",
     "country_code": "DO",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://docs.vdp.do/platform/concepts/what-is-vdp-do",
     "policy_url": "https://docs.vdp.do/platform/concepts/what-is-vdp-do",
     "contact_url": null,
@@ -54,7 +56,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Si actúas de buena fe y dentro de esta política y de las reglas del programa, la organización no emprenderá acciones legales en tu contra por tu investigación.",
     "recognition": [
       "hall_of_fame",
       "leaderboard",

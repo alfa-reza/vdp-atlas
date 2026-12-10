@@ -2,7 +2,19 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**13 active VDPs/bounties** · **4 passive channels** · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (4)](#universities--institutions-4) · [Passive reporting channels (4)](#passive-reporting-channels-4)
+**10 active VDPs/bounties** · **7 passive channels** · [National government (4)](#national-government-4) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (4)](#universities--institutions-4)
+
+## National government (4)
+
+### Passive reporting channels (4)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**amanahs via NCA Haseen**](https://nca.gov.sa/en/services/report-a-security-vulnerability/) (`Support@haseen.gov.sa`, AR/EN) - 24/7 e-form; passive findings only.
+- [**General Authority for Media Regulation (GAMR)**](https://gmedia.gov.sa/.well-known/security.txt) (`sec.dp@gmedia.gov.sa`, AR/EN) - The Saudi General Authority for Media Regulation publishes a security.txt at gmedia.gov.sa that directs vulnerability reports to sec.dp@gmedia.gov.sa, with Arabic and English preferred and an expiry in October 2027. The file names no policy page, safe harbor, recognition or reward.
+- [**Ministry of Tourism**](https://mt.gov.sa/.well-known/security.txt) (AR/EN) - Bare security.txt (expires 2027-11-05). No Policy field, scope or SLA. Saudi government sites are also covered by BugBounty.sa and NCA Haseen (Haseen already catalogued). Similar security.txt contacts exist at nelc.gov.sa, vision2030.gov.sa and gmedia.gov.sa but were not independently verified. Passive only.
+- [**Vision 2030 (Saudi Arabia)**](https://www.vision2030.gov.sa/.well-known/security.txt) (`c.h.muhammad@ceda.cm.gov.sa`, EN/AR) - The official Vision 2030 website publishes a minimal security.txt that sends reports to c.h.muhammad@ceda.cm.gov.sa, an address on the Council of Economic and Development Affairs domain, with an expiry in 2031. No policy page, safe harbor, recognition or reward is named.
 
 ## Companies & platforms (9)
 
@@ -31,9 +43,19 @@
 
 - [**RatePro**](https://www.ratepro-sa.com/marketing/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Security Hall of Fame; ask scope in writing first.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We do not pursue legal action against researchers who follow responsible disclosure practices."
+
+  </details>
 
 - [**ReWhats**](https://rewhats.reit.sa/responsible-disclosure?lang=en) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · AR/EN
   Hall of Fame (1 name); very narrow scope; confirm channel first.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Our commitment: Not to prosecute good-faith researchers, respond within 3-7 days, and acknowledge efforts (Hall of Fame)."
+
+  </details>
 
 - [**SAHM**](https://sahm.sa/security-policy) · `security@sahm.sa` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · AR/EN
   SAHM (EWAN) publishes a responsible disclosure policy and a security.txt naming security@sahm.sa as the reporting mailbox. It commits to no legal action against good-faith researchers who follow the policy and sets response targets (2 business days to acknowledge, 5 to triage, 30 days for critical fixes). No monetary reward is offered; credit is given on request.
@@ -51,15 +73,6 @@
 
 ## Universities & institutions (4)
 
-- [**King Abdulaziz University**](https://kau.edu.sa/ar/page/cybersecurity-center) · `cybersecurity@kau.edu.sa` · **Safe harbor:** None · AR
-  The Cybersecurity Center at King Abdulaziz University describes its role in policy, incident response and awareness, and gives cybersecurity@kau.edu.sa (phone 0126400000) as its contact. The page is a departmental contact rather than a formal disclosure program, and no reward, recognition or safe harbor is published.
-
-- [**King Saud University**](https://cyber.ksu.edu.sa/en/Reporting) · **Safe harbor:** None · AR/EN
-  King Saud University's General Department of Cybersecurity runs a public cyber incident report form that also covers vulnerabilities in university websites and applications, with selectable types such as SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization and misconfiguration. The form asks for incident details, priority and a description. No policy, safe harbor, reward or recognition is published.
-
-- [**Qassim University**](https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/) · `IR@qu.edu.sa` · **Safe harbor:** None · AR/EN
-  Qassim University's Cybersecurity Management runs a vulnerability and incident reporting service with an email address (IR@qu.edu.sa), a hotline (0163022444) and an electronic reporting form. Reports should include the vulnerability location, risk level and a description. The page publishes no disclosure policy, safe harbor, recognition or reward.
-
 - [**Taibah University**](https://www.taibahu.edu.sa/information-security-alert) · `ISMS@taibahu.edu.sa` · **Safe harbor:** Partial · AR
   Taibah University's information security page explains what to report (phishing, malware, data breaches, social engineering) and asks reporters to send details by email to ISMS@taibahu.edu.sa (phone 0148618888 ext 2332). It states that reports sent through official channels carry no liability for the reporter, but it does not authorize testing, reward or recognize researchers.
   <details><summary>Safe harbor quote</summary>
@@ -68,15 +81,14 @@
 
   </details>
 
-## Passive reporting channels (4)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**amanahs via NCA Haseen**](https://nca.gov.sa/en/services/report-a-security-vulnerability/) (`Support@haseen.gov.sa`, AR/EN) - 24/7 e-form; passive findings only.
-- [**General Authority for Media Regulation (GAMR)**](https://gmedia.gov.sa/.well-known/security.txt) (`sec.dp@gmedia.gov.sa`, AR/EN) - The Saudi General Authority for Media Regulation publishes a security.txt at gmedia.gov.sa that directs vulnerability reports to sec.dp@gmedia.gov.sa, with Arabic and English preferred and an expiry in October 2027. The file names no policy page, safe harbor, recognition or reward.
-- [**Ministry of Tourism**](https://mt.gov.sa/.well-known/security.txt) (AR/EN) - Bare security.txt (expires 2027-11-05). No Policy field, scope or SLA. Saudi government sites are also covered by BugBounty.sa and NCA Haseen (Haseen already catalogued). Similar security.txt contacts exist at nelc.gov.sa, vision2030.gov.sa and gmedia.gov.sa but were not independently verified. Passive only.
-- [**Vision 2030 (Saudi Arabia)**](https://www.vision2030.gov.sa/.well-known/security.txt) (`c.h.muhammad@ceda.cm.gov.sa`, EN/AR) - The official Vision 2030 website publishes a minimal security.txt that sends reports to c.h.muhammad@ceda.cm.gov.sa, an address on the Council of Economic and Development Affairs domain, with an expiry in 2031. No policy page, safe harbor, recognition or reward is named.
+- [**King Abdulaziz University**](https://kau.edu.sa/ar/page/cybersecurity-center) (`cybersecurity@kau.edu.sa`, AR) - The Cybersecurity Center at King Abdulaziz University describes its role in policy, incident response and awareness, and gives cybersecurity@kau.edu.sa (phone 0126400000) as its contact. The page is a departmental contact rather than a formal disclosure program, and no reward, recognition or safe harbor is published.
+- [**King Saud University**](https://cyber.ksu.edu.sa/en/Reporting) (AR/EN) - King Saud University's General Department of Cybersecurity runs a public cyber incident report form that also covers vulnerabilities in university websites and applications, with selectable types such as SQL injection, XSS, CSRF, RCE, LFI/RFI, command injection, directory traversal, broken authentication, insecure deserialization and misconfiguration. The form asks for incident details, priority and a description. No policy, safe harbor, reward or recognition is published.
+- [**Qassim University**](https://www.qu.edu.sa/en/managements/cybersecurity/ir-form/) (`IR@qu.edu.sa`, AR/EN) - Qassim University's Cybersecurity Management runs a vulnerability and incident reporting service with an email address (IR@qu.edu.sa), a hotline (0163022444) and an electronic reporting form. Reports should include the vulnerability location, risk level and a description. The page publishes no disclosure policy, safe harbor, recognition or reward.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -2,7 +2,16 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **1 kontak pasif** · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**3 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3)
+
+## Pemerintah pusat (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**CERT-IS**](https://island.is/en/report-security-incidents-to-cert-is) (EN/IS) - Is membutuhkan eID Islandia; cert@cert.is adalah satu-satunya jalur cadangan, tanpa pengakuan yang dijanjikan; konstituensi operator telekomunikasi + kementerian. **Batasan:** formulir laporan membutuhkan eID Islandia.
 
 ## Perusahaan & platform (3)
 
@@ -14,13 +23,6 @@
 
 - [**ISNIC - .is registry**](https://www.isnic.is/en/about/disclosure) · `isnic@isnic.is` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); temuan pasif/minimal saja, koordinasikan linimasa dulu.
-
-## Kontak pelaporan pasif (1)
-
-> [!WARNING]
-> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
-
-- [**CERT-IS**](https://island.is/en/report-security-incidents-to-cert-is) (EN/IS) - Is membutuhkan eID Islandia; cert@cert.is adalah satu-satunya jalur cadangan, tanpa pengakuan yang dijanjikan; konstituensi operator telekomunikasi + kementerian. **Batasan:** formulir laporan membutuhkan eID Islandia.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

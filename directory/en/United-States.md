@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**312 active VDPs/bounties** · **18 passive channels** · [National government (73)](#national-government-73) · [Subnational governments (35)](#subnational-governments-35) · [Companies & platforms (192)](#companies--platforms-192) · [Universities & institutions (11)](#universities--institutions-11) · [Open-source & infrastructure (1)](#open-source--infrastructure-1) · [Passive reporting channels (18)](#passive-reporting-channels-18)
+**301 active VDPs/bounties** · **19 passive channels** · [National government (69)](#national-government-69) · [Subnational governments (44)](#subnational-governments-44) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (13)](#universities--institutions-13) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
-## National government (73)
+## National government (69)
 
 - [**American Battle Monuments Commission**](https://www.abmc.gov/vulnerability-disclosure-policy) · `ext-cybersec@abmc.gov` · **Safe harbor:** Unknown
   US federal agency that maintains military cemeteries and memorials abroad.
@@ -44,9 +44,6 @@
 
 - [**Department of Commerce**](https://www.commerce.gov/vulnerability-disclosure-policy) · **Safe harbor:** Unknown
   US federal government entity with a published vulnerability disclosure policy.
-
-- [**Department of Defense VDP**](https://hackerone.com/deptofdefense) · **Safe harbor:** Explicit · EN
-  Open to international researchers. HackerOne VDP for publicly accessible DoD information systems; DoD will not initiate or recommend law-enforcement/civil action against policy-compliant researchers (the policy is not a general access authorization); ack ≤1 workday; public disclosure only with written DoD permission.
 
 - [**Department of Education**](https://www.ed.gov/about/ed-overview/required-notices/vulnerability-disclosure-policy) · `OCIO_VDP@ed.gov` · **Safe harbor:** Unknown
   US federal government entity with a published vulnerability disclosure policy.
@@ -123,9 +120,6 @@
 - [**Fermi Laboratory**](https://computing.fnal.gov/cybersecurity/vulnerability-disclosure-policy/) · `cybersecurity@fnal.gov` · **Safe harbor:** Unknown
   Fermi National Accelerator Laboratory vulnerability disclosure policy.
 
-- [**GSA VDP**](https://hackerone.com/gsa_vdp) · **Safe harbor:** Explicit · EN
-  Open to international researchers. HackerOne VDP for GSA systems; explicit safe harbor stated in policy; ack ≤2 workdays, patch commitment ≤90 days, 90-day confidentiality.
-
 - [**Institute of Museum and Library Services**](https://www.imls.gov/vulnerability-disclosure-policy) · `cybersec@imls.gov` · **Safe harbor:** Unknown
   US federal cultural agency vulnerability disclosure policy.
 
@@ -140,9 +134,6 @@
 
 - [**Morris K. Udall and Stewart L. Udall Foundation**](https://www.udall.gov/vulnerability-disclosure-policy) · `securityreporting@udall.gov` · **Safe harbor:** Unknown
   The Morris K. Udall and Stewart L. Udall Foundation, a US federal foundation, publishes a vulnerability disclosure policy for udall.gov. Listed in diodb as full safe harbor (unverified)
-
-- [**NASA VDP**](https://bugcrowd.com/engagements/nasa-vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  Open to international researchers. Bugcrowd VDP for internet-accessible NASA-managed systems; explicit safe harbor stated in policy; ack ≤3 workdays, 90-day confidentiality; public disclosure only with explicit NASA permission; no compensation beyond gratitude.
 
 - [**National Archives and Records Administration**](https://www.nara.gov/vulnerability-disclosure-policy) · `security-vdp@nara.gov` · **Safe harbor:** Unknown
   The US National Archives and Records Administration publishes a vulnerability disclosure policy for nara.gov. Listed in diodb as full safe harbor (unverified)
@@ -161,9 +152,6 @@
 
 - [**National Science Foundation**](https://www.nsf.gov/vulnerability-disclosure-policy) · `dis-secteam@nsf.gov` · **Safe harbor:** Unknown
   The US National Science Foundation publishes a vulnerability disclosure policy for nsf.gov. Listed in diodb as full safe harbor (unverified)
-
-- [**NCUA - National Credit Union Administration**](https://bugcrowd.com/engagements/ncua-vdp) · **Safe harbor:** Explicit · EN
-  Open to international researchers. Bugcrowd VDP verified active (submissions accepted Jul-Nov 2026); good-faith research deemed authorized, NCUA will not recommend/pursue legal action; ack ≤7 workdays; scope *.ncua.gov + *.mycreditunion.gov; coordinated advisory on patch (credit not explicitly promised)
 
 - [**Nuclear Regulatory Commission**](https://www.nrc.gov/vulnerability-disclosure-policy) · `SOC-VDP@nrc.gov` · **Safe harbor:** Unknown
   The US Nuclear Regulatory Commission publishes a vulnerability disclosure policy for nrc.gov.
@@ -209,6 +197,11 @@
 
 - [**U.S. National Park Service / NPS**](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) · **Safe harbor:** Explicit · EN
   Open to international researchers. Official VDP: "You MAY test internet-accessible NPS information systems" (*.nps.gov); reports via Bugcrowd (anonymous allowed); good-faith research deemed authorized and NPS will state that authorization if a third party sues; ack ≤3 workdays, 90-day embargo; no payment; ⚠️ creating test accounts banned; unauthenticated testing only; stop and report immediately on nonpublic-data exposure.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and the NPS will not recommend or pursue legal action related to your research."
+
+  </details>
 
 - [**United States Access Board**](https://www.access-board.gov/about/vulnerability-disclosure-policy/) · `itsupport@access-board.gov` · **Safe harbor:** Unknown
   The U.S. Access Board is a federal agency with a dedicated vulnerability disclosure policy.
@@ -225,16 +218,13 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Unknown
   The U.S. International Trade Commission is a federal agency with a vulnerability disclosure policy.
 
-## Subnational governments (35)
+## Subnational governments (44)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. HackerOne credit; wildcard *.aacounty.org scope, federal-template safe harbor; SLA on HackerOne portal needs live check.
-
-- [**California CDT**](https://bugcrowd.com/engagements/cdt-vdp-pro) · **Safe harbor:** Explicit · EN
-  State technology agency VDP on Bugcrowd.
   <details><summary>Safe harbor quote</summary>
 
-  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized... and CDT will not recommend or pursue legal action related to your research."
+  - **Safe harbor quote:** "If you conduct your security research and vulnerability disclosure activities in accordance with the restrictions and guidelines set forth in this policy, (1) Anne Arundel County will consider that research to be authorized, (2) will not initiate or recommend any law enforcement or civil lawsuits related to such activities, and (3) in the event of any law enforcement or civil action brought by anyone other than Anne Arundel County, Anne Arundel County will communicate as appropriate, in the absence of any legal restriction on Anne Arundel County's ability to so communicate, that your activities were conducted pursuant to and in compliance with this policy."
 
   </details>
 
@@ -248,18 +238,38 @@
 
 - [**City of O'Fallon**](https://www.ofallon.org/665/Computer-System-Vulnerability-Disclosure) · **Safe harbor:** Explicit · **Recognition:** Letter · EN
   Open to international researchers. Written acknowledgment on request, no HoF; small city, 18 in-scope domains, ack ≤3 workdays, anonymous reports accepted.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, The City of O'Fallon Illinois will not recommend or pursue legal action related to your research."
+
+  </details>
 
 - [**Cuyahoga County Vulnerability Disclosure Policy**](https://cuyahogacounty.gov/information-technology/security/disclosure) · **Safe harbor:** Explicit · **Recognition:** Letter · EN
   Scope *.cuyahogacounty.us and *.cuyahogacounty.gov; exclusions efiling.cp.cuyahogacounty.gov, cpdocket.cp.cuyahogacounty.us, *.ccpoportal.us (scope updated 5/12/2026). Explicit safe harbor stated in policy for good-faith research. The county recognizes the first reporter of a unique vulnerability when the report triggers a code or configuration change. No bug bounty. Anonymous reports allowed; acknowledgement within 3 business days; coordinated disclosure expected within 90-120 days. The published email is misspelled "secruity@" on the official page.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Cuyahoga County will not recommend or initiate legal action related to your research."
+
+  </details>
 
 - [**DC OCTO**](https://octo.dc.gov/publication/responsible-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Letter · EN
   Open to international researchers. Written acknowledgment on request, no HoF; district-wide responsible disclosure, ack ≤3 workdays; summary page is weaker than the formal 2021 policy; start conservative and request written confirmation.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Every security research conducted in good faith and reported, following the guidelines stated in this policy, will be considered as authorized."
+
+  </details>
 
 - [**Delaware**](https://delaware.gov/freedom-of-information-act/PORTAL_GUIDES_DOMAIN/responsible-disclosure/) · **Safe harbor:** None · EN
   Open to international researchers. No response-time commitment; automated scanning banned.
 
 - [**Fairfax County Public Schools Vulnerability Disclosure Program**](https://www.fcps.edu/vulnerability-disclosure-program) · **Safe harbor:** Explicit · EN
   Scope is all public-facing, internet-accessible FCPS systems and services, including FCPS.edu and fcpsschools.net. Reports must reach the FCPS IT Security Office within 72 hours of discovery. Compliance makes activity "authorized" and FCPS will not initiate or recommend law-enforcement or civil action. No testing on FCPS-provided networks. Public disclosure only with prior written approval. Acknowledgement within three business days; reporter identity is not shared without permission. No reward or hall of fame is documented.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If a researcher complies with this program when conducting vulnerability discovery activities, FCPS will consider those activities authorized."
+
+  </details>
 
 - [**Idaho Secretary of State**](https://sos.idaho.gov/vulnerability-disclosure-policy/) · **Safe harbor:** None · EN
   Open to international researchers. Ack ≤1 day, validation ≤5 days.
@@ -271,9 +281,6 @@
   - **Safe harbor quote:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
 
   </details>
-
-- [**Los Angeles**](https://hackerone.com/city_of_los_angeles_vdp/policy_scopes) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
-  Open to international researchers. 299 hackers thanked; discussing findings outside the program banned without permission.
 
 - [**Maryland**](https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   State government VDP hosted on Bugcrowd.
@@ -293,6 +300,11 @@
 
 - [**Medina County Board of Elections**](https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. EI-ISAC process credit, no HoF; same EI-ISAC pattern as Wayne County; voter data caution.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Medina County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
 
 - [**Minnesota Secretary of State**](https://www.sos.mn.gov/about-the-office/about-the-office/vulnerability-disclosure-program/) · **Safe harbor:** None · EN
   Open to international researchers. Ack ≤7 days, 120-day remediation; election/business scope.
@@ -313,8 +325,13 @@
 
   </details>
 
-- [**New Hampshire Secretary of State VDP**](https://sos.nh.gov/) · **Safe harbor:** None · EN
-  Open to international researchers. The official NH Secretary of State homepage links a "Vulnerability Disclosure Program" (Happening Now section) covering election IT systems (incl. the voter-registration database). Open the homepage in a browser to locate the direct VDP URL and read its live policy before any testing; recognition unverified.
+- [**New Hampshire Secretary of State VDP**](https://www.sos.nh.gov/vulnerability-disclosure-program) · `vdp.security@sos.nh.gov` · **Safe harbor:** Explicit · EN
+  Public VDP with conditional safe harbor and a narrow testing scope (in-scope systems include *.sos.nh.gov, NHVRD and SVRS). Reports go by email to vdp.security@sos.nh.gov; ask vdp.program@sos.nh.gov for clarification on permitted activities before testing.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "The New Hampshire Secretary of State will not pursue legal action against security researchers who:"
+
+  </details>
 
 - [**New York City**](https://nyc.responsibledisclosure.com/hc/en-us) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Municipal VDP hosted on Synack ResponsibleDisclosure.com with conditional Synack Terms of Service non-action clause and Hall of Fame.
@@ -334,17 +351,14 @@
 
 - [**Newcastle Municipal Services Commission**](https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/) · **Safe harbor:** Explicit · **Recognition:** Letter · EN
   Open to international researchers. Written acknowledgment on request, no HoF; municipal electric/water utility with full written VDP (v1.0 Jun 2025), ack ≤3 workdays; web/payment portal only; never touch OT.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and the Municipal Services Commission will not recommend or pursue legal action related to your research."
+
+  </details>
 
 - [**NJCCIC VDP - New Jersey**](https://www.cyber.nj.gov/report/vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Open to international researchers. Acknowledgements page, 7 names; very low competition; confirm safe-harbor text live.
-
-- [**Ohio Attorney General**](https://bugbounty.fyi/programs/ohio-attorney-general-s-office-vulnerability-disclosure-engagement) · **Safe harbor:** Explicit · EN
-  State attorney general VDP on platform.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "Authorized in accordance with the Computer Fraud and Abuse Act (CFAA) (and/or similar state laws), and we will not initiate or support legal action against you for accidental, good faith violations of this policy."
-
-  </details>
 
 - [**Ohio Secretary of State**](https://www.ohiosos.gov/vulnerability-disclosure) · **Safe harbor:** Explicit · EN
   State Secretary of State VDP hosted directly on ohiosos.gov with explicit safe harbor.
@@ -368,15 +382,7 @@
 
   </details>
 
-- [**Tennessee Valley Authority**](https://hackerone.com/tennessee-valley-authority?type=team) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
-  Open to international researchers. HackerOne; acknowledgment within 3 workdays; critical infrastructure.
-  <details><summary>Safe harbor quote</summary>
-
-  - **Safe harbor quote:** "We will not bring a legal action against you for good faith research."
-
-  </details>
-
-- [**Texas A&M System**](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) · **Safe harbor:** Explicit · EN
+- [**Texas A&M System**](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) · `contact@cyber.tamus.edu` · **Safe harbor:** Explicit · EN
   Explicitly no financial bounty or certificates offered; explicit research authorization and third-party defense statement included.
   <details><summary>Safe harbor quote</summary>
 
@@ -406,22 +412,56 @@
 - [**Tuscarawas County Board of Elections**](https://www.boe.ohio.gov/tuscarawas/c/pdf/VULNERABILITYDISCLOSUREPOLICY.pdf) · **Safe harbor:** None · EN
   Open to international researchers. No HoF; scope clear (voting machines/pollbooks/voter registration explicitly out of scope); full authorization text must be read live in the PDF before active testing.
 
-- [**UMMC**](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+- [**UMMC**](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) · `security-reports@umc.edu` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Acknowledgment + possible coordinated summary; healthcare; extra care with patient data.
 
 - [**Wayne County Board of Elections**](https://www.waynecountyoh.gov/vulnerability/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. EI-ISAC process credit, no HoF; ack ≤1 workday, validation ≤5 workdays, pseudonyms allowed; voter data; minimal PoC only.
+  <details><summary>Safe harbor quote</summary>
 
-## Companies & platforms (192)
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this Policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and Wayne County Board of Elections will not recommend or pursue legal action related to your research."
+
+  </details>
+
+### Passive reporting channels (13)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Open to international researchers. votebrevard.gov security.txt; election systems, passive findings only.
+- [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Open to international researchers. champaigncountyil.gov security.txt; read live before use.
+- [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Open to international researchers. douglascountyor.gov security.txt; read live before use.
+- [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Open to international researchers. Passive reporting channel without explicit testing authorization.
+- [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Open to international researchers. ironwoodmi.gov security.txt; read live before use.
+- [**North Carolina statewide VDP standard**](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) (EN) - Open to international researchers. 2025 standard requires every state agency to run a VDP that will not pursue legal action for good-faith compliance; find and confirm the target agency's own disclosure first (permission-first)
+- [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Open to international researchers. ocbssnj.gov security.txt; sensitive social-services data, passive findings only.
+- [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Open to international researchers. piercecolo.gov security.txt; read live before use.
+- [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Open to international researchers. security.txt channel (partially verified; confirm live)
+- [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN) - Open to international researchers. stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use.
+- [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN) - Open to international researchers. islipny.gov security.txt; read live before use.
+- [**TxDMV**](https://www.txdmv.gov/about-us) (EN) - Open to international researchers. Open the live page in a browser to obtain the Security Office email.
+- [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Open to international researchers. zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry.
+
+## Companies & platforms (193)
 
 - [**4leggedIT**](https://www.4leggedit.com/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Detailed Hall of Fame (finding + corrective-action narratives; good-faith non-vuln testing credited as Security Contributions); ack target ≤3 workdays, triage ≤7; high report volume; header-class findings exhausted, go deeper; take exact report email from live page.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not knowingly pursue legal action against researchers for security research conducted in good faith and consistent with this policy."
+
+  </details>
 
 - [**Abbott**](https://www.cybersecurity.abbott/home/coordinated-disclosure-program.html) · `cybersecurity@abbott.com` · **Safe harbor:** Unknown
   US healthcare and medical products company with a coordinated product disclosure policy.
 
 - [**Achieva Credit Union**](https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf) · **Safe harbor:** Explicit · EN
   Florida credit union; scope = www.achievacu.com. Strict data-handling rules (stop testing when PII/PHI is encountered). No participant limit. Official intake link: https://www.achievacu.com/Home/VulnerabilityDisclosure.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you comply with this policy and applicable law, and act in good faith in conducting your research, we will consider your research to be authorized and exempt from restrictions in our Terms of Service and Acceptable Usage Policy that would interfere with conducting security research, and we will waive those restrictions on a limited basis."
+
+  </details>
 
 - [**Adafruit**](https://www.adafruit.com/reportingsecurityissues) · `security@adafruit.com` · **Safe harbor:** Unknown
   US electronics and open source hardware maker with a page for reporting security issues.
@@ -555,6 +595,11 @@
 
 - [**Blackboard**](https://www.blackboard.com/trust-center/submit-a-vulnerability) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   EdTech/LMS vendor. Anonymous submissions accepted but no updates/recognition without contact details. Reproducible vulnerabilities with PoC only; scanner output rejected. No participant limit.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Provided that the guidelines on this page are followed, Blackboard provides safe harbor for researchers and will not initiate or recommend legal action for such testing."
+
+  </details>
 
 - [**Blinkforhome**](https://blinkforhome.com/pages/responsible-disclosure-policy?locale=en) · `info@blinkforhome.com` · **Safe harbor:** Unknown
   US home security camera brand Blink owned by Amazon; listed in diodb as partial safe harbor (unverified)
@@ -582,6 +627,11 @@
 
 - [**Boeing**](https://www.boeing.com/vulnerabilitydisclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Security Hall of Fame (6 entries, discretionary); ack ≤3 workdays; aerospace scope highly sensitive; passive findings only; verify full report email live; large-company backup.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Boeing will not pursue civil action or initiate a complaint to law enforcement for accidental, good faith violations of this policy."
+
+  </details>
 
 - [**Booksy**](https://booksy.com/es-gb/p/security) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open to international researchers. Hall of Fame for impactful vulnerabilities; report via Intigriti; lacks program-level Safe harbour badge.
@@ -613,9 +663,6 @@
 
 - [**Caterpillar**](https://www.cat.com/en_US/support/maintenance/c/report-potential-information-security-vulnerabilities.html) · `ProductSecurity@cat.com` · **Safe harbor:** Unknown · EN
   Caterpillar is a US multinational heavy equipment manufacturer; listed in diodb as full safe harbor (unverified)
-
-- [**Cedars-Sinai**](https://hackerone.com/cedars-sinai) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
-  Open to international researchers. HackerOne profile credit only; first response 1 day / triage 2 days; Indonesia eligible (only sanctioned countries excluded); health data; minimal PoC, never access real patient data; read exact safe-harbor text live.
 
 - [**Central Bank**](https://www.centralbank.net/personal/security/responsible-disclosure/) · `responsible.disclosure@centralbank.net` · **Safe harbor:** Unknown
   Central Bank is a US community bank headquartered in Missouri.
@@ -826,11 +873,21 @@
 - [**Gigamon**](https://www.gigamon.com/security-disclosure.html) · **Safe harbor:** Unknown
   US network security vendor publishing a security disclosure policy.
 
-- [**GIVE→ALIGN**](https://www.givealign.com/security/vdp) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+- [**GIVE→ALIGN**](https://www.givealign.com/security/vdp) · `security@givealign.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Hall of Fame fully discretionary, explicitly not guaranteed (currently empty); ack 3 workdays; negotiate written recognition upfront; ⚠️ donor/payment-ledger data; proof-minimal only.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue civil action, file a criminal complaint, or report a researcher to law enforcement for good-faith security research that:"
+
+  </details>
 
 - [**Guardian Life**](https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Public recognition if mutually agreed (negotiate on acceptance); ack ≤5 workdays; reports welcome from everyone; unauthenticated surface realistic for foreign researchers.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against individuals who report vulnerabilities to us in accordance with this process."
+
+  </details>
 
 - [**Hart InterCivic**](https://www.hartintercivic.com/wp-content/uploads/2021/01/HartVulnerabilityDisclosurePolicy_82020.pdf) · `security@hartic.com` · **Safe harbor:** Unknown
   US election technology company with a vulnerability disclosure policy PDF. Listed in diodb as full safe harbor (unverified)
@@ -998,9 +1055,19 @@
 
 - [**PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy**](https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html) · **Safe harbor:** Explicit · EN
   Investor-owned utility. Scope: pge.com plus guide.pge.com, recreation.pge.com, esft.pge.com, lyncdiscover.pge.com, safetyactioncenter.pge.com, wbt.firstresponder.pge.com and *.pge.com. Good-faith compliance means the research is authorized and PG&E will not recommend legal action. No payment expectation; the submitter waives future pay claims. No recognition program is visible in the policy. Do not test vendor systems without the vendor's authorization.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If we determine that you have made a good-faith effort to comply with this policy during your security research, we will consider your security research to be authorized, we will work with you to understand and resolve the issue quickly, and PG&E will not recommend legal action related to your security research performed in a manner that is consistent with this policy."
+
+  </details>
 
 - [**PJM Interconnection Vulnerability Disclosure Policy**](https://www.pjm.com/VDP/securityVDP-policy.pdf) · **Safe harbor:** Explicit · EN
   Regional transmission organization for the bulk power system. Scope: publicly accessible PJM systems, including www.pjm.com, dataviewer.pjm.com, dataminer2.pjm.com, accountmanager.pjm.com, bboard.pjm.com, gaspipe.pjm.com, powermeter.pjm.com, capacityexchange.pjm.com. Explicit safe harbor stated in policy for good-faith research. 180-day disclosure embargo; acknowledgement within five business days; researchers can be publicly recognized on request. No payment.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you engage in Good Faith Security Research (as defined below) and make a good faith effort to comply with this policy during your security research, PJM will consider your research to be authorized under the Computer Fraud and Abuse Act and related laws. We will work with you to understand and resolve the issue quickly, and PJM will not recommend or pursue legal action related to your research."
+
+  </details>
 
 - [**PNC**](https://www.pnc.com/en/security-privacy/responsible-disclosure-program.html) · `ResponsibleDisclosure@pnc.com` · **Safe harbor:** Unknown
   US bank with a responsible disclosure program.
@@ -1043,6 +1110,11 @@
 
 - [**Seenra**](https://seenra.com/trust) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN
   HoF + swag (no names yet); confirm asset scope first.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "No legal action against good-faith research that follows the disclosure window."
+
+  </details>
 
 - [**Setpoint**](https://www.setpointis.com/responsible-disclosure/) · `rd@pon.com` · **Safe harbor:** Unknown
   US process-control company in Baton Rouge, Louisiana, a Pon Holdings subsidiary, with a responsible disclosure page.
@@ -1052,6 +1124,11 @@
 
 - [**SkillMonster**](https://skillmonster.us/security) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Hall of Fame only for significant findings; ⚠️ COPPA/child data; passive findings only until written safe harbor confirmed; low priority.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://skillmonster.us/contact
+
+  </details>
 
 - [**Skylight Digital**](https://skylight.digital/company/policies/vulnerability-disclosure/) · `hello@skylight.digital` · **Safe harbor:** Unknown
   Digital services consultancy for US government agencies with a dedicated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -1062,7 +1139,7 @@
 - [**Spokeo**](https://www.spokeo.com/bug-bounty) · `security@spokeo.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   US people-search service with a bug bounty page. Listed in diodb as partial safe harbor (unverified)
 
-- [**SproutReady**](https://www.sproutready.org/trust/vulnerability-disclosure) · **Safe harbor:** Partial · EN
+- [**SproutReady**](https://www.sproutready.org/trust/vulnerability-disclosure) · `readytosprout@sproutready.com` · **Safe harbor:** Partial · EN
   No HoF mentioned; K-12 edtech vendor; good-faith reports "will not be pursued", ack ≤3 workdays; student data caution.
 
 - [**Standard**](https://www.standard.com/about-standard/responsible-disclosure-program) · **Safe harbor:** Unknown
@@ -1145,9 +1222,17 @@
 - [**Zelle**](https://www.zelle.com/security) · `bugbounty@earlywarning.com` · **Safe harbor:** Unknown
   Zelle is a US person-to-person payments network operated by Early Warning Services with a responsible disclosure program.
 
-## Universities & institutions (11)
+### Passive reporting channels (2)
 
-- [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA publishes only a security.txt naming cybersecurity@cava.com as its security contact in English, with no disclosure policy text or reward offer.
+- [**ElementK12**](https://www.elementk12.com/security) (`security@elementk12.com`, EN) - Permission-first; passive findings only; K-12 edtech vendor.
+
+## Universities & institutions (13)
+
+- [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · `InformationSecurity@drexel.edu` · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN
   CISO letter + HoF for validated high-risk findings; XSS/clickjacking no longer credited.
 
 - [**Harvard University**](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) · **Safe harbor:** None · **Recognition:** Letter · EN
@@ -1155,6 +1240,11 @@
 
 - [**Library of Congress**](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · EN
   Scope = *.loc.gov and many related .gov properties (Congress.gov, Copyright.gov, etc.); bioguide.congress.gov excluded; 90-day coordination; receipt confirmed within one business day. No participant limit.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If researchers are in compliance with this policy, the Library will not recommend or pursue legal action related to the vulnerability research."
+
+  </details>
 
 - [**Massachusetts Institute of Technology**](https://bounty.mit.edu/) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   MIT runs its bug bounty program at bounty.mit.edu for its community.
@@ -1164,9 +1254,11 @@
 
 - [**Smithsonian Institution**](https://www.si.edu/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · EN
   Scope *.si.edu; report within 72 hours of discovery; 100-day disclosure wait; anonymous reports accepted; acknowledgement within 5 business days. No participant limit.
+  <details><summary>Safe harbor quote</summary>
 
-- [**Stanford University**](https://hackerone.com/stanford-university) · **Safe harbor:** Explicit · EN
-  VDP now without reward.
+  - **Safe harbor quote:** "If researchers conduct vulnerability disclosure activities in accordance with the restrictions and guidelines set forth in this policy, then (i) SI OCIO will not initiate or recommend any law enforcement or civil actions related to such activities, and (ii) in the event you notify us of any law enforcement or civil action brought in connection with research activities, SI OCIO will take reasonable steps to make known that your activities were conducted pursuant to and in compliance with this policy."
+
+  </details>
 
 - [**UC Berkeley**](https://security.berkeley.edu/quick-links/report-security-vulnerability) · `security@berkeley.edu` · **Safe harbor:** Unknown · EN
   University of California, Berkeley, with a vulnerability reporting page.
@@ -1176,43 +1268,31 @@
 
   </details>
 
-- [**University of Illinois**](https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+- [**University of Illinois**](https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/) · `securitysupport@illinois.edu` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Proven external public credit; stop after first finding.
 
 - [**University of Nebraska Vulnerability Disclosure Program**](https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Swag · EN
   Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited.
+  <details><summary>Safe harbor quote</summary>
 
-- [**UT Austin**](https://security.utexas.edu/hall-of-fame) · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN
-  Very active Hall of Fame since 2021; contact security before testing.
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this document during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and University of Nebraska will not recommend or pursue legal action related to your research."
+
+  </details>
+
+### Passive reporting channels (4)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Duke University**](https://security.duke.edu/policies/responsible-disclosure/) (EN) - Written permission required for scanning.
+- [**Georgia Tech**](https://policylibrary.gatech.edu/book/export/html/1939) (EN) - Permission first.
+- [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned.
+- [**UT Austin**](https://security.utexas.edu/hall-of-fame) (`security@utexas.edu`, EN) - Very active Hall of Fame since 2021; contact security before testing.
 
 ## Open-source & infrastructure (1)
 
 - [**Ryan Finnie**](https://www.finnie.org/vuln/) · `ryan@finnie.org` · **Safe harbor:** Unknown
   Personal site of US-based developer Ryan Finnie with a vulnerability reporting page for his projects.
-
-## Passive reporting channels (18)
-
-> [!WARNING]
-> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
-
-- [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Open to international researchers. votebrevard.gov security.txt; election systems, passive findings only.
-- [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA publishes only a security.txt naming cybersecurity@cava.com as its security contact in English, with no disclosure policy text or reward offer.
-- [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Open to international researchers. champaigncountyil.gov security.txt; read live before use.
-- [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Open to international researchers. douglascountyor.gov security.txt; read live before use.
-- [**Duke University**](https://security.duke.edu/policies/responsible-disclosure/) (EN) - Written permission required for scanning.
-- [**ElementK12**](https://www.elementk12.com/security) (`security@elementk12.com`, EN) - Permission-first; passive findings only; K-12 edtech vendor.
-- [**Georgia Tech**](https://policylibrary.gatech.edu/book/export/html/1939) (EN) - Permission first.
-- [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Open to international researchers. Passive reporting channel without explicit testing authorization.
-- [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Open to international researchers. ironwoodmi.gov security.txt; read live before use.
-- [**North Carolina statewide VDP standard**](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) (EN) - Open to international researchers. 2025 standard requires every state agency to run a VDP that will not pursue legal action for good-faith compliance; find and confirm the target agency's own disclosure first (permission-first)
-- [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Open to international researchers. ocbssnj.gov security.txt; sensitive social-services data, passive findings only.
-- [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Open to international researchers. piercecolo.gov security.txt; read live before use.
-- [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Open to international researchers. security.txt channel (partially verified; confirm live)
-- [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN) - Open to international researchers. stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use.
-- [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN) - Open to international researchers. islipny.gov security.txt; read live before use.
-- [**TxDMV**](https://www.txdmv.gov/about-us) (EN) - Open to international researchers. Open the live page in a browser to obtain the Security Office email.
-- [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned.
-- [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Open to international researchers. zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

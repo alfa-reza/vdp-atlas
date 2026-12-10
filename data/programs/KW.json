@@ -4,6 +4,7 @@
     "name": "Alshaya Group",
     "country_code": "KW",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.alshaya.com/kw/en/vdp/",
     "policy_url": "https://www.alshaya.com/kw/en/vdp/",
     "contact_url": null,
@@ -15,10 +16,10 @@
       "alshaya.com"
     ],
     "channels": [
-      "hackerone"
+      "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Will not bring legal action against you or report you for Good Faith Security Research, including for bypassing technological measures we use to protect the applications in scope",
     "recognition": [
       "hall_of_fame",
       "thanks"
@@ -40,7 +41,8 @@
     "id": "kw-citra-cybersecurity",
     "name": "CITRA (Kuwait) cybersecurity and emergency response",
     "country_code": "KW",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx",
     "policy_url": null,
     "contact_url": null,
@@ -78,6 +80,7 @@
     "name": "Gulf Bank",
     "country_code": "KW",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/",
     "policy_url": "https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/",
     "contact_url": null,
@@ -89,8 +92,7 @@
       "e-gulfbank.com"
     ],
     "channels": [
-      "email",
-      "yeswehack"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -117,7 +119,8 @@
     "id": "kw-kuwait-visa",
     "name": "Kuwait Visa",
     "country_code": "KW",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://kuwaitvisa.moi.gov.kw/.well-known/security.txt",
     "policy_url": "https://kuwaitvisa.moi.gov.kw/.well-known/security.txt",
     "contact_url": null,

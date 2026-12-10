@@ -3,7 +3,8 @@
     "id": "pl-agh-krak-w",
     "name": "AGH Kraków",
     "country_code": "PL",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://bezpieczenstwo.agh.edu.pl/en/contact#c44278",
     "policy_url": "https://bezpieczenstwo.agh.edu.pl/en/contact#c44278",
     "contact_url": null,
@@ -41,6 +42,7 @@
     "name": "Gmina Władysławowo via CERT Polska",
     "country_code": "PL",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://cert.pl/posts/2026/11/bug-bounty/",
     "policy_url": "https://cert.pl/posts/2026/11/bug-bounty/",
     "contact_url": null,
@@ -85,7 +87,8 @@
     "id": "pl-kn-white-hats-wroc-aw-university-of-science-and-technology",
     "name": "KN White Hats, Wrocław University of Science and Technology",
     "country_code": "PL",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://whitehats.pwr.edu.pl/contact-us/",
     "policy_url": "https://whitehats.pwr.edu.pl/contact-us/",
     "contact_url": null,
@@ -94,7 +97,7 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "hitehats.pwr.edu.pl"
+      "whitehats.pwr.edu.pl"
     ],
     "channels": [
       "email"
@@ -122,10 +125,11 @@
     "name": "Poland; CERT Polska CVD",
     "country_code": "PL",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://cert.pl/en/cvd",
     "policy_url": "https://cert.pl/en/cvd",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "cvd@cert.pl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -133,7 +137,8 @@
       "cert.pl"
     ],
     "channels": [
-      "unknown"
+      "form",
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -159,6 +164,7 @@
     "name": "Poznań University of Technology: hackPP",
     "country_code": "PL",
     "category": "university",
+    "program_type": "active",
     "official_url": "https://hackpp.put.poznan.pl/",
     "policy_url": "https://hackpp.put.poznan.pl/",
     "contact_url": null,
@@ -195,10 +201,11 @@
     "name": "University of Częstochowa Land",
     "country_code": "PL",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.uzc.edu.pl/en/bezpieczenstwo",
     "policy_url": "https://www.uzc.edu.pl/en/bezpieczenstwo",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@uzc.edu.pl",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -206,7 +213,8 @@
       "uzc.edu.pl"
     ],
     "channels": [
-      "unknown"
+      "email",
+      "security_txt"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,

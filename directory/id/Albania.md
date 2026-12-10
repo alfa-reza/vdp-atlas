@@ -2,14 +2,20 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Kontak pelaporan pasif (1)](#kontak-pelaporan-pasif-1)
+**0 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1)
 
 ## Pemerintah pusat (1)
 
-- [**AKSK**](https://www.aksk.gov.al) · `info@aksk.gov.al` · **Safe harbor:** Tidak ada · SQ/EN
-  Terbuka untuk peneliti internasional. Koordinator CVD nasional: menerima laporan kerentanan, melindungi anonimitas pelapor, mengoordinasikan dengan pemilik produk/sistem, pengungkapan publik hanya setelah mitigasi; tanpa safe harbor tertulis; bukti non-agresif saja.
+### Kontak pelaporan pasif (1)
 
-## Kontak pelaporan pasif (1)
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**AKSK**](https://www.aksk.gov.al) (`info@aksk.gov.al`, SQ/EN) - Terbuka untuk peneliti internasional. Koordinator CVD nasional: menerima laporan kerentanan, melindungi anonimitas pelapor, mengoordinasikan dengan pemilik produk/sistem, pengungkapan publik hanya setelah mitigasi; tanpa safe harbor tertulis; bukti non-agresif saja.
+
+## Pemerintah daerah (1)
+
+### Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.

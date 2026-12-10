@@ -4,6 +4,7 @@
     "name": "Aargau Verkehr AG",
     "country_code": "CH",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.aargauverkehr.ch/vdp",
     "policy_url": "https://www.aargauverkehr.ch/vdp",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We interpret activities by participants that comply with the policy as authorized access under the Swiss Penal Code. This includes Swiss Penal Code paragraphs 143, 143bis and 144bis.",
     "recognition": [
       "thanks"
     ],
@@ -41,6 +42,7 @@
     "name": "Canton of Aargau",
     "country_code": "CH",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.ag.ch/en/vdp",
     "policy_url": "https://www.ag.ch/en/vdp",
     "contact_url": null,
@@ -77,6 +79,7 @@
     "name": "Canton of Bern KAIO",
     "country_code": "CH",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html",
     "policy_url": "https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html",
     "contact_url": null,
@@ -91,7 +94,7 @@
       "form"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Wenn eine Schwachstelle in Bezug auf die Systeme des Kantons innerhalb der obgenannten Regeln und in gutem Glauben ohne betrügerische oder schädigende Absicht gemeldet wird, wird das KAIO keine zivil- oder strafrechtlichen Schritte gegen Sie einleiten.",
     "recognition": [
       "none"
     ],
@@ -113,6 +116,7 @@
     "name": "Canton of Geneva",
     "country_code": "CH",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability",
     "policy_url": "https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability",
     "contact_url": null,
@@ -150,6 +154,7 @@
     "name": "Canton of Jura / RCJU",
     "country_code": "CH",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.jura.ch/scripts/index.aspx?idn=12853",
     "policy_url": "https://www.jura.ch/scripts/index.aspx?idn=12853",
     "contact_url": null,
@@ -164,7 +169,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If a vulnerability affecting the cantonal government systems is submitted in compliance with the specified rules above and the reporter acts in good faith, without fraudulent intent nor intention to harm, the RCJU will not pursue civil or criminal action against you.",
     "recognition": [
       "cve",
       "thanks"
@@ -188,6 +193,7 @@
     "name": "Canton of Valais",
     "country_code": "CH",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://vs.ch/vdp",
     "policy_url": "https://vs.ch/vdp",
     "contact_url": null,
@@ -224,6 +230,7 @@
     "name": "City of Zürich",
     "country_code": "CH",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
     "policy_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
     "contact_url": null,
@@ -235,7 +242,7 @@
       "stadt-zuerich.ch"
     ],
     "channels": [
-      "unknown"
+      "portal"
     ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not take civil action or file a complaint with law enforcement authorities against participants for accidental, good faith violations of this policy.",
@@ -260,6 +267,7 @@
     "name": "ETH Zurich",
     "country_code": "CH",
     "category": "university",
+    "program_type": "active",
     "official_url": "https://www.ethz.ch/.well-known/security.txt",
     "policy_url": "https://www.ethz.ch/.well-known/security.txt",
     "contact_url": null,
@@ -297,7 +305,8 @@
     "id": "ch-kanton-schwyz",
     "name": "Kanton Schwyz",
     "country_code": "CH",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.sz.ch/.well-known/security.txt",
     "policy_url": "https://www.sz.ch/.well-known/security.txt",
     "contact_url": null,
@@ -335,7 +344,8 @@
     "id": "ch-kanton-st-gallen",
     "name": "Kanton St. Gallen",
     "country_code": "CH",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.sg.ch/.well-known/security.txt",
     "policy_url": "https://www.sg.ch/.well-known/security.txt",
     "contact_url": null,
@@ -371,81 +381,11 @@
     }
   },
   {
-    "id": "ch-universit-tsspital-z-rich-usz",
-    "name": "Universitätsspital Zürich / USZ",
-    "country_code": "CH",
-    "category": "company",
-    "official_url": "https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
-    "policy_url": "https://app.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "intigriti"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Safe harbour for researchers is applied (Intigriti program brief).",
-    "recognition": [
-      "leaderboard"
-    ],
-    "reward": "discretionary",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "DE"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Hospital VDP hosted on Intigriti with leaderboard.",
-      "id": "VDP rumah sakit di Intigriti dengan papan peringkat."
-    }
-  },
-  {
-    "id": "ch-university-of-basel",
-    "name": "University of Basel",
-    "country_code": "CH",
-    "category": "subnational_government",
-    "official_url": "https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail",
-    "policy_url": "https://app.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "intigriti"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "new Intigriti program 2026; avoid Reflected XSS (known)",
-      "id": "program Intigriti baru 2026; hindari Reflected XSS (dikenal)"
-    }
-  },
-  {
     "id": "ch-authress",
     "name": "Authress",
     "country_code": "CH",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://authress.io/app/#/disclosure",
     "policy_url": "https://authress.io/app/#/disclosure",
     "contact_url": "https://authress.io/app/#/disclosure",
@@ -483,6 +423,7 @@
     "name": "ea-foundation.org",
     "country_code": "CH",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://ea-foundation.org/security-policy/",
     "policy_url": "https://ea-foundation.org/security-policy/",
     "contact_url": null,
@@ -519,6 +460,7 @@
     "name": "exoscale.ch",
     "country_code": "CH",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.exoscale.com/security/",
     "policy_url": "https://www.exoscale.com/security/",
     "contact_url": null,
@@ -555,6 +497,7 @@
     "name": "Swiss National Cyber Security Center (NCSC.ch)",
     "country_code": "CH",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability",
     "policy_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability",
     "contact_url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html",
@@ -592,6 +535,7 @@
     "name": "Swisscom",
     "country_code": "CH",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html",
     "policy_url": "https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html",
     "contact_url": null,
@@ -628,6 +572,7 @@
     "name": "switch.ch",
     "country_code": "CH",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
     "policy_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
     "contact_url": "https://www.switch.ch/security/contact/",

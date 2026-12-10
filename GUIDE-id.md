@@ -7,11 +7,13 @@
 
 ## Cek Cepat 30 Detik: Bolehkah Target Ini Diuji?
 
+Setiap entri di direktori digambarkan dengan dua sumbu: **kategori** (jenis organisasi) dan **program_type** (apakah program mengizinkan pengujian aktif). Gunakan alur di bawah untuk menentukan apa yang boleh dilakukan.
+
 ```mermaid
 flowchart TD
     A[Pilih target] --> B{Ada di daftar Do-Not-Test?}
     B -- Ya --> STOP1[BERHENTI: Jangan diuji]
-    B -- Tidak --> C{Hanya kontak pelaporan pasif?}
+    B -- Tidak --> C{program_type = passive?}
     C -- Ya --> PASSIVE[Temuan pasif saja: JANGAN memindai aktif]
     C -- Tidak --> D{Safe Harbor = Eksplisit?}
     D -- Ya --> GO[Buka halaman resmi, baca sendiri aturan & scope terbaru, lalu uji sesuai scope]
@@ -19,7 +21,10 @@ flowchart TD
 ```
 
 > [!WARNING]
-> **Kontak pelaporan pasif (`security.txt` atau email CSIRT tanpa halaman VDP) BUKAN izin pengujian.** Jangan memindai atau mengeksploitasi target tersebut; laporkan hanya kerentanan yang ditemukan secara tidak sengaja.
+> **Program pasif (`program_type: "passive"`) BUKAN izin pengujian.** Ini adalah saluran kontak saja seperti CSIRT atau entri `security.txt` tanpa VDP atau bug bounty. Jangan memindai atau mengeksploitasi target tersebut; laporkan hanya kerentanan yang ditemukan secara tidak sengaja.
+
+### Kebijakan anti-platform
+Direktori hanya mencantumkan program yang halaman pengungkapan publisinya berada di situs organisasi sendiri. Program yang hanya ada di platform bug bounty pihak ketiga (HackerOne, Bugcrowd, Intigriti, YesWeHack, HackenProof, dan platform lain yang terdaftar di `scripts/platforms.py`) tidak dicantumkan. Jika halaman resmi program adalah milik organisasi sendiri tetapi pelaporan juga berjalan melalui platform, maka platform dicatat sebagai saluran bertipe `portal` agar entri tetap terikat pada halaman milik organisasi.
 
 ---
 
@@ -34,7 +39,7 @@ flowchart TD
 | **Belum diketahui** | Belum terkonfirmasi dari halaman kebijakan publik yang dapat dibaca | Buka halaman resminya sendiri dan baca seluruh aturannya sebelum bertindak |
 
 ### 2. Apresiasi & Metadata
-- **Imbalan (`Berbayar` / `Suvenir / poin` / `Imbalan opsional`):** Hadiah yang ditawarkan program bila dinyatakan secara publik; tanpa label imbalan berarti VDP non-hadiah atau kontak pasif.
+- **Imbalan (`Berbayar` / `Suvenir / poin` / `Imbalan opsional`):** Hadiah yang ditawarkan program bila dinyatakan secara publik; tanpa label imbalan berarti VDP non-hadiah atau program pasif (`program_type: "passive"`).
 - **Pengakuan:** Kredit publik seperti `Hall of Fame`, `Ucapan terima kasih`, `Surat apresiasi`, `Sertifikat`, `Kredit CVE`, `Papan peringkat`, `Suvenir`, atau `Opsional`.
 - **Bahasa Laporan (`ID`, `EN`, dll.):** Kode bahasa yang diterima dalam laporan, bukan syarat kewarganegaraan pelapor. Pembatasan peserta (mis. wajib KTP/NIK atau khusus mahasiswa) dicantumkan terpisah pada **Batasan**.
 
@@ -44,7 +49,7 @@ flowchart TD
 
 | Lakukan | Hindari |
 |---|---|
-| Prioritaskan target dengan *safe harbor* **Eksplisit** | Memindai **kontak pasif** atau target **Do-Not-Test** |
+| Prioritaskan target dengan *safe harbor* **Eksplisit** dan `program_type: "active"` | Memindai **program pasif** atau target **Do-Not-Test** |
 | Pakai akun uji sendiri dan cukup ambil bukti minimal (PoC) | Mengakses, mengubah, atau mengunduh data pengguna lain |
 | Patuhi aturan program soal scanner dan penggunaan AI | Mengirim hasil mentah scanner otomatis atau laporan AI tanpa validasi |
 | Patuhi masa kerahasiaan (embargo publikasi) | Mempublikasikan temuan tanpa persetujuan tertulis |

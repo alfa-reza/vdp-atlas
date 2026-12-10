@@ -4,6 +4,7 @@
     "name": "Akçansa",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.akcansa.com.tr/security-policy/",
     "policy_url": "https://www.akcansa.com.tr/security-policy/",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "security_txt"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Aşağıdaki kurallara uymanız durumunda iyi niyetli araştırmanızı engellemeyiz ve hukuki sürece başvurmayız",
     "recognition": [
       "hall_of_fame",
       "thanks"
@@ -42,6 +43,7 @@
     "name": "Bildirim.io",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://bildirim.io/en/guvenlik",
     "policy_url": "https://bildirim.io/en/guvenlik",
     "contact_url": null,
@@ -56,7 +58,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not take legal action against researchers acting in good faith.",
     "recognition": [
       "thanks"
     ],
@@ -78,6 +80,7 @@
     "name": "DenizBank",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.denizbank.com/hakkimizda/guvenlik-bildirimi",
     "policy_url": "https://www.denizbank.com/hakkimizda/guvenlik-bildirimi",
     "contact_url": null,
@@ -92,7 +95,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "DenizBank Finansal Hizmetler Grubu, bu politika kapsamında bildirilen güvenlik açıklarını araştıran kişilere karşı hukuki işlem başlatmayacaktır.",
     "recognition": [
       "none"
     ],
@@ -115,6 +118,7 @@
     "name": "EMKO Elektronik",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru",
     "policy_url": "https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru",
     "contact_url": null,
@@ -151,7 +155,8 @@
     "id": "tr-i-stanbul-b-y-k-ehir-belediyesi-i-bb",
     "name": "İstanbul Büyükşehir Belediyesi (İBB)",
     "country_code": "TR",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/",
     "policy_url": "https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/",
     "contact_url": null,
@@ -187,7 +192,8 @@
     "id": "tr-milli-piyango-sisal-ans",
     "name": "Milli Piyango / Sisal Şans",
     "country_code": "TR",
-    "category": "passive_channel",
+    "category": "company",
+    "program_type": "passive",
     "official_url": "https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi",
     "policy_url": "https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi",
     "contact_url": null,
@@ -224,6 +230,7 @@
     "name": "ONGSEC",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.ongsec.com/en/security.html",
     "policy_url": "https://www.ongsec.com/en/security.html",
     "contact_url": null,
@@ -263,6 +270,7 @@
     "name": "PONA Teknoloji",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.pona.com.tr/en/psirt/acknowledgments/",
     "policy_url": "https://www.pona.com.tr/en/psirt/acknowledgments/",
     "contact_url": null,
@@ -301,6 +309,7 @@
     "name": "Tekno Borsa",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi",
     "policy_url": "https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi",
     "contact_url": null,
@@ -315,7 +324,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Tekno Borsa, işbu Politikanın koşullarına uygun biçimde gerçekleştirilen iyi niyetli güvenlik araştırmasını, 6098 sayılı Türk Borçlar Kanunu m.26 ve m.27 kapsamında \"sözleşme özgürlüğü\" ile 5237 sayılı TCK m.26 (hakkın kullanılması) anlamında geçerli bir izin olarak tanır.",
     "recognition": [
       "certificate",
       "hall_of_fame"
@@ -335,48 +344,11 @@
     }
   },
   {
-    "id": "tr-trendyol-paid-bounty-secondary",
-    "name": "Trendyol (paid bounty secondary)",
-    "country_code": "TR",
-    "category": "company",
-    "official_url": "https://hackerone.com/trendyol",
-    "policy_url": "https://hackerone.com/trendyol",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "hackerone"
-    ],
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame",
-      "thanks"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "$50-$150 low, $150-$750 medium, $750-$1,500 high, $1,500-$3,000 critical; 90-day averages $61/$251/$750/$2,000",
-      "id": "$50-$150 low, $150-$750 medium, $750-$1,500 high, $1,500-$3,000 critical; 90-day averages $61/$251/$750/$2,000"
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Operated by DSM Grup for Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek and their mobile apps. First response 2 days, triage 2 days, bounty 14 days; fast payment and >90% response efficiency. Private-program rule: no public discussion without consent. No participant cap.",
-      "id": "Dijalankan DSM Grup untuk Trendyol, Dolap, Trendyol Milla, Trendyol Go Yemek dan aplikasi mobile-nya. Respons pertama 2 hari, triase 2 hari, bounty 14 hari; pembayaran cepat dan efisiensi respons >90%. Aturan program privat: tanpa diskusi publik tanpa izin. Tanpa batas peserta."
-    }
-  },
-  {
     "id": "tr-turkey",
     "name": "Turkey",
     "country_code": "TR",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.usom.gov.tr/",
     "policy_url": "https://www.usom.gov.tr/",
     "contact_url": null,
@@ -412,7 +384,8 @@
     "id": "tr-yerebatan-sarn-c-basilica-cistern",
     "name": "Yerebatan Sarnıcı / Basilica Cistern",
     "country_code": "TR",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://yerebatansarnici.gov.tr/.well-known/security.txt",
     "policy_url": "https://yerebatansarnici.gov.tr/.well-known/security.txt",
     "contact_url": null,
@@ -450,6 +423,7 @@
     "name": "BtcTurk",
     "country_code": "TR",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.btcturk.com/odul-avciligi",
     "policy_url": "https://www.btcturk.com/odul-avciligi",
     "contact_url": null,

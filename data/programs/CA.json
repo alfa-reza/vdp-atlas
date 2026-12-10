@@ -4,6 +4,7 @@
     "name": "AIOrouter",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.aiorouter.ca/docs/security/responsible-disclosure-policy",
     "policy_url": "https://www.aiorouter.ca/docs/security/responsible-disclosure-policy",
     "contact_url": null,
@@ -18,7 +19,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "When conducting vulnerability research in accordance with this policy, we will not pursue legal action against you for:",
     "recognition": [
       "hall_of_fame"
     ],
@@ -41,6 +42,7 @@
     "name": "Alberta",
     "country_code": "CA",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.alberta.ca/vulnerability-reporting-program",
     "policy_url": "https://www.alberta.ca/vulnerability-reporting-program",
     "contact_url": null,
@@ -77,6 +79,7 @@
     "name": "ATB Financial",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.atb.com/company/privacy-and-security/report-vulnerability",
     "policy_url": "https://www.atb.com/company/privacy-and-security/report-vulnerability",
     "contact_url": null,
@@ -113,6 +116,7 @@
     "name": "Canada; Canadian Digital Service",
     "country_code": "CA",
     "category": "national_government",
+    "program_type": "active",
     "official_url": "https://articles.alpha.canada.ca/security-notice/",
     "policy_url": "https://articles.alpha.canada.ca/security-notice/",
     "contact_url": null,
@@ -149,7 +153,8 @@
     "id": "ca-cccs-canadian-centre-for-cyber-security",
     "name": "CCCS; Canadian Centre for Cyber Security",
     "country_code": "CA",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.cyber.gc.ca/en/contact-cyber-centre",
     "policy_url": "https://www.cyber.gc.ca/en/contact-cyber-centre",
     "contact_url": null,
@@ -187,10 +192,11 @@
     "name": "Clinical Support Systems; cab.md/mend.md",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
     "policy_url": "https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@clinicalsupportsystems.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -198,10 +204,10 @@
       "support.cab.md"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Do not pursue or support any legal action related to your research.",
     "recognition": [
       "hall_of_fame"
     ],
@@ -223,6 +229,7 @@
     "name": "D2L Brightspace",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy",
     "policy_url": "https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy",
     "contact_url": null,
@@ -237,7 +244,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized we will work with you to understand and resolve the issue quickly, and D2L will not recommend or pursue legal action related to your research.",
     "recognition": [
       "none"
     ],
@@ -255,46 +262,11 @@
     }
   },
   {
-    "id": "ca-gc-coordinated-vulnerability-disclosure-tbs",
-    "name": "GC Coordinated Vulnerability Disclosure / TBS",
-    "country_code": "CA",
-    "category": "national_government",
-    "official_url": "https://hackerone.com/tbs-sct",
-    "policy_url": "https://hackerone.com/tbs-sct",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [],
-    "channels": [
-      "form",
-      "hackerone"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "FR"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": {
-      "en": "Open to international researchers. HackerOne thanks (52 hackers thanked, 34 reports resolved, 22 assets in scope; average time to first response ~1 month 1 week; figures as of 2026-12-07, volatile); federal program launched Mar 2026; ack ≤5 workdays; AI allowed as a tool but meaningful human analysis required; unreviewed automated/AI reports may be closed; read live Scope asset list before testing",
-      "id": "Terbuka untuk peneliti internasional. thanks HackerOne (52 hacker di-thanked, 34 laporan resolved, 22 aset in scope; rata-rata respons pertama ~1 bulan 1 minggu; angka per 2026-12-07, volatil); program federal diluncurkan Mar 2026; ack ≤5 hari kerja; AI boleh sebagai alat tetapi wajib analisis manusia bermakna; laporan otomatis/AI tanpa review dapat ditutup; baca daftar aset Scope live sebelum pengujian"
-    }
-  },
-  {
     "id": "ca-macewan-university-security-txt",
     "name": "MacEwan University: security.txt",
     "country_code": "CA",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.macewan.ca/.well-known/security.txt",
     "policy_url": "https://www.macewan.ca/.well-known/security.txt",
     "contact_url": null,
@@ -331,6 +303,7 @@
     "name": "Québec",
     "country_code": "CA",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform",
     "policy_url": "https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform",
     "contact_url": null,
@@ -368,6 +341,7 @@
     "name": "UBC Physics & Astronomy",
     "country_code": "CA",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://phas.ubc.ca/.well-known/security-policy.html",
     "policy_url": "https://phas.ubc.ca/.well-known/security-policy.html",
     "contact_url": null,
@@ -382,7 +356,7 @@
       "security_txt"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "We will not take legal action towards those who discover and report security vulnerabilities in accordance with this Responsible Disclosure Policy.",
     "recognition": [
       "none"
     ],
@@ -403,7 +377,8 @@
     "id": "ca-ufv-university-of-the-fraser-valley-report-a-cybersecurity-concern",
     "name": "UFV (University of the Fraser Valley): Report a Cybersecurity Concern",
     "country_code": "CA",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.ufv.ca/cybersecurity/report-incident/",
     "policy_url": "https://www.ufv.ca/cybersecurity/report-incident/",
     "contact_url": null,
@@ -439,7 +414,8 @@
     "id": "ca-university-of-guelph",
     "name": "University of Guelph",
     "country_code": "CA",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://ithelp.uoguelph.ca/policy/responsible-disclosure-process",
     "policy_url": "https://ithelp.uoguelph.ca/policy/responsible-disclosure-process",
     "contact_url": null,
@@ -476,6 +452,7 @@
     "name": "University of Victoria",
     "country_code": "CA",
     "category": "subnational_government",
+    "program_type": "active",
     "official_url": "https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php",
     "policy_url": "https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php",
     "contact_url": null,
@@ -511,7 +488,8 @@
     "id": "ca-university-of-waterloo",
     "name": "University of Waterloo",
     "country_code": "CA",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://soc.uwaterloo.ca",
     "policy_url": "https://soc.uwaterloo.ca",
     "contact_url": null,
@@ -547,7 +525,8 @@
     "id": "ca-vancouver-island-university-security-txt",
     "name": "Vancouver Island University: security.txt",
     "country_code": "CA",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://www.viu.ca/.well-known/security.txt",
     "policy_url": "https://www.viu.ca/.well-known/security.txt",
     "contact_url": null,
@@ -584,6 +563,7 @@
     "name": "Vidéotron",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://corpo.videotron.com/securite/vulnerabilite-web",
     "policy_url": "https://corpo.videotron.com/securite/vulnerabilite-web",
     "contact_url": null,
@@ -598,7 +578,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Nous n'engagerons ni ne soutiendrons aucune action en justice contre vous pour toute recherche de vulnérabilité conforme à cette politique ou pour toute violation accidentelle et de bonne foi de cette politique.",
     "recognition": [
       "thanks"
     ],
@@ -620,6 +600,7 @@
     "name": "Chit Chats",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://admin.reinvent.com/security/security.policy.txt",
     "policy_url": "https://admin.reinvent.com/security/security.policy.txt",
     "contact_url": null,
@@ -656,6 +637,7 @@
     "name": "DMOJ",
     "country_code": "CA",
     "category": "open_source",
+    "program_type": "active",
     "official_url": "https://dmoj.ca/security/",
     "policy_url": "https://dmoj.ca/security/",
     "contact_url": null,
@@ -692,6 +674,7 @@
     "name": "Silvergoldbull",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://silvergoldbull.com/bug-bounty/",
     "policy_url": "https://silvergoldbull.com/bug-bounty/",
     "contact_url": "https://silvergoldbull.com/bug-bounty/",
@@ -728,6 +711,7 @@
     "name": "SkilledHub",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://skilledhub.com/responsible-disclosure-policy/",
     "policy_url": "https://skilledhub.com/responsible-disclosure-policy/",
     "contact_url": null,
@@ -764,6 +748,7 @@
     "name": "Tealyra",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.tealyra.com/.well-known/policy.txt",
     "policy_url": "https://www.tealyra.com/.well-known/policy.txt",
     "contact_url": null,
@@ -800,6 +785,7 @@
     "name": "Whatbox",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://whatbox.ca/policies/security",
     "policy_url": "https://whatbox.ca/policies/security",
     "contact_url": null,
@@ -837,6 +823,7 @@
     "name": "Shakepay",
     "country_code": "CA",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://legal.shakepay.com/bug-bounty-program",
     "policy_url": "https://legal.shakepay.com/bug-bounty-program",
     "contact_url": null,

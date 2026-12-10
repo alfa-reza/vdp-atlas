@@ -3,7 +3,8 @@
     "id": "pe-cnsd",
     "name": "CNSD",
     "country_code": "PE",
-    "category": "passive_channel",
+    "category": "national_government",
+    "program_type": "passive",
     "official_url": "https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital",
     "policy_url": "https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital",
     "contact_url": null,
@@ -40,6 +41,7 @@
     "name": "ELOT / LotoBola",
     "country_code": "PE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://lotobola.com.pe/soporte/politica-divulgacion-responsable",
     "policy_url": "https://lotobola.com.pe/soporte/politica-divulgacion-responsable",
     "contact_url": null,
@@ -76,6 +78,7 @@
     "name": "Koana",
     "country_code": "PE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.koana.fit/security",
     "policy_url": "https://www.koana.fit/security",
     "contact_url": null,
@@ -90,7 +93,7 @@
       "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Valoramos la divulgación responsable y trabajaremos contigo para resolver los problemas con prontitud. No emprendemos acciones legales contra investigadores que actúen de buena fe.",
     "recognition": [
       "letter"
     ],
@@ -112,6 +115,7 @@
     "name": "Piloto",
     "country_code": "PE",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.piloto.pe/seguridad",
     "policy_url": "https://www.piloto.pe/seguridad",
     "contact_url": null,

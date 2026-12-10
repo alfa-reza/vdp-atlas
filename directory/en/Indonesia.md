@@ -2,9 +2,9 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**73 active VDPs/bounties** · **76 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (41)](#companies--platforms-41) · [Universities & institutions (6)](#universities--institutions-6) · [Passive reporting channels (76)](#passive-reporting-channels-76)
+**67 active VDPs/bounties** · **80 passive channels** · [National government (26)](#national-government-26) · [Subnational governments (44)](#subnational-governments-44) · [Companies & platforms (43)](#companies--platforms-43) · [Universities & institutions (34)](#universities--institutions-34)
 
-## National government (6)
+## National government (26)
 
 - [**BMKG-CSIRT Vulnerability Disclosure Program**](https://csirt.bmkg.go.id/page/vdp) · `csirt@bmkg.go.id` · **Safe harbor:** Partial · **Recognition:** Certificate · ID
   Active VDP for *.bmkg.go.id with published rules and vulnerability types. Reports only via the official form; an NDA form is required. Certificate of appreciation, no money. Monthly cycle: submissions days 1-15, verification 16-21, certificates from day 22. **Restriction:** NDA form required before reporting.
@@ -46,7 +46,33 @@
 
   </details>
 
-## Subnational governments (20)
+### Passive reporting channels (20)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Bappenas-CSIRT**](https://csirt.bappenas.go.id/) (ID) - Active portal, strong responsiveness signals.
+- [**BNPB-CSIRT**](https://csirt.bnpb.go.id/lapor) (`csirt@bnpb.go.id`, ID) - Disaster agency CSIRT incident report form (incident types include XSS, SQLi, RCE) with optional NDA upload. Passive channel; no public VDP scope or reward found.
+- [**BNPT-CSIRT**](https://csirt.bnpt.go.id/service) (`soc@bnpt.go.id`, ID) - Counter-terrorism agency CSIRT contact (soc@bnpt.go.id, phone 174, ticket system). Passive channel; no public VDP found.
+- [**BPKP-CSIRT**](https://csirt.bpkp.go.id/) (`csirt@bpkp.go.id`, ID) - Finance and development audit agency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
+- [**BPODT-CSIRT**](https://bpodt.kemenpar.go.id/storage/2025/09/RFC2350-BPODT-CSIRT.pdf) (ID) - Vulnerability-handling service without owner-only clause; small team, named lead + WhatsApp.
+- [**Gov-CSIRT**](https://www.bssn.go.id/gov-csirt-indonesia/) (ID) - National escalation channel.
+- [**Kemendag-CSIRT**](https://csirt.kemendag.go.id/) (`csirt@kemendag.go.id`, ID) - Ministry of Trade CSIRT incident-reporting channel with Aduan Siber menu and published PGP key. Passive channel; no public VDP found.
+- [**Kemendagri-CSIRT**](https://csirt.kemendagri.go.id/storage/uploads/KEMENDAGRI-RFC2350-Koreksi.pdf) (ID) - Vulnerability-handling service; incident reports require ID-card photo/scan. **Restriction:** national ID required.
+- [**Kemenkes CSIRT (Health CSIRT)**](https://csirt.kemkes.go.id/) (`csirt@kemkes.go.id`, ID) - Ministry of Health CSIRT incident-reporting channel (email csirt@kemkes.go.id, sector email health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Passive channel; no public VDP policy found.
+- [**Kemenkeu-CSIRT (Kementerian Keuangan)**](https://csirt.kemenkeu.go.id/) (ID) - Official CSIRT portal of the Ministry of Finance publishing threat news and security guidance for ministry units. Live access timed out on 2026-12-08, so the reporting channel and contact details still need a live check.
+- [**Kemenkop-CSIRT**](https://csirt.kop.go.id/) (`csirt@kop.go.id`, ID/EN) - Most formal (RFC 9116 security.txt + PGP)
+- [**KOMDIGI-CSIRT**](https://csirt.komdigi.go.id/page/layanan) (ID) - Services page confirms a public incident hotline for the public, institutions, and industry. No Hall of Fame or certificate promised on the CSIRT site; internal ministry constituency with public incident intake.
+- [**KPI-CSIRT**](https://csirt.kpi.go.id/) (`csirt@kpi.go.id`, ID) - Broadcasting Commission CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
+- [**KPK-CSIRT**](https://csirt.kpk.go.id/) (`csirt@kpk.go.id`, ID) - Corruption Eradication Commission CSIRT incident-reporting channel (email, helpdesk, WhatsApp, report form; RFC 2350 published). Passive channel; no public VDP found.
+- [**LPS**](https://lps.go.id/.well-known/security.txt) (ID/EN) - PGP-signed security.txt, personal mailbox.
+- [**OJK-CSIRT**](https://ojk.go.id/id/csirt/Pages/Layanan-OJK-CSIRT.aspx) (`csirt@ojk.go.id`, ID) - Explicit vulnerability-handling service + WhatsApp.
+- [**Polri CSIRT ticket portal**](https://ticket.divtik.polri.go.id/?lang=en_US) (ID/EN) - Public ICT complaint ticket portal (Divtik Polri) that also accepts reports of security flaws on Polri sites/accounts and phishing impersonating Polri; ticket number issued, no testing policy or safe harbor; passive findings only.
+- [**PU-CSIRT (Kementerian Pekerjaan Umum)**](https://csirt.pu.go.id/) (ID) - Official CSIRT portal of the Ministry of Public Works publishing security advisories and awareness articles. Live access.
+- [**Setneg-CSIRT**](https://www.setneg.go.id/baca/index/kemensetneg_dan_ksp_launching_bersama_setneg_csirt_dan_ksp_csirt_1) (`csirt@setneg.go.id`, ID) - Official Kemensetneg article confirms Setneg-CSIRT (BSSN registration STR 012/CSIRT.01.01/BSSN/11/2020). Incident reports go to csirt@setneg.go.id; constituency is internal Kemensetneg. **Restriction:** internal Kemensetneg constituency.
+- [**TTIS BIG**](https://big.go.id/en/content/announcement/tim-tanggap-insiden-siber-ttis-badan-informasi-geospasial) (`csirt@big.go.id`, ID)
+
+## Subnational governments (44)
 
 - [**BALIPROV-CSIRT**](https://csirt.baliprov.go.id/) · `csirt@baliprov.go.id` · **Safe harbor:** None · **Recognition:** Certificate · ID
   Homepage invites vulnerability and incident reports; valid first reports receive an appreciation certificate ("Laporan yang dinyatakan valid dan belum pernah terlaporkan, akan mendapatkan sertifikat apresiasi"). Reports go through aduancsirt.baliprov.go.id or csirt@baliprov.go.id. Public ticket and account forms ask for email, name, and optional phone; no KTP/NIK field found on the public forms (checked 2026-12-08)
@@ -74,10 +100,12 @@
   Ticket portal is active; a valid email address is required to submit a ticket. Certificate evidenced in practice (issued 1 Dec 2026); no Hall of Fame or certificate promise on the portal itself.
 
 - [**GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)**](https://govhunter.madiunkab.go.id/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · ID
-  Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is stated for registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found.
+  Scope *.madiunkab.go.id. Researchers must register and follow the RoE/T&C; safe harbor is stated for registered accounts doing ethical, non-destructive testing. Recognition: reputation points, Hall of Fame and a digitally signed certificate. Dashboard showed 5 documented reports, 3 resolved, 9 verified researchers. No monetary reward and no English policy were found. **Restriction:** Safe harbor applies only to researchers with an active GovHunter account; testing without registration voids the protection.
+  <details><summary>Safe harbor quote</summary>
 
-- [**JakartaProv-CSIRT**](https://csirt.jakarta.go.id/profile) · **Safe harbor:** None · **Recognition:** Certificate · ID
-  Provincial CSIRT serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.
+  - **Safe harbor quote:** "Kami memberikan Jaminan Bebas Tuntutan Hukum (Safe Harbor) secara penuh selama riset pengujian dilakukan sesuai ruang lingkup yang diotorisasi, tidak bersifat merusak (non-destructive), menjaga kerahasiaan data masyarakat, serta mematuhi hukum Republik Indonesia dan standar internasional."
+
+  </details>
 
 - [**JatimProv-CSIRT Bounty**](https://csirt.jatimprov.go.id/bounty) · `csirt@jatimprov.go.id` · **Safe harbor:** Partial · **Recognition:** Certificate, Leaderboard · ID
   Active bug bounty for *.jatimprov.go.id. Proof of concept required; no destructive testing; anonymous reporting available. Rewards are certificate, points, and leaderboard recognition; program FAQ states there is no money prize ("Apakah ada hadiah uang? Tidak."). Hunter registration asks for full name, email, password, and an optional public handle; no NIK/KTP field and no AI-use rule published on the program, registration, or leaderboard pages. Reports also accepted by email with subject [BOUNTY].
@@ -88,7 +116,12 @@
   </details>
 
 - [**KaltaraProv-CSIRT, North Kalimantan**](https://csirt.kaltaraprov.go.id/vdp) · **Safe harbor:** Explicit · **Recognition:** Certificate · ID
-  E-certificate; median first response 1 workday.
+  E-certificate; median first response 1 workday. **Restriction:** Safe harbor applies only to hunters registered on the Bug Hunter Kaltara platform who comply with its terms.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Pemprov Kaltara tidak akan menempuh jalur hukum terhadap hunter yang beritikad baik dan mematuhi kebijakan ini."
+
+  </details>
 
 - [**Karanganyar CSIRT "Sambernyawa"**](https://sambernyawa.karanganyarkab.go.id/) · **Safe harbor:** None · **Recognition:** Certificate · **Reward:** Swag / points · ID
   Official VDP certificate + merchandise for certain impact categories.
@@ -98,6 +131,11 @@
 
 - [**KUTIM-CSIRT, East Kutai**](https://csirt.kutaitimurkab.go.id/en/vdp) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · ID/EN
   Open to international researchers. Hall of Fame; aliases allowed.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue or recommend legal action against reporters who discover and report vulnerabilities in accordance with this policy."
+
+  </details>
 
 - [**LandakKab-CSIRT**](https://diskominfo.landakkab.go.id/layanan-insiden-siber/) · **Safe harbor:** None · **Recognition:** Certificate · ID
   Certificate promised if report verified; incident-framed; confirm vulnerability reports accepted.
@@ -119,6 +157,11 @@
 
 - [**SumedangKab-CSIRT**](https://csirt.sumedangkab.go.id/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Certificate, Hall of Fame · **Reward:** Swag / points · ID
   Official "Kebijakan Safe Harbor" (Safe Harbor Policy) grants legal protection to researchers who do not exploit beyond proof-of-concept, do not damage or modify data, do not leak data, and do not perform DoS/phishing; permanent HoF + digital certificate + reputation points.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "SumedangKab-CSIRT menjamin perlindungan hukum bagi peneliti yang mematuhi prinsip Responsible Disclosure:"
+
+  </details>
 
 - [**Tangsel Bug Bounty Program (Diskominfo Kota Tangerang Selatan)**](https://bounty.tangerangselatankota.go.id/) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Paid bounty (Rank 1: Rp6,000,000 before tax; winners decided by Hall of Fame ranking) · ID
   2026 edition scored reports submitted 5-30 October 2026; scope *.tangerangselatankota.go.id web apps and APIs. Email-only reporting with detailed PoC. Publication requires organizer consent; unauthorized publication may face legal action. Rank 1 prize Rp6,000,000 before tax confirmed on the program page; rank 2-3 amounts could not be read on 2026-12-08 because the live page sits behind a bot check.
@@ -129,7 +172,38 @@
 - [**WonosoboKab-CSIRT**](https://diskominfo.wonosobokab.go.id/) · **Safe harbor:** None · **Recognition:** Certificate · ID
   2 certificates (Nov 2026)
 
-## Companies & platforms (41)
+### Passive reporting channels (25)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Aceh Tamiang (Diskominfo)**](https://sikepo-api.acehtamiangkab.go.id/.well-known/security.txt) (`diskominfo@acehtamiangkab.go.id`, ID) - security.txt is hosted on the sikepo-api subdomain; passive findings only.
+- [**Aceh-CSIRT**](https://csirt.acehprov.go.id/) (`csirt@acehprov.go.id`, ID) - Aceh provincial CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
+- [**Bantenprov-CSIRT**](https://csirt.bantenprov.go.id/) (`csirt@bantenprov.go.id`, ID) - Banten provincial CSIRT incident-reporting channel (helpdesk portal, csirt@ and abuse@ emails). Passive channel; no public VDP found.
+- [**BanyumasKab-CSIRT**](https://banyumaskab.go.id/.well-known/security.txt) (`csirt@banyumaskab.go.id`, ID) - No separate program/CVD page found, but an official security.txt exists (Contact csirt@banyumaskab.go.id, expires 2027-12-31; re-verify its contents live). Repeated appreciation certificates with ticket numbers (Aug & Nov 2026, e.g. BMS-20261118-0001/0002) prove active handling and consistent responsiveness. Ask permission before any active testing.
+- [**Banyuwangi-CSIRT**](https://csirt.banyuwangikab.go.id/) (`csirt@banyuwangikab.go.id`, ID) - Banyuwangi regency CSIRT incident-reporting channel (Aduan Siber menu, named contacts, PGP instructions). Passive channel; no public VDP found.
+- [**CiamisKab-CSIRT**](https://csirt.ciamiskab.go.id/kontak) (`csirt@ciamiskab.go.id`, ID) - Ciamis regency CSIRT incident-reporting channel (email, WhatsApp hotline, report portal). Passive channel; no public VDP found.
+- [**JabarProv-CSIRT**](https://csirt.jabarprov.go.id/) (`csirt@jabarprov.go.id`, ID) - West Java provincial CSIRT incident-reporting channel (report form via Diskominfo page, csirt@ and abuse@ emails). Passive channel; no public VDP found.
+- [**JakartaProv-CSIRT**](https://csirt.jakarta.go.id/profile) (`csirt@jakarta.go.id`, ID) - Provincial CSIRT serving Jakarta government agencies and public infrastructure. Passive vulnerability reporting channel; no vulnerability disclosure policy, bug bounty program, or safe harbor published.
+- [**JatengProv-CSIRT**](https://csirt.jatengprov.go.id/wp-content/uploads/2022/02/rfc2350-JatengProv-CSIRT-Update.pdf) (`csirt@jatengprov.go.id`, ID) - Official RFC 2350 v1.0 (17 Jan 2020) read live on the CSIRT site. Contact csirt@jatengprov.go.id with PGP available. Passive CSIRT: vulnerability handling applies only when the reporter owns the electronic system; incident reports require an ID card photo/scan. **Restriction:** incident reports must attach a photo/scan of an ID card; vulnerability handling only for electronic system owners.
+- [**JogjaprovCSIRT, Yogyakarta**](https://csirt.jogjaprov.go.id) (ID) - Coordinated-disclosure contact.
+- [**KalselProv-CSIRT**](https://csirt.kalselprov.go.id/) (ID) - South Kalimantan provincial CSIRT incident-reporting channel with published PGP key; contact email is obfuscated in the site HTML. Passive channel; no public VDP found.
+- [**Kebumen (Diskominfo Kebumen)**](https://kebumenkab.go.id/.well-known/security.txt) (`kominfo@kebumenkab.go.id`, ID) - security.txt only; passive findings only.
+- [**Kobar-CSIRT (Kotawaringin Barat)**](https://csirt.kotawaringinbaratkab.go.id/) (`sandi@kotawaringinbaratkab.go.id`, ID) - West Kotawaringin regency CSIRT incident-reporting channel. Incident reports must include an ID card photo/scan, evidence, chronology, and impact statement. Passive channel; no public VDP found. **Restriction:** incident reports must include an ID card photo/scan.
+- [**KSB-CSIRT (Sumbawa Barat)**](https://csirt.sumbawabaratkab.go.id/) (`csirt@sumbawabaratkab.go.id`, ID) - West Sumbawa regency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
+- [**Nganjuk-CSIRT**](https://csirt.nganjukkab.go.id/storage/uploads/RFC2350-Nganjuk.pdf) (`csirt@nganjukkab.go.id`, ID) - Official RFC 2350 (v1.0, 10 Jan 2024): vulnerability handling applies only when the reporter owns the electronic system; reports from non-owners are not handled; incident reporting requires an ID-card attachment. Certificate proven in practice (23 Oct 2026). Confirm eligibility/permission by email first; passive findings only. **Restriction:** national ID required.
+- [**Ogan Ilir**](https://oganilirkab.go.id/.well-known/security.txt) (ID) - security.txt lists an unverified personal email contact; exercise caution and submit passive findings only.
+- [**Padang JDIH**](https://jdih.padang.go.id/.well-known/security.txt) (`jdih@padang.go.id`, ID) - security.txt with linked Policy; passive findings only.
+- [**Pasuruan Kota**](https://pasuruankota.go.id/.well-known/security.txt) (`noc@pasuruankota.go.id`, ID) - security.txt only; passive findings only.
+- [**PN Banyuwangi**](https://pn-banyuwangi.go.id/.well-known/security.txt) (ID/EN) - Single-court security.txt pointing to unverified policy page.
+- [**Samarinda (Diskominfo Samarinda)**](https://samarindakota.go.id/.well-known/security.txt) (`info@samarindakota.go.id`, ID) - security.txt with linked Policy; passive findings only.
+- [**Sampang (Diskominfo Sampang)**](https://sampangkab.go.id/.well-known/security.txt) (`csirt@sampangkab.go.id`, ID) - security.txt with linked Policy; passive findings only.
+- [**Sarolangun-CSIRT**](https://diskominfo.sarolangunkab.go.id/layanan?page=1) (`diskominfo@sarolangunkab.go.id`, ID) - No program page, CSIRT portal, or security.txt found. The official Diskominfo services page lists information-security services and the contact above; the TTIS was inaugurated by BSSN on 25 Aug 2025; appreciation certificates No. 02 & 03/DISKOMINFO/2026 (12 Oct 2026) prove vulnerability reports are handled and appreciated. Ask permission first; re-check periodically for a CSIRT portal/security.txt.
+- [**SemarangKab-CSIRT**](https://csirt.semarangkab.go.id/) (`csirt.kominfo@semarangkab.go.id`, ID) - Semarang regency CSIRT ticket portal for incident reporting by regional agencies and villages. Passive channel; no public VDP found.
+- [**Surabaya security.txt**](https://surabaya.go.id/.well-known/security.txt) (ID/EN) - Explicitly no bounty/swag.
+- [**Surakarta CSIRT**](https://diskominfosp.surakarta.go.id/?p=9820) (`csirt@surakarta.go.id`, ID) - No CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first.
+
+## Companies & platforms (43)
 
 - [**Asetku Vulnerability Disclosure**](https://www.asetku.co.id/vulnerabilityPolicy) · `security@asetku.co.id` · **Safe harbor:** Explicit · ID
   P2P lending VDP with explicit safe harbor in Indonesian. Scope asetku.co.id, subdomains, and mobile apps. No bounty stated.
@@ -163,17 +237,19 @@
 
   </details>
 
-- [**CodeAtHome**](https://codeathome.id/vulnerability-disclosure-program) · **Safe harbor:** Explicit · **Recognition:** Certificate, Hall of Fame · ID/EN
+- [**CodeAtHome**](https://codeathome.id/vulnerability-disclosure-program) · **Safe harbor:** None · **Recognition:** Certificate, Hall of Fame · ID/EN
   Verifiable digital certificate + HoF; first response ≤2 workdays.
 
 - [**Computa Responsible Disclosure**](https://www.computa.co.id/legal/security-responsible-disclosure) · `management@computa.co.id` · **Safe harbor:** None · ID
   Responsible disclosure page of an IT retailer in Yogyakarta inviting reports of website vulnerabilities, misconfigurations, and brand abuse (fake email, phishing links) through its official channels. No reward is guaranteed. Reports go to the published official email.
 
-- [**CTBC Bank Indonesia VDP**](https://vdp.ctbcbank.co.id/) · **Safe harbor:** None · EN
-  Bank VDP report form; anonymous submissions accepted. Reports are made without expectation of reward. No safe harbor wording found.
-
 - [**Dahono Cloud**](https://dhn.ai.id/vdp) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · ID/EN
   Explicitly unpaid; active Hall of Fame (8 credits); manual PoC requested.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Kami tidak akan mengambil tindakan hukum terhadap peneliti yang melaporkan kerentanan secara etis dan mematuhi aturan di halaman ini."
+
+  </details>
 
 - [**dama.id Security Disclosure**](https://dama.id/id/security/disclosure) · `hi@dama.id` · **Safe harbor:** Explicit · ID/EN
   Software studio disclosure policy with explicit safe harbor in Indonesian. No paid bug bounty at this time. No public disclosure before a fix or 120 days.
@@ -182,12 +258,6 @@
   - **Safe harbor quote:** "Selama Anda memenuhi syarat di bawah, kami tidak akan menuntut Anda secara hukum atau melaporkan Anda ke aparat penegak hukum atas celah yang Anda laporkan dengan niat baik."
 
   </details>
-
-- [**DANA Bug Bounty Program (YesWeHack)**](https://yeswehack.com/programs/dana-bug-bounty-program) · **Safe harbor:** None · **Reward:** Paid bounty (Core products: Low $60-300, Medium $400-700, High $800-2,000, Critical $2,100-3,000; special cases (account takeover, mass sensitive-data extraction, scraping/automation bypass) up to $5,000.) · EN
-  Public YesWeHack bug bounty for DANA apps and m.dana.id. No disclosure allowed. An Indonesian mobile number that can receive SMS is required to create an app account for testing; foreign users can register with an international number.
-
-- [**DFI Nusantara Vulnerability Disclosure**](https://dfinusantara.co.id/terms-of-use/) · `vulnerabilitydisclosures@dfinusantara.co.id` · **Safe harbor:** None · EN/ID
-  Vulnerability disclosure clause in the terms of use of a retail group (Guardian, IKEA, HERO in Indonesia). Reports by email with full name, contact details, and location; no cash reward, recognition possible. Testing or exploiting a suspected vulnerability is prohibited.
 
 - [**Eximtech Responsible Disclosure**](https://eximtech.co.id/responsible-disclosure) · **Safe harbor:** None · EN
   Trade-tech responsible disclosure page that explicitly states it is not a bug bounty program or a promise of legal safe harbor, and promises no payment, reward, or recognition.
@@ -281,6 +351,11 @@
 
 - [**PT Akulaku Finance Indonesia**](https://akulakufinance.co.id/kebijakan-pengungkapan-kerentanan) · **Safe harbor:** Explicit · ID/EN
   Indonesian fintech (multifinance). Scope *.akulakufinance.co.id, *.akulakufinance.id, *.akucredit.com plus Android/iOS apps. Acknowledgement within 5 business days; report in PDF/DOC or structured email. No participant limit.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Perusahaan tidak akan menempuh tindakan hukum atau perdata terhadap Researcher. Aktivitas Researcher dianggap sebagai aktivitas yang sah dan diizinkan."
+
+  </details>
 
 - [**Qoin VVDP**](https://www.qoinservice.id/vvdp) · `bug@qoinservice.id` · **Safe harbor:** Explicit · **Recognition:** Certificate · EN
   Fintech voluntary vulnerability disclosure program with explicit no-legal-action commitment. Recognition only: certificate of appreciation, no money.
@@ -326,9 +401,6 @@
 - [**UNAIR**](https://csirt.unair.ac.id/) · `csirt@csirt.unair.ac.id` · **Safe harbor:** None · **Recognition:** Certificate · ID
   Certificates proven (2023 & Oct 2026); bug-bounty FAQ "Coming soon"
 
-- [**UNJ - Universitas Negeri Jakarta**](https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/) · **Safe harbor:** None · **Recognition:** Certificate · ID
-  SOP explicitly names security researchers; certificate in ~4 days.
-
 - [**UOB Indonesia VDP**](https://forms.uob.co.id/appforms/vdp-en.page) · **Safe harbor:** None · EN/ID
   Bank VDP report form. Reports are made in good faith with no expectation of financial incentive or other rewards; no safe harbor commitment published. Reporter assigns all use and ownership rights of the reported vulnerability to UOB.
 
@@ -350,6 +422,11 @@
 
 - [**Xyverse**](https://www.xyverse.my.id/en/legal/keamanan/) · **Safe harbor:** Explicit · **Recognition:** Letter, Thank-you credit · **Reward:** Swag / points · EN/ID
   Acknowledgements + Cloud PC credit + letter of recommendation; 24h ack.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Researchers who follow the rules above will not face legal action from us and will not have their account terminated."
+
+  </details>
 
 - [**ZeroGuard.ID**](https://www.zeroguard.id/disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Discretionary reward (No guaranteed monetary reward; a discretionary token of thanks may be offered for high-impact findings.) · EN
   Coordinated disclosure program for the mitigation edge, dashboard, and API. First human response within 72 hours (24 hours for critical), 90-day coordinated disclosure, manual validation required. Anonymous reporting allowed; PGP fingerprint published on the policy page and security.txt.
@@ -360,7 +437,19 @@
 
   </details>
 
-## Universities & institutions (6)
+### Passive reporting channels (6)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**BRI**](https://bri.co.id/en/-tidak-diclick/-/asset_publisher/G3x3P8wG7JRn/content/keamanan-data-dan-dana-nasabah-jadi-prioritas-utama-bri-perkuat-benteng-digital) (ID) - CISO certificate proven (25 May 2026); no public VDP page; ⚠️ banking; account-holder testing only. **Restriction:** local eligibility restrictions; see notes.
+- [**Bukalapak**](https://bukalapak.github.io/bukabounty/) (`security@bukalapak.com`, ID) - Bounty suspended; responsible disclosure to security@bukalapak.com still accepted; ⚠️ account-holder testing only. **Restriction:** local eligibility restrictions; see notes.
+- [**DFI Nusantara Vulnerability Disclosure**](https://dfinusantara.co.id/terms-of-use/) (`vulnerabilitydisclosures@dfinusantara.co.id`, EN/ID) - Passive reporting channel: the terms invite reports of suspected vulnerabilities by email but expressly forbid exploiting, testing or using a suspected vulnerability. Also listed in do-not-test. Do not test.
+- [**KSIG-CSIRT**](https://csirt.ptksi.id/wp-content/uploads/2024/09/RFC-2350-CSIRT-KSIG.pdf) (`csirt@ptksi.id`, ID) - Constituency-oriented; passive findings.
+- [**Telkomsel-CSIRT**](https://www.telkomsel.com/csirt) (`csirt@telkomsel.com`, ID) - Incidental findings only.
+- [**UNJ - Universitas Negeri Jakarta**](https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/) (ID) - SOP explicitly names security researchers; certificate in ~4 days.
+
+## Universities & institutions (34)
 
 - [**Akademi Penerbang Indonesia Banyuwangi**](https://icpa-banyuwangi.ac.id/kebijakan-keamanan) · `tik@icpa-banyuwangi.ac.id` · **Safe harbor:** Explicit · ID
   Aviation academy vulnerability reporting policy with explicit safe harbor, referenced from its RFC 9116 security.txt. Scope icpa-banyuwangi.ac.id and subdomains; reports to the TIK team by email. No recognition stated.
@@ -382,9 +471,6 @@
 
   </details>
 
-- [**CSIRT Universitas Darunnajah**](https://csirt.darunnajah.ac.id/) · `csirt@darunnajah.ac.id` · **Safe harbor:** None · ID
-  University CSIRT with an email-based Vulnerability Disclosure Program for university systems (reports to csirt@darunnajah.ac.id or incident@darunnajah.ac.id). Published response SLA: critical under 2 hours. No safe harbor text or VDP scope published.
-
 - [**IIB Darmajaya / DCSC**](https://cysec.darmajaya.ac.id/lapor) · **Safe harbor:** None · **Recognition:** Certificate, Hall of Fame · ID/EN
   Responsible disclosure portal for *.darmajaya.ac.id services (LMS, SIAKAD). Valid reports receive an official e-certificate with verification ID and Hall of Fame listing. Critical internal reports answered in 1-6 hours; regular review within 1 working day. No legal safe harbor waiver text; account registration required to report. **Restriction:** reporter account registration required.
 
@@ -396,74 +482,27 @@
 
   </details>
 
-## Passive reporting channels (76)
+### Passive reporting channels (29)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Aceh Tamiang (Diskominfo)**](https://sikepo-api.acehtamiangkab.go.id/.well-known/security.txt) (`diskominfo@acehtamiangkab.go.id`, ID) - security.txt is hosted on the sikepo-api subdomain; passive findings only.
-- [**Aceh-CSIRT**](https://csirt.acehprov.go.id/) (`csirt@acehprov.go.id`, ID) - Aceh provincial CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
-- [**Bantenprov-CSIRT**](https://csirt.bantenprov.go.id/) (`csirt@bantenprov.go.id`, ID) - Banten provincial CSIRT incident-reporting channel (helpdesk portal, csirt@ and abuse@ emails). Passive channel; no public VDP found.
-- [**BanyumasKab-CSIRT**](https://banyumaskab.go.id/.well-known/security.txt) (`csirt@banyumaskab.go.id`, ID) - No separate program/CVD page found, but an official security.txt exists (Contact csirt@banyumaskab.go.id, expires 2027-12-31; re-verify its contents live). Repeated appreciation certificates with ticket numbers (Aug & Nov 2026, e.g. BMS-20261118-0001/0002) prove active handling and consistent responsiveness. Ask permission before any active testing.
-- [**Banyuwangi-CSIRT**](https://csirt.banyuwangikab.go.id/) (`csirt@banyuwangikab.go.id`, ID) - Banyuwangi regency CSIRT incident-reporting channel (Aduan Siber menu, named contacts, PGP instructions). Passive channel; no public VDP found.
-- [**Bappenas-CSIRT**](https://csirt.bappenas.go.id/) (ID) - Active portal, strong responsiveness signals.
-- [**BNPB-CSIRT**](https://csirt.bnpb.go.id/lapor) (`csirt@bnpb.go.id`, ID) - Disaster agency CSIRT incident report form (incident types include XSS, SQLi, RCE) with optional NDA upload. Passive channel; no public VDP scope or reward found.
-- [**BNPT-CSIRT**](https://csirt.bnpt.go.id/service) (`soc@bnpt.go.id`, ID) - Counter-terrorism agency CSIRT contact (soc@bnpt.go.id, phone 174, ticket system). Passive channel; no public VDP found.
-- [**BPKP-CSIRT**](https://csirt.bpkp.go.id/) (`csirt@bpkp.go.id`, ID) - Finance and development audit agency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
-- [**BPODT-CSIRT**](https://bpodt.kemenpar.go.id/storage/2025/09/RFC2350-BPODT-CSIRT.pdf) (ID) - Vulnerability-handling service without owner-only clause; small team, named lead + WhatsApp.
-- [**BRI**](https://bri.co.id/en/-tidak-diclick/-/asset_publisher/G3x3P8wG7JRn/content/keamanan-data-dan-dana-nasabah-jadi-prioritas-utama-bri-perkuat-benteng-digital) (ID) - CISO certificate proven (25 May 2026); no public VDP page; ⚠️ banking; account-holder testing only. **Restriction:** local eligibility restrictions; see notes.
-- [**Bukalapak**](https://bukalapak.github.io/bukabounty/) (`security@bukalapak.com`, ID) - Bounty suspended; responsible disclosure to security@bukalapak.com still accepted; ⚠️ account-holder testing only. **Restriction:** local eligibility restrictions; see notes.
-- [**CiamisKab-CSIRT**](https://csirt.ciamiskab.go.id/kontak) (`csirt@ciamiskab.go.id`, ID) - Ciamis regency CSIRT incident-reporting channel (email, WhatsApp hotline, report portal). Passive channel; no public VDP found.
 - [**CSIRT I-Tech (STTI NIIT I-TECH)**](https://csirt.i-tech.ac.id/) (`csirt@i-tech.ac.id`, ID) - College CSIRT incident-reporting channel. Passive channel.
 - [**CSIRT UAD (Universitas Ahmad Dahlan)**](https://csirt.uad.ac.id/) (`csirt@uad.ac.id`, ID) - University CSIRT incident-reporting channel with policy and complaint pages; PGP-signed email. Passive channel; policy covers incident types and data confidentiality only.
 - [**CSIRT UNDIP (Universitas Diponegoro)**](https://csirt.undip.ac.id/) (`cyber@live.undip.ac.id`, ID) - University CSIRT incident-reporting channel with published PGP key. Passive channel; no testing invitation.
 - [**CSIRT UNHAS (Universitas Hasanuddin)**](https://csirt.unhas.ac.id/) (`csirt@unhas.ac.id`, ID) - University CSIRT incident-reporting channel (email, phone, helpdesk portal, PGP key). Passive channel; no testing invitation.
+- [**CSIRT Universitas Darunnajah**](https://csirt.darunnajah.ac.id/) (`incident@darunnajah.ac.id`, ID) - University CSIRT with an email-based Vulnerability Disclosure Program for university systems (reports to csirt@darunnajah.ac.id or incident@darunnajah.ac.id). Published response SLA: critical under 2 hours. No safe harbor text or VDP scope published.
 - [**CSIRT UNRAM (Universitas Mataram)**](https://csirt.unram.ac.id/) (`csirt@unram.ac.id`, ID) - University CSIRT that explicitly accepts vulnerability reports with validation, remediation recommendations, and responsible disclosure for UNRAM IT systems. No safe harbor text found.
 - [**CSIRT UNTAR (Universitas Tarumanagara)**](https://csirt.untar.ac.id/) (`csirt@untar.ac.id`, ID) - University CSIRT incident-reporting channel (report page, RFC 2350, PGP key, helpdesk). Passive channel.
 - [**CSIRT UNY (Universitas Negeri Yogyakarta)**](https://csirt.uny.ac.id/) (ID) - University CSIRT complaint form with an Our Heroes credit page (name plus appreciation letter number; anonymous reports allowed). The policy explicitly does not permit penetration attempts or vulnerability exploitation, so this is a passive reporting channel, not a VDP. The form requires UNY identity proof (student or employee card). **Restriction:** complaint form requires UNY student or employee identity proof.
 - [**CSIRT UTA'45 Jakarta (Universitas 17 Agustus 1945 Jakarta)**](https://www.uta45jakarta.ac.id/csirt-uta45-jakarta/) (`info@uta45jakarta.ac.id`, ID) - University CSIRT (RFC 2350 v1.2, 22 September 2025) accepting incident reports by email for the UTA'45 Jakarta academic community. Incident reports must attach an ID card photo or scan plus evidence; vulnerability handling is limited to system owners, so this is not a target for external vulnerability testing. No safe harbor or reporter recognition published. **Restriction:** Incident reports must attach an ID card photo or scan; vulnerability handling is limited to system owners..
 - [**CSIRT-UNM (Universitas Nusa Mandiri)**](https://csirt.nusamandiri.ac.id/) (`csirt@nusamandiri.ac.id`, ID) - University CSIRT with incident web form (malware, phishing, data leak, DDoS). Passive channel.
-- [**Gov-CSIRT**](https://www.bssn.go.id/gov-csirt-indonesia/) (ID) - National escalation channel.
 - [**IAINCURUP-CSIRT (IAIN Curup)**](https://tipd.iaincurup.ac.id/csirt/) (ID) - Institute CSIRT incident-reporting channel (WhatsApp contacts, RFC 2350 PDF). Vulnerability handling is restricted: reports are only followed up when the reporter owns the electronic system. Passive channel. **Restriction:** vulnerability reports only followed up for system owners.
 - [**IKMI-CSIRT (STMIK IKMI Cirebon)**](https://acad-csirt.ikmi.ac.id/) (`ikmi.csirt@gmail.com`, ID) - College CSIRT incident-reporting channel with complaint form. Passive channel.
 - [**ITS**](https://www.its.ac.id/dptsi/keamanan-siber/rfc2350-csirt-its/) (`csirt@its.ac.id`, ID) - Official RFC 2350 CSIRT page (DPTSI ITS, v1.0 2 May 2024; PDF: https://www.its.ac.id/dptsi/wp-content/uploads/sites/8/2024/05/RFC2350_CSIRT_ITS.pdf): vulnerability handling for ITS work units on request; incident reporting requires an ID-card attachment; no public safe harbor or testing permission; passive findings only. Certificate proven in practice (2 Oct 2026); campus-oriented SOP; write as an independent researcher.
-- [**JabarProv-CSIRT**](https://csirt.jabarprov.go.id/) (`csirt@jabarprov.go.id`, ID) - West Java provincial CSIRT incident-reporting channel (report form via Diskominfo page, csirt@ and abuse@ emails). Passive channel; no public VDP found.
-- [**JatengProv-CSIRT**](https://csirt.jatengprov.go.id/wp-content/uploads/2022/02/rfc2350-JatengProv-CSIRT-Update.pdf) (`csirt@jatengprov.go.id`, ID) - Official RFC 2350 v1.0 (17 Jan 2020) read live on the CSIRT site. Contact csirt@jatengprov.go.id with PGP available. Passive CSIRT: vulnerability handling applies only when the reporter owns the electronic system; incident reports require an ID card photo/scan. **Restriction:** incident reports must attach a photo/scan of an ID card; vulnerability handling only for electronic system owners.
-- [**JogjaprovCSIRT, Yogyakarta**](https://csirt.jogjaprov.go.id) (ID) - Coordinated-disclosure contact.
-- [**KalselProv-CSIRT**](https://csirt.kalselprov.go.id/) (ID) - South Kalimantan provincial CSIRT incident-reporting channel with published PGP key; contact email is obfuscated in the site HTML. Passive channel; no public VDP found.
-- [**Kebumen (Diskominfo Kebumen)**](https://kebumenkab.go.id/.well-known/security.txt) (`kominfo@kebumenkab.go.id`, ID) - security.txt only; passive findings only.
-- [**Kemendag-CSIRT**](https://csirt.kemendag.go.id/) (`csirt@kemendag.go.id`, ID) - Ministry of Trade CSIRT incident-reporting channel with Aduan Siber menu and published PGP key. Passive channel; no public VDP found.
-- [**Kemendagri-CSIRT**](https://csirt.kemendagri.go.id/storage/uploads/KEMENDAGRI-RFC2350-Koreksi.pdf) (ID) - Vulnerability-handling service; incident reports require ID-card photo/scan. **Restriction:** national ID required.
-- [**Kemenkes CSIRT (Health CSIRT)**](https://csirt.kemkes.go.id/) (`csirt@kemkes.go.id`, ID) - Ministry of Health CSIRT incident-reporting channel (email csirt@kemkes.go.id, sector email health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Passive channel; no public VDP policy found.
-- [**Kemenkeu-CSIRT (Kementerian Keuangan)**](https://csirt.kemenkeu.go.id/) (ID) - Official CSIRT portal of the Ministry of Finance publishing threat news and security guidance for ministry units. Live access timed out on 2026-12-08, so the reporting channel and contact details still need a live check.
-- [**Kemenkop-CSIRT**](https://csirt.kop.go.id/) (`csirt@kop.go.id`, ID/EN) - Most formal (RFC 9116 security.txt + PGP)
-- [**Kobar-CSIRT (Kotawaringin Barat)**](https://csirt.kotawaringinbaratkab.go.id/) (`sandi@kotawaringinbaratkab.go.id`, ID) - West Kotawaringin regency CSIRT incident-reporting channel. Incident reports must include an ID card photo/scan, evidence, chronology, and impact statement. Passive channel; no public VDP found. **Restriction:** incident reports must include an ID card photo/scan.
-- [**KOMDIGI-CSIRT**](https://csirt.komdigi.go.id/page/layanan) (ID) - Services page confirms a public incident hotline for the public, institutions, and industry. No Hall of Fame or certificate promised on the CSIRT site; internal ministry constituency with public incident intake.
-- [**KPI-CSIRT**](https://csirt.kpi.go.id/) (`csirt@kpi.go.id`, ID) - Broadcasting Commission CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
-- [**KPK-CSIRT**](https://csirt.kpk.go.id/) (`csirt@kpk.go.id`, ID) - Corruption Eradication Commission CSIRT incident-reporting channel (email, helpdesk, WhatsApp, report form; RFC 2350 published). Passive channel; no public VDP found.
-- [**KSB-CSIRT (Sumbawa Barat)**](https://csirt.sumbawabaratkab.go.id/) (`csirt@sumbawabaratkab.go.id`, ID) - West Sumbawa regency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.
-- [**KSIG-CSIRT**](https://csirt.ptksi.id/wp-content/uploads/2024/09/RFC-2350-CSIRT-KSIG.pdf) (`csirt@ptksi.id`, ID) - Constituency-oriented; passive findings.
-- [**LPS**](https://lps.go.id/.well-known/security.txt) (ID/EN) - PGP-signed security.txt, personal mailbox.
-- [**Nganjuk-CSIRT**](https://csirt.nganjukkab.go.id/storage/uploads/RFC2350-Nganjuk.pdf) (`csirt@nganjukkab.go.id`, ID) - Official RFC 2350 (v1.0, 10 Jan 2024): vulnerability handling applies only when the reporter owns the electronic system; reports from non-owners are not handled; incident reporting requires an ID-card attachment. Certificate proven in practice (23 Oct 2026). Confirm eligibility/permission by email first; passive findings only. **Restriction:** national ID required.
-- [**Ogan Ilir**](https://oganilirkab.go.id/.well-known/security.txt) (ID) - security.txt lists an unverified personal email contact; exercise caution and submit passive findings only.
-- [**OJK-CSIRT**](https://ojk.go.id/id/csirt/Pages/Layanan-OJK-CSIRT.aspx) (`csirt@ojk.go.id`, ID) - Explicit vulnerability-handling service + WhatsApp.
-- [**Padang JDIH**](https://jdih.padang.go.id/.well-known/security.txt) (`jdih@padang.go.id`, ID) - security.txt with linked Policy; passive findings only.
-- [**Pasuruan Kota**](https://pasuruankota.go.id/.well-known/security.txt) (`noc@pasuruankota.go.id`, ID) - security.txt only; passive findings only.
-- [**PN Banyuwangi**](https://pn-banyuwangi.go.id/.well-known/security.txt) (ID/EN) - Single-court security.txt pointing to unverified policy page.
 - [**PNJ-CSIRT (Politeknik Negeri Jakarta)**](https://csirt.pnj.ac.id/) (`csirt@pnj.ac.id`, ID) - Polytechnic CSIRT incident-reporting channel (email, ticketing portal, PGP key; RFC 2350 published). Constituents are PNJ civitas academica; external reports accepted by email. Passive channel.
-- [**Polri CSIRT ticket portal**](https://ticket.divtik.polri.go.id/?lang=en_US) (ID/EN) - Public ICT complaint ticket portal (Divtik Polri) that also accepts reports of security flaws on Polri sites/accounts and phishing impersonating Polri; ticket number issued, no testing policy or safe harbor; passive findings only.
 - [**PRASMUL-CSIRT (Universitas Prasetiya Mulya)**](https://csirt.prasetiyamulya.ac.id/) (`csirt@prasetiyamulya.ac.id`, ID) - University CSIRT incident-reporting channel (report page and RFC 2350). Passive channel.
-- [**PU-CSIRT (Kementerian Pekerjaan Umum)**](https://csirt.pu.go.id/) (ID) - Official CSIRT portal of the Ministry of Public Works publishing security advisories and awareness articles. Live access.
-- [**Samarinda (Diskominfo Samarinda)**](https://samarindakota.go.id/.well-known/security.txt) (`info@samarindakota.go.id`, ID) - security.txt with linked Policy; passive findings only.
-- [**Sampang (Diskominfo Sampang)**](https://sampangkab.go.id/.well-known/security.txt) (`csirt@sampangkab.go.id`, ID) - security.txt with linked Policy; passive findings only.
-- [**Sarolangun-CSIRT**](https://diskominfo.sarolangunkab.go.id/layanan?page=1) (`diskominfo@sarolangunkab.go.id`, ID) - No program page, CSIRT portal, or security.txt found. The official Diskominfo services page lists information-security services and the contact above; the TTIS was inaugurated by BSSN on 25 Aug 2025; appreciation certificates No. 02 & 03/DISKOMINFO/2026 (12 Oct 2026) prove vulnerability reports are handled and appreciated. Ask permission first; re-check periodically for a CSIRT portal/security.txt.
-- [**SemarangKab-CSIRT**](https://csirt.semarangkab.go.id/) (`csirt.kominfo@semarangkab.go.id`, ID) - Semarang regency CSIRT ticket portal for incident reporting by regional agencies and villages. Passive channel; no public VDP found.
-- [**Setneg-CSIRT**](https://www.setneg.go.id/baca/index/kemensetneg_dan_ksp_launching_bersama_setneg_csirt_dan_ksp_csirt_1) (`csirt@setneg.go.id`, ID) - Official Kemensetneg article confirms Setneg-CSIRT (BSSN registration STR 012/CSIRT.01.01/BSSN/11/2020). Incident reports go to csirt@setneg.go.id; constituency is internal Kemensetneg. **Restriction:** internal Kemensetneg constituency.
-- [**Surabaya security.txt**](https://surabaya.go.id/.well-known/security.txt) (ID/EN) - Explicitly no bounty/swag.
-- [**Surakarta CSIRT**](https://diskominfosp.surakarta.go.id/?p=9820) (`csirt@surakarta.go.id`, ID) - No CSIRT page or security.txt found. The official Diskominfo SP page lists information-security services (contact diskominfosp@surakarta.go.id), and the CSIRT email is proven active by appreciation certificates (30 Sep 2026; 2 Nov 2026 No. B/500.12.10.1/2533), though not yet listed on the official page. Ask permission first.
 - [**Telkom University**](https://telkomuniversity.ac.id/.well-known/security.txt) (ID) - Appreciation appears granted in practice.
-- [**Telkomsel-CSIRT**](https://www.telkomsel.com/csirt) (`csirt@telkomsel.com`, ID) - Incidental findings only.
-- [**TTIS BIG**](https://big.go.id/en/content/announcement/tim-tanggap-insiden-siber-ttis-badan-informasi-geospasial) (`csirt@big.go.id`, ID)
 - [**TTIS MIU Guard (UIN Maulana Malik Ibrahim Malang)**](https://ttis.uin-malang.ac.id/) (`info@uin-malang.ac.id`, ID) - University incident response team with RFC 2350 in Indonesian and English and a PGP key. Passive channel.
 - [**TTIS Politeknik Sahid**](https://ttis.polteksahid.ac.id/) (`ttis@poltksahid.ac.id`, ID) - Polytechnic incident response team contact page (email as published: ttis@poltksahid.ac.id). Passive channel.
 - [**UAJY**](https://ksi.uajy.ac.id/selamat-datang/) (`ksi@uajy.ac.id`, ID) - No public CSIRT program page confirmed. The Information Systems Office (KSI) is the official IT unit and is proven to receive bug reports (5 Oct 2026) answered with CSIRT UAJY certificates (30 Sep, 6 & 26 Oct, 10 Nov 2026) plus souvenirs. csirt.uajy.ac.id resolves but its contents are unverified; if it holds an official CSIRT page, this returns to the VDP section. Ask permission first.

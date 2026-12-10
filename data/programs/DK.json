@@ -3,7 +3,8 @@
     "id": "dk-aalborg-kommune",
     "name": "Aalborg Kommune",
     "country_code": "DK",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.aalborg.dk/.well-known/security.txt",
     "policy_url": "https://www.aalborg.dk/.well-known/security.txt",
     "contact_url": null,
@@ -41,7 +42,8 @@
     "id": "dk-aarhus-university",
     "name": "Aarhus University",
     "country_code": "DK",
-    "category": "passive_channel",
+    "category": "university",
+    "program_type": "passive",
     "official_url": "https://au.dk/.well-known/security.txt",
     "policy_url": "https://au.dk/.well-known/security.txt",
     "contact_url": null,
@@ -80,10 +82,11 @@
     "name": "DFDS",
     "country_code": "DK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.dfds.com/en/legal/responsible-disclosure-policy",
     "policy_url": "https://www.dfds.com/en/legal/responsible-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@dfds.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -91,7 +94,7 @@
       "dfds.com"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
@@ -116,6 +119,7 @@
     "name": "Enkelt Overblik",
     "country_code": "DK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://enkeltoverblik.dk/security",
     "policy_url": "https://enkeltoverblik.dk/security",
     "contact_url": null,
@@ -130,7 +134,7 @@
       "portal"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "If you follow this policy in good faith, we will treat your research as authorised by Enkelt Overblik. We will not bring a civil claim against you for that research, and we will not ask the police or a prosecutor to pursue you for it.",
     "recognition": [
       "thanks"
     ],
@@ -152,7 +156,8 @@
     "id": "dk-k-benhavns-kommune",
     "name": "Københavns Kommune",
     "country_code": "DK",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.kk.dk/.well-known/security.txt",
     "policy_url": "https://www.kk.dk/.well-known/security.txt",
     "contact_url": null,
@@ -189,7 +194,8 @@
     "id": "dk-lolland-kommune",
     "name": "Lolland Kommune",
     "country_code": "DK",
-    "category": "passive_channel",
+    "category": "subnational_government",
+    "program_type": "passive",
     "official_url": "https://www.lolland.dk/.well-known/security.txt",
     "policy_url": "https://www.lolland.dk/.well-known/security.txt",
     "contact_url": null,
@@ -227,6 +233,7 @@
     "name": "Punktum dk; .dk registry",
     "country_code": "DK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl",
     "policy_url": "https://punktum.dk/samfundsansvar/et-sikkert-dk/hos-os/haandtering-af-sikkerhedsfejl",
     "contact_url": null,
@@ -263,10 +270,11 @@
     "name": "Saxo Bank / Saxo Group",
     "country_code": "DK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy",
     "policy_url": "https://www.home.saxo/en-sg/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy",
     "contact_url": null,
-    "contact_email": null,
+    "contact_email": "security@saxobank.com",
     "securitytxt_url": null,
     "pgp_key_url": null,
     "hall_of_fame_url": null,
@@ -274,10 +282,10 @@
       "home.saxo"
     ],
     "channels": [
-      "unknown"
+      "email"
     ],
     "safe_harbor": "explicit",
-    "safe_harbor_evidence": null,
+    "safe_harbor_evidence": "Not pursue or support any legal action related to your research",
     "recognition": [
       "hall_of_fame"
     ],
@@ -299,6 +307,7 @@
     "name": "Danske Bank",
     "country_code": "DK",
     "category": "company",
+    "program_type": "active",
     "official_url": "https://danskebank.com/responsible-disclosure",
     "policy_url": "https://danskebank.com/responsible-disclosure",
     "contact_url": null,
