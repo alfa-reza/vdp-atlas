@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**318 active VDPs/bounties** · **54 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (88)](#subnational-governments-88) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (18)](#universities--institutions-18) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**319 active VDPs/bounties** · **62 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (97)](#subnational-governments-97) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (18)](#universities--institutions-18) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (72)
 
@@ -242,7 +242,7 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Unknown
   The U.S. International Trade Commission is a federal agency with a vulnerability disclosure policy.
 
-## Subnational governments (88)
+## Subnational governments (97)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. HackerOne credit; wildcard *.aacounty.org scope, federal-template safe harbor; SLA on HackerOne portal needs live check.
@@ -469,6 +469,14 @@
 
   </details>
 
+- [**State of Georgia Vulnerability Disclosure Program (SOG VDP)**](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) · **Safe harbor:** Partial · EN
+  SOG VDP authorizes good faith security research on executive branch state agency domains and public facing web applications, per policy PS-21-001. State entities commit to operate in good faith with researchers who submit reports through the program. **Restriction:** Researcher membership is invitation only; participants must be registered with the Office of Information Security's approved vendor and have a signed Memorandum of Understanding on file..
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Assure that the finder reporting in good faith will not be unduly penalized."
+
+  </details>
+
 - [**Texas A&M System**](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) · `contact@cyber.tamus.edu` · **Safe harbor:** Explicit · EN
   Explicitly no financial bounty or certificates offered; explicit research authorization and third-party defense statement included.
   <details><summary>Safe harbor quote</summary>
@@ -540,11 +548,12 @@
 
   </details>
 
-### Passive reporting channels (43)
+### Passive reporting channels (51)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Arizona Cyber Command (AZDOHS)**](https://azdohs.gov/cyber-command) (EN) - Arizona Cyber Command operates the state security operations center for central detection, reporting and response for security incidents and breaches. No public testing invitation or safe harbor statement is published.
 - [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Open to international researchers. votebrevard.gov security.txt; election systems, passive findings only.
 - [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Open to international researchers. champaigncountyil.gov security.txt; read live before use.
 - [**City of Burton, Michigan**](https://burtonmi.gov/.well-known/security.txt) (`webmaster@burtonmi.gov`, EN) - security.txt lists the city website webmaster as contact; a second Contact line is malformed. No policy page.
@@ -555,6 +564,7 @@
 - [**City of Ojai, California**](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) (`security@ojai.ca.gov`, EN) - The page provides an email reporting channel but does not publish a testing scope or authorization statement.
 - [**City of Santa Ana, California**](https://santa-ana.org/.well-known/security.txt) (EN) - The security.txt file lists a contact URL on the City's website vendor (proudcity.com/report-vulnerability) rather than a City-hosted policy; no policy page is published on santa-ana.org.
 - [**Clackamas County, Oregon**](https://clackamas.us/.well-known/security.txt) (`vulnerabilitymanagement@clackamas.us`, EN) - The security.txt file lists a vulnerability management contact and no policy page.
+- [**Colorado Governor's Office of Information Technology (OIT)**](https://oit.colorado.gov/security) (`infosec@state.co.us`, EN) - Colorado OIT publishes cybersecurity guidance and an incident reporting route (OIT Service Desk, infosec@state.co.us). No public testing invitation or safe harbor statement is published.
 - [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Open to international researchers. douglascountyor.gov security.txt; read live before use.
 - [**Emergency Medical Services Authority (EMSA), Oklahoma**](https://emsaok.gov/.well-known/security.txt) (`security@emsa.net`, EN)
 - [**Gwinnett County, Georgia**](https://www.gwinnettcounty.com/.well-known/security.txt) (`securitycontact@gwinnettcounty.com`, EN) - The security.txt file states Testing-Consent: None and says its existence does not imply consent to perform security tests against www.gwinnettcounty.com.
@@ -562,15 +572,20 @@
 - [**Hocking County, Ohio**](https://hocking.oh.gov/.well-known/security.txt) (`pcsupport@hocking.oh.gov`, EN) - The security.txt expired on 2025-05-31 and lists only an email contact.
 - [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Open to international researchers. Passive reporting channel without explicit testing authorization.
 - [**Indiana Cybersecurity Hub**](https://www.in.gov/cybersecurity/report-a-cyber-incident/) (EN) - Incident-reporting guidance page: counties, municipalities, townships, school corporations and other local entities must report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery.
+- [**Indiana Office of Technology (IOT) / IN-ISAC**](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) (EN) - Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. No public testing invitation or safe harbor statement is published.
 - [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Open to international researchers. ironwoodmi.gov security.txt; read live before use.
 - [**Kent County, Delaware**](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) (EN) - The page hosts a digital content vulnerability reporting form.
+- [**Michigan Cyber Command Center (MC3)**](https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3) (`mc3@michigan.gov`, EN) - MC3 coordinates cyber emergency response in Michigan and accepts incident reports from businesses, non-profits, public entities and critical infrastructure at mc3@michigan.gov. No public testing invitation or safe harbor statement is published.
 - [**Mississippi Department of Information Technology Services (ITS)**](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) (EN) - Enterprise cybersecurity incident report form; state agencies must report by the close of the next business day. Governing authorities may voluntarily participate.
 - [**New Mexico Department of Information Technology, Office of Cybersecurity**](https://www.doit.nm.gov/programs/cybersecurity) (`NMCYBER@CYBER.NM.GOV`, EN) - Statewide Office of Cybersecurity publishes an incident hotline (833-42-CYBER) and email for incident reporting under CISO Order 2025-01; agencies and political subdivisions must report incidents.
 - [**North Carolina statewide VDP standard**](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) (EN) - Open to international researchers. 2025 standard requires every state agency to run a VDP that will not pursue legal action for good-faith compliance; find and confirm the target agency's own disclosure first (permission-first)
+- [**North Dakota Information Technology (NDIT) Cybersecurity**](https://www.ndit.nd.gov/support/report-cybersecurity-incident) (EN) - NDIT publishes a cybersecurity incident reporting page for potential issues compromising state systems, data or services. No public testing invitation or safe harbor statement is published.
 - [**North Riverside Police Department (Illinois)**](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) (`security@northriverside-il.org`, EN) - The Department welcomes good-faith research and authorizes reporting through its channel, but does not state a legal safe harbor.
 - [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Open to international researchers. ocbssnj.gov security.txt; sensitive social-services data, passive findings only.
 - [**Ohio Department of Job and Family Services**](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) (EN) - Public vulnerability report form; no sign-in required and email contact is optional. No published scope or safe-harbor statement.
+- [**Oregon Enterprise Information Services, Cyber Security Services SOC**](https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx) (EN) - Oregon CSS SOC runs the statewide incident response program and publishes incident notification guidance (SOC hotline 503-378-5930). Agency-focused reporting channel; no public testing invitation or safe harbor statement is published.
 - [**Palos Heights Police Department (Illinois)**](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) (EN) - The Police Department offers a vulnerability reporting form but the page does not state a testing scope or safe harbor.
+- [**Pennsylvania CyberCom (PA CyberCom)**](https://www.pa.gov/agencies/psp/programs/pa-cybercom) (EN) - PA CyberCom encourages Pennsylvania businesses and government agencies to voluntarily report cyber incidents and coordinates incident response on request. No public testing invitation or safe harbor statement is published.
 - [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Open to international researchers. piercecolo.gov security.txt; read live before use.
 - [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Open to international researchers. security.txt channel (partially verified; confirm live)
 - [**State of California, Department of Technology**](https://www.ca.gov/.well-known/security.txt) (`cagov-website-info@state.ca.gov`, EN) - security.txt on the state portal lists the CA.gov website contact and points to the SIMM 5300 policy index; the state's active VDP is hosted on Bugcrowd, so only this official contact channel is listed.
@@ -586,6 +601,7 @@
 - [**Utah Cyber Center**](https://cybercenter.utah.gov/Report-a-Breach) (EN) - Breach-notification form for Utah government entities, local education agencies and non-government entities; completing it satisfies statutory notification to the Attorney General and Cyber Center.
 - [**Village of Ada, Ohio**](https://adaoh.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - PGP-signed security.txt lists the security contact of the village's website provider, Muni-Link; no public policy page.
 - [**Washington Secretary of State**](https://sos.wa.gov/.well-known/security.txt) (`cybersecurity@sos.wa.gov`, EN) - The security.txt file lists a security contact and an expiry date but no policy page.
+- [**Washington Technology Solutions (WaTech) Office of Cybersecurity**](https://watech.wa.gov/ocs-state-agency-resources) (`security@watech.wa.gov`, EN) - WaTech Office of Cybersecurity publishes state agency cyber incident reporting contacts (SOC@watech.wa.gov, security@watech.wa.gov). No public testing invitation or safe harbor statement is published.
 - [**Wisconsin Lottery**](https://wilottery.com/.well-known/security.txt) (`wilotterydev@wisconsin.gov`, EN) - The security.txt file gives a development contact and the Lottery contact page; no disclosure policy is referenced.
 - [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Open to international researchers. zerowastesonoma.gov security.txt; check scope overlap with the existing Sonoma County entry.
 

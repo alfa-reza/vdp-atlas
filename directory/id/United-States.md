@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**318 VDP & bounty aktif** · **54 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (88)](#pemerintah-daerah-88) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (18)](#universitas--institusi-18) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**319 VDP & bounty aktif** · **62 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (97)](#pemerintah-daerah-97) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (18)](#universitas--institusi-18) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (72)
 
@@ -242,7 +242,7 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Belum diketahui
   Komisi Perdagangan Internasional Amerika Serikat adalah lembaga federal dengan kebijakan pengungkapan kerentanan.
 
-## Pemerintah daerah (88)
+## Pemerintah daerah (97)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit HackerOne; scope wildcard *.aacounty.org, safe harbor template federal; SLA portal HackerOne perlu cek live.
@@ -469,6 +469,14 @@
 
   </details>
 
+- [**State of Georgia Vulnerability Disclosure Program (SOG VDP)**](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) · **Safe harbor:** Parsial · EN
+  SOG VDP mengizinkan riset keamanan dengan itikad baik pada domain instansi negara bagian cabang eksekutif dan aplikasi web publik, menurut kebijakan PS-21-001. Entitas negara bagian berkomitmen beroperasi dengan itikad baik terhadap peneliti yang mengirim laporan melalui program ini. **Batasan:** Keanggotaan peneliti hanya dengan undangan; peserta harus terdaftar pada vendor yang disetujui Office of Information Security dan memiliki Memorandum of Understanding yang ditandatangani..
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Assure that the finder reporting in good faith will not be unduly penalized."
+
+  </details>
+
 - [**Texas A&M System**](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) · `contact@cyber.tamus.edu` · **Safe harbor:** Eksplisit · EN
   Secara eksplisit tidak ada hadiah uang atau sertifikat; otorisasi riset eksplisit dan pernyataan pembelaan pihak ketiga disertakan.
   <details><summary>Kutipan safe harbor</summary>
@@ -540,11 +548,12 @@
 
   </details>
 
-### Kontak pelaporan pasif (43)
+### Kontak pelaporan pasif (51)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Arizona Cyber Command (AZDOHS)**](https://azdohs.gov/cyber-command) (EN) - Arizona Cyber Command mengoperasikan pusat operasi keamanan negara bagian untuk deteksi, pelaporan, dan respons terpusat atas insiden dan pelanggaran keamanan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Brevard County Supervisor of Elections**](https://votebrevard.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt votebrevard.gov; sistem pemilu, temuan pasif saja.
 - [**Champaign County**](https://champaigncountyil.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt champaigncountyil.gov; baca live sebelum memakai.
 - [**City of Burton, Michigan**](https://burtonmi.gov/.well-known/security.txt) (`webmaster@burtonmi.gov`, EN) - security.txt mencantumkan webmaster situs kota sebagai kontak; baris Contact kedua tidak valid. Tidak ada halaman kebijakan.
@@ -555,6 +564,7 @@
 - [**City of Ojai, California**](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) (`security@ojai.ca.gov`, EN) - Halaman ini menyediakan saluran pelaporan email tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi.
 - [**City of Santa Ana, California**](https://santa-ana.org/.well-known/security.txt) (EN) - Berkas security.txt mencantumkan URL kontak pada vendor situs Kota (proudcity.com/report-vulnerability) bukan kebijakan yang dihosting Kota; tidak ada halaman kebijakan di santa-ana.org.
 - [**Clackamas County, Oregon**](https://clackamas.us/.well-known/security.txt) (`vulnerabilitymanagement@clackamas.us`, EN) - Berkas security.txt mencantumkan kontak manajemen kerentanan tanpa halaman kebijakan.
+- [**Colorado Governor's Office of Information Technology (OIT)**](https://oit.colorado.gov/security) (`infosec@state.co.us`, EN) - OIT Colorado menerbitkan panduan keamanan siber dan jalur pelaporan insiden (OIT Service Desk, infosec@state.co.us). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt douglascountyor.gov; baca live sebelum memakai.
 - [**Emergency Medical Services Authority (EMSA), Oklahoma**](https://emsaok.gov/.well-known/security.txt) (`security@emsa.net`, EN)
 - [**Gwinnett County, Georgia**](https://www.gwinnettcounty.com/.well-known/security.txt) (`securitycontact@gwinnettcounty.com`, EN) - Berkas security.txt menyatakan Testing-Consent: None dan bahwa keberadaannya tidak berarti persetujuan untuk melakukan pengujian keamanan terhadap www.gwinnettcounty.com.
@@ -562,15 +572,20 @@
 - [**Hocking County, Ohio**](https://hocking.oh.gov/.well-known/security.txt) (`pcsupport@hocking.oh.gov`, EN) - security.txt kedaluwarsa pada 2025-05-31 dan hanya mencantumkan kontak email.
 - [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Terbuka untuk peneliti internasional. Saluran pelaporan pasif tanpa izin pengujian eksplisit.
 - [**Indiana Cybersecurity Hub**](https://www.in.gov/cybersecurity/report-a-cyber-incident/) (EN) - Halaman panduan pelaporan insiden: county, kotamadya, township, korporasi sekolah dan entitas lokal lain wajib melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan.
+- [**Indiana Office of Technology (IOT) / IN-ISAC**](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) (EN) - Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ironwoodmi.gov; baca live sebelum memakai.
 - [**Kent County, Delaware**](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) (EN) - Halaman ini menyediakan formulir pelaporan kerentanan konten digital.
+- [**Michigan Cyber Command Center (MC3)**](https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3) (`mc3@michigan.gov`, EN) - MC3 mengoordinasikan respons darurat siber di Michigan dan menerima laporan insiden dari bisnis, organisasi nirlaba, entitas publik, dan infrastruktur kritis di mc3@michigan.gov. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Mississippi Department of Information Technology Services (ITS)**](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) (EN) - Formulir laporan insiden keamanan siber enterprise; badan negara bagian wajib melapor paling lambat akhir hari kerja berikutnya. Otoritas pemerintahan lokal dapat berpartisipasi secara sukarela.
 - [**New Mexico Department of Information Technology, Office of Cybersecurity**](https://www.doit.nm.gov/programs/cybersecurity) (`NMCYBER@CYBER.NM.GOV`, EN) - Kantor Keamanan Siber tingkat negara bagian menyediakan hotline insiden (833-42-CYBER) dan email untuk pelaporan insiden berdasarkan CISO Order 2025-01; badan dan subdivisi politik wajib melaporkan insiden.
 - [**North Carolina statewide VDP standard**](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; standar 2025 mewajibkan tiap agensi negara bagian menjalankan VDP yang tidak menuntut iktikad baik; temukan dan konfirmasi kebijakan pengungkapan agensi target dulu (permission-first)
+- [**North Dakota Information Technology (NDIT) Cybersecurity**](https://www.ndit.nd.gov/support/report-cybersecurity-incident) (EN) - NDIT menerbitkan halaman pelaporan insiden keamanan siber untuk potensi masalah yang membahayakan sistem, data, atau layanan negara bagian. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**North Riverside Police Department (Illinois)**](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) (`security@northriverside-il.org`, EN) - Departemen menyambut penelitian dengan itikad baik dan mengotorisasi pelaporan melalui salurannya, tetapi tidak menyatakan safe harbor hukum.
 - [**Ocean County Board of Social Services**](https://ocbssnj.gov/.well-known/security.txt) (`domainsecurity@ocbssnj.gov`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ocbssnj.gov; data layanan sosial sensitif, temuan pasif saja.
 - [**Ohio Department of Job and Family Services**](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) (EN) - Formulir laporan kerentanan publik; tidak perlu masuk dan email bersifat opsional. Tidak ada cakupan atau pernyataan safe harbor yang dipublikasikan.
+- [**Oregon Enterprise Information Services, Cyber Security Services SOC**](https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx) (EN) - CSS SOC Oregon menjalankan program respons insiden se-negara bagian dan menerbitkan panduan notifikasi insiden (hotline SOC 503-378-5930). Kanal pelaporan berfokus instansi; tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Palos Heights Police Department (Illinois)**](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) (EN) - Departemen Kepolisian menyediakan formulir pelaporan kerentanan tetapi halaman tersebut tidak menyatakan ruang lingkup pengujian atau safe harbor.
+- [**Pennsylvania CyberCom (PA CyberCom)**](https://www.pa.gov/agencies/psp/programs/pa-cybercom) (EN) - PA CyberCom mendorong bisnis dan instansi pemerintah Pennsylvania untuk melaporkan insiden siber secara sukarela dan mengoordinasikan respons insiden atas permintaan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Pierce**](https://piercecolo.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt piercecolo.gov; baca live sebelum memakai.
 - [**Sonoma County, California**](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) (EN) - Terbuka untuk peneliti internasional. Kanal security.txt (terverifikasi sebagian; konfirmasi live)
 - [**State of California, Department of Technology**](https://www.ca.gov/.well-known/security.txt) (`cagov-website-info@state.ca.gov`, EN) - security.txt di portal negara bagian mencantumkan kontak situs CA.gov dan mengarah ke indeks kebijakan SIMM 5300; VDP aktif negara bagian dihosting di Bugcrowd, jadi hanya kanal kontak resmi ini yang dicatat.
@@ -586,6 +601,7 @@
 - [**Utah Cyber Center**](https://cybercenter.utah.gov/Report-a-Breach) (EN) - Formulir notifikasi pelanggaran data untuk entitas pemerintah Utah, lembaga pendidikan lokal dan entitas non-pemerintah; penyelesaian formulir memenuhi kewajiban notifikasi ke Jaksa Agung dan Cyber Center.
 - [**Village of Ada, Ohio**](https://adaoh.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - security.txt bertanda tangan PGP mencantumkan kontak keamanan penyedia situs desa, Muni-Link; tidak ada halaman kebijakan publik.
 - [**Washington Secretary of State**](https://sos.wa.gov/.well-known/security.txt) (`cybersecurity@sos.wa.gov`, EN) - Berkas security.txt mencantumkan kontak keamanan dan tanggal kedaluwarsa tanpa halaman kebijakan.
+- [**Washington Technology Solutions (WaTech) Office of Cybersecurity**](https://watech.wa.gov/ocs-state-agency-resources) (`security@watech.wa.gov`, EN) - Office of Cybersecurity WaTech menerbitkan kontak pelaporan insiden siber instansi negara bagian (SOC@watech.wa.gov, security@watech.wa.gov). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Wisconsin Lottery**](https://wilottery.com/.well-known/security.txt) (`wilotterydev@wisconsin.gov`, EN) - Berkas security.txt memberikan kontak pengembangan dan halaman kontak Lotere; tidak ada kebijakan pengungkapan yang dirujuk.
 - [**Zero Waste Sonoma**](https://zerowastesonoma.gov/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt zerowastesonoma.gov; periksa tumpang tindih scope dengan entri Sonoma County eksisting.
 

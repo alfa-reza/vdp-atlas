@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**18 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (5)](#subnational-governments-5) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (5)](#universities--institutions-5) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**18 active VDPs/bounties** · **7 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (5)](#universities--institutions-5) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (2)
 
@@ -16,7 +16,7 @@
 
 - [**CCCS - Canadian Centre for Cyber Security**](https://www.cyber.gc.ca/en/contact-cyber-centre) (EN/FR) - Incident/threat reporting only.
 
-## Subnational governments (5)
+## Subnational governments (6)
 
 - [**Alberta**](https://www.alberta.ca/vulnerability-reporting-program) · **Safe harbor:** Explicit · EN
   Alberta vulnerability reporting program featuring explicit safe harbor terms.
@@ -47,6 +47,13 @@
 
 - [**Yukon Government Information Security**](https://yukon.ca/en/information-technology/information-security) · `itsecurity@yukon.ca` · **Safe harbor:** None · EN
   Government of Yukon publishes security.txt at https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). The information security page (https://yukon.ca/en/information-technology/information-security) was verified via webfetch to return HTTP 301 redirect to same URL; the content could not be fetched (HTTP 403 on direct access earlier). No explicit VDP/CVD policy page found; security.txt is the primary disclosure channel. No safe harbor language found on accessible pages. Yukon is an active member of Canadian Centre for Cyber Security. Verified 2026-12-10.
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**British Columbia Vulnerability and Risk Management (VRM)**](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security) (`VulnerabilityandRiskManagement@gov.bc.ca`, EN) - The B.C. Government Information Security Branch publishes VulnerabilityandRiskManagement@gov.bc.ca as the contact to report or discuss an IM/IT security vulnerability. No public testing invitation or safe harbor statement is published.
 
 ## Companies & platforms (11)
 

@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-2920-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1862-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-464-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-2930-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1863-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-464-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-10**, this directory tracks **2,920 entries** (**1,862 active VDPs & bug bounties** and **1,058 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-10**, this directory tracks **2,930 entries** (**1,863 active VDPs & bug bounties** and **1,067 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
@@ -73,14 +73,14 @@ All **30 programs** below currently pass our stricter checks: **explicit written
 | Country / Scope | Active VDPs & Bounties | Passive Channels |
 |---|---:|---:|
 | [Global & Multi-Country Programs](directory/en/global.md) | 625 | 26 |
-| [United States](directory/en/United-States.md) | 318 | 54 |
+| [United States](directory/en/United-States.md) | 319 | 62 |
 | [Netherlands](directory/en/Netherlands.md) | 159 | 12 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 89 | 34 |
 | [Indonesia](directory/en/Indonesia.md) | 79 | 192 |
 | [India](directory/en/India.md) | 68 | 21 |
 | [Germany](directory/en/Germany.md) | 43 | 24 |
 | [Australia](directory/en/Australia.md) | 37 | 22 |
-| [Canada](directory/en/Canada.md) | 18 | 6 |
+| [Canada](directory/en/Canada.md) | 18 | 7 |
 | [South Africa](directory/en/South-Africa.md) | 15 | 10 |
 | [Switzerland](directory/en/Switzerland.md) | 15 | 9 |
 
@@ -105,7 +105,7 @@ All **30 programs** below currently pass our stricter checks: **explicit written
 | [Brunei](directory/en/Brunei.md) | 1 | 1 |
 | [Bulgaria](directory/en/Bulgaria.md) | 1 | 1 |
 | [Cambodia](directory/en/Cambodia.md) | 1 | 1 |
-| [Canada](directory/en/Canada.md) | 18 | 6 |
+| [Canada](directory/en/Canada.md) | 18 | 7 |
 | [Chile](directory/en/Chile.md) | 3 | 5 |
 | [China](directory/en/China.md) | 4 | 2 |
 | [Colombia](directory/en/Colombia.md) | 2 | 5 |
@@ -193,7 +193,7 @@ All **30 programs** below currently pass our stricter checks: **explicit written
 | [Ukraine](directory/en/Ukraine.md) | 3 | 1 |
 | [United Arab Emirates](directory/en/United-Arab-Emirates.md) | 12 | 5 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 89 | 34 |
-| [United States](directory/en/United-States.md) | 318 | 54 |
+| [United States](directory/en/United-States.md) | 319 | 62 |
 | [Uruguay](directory/en/Uruguay.md) | 4 | 3 |
 | [Uzbekistan](directory/en/Uzbekistan.md) | 6 | 6 |
 | [Vietnam](directory/en/Vietnam.md) | 5 | 7 |

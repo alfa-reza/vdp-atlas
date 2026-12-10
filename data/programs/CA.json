@@ -112,6 +112,43 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "VulnerabilityandRiskManagement@gov.bc.ca",
+    "contact_url": null,
+    "country_code": "CA",
+    "domains": [
+      "gov.bc.ca"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ca-british-columbia-vrm",
+    "languages": [
+      "EN"
+    ],
+    "name": "British Columbia Vulnerability and Risk Management (VRM)",
+    "notes": {
+      "en": "The B.C. government Information Security Branch publishes VulnerabilityandRiskManagement@gov.bc.ca as the contact to report or discuss an IM/IT security vulnerability. No public testing invitation or safe harbor statement is published.",
+      "id": "Information Security Branch pemerintah B.C. menerbitkan VulnerabilityandRiskManagement@gov.bc.ca sebagai kontak untuk melaporkan atau membahas kerentanan keamanan IM/IT. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security",
+    "pgp_key_url": null,
+    "policy_url": "https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "ca-canada-canadian-digital-service",
     "name": "Canada; Canadian Digital Service",
     "country_code": "CA",

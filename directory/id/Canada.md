@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**18 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (5)](#pemerintah-daerah-5) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (5)](#universitas--institusi-5) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**18 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (5)](#universitas--institusi-5) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (2)
 
@@ -16,7 +16,7 @@
 
 - [**CCCS - Canadian Centre for Cyber Security**](https://www.cyber.gc.ca/en/contact-cyber-centre) (EN/FR) - Tanpa pengakuan dijanjikan; hanya pelaporan insiden/ancaman.
 
-## Pemerintah daerah (5)
+## Pemerintah daerah (6)
 
 - [**Alberta**](https://www.alberta.ca/vulnerability-reporting-program) · **Safe harbor:** Eksplisit · EN
   Program pelaporan kerentanan Alberta yang menampilkan ketentuan safe harbor eksplisit.
@@ -47,6 +47,13 @@
 
 - [**Yukon Government Information Security**](https://yukon.ca/en/information-technology/information-security) · `itsecurity@yukon.ca` · **Safe harbor:** Tidak ada · EN
   Pemerintah Yukon mempublikasikan security.txt di https://www.yukon.ca/.well-known/security.txt (Contact: mailto:itsecurity@yukon.ca, mailto:thomas.dang@yukon.ca, Expires: 2027-06-01T00:00:00Z, Preferred-Languages: en). Halaman keamanan informasi (https://yukon.ca/en/information-technology/information-security) diverifikasi via webfetch mengembalikan redirect HTTP 301 ke URL yang sama; konten tidak dapat diambil (HTTP 403 pada akses langsung sebelumnya). Halaman kebijakan VDP/CVD eksplisit tidak ditemukan; security.txt adalah saluran pengungkapan utama. Tidak ditemukan bahasa safe harbor di halaman yang dapat diakses. Yukon adalah anggota aktif Canadian Centre for Cyber Security. Diverifikasi 2026-12-10.
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**British Columbia Vulnerability and Risk Management (VRM)**](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security) (`VulnerabilityandRiskManagement@gov.bc.ca`, EN) - Information Security Branch pemerintah B.C. Menerbitkan VulnerabilityandRiskManagement@gov.bc.ca sebagai kontak untuk melaporkan atau membahas kerentanan keamanan IM/IT. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
 ## Perusahaan & platform (11)
 

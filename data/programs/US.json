@@ -669,6 +669,44 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "other"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "azdohs.gov",
+      "az.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-arizona-cyber-command",
+    "languages": [
+      "EN"
+    ],
+    "name": "Arizona Cyber Command (AZDOHS)",
+    "notes": {
+      "en": "Arizona Cyber Command operates the state security operations center for central detection, reporting and response for security incidents and breaches. No public testing invitation or safe harbor statement is published.",
+      "id": "Arizona Cyber Command mengoperasikan pusat operasi keamanan negara bagian untuk deteksi, pelaporan, dan respons terpusat atas insiden dan pelanggaran keamanan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://azdohs.gov/cyber-command",
+    "pgp_key_url": null,
+    "policy_url": "https://azdohs.gov/cyber-command",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-artsy",
     "name": "Artsy",
     "country_code": "US",
@@ -3274,6 +3312,45 @@
       "en": "US coffee and bagel chain with a responsible disclosure page. Listed in diodb as full safe harbor (unverified).",
       "id": "Jaringan kedai kopi dan bagel asal Amerika Serikat dengan halaman pengungkapan bertanggung jawab."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "email",
+      "other"
+    ],
+    "contact_email": "infosec@state.co.us",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "colorado.gov",
+      "state.co.us"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-colorado-oit",
+    "languages": [
+      "EN"
+    ],
+    "name": "Colorado Governor's Office of Information Technology (OIT)",
+    "notes": {
+      "en": "Colorado OIT publishes cybersecurity guidance and an incident reporting route (OIT Service Desk, infosec@state.co.us). No public testing invitation or safe harbor statement is published.",
+      "id": "OIT Colorado menerbitkan panduan keamanan siber dan jalur pelaporan insiden (OIT Service Desk, infosec@state.co.us). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://oit.colorado.gov/security",
+    "pgp_key_url": null,
+    "policy_url": "https://oit.colorado.gov/security",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-comcast",
@@ -6502,6 +6579,48 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "portal"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "georgia.gov",
+      "ga.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-georgia-sog-vdp",
+    "languages": [
+      "EN"
+    ],
+    "name": "State of Georgia Vulnerability Disclosure Program (SOG VDP)",
+    "notes": {
+      "en": "SOG VDP authorizes good faith security research on executive branch state agency domains and public facing web applications, per policy PS-21-001. State entities commit to operate in good faith with researchers who submit reports through the program.",
+      "id": "SOG VDP mengizinkan riset keamanan dengan itikad baik pada domain instansi negara bagian cabang eksekutif dan aplikasi web publik, menurut kebijakan PS-21-001. Entitas negara bagian berkomitmen beroperasi dengan itikad baik terhadap peneliti yang mengirim laporan melalui program ini."
+    },
+    "official_url": "https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program",
+    "pgp_key_url": null,
+    "policy_url": "https://gta-psg.georgia.gov/psg/vulnerability-disclosure-program-ps-21-001-vdp",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "en": "Researcher membership is invitation only; participants must be registered with the Office of Information Security's approved vendor and have a signed Memorandum of Understanding on file.",
+      "id": "Keanggotaan peneliti hanya dengan undangan; peserta harus terdaftar pada vendor yang disetujui Office of Information Security dan memiliki Memorandum of Understanding yang ditandatangani.",
+      "type": "invite_only"
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Assure that the finder reporting in good faith will not be unduly penalized.",
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-georgia-tech",
     "name": "Georgia Tech",
     "country_code": "US",
@@ -7318,6 +7437,43 @@
       "en": "Incident-reporting guidance page: counties, municipalities, townships, school corporations and other local entities must report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery.",
       "id": "Halaman panduan pelaporan insiden: county, kotamadya, township, korporasi sekolah dan entitas lokal lain wajib melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "form"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "in.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-indiana-iot-isac",
+    "languages": [
+      "EN"
+    ],
+    "name": "Indiana Office of Technology (IOT) / IN-ISAC",
+    "notes": {
+      "en": "Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. No public testing invitation or safe harbor statement is published.",
+      "id": "Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-innovative-emergency-management",
@@ -8438,6 +8594,44 @@
       "en": "Merkle publishes a responsible disclosure policy for reporting security issues. Listed in diodb as partial safe harbor (unverified).",
       "id": "Merkle menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk pelaporan masalah keamanan, tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "email",
+      "other"
+    ],
+    "contact_email": "mc3@michigan.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "michigan.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-michigan-mc3",
+    "languages": [
+      "EN"
+    ],
+    "name": "Michigan Cyber Command Center (MC3)",
+    "notes": {
+      "en": "MC3 coordinates cyber emergency response in Michigan and accepts incident reports from businesses, non-profits, public entities and critical infrastructure at mc3@michigan.gov. No public testing invitation or safe harbor statement is published.",
+      "id": "MC3 mengoordinasikan respons darurat siber di Michigan dan menerima laporan insiden dari bisnis, organisasi nirlaba, entitas publik, dan infrastruktur kritis di mc3@michigan.gov. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3",
+    "pgp_key_url": null,
+    "policy_url": "https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-millennium-challenge-corporation",
@@ -9594,6 +9788,43 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "form"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "nd.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-north-dakota-ndit",
+    "languages": [
+      "EN"
+    ],
+    "name": "North Dakota Information Technology (NDIT) Cybersecurity",
+    "notes": {
+      "en": "NDIT publishes a cybersecurity incident reporting page for potential issues compromising state systems, data or services. No public testing invitation or safe harbor statement is published.",
+      "id": "NDIT menerbitkan halaman pelaporan insiden keamanan siber untuk potensi masalah yang membahayakan sistem, data, atau layanan negara bagian. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://www.ndit.nd.gov/support/report-cybersecurity-incident",
+    "pgp_key_url": null,
+    "policy_url": "https://www.ndit.nd.gov/support/report-cybersecurity-incident",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-north-riverside-il-police-vulnerability-reporting",
     "name": "North Riverside Police Department (Illinois)",
     "country_code": "US",
@@ -10154,6 +10385,43 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "other"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "oregon.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-oregon-eis-css-soc",
+    "languages": [
+      "EN"
+    ],
+    "name": "Oregon Enterprise Information Services, Cyber Security Services SOC",
+    "notes": {
+      "en": "Oregon CSS SOC runs the statewide incident response program and publishes incident notification guidance (SOC hotline 503-378-5930). Agency-focused reporting channel; no public testing invitation or safe harbor statement is published.",
+      "id": "CSS SOC Oregon menjalankan program respons insiden se-negara bagian dan menerbitkan panduan notifikasi insiden (hotline SOC 503-378-5930). Kanal pelaporan berfokus instansi; tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx",
+    "pgp_key_url": null,
+    "policy_url": "https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-ourfabriq",
     "name": "OurFabriq",
     "country_code": "US",
@@ -10412,6 +10680,43 @@
       "en": "The Peace Corps, a US federal agency, publishes a vulnerability disclosure policy for peacecorps.gov. Listed in diodb as full safe harbor (unverified).",
       "id": "Peace Corps, badan federal Amerika Serikat, menerbitkan kebijakan pengungkapan kerentanan untuk peacecorps.gov. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "other"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "pa.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-pennsylvania-cybercom",
+    "languages": [
+      "EN"
+    ],
+    "name": "Pennsylvania CyberCom (PA CyberCom)",
+    "notes": {
+      "en": "PA CyberCom encourages Pennsylvania businesses and government agencies to voluntarily report cyber incidents and coordinates incident response on request. No public testing invitation or safe harbor statement is published.",
+      "id": "PA CyberCom mendorong bisnis dan instansi pemerintah Pennsylvania untuk melaporkan insiden siber secara sukarela dan mengoordinasikan respons insiden atas permintaan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://www.pa.gov/agencies/psp/programs/pa-cybercom",
+    "pgp_key_url": null,
+    "policy_url": "https://www.pa.gov/agencies/psp/programs/pa-cybercom",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-pension-benefit-guaranty-corporation",
@@ -13554,6 +13859,45 @@
       "en": "The security.txt file lists a security contact and an expiry date but no policy page.",
       "id": "Berkas security.txt mencantumkan kontak keamanan dan tanggal kedaluwarsa tanpa halaman kebijakan."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "email",
+      "other"
+    ],
+    "contact_email": "security@watech.wa.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "watech.wa.gov",
+      "wa.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-washington-watech-ocs",
+    "languages": [
+      "EN"
+    ],
+    "name": "Washington Technology Solutions (WaTech) Office of Cybersecurity",
+    "notes": {
+      "en": "WaTech Office of Cybersecurity publishes state agency cyber incident reporting contacts (SOC@watech.wa.gov, security@watech.wa.gov). No public testing invitation or safe harbor statement is published.",
+      "id": "Office of Cybersecurity WaTech menerbitkan kontak pelaporan insiden siber instansi negara bagian (SOC@watech.wa.gov, security@watech.wa.gov). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+    },
+    "official_url": "https://watech.wa.gov/ocs-state-agency-resources",
+    "pgp_key_url": null,
+    "policy_url": "https://watech.wa.gov/ocs-state-agency-resources",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-wayne-county-board-of-elections",
