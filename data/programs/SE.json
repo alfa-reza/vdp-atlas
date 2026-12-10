@@ -1,5 +1,194 @@
 [
   {
+    "id": "se-accodeing",
+    "name": "Accodeing",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://accodeing.com/security/policy",
+    "policy_url": "https://accodeing.com/security/policy",
+    "contact_url": null,
+    "contact_email": "info@accodeing.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "accodeing.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "se-alingsas-kommun",
+    "name": "Alingsås kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.alingsas.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@alingsas.se",
+    "securitytxt_url": "https://www.alingsas.se/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alingsas.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The security.txt is past its Expires date (2026-09-30) but is still published at alingsas.se/security.txt.",
+      "id": "security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt."
+    }
+  },
+  {
+    "id": "se-avanza",
+    "name": "Avanza",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
+    "policy_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
+    "contact_url": null,
+    "contact_email": "securityreport@avanza.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avanza.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.",
+      "id": "Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan."
+    }
+  },
+  {
+    "id": "se-bankid",
+    "name": "BankID",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bankid.com/en/disclosure",
+    "policy_url": "https://www.bankid.com/en/disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@bankid.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankid.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swedish electronic identification provider headquartered in Stockholm.",
+      "id": "Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm."
+    }
+  },
+  {
+    "id": "se-cert-se",
+    "name": "CERT-SE (Swedish national CERT)",
+    "country_code": "SE",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.cert.se/",
+    "policy_url": "https://www.cert.se/coordinatedvulnerabilitydisclosure",
+    "contact_url": null,
+    "contact_email": "cert@cert.se",
+    "securitytxt_url": "https://cert.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
     "id": "se-city-of-stockholm",
     "name": "City of Stockholm",
     "country_code": "SE",
@@ -73,6 +262,122 @@
     "notes": {
       "en": "Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.",
       "id": "Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut."
+    }
+  },
+  {
+    "id": "se-helsingborg-stad",
+    "name": "Helsingborgs stad",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://helsingborg.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "wpadmin@helsingborg.se",
+    "securitytxt_url": "https://helsingborg.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "helsingborg.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-karlskrona-kommun",
+    "name": "Karlskrona kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.karlskrona.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@karlskrona.se",
+    "securitytxt_url": "https://www.karlskrona.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "karlskrona.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-karlstads-universitet",
+    "name": "Karlstads universitet",
+    "country_code": "SE",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://kau.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@kau.se",
+    "securitytxt_url": "https://kau.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kau.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The security.txt is past its Expires date (2026-06-04) but is still published.",
+      "id": "security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan."
     }
   },
   {
@@ -154,6 +459,624 @@
     }
   },
   {
+    "id": "se-min-stora-dag",
+    "name": "Min Stora Dag",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://intl.betternow.org/security",
+    "policy_url": "https://intl.betternow.org/security",
+    "contact_url": null,
+    "contact_email": "security@betternow.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "intl.betternow.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
+      "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
+    }
+  },
+  {
+    "id": "se-partille-kommun",
+    "name": "Partille kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.partille.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kommunikation@partille.se",
+    "securitytxt_url": "https://www.partille.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "partille.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-gavleborg",
+    "name": "Region Gävleborg",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regiongavleborg.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsakerhet@regiongavleborg.se",
+    "securitytxt_url": "https://regiongavleborg.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://regiongavleborg.se/tack-for-samarbetet.html",
+    "domains": [
+      "regiongavleborg.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-jamtland-harjedalen",
+    "name": "Region Jämtland Härjedalen",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionjh.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsakerhet@regionjh.se",
+    "securitytxt_url": "https://regionjh.se/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/search?q=itsakerhet%40regionjh.se",
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionjh.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-kalmar-lan",
+    "name": "Region Kalmar län",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionkalmar.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@regionkalmar.se",
+    "securitytxt_url": "https://regionkalmar.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionkalmar.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-kronoberg",
+    "name": "Region Kronoberg",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionkronoberg.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@regionkronoberg.se",
+    "securitytxt_url": "https://regionkronoberg.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionkronoberg.se",
+      "kronoberg.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-ostergotland",
+    "name": "Region Östergötland",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionostergotland.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@regionostergotland.se",
+    "securitytxt_url": "https://regionostergotland.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionostergotland.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-sormland",
+    "name": "Region Sörmland",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionsormland.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@regionsormland.se",
+    "securitytxt_url": "https://regionsormland.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionsormland.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-stockholm",
+    "name": "Region Stockholm",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionstockholm.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "externwebb@regionstockholm.se",
+    "securitytxt_url": "https://regionstockholm.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionstockholm.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-uppsala",
+    "name": "Region Uppsala",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionuppsala.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsakerhet@regionuppsala.se",
+    "securitytxt_url": "https://regionuppsala.se/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/search?q=itsakerhet%40regionuppsala.se",
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionuppsala.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-region-vasterbotten",
+    "name": "Region Västerbotten",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://regionvasterbotten.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@regionvasterbotten.se",
+    "securitytxt_url": "https://regionvasterbotten.se/.well-known/security.txt",
+    "pgp_key_url": "https://regionvasterbotten.se/RV-public-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "regionvasterbotten.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Contact line in security.txt is written without a mailto: prefix. The file is PGP-signed.",
+      "id": "Baris Contact di security.txt ditulis tanpa awalan mailto:. Berkas ini ditandatangani dengan PGP."
+    }
+  },
+  {
+    "id": "se-sbab",
+    "name": "SBAB",
+    "country_code": "SE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
+    "policy_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
+    "contact_url": null,
+    "contact_email": "sirt@sbab.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sbab.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
+      "id": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "se-skovde-kommun",
+    "name": "Skövde kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.skovde.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "webb@skovde.se",
+    "securitytxt_url": "https://www.skovde.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "skovde.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-sodertalje-kommun",
+    "name": "Södertälje kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.sodertalje.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "kommunikation@sodertalje.se",
+    "securitytxt_url": "https://www.sodertalje.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sodertalje.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-sotenas-kommun",
+    "name": "Sotenäs kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering",
+    "policy_url": "https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering",
+    "contact_url": null,
+    "contact_email": "info@sotenas.se",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sotenas.se"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Vi vidtar inga rättsliga åtgärder mot dig som följer denna policy och agerar ansvarsfullt.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "se-sunne-kommun",
+    "name": "Sunne kommun",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://sunne.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@sunne.se",
+    "securitytxt_url": "https://sunne.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sunne.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
     "id": "se-t-by-kommun",
     "name": "Täby kommun",
     "country_code": "SE",
@@ -189,6 +1112,45 @@
     "notes": {
       "en": "Municipal responsible-reporting page: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Rules ask researchers not to exploit more than needed to demonstrate, not to read/alter/delete data, and not to affect availability. Promise: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Contact cyberincident@taby.se; receipt confirmed within a few working days. No reward or recognition offered.",
       "id": "Halaman pelaporan bertanggung jawab milik kotamadya: \"Vi välkomnar rapporter från dig som upptäcker en möjlig sårbarhet.\" Aturan meminta peneliti tidak mengeksploitasi lebih dari yang diperlukan untuk membuktikan, tidak membaca/mengubah/menghapus data, dan tidak mengganggu ketersediaan layanan. Janji: \"Vi vidtar inga rättsliga åtgärder mot personer som i god tro följer dessa riktlinjer och rapporterar säkerhetsbrister ansvarsfullt.\" Kontak: cyberincident@taby.se; konfirmasi dalam beberapa hari kerja. Tidak ada hadiah atau pengakuan."
+    }
+  },
+  {
+    "id": "se-trollhattans-stad",
+    "name": "Trollhättans stad",
+    "country_code": "SE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.trollhattan.se/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sakerhet@trollhattan.se",
+    "securitytxt_url": "https://www.trollhattan.se/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trollhattan.se"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
     }
   },
   {
@@ -264,191 +1226,6 @@
     "notes": {
       "en": "discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form",
       "id": "apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter"
-    }
-  },
-  {
-    "id": "se-accodeing",
-    "name": "Accodeing",
-    "country_code": "SE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://accodeing.com/security/policy",
-    "policy_url": "https://accodeing.com/security/policy",
-    "contact_url": null,
-    "contact_email": "info@accodeing.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "accodeing.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Accodeing to you is a Stockholm-based IT services company with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Accodeing to you adalah perusahaan layanan TI yang berbasis di Stockholm dengan kebijakan pengungkapan bertanggung jawab; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "se-avanza",
-    "name": "Avanza",
-    "country_code": "SE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
-    "policy_url": "https://www.avanza.se/sakerhet-villkor/sakerhet.html",
-    "contact_url": null,
-    "contact_email": "securityreport@avanza.se",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "avanza.se"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Avanza is a Swedish online bank and stockbroker with a security page for reporting vulnerabilities.",
-      "id": "Avanza adalah bank daring dan pialang saham Swedia dengan halaman keamanan untuk melaporkan kerentanan."
-    }
-  },
-  {
-    "id": "se-bankid",
-    "name": "BankID",
-    "country_code": "SE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.bankid.com/en/disclosure",
-    "policy_url": "https://www.bankid.com/en/disclosure",
-    "contact_url": null,
-    "contact_email": "responsible-disclosure@bankid.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bankid.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Swedish electronic identification provider headquartered in Stockholm.",
-      "id": "Penyedia identifikasi elektronik Swedia yang berkantor pusat di Stockholm."
-    }
-  },
-  {
-    "id": "se-min-stora-dag",
-    "name": "Min Stora Dag",
-    "country_code": "SE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://intl.betternow.org/security",
-    "policy_url": "https://intl.betternow.org/security",
-    "contact_url": null,
-    "contact_email": "security@betternow.org",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "intl.betternow.org"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "BetterNow is a Swedish fundraising platform, and the linked security page covers its international giving service.",
-      "id": "BetterNow adalah platform penggalangan dana asal Swedia, dan halaman keamanan yang ditautkan mencakup layanan donasi internasionalnya."
-    }
-  },
-  {
-    "id": "se-sbab",
-    "name": "SBAB",
-    "country_code": "SE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
-    "policy_url": "https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html",
-    "contact_url": null,
-    "contact_email": "sirt@sbab.se",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "sbab.se"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "SBAB, a Swedish bank, publishes a responsible disclosure policy. Listed in diodb as full safe harbor (unverified).",
-      "id": "SBAB, bank Swedia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
   }
 ]

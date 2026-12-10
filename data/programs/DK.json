@@ -78,6 +78,43 @@
     }
   },
   {
+    "id": "dk-danske-bank",
+    "name": "Danske Bank",
+    "country_code": "DK",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://danskebank.com/responsible-disclosure",
+    "policy_url": "https://danskebank.com/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "soc_itops@danskebank.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "danskebank.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Danish bank with a responsible disclosure policy.",
+      "id": "Bank asal Denmark dengan kebijakan pengungkapan yang bertanggung jawab."
+    }
+  },
+  {
     "id": "dk-dfds",
     "name": "DFDS",
     "country_code": "DK",
@@ -150,6 +187,45 @@
     "notes": {
       "en": "name/alias credit after fix on request; good-faith research under the policy is treated as authorized (no civil action, no police referral by Enkelt Overblik); ack ≤3 workdays, assessment ≤10, 90-day embargo; housing-association platform (not a kommune); ask for a test account in the first message; scanner output without CIA impact rejected",
       "id": "kredit nama/alias setelah perbaikan atas permintaan; riset itikad baik sesuai kebijakan diperlakukan sebagai terotorisasi (tanpa gugatan perdata, tanpa rujukan polisi oleh Enkelt Overblik); tanda terima ≤3 hari kerja, asesmen ≤10, embargo 90 hari; platform asosiasi perumahan (bukan kommune); minta akun uji pada pesan pertama; output scanner tanpa dampak CIA ditolak"
+    }
+  },
+  {
+    "id": "dk-gladsaxe-kommune",
+    "name": "Gladsaxe Kommune",
+    "country_code": "DK",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://gladsaxe.dk/",
+    "policy_url": "https://gladsaxe.dk/sikkerhedsproblem",
+    "contact_url": null,
+    "contact_email": "security@gladsaxe.dk",
+    "securitytxt_url": "https://gladsaxe.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gladsaxe.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Policy URL in security.txt (https://gladsaxe.dk/sikkerhedsproblem, titled Indberetning af sikkerhedsproblem) returned HTTP 403 to our fetcher, so its text could not be read; only the security.txt contact was verified.",
+      "id": "URL Kebijakan di security.txt (https://gladsaxe.dk/sikkerhedsproblem, berjudul Indberetning af sikkerhedsproblem) mengembalikan HTTP 403 ke pengambil konten kami, sehingga teksnya tidak dapat dibaca; hanya kontak di security.txt yang terverifikasi."
     }
   },
   {
@@ -266,6 +342,46 @@
     }
   },
   {
+    "id": "dk-samsik-styrelsen-for-samfundssikkerhed",
+    "name": "Styrelsen for Samfundssikkerhed (SAMSIK)",
+    "country_code": "DK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.sikkerdigital.dk/virksomhed/naar-skaden-er-sket/indberet-en-sikkerhedshaendelse",
+    "policy_url": null,
+    "contact_url": "https://www.sikkerdigital.dk/virksomhed/naar-skaden-er-sket/indberet-en-sikkerhedshaendelse",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sikkerdigital.dk",
+      "samsik.dk"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SAMSIK is Denmark's national cyber and societal security authority (formerly CFCS); the linked page directs organisations to the shared virk.dk security-incident reporting solution.",
+      "id": "SAMSIK adalah otoritas keamanan siber dan masyarakat nasional Denmark (sebelumnya CFCS); halaman tertaut mengarahkan organisasi ke solusi pelaporan insiden keamanan bersama di virk.dk."
+    }
+  },
+  {
     "id": "dk-saxo-bank-saxo-group",
     "name": "Saxo Bank / Saxo Group",
     "country_code": "DK",
@@ -303,40 +419,81 @@
     }
   },
   {
-    "id": "dk-danske-bank",
-    "name": "Danske Bank",
+    "id": "dk-varde-kommune",
+    "name": "Varde Kommune",
     "country_code": "DK",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://danskebank.com/responsible-disclosure",
-    "policy_url": "https://danskebank.com/responsible-disclosure",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://varde.dk/",
+    "policy_url": null,
     "contact_url": null,
-    "contact_email": "soc_itops@danskebank.com",
-    "securitytxt_url": null,
+    "contact_email": "infrastruktur@varde.dk",
+    "securitytxt_url": "https://varde.dk/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "danskebank.com"
+      "varde.dk"
     ],
     "channels": [
-      "email"
+      "email",
+      "security_txt"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "none"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "DA",
+      "EN"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Danish bank with a responsible disclosure policy.",
-      "id": "Bank asal Denmark dengan kebijakan pengungkapan yang bertanggung jawab."
+      "en": "The security.txt is PGP-signed and is past its Expires date (2025-11-19).",
+      "id": "security.txt ditandatangani dengan PGP dan sudah melewati tanggal Expires (2025-11-19)."
+    }
+  },
+  {
+    "id": "dk-viborg-kommune",
+    "name": "Viborg Kommune",
+    "country_code": "DK",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://viborg.dk/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security_txt1@viborg.dk",
+    "securitytxt_url": "https://viborg.dk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "viborg.dk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
     }
   }
 ]

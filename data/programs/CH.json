@@ -38,6 +38,44 @@
     }
   },
   {
+    "id": "ch-authress",
+    "name": "Authress",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://authress.io/app/#/disclosure",
+    "policy_url": "https://authress.io/app/#/disclosure",
+    "contact_url": "https://authress.io/app/#/disclosure",
+    "contact_email": null,
+    "securitytxt_url": "https://authress.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "authress.io"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swiss authorization SaaS headquartered in Winterthur with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified).",
+      "id": "SaaS otorisasi asal Swiss yang berkantor pusat di Winterthur dengan halaman pengungkapan dan security.txt. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
     "id": "ch-canton-of-aargau",
     "name": "Canton of Aargau",
     "country_code": "CH",
@@ -226,6 +264,85 @@
     }
   },
   {
+    "id": "ch-city-geneva-securitytxt",
+    "name": "Ville de Genève",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.ville-geneve.ch/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "rssi.dsic@geneve.ch",
+    "securitytxt_url": "https://www.ville-geneve.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "geneve.ch",
+      "ville-geneve.ch"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by the city with the contact of its information security officer.",
+      "id": "security.txt diterbitkan oleh kota dengan kontak petugas keamanan informasinya."
+    }
+  },
+  {
+    "id": "ch-city-lausanne-securitytxt",
+    "name": "Ville de Lausanne",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.lausanne.ch/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "securite.informatique@lausanne.ch",
+    "securitytxt_url": "https://www.lausanne.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lausanne.ch"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt encourages reporting of technical vulnerabilities to the city IT security unit.",
+      "id": "security.txt mendorong pelaporan kerentanan teknis ke unit keamanan TI kota."
+    }
+  },
+  {
     "id": "ch-city-of-z-rich",
     "name": "City of Zürich",
     "country_code": "CH",
@@ -260,6 +377,43 @@
     "notes": {
       "en": "Municipal VDP with explicit safe harbor stated in policy.",
       "id": "VDP munisipal dengan safe harbor eksplisit tertulis di kebijakan."
+    }
+  },
+  {
+    "id": "ch-ea-foundation-org",
+    "name": "ea-foundation.org",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ea-foundation.org/security-policy/",
+    "policy_url": "https://ea-foundation.org/security-policy/",
+    "contact_url": null,
+    "contact_email": "security@ea-foundation.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ea-foundation.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Effective Altruism Foundation is a nonprofit headquartered in Basel, Switzerland. Listed in diodb as full safe harbor (unverified).",
+      "id": "Effective Altruism Foundation adalah organisasi nirlaba yang berkantor pusat di Basel, Swiss."
     }
   },
   {
@@ -299,6 +453,201 @@
     "notes": {
       "en": "reclassified from passive: the official security.txt (expires 2028-01-31) invites reports (\"we encourage you to report it to us\") under a Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) run by the CISEC unit; explicitly no bug bounties and no accreditation offered. Confirm the policy's safe-harbor wording live before active testing",
       "id": "direklasifikasi dari pasif: security.txt resmi (kedaluwarsa 2028-01-31) mengundang laporan (\"we encourage you to report it to us\") di bawah Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) yang dikelola unit CISEC; eksplisit tanpa bug bounty dan tanpa akreditasi. Konfirmasi redaksi safe harbor kebijakan live sebelum uji aktif"
+    }
+  },
+  {
+    "id": "ch-exoscale-ch",
+    "name": "exoscale.ch",
+    "country_code": "CH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.exoscale.com/security/",
+    "policy_url": "https://www.exoscale.com/security/",
+    "contact_url": null,
+    "contact_email": "security@exoscale.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "exoscale.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Swiss cloud provider Exoscale maintains a security page for vulnerability reporting.",
+      "id": "Penyedia cloud asal Swiss, Exoscale, memiliki halaman keamanan untuk pelaporan kerentanan."
+    }
+  },
+  {
+    "id": "ch-kanton-freiburg-securitytxt",
+    "name": "Kanton Freiburg / Canton de Fribourg",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.fr.ch/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": "https://www.fr.ch/dfin/sitel/contact",
+    "contact_email": "security@fr.ch",
+    "securitytxt_url": "https://www.fr.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fr.ch"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by the canton with a security contact and a contact page.",
+      "id": "security.txt diterbitkan oleh kanton dengan kontak keamanan dan halaman kontak."
+    }
+  },
+  {
+    "id": "ch-kanton-graubuenden-securitytxt",
+    "name": "Kanton Graubünden",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.gr.ch/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@gr.ch",
+    "securitytxt_url": "https://www.gr.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gr.ch"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by the canton with its own security contact address.",
+      "id": "security.txt diterbitkan oleh kanton dengan alamat kontak keamanan sendiri."
+    }
+  },
+  {
+    "id": "ch-kanton-luzern-vdp",
+    "name": "Kanton Luzern",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://informatik.lu.ch/vdp",
+    "policy_url": "https://informatik.lu.ch/vdp",
+    "contact_url": null,
+    "contact_email": "itsecurity@lu.ch",
+    "securitytxt_url": "https://www.lu.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lu.ch",
+      "edulu.ch",
+      "sluz.ch"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Sofern Sie diese Policy einhalten und in gutem Glauben handeln, betrachten wir Ihre Aktivitäten als verantwortungsvolle Sicherheitsforschung. Der Kanton Luzern strebt in diesem Rahmen keine rechtlichen Schritte aufgrund der zur Meldung notwendigen Handlungen an.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers publicly reachable systems under *.lu.ch, *.edulu.ch and *.sluz.ch. DoS, social engineering, brute force, data modification and bulk data extraction are prohibited.",
+      "id": "Cakupan meliputi sistem yang dapat diakses publik di bawah *.lu.ch, *.edulu.ch dan *.sluz.ch. DoS, social engineering, brute force, modifikasi data dan ekstraksi data massal dilarang."
+    }
+  },
+  {
+    "id": "ch-kanton-neuchatel-securitytxt",
+    "name": "Kanton Neuenburg / Canton de Neuchâtel",
+    "country_code": "CH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.ne.ch/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sien.securite@ne.ch",
+    "securitytxt_url": "https://www.ne.ch/.well-known/security.txt",
+    "pgp_key_url": "https://www.ne.ch/.well-known/publickey.txt",
+    "hall_of_fame_url": "https://ne.ch/.well-known/hall-of-fame.txt",
+    "domains": [
+      "ne.ch"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt points to a public PGP key and a hall of fame.",
+      "id": "security.txt menunjuk kunci PGP publik dan hall of fame."
     }
   },
   {
@@ -381,115 +730,81 @@
     }
   },
   {
-    "id": "ch-authress",
-    "name": "Authress",
+    "id": "ch-kanton-vaud-vdp",
+    "name": "Kanton Waadt / Canton de Vaud",
     "country_code": "CH",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://authress.io/app/#/disclosure",
-    "policy_url": "https://authress.io/app/#/disclosure",
-    "contact_url": "https://authress.io/app/#/disclosure",
-    "contact_email": null,
-    "securitytxt_url": "https://authress.io/.well-known/security.txt",
-    "pgp_key_url": null,
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.vd.ch/.well-known/security.txt",
+    "policy_url": "https://vd.ch/vdp",
+    "contact_url": null,
+    "contact_email": "securite.ssi@vd.ch",
+    "securitytxt_url": "https://www.vd.ch/.well-known/security.txt",
+    "pgp_key_url": "https://vd.ch/.well-known/pgp-key.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "authress.io"
+      "vd.ch"
     ],
     "channels": [
-      "form",
-      "security_txt"
+      "security_txt",
+      "email"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "none"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "FR",
+      "EN"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Swiss authorization SaaS headquartered in Winterthur with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified).",
-      "id": "SaaS otorisasi asal Swiss yang berkantor pusat di Winterthur dengan halaman pengungkapan dan security.txt. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+      "en": "security.txt points to a VDP at vd.ch/vdp and to securite.ssi@vd.ch; the policy page could not be read by the crawler.",
+      "id": "security.txt menunjuk VDP di vd.ch/vdp dan securite.ssi@vd.ch; halaman kebijakan tidak dapat dibaca oleh crawler."
     }
   },
   {
-    "id": "ch-ea-foundation-org",
-    "name": "ea-foundation.org",
+    "id": "ch-kanton-zug-securitytxt",
+    "name": "Kanton Zug",
     "country_code": "CH",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://ea-foundation.org/security-policy/",
-    "policy_url": "https://ea-foundation.org/security-policy/",
-    "contact_url": null,
-    "contact_email": "security@ea-foundation.org",
-    "securitytxt_url": null,
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.zg.ch/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": "https://zg.ch/de/finanzdirektion/amt-fuer-informatik-und-organisation/it-sicherheit#CISO",
+    "contact_email": "it.security@zg.ch",
+    "securitytxt_url": "https://www.zg.ch/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "ea-foundation.org"
+      "zg.ch"
     ],
     "channels": [
+      "security_txt",
       "email"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "none"
     ],
-    "reward": "unknown",
+    "reward": "none",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "DE",
+      "EN"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "The Effective Altruism Foundation is a nonprofit headquartered in Basel, Switzerland. Listed in diodb as full safe harbor (unverified).",
-      "id": "Effective Altruism Foundation adalah organisasi nirlaba yang berkantor pusat di Basel, Swiss."
-    }
-  },
-  {
-    "id": "ch-exoscale-ch",
-    "name": "exoscale.ch",
-    "country_code": "CH",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.exoscale.com/security/",
-    "policy_url": "https://www.exoscale.com/security/",
-    "contact_url": null,
-    "contact_email": "security@exoscale.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "exoscale.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Swiss cloud provider Exoscale maintains a security page for vulnerability reporting.",
-      "id": "Penyedia cloud asal Swiss, Exoscale, memiliki halaman keamanan untuk pelaporan kerentanan."
+      "en": "security.txt asks researchers to report technical vulnerabilities to the cantonal IT security organisation.",
+      "id": "security.txt meminta peneliti melaporkan kerentanan teknis ke organisasi keamanan TI kanton."
     }
   },
   {

@@ -113,6 +113,45 @@
     }
   },
   {
+    "id": "pt-instituto-politecnico-de-braganca",
+    "name": "Instituto Politécnico de Bragança (IPB)",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://ipb.pt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "report.csirt@ipb.pt",
+    "securitytxt_url": "https://ipb.pt/.well-known/security.txt",
+    "pgp_key_url": "https://keys.openpgp.org/vks/v1/by-fingerprint/EBBA3870C79F83BD94EAF33CE3869A790D367A3B",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ipb.pt"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Polytechnic Institute of Bragança publishes a PGP-signed RFC 9116 security.txt: report.csirt@ipb.pt for incident response and csirt@ipb.pt as general contact, with a published encryption key. No policy page or safe harbor text is included.",
+      "id": "Instituto Politeknik Bragança menerbitkan security.txt RFC 9116 bertanda tangan PGP: report.csirt@ipb.pt untuk respons insiden dan csirt@ipb.pt sebagai kontak umum, dengan kunci enkripsi yang dipublikasikan. Tidak ada halaman kebijakan atau teks safe harbor."
+    }
+  },
+  {
     "id": "pt-ipv-viseu",
     "name": "IPV Viseu",
     "country_code": "PT",
@@ -359,6 +398,83 @@
       "id": "Maskapai nasional Portugal. VDP diterbitkan sendiri di flytap.com untuk domain flytap.com, tapairportugal.com, tap.pt dan domain terkait. Laporan melalui email vdr@tap.pt (disarankan PGP) atau formulir tertaut. Tidak ada imbalan finansial; TAP dapat mencantumkan pelapor sebagai referensi dengan persetujuan. Tidak ada komitmen safe harbor."
     },
     "program_type": "passive"
+  },
+  {
+    "id": "pt-universidade-da-beira-interior",
+    "name": "Universidade da Beira Interior",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://ubi.pt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@ubi.pt",
+    "securitytxt_url": "https://ubi.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ubi.pt"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The University of Beira Interior publishes a minimal security.txt directing reports to its CSIRT at csirt@ubi.pt. No policy or safe harbor text is included.",
+      "id": "Universitas Beira Interior menerbitkan security.txt minimal yang mengarahkan laporan ke CSIRT-nya di csirt@ubi.pt. Tidak ada teks kebijakan atau safe harbor."
+    }
+  },
+  {
+    "id": "pt-universidade-de-aveiro",
+    "name": "Universidade de Aveiro",
+    "country_code": "PT",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.ua.pt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@ua.pt",
+    "securitytxt_url": "https://www.ua.pt/.well-known/security.txt",
+    "pgp_key_url": "https://www.ua.pt/file/87755",
+    "hall_of_fame_url": null,
+    "domains": [
+      "ua.pt"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by the University of Aveiro routes reports to its CSIRT at csirt@ua.pt, with a PGP encryption key and Portuguese/English as preferred languages. No policy page or safe harbor text is included.",
+      "id": "security.txt yang diterbitkan Universitas Aveiro mengarahkan laporan ke CSIRT-nya di csirt@ua.pt, dengan kunci enkripsi PGP dan bahasa Portugis/Inggris sebagai bahasa pilihan. Tidak ada halaman kebijakan atau teks safe harbor."
+    }
   },
   {
     "id": "pt-universidade-de-vora",

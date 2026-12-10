@@ -1,5 +1,51 @@
 [
   {
+    "id": "hr-infobip",
+    "name": "Infobip",
+    "country_code": "HR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.infobip.com/security-trust-center/cvd-policy",
+    "policy_url": "https://www.infobip.com/security-trust-center/cvd-policy",
+    "contact_url": null,
+    "contact_email": "bugbounty@infobip.com",
+    "securitytxt_url": "https://www.infobip.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "infobip.com"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Infobip pledges NOT to pursue legal action against Participants who:",
+    "recognition": [
+      "thanks",
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Monetary rewards or other recognition for valid, in-scope, previously unknown vulnerabilities, at Infobip's sole discretion.",
+      "id": "Imbalan uang atau bentuk pengakuan lain untuk kerentanan valid, dalam cakupan, dan belum diketahui sebelumnya, sepenuhnya sesuai kebijakan Infobip."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "invite_only",
+      "en": "Researchers must request an invitation to the Bugcrowd submission platform by email before reporting.",
+      "id": "Peneliti harus meminta undangan ke platform Bugcrowd melalui email sebelum melapor."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Scope covers publicly accessible Infobip products, domains, APIs and public-facing services; internal systems are excluded.",
+      "id": "Cakupan meliputi produk, domain, API, dan layanan publik Infobip yang dapat diakses publik; sistem internal dikecualikan."
+    }
+  },
+  {
     "id": "hr-ncsc-hr-via-cert-hr",
     "name": "NCSC-HR via CERT.hr",
     "country_code": "HR",

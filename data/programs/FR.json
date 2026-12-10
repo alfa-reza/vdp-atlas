@@ -74,6 +74,47 @@
     }
   },
   {
+    "id": "fr-albi",
+    "name": "Ville d'Albi",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://albi.fr",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dsi-securite@mairie-albi.fr",
+    "securitytxt_url": "https://albi.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://dsi-securite.mairie-albi.fr/hall-of-fame.txt",
+    "domains": [
+      "albi.fr",
+      "mairie-albi.fr"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by the City of Albi: Contact mailto:dsi-securite@mairie-albi.fr, Preferred-Languages fr, en, Acknowledgments https://dsi-securite.mairie-albi.fr/hall-of-fame.txt. The hall of fame thanks named researchers for past reports. No policy page or safe harbor text is included.",
+      "id": "security.txt yang diterbitkan Kota Albi: Contact mailto:dsi-securite@mairie-albi.fr, Preferred-Languages fr, en, Acknowledgments https://dsi-securite.mairie-albi.fr/hall-of-fame.txt. Hall of fame berterima kasih kepada peneliti yang disebutkan atas laporan sebelumnya. Tidak ada halaman kebijakan atau teks safe harbor."
+    }
+  },
+  {
     "id": "fr-ap-hp-paris",
     "name": "AP-HP Paris",
     "country_code": "FR",
@@ -486,6 +527,48 @@
     }
   },
   {
+    "id": "fr-cyber-assistance-auvergne-rhone-alpes",
+    "name": "Cyber Assistance Auvergne-Rhône-Alpes",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.cyber-assistance-aura.fr",
+    "policy_url": null,
+    "contact_url": "https://www.cyber-assistance-aura.fr/contact",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyber-assistance-aura.fr"
+    ],
+    "channels": [
+      "form",
+      "other"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": {
+      "type": "local_only",
+      "en": "The service is aimed at organisations of the Auvergne-Rhône-Alpes territory.",
+      "id": "Layanan ditujukan bagi organisasi di wilayah Auvergne-Rhône-Alpes."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional cyber incident response centre (CSIRT territorial) for Auvergne-Rhône-Alpes, listed by CERT-FR. Incidents are reported on 04 72 40 56 56 or through the contact page; the site offers diagnosis and guidance in coordination with qualified experts. No testing rules or safe harbor are published.",
+      "id": "Pusat respons insiden siber regional (CSIRT territorial) untuk Auvergne-Rhône-Alpes, terdaftar di CERT-FR. Insiden dilaporkan melalui 04 72 40 56 56 atau halaman kontak; situs menawarkan diagnosis dan pendampingan bersama pakar bersertifikat. Tidak ada aturan pengujian atau safe harbor."
+    }
+  },
+  {
     "id": "fr-cyber-occ",
     "name": "Cyber'Occ",
     "country_code": "FR",
@@ -597,6 +680,81 @@
     }
   },
   {
+    "id": "fr-dept-bouches-seines-vdp",
+    "name": "Département des Bouches-du-Rhône - Politique de Divulgation de Vulnérabilités",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "active",
+    "official_url": "https://www.bouchesseines.fr",
+    "policy_url": "https://www.bouchesseines.fr/linstitution/politique-de-divulgation-de-vulnerabilites",
+    "contact_url": "https://www.bouchesseines.fr/linstitution/politique-de-divulgation-de-vulnerabilites",
+    "contact_email": "security@bouchesseines.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bouchesseines.fr"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Le Département des Bouches-du-Rhône invite les chercheurs en sécurité à signaler les vulnérabilités de manière responsable. En signe de bonne foi, le Département s'engage à ne pas prendre de mesures légales contre les chercheurs qui respectent cette politique.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Département des Bouches-du-Rhône (departmental council, subnational government) publishes a Vulnerability Disclosure Policy page inviting responsible disclosure. It provides an explicit safe harbor commitment for good-faith researchers. Evidence was captured verbatim from the VDP page. Contact via security@bouchesseines.fr.",
+      "id": "Département des Bouches-du-Rhône (dewan departmental, pemerintah subnasional) mempublikasikan halaman Kebijakan Divulgasi Kerentanan yang mengundang pengungkapan bertanggung jawab. Menyediakan komitmen safe harbor eksplisit untuk peneliti yang berniat baik. Bukti ditangkap secara kata demi kata dari halaman VDP. Kontak via security@bouchesseines.fr."
+    }
+  },
+  {
+    "id": "fr-etsi",
+    "name": "ETSI",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.etsi.org/standards/coordinated-vulnerability-disclosure",
+    "policy_url": "https://www.etsi.org/standards/coordinated-vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "ETSI_CVD@etsi.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "etsi.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "European standards institute headquartered in France with a coordinated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Lembaga standar Eropa yang berbasis di Prancis dengan kebijakan pengungkapan kerentanan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
     "id": "fr-france-anssi-cert-fr",
     "name": "France; ANSSI/CERT-FR",
     "country_code": "FR",
@@ -671,6 +829,43 @@
     }
   },
   {
+    "id": "fr-la-fabrique-de-la-cite",
+    "name": "La Fabrique de la Cite",
+    "country_code": "FR",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.vinci.com/publi/vinci/cert/index-en.html",
+    "policy_url": "https://www.vinci.com/publi/vinci/cert/index-en.html",
+    "contact_url": null,
+    "contact_email": "cert@vinci.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vinci.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group.",
+      "id": "Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis."
+    }
+  },
+  {
     "id": "fr-mus-e-du-louvre",
     "name": "Musée du Louvre",
     "country_code": "FR",
@@ -706,6 +901,93 @@
     "notes": {
       "en": "Official security.txt is stale (Expires: 2024-01-01) but still published. Guidelines request reasonable remediation time and forbid DoS/DDoS, physical testing and social engineering. Passive channel; treat as low-reliability contact.",
       "id": "security.txt resmi sudah kedaluwarsa (Expires: 2024-01-01) tetapi masih dipublikasikan. Pedoman meminta waktu remediasi wajar dan melarang DoS/DDoS, pengujian fisik, dan social engineering. Kanal pasif; keandalan kontak rendah."
+    }
+  },
+  {
+    "id": "fr-normandie-cyber",
+    "name": "Normandie Cyber",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://adnormandie.fr/normandie-cyber/",
+    "policy_url": null,
+    "contact_url": "https://adnormandie.fr/contactez-nous/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "adnormandie.fr",
+      "normandie.fr"
+    ],
+    "channels": [
+      "form",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": {
+      "type": "local_only",
+      "en": "The service targets regional SMEs, mid-caps and intermediate-sized local authorities in Normandie.",
+      "id": "Layanan ditujukan bagi UKM, perusahaan menengah, dan pemerintah daerah berukuran menengah di Normandie."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional cyber emergency centre (CSIRT) for Normandie, operated by AD Normandie with the Région Normandie and ANSSI. It offers an incident hotline and first-level assistance to regional SMEs, mid-caps and local authorities. The page does not publish testing rules or safe harbor.",
+      "id": "Pusat darurat siber regional (CSIRT) untuk Normandie, dijalankan oleh AD Normandie bersama Région Normandie dan ANSSI. Menyediakan hotline insiden dan bantuan tingkat pertama bagi UKM, perusahaan menengah, dan pemerintah daerah setempat. Halaman tidak memuat aturan pengujian atau safe harbor."
+    }
+  },
+  {
+    "id": "fr-pays-de-la-loire-cyberassistance",
+    "name": "CSIRT Pays de la Loire Cyber Assistance",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://cyberassistance.fr",
+    "policy_url": "https://paysdelaloire.fr/sites/default/files/2023-10/CSIRT%20Pays%20de%20la%20Loire%20Cyber%20Assistance%20%E2%80%93%20RFC2350%20%281%29.pdf",
+    "contact_url": "https://cyberassistance.fr/contact/",
+    "contact_email": "cyberassistance@paysdelaloire.fr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "paysdelaloire.fr",
+      "cyberassistance.fr"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": {
+      "type": "local_only",
+      "en": "Support is limited to organisations located in the Pays de la Loire region.",
+      "id": "Dukungan terbatas pada organisasi yang berlokasi di wilayah Pays de la Loire."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional incident response CSIRT of the Pays de la Loire Region (Gigalis). The RFC 2350 says the beneficiaries are organisations located in Pays de la Loire (SMEs, mid-caps, local authorities, associations). Incident hotline 0 800 100 200, available 24/7 excluding holidays; PGP key 0x2C3D542D. No testing rules or safe harbor are stated.",
+      "id": "CSIRT respons insiden regional Pays de la Loire (Gigalis). RFC 2350 menyebutkan penerima manfaat adalah organisasi yang berlokasi di Pays de la Loire (UKM, perusahaan menengah, pemerintah daerah, asosiasi). Hotline insiden 0 800 100 200, tersedia 24/7 kecuali hari libur; kunci PGP 0x2C3D542D. Tidak ada aturan pengujian atau safe harbor."
     }
   },
   {
@@ -1079,6 +1361,46 @@
     }
   },
   {
+    "id": "fr-ville-d-orleans",
+    "name": "Ville d'Orléans / Orléans Métropole",
+    "country_code": "FR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.orleans.fr",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@orleans-metropole.fr",
+    "securitytxt_url": "https://orleans.fr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "orleans.fr",
+      "orleans-metropole.fr"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by the City of Orléans directs reports to security@orleans-metropole.fr, with French and English as preferred languages. No policy page or safe harbor text is included.",
+      "id": "security.txt yang diterbitkan Kota Orléans mengarahkan laporan ke security@orleans-metropole.fr, dengan bahasa Prancis dan Inggris sebagai bahasa pilihan. Tidak ada halaman kebijakan atau teks safe harbor."
+    }
+  },
+  {
     "id": "fr-ville-de-bourges",
     "name": "Ville de Bourges",
     "country_code": "FR",
@@ -1113,80 +1435,6 @@
     "notes": {
       "en": "Ville de Bourges IT security reporting channel intended for passive findings without safe harbor.",
       "id": "Saluran pelaporan keamanan IT Ville de Bourges yang ditujukan untuk temuan pasif tanpa safe harbor."
-    }
-  },
-  {
-    "id": "fr-etsi",
-    "name": "ETSI",
-    "country_code": "FR",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.etsi.org/standards/coordinated-vulnerability-disclosure",
-    "policy_url": "https://www.etsi.org/standards/coordinated-vulnerability-disclosure",
-    "contact_url": null,
-    "contact_email": "ETSI_CVD@etsi.org",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "etsi.org"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "European standards institute headquartered in France with a coordinated vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Lembaga standar Eropa yang berbasis di Prancis dengan kebijakan pengungkapan kerentanan terkoordinasi. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "fr-la-fabrique-de-la-cite",
-    "name": "La Fabrique de la Cite",
-    "country_code": "FR",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.vinci.com/publi/vinci/cert/index-en.html",
-    "policy_url": "https://www.vinci.com/publi/vinci/cert/index-en.html",
-    "contact_url": null,
-    "contact_email": "cert@vinci.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "vinci.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Vinci's CERT page covers La Fabrique de la Cité, a subsidiary of the French construction group.",
-      "id": "Halaman CERT Vinci mencakup La Fabrique de la Cité, anak perusahaan grup konstruksi Prancis."
     }
   }
 ]

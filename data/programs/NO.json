@@ -1,5 +1,82 @@
 [
   {
+    "id": "no-askoy-kommune",
+    "name": "Askøy kommune",
+    "country_code": "NO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://askoy.kommune.no/",
+    "policy_url": null,
+    "contact_url": "https://askoy.kommune.no/kontakt-oss",
+    "contact_email": "postmottak@askoy.kommune.no",
+    "securitytxt_url": "https://askoy.kommune.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "askoy.kommune.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
+    "id": "no-baerum-kommune",
+    "name": "Bærum kommune",
+    "country_code": "NO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.baerum.kommune.no/",
+    "policy_url": null,
+    "contact_url": "https://www.baerum.kommune.no/kontakt-oss/",
+    "contact_email": "it-brukerstotte@baerum.kommune.no",
+    "securitytxt_url": "https://baerum.kommune.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "baerum.kommune.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NB",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The security.txt welcomes friendly bug reports and asks researchers to make contact in advance before using methods that can trigger warnings or denial of service. No safe-harbor statement is published.",
+      "id": "security.txt menyambut laporan bug yang baik dan meminta peneliti menghubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau denial of service. Tidak ada pernyataan safe harbor yang dipublikasikan."
+    }
+  },
+  {
     "id": "no-bergen-kommune",
     "name": "Bergen kommune",
     "country_code": "NO",
@@ -36,6 +113,45 @@
     "notes": {
       "en": "Open to international researchers. The official security.txt welcomes \"friendly bug reports\" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed",
       "id": "Terbuka untuk peneliti internasional. Security.txt resmi menyambut \"friendly bug report\" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui"
+    }
+  },
+  {
+    "id": "no-innlandet-fylkeskommune",
+    "name": "Innlandet fylkeskommune",
+    "country_code": "NO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.innlandetfylke.no/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sikkerhet@innlandetfylke.no",
+    "securitytxt_url": "https://innlandetfylke.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "innlandetfylke.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NB",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The security.txt is past its Expires date (2025-01-06). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.",
+      "id": "security.txt sudah melewati tanggal Expires (2025-01-06). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
     }
   },
   {
@@ -113,6 +229,82 @@
     }
   },
   {
+    "id": "no-nrk",
+    "name": "NRK",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "policy_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "IT-Sikkerhetsgruppe@nrk.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "info.nrk.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified).",
+      "id": "Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "no-nsm-norcert",
+    "name": "NSM / NorCERT (Norwegian National Security Authority)",
+    "country_code": "NO",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://nsm.no/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@ncsc.no",
+    "securitytxt_url": "https://nsm.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nsm.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NB"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
     "id": "no-ntnu-norwegian-university-of-science-and-technology",
     "name": "NTNU (Norwegian University of Science and Technology)",
     "country_code": "NO",
@@ -187,6 +379,82 @@
     "notes": {
       "en": "public acknowledgment for higher severity (1 entry, Nov 2025)",
       "id": "pengakuan publik severity tinggi (1 entri, Nov 2025)"
+    }
+  },
+  {
+    "id": "no-oslo-bors",
+    "name": "OSLO BORS",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
+    "policy_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": "security@oslobors.no",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oslobors.no"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "no-porsgrunn-kommune",
+    "name": "Porsgrunn kommune",
+    "country_code": "NO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.porsgrunn.kommune.no/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@porsgrunn.kommune.no",
+    "securitytxt_url": "https://www.porsgrunn.kommune.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "porsgrunn.kommune.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NB",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.",
+      "id": "security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service."
     }
   },
   {
@@ -344,77 +612,42 @@
     }
   },
   {
-    "id": "no-nrk",
-    "name": "NRK",
+    "id": "no-vestland-fylkeskommune",
+    "name": "Vestland fylkeskommune",
     "country_code": "NO",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
-    "policy_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.vestlandfylke.no/",
+    "policy_url": "https://www.vestlandfylke.no/security-policy",
     "contact_url": null,
-    "contact_email": "IT-Sikkerhetsgruppe@nrk.no",
-    "securitytxt_url": null,
+    "contact_email": "hjelp@vlfk.no",
+    "securitytxt_url": "https://www.vestlandfylke.no/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "info.nrk.no"
+      "vestlandfylke.no"
     ],
     "channels": [
-      "email"
+      "email",
+      "security_txt"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified).",
-      "id": "Penyiar publik Norwegia NRK. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "no-oslo-bors",
-    "name": "OSLO BORS",
-    "country_code": "NO",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
-    "policy_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
-    "contact_url": null,
-    "contact_email": "security@oslobors.no",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "oslobors.no"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
+      "none"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "NB",
+      "EN"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Oslo Børs, bursa saham Norwegia, menerbitkan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+      "en": "The security.txt is past its Expires date (2025-12-13). The linked policy page is a contact channel only and asks for advance contact before methods that can cause denial of service; no safe-harbor statement is published.",
+      "id": "security.txt sudah melewati tanggal Expires (2025-12-13). Halaman kebijakan yang tertaut hanya merupakan saluran kontak dan meminta kontak lebih dahulu sebelum metode yang dapat menyebabkan denial of service; tidak ada pernyataan safe harbor yang dipublikasikan."
     }
   },
   {
@@ -455,6 +688,86 @@
     "notes": {
       "en": "Vipps AS is a Norwegian payment app company with a responsible disclosure policy, hall of fame and PGP key. Listed in diodb as full safe harbor (unverified).",
       "id": "Vipps AS adalah perusahaan aplikasi pembayaran Norwegia dengan kebijakan responsible disclosure, hall of fame, dan kunci PGP."
+    }
+  },
+  {
+    "id": "no-voss-herad",
+    "name": "Voss herad",
+    "country_code": "NO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://voss.herad.no/",
+    "policy_url": "https://voss.herad.no/security/policy",
+    "contact_url": null,
+    "contact_email": "abuse@voss.herad.no",
+    "securitytxt_url": "https://voss.herad.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://voss.herad.no/security/acknowledgments/",
+    "domains": [
+      "voss.herad.no"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The linked policy page is a short contact policy that welcomes bug reports and asks for advance contact before methods that can trigger warnings or denial of service. No testing scope or safe-harbor statement is published.",
+      "id": "Halaman kebijakan yang tertaut adalah kebijakan kontak singkat yang menyambut laporan bug dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service. Tidak ada cakupan pengujian atau pernyataan safe harbor yang dipublikasikan."
+    }
+  },
+  {
+    "id": "no-vy",
+    "name": "Vy",
+    "country_code": "NO",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy",
+    "policy_url": "https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "digitalekanaler-plattform@vy.no",
+    "securitytxt_url": "https://www.vy.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vy.no",
+      "vy.se",
+      "vylabs.io",
+      "vydev.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "autorisert i henhold til gjeldende anti-hacking-lover, og vi vil ikke iverksette eller støtte rettslige skritt mot deg for utilsiktede, godtroende brudd på denne policyen.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "NO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "In scope: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io and the Vy app. The policy asks for at least 120 days before public disclosure.",
+      "id": "Dalam cakupan: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io dan aplikasi Vy. Kebijakan meminta setidaknya 120 hari sebelum pengungkapan publik."
     }
   }
 ]

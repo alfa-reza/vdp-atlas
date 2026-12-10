@@ -1,5 +1,80 @@
 [
   {
+    "id": "it-arduino",
+    "name": "Arduino",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.arduino.cc/en/Main/Security",
+    "policy_url": "https://www.arduino.cc/en/Main/Security",
+    "contact_url": null,
+    "contact_email": "security@arduino.cc",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "arduino.cc"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Perusahaan perangkat keras open source asal Italia yang berkantor pusat di Monza, Italia, dengan halaman keamanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "it-cert-rafvg",
+    "name": "CERT-RAFVG (Regione Autonoma Friuli Venezia Giulia)",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://cert-rafvg.regione.fvg.it/",
+    "policy_url": null,
+    "contact_url": "https://cert-rafvg.regione.fvg.it/index.asp?id=1&sez=1",
+    "contact_email": "cert-rafvg@regione.fvg.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regione.fvg.it"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional CERT of Friuli Venezia Giulia, active since 2005 and delivered with Insiel S.p.A. The official contact page gives cert-rafvg@regione.fvg.it and the site lists reactive services (alerts, incident handling), proactive services (technology watch, audits, intrusion detection) and security consulting. No testing rules or safe harbor are published.",
+      "id": "CERT regional Friuli Venezia Giulia, aktif sejak 2005 dan dijalankan bersama Insiel S.p.A. Halaman kontak resmi mencantumkan cert-rafvg@regione.fvg.it dan situs berisi layanan reaktif (peringatan, penanganan insiden), proaktif (pemantauan teknologi, audit, deteksi intrusi), serta konsultasi keamanan. Tidak ada aturan pengujian atau safe harbor."
+    }
+  },
+  {
     "id": "it-cert-unibo-universit-di-bologna",
     "name": "CERT-UniBo; Università di Bologna",
     "country_code": "IT",
@@ -35,6 +110,81 @@
     "notes": {
       "en": "no recognition promised; passive-findings channel; campus CSIRT cert@unibo.it (named staff, PGP published); permission-first",
       "id": "tanpa pengakuan terjanji; kanal temuan pasif; CSIRT kampus cert@unibo.it (staf bernama, PGP terbit); izin-dulu"
+    }
+  },
+  {
+    "id": "it-clipperz",
+    "name": "Clipperz",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
+    "policy_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
+    "contact_url": null,
+    "contact_email": "security@clipperz.is",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "clipperz.is"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian online password manager; the .is domain is a domain hack, not Iceland. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Pengelola kata sandi daring Italia; domain .is hanyalah hack domain, bukan Islandia."
+    }
+  },
+  {
+    "id": "it-comune-di-torino",
+    "name": "Città di Torino - Servizio infrastrutture e cybersecurity",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.comune.torino.it/amministrazione/servizio-infrastrutture-cybersecurity",
+    "policy_url": null,
+    "contact_url": "https://serviziweb.comune.torino.it/servizi/nuova-richiesta-assistenza",
+    "contact_email": "massimo.massimino@comune.torino.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comune.torino.it"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The City of Turin's infrastructure and cybersecurity service within the IT systems division is responsible for protecting municipal digital infrastructure. The page publishes the office's email and phone (011 011 30501) plus the municipal assistance portal. It states no disclosure policy, testing rules or safe harbor.",
+      "id": "Layanan infrastruktur dan keamanan siber Kota Turin di divisi sistem informasi bertanggung jawab melindungi infrastruktur digital kota. Halaman mencantumkan email dan telepon kantor (011 011 30501) serta portal bantuan kota. Tidak ada kebijakan pengungkapan, aturan pengujian, atau safe harbor."
     }
   },
   {
@@ -112,6 +262,45 @@
     }
   },
   {
+    "id": "it-csirt-alto-adige",
+    "name": "CSIRT territoriale Alto Adige (CSIRT-AA)",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt-aa.provincia.bz.it/it",
+    "policy_url": "https://cert-aa.provincia.bz.it/upload/rfc2350.txt",
+    "contact_url": null,
+    "contact_email": "csirt-aa@siag.it",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt-aa.provincia.bz.it/upload/pgp_key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "provincia.bz.it"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional CSIRT of the Autonomous Province of Bolzano/Alto Adige, set up under provincial resolution n. 370 of 9 May and operated with Informatica Alto Adige. The RFC 2350 profile gives CSIRT-aa@siag.it as the relay mailbox (24/7 operations, monitored in working hours) and PGP fingerprint B60ED78199DAA36F52353550F982668E0536C704. It describes no testing rules or safe harbor.",
+      "id": "CSIRT regional Provinsi Otonom Bolzano/Alto Adige, dibentuk dengan resolusi provinsi n. 370 tanggal 9 Mei dan dioperasikan bersama Informatica Alto Adige. Profil RFC 2350 mencantumkan CSIRT-aa@siag.it sebagai kotak surat relay (operasi 24/7, dipantau pada jam kerja) dan fingerprint PGP B60ED78199DAA36F52353550F982668E0536C704. Tidak dijelaskan aturan pengujian atau safe harbor."
+    }
+  },
+  {
     "id": "it-csirt-italia-acn",
     "name": "CSIRT Italia / ACN",
     "country_code": "IT",
@@ -146,6 +335,45 @@
     "notes": {
       "en": "Open to international researchers. National CVD policy adopted by ACN (Oct 2026): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor stated; platform URL on csirt.gov.it needs live check; info@csirt.gov.it.",
       "id": "Terbuka untuk peneliti internasional. Kebijakan CVD nasional yang diadopsi ACN (Okt 2026): laporkan kerentanan zero-day ke CSIRT Italia via platform khusus ACN (anonim atas permintaan); CSIRT mengoordinasikan mitigasi dengan vendor sebelum pengungkapan publik; tanpa safe harbor tertulis; URL platform di csirt.gov.it perlu cek langsung; info@csirt.gov.it."
+    }
+  },
+  {
+    "id": "it-csirt-provincia-autonoma-di-trento",
+    "name": "CSIRT Provincia autonoma di Trento",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.provincia.tn.it/en/Administration/Projects/Cybersecurity-The-CSIRT-of-the-Autonomous-Province-of-Trento",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "serv.ICT-TrasformazioneDigitale@provincia.tn.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "provincia.tn.it"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Provincial CSIRT of the Autonomous Province of Trento, funded under NRRP M1C1 investment 1.5 and delivered with Trentino Digitale. Its services (event and incident management, vulnerability management, situational awareness) are being extended to the whole Trentino public system. Contact for the ICT and digital transformation office: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). No testing rules or safe harbor are published.",
+      "id": "CSIRT provinsi Provinsi Otonom Trento, didanai melalui PNRR M1C1 investasi 1.5 dan dijalankan bersama Trentino Digitale. Layanannya (manajemen peristiwa dan insiden, manajemen kerentanan, kesadaran situasional) diperluas ke seluruh sistem publik Trentino. Kontak kantor ICT dan transformasi digital: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). Tidak ada aturan pengujian atau safe harbor."
     }
   },
   {
@@ -409,6 +637,44 @@
     }
   },
   {
+    "id": "it-csirt-veneto",
+    "name": "CSIRT Regione Veneto",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://cert.regione.veneto.it",
+    "policy_url": null,
+    "contact_url": "https://cert.regione.veneto.it/contatti",
+    "contact_email": "info@cert.veneto.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regione.veneto.it"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional CSIRT of the Veneto Region, run by the ICT and Digital Agenda directorate. The contact page lists info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it and phone 041 279.2202-2204. It describes no testing rules or safe harbor.",
+      "id": "CSIRT regional Veneto, dijalankan direktorat ICT dan Agenda Digital. Halaman kontak mencantumkan info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it, dan telepon 041 279.2202-2204. Tidak dijelaskan aturan pengujian atau safe harbor."
+    }
+  },
+  {
     "id": "it-doctorsa",
     "name": "Doctorsa",
     "country_code": "IT",
@@ -445,6 +711,157 @@
     "notes": {
       "en": "Small Italian health-booking platform with an LLM booking agent/MCP API (findapi.doctorsa.com). Scope and PHI rules written directly in security.txt; do not touch real patient data. No participant limit.",
       "id": "Platform pemesanan kesehatan kecil asal Italia dengan agen pemesanan LLM/API MCP (findapi.doctorsa.com). Ruang lingkup dan aturan PHI tertulis di security.txt; jangan menyentuh data pasien nyata. Tanpa batas peserta."
+    }
+  },
+  {
+    "id": "it-fastweb",
+    "name": "Fastweb",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
+    "policy_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "csirt@fastweb.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fastweb.it"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified).",
+      "id": "Penyedia telekomunikasi Italia Fastweb. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "it-lazio-csirt",
+    "name": "CSIRT Regione Lazio",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://csirt.regione.lazio.it",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@regione.lazio.it",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.regione.lazio.it/uploads/CSIRT-RL_0x2028FCF8_public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "regione.lazio.it"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional CSIRT of Regione Lazio serving entities and organisations of the Sistema Regionale Laziale. The page publishes an email contact and a PGP public key for reports; it does not describe testing rules or safe harbor.",
+      "id": "CSIRT regional Lazio yang melayani entitas dan organisasi Sistema Regionale Laziale. Halaman ini mencantumkan kontak email dan kunci publik PGP untuk laporan; tidak menjelaskan aturan pengujian atau safe harbor."
+    }
+  },
+  {
+    "id": "it-liguria-csirt",
+    "name": "CSIRT Regione Liguria",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.regione.liguria.it/homepage-attivita-istituzionale/agenda-digitale/csirt.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@regione.liguria.it",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.regione.liguria.it/csirt/pgp",
+    "hall_of_fame_url": null,
+    "domains": [
+      "regione.liguria.it"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Regione Liguria, established by decree n. 7835 of 30 October 2025 and run with Liguria Digitale and the entities of the regional SIIR community network. Reports go to csirt@regione.liguria.it or the PEC CSIRT.liguria@cert.regione.liguria.it; an RFC 2350 profile and PGP key are linked. No testing rules or safe harbor are published.",
+      "id": "CSIRT Regione Liguria, dibentuk dengan dekret n. 7835 tanggal 30 Oktober 2025 dan dijalankan bersama Liguria Digitale serta entitas jaringan komunitas SIIR regional. Laporan dikirim ke csirt@regione.liguria.it atau PEC CSIRT.liguria@cert.regione.liguria.it; tersedia tautan profil RFC 2350 dan kunci PGP. Tidak ada aturan pengujian atau safe harbor yang dipublikasikan."
+    }
+  },
+  {
+    "id": "it-marche-csirt",
+    "name": "CSIRT Regione Marche",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.regione.marche.it/Regione-Utile/Digitalizzazione/Cybersecurity/CSIRT",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "segreteria.sisinf@regione.marche.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "regione.marche.it"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional CSIRT of Regione Marche, being activated under PNRR Investment 1.5 and the ACN guidelines (DGR 1637 of 28 October 2024). It serves regional structures, associated municipalities, regional health bodies and entities hosted in regional data centres. The page publishes the digital transition sector contacts segreteria.sisinf@regione.marche.it and PEC regione.marche.informatica@emarche.it; it describes vulnerability management activities but no testing rules or safe harbor.",
+      "id": "CSIRT regional Regione Marche, sedang diaktifkan di bawah Investasi PNRR 1.5 dan pedoman ACN (DGR 1637 tanggal 28 Oktober 2024). Melayani struktur regional, kota yang berkonvensi, badan kesehatan regional, dan entitas yang dihosting di pusat data regional. Halaman mencantumkan kontak sektor transisi digital segreteria.sisinf@regione.marche.it dan PEC regione.marche.informatica@emarche.it; menjelaskan kegiatan manajemen kerentanan tetapi tidak memuat aturan pengujian atau safe harbor."
     }
   },
   {
@@ -596,6 +1013,43 @@
     }
   },
   {
+    "id": "it-roma-capitale-ufficio-minacce-vulnerabilita",
+    "name": "Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità",
+    "country_code": "IT",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "segreteria.cybersecurity@comune.roma.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comune.roma.it"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "IT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Contact page of the Roma Capitale cybersecurity department's threat and vulnerability management office. It lists segreteria.cybersecurity@comune.roma.it and the PEC protocollo.cybersecurity@pec.comune.roma.it, but publishes no public disclosure policy, testing rules or safe harbor.",
+      "id": "Halaman kontak kantor pengelolaan ancaman dan kerentanan departemen keamanan siber Roma Capitale. Tercantum segreteria.cybersecurity@comune.roma.it dan PEC protocollo.cybersecurity@pec.comune.roma.it, tetapi tidak ada kebijakan pengungkapan publik, aturan pengujian, atau safe harbor."
+    }
+  },
+  {
     "id": "it-sardegna-servizio-sicurezzait-settore-cert",
     "name": "Sardegna Servizio SicurezzaIT / Settore CERT",
     "country_code": "IT",
@@ -672,114 +1126,43 @@
     }
   },
   {
-    "id": "it-arduino",
-    "name": "Arduino",
+    "id": "it-universita-di-genova",
+    "name": "Università di Genova",
     "country_code": "IT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.arduino.cc/en/Main/Security",
-    "policy_url": "https://www.arduino.cc/en/Main/Security",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://unige.it",
+    "policy_url": "https://intranet.unige.it/notifica-incidenti-informatici",
     "contact_url": null,
-    "contact_email": "security@arduino.cc",
-    "securitytxt_url": null,
+    "contact_email": "incidenti.ict@unige.it",
+    "securitytxt_url": "https://unige.it/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "arduino.cc"
+      "unige.it"
     ],
     "channels": [
-      "email"
+      "security_txt",
+      "email",
+      "cert"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "none"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "IT",
+      "EN"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan perangkat keras open source asal Italia yang berkantor pusat di Monza, Italia, dengan halaman keamanan. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "it-clipperz",
-    "name": "Clipperz",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
-    "policy_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
-    "contact_url": null,
-    "contact_email": "security@clipperz.is",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "clipperz.is"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Italian online password manager; the .is domain is a domain hack, not Iceland. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Pengelola kata sandi daring Italia; domain .is hanyalah hack domain, bukan Islandia."
-    }
-  },
-  {
-    "id": "it-fastweb",
-    "name": "Fastweb",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
-    "policy_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
-    "contact_url": null,
-    "contact_email": "csirt@fastweb.it",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "fastweb.it"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified).",
-      "id": "Penyedia telekomunikasi Italia Fastweb. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+      "en": "The University of Genoa security.txt points to its Incident Response Team mailbox incidenti.ict@unige.it. The linked policy is an intranet page with the NIS2 computer-incident notification procedure: suspected cyber attacks or other IT incidents must be reported immediately to the IRT by a person, not through automated systems. No testing rules or safe harbor are published.",
+      "id": "security.txt Universitas Genova mengarah ke kotak surat Incident Response Team incidenti.ict@unige.it. Kebijakan yang ditautkan adalah halaman intranet berisi prosedur notifikasi insiden komputer NIS2: dugaan serangan siber atau insiden TI lain harus segera dilaporkan ke IRT oleh orang, bukan melalui sistem otomatis. Tidak ada aturan pengujian atau safe harbor."
     }
   }
 ]

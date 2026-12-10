@@ -452,6 +452,43 @@
     }
   },
   {
+    "id": "gb-camden-council-vdp",
+    "name": "Camden Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.camden.gov.uk/",
+    "policy_url": null,
+    "contact_url": "https://vulnerability-reporting.service.security.gov.uk/submit",
+    "contact_email": null,
+    "securitytxt_url": "https://www.camden.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "camden.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.",
+      "id": "Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
+    }
+  },
+  {
     "id": "gb-causeway-coast-and-glens-borough-council",
     "name": "Causeway Coast and Glens Borough Council",
     "country_code": "GB",
@@ -2167,6 +2204,82 @@
     }
   },
   {
+    "id": "gb-lancashire-county-council-vdp",
+    "name": "Lancashire County Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.lancashire.gov.uk/",
+    "policy_url": "https://clickweb.lancashire.gov.uk/?pageid=30225&siteid=5495",
+    "contact_url": "https://vulnerability-reporting.service.security.gov.uk/submit",
+    "contact_email": null,
+    "securitytxt_url": "https://www.lancashire.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lancashire.gov.uk",
+      "clickweb.lancashire.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.",
+      "id": "Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none."
+    }
+  },
+  {
+    "id": "gb-leicester-city-council-vdp",
+    "name": "Leicester City Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.leicester.gov.uk/",
+    "policy_url": null,
+    "contact_url": "https://bigbluedoor.net/contact",
+    "contact_email": "security@bigbluedoor.net",
+    "securitytxt_url": "https://www.leicester.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "leicester.gov.uk"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.",
+      "id": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template."
+    }
+  },
+  {
     "id": "gb-merton-council",
     "name": "Merton Council",
     "country_code": "GB",
@@ -3589,6 +3702,43 @@
     "notes": {
       "en": "Open to international researchers. none stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile; passive-findings channel",
       "id": "Terbuka untuk peneliti internasional. tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah; kanal temuan pasif"
+    }
+  },
+  {
+    "id": "gb-southwark-council-vdp",
+    "name": "Southwark Council",
+    "country_code": "GB",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.southwark.gov.uk/",
+    "policy_url": null,
+    "contact_url": "https://vulnerability-reporting.service.security.gov.uk/submit",
+    "contact_email": null,
+    "securitytxt_url": "https://www.southwark.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "southwark.gov.uk"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.",
+      "id": "Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
     }
   },
   {

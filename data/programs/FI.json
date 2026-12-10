@@ -38,6 +38,43 @@
     }
   },
   {
+    "id": "fi-aves-netsec",
+    "name": "Aves Netsec",
+    "country_code": "FI",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.avesnetsec.com/security",
+    "policy_url": "https://www.avesnetsec.com/security",
+    "contact_url": null,
+    "contact_email": "info@avesnetsec.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avesnetsec.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Finnish cybersecurity company headquartered in Espoo with a security page. Listed in diodb as full safe harbor (unverified).",
+      "id": "Perusahaan keamanan siber asal Finlandia yang berkantor pusat di Espoo dengan halaman keamanan. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
     "id": "fi-helsinki",
     "name": "Helsinki",
     "country_code": "FI",
@@ -71,6 +108,46 @@
     "notes": {
       "en": "Open to international researchers. contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found",
       "id": "Terbuka untuk peneliti internasional. contact-only; temuan pasif. csirt@hel.fi yang sebelumnya tercantum tidak terkonfirmasi di hel.fi; alamat resmi situasi keamanan informasi kota adalah kaskotietoturvatilanne@hel.fi (perlindungan data: tietosuoja@hel.fi). https://www.hel.fi/data-breach ditujukan bagi korban kebocoran data, bukan peneliti; tidak ada halaman keamanan peneliti publik"
+    }
+  },
+  {
+    "id": "fi-hus",
+    "name": "HUS-yhtymä (Helsinki University Hospital)",
+    "country_code": "FI",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.hus.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tietoturva@hus.fi",
+    "securitytxt_url": "https://www.hus.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hus.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
     }
   },
   {
@@ -151,6 +228,46 @@
     }
   },
   {
+    "id": "fi-traficom",
+    "name": "Traficom (Finnish Transport and Communications Agency)",
+    "country_code": "FI",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.traficom.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tietoturva@traficom.fi",
+    "securitytxt_url": "https://www.traficom.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "traficom.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "SV",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
     "id": "fi-university-of-helsinki",
     "name": "University of Helsinki",
     "country_code": "FI",
@@ -186,6 +303,45 @@
     "notes": {
       "en": "Open to international researchers. no recognition promised; passive-findings channel; outsiders explicitly expected to report security deviations (tietoturva@helsinki.fi)",
       "id": "Terbuka untuk peneliti internasional. tanpa pengakuan terjanji; kanal temuan pasif; pihak luar eksplisit diharapkan melapor deviasi keamanan (tietoturva@helsinki.fi)"
+    }
+  },
+  {
+    "id": "fi-university-of-oulu",
+    "name": "University of Oulu",
+    "country_code": "FI",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.oulu.fi/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@oulu.fi",
+    "securitytxt_url": "https://www.oulu.fi/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "oulu.fi"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FI",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
     }
   },
   {
@@ -261,43 +417,6 @@
     "notes": {
       "en": "Home-alarm/monitoring company operating in several European countries. No participant limit stated.",
       "id": "Perusahaan alarm/pemantauan rumah yang beroperasi di beberapa negara Eropa. Tidak ada batas peserta."
-    }
-  },
-  {
-    "id": "fi-aves-netsec",
-    "name": "Aves Netsec",
-    "country_code": "FI",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.avesnetsec.com/security",
-    "policy_url": "https://www.avesnetsec.com/security",
-    "contact_url": null,
-    "contact_email": "info@avesnetsec.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "avesnetsec.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Finnish cybersecurity company headquartered in Espoo with a security page. Listed in diodb as full safe harbor (unverified).",
-      "id": "Perusahaan keamanan siber asal Finlandia yang berkantor pusat di Espoo dengan halaman keamanan. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
     }
   }
 ]

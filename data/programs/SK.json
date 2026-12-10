@@ -44,6 +44,45 @@
     "program_type": "passive"
   },
   {
+    "id": "sk-sk-cert",
+    "name": "SK-CERT (National Cyber Security Centre of the Slovak Republic)",
+    "country_code": "SK",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://www.sk-cert.sk/en/vulnerability-reporting-guideline/index.html",
+    "policy_url": "https://www.sk-cert.sk/en/vulnerability-reporting-guideline/index.html",
+    "contact_url": "https://www.sk-cert.sk/en/tips-and-tricks/report-an-incident/index.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sk-cert.sk"
+    ],
+    "channels": [
+      "form",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SK-CERT sits under the National Security Authority and publishes a Responsible Vulnerability Disclosure Guideline plus an incident reporting form.",
+      "id": "SK-CERT berada di bawah Otoritas Keamanan Nasional dan menerbitkan Panduan Pengungkapan Kerentanan yang Bertanggung Jawab serta formulir pelaporan insiden."
+    }
+  },
+  {
     "id": "sk-slovak-telekom-bug-bounty",
     "name": "Slovak Telekom Bug Bounty",
     "country_code": "SK",

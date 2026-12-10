@@ -516,6 +516,50 @@
     "program_type": "active"
   },
   {
+    "id": "cz-seznam",
+    "name": "Seznam.cz",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.seznam.cz/.well-known/security-policy.html",
+    "policy_url": "https://www.seznam.cz/.well-known/security-policy.html",
+    "contact_url": null,
+    "contact_email": "csirt@firma.seznam.cz",
+    "securitytxt_url": "https://www.seznam.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.seznam.cz/.well-known/security-hall-of-fame.html",
+    "domains": [
+      "seznam.cz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorized in view of any applicable laws, and we will not initiate or support legal action against you for accidental, good faith violations of this policy, and we will not bring a claim against you for circumvention of technology controls",
+    "recognition": [
+      "thanks",
+      "hall_of_fame",
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Recognition for all contributions and possible rewards for high or critical issues, at Seznam's discretion.",
+      "id": "Pengakuan atas semua kontribusi dan kemungkinan imbalan untuk isu tinggi atau kritis, sesuai kebijakan Seznam."
+    },
+    "languages": [
+      "CS",
+      "EN",
+      "SK"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Application-level findings may be sent to bug.bounty@firma.seznam.cz; other reports go to the security.txt address. Scope covers domains registered by Seznam.cz, a.s. and IP ranges 2a02:0598::/32 and 77.75.72.0/20.",
+      "id": "Temuan tingkat aplikasi dapat dikirim ke bug.bounty@firma.seznam.cz; laporan lain ke alamat di security.txt. Cakupan meliputi domain terdaftar Seznam.cz, a.s. dan rentang IP 2a02:0598::/32 serta 77.75.72.0/20."
+    }
+  },
+  {
     "id": "cz-statut-rn-m-sto-brno",
     "name": "Statutární město Brno",
     "country_code": "CZ",
@@ -592,6 +636,45 @@
     }
   },
   {
+    "id": "cz-technicka-univerzita-v-liberci",
+    "name": "Technická univerzita v Liberci",
+    "country_code": "CZ",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.tul.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "web@tul.cz",
+    "securitytxt_url": "https://www.tul.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tul.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
     "id": "cz-v-clav-havel-airport-prague-leti-t-praha",
     "name": "Václav Havel Airport Prague / Letiště Praha",
     "country_code": "CZ",
@@ -627,6 +710,44 @@
     "notes": {
       "en": "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.",
       "id": "Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta."
+    }
+  },
+  {
+    "id": "cz-zapadoceska-univerzita-v-plzni",
+    "name": "Západočeská univerzita v Plzni",
+    "country_code": "CZ",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://zcu.cz/",
+    "policy_url": null,
+    "contact_url": "https://wirt.zcu.cz",
+    "contact_email": "abuse@zcu.cz",
+    "securitytxt_url": "https://zcu.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "zcu.cz"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
     }
   }
 ]

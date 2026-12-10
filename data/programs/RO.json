@@ -38,6 +38,45 @@
     }
   },
   {
+    "id": "ro-brasov-municipiu",
+    "name": "Municipiul Brașov",
+    "country_code": "RO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.brasovcity.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dtise@brasovcity.ro",
+    "securitytxt_url": "https://www.brasovcity.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brasovcity.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
+    }
+  },
+  {
     "id": "ro-dnsc",
     "name": "DNSC",
     "country_code": "RO",
@@ -147,6 +186,84 @@
     "notes": {
       "en": "discovery credit on request; cross-tenant/RBAC targets; very low competition",
       "id": "kredit penemuan atas permintaan; target cross-tenant/RBAC; kompetisi sangat rendah"
+    }
+  },
+  {
+    "id": "ro-municipiul-sibiu",
+    "name": "Municipiul Sibiu",
+    "country_code": "RO",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://sibiu.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dnsadmin@sibiu.ro",
+    "securitytxt_url": "https://sibiu.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sibiu.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt lists two contacts (dnsadmin@sibiu.ro and cic@sibiu.ro); its Policy line points to a data-protection page, not a VDP.",
+      "id": "security.txt mencantumkan dua kontak (dnsadmin@sibiu.ro dan cic@sibiu.ro); baris Policy mengarah ke halaman perlindungan data, bukan VDP."
+    }
+  },
+  {
+    "id": "ro-universitatea-transilvania-din-brasov",
+    "name": "Universitatea Transilvania din Brașov",
+    "country_code": "RO",
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://unitbv.ro/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "it@unitbv.ro",
+    "securitytxt_url": "https://unitbv.ro/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unitbv.ro"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "",
+      "id": ""
     }
   },
   {

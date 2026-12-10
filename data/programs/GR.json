@@ -39,6 +39,45 @@
     "program_type": "passive"
   },
   {
+    "id": "gr-municipality-of-athens",
+    "name": "City of Athens (Municipality of Athens)",
+    "country_code": "GR",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://cityofathens.gr",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "noc@noc.cityofathens.gr",
+    "securitytxt_url": "https://cityofathens.gr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cityofathens.gr"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by the Municipality of Athens: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. It names no policy and makes no safe harbor statement.",
+      "id": "security.txt yang diterbitkan Pemerintah Kota Athena: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. Tidak menyebut kebijakan dan tidak ada pernyataan safe harbor."
+    }
+  },
+  {
     "id": "gr-ncsa",
     "name": "NCSA",
     "country_code": "GR",

@@ -37,6 +37,43 @@
     }
   },
   {
+    "id": "es-athento",
+    "name": "Athento",
+    "country_code": "ES",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "policy_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "contact_url": "https://athento.zendesk.com/hc/es/articles/360023151053",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "athento.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Spanish document management software company headquartered in Madrid with a Zendesk disclosure article.",
+      "id": "Perusahaan perangkat lunak manajemen dokumen asal Spanyol yang berkantor pusat di Madrid dengan artikel pengungkapan di Zendesk."
+    }
+  },
+  {
     "id": "es-canarias-csirt-can-cibercentro",
     "name": "Canarias CSIRT-CAN / CiberCentro",
     "country_code": "ES",
@@ -182,6 +219,50 @@
     "notes": {
       "en": "Municipal VDP with explicit safe harbor and hall of fame.",
       "id": "VDP munisipal dengan safe harbor eksplisit dan hall of fame."
+    }
+  },
+  {
+    "id": "es-comunidad-madrid-csirt",
+    "name": "CSIRT de la Comunidad de Madrid - Agencia de Ciberseguridad de la Comunidad de Madrid",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "agencia@cibermad.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "comunidad.madrid",
+      "cibermad.com"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": {
+      "type": "local_only",
+      "en": "The CSIRT and coordination services of the Agencia de Ciberseguridad de la Comunidad de Madrid are directed at the public administrations and local entities of the Comunidad de Madrid.",
+      "id": "Layanan CSIRT dan koordinasi Agencia de Ciberseguridad de la Comunidad de Madrid ditujukan kepada administrasi publik dan entitas lokal di Comunidad de Madrid."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Regional cyber agency and CSIRT of the Comunidad de Madrid, created by Ley 14/2023. The Agencia de Ciberseguridad coordinates regional cybersecurity and runs a CSIRT for public administrations and support to local entities. Incident and cybersecurity contact: agencia@cibermad.com. The public page does not publish testing rules or safe harbor.",
+      "id": "Agensi siber regional dan CSIRT Comunidad de Madrid, yang dibentuk oleh Ley 14/2023. Agencia de Ciberseguridad mengoordinasi keamanan siber regional dan menjalankan CSIRT untuk administrasi publik dan dukungan kepada entitas lokal. Kontak insiden dan keamanan siber: agencia@cibermad.com. Halaman publik tidak mempublikasikan aturan pengujian atau safe harbor."
     }
   },
   {
@@ -372,6 +453,44 @@
     }
   },
   {
+    "id": "es-navarra-cybersecurity-center-navcc",
+    "name": "Navarra Cybersecurity Center (NavCC)",
+    "country_code": "ES",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.navcc.es",
+    "policy_url": null,
+    "contact_url": "https://www.navcc.es/es/contacto",
+    "contact_email": "info@navcc.es",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "navcc.es"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cybersecurity center of the Government of Navarra, run by its Telecommunications, Infrastructure and Cybersecurity service. The contact page publishes info@navcc.es. No vulnerability disclosure policy, testing rules or safe harbor are published.",
+      "id": "Pusat keamanan siber Pemerintah Navarra, dijalankan layanan Telekomunikasi, Infrastruktur, dan Keamanan Siber. Halaman kontak mencantumkan info@navcc.es. Tidak ada kebijakan pengungkapan kerentanan, aturan pengujian, atau safe harbor."
+    }
+  },
+  {
     "id": "es-spain-incibe-cert-cvd",
     "name": "Spain; INCIBE-CERT CVD",
     "country_code": "ES",
@@ -449,40 +568,48 @@
     }
   },
   {
-    "id": "es-athento",
-    "name": "Athento",
+    "id": "es-universitat-politecnica-de-valencia",
+    "name": "Universitat Politècnica de València (UPV)",
     "country_code": "ES",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
-    "policy_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
-    "contact_url": "https://athento.zendesk.com/hc/es/articles/360023151053",
-    "contact_email": null,
-    "securitytxt_url": null,
+    "category": "university",
+    "program_type": "passive",
+    "official_url": "https://www.upv.es",
+    "policy_url": "https://www.upv.es/.well-known/policy.txt",
+    "contact_url": "https://cau.upv.es/",
+    "contact_email": "direccion.ciberseguridad@upv.es",
+    "securitytxt_url": "https://www.upv.es/.well-known/security.txt",
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "athento.com"
+      "upv.es"
     ],
     "channels": [
+      "security_txt",
+      "email",
       "form"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "thanks"
     ],
     "reward": "none",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "ES",
+      "CA",
+      "EN"
     ],
-    "restriction": null,
-    "source": "diodb",
+    "restriction": {
+      "type": "permission_first",
+      "en": "Vulnerability testing on UPV systems requires prior express authorisation; only incidental findings, without security testing, are accepted.",
+      "id": "Pengujian kerentanan pada sistem UPV memerlukan otorisasi tertulis sebelumnya; hanya temuan insidental, tanpa pengujian keamanan, yang diterima."
+    },
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Spanish document management software company headquartered in Madrid with a Zendesk disclosure article.",
-      "id": "Perusahaan perangkat lunak manajemen dokumen asal Spanyol yang berkantor pusat di Madrid dengan artikel pengungkapan di Zendesk."
+      "en": "The UPV security.txt lists direccion.ciberseguridad@upv.es and the CAU service desk for members, with a policy link. The policy states that UPV does not authorise any vulnerability scanning without prior express authorisation and asks for incidental reports only, without any security testing, on the isolated *.webs.upv.es domains. It offers public acknowledgement but no reward, since Spanish public administrations cannot run reward programmes.",
+      "id": "security.txt UPV mencantumkan direccion.ciberseguridad@upv.es dan meja layanan CAU untuk anggota, dengan tautan kebijakan. Kebijakan menyatakan UPV tidak mengizinkan pemindaian kerentanan tanpa otorisasi tertulis sebelumnya dan hanya meminta laporan insidental, tanpa pengujian keamanan apa pun, pada domain terisolasi *.webs.upv.es. Tersedia pengakuan publik tetapi tanpa hadiah, karena administrasi publik Spanyol tidak dapat menjalankan program hadiah."
     }
   }
 ]

@@ -37,6 +37,117 @@
     }
   },
   {
+    "id": "de-audi",
+    "name": "Audi",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html",
+    "policy_url": "https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html",
+    "contact_url": null,
+    "contact_email": "vulnerability@audi.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "audi.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German automaker with a cyber security vulnerability reporting contact.",
+      "id": "Produsen mobil Jerman dengan saluran pelaporan kerentanan keamanan siber."
+    }
+  },
+  {
+    "id": "de-avira",
+    "name": "Avira",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.avira.com/en/support-vulnerability",
+    "policy_url": "https://www.avira.com/en/support-vulnerability",
+    "contact_url": null,
+    "contact_email": "vulnerabilities@avira.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "avira.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German security software company headquartered in Tettnang with a vulnerability support page.",
+      "id": "Perusahaan perangkat lunak keamanan asal Jerman yang berkantor pusat di Tettnang dengan halaman dukungan kerentanan."
+    }
+  },
+  {
+    "id": "de-avm",
+    "name": "AVM",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://avm.de/service/sicherheitsinfos-zu-updates/",
+    "policy_url": "https://avm.de/service/sicherheitsinfos-zu-updates/",
+    "contact_url": null,
+    "contact_email": "security@avm.de",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://avm.de/fileadmin/user_upload/Global/Service/Sicherheit/avm_security.asc",
+    "hall_of_fame_url": "https://avm.de/service/sicherheitsinfos-zu-updates/",
+    "domains": [
+      "avm.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "AVM is a German router manufacturer (FRITZ!) that publishes security advisories, a PGP key and a hall of fame for reports.",
+      "id": "AVM adalah produsen router Jerman (FRITZ!) yang menerbitkan info keamanan, kunci PGP, dan hall of fame untuk laporan."
+    }
+  },
+  {
     "id": "de-bamf-federal-office-for-migration-and-refugees",
     "name": "BAMF; Federal Office for Migration and Refugees",
     "country_code": "DE",
@@ -72,6 +183,43 @@
     "notes": {
       "en": "Open to international researchers. official CVD guideline (30 Sep 2026) for 7 listed BAMF sites; reports in German or English, PGP-encrypted to the security.txt address, reply ≤3 workdays; automated-tool findings require manual verification; no Hall of Fame stated; sensitive migration topic; minimal PoC, never touch user data",
       "id": "Terbuka untuk peneliti internasional. tanpa Hall of Fame yang dinyatakan; kebijakan CVD 30 Sep 2026 mencakup 7 situs BAMF (laporan DE/EN diterima); balasan ≤3 hari kerja, PGP via security.txt; temuan alat otomatis wajib verifikasi manual; topik migrasi sensitif; PoC minimal, jangan sentuh data pengguna"
+    }
+  },
+  {
+    "id": "de-basf",
+    "name": "BASF",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.basf.com/global/en/legal/responsible-disclosure-statement.html",
+    "policy_url": "https://www.basf.com/global/en/legal/responsible-disclosure-statement.html",
+    "contact_url": null,
+    "contact_email": "securemail@basf.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "basf.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German chemical multinational headquartered in Ludwigshafen with a responsible disclosure statement.",
+      "id": "Perusahaan kimia multinasional asal Jerman yang berkantor pusat di Ludwigshafen dengan pernyataan pengungkapan bertanggung jawab."
     }
   },
   {
@@ -113,6 +261,43 @@
     }
   },
   {
+    "id": "de-beckhoff",
+    "name": "Beckhoff",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://infosys.beckhoff.com/english.php?content=../content/1033/ipc_security/9007202382327691.html&id=",
+    "policy_url": "https://infosys.beckhoff.com/english.php?content=../content/1033/ipc_security/9007202382327691.html&id=",
+    "contact_url": "https://infosys.beckhoff.com/content/1033/ipc_security/4253485067.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "infosys.beckhoff.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German industrial automation company headquartered in Verl.",
+      "id": "Perusahaan otomasi industri Jerman yang berkantor pusat di Verl."
+    }
+  },
+  {
     "id": "de-berlin",
     "name": "Berlin",
     "country_code": "DE",
@@ -148,6 +333,154 @@
     "notes": {
       "en": "public Dankesseite (description + name/alias); explicit no-prosecution; policy updated Aug 2025",
       "id": "Dankesseite publik (deskripsi + nama/alias); anti-tuntutan eksplisit; kebijakan diperbarui Agu 2025"
+    }
+  },
+  {
+    "id": "de-bitcoin-de",
+    "name": "Bitcoin.de",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bitcoin.de/en/bug-bounty",
+    "policy_url": "https://www.bitcoin.de/en/bug-bounty",
+    "contact_url": null,
+    "contact_email": "bugs2019@bitcoin.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bitcoin.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German cryptocurrency exchange with a bug bounty program.",
+      "id": "Bursa kripto Jerman dengan program bug bounty."
+    }
+  },
+  {
+    "id": "de-bmw",
+    "name": "BMW",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.bmwgroup.com/en/general/Security.html",
+    "policy_url": "https://www.bmwgroup.com/en/general/Security.html",
+    "contact_url": null,
+    "contact_email": "report-vulnerabilities@bmwgroup.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bmwgroup.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German automaker headquartered in Munich with a published security reporting page.",
+      "id": "Produsen mobil Jerman yang berkantor pusat di Munich dengan halaman pelaporan keamanan."
+    }
+  },
+  {
+    "id": "de-bosch",
+    "name": "Bosch",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://psirt.bosch.com/bosch-responsible-disclosure-policy/",
+    "policy_url": "https://psirt.bosch.com/bosch-responsible-disclosure-policy/",
+    "contact_url": "https://psirt.bosch.com/report-a-vulnerability/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "psirt.bosch.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German engineering and technology company headquartered in Gerlingen; listed in diodb as partial safe harbor (unverified).",
+      "id": "Perusahaan teknik dan teknologi Jerman yang berkantor pusat di Gerlingen; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-caspar-health-com",
+    "name": "caspar-health.com",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://trust.caspar-health.de/",
+    "policy_url": "https://trust.caspar-health.de/",
+    "contact_url": null,
+    "contact_email": "security@caspar-health.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "caspar-health.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Caspar Health is a Berlin-based digital rehabilitation platform with a responsible disclosure page.",
+      "id": "Caspar Health adalah platform rehabilitasi digital yang berbasis di Berlin dengan halaman pengungkapan kerentanan."
     }
   },
   {
@@ -188,6 +521,196 @@
     }
   },
   {
+    "id": "de-cert-mv",
+    "name": "CERT Mecklenburg-Vorpommern",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@mv-regierung.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mv-regierung.de",
+      "regierung-mv.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Computer emergency team for municipal and state bodies in Mecklenburg-Vorpommern. A PGP key and an RFC2350 description are published.",
+      "id": "Tim tanggap darurat komputer untuk badan kota dan negara bagian di Mecklenburg-Vorpommern. Kunci PGP dan deskripsi RFC2350 diterbitkan."
+    }
+  },
+  {
+    "id": "de-cert-nord",
+    "name": "CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.certnord.de",
+    "policy_url": "https://www.certnord.de",
+    "contact_url": null,
+    "contact_email": "cert@certnord.de",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.certnord.de",
+    "hall_of_fame_url": null,
+    "domains": [
+      "certnord.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT for the state administrations of Schleswig-Holstein, Hamburg, Bremen and Sachsen-Anhalt, operated at Dataport. Incident reports by email or phone; a reporting form is published as PDF.",
+      "id": "CERT untuk administrasi negara bagian Schleswig-Holstein, Hamburg, Bremen dan Sachsen-Anhalt, dioperasikan di Dataport. Laporan insiden via email atau telepon; formulir pelaporan tersedia dalam PDF."
+    }
+  },
+  {
+    "id": "de-cert-nrw",
+    "name": "CERT NRW",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://cert.nrw.de/disclosure.html",
+    "policy_url": "https://cert.nrw.de/disclosure.html",
+    "contact_url": "https://cert.nrw.de/kontakt.html",
+    "contact_email": "cert@it.nrw.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.nrw.de",
+      "it.nrw.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT of the North Rhine-Westphalia state administration. It publishes a coordinated disclosure policy and can be reached at cert@it.nrw.de.",
+      "id": "CERT administrasi negara bagian Nordrhein-Westfalen. Menerbitkan kebijakan pengungkapan terkoordinasi dan dapat dihubungi di cert@it.nrw.de."
+    }
+  },
+  {
+    "id": "de-cert-rlp",
+    "name": "CERT Rheinland-Pfalz (CERT-rlp)",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://cert.rlp.de/",
+    "policy_url": "https://cert.rlp.de/fileadmin/cert/Teaminfo_RFC2350_v3.1.pdf",
+    "contact_url": null,
+    "contact_email": "soc@cert.rlp.de",
+    "securitytxt_url": "https://www.rlp.de/.well-known/security.txt",
+    "pgp_key_url": "https://cert.rlp.de/fileadmin/cert/soc%40cert.rlp.de.pub.sig.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.rlp.de",
+      "rlp.de"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT of the Rhineland-Palatinate state administration. RFC2350 lists soc@cert.rlp.de; the rlp.de security.txt lists security@cert.rlp.de as contact.",
+      "id": "CERT administrasi negara bagian Rheinland-Pfalz. RFC2350 mencantumkan soc@cert.rlp.de; security.txt rlp.de mencantumkan security@cert.rlp.de sebagai kontak."
+    }
+  },
+  {
+    "id": "de-chip",
+    "name": "CHIP",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.burda-forward.de/en/security/",
+    "policy_url": "https://www.burda-forward.de/en/security/",
+    "contact_url": null,
+    "contact_email": "security@burda-forward.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "burda-forward.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German media group BurdaForward, operator of chip.de, with a security page for vulnerability reports.",
+      "id": "Grup media Jerman BurdaForward, operator chip.de, dengan halaman keamanan untuk laporan kerentanan."
+    }
+  },
+  {
     "id": "de-dataport-cert-nord",
     "name": "Dataport / CERT Nord",
     "country_code": "DE",
@@ -223,6 +746,80 @@
     "notes": {
       "en": "Dataport security.txt providing passive reporting contact without safe harbor terms.",
       "id": "Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor."
+    }
+  },
+  {
+    "id": "de-deutsche-bank",
+    "name": "Deutsche Bank",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.db.com/legal-resources/responsible-disclosure-process",
+    "policy_url": "https://www.db.com/legal-resources/responsible-disclosure-process",
+    "contact_url": "https://www.db.com/legal-resources/responsible-disclosure-process",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "db.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Deutsche Bank is a German bank that publishes a responsible disclosure process. Listed in diodb as full safe harbor (unverified).",
+      "id": "Deutsche Bank adalah bank Jerman yang menerbitkan proses pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-domainfactory",
+    "name": "DomainFactory",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://df.eu/whitehat/policy",
+    "policy_url": "https://df.eu/whitehat/policy",
+    "contact_url": null,
+    "contact_email": "security@df.eu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "df.eu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DomainFactory is a German hosting company headquartered in Munich with a whitehat policy page.",
+      "id": "DomainFactory adalah perusahaan hosting asal Jerman yang berkantor pusat di Munich dengan halaman kebijakan whitehat."
     }
   },
   {
@@ -415,6 +1012,43 @@
     }
   },
   {
+    "id": "de-g-data",
+    "name": "G Data",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.gdata-software.com/vulnerability-disclosure",
+    "policy_url": "https://www.gdata-software.com/vulnerability-disclosure",
+    "contact_url": "https://www.gdatasoftware.com/faq/consumer/submit-a-suspicious-file-app-or-url",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gdata-software.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "G DATA is a German cybersecurity vendor with a vulnerability disclosure page; listed in diodb as full safe harbor (unverified).",
+      "id": "G DATA adalah vendor keamanan siber asal Jerman dengan halaman pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
+    }
+  },
+  {
     "id": "de-germany-bsi-cert-bund-cvd",
     "name": "Germany; BSI/CERT-Bund CVD",
     "country_code": "DE",
@@ -493,6 +1127,117 @@
     }
   },
   {
+    "id": "de-greenbone",
+    "name": "GreenBone",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.greenbone.net/en/security-response/",
+    "policy_url": "https://www.greenbone.net/en/security-response/",
+    "contact_url": "https://www.greenbone.net/en/contact/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "greenbone.net"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German security software vendor behind the open-source OpenVAS scanner, with a responsible disclosure page.",
+      "id": "Perusahaan perangkat lunak keamanan asal Jerman dengan halaman pengungkapan kerentanan yang bertanggung jawab."
+    }
+  },
+  {
+    "id": "de-helios",
+    "name": "Helios",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.helios-gesundheit.de/bugbounty.html",
+    "policy_url": "https://www.helios-gesundheit.de/bugbounty.html",
+    "contact_url": null,
+    "contact_email": "security@helios-gesundheit.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "helios-gesundheit.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German hospital group Helios Gesundheit with a dedicated bug bounty page.",
+      "id": "Grup rumah sakit Jerman Helios Gesundheit dengan halaman bug bounty khusus."
+    }
+  },
+  {
+    "id": "de-internetwache",
+    "name": "Internetwache",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://en.internetwache.org/security/",
+    "policy_url": "https://en.internetwache.org/security/",
+    "contact_url": null,
+    "contact_email": "security@internetwache.org",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "en.internetwache.org"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Internetwache is a Berlin-based security research firm with a dedicated security disclosure page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
     "id": "de-landkreis-miltenberg",
     "name": "Landkreis Miltenberg",
     "country_code": "DE",
@@ -527,6 +1272,43 @@
     "notes": {
       "en": "HoF on request (high threshold); \"we check reports immediately\"",
       "id": "HoF atas permintaan (ambang tinggi); \"laporan langsung kami periksa\""
+    }
+  },
+  {
+    "id": "de-leica-biosystems",
+    "name": "Leica Biosystems",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.leicabiosystems.com/about/product-security/",
+    "policy_url": "https://www.leicabiosystems.com/about/product-security/",
+    "contact_url": "https://www.leicabiosystems.com/about/product-security/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "leicabiosystems.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Medical device and pathology company headquartered in Nussloch, Germany, with a product security page.",
+      "id": "Perusahaan alat medis dan patologi yang berkantor pusat di Nussloch, Jerman, dengan halaman keamanan produk."
     }
   },
   {
@@ -604,6 +1386,43 @@
     }
   },
   {
+    "id": "de-mercedes-benz",
+    "name": "Mercedes-Benz",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.mercedes-benz.com/en/whitehat/?owda=misc#coordinated-disclosure-guidlines",
+    "policy_url": "https://www.mercedes-benz.com/en/whitehat/?owda=misc#coordinated-disclosure-guidlines",
+    "contact_url": null,
+    "contact_email": "security@daimler.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mercedes-benz.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Mercedes-Benz publishes coordinated disclosure guidelines for security researchers on its whitehat page.",
+      "id": "Mercedes-Benz menerbitkan pedoman pengungkapan terkoordinasi bagi peneliti keamanan."
+    }
+  },
+  {
     "id": "de-munich",
     "name": "Munich",
     "country_code": "DE",
@@ -642,6 +1461,43 @@
     }
   },
   {
+    "id": "de-nospamproxy",
+    "name": "NoSpamProxy",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/",
+    "policy_url": "https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/",
+    "contact_url": null,
+    "contact_email": "psirt@nospamproxy.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nospamproxy.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German email security vendor NoSpamProxy. Listed in diodb as full safe harbor (unverified).",
+      "id": "Vendor keamanan email Jerman NoSpamProxy. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
+    }
+  },
+  {
     "id": "de-oberhausen",
     "name": "Oberhausen",
     "country_code": "DE",
@@ -676,6 +1532,81 @@
     "notes": {
       "en": "HoF for significant findings + possible city-council recognition; program tracked since Nov 2026, 0 public CVEs",
       "id": "HoF temuan signifikan + kemungkinan pengakuan dewan kota; program terlacak sejak Nov 2026, 0 CVE publik"
+    }
+  },
+  {
+    "id": "de-paymill",
+    "name": "Paymill",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.paymill.com/security/",
+    "policy_url": "https://www.paymill.com/security/",
+    "contact_url": null,
+    "contact_email": "security@paymill.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "developers.paymill.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Paymill is a German payment provider publishing developer security standards and a security contact.",
+      "id": "Paymill adalah penyedia pembayaran asal Jerman yang menerbitkan standar keamanan developer dan kontak keamanan."
+    }
+  },
+  {
+    "id": "de-raidboxes",
+    "name": "raidboxes",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://raidboxes.io/vulnerability-disclosure-program/",
+    "policy_url": "https://raidboxes.io/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": "security@raidboxes.io",
+    "securitytxt_url": "https://raidboxes.io/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "raidboxes.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German managed WordPress hosting company with a vulnerability disclosure program and hall of fame.",
+      "id": "Perusahaan hosting WordPress terkelola asal Jerman dengan program pengungkapan kerentanan dan hall of fame."
     }
   },
   {
@@ -751,6 +1682,353 @@
     "notes": {
       "en": "Saxony State Chancellery CVD policy providing explicit safe harbor guarantees.",
       "id": "Kebijakan CVD Kanselir Negara Bagian Sachsen yang memberikan jaminan safe harbor eksplisit."
+    }
+  },
+  {
+    "id": "de-sachsen-cert-securitytxt",
+    "name": "SachsenCERT / Freistaat Sachsen",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.sachsen.de/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sax.cert@cert.sachsen.de",
+    "securitytxt_url": "https://www.sachsen.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sachsen.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the Free State of Saxony for incident response contacts, including a phone number.",
+      "id": "security.txt Negara Bagian Sachsen untuk kontak respons insiden, termasuk nomor telepon."
+    }
+  },
+  {
+    "id": "de-siemens",
+    "name": "Siemens",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html",
+    "policy_url": "https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html",
+    "contact_url": "https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html#ContactInformation",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "new.siemens.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "German industrial and technology conglomerate with a dedicated CERT vulnerability process. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "de-stadt-aachen-securitytxt",
+    "name": "Stadt Aachen",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.aachen.de/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "komcert@regioit.de",
+    "securitytxt_url": "https://www.aachen.de/.well-known/security.txt",
+    "pgp_key_url": "https://komcert.regioit.de/documents/asc/KomCERT_at_regioit_de_asc.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "aachen.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the City of Aachen. Intake is handled by KomCERT of regio iT, the regional municipal IT provider, with a published PGP key.",
+      "id": "security.txt Kota Aachen. Penerimaan laporan ditangani KomCERT dari regio iT, penyedia TI pemerintah daerah, dengan kunci PGP yang diterbitkan."
+    }
+  },
+  {
+    "id": "de-stadt-augsburg-securitytxt",
+    "name": "Stadt Augsburg",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.augsburg.de/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sicherheit.it@augsburg.de",
+    "securitytxt_url": "https://www.augsburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "augsburg.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the City of Augsburg with its own IT security contact address.",
+      "id": "security.txt Kota Augsburg dengan alamat kontak keamanan TI sendiri."
+    }
+  },
+  {
+    "id": "de-stadt-darmstadt-securitytxt",
+    "name": "Wissenschaftsstadt Darmstadt",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.darmstadt.de/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuse@darmstadt.de",
+    "securitytxt_url": "https://www.darmstadt.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "darmstadt.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the City of Darmstadt with an abuse contact address.",
+      "id": "security.txt Kota Darmstadt dengan alamat kontak abuse."
+    }
+  },
+  {
+    "id": "de-stadt-freiburg-securitytxt",
+    "name": "Stadt Freiburg im Breisgau",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.freiburg.de/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "irt-ext@komm.one",
+    "securitytxt_url": "https://www.freiburg.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "freiburg.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the City of Freiburg. Intake is handled by the incident response team of komm.one, the municipal IT service provider for Baden-Wuerttemberg municipalities.",
+      "id": "security.txt Kota Freiburg. Penerimaan laporan ditangani tim respons insiden komm.one, penyedia TI pemerintah kota Baden-Wuerttemberg."
+    }
+  },
+  {
+    "id": "de-stadt-koeln-securitytxt",
+    "name": "Stadt Köln",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.koeln.de/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "technik@koeln.de",
+    "securitytxt_url": "https://www.koeln.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "koeln.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the City of Cologne with a technical contact for security reports.",
+      "id": "security.txt Kota Köln dengan kontak teknis untuk laporan keamanan."
+    }
+  },
+  {
+    "id": "de-stadt-leipzig-securitytxt",
+    "name": "Stadt Leipzig",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.leipzig.de/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informationssicherheit@leipzig.de",
+    "securitytxt_url": "https://www.leipzig.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "leipzig.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the City of Leipzig pointing to its information security contact.",
+      "id": "security.txt Kota Leipzig yang menunjuk ke kontak keamanan informasinya."
+    }
+  },
+  {
+    "id": "de-stadt-wiesbaden-securitytxt",
+    "name": "Landeshauptstadt Wiesbaden",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://www.wiesbaden.de/.well-known/security.txt",
+    "policy_url": "https://www.wiesbaden.de/nutzungsbedingungen",
+    "contact_url": null,
+    "contact_email": "it-sicherheit@wiesbaden.de",
+    "securitytxt_url": "https://www.wiesbaden.de/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wiesbaden.de"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt of the Hessian state capital Wiesbaden with a city IT security contact.",
+      "id": "security.txt ibu kota negara bagian Hessen, Wiesbaden, dengan kontak keamanan TI kota."
     }
   },
   {
@@ -865,6 +2143,43 @@
     "notes": {
       "en": "Open to international researchers. security.txt contact only; passive findings",
       "id": "Terbuka untuk peneliti internasional. kontak security.txt saja; temuan pasif"
+    }
+  },
+  {
+    "id": "de-thueringen-cert",
+    "name": "ThüringenCERT",
+    "country_code": "DE",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "official_url": "https://landesrechenzentrum.thueringen.de/cert",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cert@tlrz.thueringen.de",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tlrz.thueringen.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT of the Thuringian state administration at the Thüringer Landesrechenzentrum. External reports can be sent to cert@tlrz.thueringen.de.",
+      "id": "CERT administrasi negara bagian Thüringen di Thüringer Landesrechenzentrum. Laporan eksternal dapat dikirim ke cert@tlrz.thueringen.de."
     }
   },
   {
@@ -1094,6 +2409,43 @@
     }
   },
   {
+    "id": "de-web-de",
+    "name": "WEB.DE",
+    "country_code": "DE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://bugbounty.web.de/english.html",
+    "policy_url": "https://bugbounty.web.de/english.html",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "web.de"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "WEB.DE's English bug bounty page scopes authenticated web apps processing customer data across WEB.DE, GMX and mail.com as one product, pays impact-dependent amounts to report@bugbounty.web.de under responsible disclosure rules, and contains no safe harbor statement.",
+      "id": "Halaman bug bounty WEB.DE berbahasa Inggris mencakup aplikasi web terautentikasi yang memproses data pelanggan di WEB.DE, GMX dan mail.com sebagai satu produk, membayar jumlah bergantung dampak ke report@bugbounty.web.de berdasarkan aturan responsible disclosure, dan tidak memuat pernyataan safe harbor."
+    }
+  },
+  {
     "id": "de-wuppertal",
     "name": "Wuppertal",
     "country_code": "DE",
@@ -1131,376 +2483,6 @@
     }
   },
   {
-    "id": "de-audi",
-    "name": "Audi",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html",
-    "policy_url": "https://www.audi.de/de/brand/de/kontakt-und-haendler.html#layer=/de/brand/de/neuwagen/layer/kontakt-audi-cyber-security.html",
-    "contact_url": null,
-    "contact_email": "vulnerability@audi.de",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "audi.de"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German automaker with a cyber security vulnerability reporting contact.",
-      "id": "Produsen mobil Jerman dengan saluran pelaporan kerentanan keamanan siber."
-    }
-  },
-  {
-    "id": "de-avira",
-    "name": "Avira",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.avira.com/en/support-vulnerability",
-    "policy_url": "https://www.avira.com/en/support-vulnerability",
-    "contact_url": null,
-    "contact_email": "vulnerabilities@avira.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "avira.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German security software company headquartered in Tettnang with a vulnerability support page.",
-      "id": "Perusahaan perangkat lunak keamanan asal Jerman yang berkantor pusat di Tettnang dengan halaman dukungan kerentanan."
-    }
-  },
-  {
-    "id": "de-avm",
-    "name": "AVM",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://avm.de/service/sicherheitsinfos-zu-updates/",
-    "policy_url": "https://avm.de/service/sicherheitsinfos-zu-updates/",
-    "contact_url": null,
-    "contact_email": "security@avm.de",
-    "securitytxt_url": null,
-    "pgp_key_url": "https://avm.de/fileadmin/user_upload/Global/Service/Sicherheit/avm_security.asc",
-    "hall_of_fame_url": "https://avm.de/service/sicherheitsinfos-zu-updates/",
-    "domains": [
-      "avm.de"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "AVM is a German router manufacturer (FRITZ!) that publishes security advisories, a PGP key and a hall of fame for reports.",
-      "id": "AVM adalah produsen router Jerman (FRITZ!) yang menerbitkan info keamanan, kunci PGP, dan hall of fame untuk laporan."
-    }
-  },
-  {
-    "id": "de-basf",
-    "name": "BASF",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.basf.com/global/en/legal/responsible-disclosure-statement.html",
-    "policy_url": "https://www.basf.com/global/en/legal/responsible-disclosure-statement.html",
-    "contact_url": null,
-    "contact_email": "securemail@basf.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "basf.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "swag"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German chemical multinational headquartered in Ludwigshafen with a responsible disclosure statement.",
-      "id": "Perusahaan kimia multinasional asal Jerman yang berkantor pusat di Ludwigshafen dengan pernyataan pengungkapan bertanggung jawab."
-    }
-  },
-  {
-    "id": "de-beckhoff",
-    "name": "Beckhoff",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://infosys.beckhoff.com/english.php?content=../content/1033/ipc_security/9007202382327691.html&id=",
-    "policy_url": "https://infosys.beckhoff.com/english.php?content=../content/1033/ipc_security/9007202382327691.html&id=",
-    "contact_url": "https://infosys.beckhoff.com/content/1033/ipc_security/4253485067.html",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "infosys.beckhoff.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German industrial automation company headquartered in Verl.",
-      "id": "Perusahaan otomasi industri Jerman yang berkantor pusat di Verl."
-    }
-  },
-  {
-    "id": "de-bitcoin-de",
-    "name": "Bitcoin.de",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.bitcoin.de/en/bug-bounty",
-    "policy_url": "https://www.bitcoin.de/en/bug-bounty",
-    "contact_url": null,
-    "contact_email": "bugs2019@bitcoin.de",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bitcoin.de"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German cryptocurrency exchange with a bug bounty program.",
-      "id": "Bursa kripto Jerman dengan program bug bounty."
-    }
-  },
-  {
-    "id": "de-bmw",
-    "name": "BMW",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.bmwgroup.com/en/general/Security.html",
-    "policy_url": "https://www.bmwgroup.com/en/general/Security.html",
-    "contact_url": null,
-    "contact_email": "report-vulnerabilities@bmwgroup.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "bmwgroup.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German automaker headquartered in Munich with a published security reporting page.",
-      "id": "Produsen mobil Jerman yang berkantor pusat di Munich dengan halaman pelaporan keamanan."
-    }
-  },
-  {
-    "id": "de-bosch",
-    "name": "Bosch",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://psirt.bosch.com/bosch-responsible-disclosure-policy/",
-    "policy_url": "https://psirt.bosch.com/bosch-responsible-disclosure-policy/",
-    "contact_url": "https://psirt.bosch.com/report-a-vulnerability/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "psirt.bosch.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German engineering and technology company headquartered in Gerlingen; listed in diodb as partial safe harbor (unverified).",
-      "id": "Perusahaan teknik dan teknologi Jerman yang berkantor pusat di Gerlingen; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "de-caspar-health-com",
-    "name": "caspar-health.com",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://trust.caspar-health.de/",
-    "policy_url": "https://trust.caspar-health.de/",
-    "contact_url": null,
-    "contact_email": "security@caspar-health.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "caspar-health.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Caspar Health is a Berlin-based digital rehabilitation platform with a responsible disclosure page.",
-      "id": "Caspar Health adalah platform rehabilitasi digital yang berbasis di Berlin dengan halaman pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "de-chip",
-    "name": "CHIP",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.burda-forward.de/en/security/",
-    "policy_url": "https://www.burda-forward.de/en/security/",
-    "contact_url": null,
-    "contact_email": "security@burda-forward.de",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "burda-forward.de"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German media group BurdaForward, operator of chip.de, with a security page for vulnerability reports.",
-      "id": "Grup media Jerman BurdaForward, operator chip.de, dengan halaman keamanan untuk laporan kerentanan."
-    }
-  },
-  {
     "id": "de-xing",
     "name": "XING",
     "country_code": "DE",
@@ -1535,488 +2517,6 @@
     "notes": {
       "en": "Xing is a German social network headquartered in Hamburg that publishes an RFC 2350 security policy.",
       "id": "Xing adalah jejaring sosial asal Jerman yang berkantor pusat di Hamburg dan menerbitkan kebijakan keamanan RFC 2350."
-    }
-  },
-  {
-    "id": "de-deutsche-bank",
-    "name": "Deutsche Bank",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.db.com/legal-resources/responsible-disclosure-process",
-    "policy_url": "https://www.db.com/legal-resources/responsible-disclosure-process",
-    "contact_url": "https://www.db.com/legal-resources/responsible-disclosure-process",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "db.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Deutsche Bank is a German bank that publishes a responsible disclosure process. Listed in diodb as full safe harbor (unverified).",
-      "id": "Deutsche Bank adalah bank Jerman yang menerbitkan proses pengungkapan yang bertanggung jawab dan tercatat sebagai safe harbor penuh di diodb (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "de-domainfactory",
-    "name": "DomainFactory",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://df.eu/whitehat/policy",
-    "policy_url": "https://df.eu/whitehat/policy",
-    "contact_url": null,
-    "contact_email": "security@df.eu",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "df.eu"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "DomainFactory is a German hosting company headquartered in Munich with a whitehat policy page.",
-      "id": "DomainFactory adalah perusahaan hosting asal Jerman yang berkantor pusat di Munich dengan halaman kebijakan whitehat."
-    }
-  },
-  {
-    "id": "de-g-data",
-    "name": "G Data",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.gdata-software.com/vulnerability-disclosure",
-    "policy_url": "https://www.gdata-software.com/vulnerability-disclosure",
-    "contact_url": "https://www.gdatasoftware.com/faq/consumer/submit-a-suspicious-file-app-or-url",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "gdata-software.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "G DATA is a German cybersecurity vendor with a vulnerability disclosure page; listed in diodb as full safe harbor (unverified).",
-      "id": "G DATA adalah vendor keamanan siber asal Jerman dengan halaman pengungkapan kerentanan; tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "de-greenbone",
-    "name": "GreenBone",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.greenbone.net/en/security-response/",
-    "policy_url": "https://www.greenbone.net/en/security-response/",
-    "contact_url": "https://www.greenbone.net/en/contact/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "greenbone.net"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German security software vendor behind the open-source OpenVAS scanner, with a responsible disclosure page.",
-      "id": "Perusahaan perangkat lunak keamanan asal Jerman dengan halaman pengungkapan kerentanan yang bertanggung jawab."
-    }
-  },
-  {
-    "id": "de-helios",
-    "name": "Helios",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.helios-gesundheit.de/bugbounty.html",
-    "policy_url": "https://www.helios-gesundheit.de/bugbounty.html",
-    "contact_url": null,
-    "contact_email": "security@helios-gesundheit.de",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "helios-gesundheit.de"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German hospital group Helios Gesundheit with a dedicated bug bounty page.",
-      "id": "Grup rumah sakit Jerman Helios Gesundheit dengan halaman bug bounty khusus."
-    }
-  },
-  {
-    "id": "de-internetwache",
-    "name": "Internetwache",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://en.internetwache.org/security/",
-    "policy_url": "https://en.internetwache.org/security/",
-    "contact_url": null,
-    "contact_email": "security@internetwache.org",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "en.internetwache.org"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Internetwache is a Berlin-based security research firm with a dedicated security disclosure page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "de-leica-biosystems",
-    "name": "Leica Biosystems",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.leicabiosystems.com/about/product-security/",
-    "policy_url": "https://www.leicabiosystems.com/about/product-security/",
-    "contact_url": "https://www.leicabiosystems.com/about/product-security/",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "leicabiosystems.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Medical device and pathology company headquartered in Nussloch, Germany, with a product security page.",
-      "id": "Perusahaan alat medis dan patologi yang berkantor pusat di Nussloch, Jerman, dengan halaman keamanan produk."
-    }
-  },
-  {
-    "id": "de-mercedes-benz",
-    "name": "Mercedes-Benz",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.mercedes-benz.com/en/whitehat/?owda=misc#coordinated-disclosure-guidlines",
-    "policy_url": "https://www.mercedes-benz.com/en/whitehat/?owda=misc#coordinated-disclosure-guidlines",
-    "contact_url": null,
-    "contact_email": "security@daimler.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "mercedes-benz.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Mercedes-Benz publishes coordinated disclosure guidelines for security researchers on its whitehat page.",
-      "id": "Mercedes-Benz menerbitkan pedoman pengungkapan terkoordinasi bagi peneliti keamanan."
-    }
-  },
-  {
-    "id": "de-nospamproxy",
-    "name": "NoSpamProxy",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/",
-    "policy_url": "https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/",
-    "contact_url": null,
-    "contact_email": "psirt@nospamproxy.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nospamproxy.de"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German email security vendor NoSpamProxy. Listed in diodb as full safe harbor (unverified).",
-      "id": "Vendor keamanan email Jerman NoSpamProxy. Terdaftar di diodb sebagai safe harbor full (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "de-paymill",
-    "name": "Paymill",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.paymill.com/security/",
-    "policy_url": "https://www.paymill.com/security/",
-    "contact_url": null,
-    "contact_email": "security@paymill.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "developers.paymill.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Paymill is a German payment provider publishing developer security standards and a security contact.",
-      "id": "Paymill adalah penyedia pembayaran asal Jerman yang menerbitkan standar keamanan developer dan kontak keamanan."
-    }
-  },
-  {
-    "id": "de-raidboxes",
-    "name": "raidboxes",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://raidboxes.io/vulnerability-disclosure-program/",
-    "policy_url": "https://raidboxes.io/vulnerability-disclosure-program/",
-    "contact_url": null,
-    "contact_email": "security@raidboxes.io",
-    "securitytxt_url": "https://raidboxes.io/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "raidboxes.io"
-    ],
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German managed WordPress hosting company with a vulnerability disclosure program and hall of fame.",
-      "id": "Perusahaan hosting WordPress terkelola asal Jerman dengan program pengungkapan kerentanan dan hall of fame."
-    }
-  },
-  {
-    "id": "de-siemens",
-    "name": "Siemens",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html",
-    "policy_url": "https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html",
-    "contact_url": "https://new.siemens.com/global/en/products/services/cert/vulnerability-process.html#ContactInformation",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "new.siemens.com"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "German industrial and technology conglomerate with a dedicated CERT vulnerability process. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Konglomerat industri dan teknologi Jerman dengan proses kerentanan CERT khusus; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "de-web-de",
-    "name": "WEB.DE",
-    "country_code": "DE",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://bugbounty.web.de/english.html",
-    "policy_url": "https://bugbounty.web.de/english.html",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "web.de"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "WEB.DE's English bug bounty page scopes authenticated web apps processing customer data across WEB.DE, GMX and mail.com as one product, pays impact-dependent amounts to report@bugbounty.web.de under responsible disclosure rules, and contains no safe harbor statement.",
-      "id": "Halaman bug bounty WEB.DE berbahasa Inggris mencakup aplikasi web terautentikasi yang memproses data pelanggan di WEB.DE, GMX dan mail.com sebagai satu produk, membayar jumlah bergantung dampak ke report@bugbounty.web.de berdasarkan aturan responsible disclosure, dan tidak memuat pernyataan safe harbor."
     }
   }
 ]
