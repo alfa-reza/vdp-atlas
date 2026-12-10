@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**615 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (554)](#companies--platforms-554) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
+**616 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (555)](#companies--platforms-555) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
 
 ## National government (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Companies & platforms (554)
+## Companies & platforms (555)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Crypto DEX protocol with a documentation-based bug bounty program.
@@ -763,6 +763,14 @@
   <details><summary>Policy links</summary>
 
   - **Hall of Fame link:** https://www.gitpod.io/security/thanks
+
+  </details>
+
+- [**Globant**](https://www.globant.com/vulnerability-disclosure-policy) · `vulnerabilities@globant.com` · **Safe harbor:** Explicit · EN
+  Globant, an Argentine IT services company, publishes a vulnerability disclosure policy with an email intake at vulnerabilities@globant.com and an explicit authorization statement for good-faith research. In-scope systems include globant.com, Jira, PowerBI and StarMeUp properties.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and we will not recommend or pursue legal action related to your research."
 
   </details>
 

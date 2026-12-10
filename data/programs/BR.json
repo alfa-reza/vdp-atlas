@@ -75,6 +75,44 @@
     }
   },
   {
+    "id": "br-banco-central-do-brasil",
+    "name": "Banco Central do Brasil",
+    "country_code": "BR",
+    "category": "national_government",
+    "official_url": "https://www.bcb.gov.br/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@bcb.gov.br",
+    "securitytxt_url": "https://www.bcb.gov.br/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bcb.gov.br"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Institutional RFC 9116 security.txt of Brazil's central bank, listing security@bcb.gov.br as the contact for vulnerability reports; the file also points to an OpenBugBounty profile. No policy or safe-harbor text is included.",
+      "id": "security.txt RFC 9116 institusional milik bank sentral Brasil, mencantumkan security@bcb.gov.br sebagai kontak laporan kerentanan; berkas itu juga menautkan profil OpenBugBounty. Tidak ada teks kebijakan atau safe harbor di dalamnya."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "br-cais-rnp",
     "name": "CAIS/RNP",
     "country_code": "BR",
@@ -112,6 +150,43 @@
     }
   },
   {
+    "id": "br-caixa-csirt",
+    "name": "CSIRT CAIXA (Caixa Econômica Federal)",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://ri.caixa.gov.br/aviso-de-privacidade/",
+    "policy_url": null,
+    "contact_url": "https://ri.caixa.gov.br/aviso-de-privacidade/",
+    "contact_email": "abuse@caixa.gov.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "caixa.gov.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Caixa's official privacy notice directs anyone who suspects a fake email, message or call in Caixa's name to abuse@caixa.gov.br; the CSIRT CAIXA team is also registered with CERT.br under the same address. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Pemberitahuan privasi resmi Caixa mengarahkan siapa pun yang mencurigai email, pesan, atau panggilan palsu atas nama Caixa ke abuse@caixa.gov.br; tim CSIRT CAIXA juga terdaftar di CERT.br dengan alamat yang sama. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang diterbitkan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "br-cefet-rj",
     "name": "CEFET-RJ",
     "country_code": "BR",
@@ -147,6 +222,44 @@
       "en": "ETIR ticket system; permission first",
       "id": "sistem tiket ETIR; izin dulu"
     }
+  },
+  {
+    "id": "br-claro-brasil-csirt",
+    "name": "Claro Brasil CSIRT",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://www.claro.com.br/seguranca",
+    "policy_url": null,
+    "contact_url": "https://www.claro.com.br/seguranca",
+    "contact_email": "csirt@claro.com.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "claro.com.br"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Claro's security page offers a CSIRT form for reporting suspicious communications sent in Claro's name or compromised devices, and its privacy policy and supplier security rules publish csirt@claro.com.br as the incident contact. No vulnerability disclosure policy or safe-harbor statement is published.",
+      "id": "Halaman keamanan Claro menyediakan formulir CSIRT untuk melaporkan komunikasi mencurigakan atas nama Claro atau perangkat yang terkompromi, dan kebijakan privasi serta aturan keamanan pemasoknya mencantumkan csirt@claro.com.br sebagai kontak insiden. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang diterbitkan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "br-cnj-etir-cnj",
@@ -588,6 +701,45 @@
       "en": "recognition promised; ack ≤5 workdays; verify security.txt live",
       "id": "pengakuan dijanjikan; ack ≤5 hari kerja; verifikasi security.txt live"
     }
+  },
+  {
+    "id": "br-nubank",
+    "name": "Nubank",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://nubank.com.br/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@nubank.com.br",
+    "securitytxt_url": "https://nubank.com.br/.well-known/security.txt",
+    "pgp_key_url": "https://cdn.nubank.com.br/pgp/key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "nubank.com.br"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nubank publishes a PGP-signed security.txt on its own domain with security@nubank.com.br as the contact; the same file points to a Bugcrowd-hosted VDP mailbox and bug bounty. The self-hosted file contains no safe-harbor text.",
+      "id": "Nubank menerbitkan security.txt bertanda tangan PGP di domainnya sendiri dengan security@nubank.com.br sebagai kontak; berkas yang sama menunjuk ke kotak masuk VDP dan bug bounty yang dijalankan Bugcrowd. Berkas yang dihosting sendiri ini tidak memuat teks safe harbor."
+    },
+    "program_type": "passive"
   },
   {
     "id": "br-planton-planton-genius",
@@ -1107,6 +1259,43 @@
     }
   },
   {
+    "id": "br-ufmg-etir",
+    "name": "ETIR-UFMG (Universidade Federal de Minas Gerais)",
+    "country_code": "BR",
+    "category": "university",
+    "official_url": "https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/",
+    "policy_url": null,
+    "contact_url": "https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/",
+    "contact_email": "etir@ufmg.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ufmg.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ETIR-UFMG is the university's cyber incident prevention, treatment and response team. Security incidents on the UFMG network are reported by email to etir@ufmg.br; the service runs on business days from 8:00 to 18:00 with a response deadline of two business days.",
+      "id": "ETIR-UFMG adalah tim pencegahan, penanganan, dan respons insiden siber universitas. Insiden keamanan di jaringan UFMG dilaporkan lewat email ke etir@ufmg.br; layanan berjalan pada hari kerja pukul 8.00-18.00 dengan tenggat respons dua hari kerja."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "br-ufob",
     "name": "UFOB",
     "country_code": "BR",
@@ -1179,6 +1368,44 @@
       "en": "Open to international researchers. no recognition promised; passive-findings channel; incident-notification service explicitly open to the general public; tri@ufrgs.br",
       "id": "Terbuka untuk peneliti internasional. tanpa pengakuan dijanjikan; kanal temuan pasif; layanan notifikasi insiden eksplisit terbuka untuk publik umum; tri@ufrgs.br"
     }
+  },
+  {
+    "id": "br-ufrj-segtic-troti",
+    "name": "UFRJ SegTIC / TROTI (Universidade Federal do Rio de Janeiro)",
+    "country_code": "BR",
+    "category": "university",
+    "official_url": "https://seguranca.tic.ufrj.br/denuncie-um-incidente/",
+    "policy_url": null,
+    "contact_url": "https://www.seguranca.tic.ufrj.br/formulario-para-denuncia-de-incidentes-de-seguranca-da-informacao/",
+    "contact_email": "incidentes@tic.ufrj.br",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ufrj.br"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UFRJ's DivSEG/TROTI incident response team accepts information security incident reports through an online form or by email to incidentes@tic.ufrj.br. The university service catalog says the service is open to any citizen, can be anonymous through the form, and has a 7-business-day deadline.",
+      "id": "Tim respons insiden DivSEG/TROTI UFRJ menerima laporan insiden keamanan informasi melalui formulir daring atau email ke incidentes@tic.ufrj.br. Katalog layanan universitas menyatakan layanan ini terbuka bagi warga mana pun, dapat dilakukan secara anonim lewat formulir, dan memiliki tenggat 7 hari kerja."
+    },
+    "program_type": "passive"
   },
   {
     "id": "br-ufscar-security-txt-universidade-federal-de-s-o-carlos",
@@ -1256,6 +1483,43 @@
     }
   },
   {
+    "id": "br-unicamp-csirt",
+    "name": "CSIRT Unicamp (Universidade Estadual de Campinas)",
+    "country_code": "BR",
+    "category": "university",
+    "official_url": "https://www.security.unicamp.br/contato/",
+    "policy_url": null,
+    "contact_url": "https://www.security.unicamp.br/contato/",
+    "contact_email": "security@unicamp.br",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.security.unicamp.br/wp-content/uploads/security.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "unicamp.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT Unicamp handles security incidents on the university network. Reports go by email to security@unicamp.br or abuse@unicamp.br, by phone (19) 3521-2289 or 3521-2290, or through the PGP key published on the contact page. The incident service is open to the internal and external community on business days.",
+      "id": "CSIRT Unicamp menangani insiden keamanan di jaringan universitas. Laporan dikirim lewat email ke security@unicamp.br atau abuse@unicamp.br, telepon (19) 3521-2289 atau 3521-2290, atau melalui kunci PGP yang diterbitkan di halaman kontak. Layanan insiden terbuka bagi komunitas internal maupun eksternal pada hari kerja."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "br-unifor",
     "name": "Unifor",
     "country_code": "BR",
@@ -1328,6 +1592,44 @@
       "en": "no recognition promised; passive-findings channel; security@usp.br per CERT.br directory; verify the university's own page live before reporting",
       "id": "tanpa pengakuan dijanjikan; kanal temuan pasif; security@usp.br menurut direktori CERT.br; verifikasi halaman universitas sendiri live sebelum melapor"
     }
+  },
+  {
+    "id": "br-vivo-csirt",
+    "name": "CSIRT Vivo (Telefônica Brasil)",
+    "country_code": "BR",
+    "category": "company",
+    "official_url": "https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca",
+    "policy_url": null,
+    "contact_url": "https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca",
+    "contact_email": "csirt.br@telefonica.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vivo.com.br",
+      "telefonica.com.br"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Telefônica Brasil (Vivo) publishes csirt.br@telefonica.com for vulnerability or threat reports affecting Vivo infrastructure. The CSIRT Telefônica/Vivo team is also listed in the CERT.br Brazilian CSIRT registry, with abuse.br@telefonica.com for 24x7 contact. The official page returned HTTP 403 to our fetcher, so safe-harbor status could not be verified.",
+      "id": "Telefônica Brasil (Vivo) mencantumkan csirt.br@telefonica.com untuk laporan kerentanan atau ancaman yang memengaruhi infrastruktur Vivo. Tim CSIRT Telefônica/Vivo juga terdaftar di registri CSIRT Brasil CERT.br, dengan abuse.br@telefonica.com untuk kontak 24x7. Halaman resmi mengembalikan HTTP 403 ke pengambil konten kami, sehingga status safe harbor tidak dapat diverifikasi."
+    },
+    "program_type": "passive"
   },
   {
     "id": "br-vtex",

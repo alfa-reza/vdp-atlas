@@ -37,6 +37,46 @@
     }
   },
   {
+    "id": "ec-cert-radical",
+    "name": "CERT Radical (Grupo Radical)",
+    "country_code": "EC",
+    "category": "company",
+    "official_url": "https://www.gruporadical.com/servicios/cert",
+    "policy_url": "https://www.gruporadical.com/RFC-2350-espanol.pdf",
+    "contact_url": "https://www.gruporadical.com/reporte-incidentes",
+    "contact_email": "info@gruporadical.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.gruporadical.com/publickey_CERT.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "gruporadical.com"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ecuadorian cybersecurity company headquartered in Quito. CERT Radical publishes an RFC 2350 policy, a PGP key and a public incident report form. Its community is described as commercial, public and private institutions, government agencies, critical infrastructure and SMEs, nationally and internationally. No testing authorization or reward is stated.",
+      "id": "Perusahaan keamanan siber Ekuador yang berkantor pusat di Quito. CERT Radical menerbitkan kebijakan RFC 2350, kunci PGP, dan formulir pelaporan insiden yang terbuka untuk publik. Komunitasnya disebut mencakup lembaga komersial, publik dan swasta, instansi pemerintah, infrastruktur kritis, dan UKM, baik nasional maupun internasional. Tidak ada pernyataan otorisasi pengujian atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "ec-ecucert",
     "name": "EcuCERT",
     "country_code": "EC",
@@ -110,6 +150,48 @@
       "en": "no recognition promised; narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing",
       "id": "tanpa pengakuan dijanjikan; perlindungan bersyarat sempit; permission-first; pedoman keamanan digital mensyaratkan persetujuan eksplisit untuk pengujian"
     }
+  },
+  {
+    "id": "ec-prendy",
+    "name": "Prendy (VENDLY S.A.S.)",
+    "country_code": "EC",
+    "category": "company",
+    "official_url": "https://prendy.ec/es/security",
+    "policy_url": "https://prendy.ec/es/security",
+    "contact_url": null,
+    "contact_email": "security@prendy.ec",
+    "securitytxt_url": "https://prendy.ec/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "prendy.ec"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Prendy se compromete a no tomar acciones legales contra investigadores que cumplan estas reglas de divulgación responsable.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No rewards or hall of fame; reports are read, answered, fixed and thanked.",
+      "id": "Tidak ada hadiah atau hall of fame; laporan dibaca, dijawab, diperbaiki, dan diberi ucapan terima kasih."
+    },
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Ecuadorian online fashion retailer operated by VENDLY S.A.S. Publishes a responsible disclosure program (scope: prendy.ec and subdomains, public /api/* endpoints, mobile apps) and an RFC 9116 security.txt. Contact is security@prendy.ec. No rewards or hall of fame, but an explicit no-legal-action commitment for researchers who follow the rules.",
+      "id": "Pengecer mode daring Ekuador yang dioperasikan VENDLY S.A.S. Menerbitkan program pengungkapan bertanggung jawab (lingkup: prendy.ec dan subdomainnya, endpoint publik /api/*, aplikasi seluler) serta security.txt RFC 9116. Kontaknya security@prendy.ec. Tidak ada hadiah atau hall of fame, tetapi ada komitmen tegas untuk tidak menempuh jalur hukum bagi peneliti yang mengikuti aturan."
+    },
+    "program_type": "active"
   },
   {
     "id": "ec-uta",

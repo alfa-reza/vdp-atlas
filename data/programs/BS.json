@@ -1,5 +1,42 @@
 [
   {
+    "id": "bs-caynetic-vpn",
+    "name": "CayneticVPN (Caynetic Ltd.)",
+    "country_code": "BS",
+    "category": "company",
+    "official_url": "https://cayneticvpn.com/responsible-disclosure/",
+    "policy_url": "https://cayneticvpn.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "support@cayneticvpn.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cayneticvpn.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Good-faith reports that stay within these boundaries will not be referred for legal action by Caynetic solely because of the research.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "VPN service built and operated by Caynetic Ltd. in The Bahamas. Its Responsible Disclosure page sets research boundaries, asks for reports at support@cayneticvpn.com and promises no referral for legal action for good-faith reports within those boundaries. No bounty or fixed remediation deadline is promised.",
+      "id": "Layanan VPN yang dibangun dan dioperasikan Caynetic Ltd. di Bahama. Halaman Pengungkapan Bertanggung Jawabnya menetapkan batas penelitian, meminta laporan ke support@cayneticvpn.com, dan menjanjikan tidak akan meneruskan laporan yang beriktikad baik dan sesuai batas tersebut ke jalur hukum. Tidak ada hadiah uang atau tenggat perbaikan yang dijanjikan."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "bs-cirt-bs",
     "name": "CIRT-BS",
     "country_code": "BS",

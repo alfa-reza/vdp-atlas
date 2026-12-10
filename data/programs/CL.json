@@ -78,6 +78,48 @@
     }
   },
   {
+    "id": "cl-fintual",
+    "name": "Fintual",
+    "country_code": "CL",
+    "category": "company",
+    "official_url": "https://fintual.com/security-policy.txt",
+    "policy_url": "https://fintual.com/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "security@fintual.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fintual.cl",
+      "fintual.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "To encourage responsible reporting, we will not take legal actions against you nor ask law enforcement to investigate you as long as you abide by these general rules: do not leak our information, do neither modify nor delete our data, and do not degrade our service.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "USD bounty ranges from the policy: low 100-249, medium 250-999, high 1,000-4,999, critical 5,000-9,999, mission critical 10,000 and beyond.",
+      "id": "Rentang imbalan USD menurut kebijakan: rendah 100-249, sedang 250-999, tinggi 1.000-4.999, kritis 5.000-9.999, sangat kritis 10.000 ke atas."
+    },
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Fintual, a Chilean investment fintech, runs a self-hosted bug bounty described in a plain-text policy at fintual.com. Reports go to security@fintual.com in English or Spanish, and the scope covers fintual.cl, fintual.mx, fintual.com and related domains.",
+      "id": "Fintual, fintech investasi asal Chile, menjalankan bug bounty mandiri yang dijelaskan dalam kebijakan teks biasa di fintual.com. Laporan dikirim ke security@fintual.com dalam bahasa Inggris atau Spanyol, dan cakupannya meliputi fintual.cl, fintual.mx, fintual.com, serta domain terkait."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "cl-ilustre-municipalidad-de-rancagua-ciberseguridad",
     "name": "Ilustre Municipalidad de Rancagua: Ciberseguridad",
     "country_code": "CL",
@@ -150,6 +192,47 @@
       "en": "discretionary acknowledgment with researcher consent; permission-first: good-faith analysis allowed on own accounts/data but no non-litigation promise",
       "id": "pengakuan diskresioner dengan persetujuan peneliti; permission-first: analisis iktikad baik diizinkan dengan akun/data sendiri tetapi tanpa janji non-litigasi"
     }
+  },
+  {
+    "id": "cl-puc",
+    "name": "Pontificia Universidad Católica de Chile (UC)",
+    "country_code": "CL",
+    "category": "university",
+    "official_url": "https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/",
+    "policy_url": "https://ciberseguridad.informatica.uc.cl/",
+    "contact_url": "https://mesadeservicios.uc.cl",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uc.cl"
+    ],
+    "channels": [
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "Reports are filed through the UC service desk with a UC account and the channel is aimed at the university community (students, academics, staff and third parties).",
+      "id": "Laporan diajukan melalui meja layanan UC dengan akun UC dan kanal ini ditujukan untuk komunitas universitas (mahasiswa, akademisi, staf, dan pihak ketiga)."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "The Pontificia Universidad Católica de Chile documents how to report security incidents and vulnerabilities affecting its systems and information. Intake is the Mesa de Servicios portal, reachable by web or phone, and requires a UC account. No testing authorization or reward is stated.",
+      "id": "Pontificia Universidad Católica de Chile mendokumentasikan cara melaporkan insiden dan kerentanan keamanan yang memengaruhi sistem dan informasinya. Kanalnya adalah portal Mesa de Servicios yang dapat diakses lewat web atau telepon dan memerlukan akun UC. Tidak ada pernyataan otorisasi pengujian atau imbalan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "cl-universidad-adolfo-ib-ez-ide-cit-security-txt",

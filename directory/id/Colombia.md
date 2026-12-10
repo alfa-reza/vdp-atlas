@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1)
+**2 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (1)
 
@@ -22,7 +22,15 @@
 
 - [**Bogotá CSIRT Distrital**](https://tic.bogota.gov.co/) (ES) - Struktur baru 2026; kanal izin-dulu; temuan pasif saja.
 
-## Perusahaan & platform (2)
+## Perusahaan & platform (4)
+
+- [**Starkapital**](https://starkapital.com) · `security@starkapital.com` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · ES/EN
+  Fintech Kolombia (kredit kendaraan) di Bogota. Menerbitkan kebijakan pengungkapan kerentanan dan security.txt RFC 9116 yang mengarah ke security@starkapital.com. Halaman kebijakannya ditandai sebagai draf terstruktur yang menunggu tinjauan hukum, tetapi sudah tayang dan menyatakan bahwa riset dengan itikad baik sesuai aturan dianggap sah dan tidak akan diperlakukan sebagai akses menyalahi aturan. Tidak ada hadiah uang; ucapan terima kasih publik ditawarkan setelah perbaikan. Halaman kebijakannya saat ini menyebut dirinya draf terstruktur yang menunggu validasi hukum, jadi komitmen tanpa tindakan hukum dicatat sebagai partial.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Starkapital no iniciará acciones legales contra quien reporte una vulnerabilidad de buena fe y dentro de estas reglas"
+
+  </details>
 
 - [**ZATO I.A SAS**](https://zatoautopilotbot.com/security.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; ack ≤2 hari kerja, update progres ≤15 hari kerja; verifikasi email pelaporan persis live.
@@ -32,11 +40,12 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**CSIRT LumaCloud (Grupo Luma)**](https://lumacloud.co/csirt) (`csirt@lumacloud.co`, ES/EN) - Penyedia keamanan siber dan cloud Kolombia di Bogota yang mengoperasikan CSIRT dengan kebijakan RFC 2350. Insiden atau kerentanan dapat dilaporkan melalui formulir Zoho publik atau csirt@lumacloud.co, 24/7; halaman menyebutkan tidak perlu menjadi pelanggan bila urgensinya menuntut. Tidak ada pernyataan safe harbor atau hadiah.
 - [**SkyFall IT Security**](https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades) (ES) - ⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. Pengakuan hanya bila disepakati sebelumnya; permission-first murni: kebijakan eksplisit menyatakan BUKAN otorisasi pengujian; target ack ≤5 hari kerja.
 
 ## Universitas & institusi (1)

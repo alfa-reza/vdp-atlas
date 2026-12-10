@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**1 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (1)](#universities--institutions-1)
+**2 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (1)
 
@@ -22,7 +22,15 @@
 
 - [**Bogotá CSIRT Distrital**](https://tic.bogota.gov.co/) (ES) - New 2026 structure; permission-first channel; passive findings only.
 
-## Companies & platforms (2)
+## Companies & platforms (4)
+
+- [**Starkapital**](https://starkapital.com) · `security@starkapital.com` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · ES/EN
+  Colombian fintech (vehicle credit) in Bogota. Publishes a vulnerability disclosure policy and an RFC 9116 security.txt pointing to security@starkapital.com. The policy page is labeled a structured draft pending legal review, but it is live and states that good-faith research within its rules is authorized and will not be treated as abusive access. No monetary rewards; public thanks offered after the fix. The policy page currently labels itself a structured draft pending legal validation, so the no-legal-action commitment is recorded as partial.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Starkapital no iniciará acciones legales contra quien reporte una vulnerabilidad de buena fe y dentro de estas reglas"
+
+  </details>
 
 - [**ZATO I.A SAS**](https://zatoautopilotbot.com/security.html) · **Safe harbor:** Explicit · **Recognition:** Letter · ES
   Request written credit; ack ≤2 workdays, progress updates ≤15 workdays; verify exact reporting email live.
@@ -32,11 +40,12 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**CSIRT LumaCloud (Grupo Luma)**](https://lumacloud.co/csirt) (`csirt@lumacloud.co`, ES/EN) - Colombian cybersecurity and cloud provider in Bogota operating a CSIRT with an RFC 2350 policy. Incidents or vulnerabilities can be reported through a public Zoho form or csirt@lumacloud.co, 24/7; the page says you do not need to be a customer when urgency warrants. No safe-harbor authorization or reward is stated.
 - [**SkyFall IT Security**](https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades) (ES) - ⚠️ No testing authorization; written permission first / channel not yet active. Recognition only if agreed beforehand; permission-first pure: policy explicitly states it is NOT a testing authorization; ack target ≤5 workdays.
 
 ## Universities & institutions (1)

@@ -1,5 +1,44 @@
 [
   {
+    "id": "ve-cnc",
+    "name": "CNC (Comisión Nacional de Casinos)",
+    "country_code": "VE",
+    "category": "national_government",
+    "official_url": "https://cnc.gob.ve",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@cnc.gob.ve",
+    "securitytxt_url": "https://cnc.gob.ve/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cnc.gob.ve"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Venezuelan national casinos commission. Its RFC 9116 security.txt names security@cnc.gob.ve, but the Policy, Encryption and Acknowledgements fields all point to the homepage, where no disclosure policy or safe-harbor statement was found. Venezuela is handled as a passive-only country.",
+      "id": "Komisi kasino nasional Venezuela. security.txt RFC 9116-nya mencantumkan security@cnc.gob.ve, tetapi kolom Policy, Encryption, dan Acknowledgements semuanya mengarah ke halaman utama, yang tidak memuat kebijakan pengungkapan atau pernyataan safe harbor. Venezuela ditangani sebagai negara pasif saja."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "ve-vencert",
     "name": "VenCERT",
     "country_code": "VE",

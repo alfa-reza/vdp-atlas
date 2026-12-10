@@ -74,6 +74,46 @@
     }
   },
   {
+    "id": "co-lumacloud-csirt",
+    "name": "CSIRT LumaCloud (Grupo Luma)",
+    "country_code": "CO",
+    "category": "company",
+    "official_url": "https://lumacloud.co/csirt",
+    "policy_url": "https://lumacloud.co/csirt/rfc-2350",
+    "contact_url": "https://forms.zohopublic.com/lumasas/form/ReportarIncidente/formperma/nc_7REjF1UvcGo_QcqOH9F7lkXiFMCh0vkoxn1BRN6k",
+    "contact_email": "csirt@lumacloud.co",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lumacloud.co"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Colombian cybersecurity and cloud provider in Bogota operating a CSIRT with an RFC 2350 policy. Incidents or vulnerabilities can be reported through a public Zoho form or csirt@lumacloud.co, 24/7; the page says you do not need to be a customer when urgency warrants. No safe-harbor authorization or reward is stated.",
+      "id": "Penyedia keamanan siber dan cloud Kolombia di Bogota yang mengoperasikan CSIRT dengan kebijakan RFC 2350. Insiden atau kerentanan dapat dilaporkan melalui formulir Zoho publik atau csirt@lumacloud.co, 24/7; halaman menyebutkan tidak perlu menjadi pelanggan bila urgensinya menuntut. Tidak ada pernyataan safe harbor atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "co-skyfall-it-security",
     "name": "SkyFall IT Security",
     "country_code": "CO",
@@ -109,6 +149,45 @@
       "en": "⚠️ No testing authorization; written permission first / channel not yet active. recognition only if agreed beforehand; permission-first pure: policy explicitly states it is NOT a testing authorization; ack target ≤5 workdays",
       "id": "⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. pengakuan hanya bila disepakati sebelumnya; permission-first murni: kebijakan eksplisit menyatakan BUKAN otorisasi pengujian; target ack ≤5 hari kerja"
     }
+  },
+  {
+    "id": "co-starkapital",
+    "name": "Starkapital",
+    "country_code": "CO",
+    "category": "company",
+    "official_url": "https://starkapital.com",
+    "policy_url": "https://starkapital.com/legal/divulgacion-de-vulnerabilidades/",
+    "contact_url": null,
+    "contact_email": "security@starkapital.com",
+    "securitytxt_url": "https://starkapital.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "starkapital.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Starkapital no iniciará acciones legales contra quien reporte una vulnerabilidad de buena fe y dentro de estas reglas",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Colombian fintech (vehicle credit) in Bogota. Publishes a vulnerability disclosure policy and an RFC 9116 security.txt pointing to security@starkapital.com. The policy page is labeled a structured draft pending legal review, but it is live and states that good-faith research within its rules is authorized and will not be treated as abusive access. No monetary rewards; public thanks offered after the fix. The policy page currently labels itself a structured draft pending legal validation, so the no-legal-action commitment is recorded as partial.",
+      "id": "Fintech Kolombia (kredit kendaraan) di Bogota. Menerbitkan kebijakan pengungkapan kerentanan dan security.txt RFC 9116 yang mengarah ke security@starkapital.com. Halaman kebijakannya ditandai sebagai draf terstruktur yang menunggu tinjauan hukum, tetapi sudah tayang dan menyatakan bahwa riset dengan itikad baik sesuai aturan dianggap sah dan tidak akan diperlakukan sebagai akses menyalahi aturan. Tidak ada hadiah uang; ucapan terima kasih publik ditawarkan setelah perbaikan. Halaman kebijakannya saat ini menyebut dirinya draf terstruktur yang menunggu validasi hukum, jadi komitmen tanpa tindakan hukum dicatat sebagai partial."
+    },
+    "program_type": "active"
   },
   {
     "id": "co-unad-csirt-acad-mico-universidad-nacional-abierta-y-a-distancia",

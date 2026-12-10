@@ -1,5 +1,45 @@
 [
   {
+    "id": "pe-axus-advisory-group",
+    "name": "Axus Advisory Group - CyberSOC CSIRT",
+    "country_code": "PE",
+    "category": "company",
+    "official_url": "https://www.axusadvisorygroup.com/reportar-un-incidente/",
+    "policy_url": "https://www.axusadvisorygroup.com/politica-de-seguridad-de-la-informacion/",
+    "contact_url": "https://www.axusadvisorygroup.com/reportar-un-incidente/",
+    "contact_email": "soc@axus.tech",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "axusadvisorygroup.com",
+      "axus.tech"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Peruvian cybersecurity consultancy in Miraflores, Lima, operating a CyberSOC CSIRT. Offers a public incident reporting form and a 24x7 CSIRT mailbox, soc@axus.tech, with a PGP key (KeyID 0x0ab2485b) and encrypted mail accepted at support@axus.tech. No testing authorization or reward is stated on the official pages.",
+      "id": "Konsultan keamanan siber Peru di Miraflores, Lima, yang mengoperasikan CyberSOC CSIRT. Menyediakan formulir pelaporan insiden publik dan kotak surat CSIRT 24x7, soc@axus.tech, dengan kunci PGP (KeyID 0x0ab2485b) dan menerima surel terenkripsi di support@axus.tech. Tidak ada otorisasi pengujian atau hadiah yang dinyatakan di halaman resmi."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "pe-cnsd",
     "name": "CNSD",
     "country_code": "PE",
@@ -111,6 +151,87 @@
     }
   },
   {
+    "id": "pe-la-tinka",
+    "name": "La Tinka",
+    "country_code": "PE",
+    "category": "company",
+    "official_url": "https://blog.latinka.com.pe/politica-de-divulgacion/",
+    "policy_url": "https://blog.latinka.com.pe/politica-de-divulgacion/",
+    "contact_url": null,
+    "contact_email": "seguridadincidencias@latinka.com.pe",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "latinka.com.pe"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Peruvian lottery and sports betting operator (La Tinka S.A.). Its responsible disclosure policy follows World Lottery Association guidance and asks researchers to email findings to seguridadincidencias@latinka.com.pe. The page warns that abusing a vulnerability or informing third parties can lead to legal action; it does not authorize testing. It does guarantee that no attempt will be made to identify an anonymous reporter who neither exploited the vulnerability nor disclosed it to third parties. Recognition is discretionary.",
+      "id": "Operator lotere dan taruhan olahraga Peru (La Tinka S.A.). Kebijakan pengungkapan bertanggung jawabnya mengikuti panduan World Lottery Association dan meminta peneliti mengirim temuan ke seguridadincidencias@latinka.com.pe. Halaman memperingatkan bahwa menyalahgunakan kerentanan atau memberi tahu pihak ketiga dapat berujung tindakan hukum; tidak ada otorisasi pengujian. Namun dijamin tidak akan ada upaya mengidentifikasi pelapor anonim yang tidak mengeksploitasi kerentanan dan tidak mengungkapkannya ke pihak ketiga. Pengakuan bersifat diskresioner."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "pe-lotowow",
+    "name": "LOTOWOW.COM (MOHIO LATAM S.A.C.)",
+    "country_code": "PE",
+    "category": "company",
+    "official_url": "https://lotowow.com",
+    "policy_url": "https://www.lotowow.com/static/uploads/avales/docs/politica-vulnerabilidades.pdf",
+    "contact_url": null,
+    "contact_email": "administration@fichadorada.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lotowow.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "La presente Política no constituye, por sí sola, una autorización general para acceder, penetrar, escanear, alterar, interferir o probar activamente sistemas de LOTOWOW.COM o de terceros. Toda prueba activa requiere autorización previa, expresa, específica y documentada.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No automatic right to an economic reward, prize or compensation; recognition is discretionary.",
+      "id": "Tidak ada hak otomatis atas hadiah ekonomi, hadiah, atau kompensasi; pengakuan bersifat diskresioner."
+    },
+    "languages": [
+      "ES"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Active testing requires prior, express, specific and documented authorization from LOTOWOW.COM.",
+      "id": "Pengujian aktif memerlukan otorisasi sebelumnya yang tegas, spesifik, dan terdokumentasi dari LOTOWOW.COM."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Peruvian online lottery run by MOHIO LATAM S.A.C. in Lima. Its approved policy (v1.1, 3 Sep 2026) accepts vulnerability reports by email but explicitly does not authorize active testing without prior written permission. Reports go to administration@fichadorada.com, a channel operated by technology provider FICHA DORADA EAS in Ciudad del Este, Paraguay. No reward program; recognition is discretionary.",
+      "id": "Lotere daring Peru yang dijalankan MOHIO LATAM S.A.C. di Lima. Kebijakannya yang disahkan (v1.1, 3 Sep 2026) menerima laporan kerentanan lewat surel tetapi secara tegas tidak mengizinkan pengujian aktif tanpa izin tertulis sebelumnya. Laporan dikirim ke administration@fichadorada.com, kanal yang dioperasikan penyedia teknologi FICHA DORADA EAS di Ciudad del Este, Paraguay. Tidak ada program hadiah; pengakuan bersifat diskresioner."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "pe-piloto",
     "name": "Piloto",
     "country_code": "PE",
@@ -146,5 +267,46 @@
       "en": "Hall of Fame; response <72h promised, but safe harbor and exact channel unconfirmed in writing; permission-first: confirm both before active testing; clinical data, minimal PoC only",
       "id": "Hall of Fame; respons <72 jam dijanjikan, tetapi safe harbor dan kanal persis belum terkonfirmasi tertulis; permission-first: konfirmasi keduanya sebelum pengujian aktif; data klinis, PoC minimal saja"
     }
+  },
+  {
+    "id": "pe-verisure",
+    "name": "Verisure Perú",
+    "country_code": "PE",
+    "category": "company",
+    "official_url": "https://www.verisure.pe/responsible-disclosure-policy",
+    "policy_url": "https://www.verisure.pe/responsible-disclosure-policy",
+    "contact_url": "https://www.verisure.pe/responsible-disclosure-policy",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "verisure.pe",
+      "verisure.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "En virtud de esta Política, Verisure no emprenderá acciones legales contra los denunciantes que descubran y revelen Vulnerabilidades de seguridad de buena fe.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "Verisure does not offer economic rewards for disclosing security vulnerabilities.",
+      "id": "Verisure tidak menawarkan hadiah ekonomi untuk pengungkapan kerentanan keamanan."
+    },
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Peru page of Verisure's responsible disclosure policy for its alarm products and systems. Reports are submitted through a form; Verisure promises a no-legal-action stance for good-faith reporters and says it will acknowledge reports within 30 days and give fortnightly updates. No economic rewards.",
+      "id": "Halaman Peru dari kebijakan pengungkapan bertanggung jawab Verisure untuk produk dan sistem alarmnya. Laporan dikirim melalui formulir; Verisure menjanjikan tidak menempuh jalur hukum bagi pelapor beritikad baik dan menyatakan akan mengonfirmasi laporan dalam 30 hari serta memberi pembaruan dua mingguan. Tidak ada hadiah ekonomi."
+    },
+    "program_type": "active"
   }
 ]

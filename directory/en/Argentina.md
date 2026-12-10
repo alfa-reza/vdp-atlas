@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **10 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (1)](#universities--institutions-1)
+**6 active VDPs/bounties** · **12 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (2)
 
@@ -30,7 +30,7 @@
 - [**Entre Ríos - Dirección General de Informática**](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) (ES) - Provincial, internally oriented; permission-first.
 - [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES) - ⚠️ Testing prohibited; channel not yet active. Program is not yet active (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test.
 
-## Companies & platforms (6)
+## Companies & platforms (9)
 
 - [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Explicit · **Recognition:** Letter · ES
   Request written credit; multi-tenant billing/CRM SaaS with security.txt; check security.txt live for SLA/recognition.
@@ -48,19 +48,29 @@
 
   </details>
 
+- [**RENOVA SA (Grupo Viterra)**](https://renova.com.ar/) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · ES
+  RENOVA SA publishes its own responsible disclosure document as a PDF and routes submissions to a Zerocopter-hosted form. The policy commits to legal non-action when its guidelines are followed, allows anonymous reports, and offers public credit as a collaborator.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Nos comprometemos a no iniciar acciones legales si al momento de reportar las posibles vulnerabilidades se siguen estrictamente los lineamientos aquí expuestos, siempre en cumplimiento de la normativa aplicable."
+
+  </details>
+
 - [**Tech del Fuego**](https://www.techdelfuego.com/legal/divulgacion/) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES
   Public recognition with consent; non-prosecution guarantee; ack ≤5 workdays.
 
 - [**Vanthal**](https://vanthal.com/seguridad/divulgacion) · `contacto@vanthal.com` · **Safe harbor:** Unknown · ES/EN
   Argentine business management platform for SMEs with a Spanish-language disclosure page. Listed in diodb as full safe harbor (unverified)
 
-### Passive reporting channels (2)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Boldt / B-Gaming**](https://www.boldt.com.ar/category/uncategorised/) (ES) - ⚠️ Testing prohibited; passive/incidental findings only. Passive findings only: vulnerability scanning explicitly out of scope, explicitly no economic reward; provincial lottery-systems operator; do not test actively.
 - [**CSIRT Córdoba**](https://csirtcordoba.ar/) (ES) - Public email not found; permission-first channel.
+- [**Flybondi**](https://flybondi.com) (`engineering-security@flybondi.com`, ES/EN) - Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live.
+- [**Lemon Cash**](https://lemon.me) (`cybersecuri@lemon.me`, EN) - Lemon Cash, an Argentine crypto wallet, publishes an institutional security.txt with an email contact and asks researchers to use the exclusive subject BugBounty. The file has no Policy or safe-harbor clause, so no testing authorization is claimed.
 
 ## Universities & institutions (1)
 

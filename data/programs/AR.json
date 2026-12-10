@@ -370,6 +370,45 @@
     }
   },
   {
+    "id": "ar-flybondi",
+    "name": "Flybondi",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://flybondi.com",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "engineering-security@flybondi.com",
+    "securitytxt_url": "https://flybondi.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flybondi.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live.",
+      "id": "Berkas RFC 9116 institusional di /.well-known/security.txt dengan kontak keamanan engineering yang nyata dan bahasa pilihan es, en. Tidak ditemukan halaman kebijakan publik. Kolom Expires (2025-12-02) sudah lewat sehingga berkasnya kedaluwarsa, tetapi masih disajikan secara langsung."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "ar-invgate",
     "name": "InvGate",
     "country_code": "AR",
@@ -406,6 +445,44 @@
       "en": "product-changelog credit; demo account provided; verify triage SLA live",
       "id": "kredit changelog produk; akun demo disediakan; verifikasi SLA triase live"
     }
+  },
+  {
+    "id": "ar-lemon",
+    "name": "Lemon Cash",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://lemon.me",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cybersecuri@lemon.me",
+    "securitytxt_url": "https://lemon.me/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lemon.me"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lemon Cash, an Argentine crypto wallet, publishes an institutional security.txt with an email contact and asks researchers to use the exclusive subject BugBounty. The file has no Policy or safe-harbor clause, so no testing authorization is claimed.",
+      "id": "Lemon Cash, dompet kripto Argentina, menerbitkan security.txt institusional dengan kontak email dan meminta periset memakai subjek khusus BugBounty. Berkas ini tidak memuat klausa Policy atau safe harbor, jadi tidak ada klaim otorisasi pengujian."
+    },
+    "program_type": "passive"
   },
   {
     "id": "ar-mendoza-province",
@@ -483,6 +560,44 @@
       "en": "Official security policy with response SLAs and multiple recognition forms, but no explicit legal safe harbor clause.",
       "id": "Kebijakan keamanan resmi dengan SLA respons dan berbagai bentuk pengakuan, tetapi tanpa klausul safe harbor hukum eksplisit."
     }
+  },
+  {
+    "id": "ar-renova",
+    "name": "RENOVA SA (Grupo Viterra)",
+    "country_code": "AR",
+    "category": "company",
+    "official_url": "https://renova.com.ar/",
+    "policy_url": "https://renova.com.ar/assets/files/document-es.pdf",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "renova.com.ar"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Nos comprometemos a no iniciar acciones legales si al momento de reportar las posibles vulnerabilidades se siguen estrictamente los lineamientos aquí expuestos, siempre en cumplimiento de la normativa aplicable.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RENOVA SA publishes its own responsible disclosure document as a PDF and routes submissions to a Zerocopter-hosted form. The policy commits to legal non-action when its guidelines are followed, allows anonymous reports, and offers public credit as a collaborator.",
+      "id": "RENOVA SA menerbitkan dokumen pengungkapan bertanggung jawab miliknya sendiri dalam bentuk PDF dan mengarahkan pengiriman ke formulir yang dihosting Zerocopter. Kebijakan ini berjanji tidak menempuh jalur hukum bila panduannya dipatuhi, mengizinkan laporan anonim, dan menawarkan kredit publik sebagai kolaborator."
+    },
+    "program_type": "active"
   },
   {
     "id": "ar-tech-del-fuego",

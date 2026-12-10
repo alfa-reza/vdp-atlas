@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ni-mific-ministerio-de-fomento-industria-y-comercio",
+    "name": "MIFIC (Ministerio de Fomento, Industria y Comercio)",
+    "country_code": "NI",
+    "category": "national_government",
+    "official_url": "https://mific.gob.ni",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "informatica@mific.gob.ni",
+    "securitytxt_url": "https://mific.gob.ni/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mific.gob.ni"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nicaraguan government ministry that publishes an RFC 9116 security.txt with a direct security contact (email and phone). No disclosure policy or safe harbor text is published.",
+      "id": "Kementerian pemerintah Nikaragua yang menerbitkan security.txt RFC 9116 dengan kontak keamanan langsung (email dan telepon). Tidak ada kebijakan pengungkapan atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  }
+]

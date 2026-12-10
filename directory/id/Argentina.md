@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (1)](#universitas--institusi-1)
+**6 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (2)
 
@@ -30,7 +30,7 @@
 - [**Entre Ríos - Dirección General de Informática**](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) (ES) - Tanpa pengakuan dijanjikan; provinsi, berorientasi internal; permission-first.
 - [**Mendoza Province**](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) (ES) - ⚠️ Pengujian dilarang; kanal belum aktif. Program belum aktif (~13 Des 2026) dan kanal pelaporan publik (formulir, email, maupun security.txt) belum tersedia; jangan uji.
 
-## Perusahaan & platform (6)
+## Perusahaan & platform (9)
 
 - [**Cobratia**](https://cobratia.com/seguridad/) · **Safe harbor:** Eksplisit · **Pengakuan:** Surat apresiasi · ES
   Minta kredit tertulis; SaaS penagihan/CRM multi-tenant dengan security.txt; periksa security.txt live untuk SLA/pengakuan.
@@ -48,19 +48,29 @@
 
   </details>
 
+- [**RENOVA SA (Grupo Viterra)**](https://renova.com.ar/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · ES
+  RENOVA SA menerbitkan dokumen pengungkapan bertanggung jawab miliknya sendiri dalam bentuk PDF dan mengarahkan pengiriman ke formulir yang dihosting Zerocopter. Kebijakan ini berjanji tidak menempuh jalur hukum bila panduannya dipatuhi, mengizinkan laporan anonim, dan menawarkan kredit publik sebagai kolaborator.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Nos comprometemos a no iniciar acciones legales si al momento de reportar las posibles vulnerabilidades se siguen estrictamente los lineamientos aquí expuestos, siempre en cumplimiento de la normativa aplicable."
+
+  </details>
+
 - [**Tech del Fuego**](https://www.techdelfuego.com/legal/divulgacion/) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES
   Pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja.
 
 - [**Vanthal**](https://vanthal.com/seguridad/divulgacion) · `contacto@vanthal.com` · **Safe harbor:** Belum diketahui · ES/EN
   Platform manajemen bisnis Argentina untuk UKM dengan halaman pengungkapan berbahasa Spanyol. Terdaftar di diodb sebagai full safe harbor (belum terverifikasi)
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Boldt / B-Gaming**](https://www.boldt.com.ar/category/uncategorised/) (ES) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Tanpa pengakuan dijanjikan; temuan pasif saja: pemindaian kerentanan eksplisit di luar scope, eksplisit tanpa reward ekonomi; operator sistem lotere provinsi; jangan uji aktif.
 - [**CSIRT Córdoba**](https://csirtcordoba.ar/) (ES) - Email publik belum ditemukan; kanal izin-dulu.
+- [**Flybondi**](https://flybondi.com) (`engineering-security@flybondi.com`, ES/EN) - Berkas RFC 9116 institusional di /.well-known/security.txt dengan kontak keamanan engineering yang nyata dan bahasa pilihan es, en. Tidak ditemukan halaman kebijakan publik. Kolom Expires (2025-12-02) sudah lewat sehingga berkasnya kedaluwarsa, tetapi masih disajikan secara langsung.
+- [**Lemon Cash**](https://lemon.me) (`cybersecuri@lemon.me`, EN) - Lemon Cash, dompet kripto Argentina, menerbitkan security.txt institusional dengan kontak email dan meminta periset memakai subjek khusus BugBounty. Berkas ini tidak memuat klausa Policy atau safe harbor, jadi tidak ada klaim otorisasi pengujian.
 
 ## Universitas & institusi (1)
 

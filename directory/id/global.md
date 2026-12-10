@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**615 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (554)](#perusahaan--platform-554) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68)
+**616 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (555)](#perusahaan--platform-555) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68)
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Perusahaan & platform (554)
+## Perusahaan & platform (555)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Protokol DEX kripto asal Amerika Serikat dengan program bug bounty di halaman dokumentasi.
@@ -763,6 +763,14 @@
   <details><summary>Tautan kebijakan</summary>
 
   - **Tautan Hall of Fame:** https://www.gitpod.io/security/thanks
+
+  </details>
+
+- [**Globant**](https://www.globant.com/vulnerability-disclosure-policy) · `vulnerabilities@globant.com` · **Safe harbor:** Eksplisit · EN
+  Globant, perusahaan layanan TI Argentina, menerbitkan kebijakan pengungkapan kerentanan dengan kanal email vulnerabilities@globant.com dan pernyataan otorisasi eksplisit untuk riset yang dilakukan dengan itikad baik. Sistem dalam cakupan mencakup globant.com, Jira, PowerBI, dan properti StarMeUp.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this policy during your security research, we will consider your research to be authorized, we will work with you to understand and resolve the issue quickly, and we will not recommend or pursue legal action related to your research."
 
   </details>
 

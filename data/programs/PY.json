@@ -72,5 +72,47 @@
       "en": "no recognition promised; permission-first: report invitation only, no safe harbor/HoF/SLA promised",
       "id": "tanpa pengakuan dijanjikan; permission-first: hanya undangan melapor, tanpa safe harbor/HoF/SLA dijanjikan"
     }
+  },
+  {
+    "id": "py-nova-labs",
+    "name": "Nova Labs",
+    "country_code": "PY",
+    "category": "company",
+    "official_url": "https://www.novalabs.com.py/confianza/divulgacion-vulnerabilidades",
+    "policy_url": "https://www.novalabs.com.py/confianza/divulgacion-vulnerabilidades",
+    "contact_url": null,
+    "contact_email": "contacto@novalabs.com.py",
+    "securitytxt_url": "https://www.novalabs.com.py/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "novalabs.com.py"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "The channel is not a reward program.",
+      "id": "Kanal ini bukan program hadiah."
+    },
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Paraguayan AI and software company in Asuncion. Publishes a good-faith vulnerability reporting channel with an RFC 9116 security.txt. The page states it is neither a reward program nor an authorization to access information or systems, so there is no safe-harbor grant.",
+      "id": "Perusahaan AI dan perangkat lunak Paraguay di Asuncion. Menerbitkan kanal pelaporan kerentanan dengan itikad baik beserta security.txt RFC 9116. Halaman menyatakan kanal ini bukan program hadiah dan bukan otorisasi untuk mengakses informasi atau sistem, sehingga tidak ada pemberian safe harbor."
+    },
+    "program_type": "passive"
   }
 ]

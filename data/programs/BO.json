@@ -74,5 +74,43 @@
       "en": "GADSC Santa Cruz security portal with defined scope, HoF, and written constancia, but no written safe harbor clause.",
       "id": "Portal keamanan GADSC Santa Cruz dengan cakupan terdefinisi, HoF, dan constancia tertulis, tetapi tanpa klausul safe harbor tertulis."
     }
+  },
+  {
+    "id": "bo-senamhi",
+    "name": "SENAMHI (Servicio Nacional de Meteorología e Hidrología)",
+    "country_code": "BO",
+    "category": "national_government",
+    "official_url": "https://senamhi.gob.bo",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "dirmethi@senamhi.gob.bo",
+    "securitytxt_url": "https://senamhi.gob.bo/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "senamhi.gob.bo"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bolivian national meteorology and hydrology service. Publishes an RFC 9116 security.txt at the site root naming dirmethi@senamhi.gob.bo, but the Policy URL it references (https://www.senamhi.gob.bo/politica-seguridad) returns 404, so no policy or safe-harbor text could be read.",
+      "id": "Layanan meteorologi dan hidrologi nasional Bolivia. Menerbitkan security.txt RFC 9116 di akar situs dengan kontak dirmethi@senamhi.gob.bo, tetapi URL kebijakan yang dirujuk (https://www.senamhi.gob.bo/politica-seguridad) mengembalikan 404, sehingga teks kebijakan atau safe harbor tidak dapat dibaca."
+    },
+    "program_type": "passive"
   }
 ]

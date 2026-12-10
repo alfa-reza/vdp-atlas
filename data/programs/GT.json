@@ -1,0 +1,40 @@
+[
+  {
+    "id": "gt-cert-gt",
+    "name": "cert.gt (Devel Group / DSOC-CERT)",
+    "country_code": "GT",
+    "category": "national_government",
+    "official_url": "https://cert.gt",
+    "policy_url": null,
+    "contact_url": "https://cert.gt/reportar",
+    "contact_email": "incidentes@cert.gt",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.gt"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Private, community-run CERT for Guatemala operated by Devel Group (its DSOC-CERT has been a FIRST member since 2021). Public incident report form and email, free and without an account. It states it is not the governmental CSIRT-GT. No disclosure policy or safe harbor is published yet.",
+      "id": "CERT swasta berbasis komunitas untuk Guatemala yang dijalankan oleh Devel Group (DSOC-CERT-nya menjadi anggota FIRST sejak 2021). Tersedia formulir pelaporan insiden publik dan email, gratis dan tanpa akun. Situs ini menyatakan bukan CSIRT-GT milik pemerintah. Kebijakan pengungkapan dan safe harbor belum dipublikasikan."
+    },
+    "program_type": "passive"
+  }
+]

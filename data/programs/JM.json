@@ -35,5 +35,155 @@
       "en": "No recognition promised; passive-findings channel; national vulnerability-disclosure portal under development, no safe harbor published.",
       "id": "Tanpa pengakuan dijanjikan; kanal temuan pasif; portal pengungkapan kerentanan nasional masih dalam pengembangan, tanpa safe harbor tertulis."
     }
+  },
+  {
+    "id": "jm-ministry-of-health-and-wellness",
+    "name": "Ministry of Health and Wellness Jamaica",
+    "country_code": "JM",
+    "category": "national_government",
+    "official_url": "https://prep.moh.gov.jm/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "system-admin@moh.gov.jm",
+    "securitytxt_url": "https://prep.moh.gov.jm/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "moh.gov.jm"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jamaica's health ministry publishes the same security.txt on several hosts (prep, webmail and situ-inventory under moh.gov.jm). It names system-admin@moh.gov.jm and prefers en-JM, en-GB and en. No policy or safe harbor text is included.",
+      "id": "Kementerian Kesehatan Jamaika menerbitkan security.txt yang sama di beberapa host (prep, webmail, dan situ-inventory di bawah moh.gov.jm). Kontaknya system-admin@moh.gov.jm dengan bahasa utama en-JM, en-GB, dan en. Tidak ada teks kebijakan atau safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "jm-next-step-digital-solutions",
+    "name": "Next Step Digital Solutions (NSDS)",
+    "country_code": "JM",
+    "category": "company",
+    "official_url": "https://www.trynextstep.com/responsible-disclosure/",
+    "policy_url": "https://www.trynextstep.com/responsible-disclosure/",
+    "contact_url": null,
+    "contact_email": "service@trynextstep.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "trynextstep.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will acknowledge reports promptly and will not pursue action against researchers acting in good faith.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Software company headquartered in Kingston, Jamaica, with offices in Morant Bay and Guyana. Researchers should email service@trynextstep.com with enough detail to reproduce the issue. No reward or recognition scheme is stated.",
+      "id": "Perusahaan perangkat lunak yang berpusat di Kingston, Jamaika, dengan kantor di Morant Bay dan Guyana. Peneliti diminta mengirim email ke service@trynextstep.com dengan rincian yang cukup untuk mereproduksi masalah. Tidak ada skema hadiah atau penghargaan yang disebutkan."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "jm-northern-caribbean-university",
+    "name": "Northern Caribbean University (NCU)",
+    "country_code": "JM",
+    "category": "university",
+    "official_url": "https://ncu.edu.jm/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "techsupport@ncu.edu.jm",
+    "securitytxt_url": "https://ncu.edu.jm/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ncu.edu.jm"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "University in Mandeville, Jamaica. It publishes an RFC 9116 security.txt with the technical support address techsupport@ncu.edu.jm and an expiry in 2028. The file names no policy, scope or safe harbor.",
+      "id": "Universitas di Mandeville, Jamaika. Universitas ini menerbitkan security.txt sesuai RFC 9116 dengan alamat dukungan teknis techsupport@ncu.edu.jm dan masa berlaku hingga 2028. Berkas tersebut tidak menyebut kebijakan, cakupan, atau safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "jm-vortex-technologies",
+    "name": "Vortex Technologies Limited",
+    "country_code": "JM",
+    "category": "company",
+    "official_url": "https://vtechs.com.jm/security-policy.html",
+    "policy_url": "https://vtechs.com.jm/security-policy.html",
+    "contact_url": null,
+    "contact_email": "info@vtechs.com.jm",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "vtechs.com.jm"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who follow this responsible disclosure process in good faith.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jamaican software company. Its Security Policy includes a Responsible Disclosure section: reports go by email to info@vtechs.com.jm, acknowledgements are promised within 3 business days, and public credit is offered if the researcher wishes. No bounty is mentioned.",
+      "id": "Perusahaan perangkat lunak Jamaika. Kebijakan Keamanannya memuat bagian Pengungkapan Bertanggung Jawab: laporan dikirim lewat email ke info@vtechs.com.jm, tanda terima dijanjikan dalam 3 hari kerja, dan kredit publik diberikan bila peneliti menghendakinya. Tidak ada hadiah uang."
+    },
+    "program_type": "active"
   }
 ]

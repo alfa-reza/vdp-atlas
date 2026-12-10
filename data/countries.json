@@ -204,6 +204,12 @@
     "name_id": "Kosta Rika"
   },
   {
+    "country_code": "CU",
+    "slug": "Cuba",
+    "name_en": "Cuba",
+    "name_id": "Kuba"
+  },
+  {
     "country_code": "CV",
     "slug": "Cabo-Verde",
     "name_en": "Cabo Verde",
@@ -352,6 +358,12 @@
     "slug": "Greece",
     "name_en": "Greece",
     "name_id": "Yunani"
+  },
+  {
+    "country_code": "GT",
+    "slug": "Guatemala",
+    "name_en": "Guatemala",
+    "name_id": "Guatemala"
   },
   {
     "country_code": "GY",
@@ -658,6 +670,12 @@
     "slug": "Nigeria",
     "name_en": "Nigeria",
     "name_id": "Nigeria"
+  },
+  {
+    "country_code": "NI",
+    "slug": "Nicaragua",
+    "name_en": "Nicaragua",
+    "name_id": "Nikaragua"
   },
   {
     "country_code": "NL",

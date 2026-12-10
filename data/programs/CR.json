@@ -37,6 +37,45 @@
     }
   },
   {
+    "id": "cr-csirt-ice-instituto-costarricense-de-electricidad",
+    "name": "CSIRT-ICE (Instituto Costarricense de Electricidad)",
+    "country_code": "CR",
+    "category": "national_government",
+    "official_url": "https://www.grupoice.com/wps/portal/ICE/Transparencia/ciberseguridad",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@ice.go.cr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grupoice.com",
+      "ice.go.cr"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Costa Rica's state-owned electricity and telecommunications company, with a 24/7 incident contact (csirt@ice.go.cr; slico@ice.go.cr outside office hours), an inline PGP key and an RFC 2350 profile. No safe harbor or reward is stated.",
+      "id": "CSIRT perusahaan listrik dan telekomunikasi milik negara Kosta Rika, dengan kontak insiden 24/7 (csirt@ice.go.cr; slico@ice.go.cr di luar jam kerja), kunci PGP dan profil RFC 2350. Tidak ada pernyataan safe harbor atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "cr-ucr",
     "name": "UCR",
     "country_code": "CR",

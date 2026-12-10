@@ -1,5 +1,82 @@
 [
   {
+    "id": "do-bctech",
+    "name": "BCTech SRL",
+    "country_code": "DO",
+    "category": "company",
+    "official_url": "https://bctech.com.do/seguridad/",
+    "policy_url": "https://bctech.com.do/seguridad/",
+    "contact_url": null,
+    "contact_email": "informacion@bctech.com.do",
+    "securitytxt_url": "https://bctech.com.do/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bctech.com.do"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "No emprender acciones legales contra investigadores que actúen de buena fe y conforme a esta política.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IT infrastructure and cybersecurity provider in Santo Domingo, operating since 2019. Its responsible disclosure policy covers bctech.com.do and subdomains, asks for reports at informacion@bctech.com.do, promises acknowledgement within 5 business days and offers recognition. The security.txt at the standard location points back to the policy.",
+      "id": "Penyedia infrastruktur TI dan keamanan siber di Santo Domingo yang beroperasi sejak 2019. Kebijakan pengungkapan bertanggung jawabnya mencakup bctech.com.do dan subdomainnya, meminta laporan ke informacion@bctech.com.do, menjanjikan tanda terima dalam 5 hari kerja, dan menawarkan pengakuan. security.txt di lokasi standar menunjuk kembali ke kebijakan tersebut."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "do-cbrt-cybersecurity-blue-red-team",
+    "name": "Cybersecurity Blue & Red Team (CBRT)",
+    "country_code": "DO",
+    "category": "company",
+    "official_url": "https://cbrt.com.do/vdp/",
+    "policy_url": "https://cbrt.com.do/vdp/",
+    "contact_url": null,
+    "contact_email": "cve@cbrt.com.do",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://cbrt.com.do/.well-known/cbrt-cve-pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cbrt.com.do"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Si usted actúa de buena fe y cumple con esta Política, CBRT considerará su investigación como autorizada y no iniciará acciones legales en su contra por sus actividades de prueba en activos propiedad de CBRT.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cybersecurity Blue and Red Team, S.R.L., a Santo Domingo security firm. Its vulnerability disclosure policy accepts reports for its own systems and for coordinating third-party issues at cve@cbrt.com.do, publishes a PGP key, follows a 90-day disclosure timeline and says CBRT is applying to become a CVE Numbering Authority. Recognition is possible but no payment is mentioned.",
+      "id": "Cybersecurity Blue and Red Team, S.R.L., perusahaan keamanan di Santo Domingo. Kebijakan pengungkapan kerentanannya menerima laporan untuk sistem sendiri dan untuk koordinasi masalah pihak ketiga di cve@cbrt.com.do, menerbitkan kunci PGP, mengikuti tenggat pengungkapan 90 hari, dan menyebut bahwa CBRT sedang mengajukan diri sebagai CVE Numbering Authority. Pengakuan dimungkinkan, tetapi tidak ada pembayaran yang disebutkan."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "do-cncs-csirt-rd-vdp",
     "name": "CNCS/CSIRT-RD VDP",
     "country_code": "DO",
@@ -35,6 +112,44 @@
       "en": "Open to international researchers. official Responsible Disclosure Policy covering all *.gob.do / *gov.do systems (incl. municipal sites; private/financial/military sectors excluded); active testing authorized only within scope under written rules (immediate notification, minimal impact, stop-and-notify on non-public data); report to seguridad@csirt.gob.do (PGP); no Hall of Fame; request a written constancia",
       "id": "Terbuka untuk peneliti internasional. Política de Divulgación Responsable resmi mencakup semua sistem *.gob.do / *gov.do (termasuk situs municipal; sektor swasta/finansial/militer dikecualikan); pengujian aktif hanya terotorisasi dalam scope dengan aturan tertulis (notifikasi segera, dampak minimal, stop-and-notify saat menemukan data non-publik); lapor ke seguridad@csirt.gob.do (PGP); tanpa Hall of Fame; minta constancia tertulis"
     }
+  },
+  {
+    "id": "do-neural-technology-solutions",
+    "name": "Neural Technology Solutions, SRL",
+    "country_code": "DO",
+    "category": "company",
+    "official_url": "https://www.neural.com.do/vulnerability-disclosure/",
+    "policy_url": "https://www.neural.com.do/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "contact@neural.com.do",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "neural.com.do"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "consider your research to be authorised, and not initiate or support legal action against you in relation to it",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Software and IT services company in Santo Domingo, Dominican Republic. Its Vulnerability Disclosure Policy covers neural.com.do and subdomains, asks for reports at contact@neural.com.do, sets a 90-day disclosure window and explicit safe harbour, and states plainly that there is no bug bounty. Public credit is offered. The policy references a security.txt, but that URL was blocked by the server when checked.",
+      "id": "Perusahaan perangkat lunak dan layanan TI di Santo Domingo, Republik Dominika. Kebijakan Pengungkapan Kerentanannya mencakup neural.com.do dan subdomainnya, meminta laporan ke contact@neural.com.do, menetapkan jendela pengungkapan 90 hari dan safe harbor yang tegas, serta menyatakan terus terang bahwa tidak ada bug bounty. Kredit publik ditawarkan. Kebijakan menyebut security.txt, tetapi URL tersebut diblokir server saat diperiksa."
+    },
+    "program_type": "active"
   },
   {
     "id": "do-vdp-do",
