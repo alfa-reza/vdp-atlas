@@ -6,7 +6,7 @@
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-2988-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1879-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-473-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-3034-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1888-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-479-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,14 +16,14 @@
 > **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
 
 > [!NOTE]
-> Per **2026-12-10**, direktori ini menghimpun **2.988 entri** (**1.879 VDP & bug bounty aktif** dan **1.109 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
+> Per **2026-12-10**, direktori ini menghimpun **3.034 entri** (**1.888 VDP & bug bounty aktif** dan **1.146 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.
 
 ## Navigasi Cepat
 
 | Kebutuhan | Tautan |
 |---|---|
-| Mulai dari target aman di Indonesia | [Direktori Indonesia (79 VDP, 194 pasif)](directory/id/Indonesia.md) |
+| Mulai dari target aman di Indonesia | [Direktori Indonesia (88 VDP, 231 pasif)](directory/id/Indonesia.md) |
 | Pahami arti label & etika pengujian aman | [Panduan Peneliti & Etika Pengujian](GUIDE-id.md) |
 | Hindari target terlarang atau berisiko tinggi (79) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |
 | Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/id/global.md) |
@@ -75,7 +75,7 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 
 | Negara / Cakupan | VDP & Bounty Aktif | Kontak Pasif |
 |---|---:|---:|
-| [Indonesia](directory/id/Indonesia.md) | 79 | 194 |
+| [Indonesia](directory/id/Indonesia.md) | 88 | 231 |
 | [Program Global & Lintas Negara](directory/id/global.md) | 625 | 26 |
 | [Amerika Serikat](directory/id/United-States.md) | 322 | 64 |
 | [Belanda](directory/id/Netherlands.md) | 160 | 12 |
@@ -122,7 +122,7 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Guinea](directory/id/Guinea.md) | 1 | 1 |
 | [Hongaria](directory/id/Hungary.md) | 1 | 1 |
 | [India](directory/id/India.md) | 68 | 22 |
-| [Indonesia](directory/id/Indonesia.md) | 79 | 194 |
+| [Indonesia](directory/id/Indonesia.md) | 88 | 231 |
 | [Inggris](directory/id/United-Kingdom.md) | 91 | 35 |
 | [Irak](directory/id/Iraq.md) | 3 | 4 |
 | [Irlandia](directory/id/Ireland.md) | 1 | 1 |
