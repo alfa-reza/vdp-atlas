@@ -76,6 +76,124 @@
     }
   },
   {
+    "id": "id-aifi",
+    "name": "AIFI (Asosiasi Ilmu Forensik Indonesia)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.aifi.or.id/report-a-bug",
+    "policy_url": "https://www.aifi.or.id/report-a-bug",
+    "contact_url": null,
+    "contact_email": "security@aifi.or.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "aifi.or.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Asosiasi Ilmu Forensik Indonesia operates a bug reporting page for its own systems. Report to security@aifi.or.id (PGP fingerprint 134E D0A0 C990 FD4B 4B38 4D7D A164 CDBB 4B2E 49CF). Scope covers DNS misconfiguration, email spoofing and website tampering. No reward is offered.",
+      "id": "Asosiasi Ilmu Forensik Indonesia menyediakan halaman pelaporan bug untuk sistemnya. Laporkan ke security@aifi.or.id (fingerprint PGP 134E D0A0 C990 FD4B 4B38 4D7D A164 CDBB 4B2E 49CF). Cakupan mencakup salah konfigurasi DNS, spoofing email, dan manipulasi situs. Tidak ada imbalan."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "id-amartha-bug-bounty",
+    "name": "Amartha",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://amartha.com/en/security",
+    "policy_url": "https://amartha.com/security",
+    "contact_url": "https://docs.google.com/forms/d/e/1FAIpQLSc0GbbwF7ZiwjKwlDo3umSbKtMu0m1dOvsb_7E6XoHx3G3lvg/viewform",
+    "contact_email": "security.engineering@amartha.com",
+    "securitytxt_url": "https://amartha.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://amartha.com/security#hall-of-fame",
+    "domains": [
+      "amartha.com"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate",
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Critical (9.0-10.0): Rp 3,000,000 AmarthaFin Poket balance top-up plus certificate; High (7.0-8.9): Rp 1,500,000 plus certificate; Medium (4.0-6.9): Rp 500,000 plus certificate; Low (0.1-3.9): certificate of appreciation.",
+      "id": "Kritis (9.0-10.0): top-up saldo AmarthaFin Poket Rp 3.000.000 plus sertifikat; Tinggi (7.0-8.9): Rp 1.500.000 plus sertifikat; Sedang (4.0-6.9): Rp 500.000 plus sertifikat; Rendah (0.1-3.9): sertifikat apresiasi."
+    },
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public Amartha Bug Bounty Program. Scope is limited to the AmarthaFin Android/iOS apps and amartha.com; findings are submitted through the linked Google Form. Rewards are AmarthaFin Poket balance top-ups plus certificates. No safe harbor clause was found on the page.",
+      "id": "Program Bug Bounty Amartha yang publik. Lingkup terbatas pada aplikasi AmarthaFin Android/iOS dan amartha.com; temuan dikirim melalui Google Form yang tertaut. Imbalan berupa top-up saldo AmarthaFin Poket plus sertifikat. Tidak ditemukan klausul safe harbor di halaman."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "id-ambon-csirt",
+    "name": "Ambon-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.ambon.go.id/contact",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ambon.go.id"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ambon-CSIRT for Kota Ambon; the Aduan Siber portal at aduansiber.ambon.go.id accepts incident and consultation tickets. The contact email is obfuscated on the page. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Ambon-CSIRT untuk Kota Ambon; portal Aduan Siber di aduansiber.ambon.go.id menerima tiket insiden dan konsultasi. Email kontak disamarkan pada halaman. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-amikom-yogyakarta",
     "name": "AMIKOM Yogyakarta",
     "country_code": "ID",
@@ -227,6 +345,43 @@
     }
   },
   {
+    "id": "id-babelprov-csirt",
+    "name": "BabelProv-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.babelprov.go.id/portal/kontak",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@babelprov.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "babelprov.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BabelProv-CSIRT serves Kepulauan Bangka Belitung; contact is csirt@babelprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "BabelProv-CSIRT melayani Kepulauan Bangka Belitung; kontak csirt@babelprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-baliprov-csirt",
     "name": "BALIPROV-CSIRT",
     "country_code": "ID",
@@ -338,6 +493,191 @@
       "en": "City CSIRT vulnerability report form for *.bandung.go.id with CVSS field and evidence upload. Valid, non-duplicate reports receive an appreciation certificate, issued quarterly. No safe harbor text published.",
       "id": "Formulir laporan kerentanan CSIRT kota untuk *.bandung.go.id dengan kolom CVSS dan unggahan bukti. Laporan valid dan tidak duplikat mendapat sertifikat apresiasi yang diterbitkan per triwulan. Tidak ada teks safe harbor yang dipublikasikan."
     }
+  },
+  {
+    "id": "id-banjarmasin-csirt",
+    "name": "CSIRT-Bjm (Banjarmasin)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://layanan-csirt.banjarmasinkota.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "banjarmasinkota.go.id"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT-Bjm helpdesk for Banjarmasin accepts cyber incident reports through a guest web form. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Helpdesk CSIRT-Bjm untuk Banjarmasin menerima laporan insiden siber melalui formulir web tamu. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bank-jatim-csirt",
+    "name": "Bank Jatim",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.bankjatim.co.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bankjatim-csirt@bankjatim.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankjatim.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bank Jatim CSIRT portal receives and triages cybersecurity incident reports; the official channel is bankjatim-csirt@bankjatim.co.id (plus 24-hour call center 14044). No VDP or reward is offered.",
+      "id": "Portal CSIRT Bank Jatim menerima dan melakukan triase laporan insiden keamanan siber; kanal resminya bankjatim-csirt@bankjatim.co.id (serta call center 24 jam 14044). Tidak ada VDP atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bank-kalbar-csirt",
+    "name": "CSIRT Bank Kalbar",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.bankkalbar.co.id/laporan/RFC%202350.pdf",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bankkalbar.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankkalbar.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT Bank Kalbar's RFC 2350 profile lists csirt@bankkalbar.co.id and phone lines for incident reports during business hours. No VDP or reward is offered.",
+      "id": "Profil RFC 2350 CSIRT Bank Kalbar mencantumkan csirt@bankkalbar.co.id dan nomor telepon untuk laporan insiden pada jam kerja. Tidak ada VDP atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bank-sumsel-babel-garda-siber",
+    "name": "Tim Garda Siber BSB (Bank Sumsel Babel)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://banksumselbabel.com/storage/Attachment/konten/16793692681923538192.pdf",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "garda.siber@banksumselbabel.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "banksumselbabel.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bank Sumsel Babel's CSIRT, Tim Garda Siber BSB, publishes an RFC 2350 profile with garda.siber@banksumselbabel.com and a 24/7 phone extension for incident reports. No VDP or reward is offered.",
+      "id": "CSIRT Bank Sumsel Babel, Tim Garda Siber BSB, menerbitkan profil RFC 2350 dengan garda.siber@banksumselbabel.com dan ekstensi telepon 24/7 untuk laporan insiden. Tidak ada VDP atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bankaltimtara-cirt",
+    "name": "CIRT Bankaltimtara",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.bankaltimtara.co.id/id/page/rfc-2350",
+    "policy_url": "https://wbs.bankaltimtara.co.id/api/media/file/halaman-rfc-2350-bankaltimtara-update-23nov23pdf.pdf",
+    "contact_url": null,
+    "contact_email": "cirt@bankaltimtara.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bankaltimtara.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bankaltimtara's CIRT publishes an RFC 2350 profile listing cirt@bankaltimtara.co.id and a 24/7 contact center for incident reports. No VDP or reward is offered.",
+      "id": "CIRT Bankaltimtara menerbitkan profil RFC 2350 yang mencantumkan cirt@bankaltimtara.co.id dan contact center 24/7 untuk laporan insiden. Tidak ada VDP atau imbalan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-bantenprov-csirt",
@@ -455,6 +795,274 @@
     }
   },
   {
+    "id": "id-basarnas-csirt",
+    "name": "Basarnas-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.basarnas.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.basarnas.go.id/kontak",
+    "contact_email": "csirt@basarnas.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "basarnas.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Basarnas-CSIRT is the incident response contact for the National Search and Rescue Agency. Reports go to csirt@basarnas.go.id, with phone (021) 6570 1116 ext. 115 and a PGP key. No public VDP, reward or safe harbor policy is published.",
+      "id": "Basarnas-CSIRT adalah kontak penanganan insiden Badan SAR Nasional. Laporan dikirim ke csirt@basarnas.go.id, dengan telepon (021) 6570 1116 ext. 115 dan kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-batangkab-csirt",
+    "name": "BatangKab-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.batangkab.go.id/portal/kontak",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@batangkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "batangkab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BatangKab-CSIRT serves Kabupaten Batang; contact is csirt@batangkab.go.id and the portal publishes incident handling guides. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "BatangKab-CSIRT melayani Kabupaten Batang; kontak csirt@batangkab.go.id dan portal menyediakan panduan penanganan insiden. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bawaslu-csirt",
+    "name": "Bawaslu-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.bawaslu.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bawaslu.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bawaslu.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bawaslu-CSIRT is the cyber incident team of the General Election Supervisory Agency. Contact is csirt@bawaslu.go.id or 081312122578. No public VDP, reward or safe harbor policy is published.",
+      "id": "Bawaslu-CSIRT adalah tim insiden siber Badan Pengawas Pemilihan Umum. Kontak: csirt@bawaslu.go.id atau 081312122578. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bibit",
+    "name": "Bibit",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://bibit.id/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "bugs@bibit.id",
+    "securitytxt_url": "https://bibit.id/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bibit.id"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt on bibit.id lists bugs@bibit.id as the security contact (same group as Stockbit). No public policy page or reward terms were found.",
+      "id": "security.txt di bibit.id mencantumkan bugs@bibit.id sebagai kontak keamanan (satu grup dengan Stockbit). Tidak ditemukan halaman kebijakan publik atau ketentuan imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-binus-vdp",
+    "name": "Bina Nusantara Vulnerability Disclosure Program",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://vdp.apps.binus.edu/",
+    "policy_url": "https://vdp.apps.binus.edu/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "binus.ac.id",
+      "binus.edu"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "certificate"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Reporters must keep findings confidential and may not publish without written permission; testing is limited to *.binus.ac.id and *.binus.edu and must avoid DoS, social engineering and destructive actions.",
+      "id": "Pelapor wajib menjaga kerahasiaan temuan dan tidak boleh mempublikasikan tanpa izin tertulis; pengujian terbatas pada *.binus.ac.id dan *.binus.edu serta dilarang melakukan DoS, social engineering, dan tindakan destruktif."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bina Nusantara runs a public VDP for *.binus.ac.id and *.binus.edu, with a companion bug bounty portal at bugbounty.apps.binus.edu. Reports must go through the VDP portal. The policy offers no legal safe harbor or monetary reward, but a certificate of appreciation and, for BINUS students using a binusian email, an extra SAT point.",
+      "id": "Bina Nusantara menyelenggarakan VDP publik untuk *.binus.ac.id dan *.binus.edu, dengan portal bug bounty pendamping di bugbounty.apps.binus.edu. Laporan wajib melalui portal VDP. Kebijakan tidak memberikan safe harbor hukum atau imbalan uang, tetapi memberikan sertifikat apresiasi dan, bagi mahasiswa BINUS dengan email binusian, tambahan poin SAT."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "id-bkpm-csirt",
+    "name": "BKPM-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.bkpm.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.bkpm.go.id/contact",
+    "contact_email": "csirt@bkpm.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bkpm.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BKPM-CSIRT handles cyber incidents for the Ministry of Investment and Downstreaming/BKPM. Contact is csirt@bkpm.go.id or (021) 5252008; a PGP key is available. No public VDP, reward or safe harbor policy is published.",
+      "id": "BKPM-CSIRT menangani insiden siber untuk Kementerian Investasi dan Hilirisasi/BKPM. Kontak: csirt@bkpm.go.id atau (021) 5252008; tersedia kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-blibli-csirt",
+    "name": "CSIRT Blibli.com (PT Global Digital Niaga)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://github.com/bliblidotcom/CSIRT-RFC2350/blob/main/Blibli-RFC2350.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@gdn-commerce.com",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://github.com/bliblidotcom/CSIRT-RFC2350/blob/main/CSIRT-Blibli.pub",
+    "hall_of_fame_url": null,
+    "domains": [
+      "blibli.com",
+      "gdn-commerce.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Blibli's CSIRT publishes an RFC 2350 document on its official GitHub organization; incident reports go to csirt@gdn-commerce.com or +62 21 5088 1370 (24h). Constituents include PT Global Digital Niaga, PT Global Kassa Sejahtera, and PT Digital Otomotif Indonesia. No public VDP or rewards are described.",
+      "id": "CSIRT Blibli menerbitkan dokumen RFC 2350 di organisasi GitHub resminya; laporan insiden ke csirt@gdn-commerce.com atau +62 21 5088 1370 (24 jam). Konstituen mencakup PT Global Digital Niaga, PT Global Kassa Sejahtera, dan PT Digital Otomotif Indonesia. Tidak ada VDP publik atau hadiah yang dijelaskan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-bmkg-csirt-vdp",
     "name": "BMKG-CSIRT Vulnerability Disclosure Program",
     "country_code": "ID",
@@ -495,6 +1103,43 @@
       "en": "Active VDP for *.bmkg.go.id with published rules and vulnerability types. Reports only via the official form; an NDA form is required. Certificate of appreciation, no money. Monthly cycle: submissions days 1-15, verification 16-21, certificates from day 22.",
       "id": "VDP aktif untuk *.bmkg.go.id dengan aturan dan jenis kerentanan yang dipublikasikan. Laporan hanya via form resmi; wajib form NDA. Sertifikat apresiasi, tanpa uang. Siklus bulanan: pengiriman tanggal 1-15, verifikasi 16-21, sertifikat mulai tanggal 22."
     }
+  },
+  {
+    "id": "id-bnn-csirt",
+    "name": "BNN-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.bnn.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bnn.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bnn.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BNN-CSIRT is the cyber incident team of the National Narcotics Agency. Contact is csirt@bnn.go.id, plus call center 184 and (021) 8087-1566/1567. Handled incidents include defacement, malware, phishing, unauthorized access, data breach and DoS. No public VDP, reward or safe harbor policy is published.",
+      "id": "BNN-CSIRT adalah tim insiden siber Badan Narkotika Nasional. Kontak: csirt@bnn.go.id, call center 184 dan (021) 8087-1566/1567. Insiden yang ditangani mencakup defacement, malware, phishing, akses tidak sah, kebocoran data dan DoS. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-bnpb-csirt",
@@ -573,6 +1218,117 @@
     }
   },
   {
+    "id": "id-bogorkab-csirt",
+    "name": "BogorKab-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.bogorkab.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bogorkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bogorkab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BogorKab-CSIRT serves Kabupaten Bogor; contact is csirt@bogorkab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "BogorKab-CSIRT melayani Kabupaten Bogor; kontak csirt@bogorkab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bolmongkab-csirt",
+    "name": "BolmongKab-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.bolmongkab.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bolmongkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bolmongkab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BolmongKab-CSIRT serves Kabupaten Bolaang Mongondow; contact is csirt@bolmongkab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "BolmongKab-CSIRT melayani Kabupaten Bolaang Mongondow; kontak csirt@bolmongkab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bondowoso-csirt",
+    "name": "Bondowoso-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.bondowosokab.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bondowosokab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bondowosokab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bondowoso-CSIRT serves Kabupaten Bondowoso; contact is csirt@bondowosokab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Bondowoso-CSIRT melayani Kabupaten Bondowoso; kontak csirt@bondowosokab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-bpk-csirt",
     "name": "BPK-CSIRT",
     "country_code": "ID",
@@ -646,6 +1402,45 @@
       "en": "Finance and development audit agency CSIRT incident-reporting channel with published PGP key. Passive channel; no public VDP found.",
       "id": "Kanal pelaporan insiden CSIRT BPKP dengan kunci PGP terpublikasi. Kanal pasif; tidak ditemukan VDP publik."
     }
+  },
+  {
+    "id": "id-bpom-csirt",
+    "name": "BPOM-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.pom.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.pom.go.id/laporan",
+    "contact_email": "csirt@pom.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pom.go.id",
+      "bpom.go.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BPOM-CSIRT handles cyber incidents for the Food and Drug Supervisory Agency. Incidents can be submitted through the report form at csirt.pom.go.id/laporan or by email to csirt@pom.go.id. No public VDP, reward or safe harbor policy is published.",
+      "id": "BPOM-CSIRT menangani insiden siber Badan Pengawas Obat dan Makanan. Insiden dapat dikirim melalui formulir di csirt.pom.go.id/laporan atau email ke csirt@pom.go.id. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-bri",
@@ -732,6 +1527,154 @@
       "en": "Wedding marketplace bug bounty for registered users, with explicit no-lawsuit wording for compliant good-faith research. Automated scanner reports out of scope.",
       "id": "Bug bounty marketplace pernikahan untuk pengguna terdaftar, dengan rumusan tanpa gugatan eksplisit untuk riset beritikad baik yang patuh. Laporan pemindai otomatis di luar cakupan."
     }
+  },
+  {
+    "id": "id-brin-csirt",
+    "name": "BRIN-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.brin.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.brin.go.id/index.php/hubungi-kami/",
+    "contact_email": "csirt@brin.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "brin.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BRIN-CSIRT covers the National Research and Innovation Agency. Contact is csirt@brin.go.id with a PGP key offered. The site publishes security advisories and CSIRT news but no public VDP, reward or safe harbor policy.",
+      "id": "BRIN-CSIRT mencakup Badan Riset dan Inovasi Nasional. Kontak: csirt@brin.go.id dengan kunci PGP. Situs memuat peringatan keamanan dan berita CSIRT, tetapi tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-bsi-csirt",
+    "name": "CSIRT Universitas Bina Sarana Informatika (UBSI)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://bsi.ac.id/layanan-non-akademik-csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bsi.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bsi.ac.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Universitas Bina Sarana Informatika publishes a CSIRT non-academic service page with incident contact by email at csirt@bsi.ac.id and a phone line. The csirt.bsi.ac.id subdomain redirects to the main university site. No VDP policy, safe harbor or reward is published.",
+      "id": "Universitas Bina Sarana Informatika memiliki halaman layanan CSIRT non-akademik dengan kontak insiden via email csirt@bsi.ac.id dan telepon. Subdomain csirt.bsi.ac.id dialihkan ke situs utama universitas. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-btn-csirt",
+    "name": "BTN-CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.btn.co.id/-/media/Files/ESG/Registrasi-CSIRT--RFC2350.pdf",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@btn.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "btn.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "BTN-CSIRT is the incident response team of Bank BTN. The RFC2350 document lists csirt@btn.co.id, +62 150286 and 24/7 numbers +62 822 9874 8166 and +62 817 115 333, with a PGP key. Handled incidents include web defacement, DDoS, malware and phishing. No public VDP, reward or safe harbor policy is published.",
+      "id": "BTN-CSIRT adalah tim tanggap insiden Bank BTN. Dokumen RFC2350 mencantumkan csirt@btn.co.id, +62 150286 dan nomor 24/7 +62 822 9874 8166 serta +62 817 115 333, dengan kunci PGP. Insiden yang ditangani mencakup defacement, DDoS, malware dan phishing. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-budiluhur-csirt",
+    "name": "BUDILUHUR CSIRT (Universitas Budi Luhur)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@budiluhur.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "budiluhur.ac.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official CSIRT portal of Universitas Budi Luhur at csirt.budiluhur.ac.id, listed by ACAD-CSIRT as BSSN-registered (STR). The site returned HTTP 403 to this environment, so only indexed pages (team leadership) could be checked; the intake email comes from the ACAD-CSIRT directory. Policy and safe harbor could not be read.",
+      "id": "Portal CSIRT resmi Universitas Budi Luhur di csirt.budiluhur.ac.id, tercatat di ACAD-CSIRT sebagai terdaftar BSSN (STR). Situs mengembalikan HTTP 403 di lingkungan ini, sehingga hanya halaman terindeks (struktur pimpinan) yang dapat diperiksa; email pelaporan berasal dari direktori ACAD-CSIRT. Kebijakan dan safe harbor tidak dapat dibaca."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-bukalapak",
@@ -1001,6 +1944,46 @@
     }
   },
   {
+    "id": "id-csirt-mika-mitra-keluarga",
+    "name": "CSIRT MIKA (Mitra Keluarga)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.mitrakeluarga.com/",
+    "policy_url": "https://csirt.mitrakeluarga.com/kerentanan/",
+    "contact_url": null,
+    "contact_email": "csirt@mitrakeluarga.com",
+    "securitytxt_url": "https://csirt.mitrakeluarga.com/.well-known/security.txt",
+    "pgp_key_url": "https://csirt.mitrakeluarga.com/csirt-mika-pubkey.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "mitrakeluarga.com"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT MIKA is the incident response team for Mitra Keluarga hospitals. Report through the web form at csirt.mitrakeluarga.com/lapor/, email csirt@mitrakeluarga.com, or WhatsApp +62 822 1730 8360 during business hours. security.txt is published with a PGP key and policy link.",
+      "id": "CSIRT MIKA adalah tim tanggap insiden RS Mitra Keluarga. Pelaporan melalui formulir web csirt.mitrakeluarga.com/lapor/, email csirt@mitrakeluarga.com, atau WhatsApp +62 822 1730 8360 pada jam kerja. security.txt tersedia beserta kunci PGP dan tautan kebijakan."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "id-dahono-cloud",
     "name": "Dahono Cloud",
     "country_code": "ID",
@@ -1077,6 +2060,82 @@
     }
   },
   {
+    "id": "id-danamas",
+    "name": "Danamas",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://danamas.co.id/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cs@danamas.co.id",
+    "securitytxt_url": "https://danamas.co.id/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "danamas.co.id"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 security.txt at danamas.co.id with Preferred-Languages id, en. The published contact is cs@danamas.co.id, a general customer-service address rather than a dedicated security mailbox; no policy or scope page is linked.",
+      "id": "security.txt RFC 9116 di danamas.co.id dengan bahasa id, en. Kontak yang dipublikasikan adalah cs@danamas.co.id, alamat layanan pelanggan umum, bukan kotak surat keamanan khusus; tidak ada halaman kebijakan atau cakupan yang ditautkan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-danareksa-csirt",
+    "name": "DANAREKSA-CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.danareksa.co.id/wp-content/uploads/2025/06/rfc.pdf",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@danareksa.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "danareksa.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DANAREKSA-CSIRT covers PT Danareksa, Danareksa Finance, Danareksa Capital and PPA; its RFC 2350 profile lists csirt@danareksa.co.id and 24/7 phone contacts. No VDP or reward is offered.",
+      "id": "DANAREKSA-CSIRT mencakup PT Danareksa, Danareksa Finance, Danareksa Capital, dan PPA; profil RFC 2350-nya mencantumkan csirt@danareksa.co.id dan kontak telepon 24/7. Tidak ada VDP atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-darunnajah-csirt",
     "name": "CSIRT Universitas Darunnajah",
     "country_code": "ID",
@@ -1112,6 +2171,83 @@
       "en": "University CSIRT with an email-based Vulnerability Disclosure Program for university systems (reports to csirt@darunnajah.ac.id or incident@darunnajah.ac.id). Published response SLA: critical under 2 hours. No safe harbor text or VDP scope published.",
       "id": "CSIRT universitas dengan Vulnerability Disclosure Program berbasis email untuk sistem universitas (laporan ke csirt@darunnajah.ac.id atau incident@darunnajah.ac.id). SLA respons terpublikasi: kritis di bawah 2 jam. Tanpa teks safe harbor atau cakupan VDP yang dipublikasikan."
     }
+  },
+  {
+    "id": "id-dealls",
+    "name": "Dealls (SejutaCita)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://dealls.com/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@sejutacita.id",
+    "securitytxt_url": "https://dealls.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dealls.com",
+      "sejutacita.id"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 security.txt at dealls.com pointing to security@sejutacita.id (PT Sejuta Cita Indonesia) with Preferred-Languages id, en. No policy, scope, or reward page is linked.",
+      "id": "security.txt RFC 9116 di dealls.com yang menunjuk ke security@sejutacita.id (PT Sejuta Cita Indonesia) dengan bahasa id, en. Tidak ada halaman kebijakan, cakupan, atau hadiah yang ditautkan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-denpasar-csirt",
+    "name": "Denpasar-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.denpasarkota.go.id/portal/kontak",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@denpasarkota.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "denpasarkota.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT Kota Denpasar; contact is csirt@denpasarkota.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "CSIRT Kota Denpasar; kontak csirt@denpasarkota.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-dfi-nusantara",
@@ -1150,6 +2286,89 @@
       "en": "Passive reporting channel: the terms invite reports of suspected vulnerabilities by email but expressly forbid exploiting, testing or using a suspected vulnerability. Also listed in do-not-test. Do not test.",
       "id": "Kanal pelaporan pasif: ketentuan mengundang laporan dugaan kerentanan lewat email tetapi secara tegas melarang mengeksploitasi, menguji, atau menggunakan dugaan kerentanan. Juga tercantum di do-not-test. Jangan melakukan pengujian."
     }
+  },
+  {
+    "id": "id-domainesia",
+    "name": "DomaiNesia",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://domainesia.com/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "abuser@domainesia.com",
+    "securitytxt_url": "https://domainesia.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "domainesia.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "The security.txt says rewards may be money, a discount code, or account balance depending on impact and report quality.",
+      "id": "security.txt menyebut hadiah dapat berupa uang, kode diskon, atau saldo akun tergantung dampak dan kualitas laporan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hosting company publishing an RFC 9116 security.txt with scope (*.domainesia.com), exclusions (clickjacking, social engineering, DoS, brute force, rate limiting, self XSS), and the report address abuser@domainesia.com. Only high-impact reports are processed; no public policy page or response SLA is published.",
+      "id": "Perusahaan hosting yang menerbitkan security.txt RFC 9116 berisi cakupan (*.domainesia.com), pengecualian (clickjacking, social engineering, DoS, brute force, rate limiting, self XSS), dan alamat laporan abuser@domainesia.com. Hanya laporan berdampak tinggi yang diproses; tidak ada halaman kebijakan publik atau SLA respons."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "id-esdm-csirt-vdp",
+    "name": "ESDM-CSIRT Vulnerability Disclosure Program",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.esdm.go.id/",
+    "policy_url": "https://csirt.esdm.go.id/portal/aduan",
+    "contact_url": "https://csirt.esdm.go.id/portal/kontak",
+    "contact_email": "csirt@esdm.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "esdm.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Mengisi form Non Disclosure Agreement sesuai dengan format berikut NDA VDP.",
+    "recognition": [
+      "certificate"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Testing is limited to *.esdm.go.id. Testers must sign the VDP NDA, submit full identity and contact details with the report, avoid DoS and further exploitation, keep findings confidential, and send reports only on the 1st-15th of each month.",
+      "id": "Pengujian dibatasi pada *.esdm.go.id. Penguji wajib menandatangani NDA VDP, menyertakan identitas dan kontak lengkap dalam laporan, menghindari DoS dan eksploitasi lanjutan, menjaga kerahasiaan temuan, dan mengirim laporan hanya tanggal 1-15 setiap bulan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability Disclosure Program for *.esdm.go.id run by ESDM-CSIRT. Reports go to csirt@esdm.go.id with an NDA and a written report; submissions are accepted only on the 1st-15th of each month. The page lists in-scope vulnerability types and excludes DoS, self-XSS, missing headers, social engineering, automated scans and leaked credentials. Recognition is a certificate of appreciation; no monetary reward is stated.",
+      "id": "Vulnerability Disclosure Program untuk *.esdm.go.id yang dikelola ESDM-CSIRT. Laporan dikirim ke csirt@esdm.go.id disertai NDA dan laporan tertulis; laporan hanya diterima tanggal 1-15 setiap bulan. Halaman mencantumkan jenis kerentanan dalam lingkup dan mengecualikan DoS, self-XSS, header yang hilang, social engineering, pemindaian otomatis dan kredensial bocor. Apresiasi berupa sertifikat; tidak ada imbalan uang yang disebutkan."
+    },
+    "program_type": "active"
   },
   {
     "id": "id-eximtech",
@@ -1262,6 +2481,43 @@
       "en": "HR and payroll SaaS disclosure program. No bounty or cash reward; researchers publicly acknowledged in the Hall of Fame. Automated script or scanner reports out of scope.",
       "id": "Program pengungkapan SaaS HR dan payroll. Tanpa bounty atau imbalan uang; peneliti diakui publik di Hall of Fame. Laporan skrip atau pemindai otomatis di luar cakupan."
     }
+  },
+  {
+    "id": "id-gmedia-csirt",
+    "name": "GMEDIA-CSIRT (PT Media Sarana Data)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.gmedia.id/id",
+    "policy_url": "https://csirt.gmedia.id/documents/gmedia-rfc2350.pdf",
+    "contact_url": null,
+    "contact_email": "csirt@gmedia.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gmedia.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "GMEDIA-CSIRT covers GMEDIA (PT Media Sarana Data), an internet and digital service provider. Report incidents by email to csirt@gmedia.id. The team is registered and coordinates with BSSN and publishes an RFC 2350 document.",
+      "id": "GMEDIA-CSIRT menaungi GMEDIA (PT Media Sarana Data), penyedia layanan internet dan digital. Laporkan insiden melalui email csirt@gmedia.id. Tim terdaftar dan berkoordinasi dengan BSSN serta menerbitkan dokumen RFC 2350."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-govhunter-vdp-csirt-diskominfo-kabupaten-madiun",
@@ -1382,6 +2638,48 @@
     }
   },
   {
+    "id": "id-hermina-csirt",
+    "name": "HERMINA-CSIRT (Rumah Sakit Hermina)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.herminahospitals.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@herminahospitals.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "herminahospitals.com"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Reports must include the reporter's identity and position, a chronology, and at least one technical artifact (log, timestamp or screenshot); attachments are limited to 5 files, 10 MB each and 15 MB total.",
+      "id": "Laporan wajib menyertakan identitas dan jabatan pelapor, kronologi, serta minimal satu artefak teknis (log, timestamp, atau tangkapan layar); lampiran dibatasi 5 file, 10 MB per file, dan total 15 MB."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hermina hospital group CSIRT. Intake through the web form on csirt.herminahospitals.com, email csirt@herminahospitals.com, or the 24/7 WhatsApp hotline 0851-2252-7575. Coordinates with BSSN, Kemenkes and Komdigi.",
+      "id": "CSIRT grup RS Hermina. Pelaporan melalui formulir web di csirt.herminahospitals.com, email csirt@herminahospitals.com, atau hotline WhatsApp 24/7 0851-2252-7575. Berkoordinasi dengan BSSN, Kemenkes, dan Komdigi."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-honest",
     "name": "Honest Vulnerability Disclosure Program",
     "country_code": "ID",
@@ -1421,6 +2719,81 @@
       "en": "Paid VDP with explicit safe harbor and published reward tiers. Scope: Honest digital assets (honest.co.id, Android app); komunitas.honest.co.id out of scope. Minimum 30 days before public disclosure. Foreign reporters are paid by overseas transfer.",
       "id": "VDP berbayar dengan safe harbor eksplisit dan tier hadiah terpublikasi. Cakupan: aset digital Honest (honest.co.id, aplikasi Android); komunitas.honest.co.id di luar cakupan. Minimal 30 hari sebelum pengungkapan publik. Pelapor asing dibayar via transfer luar negeri."
     }
+  },
+  {
+    "id": "id-hutama-karya-csirt",
+    "name": "HK CSIRT (Hutama Karya)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.hutamakarya.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@hutamakarya.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hutamakarya.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "HK CSIRT is the incident response team of PT Hutama Karya (Persero). Contact is csirt@hutamakarya.com and the site provides RFC2350, incident reporting and security guidance. No public VDP, reward or safe harbor policy is published.",
+      "id": "HK CSIRT adalah tim tanggap insiden PT Hutama Karya (Persero). Kontak: csirt@hutamakarya.com dan situs menyediakan RFC2350, pelaporan insiden serta panduan keamanan. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-iain-parepare-csirt",
+    "name": "CSIRT IAIN Parepare",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://csirt.iainpare.ac.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@iainpare.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iainpare.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT IAIN Parepare accepts incident and vulnerability reports through the form on its portal. The displayed email and phone are unfilled template placeholders, so the address comes from the ACAD-CSIRT directory. No safe harbor or reward is published.",
+      "id": "CSIRT IAIN Parepare menerima laporan insiden dan kerentanan melalui formulir di portalnya. Email dan telepon yang ditampilkan masih placeholder template, sehingga alamat diambil dari direktori ACAD-CSIRT. Tidak ada safe harbor atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-iaincurup-csirt",
@@ -1545,6 +2918,43 @@
     }
   },
   {
+    "id": "id-indodax-vdp",
+    "name": "INDODAX",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://help.indodax.com/hc/en-us/articles/7445321283737-Where-should-I-report-a-security-bug",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vdp@indodax.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "indodax.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "INDODAX's official help center directs security researchers to email vdp@indodax.com. No public policy, scope, or reward details are published.",
+      "id": "Pusat bantuan resmi INDODAX mengarahkan peneliti keamanan untuk mengirim email ke vdp@indodax.com. Tidak ada kebijakan, lingkup, atau rincian imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-indonesia-bappenas-csirt",
     "name": "Indonesia; Bappenas-CSIRT",
     "country_code": "ID",
@@ -1659,6 +3069,43 @@
       "en": "Voluntary Vulnerability Identification and Protection Program run officially by BSSN for public-sector electronic systems. Free registration (nickname, email, password, account type) followed by identity verification; no KTP, NIK, or citizenship requirement stated on the public pages. Testing only on approved in-scope targets after authorization. Digital certificate, contribution record, and Hacker Baik recognition; reports submitted through the platform after login.",
       "id": "Voluntary Vulnerability Identification and Protection Program yang diselenggarakan resmi oleh BSSN untuk sistem elektronik lingkup publik. Registrasi gratis (nickname, email, password, tipe akun) dilanjutkan verifikasi identitas; tidak ada syarat KTP, NIK, atau kewarganegaraan pada halaman publik. Pengujian hanya pada target dalam cakupan yang disetujui setelah otorisasi. Sertifikat digital, pencatatan kontribusi, dan pengakuan Hacker Baik; laporan dikirim melalui platform setelah login."
     }
+  },
+  {
+    "id": "id-indonesia-business-post",
+    "name": "Indonesia Business Post",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://indonesiabusinesspost.com/report-a-vulnerability",
+    "policy_url": "https://indonesiabusinesspost.com/report-a-vulnerability",
+    "contact_url": null,
+    "contact_email": "inquiry@ibp-media.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "indonesiabusinesspost.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesia Business Post Media Group publishes a vulnerability reporting page. Send reports to inquiry@ibp-media.com. Testing is limited to the group's in-scope systems, public disclosure must wait until a fix, and the group may publicly acknowledge valid reports. No reward is mentioned.",
+      "id": "Indonesia Business Post Media Group menerbitkan halaman pelaporan kerentanan. Kirim laporan ke inquiry@ibp-media.com. Pengujian terbatas pada sistem mereka yang in-scope, pengungkapan publik harus menunggu perbaikan, dan laporan valid dapat diakui publik. Tidak ada imbalan yang disebutkan."
+    },
+    "program_type": "active"
   },
   {
     "id": "id-indonesia-gov-csirt",
@@ -2118,6 +3565,43 @@
     }
   },
   {
+    "id": "id-inti-csirt",
+    "name": "INTI-CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.inti.co.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.inti.co.id/index.php/informasi-kontak/",
+    "contact_email": "csirt@inti.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "inti.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "INTI-CSIRT covers PT Industri Telekomunikasi Indonesia (Persero). Contact is csirt@inti.co.id or (+62-22) 5201501; incident reports can be sent by email and the site publishes RFC2350 and contact details. No public VDP, reward or safe harbor policy is published.",
+      "id": "INTI-CSIRT mencakup PT Industri Telekomunikasi Indonesia (Persero). Kontak: csirt@inti.co.id atau (+62-22) 5201501; laporan insiden dapat dikirim via email dan situs memuat RFC2350 serta informasi kontak. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-itb-institut-teknologi-bandung",
     "name": "ITB; Institut Teknologi Bandung",
     "country_code": "ID",
@@ -2191,6 +3675,44 @@
       "en": "College CSIRT incident-reporting channel. Passive channel.",
       "id": "Kanal pelaporan insiden CSIRT sekolah tinggi. Kanal pasif."
     }
+  },
+  {
+    "id": "id-itny-csirt",
+    "name": "ITNY-CSIRT (Institut Teknologi Nasional Yogyakarta)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://csirt.itny.ac.id/",
+    "policy_url": "https://csirt.itny.ac.id/wp-content/uploads/2023/08/RFC2350.pdf",
+    "contact_url": "https://csirt.itny.ac.id/pengaduan/",
+    "contact_email": "csirt@itny.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itny.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ITNY-CSIRT is the CSIRT of Institut Teknologi Nasional Yogyakarta. The site publishes an RFC 2350 profile, service guidance and a Pengaduan page; the ACAD-CSIRT directory lists csirt@itny.ac.id. No safe harbor statement or reward is published.",
+      "id": "ITNY-CSIRT adalah CSIRT Institut Teknologi Nasional Yogyakarta. Situs menyediakan profil RFC 2350, panduan layanan, dan halaman Pengaduan; direktori ACAD-CSIRT mencantumkan csirt@itny.ac.id. Tidak ada pernyataan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-its",
@@ -2306,6 +3828,84 @@
     }
   },
   {
+    "id": "id-jalin-csirt",
+    "name": "CSIRT Jalin (PT Jalin Pembayaran Nusantara)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://static.jalin.co.id/csirt/Registrasi_CSIRT_-_Dokumen_Profil_(RFC%202350)_-_24_Okt_2024.pdf",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "socteam@jalin.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jalin.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Incident reports must include a photo or scan of an identity card and incident evidence such as screenshots or log files.",
+      "id": "Laporan insiden harus menyertakan foto atau pindai kartu identitas dan bukti insiden berupa tangkapan layar atau berkas log."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT Jalin publishes an RFC 2350 profile with socteam@jalin.co.id and a 24/7 phone line. Reports must include an identity card scan and incident evidence.",
+      "id": "CSIRT Jalin menerbitkan profil RFC 2350 dengan socteam@jalin.co.id dan saluran telepon 24/7. Laporan harus menyertakan pindai kartu identitas dan bukti insiden."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-jambiprov-csirt",
+    "name": "JambiProv-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.jambiprov.go.id/layanan/jenis",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@jambiprov.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jambiprov.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "JambiProv-CSIRT provides incident triage, coordination and resolution; contact is csirt@jambiprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "JambiProv-CSIRT menyediakan triase, koordinasi, dan resolusi insiden; kontak csirt@jambiprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-jatengprov-csirt",
     "name": "JatengProv-CSIRT",
     "country_code": "ID",
@@ -2385,6 +3985,45 @@
       "en": "Active bug bounty for *.jatimprov.go.id. Proof of concept required; no destructive testing; anonymous reporting available. Rewards are certificate, points, and leaderboard recognition; program FAQ states there is no money prize (\"Apakah ada hadiah uang? Tidak.\"). Hunter registration asks for full name, email, password, and an optional public handle; no NIK/KTP field and no AI-use rule published on the program, registration, or leaderboard pages. Reports also accepted by email with subject [BOUNTY].",
       "id": "Bug bounty aktif untuk *.jatimprov.go.id. Bukti reproduksi (PoC) wajib; dilarang pengujian destruktif; mode anonim tersedia. Apresiasi berupa sertifikat, poin, dan leaderboard; FAQ program menyatakan tidak ada hadiah uang (\"Apakah ada hadiah uang? Tidak.\"). Registrasi hunter meminta nama lengkap, email, password, dan handle publik opsional; tidak ada kolom NIK/KTP dan tidak ada aturan penggunaan AI di halaman program, registrasi, maupun leaderboard. Laporan juga diterima via email dengan subjek [BOUNTY]."
     }
+  },
+  {
+    "id": "id-jawa-pos",
+    "name": "Jawa Pos",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.jawapos.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@jawapos.com",
+    "securitytxt_url": "https://www.jawapos.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jawapos.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Media group Jawa Pos publishes an institutional security.txt with contact security@jawapos.com (valid until 2027-11-17). No public vulnerability disclosure policy or reward information was found; security.jawapos.com is a security news portal, not a reporting policy.",
+      "id": "Grup media Jawa Pos menerbitkan security.txt institusional dengan kontak security@jawapos.com (berlaku hingga 2027-11-17). Tidak ditemukan kebijakan pengungkapan kerentanan publik atau informasi imbalan; security.jawapos.com adalah portal berita keamanan, bukan kebijakan pelaporan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-jogjaprovcsirt-yogyakarta",
@@ -2654,6 +4293,44 @@
     }
   },
   {
+    "id": "id-kelashack",
+    "name": "KelasHack",
+    "country_code": "ID",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kelashack.id/vulnerability-disclosure-program",
+    "policy_url": "https://kelashack.id/vulnerability-disclosure-program",
+    "contact_url": "https://kelashack.id/contact-us",
+    "contact_email": "admin@kelashack.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kelashack.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesian security community KelasHack with a vulnerability disclosure program.",
+      "id": "Komunitas keamanan Indonesia KelasHack dengan program pengungkapan kerentanan."
+    }
+  },
+  {
     "id": "id-kemendag-csirt",
     "name": "Kemendag-CSIRT",
     "country_code": "ID",
@@ -2736,6 +4413,43 @@
     }
   },
   {
+    "id": "id-kemenham-csirt",
+    "name": "Kemenham-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemenham.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@kemenham.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemenham.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kemenham-CSIRT covers the Ministry of Human Rights. Contact is csirt@kemenham.go.id or (021) 252-1344; a PGP key is offered. Services listed are reactive incident handling, proactive assessment and security awareness. No public VDP, reward or safe harbor policy is published.",
+      "id": "Kemenham-CSIRT mencakup Kementerian Hak Asasi Manusia. Kontak: csirt@kemenham.go.id atau (021) 252-1344; tersedia kunci PGP. Layanan yang tercantum adalah penanganan insiden reaktif, penilaian proaktif dan kesadaran keamanan. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-kemenkes-csirt",
     "name": "Kemenkes CSIRT (Health CSIRT)",
     "country_code": "ID",
@@ -2772,6 +4486,385 @@
       "en": "Ministry of Health CSIRT incident-reporting channel (email csirt@kemkes.go.id, sector email health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Passive channel; no public VDP policy found.",
       "id": "Kanal pelaporan insiden CSIRT Kementerian Kesehatan (email csirt@kemkes.go.id, email sektor health-csirt@kemkes.go.id, helpdesk +62 877-7596-7675). Kanal pasif; tidak ditemukan kebijakan VDP publik."
     }
+  },
+  {
+    "id": "id-kemenpar-csirt",
+    "name": "Kemenpar-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemenpar.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.kemenpar.go.id/contact",
+    "contact_email": "csirt@kemenpar.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemenpar.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kemenpar-CSIRT covers the Ministry of Tourism. The contact page lists csirt@kemenpar.go.id, phone 021-3838595 and a PGP key, and directs incident reports to the Kemenparekraf ICT helpdesk. No public VDP or safe harbor policy is published.",
+      "id": "Kemenpar-CSIRT mencakup Kementerian Pariwisata. Halaman kontak mencantumkan csirt@kemenpar.go.id, telepon 021-3838595 dan kunci PGP, serta mengarahkan laporan insiden ke helpdesk TIK Kemenparekraf. Tidak ada VDP atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kemenperin-csirt",
+    "name": "Kemenperin-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemenperin.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@kemenperin.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemenperin.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kemenperin-CSIRT handles incidents and application vulnerability reports for the Ministry of Industry. Contact is csirt@kemenperin.go.id or (021) 5255 509 ext. 4026; a PGP key and RFC2350 profile are provided. No public VDP terms, reward or safe harbor policy are published.",
+      "id": "Kemenperin-CSIRT menangani insiden dan laporan kerentanan aplikasi Kementerian Perindustrian. Kontak: csirt@kemenperin.go.id atau (021) 5255 509 ext. 4026; tersedia kunci PGP dan profil RFC2350. Tidak ada ketentuan VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kemenpora-csirt",
+    "name": "Kemenpora-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemenpora.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@kemenpora.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemenpora.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kemenpora-CSIRT is the incident response contact for the Ministry of Youth and Sports. Reports go to csirt@kemenpora.go.id. No public VDP, reward or safe harbor policy is published.",
+      "id": "Kemenpora-CSIRT adalah kontak penanganan insiden Kementerian Pemuda dan Olahraga. Laporan dikirim ke csirt@kemenpora.go.id. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kemenpppa-csirt",
+    "name": "KemenPPPA-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemenpppa.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.kemenpppa.go.id/contact",
+    "contact_email": "csirt@kemenpppa.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemenpppa.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "KemenPPPA-CSIRT handles cyber incidents for the Ministry of Women Empowerment and Child Protection. Contact is csirt@kemenpppa.go.id or (021) 3842638 during working hours 08.30-15.30; a PGP key is offered. No public VDP, reward or safe harbor policy is published.",
+      "id": "KemenPPPA-CSIRT menangani insiden siber Kementerian Pemberdayaan Perempuan dan Perlindungan Anak. Kontak: csirt@kemenpppa.go.id atau (021) 3842638 pada jam kerja 08.30-15.30; tersedia kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kemensos-csirt",
+    "name": "Kemensos-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemensos.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.kemensos.go.id/contact",
+    "contact_email": "pusdatin@kemsos.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemensos.go.id",
+      "kemsos.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kemensos-CSIRT handles cyber incidents for the Ministry of Social Affairs. Contact is pusdatin@kemsos.go.id or (021) 22804288; a PGP key is offered. No public VDP, reward or safe harbor policy is published.",
+      "id": "Kemensos-CSIRT menangani insiden siber untuk Kementerian Sosial. Kontak: pusdatin@kemsos.go.id atau (021) 22804288; tersedia kunci PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kemhan-ttis",
+    "name": "TTIS Kemhan (Pus Siber Inteltekhan)",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemhan.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.kemhan.go.id/portal/aduan",
+    "contact_email": "csirt@kemhan.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemhan.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TTIS Kemhan (Pus Siber Inteltekhan) is the cyber incident response team of the Ministry of Defence. Reports go to csirt@kemhan.go.id through the Aduan Siber procedure; a PGP key is offered and vulnerability assessment is a listed service for constituents. No public VDP, reward or safe harbor policy is published.",
+      "id": "TTIS Kemhan (Pus Siber Inteltekhan) adalah tim tanggap insiden siber Kementerian Pertahanan. Laporan dikirim ke csirt@kemhan.go.id melalui prosedur Aduan Siber; tersedia kunci PGP dan layanan penilaian kerentanan untuk konstituen. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kemlu-csirt",
+    "name": "KEMLU-CSIRT (Kementerian Luar Negeri)",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://www.kemlu.go.id/publikasi/kemlu-csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@kemlu.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemlu.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "KEMLU-CSIRT is the incident response contact for the Ministry of Foreign Affairs and Indonesian missions. Incidents are reported by email to csirt@kemlu.go.id; an RFC2350 document and PGP public key are offered. No public VDP, reward or safe harbor policy is published.",
+      "id": "KEMLU-CSIRT adalah kontak penanganan insiden Kementerian Luar Negeri dan perwakilan RI. Insiden dilaporkan melalui email ke csirt@kemlu.go.id; tersedia dokumen RFC2350 dan kunci publik PGP. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kemnaker-csirt",
+    "name": "Kemnaker-CSIRT",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.kemnaker.go.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.kemnaker.go.id/kontak",
+    "contact_email": "csirt@kemnaker.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kemnaker.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kemnaker-CSIRT receives cyber incident reports for the Ministry of Manpower. The contact page gives csirt@kemnaker.go.id, a PGP key and the 950 complaint line. No public VDP, reward or safe harbor policy is published.",
+      "id": "Kemnaker-CSIRT menerima laporan insiden siber untuk Kementerian Ketenagakerjaan. Halaman kontak mencantumkan csirt@kemnaker.go.id, kunci PGP dan saluran pengaduan 950. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kepriprov-csirt",
+    "name": "KepriProv-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.kepriprov.go.id/kontak",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@kepriprov.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kepriprov.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "KepriProv-CSIRT serves Kepulauan Riau; email csirt@kepriprov.go.id plus an incident ticketing portal at eticketing.csirt.kepriprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "KepriProv-CSIRT melayani Kepulauan Riau; email csirt@kepriprov.go.id dan portal tiket insiden di eticketing.csirt.kepriprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-kitabisa",
+    "name": "Kitabisa",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://security.kitabisa.com/",
+    "policy_url": "https://security.kitabisa.com/",
+    "contact_url": null,
+    "contact_email": "infosec@kitabisa.com",
+    "securitytxt_url": "https://kitabisa.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://security.kitabisa.com/thanks",
+    "domains": [
+      "kitabisa.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Extend Safe Harbor for your vulnerability research that is related to this policy.",
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Reports must be reproduced and sent by the researcher personally; reports sent through automated agents and unverified or fabricated findings are closed.",
+      "id": "Laporan harus direproduksi dan dikirim sendiri oleh peneliti; laporan lewat agen otomatis serta temuan yang tidak terverifikasi atau dibuat-buat akan ditutup."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kitabisa runs a public responsible disclosure policy with explicit safe harbor. Report to infosec@kitabisa.com; scope covers kitabisa.com services, Android/iOS apps and the kitabisa GitHub organization. Hall of Fame at security.kitabisa.com/thanks. No reward is stated in the policy.",
+      "id": "Kitabisa menjalankan kebijakan pengungkapan kerentanan publik dengan safe harbor eksplisit. Laporkan ke infosec@kitabisa.com; cakupan mencakup layanan kitabisa.com, aplikasi Android/iOS, dan organisasi GitHub kitabisa. Hall of Fame di security.kitabisa.com/thanks. Tidak ada imbalan yang dinyatakan dalam kebijakan."
+    },
+    "program_type": "active"
   },
   {
     "id": "id-kobar-csirt",
@@ -3009,6 +5102,43 @@
     }
   },
   {
+    "id": "id-kupang-csirt",
+    "name": "Kota Kupang CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.kupangkota.go.id/contact",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@kupangkota.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kupangkota.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Kota Kupang CSIRT serves Kota Kupang; contact is csirt@kupangkota.go.id with optional PGP. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Kota Kupang CSIRT melayani Kota Kupang; kontak csirt@kupangkota.go.id dengan opsi PGP. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-kutim-csirt-east-kutai",
     "name": "KUTIM-CSIRT, East Kutai",
     "country_code": "ID",
@@ -3045,6 +5175,47 @@
       "en": "Open to international researchers. Hall of Fame; aliases allowed",
       "id": "Terbuka untuk peneliti internasional. Hall of Fame; alias boleh"
     }
+  },
+  {
+    "id": "id-lampungprov-csirt",
+    "name": "LampungProv-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.lampungprov.go.id/page/pelaporan",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@lampungprov.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lampungprov.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Incident reports must include a photo or scan of the reporter's identity card and incident evidence.",
+      "id": "Laporan insiden harus melampirkan foto atau scan kartu identitas pelapor dan bukti insiden."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT Pemerintah Provinsi Lampung accepts incident reports at csirt@lampungprov.go.id; the Pelaporan page requires an ID card photo or scan and incident evidence. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "CSIRT Pemerintah Provinsi Lampung menerima laporan insiden melalui csirt@lampungprov.go.id; halaman Pelaporan mewajibkan foto atau scan kartu identitas dan bukti insiden. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-landakkab-csirt",
@@ -3084,6 +5255,191 @@
     }
   },
   {
+    "id": "id-limapuluhkota-csirt",
+    "name": "Lima Puluh Kota-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.limapuluhkotakab.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@limapuluhkotakab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "limapuluhkotakab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lima Puluh Kota-CSIRT handles cyber complaints for Kabupaten Lima Puluh Kota; contact is csirt@limapuluhkotakab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Lima Puluh Kota-CSIRT menangani aduan siber Kabupaten Lima Puluh Kota; kontak csirt@limapuluhkotakab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-lippo-life-csirt",
+    "name": "Lippo Life Assurance",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://lippolife.co.id/csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@lippolife.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lippolife.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Lippo Life Assurance runs a public CSIRT channel for incident reports from external researchers and the public; reports go to csirt@lippolife.co.id, with PGP encryption mentioned. No VDP or reward is offered.",
+      "id": "Lippo Life Assurance menyediakan kanal CSIRT publik untuk laporan insiden dari peneliti eksternal dan masyarakat; laporan dikirim ke csirt@lippolife.co.id, dengan enkripsi PGP disebutkan. Tidak ada VDP atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-ma-csirt",
+    "name": "MA-CSIRT (Mahkamah Agung)",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://csirt.mahkamahagung.go.id/",
+    "policy_url": "https://csirt.mahkamahagung.go.id/storage/embed/3.a.%20RFC2350%20ma-cisrt%20-%20final.docx%20(1)_1684919355.pdf",
+    "contact_url": "https://csirt.mahkamahagung.go.id/menu/Kontak%20Kami",
+    "contact_email": "csirt@mahkamahagung.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mahkamahagung.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MA-CSIRT covers the Supreme Court and the courts below it. Contact is csirt@mahkamahagung.go.id or (021) 3843348 ext. 477; the RFC2350 PDF is published on the CSIRT site. The site also offers vulnerability assessment for constituent units. No public VDP, reward or safe harbor policy is published.",
+      "id": "MA-CSIRT mencakup Mahkamah Agung dan badan peradilan di bawahnya. Kontak: csirt@mahkamahagung.go.id atau (021) 3843348 ext. 477; PDF RFC2350 tersedia di situs CSIRT. Situs juga menawarkan penilaian kerentanan bagi satuan kerja konstituen. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-madina-csirt",
+    "name": "Madina-CSIRT (Mandailing Natal)",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.madina.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "diskominfo@mail.madina.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "madina.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT Mandailing Natal (Madina) serves Kabupaten Mandailing Natal; contact is diskominfo@mail.madina.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "CSIRT Mandailing Natal (Madina) melayani Kabupaten Mandailing Natal; kontak diskominfo@mail.madina.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-magelangkab-csirt",
+    "name": "MagelangKab-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.magelangkab.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@magelangkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "magelangkab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MagelangKab-CSIRT serves Kabupaten Magelang; contact is csirt@magelangkab.go.id. This is separate from the existing CSIRT Kota Magelang entry. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "MagelangKab-CSIRT melayani Kabupaten Magelang; kontak csirt@magelangkab.go.id. Entri ini berbeda dari CSIRT Kota Magelang yang sudah ada. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-majalengkakab-csirt",
     "name": "MajalengkaKab-CSIRT",
     "country_code": "ID",
@@ -3121,6 +5477,121 @@
       "en": "Disclosure policy (updated 27 Oct 2026) with explicit safe harbor within regency authority. Reports via PGP-encrypted form or PGP email; no KTP copy requested. Certificate and appreciation-page listing for verified findings; no financial reward. Coordinated disclosure up to 90 days.",
       "id": "Kebijakan pengungkapan (diperbarui 27 Okt 2026) dengan safe harbor eksplisit sebatas kewenangan kabupaten. Laporan via formulir terenkripsi PGP atau email PGP; tidak meminta salinan KTP. Sertifikat dan pencatatan di halaman apresiasi untuk temuan terverifikasi; tanpa imbalan finansial. Pengungkapan terkoordinasi maksimal 90 hari."
     }
+  },
+  {
+    "id": "id-makassar-csirt",
+    "name": "Makassar-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.makassarkota.go.id/contact",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@makassarkota.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "makassarkota.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Makassar-CSIRT serves Kota Makassar; contact is csirt@makassarkota.go.id and PGP is offered for encrypted email. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Makassar-CSIRT melayani Kota Makassar; kontak csirt@makassarkota.go.id dan tersedia PGP untuk email terenkripsi. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-maybank-indonesia-csirt",
+    "name": "Bank Maybank Indonesia-CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.maybank.co.id/en/others/rfc-2350",
+    "policy_url": "https://www.maybank.co.id/en/others/-/media/Downloaded%20Content/pdf/RFC-2350-Bank-Maybank-Indonesia-CSIRT_ENG.pdf",
+    "contact_url": null,
+    "contact_email": "csirt@maybank.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "maybank.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Incident reports must include a photo or scan of an identity card, plus incident evidence such as screenshots or log files.",
+      "id": "Laporan insiden harus menyertakan foto atau pindai kartu identitas, serta bukti insiden berupa tangkapan layar atau berkas log."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bank Maybank Indonesia-CSIRT's RFC 2350 profile lists csirt@maybank.co.id as the primary contact. Incident reports must attach an identity card scan and supporting evidence. No VDP or reward is offered.",
+      "id": "Profil RFC 2350 Bank Maybank Indonesia-CSIRT mencantumkan csirt@maybank.co.id sebagai kontak utama. Laporan insiden wajib melampirkan pindai kartu identitas dan bukti pendukung. Tidak ada VDP atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-medan-csirt",
+    "name": "Medan-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://medancsirt.medan.go.id/contact",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "medancsirt@pemkomedan.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "medan.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Medan-CSIRT serves Kota Medan; the RFC 2350 lists medancsirt@pemkomedan.go.id and telephone (061) 6611410. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Medan-CSIRT melayani Kota Medan; RFC 2350 mencantumkan medancsirt@pemkomedan.go.id dan telepon (061) 6611410. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-mifx",
@@ -3240,6 +5711,44 @@
     }
   },
   {
+    "id": "id-mojokerto-csirt",
+    "name": "Mojokerto-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.mojokertokota.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@mojokertokota.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mojokertokota.go.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Mojokerto-CSIRT serves Kota Mojokerto; contact is csirt@mojokertokota.go.id and a security report form is available at sandi.mojokertokota.go.id/helpdesk. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Mojokerto-CSIRT melayani Kota Mojokerto; kontak csirt@mojokertokota.go.id dan formulir laporan keamanan tersedia di sandi.mojokertokota.go.id/helpdesk. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-nganjuk-csirt",
     "name": "Nganjuk-CSIRT",
     "country_code": "ID",
@@ -3280,6 +5789,80 @@
       "en": "Official RFC 2350 (v1.0, 10 Jan 2024): vulnerability handling applies only when the reporter owns the electronic system; reports from non-owners are not handled; incident reporting requires an ID-card attachment. Certificate proven in practice (23 Oct 2026). Confirm eligibility/permission by email first; passive findings only",
       "id": "RFC 2350 resmi (v1.0, 10 Jan 2024): penanganan kerawanan hanya berlaku bila pelapor adalah pemilik sistem elektronik; laporan dari bukan pemilik tidak ditangani; pelaporan insiden mewajibkan lampiran KTP. Sertifikat terbukti dalam praktik (23 Okt 2026). Konfirmasi eligibilitas/izin via email dulu; temuan pasif saja"
     }
+  },
+  {
+    "id": "id-ntbprov-csirt",
+    "name": "NTBProv-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.ntbprov.go.id/portal/aduan",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "sandikami@ntbprov.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ntbprov.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NTBProv-CSIRT serves Nusa Tenggara Barat; the Aduan Siber page routes incident reports to sandikami@ntbprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "NTBProv-CSIRT melayani Nusa Tenggara Barat; halaman Aduan Siber mengarahkan laporan insiden ke sandikami@ntbprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-ocbc-nisp-csirt",
+    "name": "Bank OCBC NISP-CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.ocbc.id/asset/media/feature/aboutocbc/informasi/pengumuman/2025/id/CSIRT-RFC2350-OCBC_ID",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@ocbc.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ocbc.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bank OCBC NISP-CSIRT's RFC 2350 document lists csirt@ocbc.id as the contact for cybersecurity incident reports, monitored 24/7. It is an incident channel, not a bug bounty.",
+      "id": "Dokumen RFC 2350 Bank OCBC NISP-CSIRT mencantumkan csirt@ocbc.id sebagai kontak laporan insiden keamanan siber, dipantau 24/7. Ini kanal insiden, bukan bug bounty."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-ogan-ilir",
@@ -3405,6 +5988,43 @@
     }
   },
   {
+    "id": "id-pabarprov-csirt",
+    "name": "Pabar Prov-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.papuabaratprov.go.id/portal/kontak",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "aduansiber@papuabaratprov.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "papuabaratprov.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pabar Prov-CSIRT serves Papua Barat; reports go to aduansiber@papuabaratprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Pabar Prov-CSIRT melayani Papua Barat; laporan dikirim ke aduansiber@papuabaratprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-padang-jdih",
     "name": "Padang JDIH",
     "country_code": "ID",
@@ -3481,6 +6101,157 @@
     }
   },
   {
+    "id": "id-pcr-csirt",
+    "name": "CSIRT Politeknik Caltex Riau (UKM)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://csirt.pcr.ac.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@pcr.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pcr.ac.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT PCR is a student cybersecurity unit (UKM) at Politeknik Caltex Riau, in the TTIS registration stage per ACAD-CSIRT. It is reachable at csirt@pcr.ac.id but offers no public incident intake form, policy, safe harbor or reward.",
+      "id": "CSIRT PCR adalah unit kegiatan mahasiswa (UKM) keamanan siber di Politeknik Caltex Riau, dalam tahap registrasi TTIS menurut ACAD-CSIRT. Dapat dihubungi di csirt@pcr.ac.id tetapi tidak menyediakan formulir pelaporan insiden publik, kebijakan, safe harbor, atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-pelindo-csirt",
+    "name": "Pelindo-CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://pelindo.co.id/.well-known/security.txt",
+    "policy_url": "https://csirt.pelindo.co.id/rfc2350/",
+    "contact_url": null,
+    "contact_email": "csirt@pelindo.co.id",
+    "securitytxt_url": "https://pelindo.co.id/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pelindo.co.id"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Institutional security.txt on the Pelindo domain points to the Pelindo CSIRT. Contact is csirt@pelindo.co.id; the file lists a PGP key, a policy URL at csirt.pelindo.co.id/rfc2350/ and preferred languages Indonesian and English. No VDP terms or safe harbor statement appear in the security.txt.",
+      "id": "security.txt institusional pada domain Pelindo mengarah ke CSIRT Pelindo. Kontak: csirt@pelindo.co.id; berkas mencantumkan kunci PGP, URL kebijakan di csirt.pelindo.co.id/rfc2350/ serta bahasa Indonesia dan Inggris. Tidak ada ketentuan VDP atau pernyataan safe harbor dalam security.txt."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-pertamina-cirt",
+    "name": "CIRT Pertamina",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://cirt.pertamina.com/",
+    "policy_url": "https://cirt.pertamina.com/rfc-2350/",
+    "contact_url": null,
+    "contact_email": "infosec@pertamina.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pertamina.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CIRT Pertamina is the cyber incident response team for Pertamina Group. Incident reports go to infosec@pertamina.com or 1500234; the RFC2350 profile is published at cirt.pertamina.com/rfc-2350/. No public VDP, reward or safe harbor policy is published.",
+      "id": "CIRT Pertamina adalah tim tanggap insiden siber Pertamina Group. Laporan insiden dikirim ke infosec@pertamina.com atau 1500234; profil RFC2350 tersedia di cirt.pertamina.com/rfc-2350/. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-pii-csirt",
+    "name": "PII-CSIRT / TRIS (Persatuan Insinyur Indonesia)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.pii.or.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@email.pii.or.id",
+    "securitytxt_url": "https://csirt.pii.or.id/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pii.or.id"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PII-CSIRT (TRIS) is the incident response team of Persatuan Insinyur Indonesia. Contact csirt@email.pii.or.id. The security.txt published on csirt.pii.or.id expires 2026-10-31 and should be renewed.",
+      "id": "PII-CSIRT (TRIS) adalah tim tanggap insiden Persatuan Insinyur Indonesia. Kontak csirt@email.pii.or.id. security.txt di csirt.pii.or.id kedaluwarsa 2026-10-31 dan perlu diperbarui."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-pintu",
     "name": "Pintu Bug Bounty",
     "country_code": "ID",
@@ -3520,6 +6291,121 @@
       "en": "Crypto exchange bug bounty on its own platform with explicit safe harbour and published reward table. First response SLA 2 business days. Automated scanner reports are out of scope.",
       "id": "Bug bounty bursa kripto di platform sendiri dengan safe harbour eksplisit dan tabel hadiah terpublikasi. SLA respons pertama 2 hari kerja. Laporan pemindai otomatis di luar cakupan."
     }
+  },
+  {
+    "id": "id-platinum-network",
+    "name": "PT Platinum Network Indonesia",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://platinum.net.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "info@platinum.net.id",
+    "securitytxt_url": "https://platinum.net.id/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "platinum.net.id"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ISP and data center operator PT Platinum Network Indonesia publishes an institutional security.txt with contact info@platinum.net.id and a contact page. No separate VDP page or reward information was found.",
+      "id": "Penyedia internet dan data center PT Platinum Network Indonesia menerbitkan security.txt institusional dengan kontak info@platinum.net.id dan halaman kontak. Tidak ditemukan halaman VDP terpisah atau informasi imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-pln-nusa-daya-csirt",
+    "name": "PLN Nusa Daya CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.csirt.plnnusadaya.co.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "soc@plnnusadaya.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "plnnusadaya.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PLNND-CSIRT is the incident response team of PT PLN Nusa Daya, a PLN subsidiary. Contact is soc@plnnusadaya.co.id. No public VDP, reward or safe harbor policy is published.",
+      "id": "PLNND-CSIRT adalah tim tanggap insiden PT PLN Nusa Daya, anak perusahaan PLN. Kontak: soc@plnnusadaya.co.id. Tidak ada VDP, imbalan atau kebijakan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-pluang",
+    "name": "Pluang",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://pluang.com/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@pluang.com",
+    "securitytxt_url": "https://pluang.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pluang.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt on pluang.com lists security@pluang.com as the security contact. No public policy page or reward terms were found. The file also contains text addressed to AI agents, which was ignored.",
+      "id": "security.txt di pluang.com mencantumkan security@pluang.com sebagai kontak keamanan. Tidak ditemukan halaman kebijakan publik atau ketentuan imbalan. Berkas itu juga memuat teks yang ditujukan kepada agen AI, yang diabaikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-pnj-csirt",
@@ -3637,6 +6523,80 @@
     }
   },
   {
+    "id": "id-pontianak-csirt",
+    "name": "CSIRT-Pontianak",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.pontianak.go.id/contact",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@pontianak.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pontianak.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT-Pontianak serves Kota Pontianak; contact is csirt@pontianak.go.id with optional PGP. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "CSIRT-Pontianak melayani Kota Pontianak; kontak csirt@pontianak.go.id dengan opsi PGP. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-pp-csirt",
+    "name": "PP-CSIRT (PT PP)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.ptpp.co.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@ptpp.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ptpp.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "PP-CSIRT handles cyber incidents for PT PP (Persero) Tbk. Contact is csirt@ptpp.co.id and the site provides incident reporting, RFC2350 and security guidance. No public VDP, reward or safe harbor policy is published.",
+      "id": "PP-CSIRT menangani insiden siber PT PP (Persero) Tbk. Kontak: csirt@ptpp.co.id dan situs menyediakan pelaporan insiden, RFC2350 serta panduan keamanan. Tidak ada VDP, imbalan atau kebijakan safe harbor publik."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-prasmul-csirt",
     "name": "PRASMUL-CSIRT (Universitas Prasetiya Mulya)",
     "country_code": "ID",
@@ -3747,6 +6707,122 @@
     "notes": {
       "en": "Fintech voluntary vulnerability disclosure program with explicit no-legal-action commitment. Recognition only: certificate of appreciation, no money.",
       "id": "Program pengungkapan kerentanan sukarela fintech dengan komitmen tanpa tindakan hukum eksplisit. Hanya pengakuan: sertifikat apresiasi, tanpa uang."
+    }
+  },
+  {
+    "id": "id-riauprov-csirt",
+    "name": "RiauProv-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.riau.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@riau.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "riau.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RiauProv-CSIRT portal run by Diskominfotik Provinsi Riau; incident reports are accepted through the portal and csirt@riau.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Portal RiauProv-CSIRT yang dikelola Diskominfotik Provinsi Riau; laporan insiden diterima melalui portal dan csirt@riau.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-rskd-csirt-dharmais",
+    "name": "RSKD-CSIRT (Rumah Sakit Kanker Dharmais)",
+    "country_code": "ID",
+    "category": "national_government",
+    "official_url": "https://www.rskdharmais.go.id/csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@dharmais.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rskdharmais.go.id",
+      "dharmais.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Reports must attach the reporter's identity, incident evidence and a chronology; confidential reports should be encrypted with the RSKD-CSIRT PGP key.",
+      "id": "Laporan harus melampirkan identitas pelapor, bukti insiden, dan kronologi; laporan rahasia sebaiknya dienkripsi dengan kunci PGP RSKD-CSIRT."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RSKD-CSIRT is the incident response team of Rumah Sakit Kanker Dharmais. Report by email to csirt@dharmais.co.id, or use the 24-hour SIMRS hotline +62 812 2508 2350. The team coordinates with the health sector TTIS and BSSN.",
+      "id": "RSKD-CSIRT adalah tim tanggap insiden Rumah Sakit Kanker Dharmais. Laporkan melalui email csirt@dharmais.co.id atau hotline SIMRS 24 jam +62 812 2508 2350. Tim berkoordinasi dengan TTIS sektor kesehatan dan BSSN."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-rupiahtoken",
+    "name": "RupiahToken",
+    "country_code": "ID",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://rupiahtoken.com/blog/bug-bounty-program",
+    "policy_url": "https://rupiahtoken.com/blog/bug-bounty-program",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rupiahtoken.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RupiahToken's bug bounty covers www and api.rupiahtoken.com, pays 500,000 to 10,000,000 IDRT by OWASP severity for medium-to-critical first reports with proof of concept, sent by email.",
+      "id": "Bug bounty RupiahToken mencakup www dan api.rupiahtoken.com, membayar 500.000 hingga 10.000.000 IDRT berdasarkan tingkat keparahan OWASP untuk laporan pertama tingkat sedang hingga kritis beserta proof of concept, yang dikirim melalui email."
     }
   },
   {
@@ -3900,6 +6976,44 @@
     }
   },
   {
+    "id": "id-sekolah-mu",
+    "name": "Sekolah.mu",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://vdp.sekolah.mu/",
+    "policy_url": "https://vdp.sekolah.mu/program",
+    "contact_url": "https://vdp.sekolah.mu/submit",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://vdp.sekolah.mu/hall-of-fame",
+    "domains": [
+      "sekolah.mu",
+      "vdp.sekolah.mu"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Research in good faith is treated as authorized under this policy.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "VDP platform with a web form (CVSS 4.0 scoring, proof-of-concept upload up to 10MB, report thread updates). Non-bounty recognition model with Hall of Fame and badges; 48h initial triage target. Testing is authorized only for listed in-scope assets; social engineering, physical testing, DoS, and high-volume scanning are prohibited.",
+      "id": "Platform VDP dengan formulir web (skor CVSS 4.0, unggah proof-of-concept maksimal 10MB, pembaruan thread laporan). Model pengakuan non-bounty melalui Hall of Fame dan badge; target triase awal 48 jam. Pengujian hanya diizinkan untuk aset yang tercantum dalam cakupan; social engineering, pengujian fisik, DoS, dan pemindaian bervolume tinggi dilarang."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "id-semarangkab-csirt",
     "name": "SemarangKab-CSIRT",
     "country_code": "ID",
@@ -3936,6 +7050,89 @@
       "en": "Semarang regency CSIRT ticket portal for incident reporting by regional agencies and villages. Passive channel; no public VDP found.",
       "id": "Portal tiket CSIRT Kabupaten Semarang untuk pelaporan insiden perangkat daerah dan desa. Kanal pasif; tidak ditemukan VDP publik."
     }
+  },
+  {
+    "id": "id-sirclo",
+    "name": "SIRCLO",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://bounty.sirclo.com/",
+    "policy_url": "https://bounty.sirclo.com/",
+    "contact_url": null,
+    "contact_email": "bugs@sirclo.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sirclo.com",
+      "orami.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "Impact-based bounty at SIRCLO's discretion; no amounts or bounty table are published.",
+      "id": "Bounty berbasis dampak sesuai kebijakan SIRCLO; tidak ada nominal atau tabel bounty yang dipublikasikan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Reports must stay confidential: the issue may not be disclosed to the public or a third party before it is fixed and SIRCLO gives prior written consent.",
+      "id": "Laporan harus tetap rahasia: temuan tidak boleh diungkapkan ke publik atau pihak ketiga sebelum diperbaiki dan SIRCLO memberi persetujuan tertulis sebelumnya."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public bug bounty rules page for SIRCLO; reports are sent by email to bugs@sirclo.com with the subject [Bug Bounty SIRCLO] plus a description, reproduction steps, and affected component. In-scope property is *.orami.co.id; fraud reports go to ext-fraud@sirclo.com. Program terms are discretionary and may change or end at any time.",
+      "id": "Halaman aturan bug bounty publik SIRCLO; laporan dikirim lewat email ke bugs@sirclo.com dengan subjek [Bug Bounty SIRCLO] serta deskripsi, langkah reproduksi, dan komponen terdampak. Properti dalam cakupan adalah *.orami.co.id; laporan fraud ke ext-fraud@sirclo.com. Ketentuan program bersifat diskresi dan dapat berubah atau berakhir sewaktu-waktu."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "id-smti-pontianak-csirt",
+    "name": "SMTI Pontianak CSIRT (SMK SMTI Pontianak)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://smtipontianak.sch.id/csirt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "admin@smtipontianak.sch.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "smtipontianak.sch.id"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of SMK SMTI Pontianak, a vocational high school under the Ministry of Industry, coordinated with Kemenperin-CSIRT and BSSN. Incident reports go to admin@smtipontianak.sch.id or the school whistleblowing channel. No VDP policy, safe harbor or reward is published.",
+      "id": "CSIRT SMK SMTI Pontianak, sekolah menengah kejuruan di bawah Kementerian Perindustrian, dikoordinasikan dengan Kemenperin-CSIRT dan BSSN. Laporan insiden ke admin@smtipontianak.sch.id atau kanal whistleblowing sekolah. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-snipset",
@@ -4011,6 +7208,43 @@
       "en": "Health college responsible disclosure page: confidential handling, no punishment for responsible reporters, optional Hall of Fame listing with consent, reply within 3 working days. Scope stikesmm.ac.id and subdomains.",
       "id": "Halaman pengungkapan bertanggung jawab sekolah tinggi kesehatan: penanganan rahasia, tanpa hukuman bagi pelapor yang bertanggung jawab, pencatatan Hall of Fame opsional dengan persetujuan, balasan maksimal 3 hari kerja. Cakupan stikesmm.ac.id dan subdomain."
     }
+  },
+  {
+    "id": "id-stpn-csirt",
+    "name": "STPN CSIRT (Sekolah Tinggi Pertanahan Nasional)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://stpn.ac.id/teknologi-informasi-dan-komunikasi/csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@stpn.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stpn.ac.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "STPN CSIRT is the cyber incident response team of Politeknik Agraria STPN, listed by ACAD-CSIRT as BSSN-registered (STR). The official page describes its detection, analysis and response roles but exposes no public contact address; csirt@stpn.ac.id comes from the ACAD-CSIRT directory.",
+      "id": "STPN CSIRT adalah tim tanggap insiden siber Politeknik Agraria STPN, tercatat di ACAD-CSIRT sebagai terdaftar BSSN (STR). Halaman resminya menjelaskan peran deteksi, analisis, dan respons, tetapi tidak mencantumkan alamat kontak publik; csirt@stpn.ac.id berasal dari direktori ACAD-CSIRT."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-sukoharjokab-csirt",
@@ -4123,6 +7357,43 @@
       "en": "official \"Kebijakan Safe Harbor\" (Safe Harbor Policy) grants legal protection to researchers who do not exploit beyond proof-of-concept, do not damage or modify data, do not leak data, and do not perform DoS/phishing; permanent HoF + digital certificate + reputation points",
       "id": "\"Kebijakan Safe Harbor\" resmi memberi perlindungan hukum bagi peneliti yang tidak mengeksploitasi melebihi proof-of-concept, tidak merusak/mengubah data, tidak membocorkan data, dan tidak melakukan DoS/phishing; HoF permanen + sertifikat digital + poin reputasi"
     }
+  },
+  {
+    "id": "id-sumselprov-csirt",
+    "name": "SumselProv-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.sumselprov.go.id/portal/kontak",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@sumselprov.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "sumselprov.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SumselProv-CSIRT serves Sumatera Selatan; contact is csirt@sumselprov.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "SumselProv-CSIRT melayani Sumatera Selatan; kontak csirt@sumselprov.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-surabaya-security-txt",
@@ -4241,6 +7512,43 @@
     }
   },
   {
+    "id": "id-telkom-csirt",
+    "name": "Telkom CSIRT",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.telkom.co.id/index",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@telkom.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "telkom.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Telkom CSIRT is the incident response team of PT Telkom Indonesia. Contact is csirt@telkom.co.id, 021 30205885 or +62 811 106 776 21. No public VDP, reward or safe harbor policy is published on the CSIRT page.",
+      "id": "Telkom CSIRT adalah tim tanggap insiden PT Telkom Indonesia. Kontak: csirt@telkom.co.id, 021 30205885 atau +62 811 106 776 21. Tidak ada VDP, imbalan atau kebijakan safe harbor publik di halaman CSIRT."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-telkom-university",
     "name": "Telkom University",
     "country_code": "ID",
@@ -4313,6 +7621,193 @@
       "en": "csirt@telkomsel.com; incidental findings only",
       "id": "csirt@telkomsel.com; temuan insidental saja"
     }
+  },
+  {
+    "id": "id-temanggung-csirt",
+    "name": "Temanggung-CSIRT",
+    "country_code": "ID",
+    "category": "subnational_government",
+    "official_url": "https://csirt.temanggungkab.go.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@temanggungkab.go.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "temanggungkab.go.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Temanggung-CSIRT serves Kabupaten Temanggung; contact is csirt@temanggungkab.go.id. No public VDP policy or safe-harbor statement was found on the pages read.",
+      "id": "Temanggung-CSIRT melayani Kabupaten Temanggung; kontak csirt@temanggungkab.go.id. Tidak ditemukan kebijakan VDP publik atau pernyataan safe harbor pada halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-thiscrb",
+    "name": "This Cirebon",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://thiscrb.com/vulnerability-disclosure-policy-vdp/",
+    "policy_url": "https://thiscrb.com/vulnerability-disclosure-policy-vdp/",
+    "contact_url": null,
+    "contact_email": "it-security@thiscrb.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "thiscrb.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks",
+      "certificate",
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Online media outlet This Cirebon runs a public VDP. Report to it-security@thiscrb.com. Rules prohibit social engineering, DoS, automated scanners without permission and public disclosure. No reward is offered; valid reports may receive thanks, a digital certificate and Hall of Fame listing.",
+      "id": "Media online This Cirebon menjalankan VDP publik. Laporkan ke it-security@thiscrb.com. Aturan melarang social engineering, DoS, scanner otomatis tanpa izin, dan pengungkapan publik. Tidak ada imbalan; laporan valid dapat memperoleh ucapan terima kasih, sertifikat digital, dan pencantuman Hall of Fame."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "id-tiket-com",
+    "name": "Tiket.com",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://www.tiket.com/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.tiket.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tiket.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Security contact file for PT Global Tiket Network at tiket.com; the only contact is a phone number (tel:+628041500878) with an expiry in August 2027. No email, policy page, scope, or reward information is published.",
+      "id": "Berkas kontak keamanan PT Global Tiket Network di tiket.com; satu-satunya kontak adalah nomor telepon (tel:+628041500878) dengan kedaluwarsa Agustus 2027. Tidak ada email, halaman kebijakan, cakupan, atau informasi hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-transjakarta-csirt",
+    "name": "Transjakarta-CSIRT (PT Transportasi Jakarta)",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://csirt.transjakarta.co.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@transjakarta.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "transjakarta.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Transjakarta-CSIRT handles incidents for PT Transportasi Jakarta (Transjakarta), registered with BSSN as 385/CSIRT.01.19/BSSN/07/2024. Report by email to csirt@transjakarta.co.id. An RFC 2350 profile and technical guides are published.",
+      "id": "Transjakarta-CSIRT menangani insiden PT Transportasi Jakarta (Transjakarta), terdaftar di BSSN dengan nomor 385/CSIRT.01.19/BSSN/07/2024. Laporkan melalui email csirt@transjakarta.co.id. Profil RFC 2350 dan panduan teknis tersedia."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-triv-bug-bounty",
+    "name": "Triv",
+    "country_code": "ID",
+    "category": "company",
+    "official_url": "https://triv.co.id/en/home/security",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "help@triv.co.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "triv.co.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Triv's security page announces a 'Triv Bug Bounty Program' but publishes no policy, scope, or reward details; the only intake channel shown is help@triv.co.id. Reward terms are unknown.",
+      "id": "Halaman keamanan Triv mengumumkan 'Triv Bug Bounty Program' tetapi tidak mempublikasikan kebijakan, lingkup, atau rincian imbalan; satu-satunya kanal masuk yang ditampilkan adalah help@triv.co.id. Ketentuan imbalan belum diketahui."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-truemoney-indonesia",
@@ -4507,6 +8002,44 @@
       "en": "numbered official certificate + validation page; response 6 days",
       "id": "sertifikat resmi bernomor + halaman validasi; respons 6 hari"
     }
+  },
+  {
+    "id": "id-ubbg-csirt",
+    "name": "CSIRT Universitas Bina Bangsa Getsempena (UBBG)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://csirt.bbg.ac.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@bbg.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bbg.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT-UBBG serves Universitas Bina Bangsa Getsempena with incident handling, technical guidance and an Aduan Siber channel. Contact is csirt@bbg.ac.id. No VDP policy, safe harbor or reward is published.",
+      "id": "CSIRT-UBBG melayani Universitas Bina Bangsa Getsempena dengan penanganan insiden, panduan teknis, dan kanal Aduan Siber. Kontak: csirt@bbg.ac.id. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-ubhara-jaya",
@@ -4733,6 +8266,86 @@
     }
   },
   {
+    "id": "id-uin-saizu-csirt",
+    "name": "UINSAIZU-CSIRT (UIN Prof. K.H. Saifuddin Zuhri Purwokerto)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://tipd.uinsaizu.ac.id/home/csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@uinsaizu.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uinsaizu.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Reports through the UPT TIPD complaint form require a real identity (ID card, student number NIM or staff number NIP).",
+      "id": "Laporan melalui formulir pengaduan UPT TIPD wajib memakai identitas asli (KTP, NIM, atau NIP)."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UINSAIZU-CSIRT is the incident response team of UIN Prof. K.H. Saifuddin Zuhri Purwokerto, managed by UPT TIPD. The CSIRT page describes incident handling, forensics, advisories and proactive services; reports go through the UPT TIPD complaint form or csirt@uinsaizu.ac.id. No public VDP policy, safe harbor or reward was found.",
+      "id": "UINSAIZU-CSIRT adalah tim tanggap insiden UIN Prof. K.H. Saifuddin Zuhri Purwokerto di bawah UPT TIPD. Halaman CSIRT menjelaskan penanganan insiden, forensik, advisory, dan layanan proaktif; laporan melalui formulir pengaduan UPT TIPD atau csirt@uinsaizu.ac.id. Tidak ditemukan kebijakan VDP, safe harbor, atau imbalan publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-uin-salatiga-csirt",
+    "name": "CSIRT UIN Salatiga (UPT TIPD)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://tipd.uinsalatiga.ac.id/lapor-insiden/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "tipd@uinsalatiga.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uinsalatiga.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UPT TIPD UIN Salatiga operates a CSIRT incident report form with an emergency hotline (WhatsApp 0811-2885-0007) and email tipd@uinsalatiga.ac.id. The unit states ISO/IEC 27001-based security operations. No VDP policy, safe harbor or reward is published.",
+      "id": "UPT TIPD UIN Salatiga menyediakan formulir laporan insiden CSIRT dengan hotline darurat (WhatsApp 0811-2885-0007) dan email tipd@uinsalatiga.ac.id. Unit ini menyatakan operasi keamanan berbasis ISO/IEC 27001. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-uinsi-csirt",
     "name": "UINSI-CSIRT (UIN Sultan Aji Muhammad Idris Samarinda)",
     "country_code": "ID",
@@ -4773,6 +8386,85 @@
       "en": "University CSIRT incident-reporting channel for all UINSI work units; reports include ID scan and evidence. Passive channel.",
       "id": "Kanal pelaporan insiden CSIRT universitas untuk seluruh unit kerja UINSI; laporan menyertakan scan identitas dan bukti. Kanal pasif."
     }
+  },
+  {
+    "id": "id-uksw-csirt",
+    "name": "UKSW-CSIRT (Universitas Kristen Satya Wacana)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://p3mi.uksw.edu/pages/csirt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@uksw.edu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uksw.edu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UKSW-CSIRT is the CSIRT of Universitas Kristen Satya Wacana under its Directorate of Security, Order and Cyber Data, cooperating with BSSN. Reports go to csirt@uksw.edu; RFC 2350 and a PGP key are available. ACAD-CSIRT also lists csirt@uksw.ac.id. No VDP policy, safe harbor or reward is stated.",
+      "id": "UKSW-CSIRT adalah CSIRT Universitas Kristen Satya Wacana di bawah Direktorat Keamanan, Ketertiban dan Data Siber, bekerja sama dengan BSSN. Laporan ke csirt@uksw.edu; dokumen RFC 2350 dan kunci PGP tersedia. ACAD-CSIRT juga mencantumkan csirt@uksw.ac.id. Tidak ada kebijakan VDP, safe harbor, atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "id-ummetro-csirt",
+    "name": "UMMETRO-CSIRT (Universitas Muhammadiyah Metro)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://csirt.ummetro.ac.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@ummetro.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ummetro.ac.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID",
+      "EN"
+    ],
+    "restriction": {
+      "type": "id_required",
+      "en": "Reports must include a photo or scan of an identity card and incident evidence.",
+      "id": "Laporan harus menyertakan foto/scan kartu identitas dan bukti insiden."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UMMETRO-CSIRT is the CSIRT of Universitas Muhammadiyah Metro. Incident reports are sent to csirt@ummetro.ac.id with an ID card scan and evidence; PGP encryption and an RFC 2350 profile are available. No VDP policy, safe harbor or reward is stated.",
+      "id": "UMMETRO-CSIRT adalah CSIRT Universitas Muhammadiyah Metro. Laporan insiden dikirim ke csirt@ummetro.ac.id dengan lampiran kartu identitas dan bukti; tersedia enkripsi PGP dan profil RFC 2350. Tidak ada kebijakan VDP, safe harbor, atau imbalan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-umy",
@@ -4889,6 +8581,44 @@
       "en": "University CSIRT incident-reporting channel with published PGP key. Passive channel; no testing invitation.",
       "id": "Kanal pelaporan insiden CSIRT universitas dengan kunci PGP terpublikasi. Kanal pasif; tanpa undangan pengujian."
     }
+  },
+  {
+    "id": "id-unesa-csirt",
+    "name": "CSIRT Universitas Negeri Surabaya (UNESA)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://csirt.unesa.ac.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.unesa.ac.id/page/aduan-siber",
+    "contact_email": "csirt@unesa.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unesa.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Universitas Negeri Surabaya (UNESA), registered with BSSN. Incident reports go through the Aduan Siber form or email csirt@unesa.ac.id; the team also publishes security advisories and awareness material. No VDP policy, safe harbor or reward is published.",
+      "id": "CSIRT Universitas Negeri Surabaya (UNESA) yang terdaftar di BSSN. Laporan insiden melalui formulir Aduan Siber atau email csirt@unesa.ac.id; tim juga menyediakan advisory keamanan dan edukasi. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-unhas-csirt",
@@ -5008,6 +8738,48 @@
       "en": "Coordinated vulnerability disclosure with explicit safe harbor stated on the policy page. Scope *.unila.ac.id web apps, official academic systems, and public APIs. Report acknowledgment within 2x24 hours; appreciation at ticket closure.",
       "id": "Pengungkapan kerentanan terkoordinasi dengan safe harbor eksplisit tertulis di halaman kebijakan. Cakupan aplikasi web *.unila.ac.id, sistem akademik resmi, dan API publik. Konfirmasi laporan maksimal 2x24 jam; apresiasi saat tiket ditutup."
     }
+  },
+  {
+    "id": "id-unisri-csirt",
+    "name": "UPTTIKK UNISRI Vulnerability Reporting (Universitas Slamet Riyadi)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://tikk.unisri.ac.id/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "upttikk@unisri.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unisri.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Reporters are expected not to publish findings before validation and remediation are complete.",
+      "id": "Pelapor diharapkan tidak menyebarkan temuan sebelum proses validasi dan perbaikan selesai."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UPTTIKK Universitas Slamet Riyadi operates an on-page vulnerability reporting form for campus applications, with responsible disclosure expectations. Contact: upttikk@unisri.ac.id. No safe harbor or reward is offered.",
+      "id": "UPTTIKK Universitas Slamet Riyadi menyediakan formulir pelaporan kerentanan aplikasi kampus di halamannya, dengan ketentuan responsible disclosure. Kontak: upttikk@unisri.ac.id. Tidak ada safe harbor atau imbalan."
+    },
+    "program_type": "active"
   },
   {
     "id": "id-universitas-indonesia-csirt",
@@ -5197,6 +8969,43 @@
     }
   },
   {
+    "id": "id-uns-csirt",
+    "name": "CSIRT Universitas Sebelas Maret (UNS)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://dtik.uns.ac.id/csirt/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@mail.uns.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://cdna.uns.ac.id/wp-content/uploads/sites/19/2026/11/Kunci_Publik_PGP_CSIRT_UNS.pdf",
+    "hall_of_fame_url": null,
+    "domains": [
+      "uns.ac.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT UNS, established by Rector's Decree 147/UN27/HK.02/2026, handles cyber incidents in the UNS environment. Reports are accepted by email at csirt@mail.uns.ac.id; an RFC 2350 profile and PGP public key are published. No safe harbor or reward is stated.",
+      "id": "CSIRT UNS, ditetapkan melalui Keputusan Rektor 147/UN27/HK.02/2026, menangani insiden siber di lingkungan UNS. Laporan diterima melalui email csirt@mail.uns.ac.id; profil RFC 2350 dan kunci publik PGP tersedia. Tidak ada pernyataan safe harbor atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "id-untag-semarang",
     "name": "UNTAG Semarang",
     "country_code": "ID",
@@ -5270,6 +9079,44 @@
       "en": "University CSIRT incident-reporting channel (report page, RFC 2350, PGP key, helpdesk). Passive channel.",
       "id": "Kanal pelaporan insiden CSIRT universitas (halaman laporan, RFC 2350, kunci PGP, helpdesk). Kanal pasif."
     }
+  },
+  {
+    "id": "id-unuja-csirt",
+    "name": "UNUJA-CSIRT (Universitas Nurul Jadid)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": "https://csirt.unuja.ac.id/",
+    "policy_url": null,
+    "contact_url": "https://csirt.unuja.ac.id/lapor-insiden/",
+    "contact_email": "csirt@unuja.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unuja.ac.id"
+    ],
+    "channels": [
+      "form",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "UNUJA-CSIRT is the cyber defense center of Universitas Nurul Jadid. Incident reports can be sent via the report form or email csirt@unuja.ac.id, and a PGP key is offered for critical VDP reports. The page does not publish a policy, safe harbor or reward.",
+      "id": "UNUJA-CSIRT adalah pusat pertahanan siber Universitas Nurul Jadid. Laporan insiden dapat dikirim melalui formulir atau email csirt@unuja.ac.id, dan kunci PGP tersedia untuk laporan VDP kritis. Halaman tidak mempublikasikan kebijakan, safe harbor, atau imbalan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-uny-csirt",
@@ -5350,6 +9197,43 @@
       "en": "Bank VDP report form. Reports are made in good faith with no expectation of financial incentive or other rewards; no safe harbor commitment published. Reporter assigns all use and ownership rights of the reported vulnerability to UOB.",
       "id": "Formulir laporan VDP bank. Laporan dibuat dengan itikad baik tanpa harapan insentif finansial atau imbalan lain; tidak ada komitmen safe harbor yang dipublikasikan. Pelapor menyerahkan seluruh hak penggunaan dan kepemilikan kerentanan yang dilaporkan kepada UOB."
     }
+  },
+  {
+    "id": "id-urindo-csirt",
+    "name": "CSIRT Universitas Respati Indonesia (URINDO)",
+    "country_code": "ID",
+    "category": "university",
+    "official_url": null,
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "csirt@urindo.ac.id",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "urindo.ac.id"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "ID"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "ACAD-CSIRT lists csirt.urindo.ac.id as the BSSN-registered (STR) CSIRT portal of Universitas Respati Indonesia, with csirt@urindo.ac.id. The portal returned HTTP 403 or timed out from this environment, so policy, intake form and safe harbor could not be read; the email is the only confirmed channel.",
+      "id": "ACAD-CSIRT mencantumkan csirt.urindo.ac.id sebagai portal CSIRT Universitas Respati Indonesia yang terdaftar BSSN (STR), dengan csirt@urindo.ac.id. Portal mengembalikan HTTP 403 atau timeout dari lingkungan ini, sehingga kebijakan, formulir, dan safe harbor tidak dapat dibaca; email menjadi satu-satunya kanal yang terkonfirmasi."
+    },
+    "program_type": "passive"
   },
   {
     "id": "id-uta45-csirt",
@@ -5588,81 +9472,6 @@
     "notes": {
       "en": "Coordinated disclosure program for the mitigation edge, dashboard, and API. First human response within 72 hours (24 hours for critical), 90-day coordinated disclosure, manual validation required. Anonymous reporting allowed; PGP fingerprint published on the policy page and security.txt.",
       "id": "Program pengungkapan terkoordinasi untuk edge mitigasi, dasbor, dan API. Respons manusia pertama dalam 72 jam (24 jam untuk kritis), pengungkapan terkoordinasi 90 hari, validasi manual wajib. Pelaporan anonim diperbolehkan; sidik jari PGP dipublikasikan di halaman kebijakan dan security.txt."
-    }
-  },
-  {
-    "id": "id-kelashack",
-    "name": "KelasHack",
-    "country_code": "ID",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://kelashack.id/vulnerability-disclosure-program",
-    "policy_url": "https://kelashack.id/vulnerability-disclosure-program",
-    "contact_url": "https://kelashack.id/contact-us",
-    "contact_email": "admin@kelashack.id",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "kelashack.id"
-    ],
-    "channels": [
-      "email",
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "ID"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indonesian security community KelasHack with a vulnerability disclosure program.",
-      "id": "Komunitas keamanan Indonesia KelasHack dengan program pengungkapan kerentanan."
-    }
-  },
-  {
-    "id": "id-rupiahtoken",
-    "name": "RupiahToken",
-    "country_code": "ID",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://rupiahtoken.com/blog/bug-bounty-program",
-    "policy_url": "https://rupiahtoken.com/blog/bug-bounty-program",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "rupiahtoken.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "RupiahToken's bug bounty covers www and api.rupiahtoken.com, pays 500,000 to 10,000,000 IDRT by OWASP severity for medium-to-critical first reports with proof of concept, sent by email.",
-      "id": "Bug bounty RupiahToken mencakup www dan api.rupiahtoken.com, membayar 500.000 hingga 10.000.000 IDRT berdasarkan tingkat keparahan OWASP untuk laporan pertama tingkat sedang hingga kritis beserta proof of concept, yang dikirim melalui email."
     }
   }
 ]

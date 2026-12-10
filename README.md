@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-2300-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1703-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-355-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-2400-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1715-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-357-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-10**, this directory tracks **2,300 entries** (**1,703 active VDPs & bug bounties** and **597 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-10**, this directory tracks **2,400 entries** (**1,715 active VDPs & bug bounties** and **685 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
@@ -31,7 +31,7 @@
 
 ## Beginner-Friendly Targets
 
-All **16 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
+All **17 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
 
 | Program | Country | Recognition | Language |
 |---|---|---|---|
@@ -47,6 +47,7 @@ All **16 programs** below currently pass our stricter checks: **explicit written
 | [**QUT - Queensland University of Technology**](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) | [Australia](directory/en/Australia.md) | Hall of Fame | EN |
 | [**Reserve Bank of New Zealand (RBNZ) Responsible Disclosure**](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) | [New Zealand](directory/en/New-Zealand.md) | Letter | EN |
 | [**Saraf.tn**](https://www.saraf.tn/en/responsible-disclosure) | [Tunisia](directory/en/Tunisia.md) | Thank-you credit | EN |
+| [**Sekolah.mu**](https://vdp.sekolah.mu/) | [Indonesia](directory/en/Indonesia.md) | Hall of Fame | EN |
 | [**SNCB-NMBS**](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) | [Belgium](directory/en/Belgium.md) | Hall of Fame | FR/NL/EN |
 | [**Súdwest-Fryslân**](https://sudwestfryslan.nl/responsible-disclosure/) | [Netherlands](directory/en/Netherlands.md) | Hall of Fame | NL/EN |
 | [**The Alan Turing Institute**](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) | [United Kingdom](directory/en/United-Kingdom.md) | Hall of Fame | EN |
@@ -62,7 +63,7 @@ All **16 programs** below currently pass our stricter checks: **explicit written
 | [United States](directory/en/United-States.md) | 301 | 19 |
 | [Netherlands](directory/en/Netherlands.md) | 150 | 11 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 81 | 27 |
-| [Indonesia](directory/en/Indonesia.md) | 67 | 80 |
+| [Indonesia](directory/en/Indonesia.md) | 79 | 168 |
 | [India](directory/en/India.md) | 60 | 6 |
 | [Germany](directory/en/Germany.md) | 43 | 11 |
 | [Australia](directory/en/Australia.md) | 32 | 11 |
@@ -105,7 +106,7 @@ All **16 programs** below currently pass our stricter checks: **explicit written
 | [Hungary](directory/en/Hungary.md) | 1 | 0 |
 | [Iceland](directory/en/Iceland.md) | 3 | 1 |
 | [India](directory/en/India.md) | 60 | 6 |
-| [Indonesia](directory/en/Indonesia.md) | 67 | 80 |
+| [Indonesia](directory/en/Indonesia.md) | 79 | 168 |
 | [Iraq](directory/en/Iraq.md) | 3 | 4 |
 | [Ireland](directory/en/Ireland.md) | 1 | 1 |
 | [Israel](directory/en/Israel.md) | 4 | 1 |

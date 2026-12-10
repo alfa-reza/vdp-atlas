@@ -6,7 +6,7 @@
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-2300-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1703-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-355-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-2400-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1715-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-357-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,14 +16,14 @@
 > **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
 
 > [!NOTE]
-> Per **2026-12-10**, direktori ini menghimpun **2.300 entri** (**1.703 VDP & bug bounty aktif** dan **597 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
+> Per **2026-12-10**, direktori ini menghimpun **2.400 entri** (**1.715 VDP & bug bounty aktif** dan **685 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.
 
 ## Navigasi Cepat
 
 | Kebutuhan | Tautan |
 |---|---|
-| Mulai dari target aman di Indonesia | [Direktori Indonesia (67 VDP, 80 pasif)](directory/id/Indonesia.md) |
+| Mulai dari target aman di Indonesia | [Direktori Indonesia (79 VDP, 168 pasif)](directory/id/Indonesia.md) |
 | Pahami arti label & etika pengujian aman | [Panduan Peneliti & Etika Pengujian](GUIDE-id.md) |
 | Hindari target terlarang atau berisiko tinggi (39) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |
 | Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/id/global.md) |
@@ -32,7 +32,7 @@
 
 ## Target Pilihan untuk Pemula
 
-Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**, halaman kebijakannya telah diperiksa saat audit QA, serta menawarkan **apresiasi publik yang terverifikasi**.
+Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**, halaman kebijakannya telah diperiksa saat audit QA, serta menawarkan **apresiasi publik yang terverifikasi**.
 
 | Program | Negara | Bentuk Apresiasi | Bahasa |
 |---|---|---|---|
@@ -48,6 +48,7 @@ Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [**QUT - Queensland University of Technology**](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) | [Australia](directory/id/Australia.md) | Hall of Fame | EN |
 | [**Reserve Bank of New Zealand (RBNZ) Responsible Disclosure**](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) | [Selandia Baru](directory/id/New-Zealand.md) | Surat apresiasi | EN |
 | [**Saraf.tn**](https://www.saraf.tn/en/responsible-disclosure) | [Tunisia](directory/id/Tunisia.md) | Ucapan terima kasih | EN |
+| [**Sekolah.mu**](https://vdp.sekolah.mu/) | [Indonesia](directory/id/Indonesia.md) | Hall of Fame | EN |
 | [**SNCB-NMBS**](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) | [Belgia](directory/id/Belgium.md) | Hall of Fame | FR/NL/EN |
 | [**Súdwest-Fryslân**](https://sudwestfryslan.nl/responsible-disclosure/) | [Belanda](directory/id/Netherlands.md) | Hall of Fame | NL/EN |
 | [**The Alan Turing Institute**](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) | [Inggris](directory/id/United-Kingdom.md) | Hall of Fame | EN |
@@ -59,7 +60,7 @@ Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 
 | Negara / Cakupan | VDP & Bounty Aktif | Kontak Pasif |
 |---|---:|---:|
-| [Indonesia](directory/id/Indonesia.md) | 67 | 80 |
+| [Indonesia](directory/id/Indonesia.md) | 79 | 168 |
 | [Program Global & Lintas Negara](directory/id/global.md) | 615 | 9 |
 | [Amerika Serikat](directory/id/United-States.md) | 301 | 19 |
 | [Belanda](directory/id/Netherlands.md) | 150 | 11 |
@@ -101,7 +102,7 @@ Seluruh **16 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Guinea](directory/id/Guinea.md) | 1 | 1 |
 | [Hongaria](directory/id/Hungary.md) | 1 | 0 |
 | [India](directory/id/India.md) | 60 | 6 |
-| [Indonesia](directory/id/Indonesia.md) | 67 | 80 |
+| [Indonesia](directory/id/Indonesia.md) | 79 | 168 |
 | [Inggris](directory/id/United-Kingdom.md) | 81 | 27 |
 | [Irak](directory/id/Iraq.md) | 3 | 4 |
 | [Irlandia](directory/id/Ireland.md) | 1 | 1 |
