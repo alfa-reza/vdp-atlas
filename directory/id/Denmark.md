@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (1)](#universitas--institusi-1)
+**6 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (1)
 
@@ -54,7 +54,10 @@
 
   </details>
 
-## Universitas & institusi (1)
+## Universitas & institusi (2)
+
+- [**IT University of Copenhagen (ITU)**](https://www.itu.dk/) · `it@itu.dk` · **Safe harbor:** Tidak ada · DA/EN
+  ITU menerbitkan Vulnerability Disclosure Policy sebagai berkas teks well-known. Kebijakan meminta pelapor bertindak dengan itikad baik, mengecualikan social engineering, phishing, dan serangan fisik, serta menyatakan jelas tidak ada bug bounty dan tidak ada kompensasi uang.
 
 ### Kontak pelaporan pasif (1)
 

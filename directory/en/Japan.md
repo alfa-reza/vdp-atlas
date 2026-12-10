@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**4 active VDPs/bounties** · **49 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (42)](#subnational-governments-42) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (4)](#universities--institutions-4)
+**4 active VDPs/bounties** · **50 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (42)](#subnational-governments-42) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (5)](#universities--institutions-5)
 
 ## National government (2)
 
@@ -95,9 +95,9 @@
 - [**SoftBank CSIRT Vulnerability Reporting**](https://www.softbank.jp/corp/aboutus/governance/security/cooperation/) (`GRP-PSIRT@g.softbank.co.jp`, JA) - SoftBank CSIRT accepts vulnerability reports about SoftBank websites and services by email. The address is obfuscated by JavaScript on the page; decoding it gives GRP-PSIRT@g.softbank.co.jp, which matches the PGP key user ID published there. The page states that no bug bounty or reward program is currently operated and contains no safe harbor statement.
 - [**Tokyo Kyosai**](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) (JA) - Passive findings only.
 
-## Universities & institutions (4)
+## Universities & institutions (5)
 
-### Passive reporting channels (4)
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -105,6 +105,7 @@
 - [**Keio CSIRT (Keio University)**](https://www.csirt.keio.ac.jp/) (`csirt@info.keio.ac.jp`, JA) - Keio CSIRT is the incident response team for Keio University's information systems and networks. It asks anyone who finds a security incident affecting Keio services or data to report it to csirt@info.keio.ac.jp; an on-campus report form also exists but requires keio.jp authentication.
 - [**Kyoto University Information Security (IIMC)**](https://www.iimc.kyoto-u.ac.jp/ja/services/ismo) (JA/EN) - Kyoto University's Information Environment Organization publishes a security.txt (Expires 2027-03-31, Preferred-Languages ja, en) whose Contact is an inquiry form for information security matters. The security pages are operated by the Institute for Information Management and Communication (IIMC). No safe harbor or reward statement is published.
 - [**Osaka University Information Security Contact**](https://www.osaka-u.ac.jp/ja/contact/info_security) (`security-admin@ml.office.osaka-u.ac.jp`, JA) - Public contact for information security failures or incidents at Osaka University, run by the Information Security Group of the Information Infrastructure Division. The page lists phone 06-6879-4482 and uses a full-width @ in the address, asking senders to rewrite it as a half-width @. The same address appears in the university contact list.
+- [**Tokyo Metropolitan University CSIRT**](https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html) (`tmu_csirt@tmu.ac.jp`, JA) - The page lists the CSIRT phone and email for reporting information-security incidents. It does not publish a VDP or any testing authorization, and both the window and the manual are limited to the university community. **Restriction:** The CSIRT contact is explicitly for faculty/staff and students ("東京都立大学CSIRT窓口（教職員、学生用）"), and the incident manual is limited to university members ("本学関係者限定")..
 - [**UTokyo-CERT (University of Tokyo)**](https://cert.u-tokyo.ac.jp/) (`office@cert.u-tokyo.ac.jp`, JA) - UTokyo-CERT handles security incidents involving the university's information systems. Its contact page has a section addressed to people outside the university and gives office@cert.u-tokyo.ac.jp (written with a space on the page to deter spam). Reporters can ask that their details not be forwarded to the handling department.
 
 ---

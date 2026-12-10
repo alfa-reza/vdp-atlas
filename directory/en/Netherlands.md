@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**159 active VDPs/bounties** · **12 passive channels** · [National government (8)](#national-government-8) · [Subnational governments (63)](#subnational-governments-63) · [Companies & platforms (75)](#companies--platforms-75) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
+**160 active VDPs/bounties** · **12 passive channels** · [National government (8)](#national-government-8) · [Subnational governments (63)](#subnational-governments-63) · [Companies & platforms (75)](#companies--platforms-75) · [Universities & institutions (24)](#universities--institutions-24) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
 
 ## National government (8)
 
@@ -733,7 +733,7 @@
 - [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL) - Pending verification of official responsible disclosure policy URL.
 - [**Royal Schiphol Group**](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) (`responsible.disclosure@schiphol.nl`, EN/NL) - Passive reporting channel: Schiphol accepts reports of discovered flaws by email but offers no safe harbor; its page warns that looking into its systems may break Dutch or international law and asks reporters not to take further action to demonstrate an issue. Do not test.
 
-## Universities & institutions (23)
+## Universities & institutions (24)
 
 - [**Amsterdam University of Applied Sciences (AUAS)**](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Swag / points · EN/NL
   Open to international researchers. Official CVD page: reports via a Zerocopter form; response ≤5 days; gift-card rewards; Hall of Fame with 9 names including researchers from India and Nepal; foreign eligibility proven in practice. No explicit anti-prosecution commitment (confidential handling only); confirm terms before active testing.
@@ -762,6 +762,14 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Houd je je aan onderstaande voorwaarden, dan ondernemen we geen juridische stappen tegen je."
+
+  </details>
+
+- [**Hanze University of Applied Sciences Groningen (Hanze CSIRT)**](https://www.hanze.nl/) · `csirt@org.hanze.nl` · **Safe harbor:** Explicit · NL/EN
+  Hanze CSIRT publishes a signed security.txt and a Dutch/English CVD policy. The policy says the university will take no legal steps if its conditions are met, but the public prosecutor may still decide to prosecute. It also states the policy is not an invitation to actively scan the network.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you have complied with the conditions below, we will not take any legal action against you. However, the Public Prosecutor still has the right to decide whether to prosecute you."
 
   </details>
 

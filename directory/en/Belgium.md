@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**12 active VDPs/bounties** · **1 passive channels** · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (1)](#universities--institutions-1)
+**13 active VDPs/bounties** · **3 passive channels** · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (4)](#universities--institutions-4)
 
 ## Subnational governments (4)
 
@@ -78,10 +78,26 @@
 
 - [**Brussels Airlines**](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) (EN) - Airline statement: "We investigate all reports of security vulnerabilities affecting our web presence." No policy details, SLA or safe harbor published. Passive channel.
 
-## Universities & institutions (1)
+## Universities & institutions (4)
+
+- [**KU Leuven (Coordinated Vulnerability Disclosure)**](https://admin.kuleuven.be/icts/english/responsible-disclosure) · `beveiligingscoordinator@kuleuven.be` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit, Leaderboard · **Reward:** Discretionary reward (In exceptional cases, a financial bounty may be awarded for vulnerabilities of significant value to KU Leuven.) · NL/EN
+  KU Leuven runs a CVD program (previously responsible disclosure) that provides legal certainty for cooperating researchers. Findings are registered through the Intigriti partner platform; if that is not possible, reports are accepted by email at beveiligingscoordinator@kuleuven.be under the same conditions. Rules ban physical attacks, social engineering, DDoS, spam, third-party applications and handling of third-party data. Last update 19 June 2026.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you have complied with the conditions above, we will not take legal action against you regarding the report."
+
+  </details>
 
 - [**VUB Bug Hunt**](https://ivp.vub.be/en/bug-hunt/) · `helpdesk@vub.be` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN/NL
   VUB student bug hunt program with no safe harbor and historical contributor recognition. **Restriction:** VUB students only.
+
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**UCLouvain (Université catholique de Louvain)**](https://uclouvain.be/) (`abuse@uclouvain.be`, FR/EN) - The uclouvain.be security.txt lists abuse@uclouvain.be with Preferred-Languages fr,en and a long-dated Expires (2039). No linked public disclosure policy or testing rules were found.
+- [**University of Liège (Coordinated Vulnerability Disclosure)**](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) (`soc.segi@uliege.be`, FR/EN) - Covers ULiège and the CHU de Liège. The page states it is not an invitation to actively scan networks or systems; when in doubt, ask soc.segi@uliege.be in writing before acting.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

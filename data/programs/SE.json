@@ -1191,6 +1191,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "contact_email": "security@uu.se",
+    "contact_url": "https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents",
+    "country_code": "SE",
+    "domains": [
+      "uu.se"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "se-uppsala-university-uu-csirt",
+    "languages": [
+      "SV",
+      "EN"
+    ],
+    "name": "UU-CSIRT (Uppsala University)",
+    "notes": {
+      "en": "Report intrusions, intrusion attempts, network abuse and other cyber incidents in university infrastructure to security@uu.se; an RFC 2350 profile for UU-CSIRT is linked. The uu.se security.txt is a SiteVision CMS default pointing to soc@sitevision.se, not the University, so it is not used here.",
+      "id": "Laporkan intrusi, upaya intrusi, penyalahgunaan jaringan, dan insiden siber lain di infrastruktur universitas ke security@uu.se; tersedia tautan profil RFC 2350 UU-CSIRT. security.txt di uu.se adalah bawaan CMS SiteVision yang menunjuk ke soc@sitevision.se, bukan universitas, sehingga tidak dipakai di sini."
+    },
+    "official_url": "https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "se-vattenfall",
     "name": "Vattenfall",
     "country_code": "SE",

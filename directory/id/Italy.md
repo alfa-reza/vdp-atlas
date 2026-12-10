@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **22 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (3)](#universitas--institusi-3)
+**10 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 ## Pemerintah pusat (1)
 
@@ -93,15 +93,19 @@
 
   </details>
 
-## Universitas & institusi (3)
+## Universitas & institusi (5)
 
-### Kontak pelaporan pasif (3)
+- [**Bocconi University**](https://www.unibocconi.it/) · `soc@unibocconi.it` · **Safe harbor:** Tidak ada · IT/EN
+  Bocconi menerbitkan PDF pengungkapan kerentanan tiga halaman yang ditautkan dari security.txt. Isinya menetapkan target respons 3 hari kerja, melarang teknik fisik, social engineering, DoS, brute force, dan spam, serta menyatakan universitas tidak memberi perlindungan hukum terhadap klaim dari penyedia pihak ketiga. Tidak ada imbalan atau safe harbor. Cakupannya *.unibocconi.it dan *.sdabocconi.it.
+
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**CERT-UniBo - Università di Bologna**](https://site.unibo.it/cert-unibo/en/contact/) (`cert@unibo.it`, EN/IT) - Tanpa pengakuan terjanji; CSIRT kampus cert@unibo.it (staf bernama, PGP terbit); izin-dulu.
 - [**Università Ca' Foscari Venezia**](https://www.unive.it/.well-known/security.txt) (`security@unive.it`, EN/IT) - Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut.
+- [**Università degli Studi di Milano (Settore Cybersecurity)**](https://work.unimi.it/servizi/security_gdpr/135078.htm) (`sicurezza@unimi.it`, IT/EN) - Halaman NIS2: komunitas akademik wajib melaporkan kerentanan pada sistem ke sicurezza@unimi.it atau lewat tiket SPOC; rencana pengelolaan kerentanan lengkap hanya untuk staf universitas. Tidak ada izin pengujian publik.
 - [**Università di Genova**](https://unige.it) (`incidenti.ict@unige.it`, IT/EN) - security.txt Universitas Genova mengarah ke kotak surat Incident Response Team incidenti.ict@unige.it. Kebijakan yang ditautkan adalah halaman intranet berisi prosedur notifikasi insiden komputer NIS2: dugaan serangan siber atau insiden TI lain harus segera dilaporkan ke IRT oleh orang, bukan melalui sistem otomatis. Tidak ada aturan pengujian atau safe harbor.
 
 ---

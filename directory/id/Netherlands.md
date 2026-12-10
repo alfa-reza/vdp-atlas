@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**159 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (63)](#pemerintah-daerah-63) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
+**160 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (63)](#pemerintah-daerah-63) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (24)](#universitas--institusi-24) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 
 ## Pemerintah pusat (8)
 
@@ -733,7 +733,7 @@
 - [**Omroep Gelderland**](https://www.gld.nl) (`privacy@gld.nl`, NL) - Menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi.
 - [**Royal Schiphol Group**](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) (`responsible.disclosure@schiphol.nl`, EN/NL) - Kanal pelaporan pasif: Schiphol menerima laporan celah yang ditemukan lewat email tetapi tidak menawarkan safe harbor; halamannya memperingatkan bahwa meneliti sistemnya dapat melanggar hukum Belanda atau internasional dan meminta pelapor tidak mengambil tindakan lebih lanjut untuk membuktikan masalah. Jangan melakukan pengujian.
 
-## Universitas & institusi (23)
+## Universitas & institusi (24)
 
 - [**Amsterdam University of Applied Sciences (AUAS)**](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Suvenir / poin · EN/NL
   Terbuka untuk peneliti internasional. Halaman CVD resmi: laporan via formulir Zerocopter; respons ≤5 hari; reward gift card; Hall of Fame 9 nama termasuk peneliti India & Nepal; kelayakan asing terbukti dalam praktik. Tanpa komitmen anti-tuntutan eksplisit (hanya kerahasiaan penanganan); konfirmasi syarat sebelum uji aktif.
@@ -762,6 +762,14 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Houd je je aan onderstaande voorwaarden, dan ondernemen we geen juridische stappen tegen je."
+
+  </details>
+
+- [**Hanze University of Applied Sciences Groningen (Hanze CSIRT)**](https://www.hanze.nl/) · `csirt@org.hanze.nl` · **Safe harbor:** Eksplisit · NL/EN
+  Hanze CSIRT menerbitkan security.txt bertanda tangan dan kebijakan CVD berbahasa Belanda/Inggris. Kebijakan menyatakan universitas tidak akan menempuh langkah hukum bila syaratnya dipenuhi, namun kejaksaan tetap dapat memutuskan menuntut. Kebijakan juga menegaskan ini bukan ajakan memindai jaringan secara aktif.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you have complied with the conditions below, we will not take any legal action against you. However, the Public Prosecutor still has the right to decide whether to prosecute you."
 
   </details>
 

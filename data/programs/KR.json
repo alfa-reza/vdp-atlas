@@ -169,6 +169,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "other"
+    ],
+    "contact_email": "hemos@postech.ac.kr",
+    "contact_url": "https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches",
+    "country_code": "KR",
+    "domains": [
+      "postech.ac.kr"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "kr-postech-cert",
+    "languages": [
+      "KO",
+      "EN"
+    ],
+    "name": "Pohang University of Science and Technology (POSTECH) - POSTECH-CERT",
+    "notes": {
+      "en": "POSTECH's IT support team runs POSTECH-CERT and a public security-breach report page. It states that personal and system information collected in a report is used only for incident analysis and is not shared with third parties. Contact: hemos@postech.ac.kr, phone 054-279-2513. No safe harbour or reward is stated.",
+      "id": "Tim dukungan TI POSTECH menjalankan POSTECH-CERT dan halaman publik untuk melaporkan insiden keamanan. Dinyatakan bahwa data pribadi dan sistem yang dikumpulkan hanya dipakai untuk analisis insiden dan tidak dibagikan ke pihak ketiga. Kontak: hemos@postech.ac.kr, telepon 054-279-2513. Tidak ada safe harbour atau imbalan yang dinyatakan."
+    },
+    "official_url": "https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "kr-samsung",
     "name": "Samsung",
     "country_code": "KR",

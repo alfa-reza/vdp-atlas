@@ -39,6 +39,45 @@
     "program_type": "passive"
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "webmaster@ksu.ks.ua",
+    "contact_url": null,
+    "country_code": "UA",
+    "domains": [
+      "kspu.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ua-kherson-state-university",
+    "languages": [
+      "UK",
+      "EN"
+    ],
+    "name": "Kherson State University",
+    "notes": {
+      "en": "Ukrainian-language vulnerability reporting page in force since 7 August 2026, with a machine-readable security.txt. It excludes social engineering, physical access and content modification, and says the university has no bug bounty but can publicly thank researchers on request.",
+      "id": "Halaman pelaporan kerentanan berbahasa Ukraina yang berlaku sejak 7 Agustus 2026, dengan security.txt yang dapat dibaca mesin. Halaman ini mengecualikan social engineering, akses fisik, dan perubahan konten, serta menyatakan universitas tidak punya bug bounty tetapi dapat berterima kasih secara publik bila peneliti menginginkannya."
+    },
+    "official_url": "https://kspu.edu/",
+    "pgp_key_url": null,
+    "policy_url": "https://kspu.edu/security",
+    "program_type": "active",
+    "recognition": [
+      "thanks"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження.",
+    "securitytxt_url": "https://kspu.edu/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "ua-macpaw",
     "name": "MacPaw",
     "country_code": "UA",

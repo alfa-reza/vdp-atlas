@@ -1720,6 +1720,44 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "ISHelp@hw.ac.uk",
+    "contact_url": null,
+    "country_code": "GB",
+    "domains": [
+      "hw.ac.uk"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "gb-heriot-watt-university",
+    "languages": [
+      "EN"
+    ],
+    "name": "Heriot-Watt University",
+    "notes": {
+      "en": "Heriot-Watt publishes a vulnerability reporting policy reached from its security.txt. The policy offers no monetary rewards and explicitly does not give permission to act inconsistently with the law, so there is no safe-harbor promise. Reports go to ISHelp@hw.ac.uk.",
+      "id": "Heriot-Watt menerbitkan kebijakan pelaporan kerentanan yang ditautkan dari security.txt-nya. Kebijakan tidak menawarkan imbalan uang dan secara tegas tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Laporan dikirim ke ISHelp@hw.ac.uk."
+    },
+    "official_url": "https://www.hw.ac.uk/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.hw.ac.uk/vulnerability-reporting",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://hw.ac.uk/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "gb-hermes-parcelnet",
     "name": "Hermes Parcelnet",
     "country_code": "GB",
@@ -2278,6 +2316,45 @@
       "en": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.",
       "id": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "security@londonmet.ac.uk",
+    "contact_url": null,
+    "country_code": "GB",
+    "domains": [
+      "londonmet.ac.uk",
+      "lmu.ac.uk"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": "https://www.londonmet.ac.uk/.well-known/credits.txt",
+    "id": "gb-london-metropolitan-university",
+    "languages": [
+      "EN"
+    ],
+    "name": "London Metropolitan University",
+    "notes": {
+      "en": "The university publishes its own ITS Security Vulnerability Reporting Policy with a credits page. The policy states it offers no monetary rewards and does not give permission to act inconsistently with the law, so there is no safe-harbor promise. In scope are londonmet.ac.uk and lmu.ac.uk.",
+      "id": "Universitas ini menerbitkan ITS Security Vulnerability Reporting Policy sendiri dengan halaman kredit. Kebijakan menyebut tidak ada imbalan uang dan tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Cakupannya londonmet.ac.uk dan lmu.ac.uk."
+    },
+    "official_url": "https://www.londonmet.ac.uk/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.londonmet.ac.uk/.well-known/svr.html",
+    "program_type": "active",
+    "recognition": [
+      "thanks"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.londonmet.ac.uk/.well-known/security.txt",
+    "source": "vdp-atlas"
   },
   {
     "id": "gb-merton-council",
@@ -4223,6 +4300,46 @@
       "en": "University VDP with responsible disclosure terms but no non-prosecution pledge or safe harbor.",
       "id": "VDP universitas dengan ketentuan pengungkapan bertanggung jawab tetapi tanpa janji non-penuntutan atau safe harbor."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "Vulnerability.Reporting@ed.ac.uk",
+    "contact_url": null,
+    "country_code": "GB",
+    "domains": [
+      "ed.ac.uk"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "gb-university-of-edinburgh",
+    "languages": [
+      "EN"
+    ],
+    "name": "University of Edinburgh",
+    "notes": {
+      "en": "Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization.",
+      "id": "Halaman pengungkapan bertanggung jawab yang singkat dengan saluran email; tidak menyebut safe harbor atau izin pengujian."
+    },
+    "official_url": "https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities",
+    "pgp_key_url": null,
+    "policy_url": "https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": {
+      "en": "No reward: the page says it cannot operate a bug bounty scheme.",
+      "id": "Tanpa imbalan: halaman menyebut tidak dapat menjalankan skema bug bounty."
+    },
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "gb-university-of-sheffield",

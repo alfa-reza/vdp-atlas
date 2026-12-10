@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**12 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (1)](#universitas--institusi-1)
+**13 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah daerah (4)
 
@@ -78,10 +78,26 @@
 
 - [**Brussels Airlines**](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) (EN) - Pernyataan maskapai: "We investigate all reports of security vulnerabilities affecting our web presence." Tidak ada detail kebijakan, SLA, atau safe harbor. Kanal pasif.
 
-## Universitas & institusi (1)
+## Universitas & institusi (4)
+
+- [**KU Leuven (Coordinated Vulnerability Disclosure)**](https://admin.kuleuven.be/icts/english/responsible-disclosure) · `beveiligingscoordinator@kuleuven.be` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih, Papan peringkat · **Imbalan:** Imbalan opsional (Dalam kasus luar biasa, bounty finansial dapat diberikan untuk kerentanan yang bernilai signifikan bagi KU Leuven.) · NL/EN
+  KU Leuven menjalankan program CVD (sebelumnya responsible disclosure) yang memberi kepastian hukum bagi peneliti yang bekerja sama. Temuan didaftarkan melalui platform mitra Intigriti; bila tidak memungkinkan, laporan diterima lewat email beveiligingscoordinator@kuleuven.be dengan syarat yang sama. Aturan melarang serangan fisik, social engineering, DDoS, spam, aplikasi pihak ketiga, dan pengelolaan data pihak ketiga. Pembaruan terakhir 19 Juni 2026.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you have complied with the conditions above, we will not take legal action against you regarding the report."
+
+  </details>
 
 - [**VUB Bug Hunt**](https://ivp.vub.be/en/bug-hunt/) · `helpdesk@vub.be` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN/NL
   Program perburuan bug mahasiswa VUB tanpa safe harbor dan pengakuan kontributor historis. **Batasan:** khusus mahasiswa VUB.
+
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**UCLouvain (Université catholique de Louvain)**](https://uclouvain.be/) (`abuse@uclouvain.be`, FR/EN) - security.txt di uclouvain.be mencantumkan abuse@uclouvain.be dengan Preferred-Languages fr,en dan Expires yang sangat panjang (2039). Tidak ditemukan kebijakan pengungkapan publik atau aturan pengujian yang tertaut.
+- [**University of Liège (Coordinated Vulnerability Disclosure)**](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) (`soc.segi@uliege.be`, FR/EN) - Mencakup ULiège dan CHU de Liège. Halaman menegaskan ini bukan ajakan memindai jaringan atau sistem secara aktif; bila ragu, tanyakan tertulis ke soc.segi@uliege.be sebelum bertindak.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

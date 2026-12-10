@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+**2 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (1)
 
@@ -20,6 +20,16 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Няма да предявяваме правни действия, причинени от демонстрирането на уязвимостта. Предварителното условие е да сте спазили изискванията по-горе."
+
+  </details>
+
+## Universities & institutions (1)
+
+- [**University of Economics - Varna**](https://ue-varna.bg/) · `i_center@ue-varna.bg` · **Safe harbor:** None · **Recognition:** Swag · **Reward:** Swag / points (Choice of t-shirt, bottle or ceramic cup) · BG/EN
+  University-run bug bounty page with its own report form; scope covers ue-varna.bg, info.ue-varna.bg and ksp.ue-varna.bg.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://bugbounty.ue-varna.bg/
 
   </details>
 

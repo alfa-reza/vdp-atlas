@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**89 active VDPs/bounties** · **34 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (54)](#subnational-governments-54) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (3)](#universities--institutions-3) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**91 active VDPs/bounties** · **35 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (54)](#subnational-governments-54) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (7)
 
@@ -413,10 +413,21 @@
 - [**Deliveroo**](https://deliveroo.co.uk/.well-known/security.txt) (`reports.vulnerability@deliveroo.com`, EN) - Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.
 - [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt.
 
-## Universities & institutions (3)
+## Universities & institutions (6)
 
 - [**Bournemouth University BU-CERT**](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) · `cert@bournemouth.ac.uk` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing.
+
+- [**Heriot-Watt University**](https://www.hw.ac.uk/) · `ISHelp@hw.ac.uk` · **Safe harbor:** None · EN
+  Heriot-Watt publishes a vulnerability reporting policy reached from its security.txt. The policy offers no monetary rewards and explicitly does not give permission to act inconsistently with the law, so there is no safe-harbor promise. Reports go to ISHelp@hw.ac.uk.
+
+- [**London Metropolitan University**](https://www.londonmet.ac.uk/) · `security@londonmet.ac.uk` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  The university publishes its own ITS Security Vulnerability Reporting Policy with a credits page. The policy states it offers no monetary rewards and does not give permission to act inconsistently with the law, so there is no safe-harbor promise. In scope are londonmet.ac.uk and lmu.ac.uk.
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://www.londonmet.ac.uk/.well-known/credits.txt
+
+  </details>
 
 - [**The Alan Turing Institute**](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
   Scope: Institute-owned websites, systems and services (third-party platforms excluded). "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy." Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent.
@@ -426,11 +437,12 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**University of Edinburgh**](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) (`Vulnerability.Reporting@ed.ac.uk`, EN) - Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization.
 - [**University of Warwick**](https://warwick.ac.uk/.well-known/security.txt) (`CSIIRT@warwick.ac.uk`, EN) - University of Warwick publishes a security.txt (Expires 2027-02-28) directing reports to the WAR-CSIIRT team by email, with a published PGP key. No standalone vulnerability disclosure policy page was found at verification time.
 
 ## Open-source & infrastructure (1)

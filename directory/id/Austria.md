@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (5)](#pemerintah-daerah-5) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**5 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (5)](#pemerintah-daerah-5) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 ## Pemerintah pusat (1)
 
@@ -58,6 +58,17 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**ÖBB Group**](https://konzern.oebb.at/en/contact/informationssicherheit) (`security@oebb.at`, EN/DE) - Grup kereta api federal Austria. Halaman adalah kanal Security Operations Center; hanya untuk kerentanan/insiden keamanan, bukan layanan pelanggan. Tanpa batas peserta.
+
+## Universitas & institusi (3)
+
+### Kontak pelaporan pasif (3)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**TU Graz (Graz University of Technology)**](https://security.tugraz.at/) (`cert@tugraz.at`, DE/EN) - security.txt di tugraz.at (kedaluwarsa 2028) mencantumkan cert@tugraz.at, nomor telepon CERT, dan sertifikat enkripsi. Halaman IT-Security ZID telah dibaca; isinya panduan kebijakan keamanan umum dan tautan ke CERT.at, tanpa program pengungkapan kerentanan.
+- [**TU Wien**](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) (`security@tuwien.ac.at`, DE/EN) - Halaman Information Security memuat kebijakan ISMS dan CISO, serta security.txt aktif yang mencantumkan security@tuwien.ac.at. Ada milis staf bernama bugbounty, tetapi itu daftar staf, bukan program publik.
+- [**University of Vienna**](https://www.univie.ac.at/) (`security.zid@univie.ac.at`, DE/EN) - University of Vienna menerbitkan security.txt bertanda tangan PGP (kedaluwarsa 2031-02-01) dengan kontak security.zid@univie.ac.at. Tidak ada kebijakan pengungkapan kerentanan publik atau izin pengujian yang tertaut.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

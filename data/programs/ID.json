@@ -9796,6 +9796,43 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "csirt@mail.unnes.ac.id",
+    "contact_url": "https://unnes.ac.id/csirt/",
+    "country_code": "ID",
+    "domains": [
+      "unnes.ac.id"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "id-unnes-csirt",
+    "languages": [
+      "ID"
+    ],
+    "name": "UNNES CSIRT (Universitas Negeri Semarang)",
+    "notes": {
+      "en": "UNNES CSIRT in Semarang provides cyber threat monitoring, incident response and recovery, advisories and technical assistance. The page invites bug and vulnerability reports at csirt@mail.unnes.ac.id ('Send your Bug/Vulnerability Report here'). No eligibility limit, safe-harbor statement or reward is stated.",
+      "id": "UNNES CSIRT di Semarang menyediakan pemantauan ancaman siber, respons dan pemulihan insiden, advisori, serta bantuan teknis. Halaman ini mengundang laporan bug dan kerentanan ke csirt@mail.unnes.ac.id ('Send your Bug/Vulnerability Report here'). Tidak ada batasan peserta, pernyataan safe harbor, atau imbalan."
+    },
+    "official_url": "https://unnes.ac.id/csirt/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "id-unram-csirt",
     "name": "CSIRT UNRAM (Universitas Mataram)",
     "country_code": "ID",
@@ -9869,6 +9906,49 @@
       "id": "CSIRT UNS, ditetapkan melalui Keputusan Rektor 147/UN27/HK.02/2026, menangani insiden siber di lingkungan UNS. Laporan diterima melalui email csirt@mail.uns.ac.id; profil RFC 2350 dan kunci publik PGP tersedia. Tidak ada pernyataan safe harbor atau imbalan."
     },
     "program_type": "passive"
+  },
+  {
+    "category": "university",
+    "channels": [
+      "portal",
+      "email"
+    ],
+    "contact_email": "csirt@unsri.ac.id",
+    "contact_url": "https://csirt.unsri.ac.id/user/pengaduan_baru.php",
+    "country_code": "ID",
+    "domains": [
+      "unsri.ac.id",
+      "csirt.unsri.ac.id"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "id-unsri-csirt",
+    "languages": [
+      "ID"
+    ],
+    "name": "CSIRT Universitas Sriwijaya (CSIRT Unsri)",
+    "notes": {
+      "en": "CSIRT Unsri in Indralaya, South Sumatra, is the 'Portal resmi CSIRT Universitas Sriwijaya untuk pengaduan insiden keamanan siber, informasi terbaru, dan dokumen panduan'. It publishes announcements and articles, and the report flow is a registered-user portal plus csirt@unsri.ac.id. No safe-harbor statement or reward is published.",
+      "id": "CSIRT Unsri di Indralaya, Sumatera Selatan, adalah 'Portal resmi CSIRT Universitas Sriwijaya untuk pengaduan insiden keamanan siber, informasi terbaru, dan dokumen panduan'. Portal ini menerbitkan pengumuman dan artikel, dengan alur pelaporan berupa portal pengguna terdaftar serta csirt@unsri.ac.id. Tidak ada pernyataan safe harbor maupun imbalan."
+    },
+    "official_url": "https://csirt.unsri.ac.id/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "The incident portal requires a registered account (open registration); reports can also be sent by email to csirt@unsri.ac.id.",
+      "id": "Portal insiden memerlukan akun terdaftar (registrasi terbuka); laporan juga dapat dikirim melalui email ke csirt@unsri.ac.id."
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "id-untag-semarang",

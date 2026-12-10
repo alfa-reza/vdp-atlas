@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**13 active VDPs/bounties** · **8 passive channels** · [National government (6)](#national-government-6) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (2)](#universities--institutions-2)
+**13 active VDPs/bounties** · **9 passive channels** · [National government (6)](#national-government-6) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (3)](#universities--institutions-3)
 
 ## National government (6)
 
@@ -103,7 +103,7 @@
 - [**Grameenphone**](https://www.grameenphone.com/.well-known/security.txt) (`informationsecurity@grameenphone.com`, EN) - RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.
 - [**SYSSOLUTION**](https://syssolution.com.bd/) (`security@syssolution.net`, EN) - Security policy includes a responsible-disclosure section: reports acknowledged within 2 business days and coordinated. No paid bug bounty.
 
-## Universities & institutions (2)
+## Universities & institutions (3)
 
 - [**NUSAIFA IT**](https://nusaifait.edu.bd/) · `info.nusaifaitbd@gmail.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Email with subject line SECURITY; credit given to reporters who wish to be named. Do not access or delete institutional data.
@@ -113,11 +113,12 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Bangladesh University**](https://bu.edu.bd/) (`security@bu.edu.bd`, BN/EN) - Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published.
 - [**North South University**](https://northsouth.edu/.well-known/security.txt) (`infosec.it@northsouth.edu`, EN) - RFC 9116 security.txt published at /.well-known/security.txt with a dedicated infosec contact; no policy, safe harbor, or reward text is published.
 
 ---

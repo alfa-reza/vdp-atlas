@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (3)](#universitas--institusi-3)
+**3 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah pusat (1)
 
@@ -43,9 +43,9 @@
 - [**KeepTap / Sintelio**](https://keeptap.cl/legal/seguridad) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · ES
   Pengakuan diskresioner dengan persetujuan peneliti; permission-first: analisis iktikad baik diizinkan dengan akun/data sendiri tetapi tanpa janji non-litigasi.
 
-## Universitas & institusi (3)
+## Universitas & institusi (4)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -53,6 +53,7 @@
 - [**Pontificia Universidad Católica de Chile (UC)**](https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/) (ES) - Pontificia Universidad Católica de Chile mendokumentasikan cara melaporkan insiden dan kerentanan keamanan yang memengaruhi sistem dan informasinya. Kanalnya adalah portal Mesa de Servicios yang dapat diakses lewat web atau telepon dan memerlukan akun UC. Tidak ada pernyataan otorisasi pengujian atau imbalan. **Batasan:** Laporan diajukan melalui meja layanan UC dengan akun UC dan kanal ini ditujukan untuk komunitas universitas (mahasiswa, akademisi, staf, dan pihak ketiga)..
 - [**Universidad Adolfo Ibáñez (IDE CIT): security.txt**](https://ide.cit.uai.cl/.well-known/security.txt) (ES/EN) - Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel.
 - [**Universidad de Chile**](https://vti.uchile.cl/incidentes/) (ES) - Terbuka untuk peneliti internasional. Formulir laporan terbuka siapa pun; izin dulu.
+- [**Universidad San Sebastián**](https://www.uss.cl/) (`ciber.incidente@uss.cl`, ES) - security.txt institusional yang disajikan di /.well-known/ dari Universidad San Sebastián di Chili, dengan kotak surat insiden siber berbahasa Spanyol. Kolom canonical di berkas menyebut https://www.uss.cl/security.txt, yang saat ini mengembalikan 404. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

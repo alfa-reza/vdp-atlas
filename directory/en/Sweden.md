@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**10 active VDPs/bounties** · **22 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (21)](#subnational-governments-21) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (3)](#universities--institutions-3)
+**10 active VDPs/bounties** · **23 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (21)](#subnational-governments-21) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (4)](#universities--institutions-4)
 
 ## National government (1)
 
@@ -90,9 +90,9 @@
 - [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Discretionary appreciation/public credit; no SLA stated; policy buried in privacy page (rarely known); submit via Zerocopter form.
 
-## Universities & institutions (3)
+## Universities & institutions (4)
 
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -100,6 +100,7 @@
 - [**Karlstads universitet**](https://kau.se/) (`abuse@kau.se`, SV/EN) - The security.txt is past its Expires date (2026-06-04) but is still published.
 - [**KTH Royal Institute of Technology**](https://www.kth.se/.well-known/security.txt) (`abuse@kth.se`, EN/SV) - security.txt contact abuse@kth.se (expires 31 Dec 2026)
 - [**Lund University**](https://www.lunduniversity.lu.se/.well-known/security.txt) (`abuse@lu.se`, EN/SV) - security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)
+- [**UU-CSIRT (Uppsala University)**](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) (`security@uu.se`, SV/EN) - Report intrusions, intrusion attempts, network abuse and other cyber incidents in university infrastructure to security@uu.se; an RFC 2350 profile for UU-CSIRT is linked. The uu.se security.txt is a SiteVision CMS default pointing to soc@sitevision.se, not the University, so it is not used here.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **22 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (3)](#universities--institutions-3)
+**10 active VDPs/bounties** · **23 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (5)](#universities--institutions-5)
 
 ## National government (1)
 
@@ -93,15 +93,19 @@
 
   </details>
 
-## Universities & institutions (3)
+## Universities & institutions (5)
 
-### Passive reporting channels (3)
+- [**Bocconi University**](https://www.unibocconi.it/) · `soc@unibocconi.it` · **Safe harbor:** None · IT/EN
+  Bocconi publishes a three-page vulnerability disclosure PDF linked from its security.txt. It sets a 3-business-day response target, bans physical, social-engineering, DoS, brute-force and spam techniques, and states the university offers no legal protection against claims from third-party providers. No reward or safe harbor is offered. Scope is *.unibocconi.it and *.sdabocconi.it.
+
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**CERT-UniBo - Università di Bologna**](https://site.unibo.it/cert-unibo/en/contact/) (`cert@unibo.it`, EN/IT) - Campus CSIRT cert@unibo.it (named staff, PGP published); permission-first.
 - [**Università Ca' Foscari Venezia**](https://www.unive.it/.well-known/security.txt) (`security@unive.it`, EN/IT) - Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.
+- [**Università degli Studi di Milano (Settore Cybersecurity)**](https://work.unimi.it/servizi/security_gdpr/135078.htm) (`sicurezza@unimi.it`, IT/EN) - NIS2 page: the academic community must report vulnerabilities in its systems to sicurezza@unimi.it or via a SPOC ticket; the full vulnerability management plan is restricted to university staff. No public testing authorization.
 - [**Università di Genova**](https://unige.it) (`incidenti.ict@unige.it`, IT/EN) - The University of Genoa security.txt points to its Incident Response Team mailbox incidenti.ict@unige.it. The linked policy is an intranet page with the NIS2 computer-incident notification procedure: suspected cyber attacks or other IT incidents must be reported immediately to the IRT by a person, not through automated systems. No testing rules or safe harbor are published.
 
 ---

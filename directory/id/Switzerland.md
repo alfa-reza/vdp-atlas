@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**15 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (16)](#pemerintah-daerah-16) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (1)](#universitas--institusi-1)
+**16 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (16)](#pemerintah-daerah-16) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 ## Pemerintah pusat (1)
 
@@ -107,10 +107,27 @@
 
   </details>
 
-## Universitas & institusi (1)
+## Universitas & institusi (5)
+
+- [**Berner Fachhochschule (BFH)**](https://www.bfh.ch/) · `vulnerability.disclosure@bfh.ch` · **Safe harbor:** Eksplisit · DE/EN
+  Program coordinated vulnerability disclosure yang dikelola BFH; kebijakannya menjanjikan tidak ada tuntutan perdata atau pidana untuk laporan dengan itikad baik dan menyatakan program ini saat ini tidak memberikan kompensasi.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Wenn eine Schwachstelle in Bezug auf die Systeme der BFH innerhalb der obgenannten Regeln und in gutem Glauben ohne betrügerische oder schädigende Absicht gemeldet wird, wird die BFH keine zivil- oder strafrechtlichen Schritte gegen Sie einleiten."
+
+  </details>
 
 - [**ETH Zurich**](https://www.ethz.ch/.well-known/security.txt) · `security@ethz.ch` · **Safe harbor:** Tidak ada · EN/DE
   Direklasifikasi dari pasif: security.txt resmi (kedaluwarsa 2028-01-31) mengundang laporan ("we encourage you to report it to us") di bawah Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) yang dikelola unit CISEC; eksplisit tanpa bug bounty dan tanpa akreditasi. Konfirmasi redaksi safe harbor kebijakan live sebelum uji aktif.
+
+### Kontak pelaporan pasif (3)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**EPFL (École polytechnique fédérale de Lausanne)**](https://www.epfl.ch/campus/services/en/it-services/security-it/) (`security@epfl.ch`, EN/FR) - Halaman keamanan IT ditandai 'For community members only' dan security.txt EPFL mencantumkan security@epfl.ch (kedaluwarsa 2026-01-02). Berita EPFL 2016 menyebut kemungkinan imbalan diskresioner untuk laporan pertama mahasiswa EPFL. Tidak ditemukan pernyataan safe harbor.
+- [**Fernfachhochschule Schweiz (FFHS)**](https://www.ffhs.ch/) (`security@ffhs.ch`, DE/EN) - security.txt bertanda tangan dari Swiss Distance University of Applied Sciences yang menunjuk ke kebijakan CVD miliknya sendiri. Kebijakan menyatakan tidak memberi izin melakukan pengujian keamanan terhadap sistem FFHS dan bahwa FFHS tidak memiliki bug bounty serta tidak membayar imbalan uang.
+- [**Universität Bern**](https://www.unibe.ch/) (`responsible-disclosure@unibe.ch`, DE/EN) - security.txt institusional dari Universitas Bern; halaman insiden yang tertaut meminta responsible disclosure lewat email dan tidak memuat pernyataan safe harbor atau imbalan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

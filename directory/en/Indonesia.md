@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**79 active VDPs/bounties** · **192 passive channels** · [National government (44)](#national-government-44) · [Subnational governments (92)](#subnational-governments-92) · [Companies & platforms (83)](#companies--platforms-83) · [Universities & institutions (52)](#universities--institutions-52)
+**79 active VDPs/bounties** · **194 passive channels** · [National government (44)](#national-government-44) · [Subnational governments (92)](#subnational-governments-92) · [Companies & platforms (83)](#companies--platforms-83) · [Universities & institutions (54)](#universities--institutions-54)
 
 ## National government (44)
 
@@ -600,7 +600,7 @@
 - [**Triv**](https://triv.co.id/en/home/security) (`help@triv.co.id`, EN) - Triv's security page announces a 'Triv Bug Bounty Program' but publishes no policy, scope, or reward details; the only intake channel shown is help@triv.co.id. Reward terms are unknown.
 - [**UNJ - Universitas Negeri Jakarta**](https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/) (ID) - SOP explicitly names security researchers; certificate in ~4 days.
 
-## Universities & institutions (52)
+## Universities & institutions (54)
 
 - [**Akademi Penerbang Indonesia Banyuwangi**](https://icpa-banyuwangi.ac.id/kebijakan-keamanan) · `tik@icpa-banyuwangi.ac.id` · **Safe harbor:** Explicit · ID
   Aviation academy vulnerability reporting policy with explicit safe harbor, referenced from its RFC 9116 security.txt. Scope icpa-banyuwangi.ac.id and subdomains; reports to the TIK team by email. No recognition stated.
@@ -639,7 +639,7 @@
 - [**UPTTIKK UNISRI Vulnerability Reporting (Universitas Slamet Riyadi)**](https://tikk.unisri.ac.id/) · `upttikk@unisri.ac.id` · **Safe harbor:** None · ID
   UPTTIKK Universitas Slamet Riyadi operates an on-page vulnerability reporting form for campus applications, with responsible disclosure expectations. Contact: upttikk@unisri.ac.id. No safe harbor or reward is offered. **Restriction:** Reporters are expected not to publish findings before validation and remediation are complete..
 
-### Passive reporting channels (45)
+### Passive reporting channels (47)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -658,6 +658,7 @@
 - [**CSIRT Universitas Negeri Surabaya (UNESA)**](https://csirt.unesa.ac.id/) (`csirt@unesa.ac.id`, ID) - CSIRT of Universitas Negeri Surabaya (UNESA), registered with BSSN. Incident reports go through the Aduan Siber form or email csirt@unesa.ac.id; the team also publishes security advisories and awareness material. No VDP policy, safe harbor or reward is published.
 - **CSIRT Universitas Respati Indonesia (URINDO)** (`csirt@urindo.ac.id`, ID) - ACAD-CSIRT lists csirt.urindo.ac.id as the BSSN-registered (STR) CSIRT portal of Universitas Respati Indonesia, with csirt@urindo.ac.id. The portal; the email is the only confirmed channel.
 - [**CSIRT Universitas Sebelas Maret (UNS)**](https://dtik.uns.ac.id/csirt/) (`csirt@mail.uns.ac.id`, ID) - CSIRT UNS, established by Rector's Decree 147/UN27/HK.02/2026, handles cyber incidents in the UNS environment. Reports are accepted by email at csirt@mail.uns.ac.id; an RFC 2350 profile and PGP public key are published. No safe harbor or reward is stated.
+- [**CSIRT Universitas Sriwijaya (CSIRT Unsri)**](https://csirt.unsri.ac.id/) (`csirt@unsri.ac.id`, ID) - CSIRT Unsri in Indralaya, South Sumatra, is the 'Portal resmi CSIRT Universitas Sriwijaya untuk pengaduan insiden keamanan siber, informasi terbaru, dan dokumen panduan'. It publishes announcements and articles, and the report flow is a registered-user portal plus csirt@unsri.ac.id. No safe-harbor statement or reward is published. **Restriction:** The incident portal requires a registered account (open registration); reports can also be sent by email to csirt@unsri.ac.id..
 - [**CSIRT UNRAM (Universitas Mataram)**](https://csirt.unram.ac.id/) (`csirt@unram.ac.id`, ID) - University CSIRT that explicitly accepts vulnerability reports with validation, remediation recommendations, and responsible disclosure for UNRAM IT systems. No safe harbor text found.
 - [**CSIRT UNTAR (Universitas Tarumanagara)**](https://csirt.untar.ac.id/) (`csirt@untar.ac.id`, ID) - University CSIRT incident-reporting channel (report page, RFC 2350, PGP key, helpdesk). Passive channel.
 - [**CSIRT UNY (Universitas Negeri Yogyakarta)**](https://csirt.uny.ac.id/) (ID) - University CSIRT complaint form with an Our Heroes credit page (name plus appreciation letter number; anonymous reports allowed). The policy explicitly does not permit penetration attempts or vulnerability exploitation, so this is a passive reporting channel, not a VDP. The form requires UNY identity proof (student or employee card). **Restriction:** complaint form requires UNY student or employee identity proof.
@@ -687,6 +688,7 @@
 - [**UNIKU-CSIRT (Universitas Kuningan)**](https://csirt.uniku.ac.id/) (ID) - University CSIRT incident-reporting channel; incident reports require an ID card scan and evidence. Passive channel. **Restriction:** incident reports require an ID card scan.
 - [**Universitas Indonesia CSIRT**](https://dtd.ui.ac.id/ui-csirt/) (ID) - CSIRT reporting channel for University of Indonesia digital ecosystem.
 - [**Universitas Teknokrat Indonesia**](http://csirt.teknokrat.ac.id/our-heroes/) (ID) - CSIRT site unreachable on 2026-12-08: expired TLS certificate on HTTPS and a suspended-account page over HTTP, so the Our Heroes Hall of Fame and reporting channel could not be re-verified.
+- [**UNNES CSIRT (Universitas Negeri Semarang)**](https://unnes.ac.id/csirt/) (`csirt@mail.unnes.ac.id`, ID) - UNNES CSIRT in Semarang provides cyber threat monitoring, incident response and recovery, advisories and technical assistance. The page invites bug and vulnerability reports at csirt@mail.unnes.ac.id ('Send your Bug/Vulnerability Report here'). No eligibility limit, safe-harbor statement or reward is stated.
 - [**UNTAG Semarang**](https://untagsmg.ac.id/index.php/layanan-publik/akreditasi-ban-pt) (ID) - No CSIRT page, security.txt, or dedicated security email found on untagsmg.ac.id. Rector-signed appreciation certificates No. 16/17/18/BPDIT/X/2026 (29-30 Oct & 5 Nov 2026) prove vulnerability reports are handled (coordination via WhatsApp with the campus IT team); the ACAD CSIRT directory lists its incident-response team. Ask permission first; check live for an unindexed CSIRT portal/subdomain.
 - [**UNUJA-CSIRT (Universitas Nurul Jadid)**](https://csirt.unuja.ac.id/) (`csirt@unuja.ac.id`, ID) - UNUJA-CSIRT is the cyber defense center of Universitas Nurul Jadid. Incident reports can be sent via the report form or email csirt@unuja.ac.id, and a PGP key is offered for critical VDP reports. The page does not publish a policy, safe harbor or reward.
 

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**319 active VDPs/bounties** · **62 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (97)](#subnational-governments-97) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (18)](#universities--institutions-18) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**322 active VDPs/bounties** · **64 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (97)](#subnational-governments-97) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (72)
 
@@ -1393,13 +1393,30 @@
 - [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA publishes only a security.txt naming cybersecurity@cava.com as its security contact in English, with no disclosure policy text or reward offer.
 - [**ElementK12**](https://www.elementk12.com/security) (`security@elementk12.com`, EN) - Permission-first; passive findings only; K-12 edtech vendor.
 
-## Universities & institutions (18)
+## Universities & institutions (23)
+
+- [**CHRR at The Ohio State University**](https://chrr.osu.edu/software/vulnerability-disclosure-policy) · `vulnerability-disclosure@chrr.osu.edu` · **Safe harbor:** Partial · EN
+  The Center for Human Resource Research (CHRR) publishes its own vulnerability disclosure policy covering only its publicly accessible websites and applications; anonymous submissions are accepted at vulnerability-disclosure@chrr.osu.edu. DoS, physical testing and social engineering are excluded. This is a unit-level policy, not a university-wide OSU program.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "CHRR authorizes good-faith research on its publicly accessible websites and applications as long as the research complies with this policy."
+
+  </details>
 
 - [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · `InformationSecurity@drexel.edu` · **Safe harbor:** None · **Recognition:** Hall of Fame, Letter · EN
   CISO letter + HoF for validated high-risk findings; XSS/clickjacking no longer credited.
 
 - [**Harvard University**](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) · **Safe harbor:** None · **Recognition:** Letter · EN
   Harvard HUIT's responsible vulnerability reporting standards require reports via its form under strict rules and offer only a possible letter of appreciation for in-scope findings, with no payment.
+
+- [**Indiana University**](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Public guidance open to outside researchers: "Responsible researchers - whether students, staff, faculty, affiliates of IU, or members of the public - are welcome to provide constructive and well-intentioned reports." Reports go through the UISO/UIPO intake form; researchers are asked to keep findings confidential for at least 90 days. Physical testing, social engineering and DoS are not authorized. Credit by name is offered on request.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Moreover, if you comply with this guidance and do not cause any harm to IU, IU will not take any disciplinary or legal action against you."
+  - **Submission URL:** https://uiso-fireform.eas.iu.edu/online/form/authen/report
+
+  </details>
 
 - [**Library of Congress**](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) · **Safe harbor:** Explicit · EN
   Scope = *.loc.gov and many related .gov properties (Congress.gov, Copyright.gov, etc.); bioguide.congress.gov excluded; 90-day coordination; receipt confirmed within one business day. No participant limit.
@@ -1442,7 +1459,10 @@
 
   </details>
 
-### Passive reporting channels (9)
+- [**University of Virginia**](https://security.virginia.edu/responsible-disclosure) · `it-security@virginia.edu` · **Safe harbor:** None · EN
+  UVA's Responsible Disclosure Standard (revised 2026-01-07, applies to the Academic Division) recognizes intentional testing only after written approval, and requires incidental discoveries to be reported within 24 hours. Non-compliance can lead to loss of access and disciplinary action up to termination or expulsion. No safe-harbor immunity or reward is stated. **Restriction:** Testing requires prior email notice and written approval from UVA Information Security; unilateral testing is treated as non-responsible disclosure..
+
+### Passive reporting channels (11)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -1454,6 +1474,8 @@
 - [**Stanford University**](https://uit.stanford.edu/security/vulnerability-disclosure) (`vulnerability-disclosure@lists.stanford.edu`, EN) - The page states the Vulnerability Disclosure Program is not an invitation to scan Stanford's network or systems. Safe harbor applies to research conducted within the terms of the program. **Restriction:** Written permission from the system and network owners is required before actively scanning Stanford systems..
 - [**Texas State University**](https://www.txstate.edu/.well-known/security.txt) (`infosecurity@txstate.edu`, EN) - The security.txt file points to the university information security incident page.
 - [**University of California, Santa Cruz**](https://www.ucsc.edu/.well-known/security.txt) (`raknight@ucsc.edu`, EN) - The security.txt file lists three UCSC contact addresses (raknight@ucsc.edu, jchafin@ucsc.edu, ttran34@ucsc.edu) without a policy page.
+- [**University of Minnesota**](https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities) (`security@umn.edu`, EN) - UMN asks community members to report vulnerabilities to University Information Security and not to disclose them publicly or access data beyond what is needed to demonstrate the issue. It warns: "does not authorize automated scans of the University network. If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action." No safe-harbor assurance is given. **Restriction:** The reporting responsibility applies to University community members only; the page states it "does not apply to external parties." Automated scanning is not authorized..
+- [**University of Pennsylvania**](https://isc.upenn.edu/security/bounties) (`security@isc.upenn.edu`, EN) - Penn explicitly prohibits testing: "The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities." Third-party reports are still accepted by email at security@isc.upenn.edu. Also listed in dnt.json.
 - [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned.
 - [**UT Austin**](https://security.utexas.edu/hall-of-fame) (`security@utexas.edu`, EN) - Very active Hall of Fame since 2021; contact security before testing.
 

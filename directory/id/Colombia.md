@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
+**2 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (1)
 
@@ -48,14 +48,15 @@
 - [**CSIRT LumaCloud (Grupo Luma)**](https://lumacloud.co/csirt) (`csirt@lumacloud.co`, ES/EN) - Penyedia keamanan siber dan cloud Kolombia di Bogota yang mengoperasikan CSIRT dengan kebijakan RFC 2350. Insiden atau kerentanan dapat dilaporkan melalui formulir Zoho publik atau csirt@lumacloud.co, 24/7; halaman menyebutkan tidak perlu menjadi pelanggan bila urgensinya menuntut. Tidak ada pernyataan safe harbor atau hadiah.
 - [**SkyFall IT Security**](https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades) (ES) - ⚠️ Tanpa otorisasi pengujian; izin tertulis dulu / kanal belum aktif. Pengakuan hanya bila disepakati sebelumnya; permission-first murni: kebijakan eksplisit menyatakan BUKAN otorisasi pengujian; target ack ≤5 hari kerja.
 
-## Universitas & institusi (1)
+## Universitas & institusi (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**UNAD CSIRT Académico (Universidad Nacional Abierta y a Distancia)**](https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf) (ES) - Panduan "Gestión de Vulnerabilidades de Ciberseguridad" v1.0 (17/06/2024). Menjelaskan deteksi/pelaporan oleh pengguna, pembuatan tiket, komunikasi ke pemilik aset, dan validasi perbaikan. Web: https://csirt.unad.edu.co. Tidak ada safe harbor, hadiah, atau pengakuan publik.
+- [**Universidad Mariana**](https://www.umariana.edu.co/) (`seguridad@umariana.edu.co`, ES) - security.txt institusional dari Universidad Mariana di Popayán (Kolombia) dengan kotak surat keamanan khusus dan masa berlaku 2027. Berkas ini tidak menautkan kebijakan apa pun, sehingga tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

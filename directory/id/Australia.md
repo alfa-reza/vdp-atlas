@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**37 VDP & bounty aktif** · **22 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (15)](#pemerintah-daerah-15) · [Perusahaan & platform (34)](#perusahaan--platform-34) · [Universitas & institusi (4)](#universitas--institusi-4)
+**38 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (15)](#pemerintah-daerah-15) · [Perusahaan & platform (34)](#perusahaan--platform-34) · [Universitas & institusi (6)](#universitas--institusi-6)
 
 ## Pemerintah pusat (6)
 
@@ -212,12 +212,20 @@
 - [**Westpac**](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) (`VulnDisclosure@westpac.com.au`, EN) - Halaman pengungkapan bertanggung jawab di situs Westpac sendiri. Masalah teknis dapat dikirim ke VulnDisclosure@westpac.com.au atau melalui formulir pengungkapan kerentanan yang ditautkan (dikelola di Bugcrowd). Halaman ini tidak memuat pernyataan safe harbor dan tidak menyebut imbalan.
 - [**WiseTech Global**](https://www.wisetechglobal.com) (`csirt@wisetechglobal.com`, EN) - security.txt bertanda tangan yang mengarah ke alamat email CSIRT, dengan salinan kanonik di wisetechglobal.com dan cargowise.com.
 
-## Universitas & institusi (4)
+## Universitas & institusi (6)
+
+- [**Monash University (MON-CSIRT)**](https://www.monash.edu/cybersecurity/about/mon-csirt) · `cyberteam+disclosure@monash.edu` · **Safe harbor:** Eksplisit · **Imbalan:** Berbayar (Monash menjalankan Program Bug Bounty melalui Bugcrowd di samping VDP-nya; imbalan tidak diberikan untuk pengiriman melalui email.) · EN
+  Monash menjalankan Vulnerability Disclosure Program dan Bug Bounty Program. Laporan dikirim melalui formulir Monash atau kontak security.txt; MON-CSIRT menyatakan tidak memberikan imbalan untuk laporan lewat email.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Safe Harbour will be provided to vulnerability researchers in alignment with the BugCrowd policy when submitted via the Monash University Bug Bounty Program or Vulnerability Disclosure Program (VDP)."
+
+  </details>
 
 - [**Museum of Australian Democracy**](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Museum di Old Parliament House, Canberra. Mencakup sistem miliknya dan layanan pihak ketiga yang dipakai; tanpa scanner otomatis, reverse engineering, atau eksfiltrasi data. Respons awal 4 hari kerja. Tanpa batas peserta.
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -225,6 +233,7 @@
 - [**Macquarie University**](https://policies.mq.edu.au/document/view.php?id=414) (EN) - Izin dulu.
 - [**Southern Cross University**](https://scu.edu.au/.well-known/security.txt) (`csec-reports+bugbounty@scu.edu.au`, EN) - Southern Cross University menerbitkan security.txt RFC 9116 yang ditandatangani PGP, mengarahkan laporan ke csec-reports+bugbounty@scu.edu.au. Tidak ada halaman kebijakan publik yang dirujuk dalam berkas tersebut.
 - [**The University of Western Australia (UWA)**](https://www.uwa.edu.au/.well-known/security.txt) (`hostmaster@uwa.edu.au`, EN) - security.txt UWA mencantumkan hostmaster@uwa.edu.au, nomor telepon, dan halaman keamanan siber sebagai kontak. Tautan Policy-nya mengarah ke perpustakaan kebijakan umum universitas, bukan VDP khusus.
+- [**University of Sydney**](https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html) (`ict.askcyber@sydney.edu.au`, EN) - Halaman keamanan siber University of Sydney mengundang pelaporan aktivitas mencurigakan. Masyarakat umum diarahkan ke ict.askcyber@sydney.edu.au, sedangkan staf, mahasiswa, afiliasi, dan kontraktor menggunakan ict.support@sydney.edu.au. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbour yang dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

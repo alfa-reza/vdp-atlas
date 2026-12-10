@@ -1167,6 +1167,48 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "form",
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "cyberteam+disclosure@monash.edu",
+    "contact_url": null,
+    "country_code": "AU",
+    "domains": [
+      "monash.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "au-monash-university",
+    "languages": [
+      "EN"
+    ],
+    "name": "Monash University (MON-CSIRT)",
+    "notes": {
+      "en": "Monash runs a Vulnerability Disclosure Program and a Bug Bounty Program. Reports go through the Monash reporting form or the security.txt contact; MON-CSIRT states it does not provide rewards for submissions by email.",
+      "id": "Monash menjalankan Vulnerability Disclosure Program dan Bug Bounty Program. Laporan dikirim melalui formulir Monash atau kontak security.txt; MON-CSIRT menyatakan tidak memberikan imbalan untuk laporan lewat email."
+    },
+    "official_url": "https://www.monash.edu/cybersecurity/about/mon-csirt",
+    "pgp_key_url": null,
+    "policy_url": "https://www.monash.edu/cybersecurity/about/mon-csirt",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "paid",
+    "reward_details": {
+      "en": "Monash runs a Bug Bounty Program via Bugcrowd alongside its VDP; rewards are not provided for submissions via email.",
+      "id": "Monash menjalankan Program Bug Bounty melalui Bugcrowd di samping VDP-nya; imbalan tidak diberikan untuk pengiriman melalui email."
+    },
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Safe Harbour will be provided to vulnerability researchers in alignment with the BugCrowd policy when submitted via the Monash University Bug Bounty Program or Vulnerability Disclosure Program (VDP).",
+    "securitytxt_url": "https://www.monash.edu/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "au-museum-of-australian-democracy",
     "name": "Museum of Australian Democracy",
     "country_code": "AU",
@@ -1881,6 +1923,43 @@
       "en": "Bugcrowd; HoF (100+ names); confirm exact engagement URL live",
       "id": "Bugcrowd; HoF (100+ nama); konfirmasi URL engagement persis live"
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "ict.askcyber@sydney.edu.au",
+    "contact_url": "https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html",
+    "country_code": "AU",
+    "domains": [
+      "sydney.edu.au"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "au-university-of-sydney",
+    "languages": [
+      "EN"
+    ],
+    "name": "University of Sydney",
+    "notes": {
+      "en": "The University of Sydney cyber security page invites reports of suspicious activity. Members of the public are directed to ict.askcyber@sydney.edu.au, while staff, students, affiliates and contractors use ict.support@sydney.edu.au. No vulnerability disclosure policy or safe harbour statement is published.",
+      "id": "Halaman keamanan siber University of Sydney mengundang pelaporan aktivitas mencurigakan. Masyarakat umum diarahkan ke ict.askcyber@sydney.edu.au, sedangkan staf, mahasiswa, afiliasi, dan kontraktor menggunakan ict.support@sydney.edu.au. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbour yang dipublikasikan."
+    },
+    "official_url": "https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "au-university-of-western-australia",

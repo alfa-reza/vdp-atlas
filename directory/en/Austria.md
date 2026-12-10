@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (5)](#subnational-governments-5) · [Companies & platforms (5)](#companies--platforms-5)
+**5 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (5)](#subnational-governments-5) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (3)](#universities--institutions-3)
 
 ## National government (1)
 
@@ -58,6 +58,17 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**ÖBB Group**](https://konzern.oebb.at/en/contact/informationssicherheit) (`security@oebb.at`, EN/DE) - Austrian Federal Railways group. The page is the Security Operations Center reporting channel and asks that it be used only for security vulnerabilities/incidents, not customer service. No participant limit stated.
+
+## Universities & institutions (3)
+
+### Passive reporting channels (3)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**TU Graz (Graz University of Technology)**](https://security.tugraz.at/) (`cert@tugraz.at`, DE/EN) - The tugraz.at security.txt (Expires 2028) lists cert@tugraz.at, a CERT phone number and an encryption certificate. The ZID IT-Security page was read; it gives general security-policy guidance and links to CERT.at but publishes no vulnerability disclosure program.
+- [**TU Wien**](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) (`security@tuwien.ac.at`, DE/EN) - The Information Security page lists the ISMS policies and the CISO, and a live security.txt publishes security@tuwien.ac.at. A staff mailing list named bugbounty exists but is a staff list, not a public program.
+- [**University of Vienna**](https://www.univie.ac.at/) (`security.zid@univie.ac.at`, DE/EN) - The University of Vienna publishes a PGP-signed security.txt (Expires 2031-02-01) with Contact security.zid@univie.ac.at. No public vulnerability disclosure policy or testing authorization is linked.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

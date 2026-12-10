@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**68 active VDPs/bounties** · **21 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (69)](#companies--platforms-69) · [Universities & institutions (1)](#universities--institutions-1)
+**68 active VDPs/bounties** · **22 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (14)](#subnational-governments-14) · [Companies & platforms (69)](#companies--platforms-69) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (5)
 
@@ -407,13 +407,14 @@
 - [**Keka HR**](https://www.keka.com/security) (`bugbounty@keka.com`, EN) - Keka's security page asks researchers to email bugbounty@keka.com and states that valid findings may be eligible for a reward. No scope, safe-harbor statement, or reward amount is published.
 - [**M2P Fintech**](https://m2pfintech.com/) (`isoc@m2pfintech.com`, EN) - RFC 9116 security.txt served from M2P Fintech's domain (its Canonical field points to the company's idflow.com product) with the contact isoc@m2pfintech.com. No policy page or safe-harbor statement is included.
 
-## Universities & institutions (1)
+## Universities & institutions (2)
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Indian Institute of Technology Jodhpur**](https://www.iitj.ac.in/cybersecurity/en/faq) (`cybersec@iitj.ac.in`, EN) - IIT Jodhpur's Cyber Security FAQ says: "Report any suspected phishing, malware infection, account compromise, unauthorized access, or security incident to cybersec[at]iitj[dot]ac[dot]in (cybersec@iitj.ac.in) immediately." No safe harbour, reward or testing authorization is published.
 - [**NIT Andhra Pradesh**](https://nitandhra.ac.in/main/wan.php) (`ciso@nitandhra.ac.in`, EN) - Web, Network and Teleservices Centre page of NIT Andhra Pradesh lists the institute CISO and a security contact (ciso@nitandhra.ac.in). No published VDP terms, safe harbor, recognition or reward.
 
 ---

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**3 active VDPs/bounties** · **16 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (11)](#subnational-governments-11) · [Companies & platforms (5)](#companies--platforms-5)
+**3 active VDPs/bounties** · **17 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (11)](#subnational-governments-11) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (3)
 
@@ -57,6 +57,15 @@
 
 - **DOT Knowledge** (`security@dot.go.th`) - security.txt contact security@dot.go.th (aggregator-sourced; verify live)
 - [**UOB Thailand**](https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en) (EN/TH) - No recognition; ⚠️ weak class: reporters waive any incentive expectation and assign all rights in the vulnerability; passive findings only in practice.
+
+## Universities & institutions (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Prince of Songkla University (PSU)**](https://dg.psu.ac.th/index.php/cybersecurity) (`dpo@psu.ac.th`, TH/EN) - PSU's data-governance page publishes its Cyber Security and Information Security Policy B.E. 2567 (2024) and a "แจ้งเหตุเกี่ยวกับ CyberSecurity" (report cybersecurity incidents) section: Tel 0 7428 2241-43, Email dpo@psu.ac.th. No VDP or safe harbour statement is published.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

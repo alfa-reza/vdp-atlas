@@ -223,6 +223,50 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "contact_email": "beveiligingscoordinator@kuleuven.be",
+    "contact_url": null,
+    "country_code": "BE",
+    "domains": [
+      "kuleuven.be"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "be-ku-leuven",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "name": "KU Leuven (Coordinated Vulnerability Disclosure)",
+    "notes": {
+      "en": "KU Leuven runs a CVD program (previously responsible disclosure) that provides legal certainty for cooperating researchers. Findings are registered through the Intigriti partner platform; if that is not possible, reports are accepted by email at beveiligingscoordinator@kuleuven.be under the same conditions. Rules ban physical attacks, social engineering, DDoS, spam, third-party applications and handling of third-party data. Last update 19 June 2026.",
+      "id": "KU Leuven menjalankan program CVD (sebelumnya responsible disclosure) yang memberi kepastian hukum bagi peneliti yang bekerja sama. Temuan didaftarkan melalui platform mitra Intigriti; bila tidak memungkinkan, laporan diterima lewat email beveiligingscoordinator@kuleuven.be dengan syarat yang sama. Aturan melarang serangan fisik, social engineering, DDoS, spam, aplikasi pihak ketiga, dan pengelolaan data pihak ketiga. Pembaruan terakhir 19 Juni 2026."
+    },
+    "official_url": "https://admin.kuleuven.be/icts/english/responsible-disclosure",
+    "pgp_key_url": null,
+    "policy_url": "https://admin.kuleuven.be/icts/english/responsible-disclosure",
+    "program_type": "active",
+    "recognition": [
+      "thanks",
+      "leaderboard"
+    ],
+    "restriction": null,
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "In exceptional cases, a financial bounty may be awarded for vulnerabilities of significant value to KU Leuven.",
+      "id": "Dalam kasus luar biasa, bounty finansial dapat diberikan untuk kerentanan yang bernilai signifikan bagi KU Leuven."
+    },
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have complied with the conditions above, we will not take legal action against you regarding the report.",
+    "securitytxt_url": "https://www.kuleuven.be/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "be-port-of-antwerp-bruges",
     "name": "Port of Antwerp-Bruges",
     "country_code": "BE",
@@ -373,6 +417,83 @@
       "en": "The Responsible Disclosure Policy applies to all systems of Stad Gent and District09. Contact for questions: security@district09.gent.",
       "id": "Kebijakan Responsible Disclosure berlaku untuk semua sistem Stad Gent dan District09. Kontak untuk pertanyaan: security@district09.gent."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "abuse@uclouvain.be",
+    "contact_url": null,
+    "country_code": "BE",
+    "domains": [
+      "uclouvain.be"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "be-uclouvain",
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "name": "UCLouvain (Université catholique de Louvain)",
+    "notes": {
+      "en": "The uclouvain.be security.txt lists abuse@uclouvain.be with Preferred-Languages fr,en and a long-dated Expires (2039). No linked public disclosure policy or testing rules were found.",
+      "id": "security.txt di uclouvain.be mencantumkan abuse@uclouvain.be dengan Preferred-Languages fr,en dan Expires yang sangat panjang (2039). Tidak ditemukan kebijakan pengungkapan publik atau aturan pengujian yang tertaut."
+    },
+    "official_url": "https://uclouvain.be/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://uclouvain.be/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "soc.segi@uliege.be",
+    "contact_url": null,
+    "country_code": "BE",
+    "domains": [
+      "uliege.be"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "be-university-of-liege-cvd",
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "name": "University of Liège (Coordinated Vulnerability Disclosure)",
+    "notes": {
+      "en": "Covers ULiège and the CHU de Liège. The page states it is not an invitation to actively scan networks or systems; when in doubt, ask soc.segi@uliege.be in writing before acting.",
+      "id": "Mencakup ULiège dan CHU de Liège. Halaman menegaskan ini bukan ajakan memindai jaringan atau sistem secara aktif; bila ragu, tanyakan tertulis ke soc.segi@uliege.be sebelum bertindak."
+    },
+    "official_url": "https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure",
+    "pgp_key_url": null,
+    "policy_url": "https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure",
+    "program_type": "passive",
+    "recognition": [
+      "thanks"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "ULiège and the CHU de Liège undertake to implement this policy in good faith and not to bring civil or criminal proceedings against you, provided that you strictly comply with its conditions and have not intentionally caused damage",
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "be-vivalis-iriscare-brussels",

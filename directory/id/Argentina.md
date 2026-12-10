@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**6 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (1)](#universitas--institusi-1)
+**6 VDP & bounty aktif** · **16 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 ## Pemerintah pusat (2)
 
@@ -72,14 +72,18 @@
 - [**Flybondi**](https://flybondi.com) (`engineering-security@flybondi.com`, ES/EN) - Berkas RFC 9116 institusional di /.well-known/security.txt dengan kontak keamanan engineering yang nyata dan bahasa pilihan es, en. Tidak ditemukan halaman kebijakan publik. Kolom Expires (2025-12-02) sudah lewat sehingga berkasnya kedaluwarsa, tetapi masih disajikan secara langsung.
 - [**Lemon Cash**](https://lemon.me) (`cybersecuri@lemon.me`, EN) - Lemon Cash, dompet kripto Argentina, menerbitkan security.txt institusional dengan kontak email dan meminta periset memakai subjek khusus BugBounty. Berkas ini tidak memuat klausa Policy atau safe harbor, jadi tidak ada klaim otorisasi pengujian.
 
-## Universitas & institusi (1)
+## Universitas & institusi (5)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**CERTUNLP (Universidad Nacional de La Plata): CSIRT**](https://www.cert.unlp.edu.ar/) (ES) - CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif.
+- [**Ciberseguridad UNCo (Universidad Nacional del Comahue)**](https://ciberseguridad.uncoma.edu.ar/) (`ciberseguridad@central.uncoma.edu.ar`, ES) - Bidang keamanan siber Universidad Nacional del Comahue. Situs ini menerbitkan peringatan keamanan dan meminta insiden komputer dilaporkan ke ciberseguridad@central.uncoma.edu.ar atau melalui telepon +54 9299 4490317. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
+- [**CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)**](https://riu.edu.ar/csirt-ciberseguridad/) (ES) - CSIRT milik ARIU, asosiasi yang mengelola domain EDU.AR dan menghubungkan universitas nasional Argentina. Halaman CSIRT menyatakan komunitas sasarannya adalah sistem pendidikan pengguna domain EDU.AR, universitas nasional, dan organisasi pada AS4270; laporan insiden diajukan melalui formulir permintaan akses di halaman reporte-incidente. Profil RFC 2350 tersedia lewat tautan. Tidak ada safe harbor atau hadiah yang dinyatakan.
+- [**CSIRT UNC (Universidad Nacional de Córdoba)**](https://csirt.unc.edu.ar/) (`incidentes@csirt.unc.edu.ar`, ES) - CSIRT Universitas Nasional Córdoba. Halaman pelaporannya menyatakan siapa pun yang menduga menemukan insiden keamanan siber pada layanan TI UNC dapat melaporkannya melalui email incidentes@csirt.unc.edu.ar. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
+- [**Universidad de San Andrés**](https://www.udesa.edu.ar/) (`dpizzoli@udesa.edu.ar`, ES) - security.txt institusional (RFC 9116) yang dipublikasikan di domain Universidad de San Andrés. Berkas ini mencantumkan dpizzoli@udesa.edu.ar sebagai kontak dan kedaluwarsa pada 2027-10-19. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang dinyatakan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**3 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (3)](#universities--institutions-3)
+**3 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (4)](#universities--institutions-4)
 
 ## National government (1)
 
@@ -43,9 +43,9 @@
 - [**KeepTap / Sintelio**](https://keeptap.cl/legal/seguridad) · **Safe harbor:** None · **Recognition:** Thank-you credit · ES
   Discretionary acknowledgment with researcher consent; permission-first: good-faith analysis allowed on own accounts/data but no non-litigation promise.
 
-## Universities & institutions (3)
+## Universities & institutions (4)
 
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -53,6 +53,7 @@
 - [**Pontificia Universidad Católica de Chile (UC)**](https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/) (ES) - The Pontificia Universidad Católica de Chile documents how to report security incidents and vulnerabilities affecting its systems and information. Intake is the Mesa de Servicios portal, reachable by web or phone, and requires a UC account. No testing authorization or reward is stated. **Restriction:** Reports are filed through the UC service desk with a UC account and the channel is aimed at the university community (students, academics, staff and third parties)..
 - [**Universidad Adolfo Ibáñez (IDE CIT): security.txt**](https://ide.cit.uai.cl/.well-known/security.txt) (ES/EN) - Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel.
 - [**Universidad de Chile**](https://vti.uchile.cl/incidentes/) (ES) - Open to international researchers. Report form open to anyone; permission first.
+- [**Universidad San Sebastián**](https://www.uss.cl/) (`ciber.incidente@uss.cl`, ES) - Institutional security.txt served at /.well-known/ from Universidad San Sebastián in Chile, with a cyber-incident mailbox in Spanish. The file canonical field names https://www.uss.cl/security.txt, which currently returns 404. No policy is linked, so safe-harbor and reward terms are not published.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

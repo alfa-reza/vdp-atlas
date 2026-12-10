@@ -37,6 +37,44 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "contact_email": "csirt@garnet.edu.gh",
+    "contact_url": "https://csirt.garnet.edu.gh/contact/",
+    "country_code": "GH",
+    "domains": [
+      "garnet.edu.gh"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "gh-garnet-csirt",
+    "languages": [
+      "EN"
+    ],
+    "name": "GARNET CSIRT (Ghanaian Academic and Research Network)",
+    "notes": {
+      "en": "CSIRT of Ghana's research and education network, coordinating security incidents across member institutions and publishing signed advisories. Reports go to csirt@garnet.edu.gh; the contact page gives phone numbers and a PGP fingerprint. For flaws in GARNET's own systems it asks researchers to look no further than needed to show the problem. No safe harbor or reward is stated.",
+      "id": "CSIRT jaringan riset dan pendidikan Ghana yang mengoordinasikan insiden keamanan di institusi anggota dan menerbitkan peringatan bertanda tangan. Laporan dikirim ke csirt@garnet.edu.gh; halaman kontak mencantumkan nomor telepon dan sidik jari PGP. Untuk cacat pada sistem GARNET sendiri, peneliti diminta tidak melangkah lebih jauh dari yang diperlukan untuk menunjukkan masalah. Tidak ada safe harbor atau hadiah yang dinyatakan."
+    },
+    "official_url": "https://csirt.garnet.edu.gh/",
+    "pgp_key_url": null,
+    "policy_url": "https://csirt.garnet.edu.gh/contact/",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "gh-knust-csirt",
     "name": "KNUST CSIRT",
     "country_code": "GH",

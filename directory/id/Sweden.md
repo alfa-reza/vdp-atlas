@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**10 VDP & bounty aktif** · **22 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (3)](#universitas--institusi-3)
+**10 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah pusat (1)
 
@@ -90,9 +90,9 @@
 - [**Vattenfall**](https://group.vattenfall.com/site-assets/privacy-policy---general) · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Apresiasi/kredit publik diskresioner; tanpa SLA tertulis; kebijakan terkubur di halaman privasi (jarang diketahui); kirim via formulir Zerocopter.
 
-## Universitas & institusi (3)
+## Universitas & institusi (4)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -100,6 +100,7 @@
 - [**Karlstads universitet**](https://kau.se/) (`abuse@kau.se`, SV/EN) - security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan.
 - [**KTH Royal Institute of Technology**](https://www.kth.se/.well-known/security.txt) (`abuse@kth.se`, EN/SV) - Tanpa pengakuan terjanji; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)
 - [**Lund University**](https://www.lunduniversity.lu.se/.well-known/security.txt) (`abuse@lu.se`, EN/SV) - Tanpa pengakuan terjanji; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)
+- [**UU-CSIRT (Uppsala University)**](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) (`security@uu.se`, SV/EN) - Laporkan intrusi, upaya intrusi, penyalahgunaan jaringan, dan insiden siber lain di infrastruktur universitas ke security@uu.se; tersedia tautan profil RFC 2350 UU-CSIRT. security.txt di uu.se adalah bawaan CMS SiteVision yang menunjuk ke soc@sitevision.se, bukan universitas, sehingga tidak dipakai di sini.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

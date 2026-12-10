@@ -7476,6 +7476,46 @@
     "source": "vdp-atlas"
   },
   {
+    "category": "university",
+    "channels": [
+      "form"
+    ],
+    "contact_email": null,
+    "contact_url": "https://uiso-fireform.eas.iu.edu/online/form/authen/report",
+    "country_code": "US",
+    "domains": [
+      "iu.edu"
+    ],
+    "featured_beginner": true,
+    "hall_of_fame_url": null,
+    "id": "us-indiana-university",
+    "languages": [
+      "EN"
+    ],
+    "name": "Indiana University",
+    "notes": {
+      "en": "Public guidance open to outside researchers: \"Responsible researchers - whether students, staff, faculty, affiliates of IU, or members of the public - are welcome to provide constructive and well-intentioned reports.\" Reports go through the UISO/UIPO intake form; researchers are asked to keep findings confidential for at least 90 days. Physical testing, social engineering and DoS are not authorized. Credit by name is offered on request.",
+      "id": "Panduan publik yang terbuka bagi peneliti luar: \"Responsible researchers - whether students, staff, faculty, affiliates of IU, or members of the public - are welcome to provide constructive and well-intentioned reports.\" Laporan dikirim melalui formulir intake UISO/UIPO; peneliti diminta menjaga kerahasiaan temuan setidaknya 90 hari. Uji fisik, social engineering, dan DoS tidak diizinkan. Kredit atas nama diberikan bila diminta."
+    },
+    "official_url": "https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html",
+    "pgp_key_url": null,
+    "policy_url": "https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html",
+    "program_type": "active",
+    "recognition": [
+      "thanks"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": {
+      "en": "IU does not have a Bug Bounty program or provide any monetary or material reward of any kind for reporting vulnerabilities.",
+      "id": "IU tidak memiliki program Bug Bounty dan tidak memberikan imbalan uang atau materi apa pun untuk pelaporan kerentanan."
+    },
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Moreover, if you comply with this guidance and do not cause any harm to IU, IU will not take any disciplinary or legal action against you.",
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-innovative-emergency-management",
     "name": "Innovative Emergency Management",
     "country_code": "US",
@@ -10272,6 +10312,43 @@
       "en": "State Secretary of State VDP hosted directly on ohiosos.gov with explicit safe harbor.",
       "id": "VDP sekretaris negara bagian yang dihosting langsung di ohiosos.gov dengan safe harbor eksplisit."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "vulnerability-disclosure@chrr.osu.edu",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "osu.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-ohio-state-university-chrr",
+    "languages": [
+      "EN"
+    ],
+    "name": "CHRR at The Ohio State University",
+    "notes": {
+      "en": "The Center for Human Resource Research (CHRR) publishes its own vulnerability disclosure policy covering only its publicly accessible websites and applications; anonymous submissions are accepted at vulnerability-disclosure@chrr.osu.edu. DoS, physical testing and social engineering are excluded. This is a unit-level policy, not a university-wide OSU program.",
+      "id": "Center for Human Resource Research (CHRR) menerbitkan kebijakan pengungkapan kerentanan sendiri yang hanya mencakup situs dan aplikasi publiknya; pengiriman anonim diterima di vulnerability-disclosure@chrr.osu.edu. DoS, uji fisik, dan social engineering dikecualikan. Ini kebijakan tingkat unit, bukan program OSU untuk seluruh universitas."
+    },
+    "official_url": "https://chrr.osu.edu/software/vulnerability-disclosure-policy",
+    "pgp_key_url": null,
+    "policy_url": "https://chrr.osu.edu/software/vulnerability-disclosure-policy",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "CHRR authorizes good-faith research on its publicly accessible websites and applications as long as the research complies with this policy.",
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-ojai-ca-vulnerability-reporting",
@@ -13563,6 +13640,50 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "security@umn.edu",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "umn.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-university-of-minnesota",
+    "languages": [
+      "EN"
+    ],
+    "name": "University of Minnesota",
+    "notes": {
+      "en": "UMN asks community members to report vulnerabilities to University Information Security and not to disclose them publicly or access data beyond what is needed to demonstrate the issue. It warns: \"does not authorize automated scans of the University network. If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action.\" No safe-harbor assurance is given.",
+      "id": "UMN meminta anggota komunitas melaporkan kerentanan ke Keamanan Informasi Universitas dan tidak mengungkapkannya secara publik atau mengakses data melebihi yang diperlukan untuk menunjukkan masalah. Peringatannya: \"does not authorize automated scans of the University network. If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action.\" Tidak ada jaminan safe harbor."
+    },
+    "official_url": "https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities",
+    "pgp_key_url": null,
+    "policy_url": "https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "The reporting responsibility applies to University community members only; the page states it \"does not apply to external parties.\" Automated scanning is not authorized.",
+      "id": "Kewajiban pelaporan hanya berlaku bagi anggota komunitas Universitas; halaman menyatakan \"does not apply to external parties.\" Pemindaian otomatis tidak diizinkan."
+    },
+    "reward": "none",
+    "reward_details": {
+      "en": "The university states that the vulnerability reporting responsibility is not compensated (no bug bounty).",
+      "id": "Universitas menyatakan bahwa kewajiban pelaporan kerentanan tidak diberi imbalan (bukan bug bounty)."
+    },
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-university-of-nebraska-vulnerability-disclosure-program",
     "name": "University of Nebraska Vulnerability Disclosure Program",
     "country_code": "US",
@@ -13599,6 +13720,87 @@
       "en": "Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited.",
       "id": "Scope *.nebraska.edu, *.unk.edu, *.unl.edu, *.unomaha.edu; vendor-hosted platforms excluded unless a University-specific misconfiguration is shown. Good-faith research is authorized and the university will not recommend or pursue legal action; it will make the authorization known if a third party sues. Anonymous reports accepted; acknowledgement within 3 business days; Hall of Fame updated within 10 business days of acknowledgement. No monetary rewards; digital badges. Medical data/services prohibited."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "security@isc.upenn.edu",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "upenn.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-university-of-pennsylvania",
+    "languages": [
+      "EN"
+    ],
+    "name": "University of Pennsylvania",
+    "notes": {
+      "en": "Penn explicitly prohibits testing: \"The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities.\" Third-party reports are still accepted by email at security@isc.upenn.edu. Also listed in dnt.json.",
+      "id": "Penn secara eksplisit melarang pengujian: \"The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities.\" Laporan pihak ketiga tetap diterima melalui email di security@isc.upenn.edu. Juga tercatat di dnt.json."
+    },
+    "official_url": "https://isc.upenn.edu/security/bounties",
+    "pgp_key_url": null,
+    "policy_url": "https://isc.upenn.edu/security/bounties",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": {
+      "en": "Penn states it has no bug bounty program and does not provide compensation or acknowledgment for reported vulnerabilities.",
+      "id": "Penn menyatakan tidak memiliki program bug bounty dan tidak memberikan kompensasi atau pengakuan atas kerentanan yang dilaporkan."
+    },
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "it-security@virginia.edu",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "virginia.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-university-of-virginia",
+    "languages": [
+      "EN"
+    ],
+    "name": "University of Virginia",
+    "notes": {
+      "en": "UVA's Responsible Disclosure Standard (revised 2026-01-07, applies to the Academic Division) recognizes intentional testing only after written approval, and requires incidental discoveries to be reported within 24 hours. Non-compliance can lead to loss of access and disciplinary action up to termination or expulsion. No safe-harbor immunity or reward is stated.",
+      "id": "Standar Pengungkapan Bertanggung Jawab UVA (direvisi 2026-01-07, berlaku untuk Divisi Akademik) mengakui pengujian yang disengaja hanya setelah persetujuan tertulis, dan mewajibkan temuan tak sengaja dilaporkan dalam 24 jam. Ketidakpatuhan dapat menyebabkan kehilangan akses dan tindakan disipliner hingga pemutusan hubungan atau ekspulsi. Tidak ada jaminan safe harbor atau imbalan yang dinyatakan."
+    },
+    "official_url": "https://security.virginia.edu/responsible-disclosure",
+    "pgp_key_url": null,
+    "policy_url": "https://security.virginia.edu/responsible-disclosure",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Testing requires prior email notice and written approval from UVA Information Security; unilateral testing is treated as non-responsible disclosure.",
+      "id": "Pengujian memerlukan pemberitahuan email sebelumnya dan persetujuan tertulis dari Keamanan Informasi UVA; pengujian tanpa izin dianggap pengungkapan yang tidak bertanggung jawab."
+    },
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": "",
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-unlv",

@@ -37,6 +37,46 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "soc@unibocconi.it",
+    "contact_url": null,
+    "country_code": "IT",
+    "domains": [
+      "unibocconi.it",
+      "sdabocconi.it"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "it-bocconi-university",
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "name": "Bocconi University",
+    "notes": {
+      "en": "Bocconi publishes a three-page vulnerability disclosure PDF linked from its security.txt. It sets a 3-business-day response target, bans physical, social-engineering, DoS, brute-force and spam techniques, and states the university offers no legal protection against claims from third-party providers. No reward or safe harbor is offered. Scope is *.unibocconi.it and *.sdabocconi.it.",
+      "id": "Bocconi menerbitkan PDF pengungkapan kerentanan tiga halaman yang ditautkan dari security.txt. Isinya menetapkan target respons 3 hari kerja, melarang teknik fisik, social engineering, DoS, brute force, dan spam, serta menyatakan universitas tidak memberi perlindungan hukum terhadap klaim dari penyedia pihak ketiga. Tidak ada imbalan atau safe harbor. Cakupannya *.unibocconi.it dan *.sdabocconi.it."
+    },
+    "official_url": "https://www.unibocconi.it/",
+    "pgp_key_url": null,
+    "policy_url": "https://unibocconi.it/security/vulnerability-disclosure",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://unibocconi.it/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "it-cert-rafvg",
     "name": "CERT-RAFVG (Regione Autonoma Friuli Venezia Giulia)",
     "country_code": "IT",
@@ -1124,6 +1164,45 @@
       "en": "Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.",
       "id": "Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "contact_email": "sicurezza@unimi.it",
+    "contact_url": null,
+    "country_code": "IT",
+    "domains": [
+      "unimi.it"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "it-universita-degli-studi-di-milano",
+    "languages": [
+      "IT",
+      "EN"
+    ],
+    "name": "Università degli Studi di Milano (Settore Cybersecurity)",
+    "notes": {
+      "en": "NIS2 page: the academic community must report vulnerabilities in its systems to sicurezza@unimi.it or via a SPOC ticket; the full vulnerability management plan is restricted to university staff. No public testing authorization.",
+      "id": "Halaman NIS2: komunitas akademik wajib melaporkan kerentanan pada sistem ke sicurezza@unimi.it atau lewat tiket SPOC; rencana pengelolaan kerentanan lengkap hanya untuk staf universitas. Tidak ada izin pengujian publik."
+    },
+    "official_url": "https://work.unimi.it/servizi/security_gdpr/135078.htm",
+    "pgp_key_url": null,
+    "policy_url": "https://work.unimi.it/servizi/security_gdpr/135078.htm",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "it-universita-di-genova",

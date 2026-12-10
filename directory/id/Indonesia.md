@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**79 VDP & bounty aktif** · **192 kontak pasif** · [Pemerintah pusat (44)](#pemerintah-pusat-44) · [Pemerintah daerah (92)](#pemerintah-daerah-92) · [Perusahaan & platform (83)](#perusahaan--platform-83) · [Universitas & institusi (52)](#universitas--institusi-52)
+**79 VDP & bounty aktif** · **194 kontak pasif** · [Pemerintah pusat (44)](#pemerintah-pusat-44) · [Pemerintah daerah (92)](#pemerintah-daerah-92) · [Perusahaan & platform (83)](#perusahaan--platform-83) · [Universitas & institusi (54)](#universitas--institusi-54)
 
 ## Pemerintah pusat (44)
 
@@ -600,7 +600,7 @@
 - [**Triv**](https://triv.co.id/en/home/security) (`help@triv.co.id`, EN) - Halaman keamanan Triv mengumumkan 'Triv Bug Bounty Program' tetapi tidak mempublikasikan kebijakan, lingkup, atau rincian imbalan; satu-satunya kanal masuk yang ditampilkan adalah help@triv.co.id. Ketentuan imbalan belum diketahui.
 - [**UNJ - Universitas Negeri Jakarta**](https://pustikom.unj.ac.id/layanan/sop-layanan/sop-7/) (ID) - SOP menyebut peneliti keamanan siber eksplisit; sertifikat ±4 hari.
 
-## Universitas & institusi (52)
+## Universitas & institusi (54)
 
 - [**Akademi Penerbang Indonesia Banyuwangi**](https://icpa-banyuwangi.ac.id/kebijakan-keamanan) · `tik@icpa-banyuwangi.ac.id` · **Safe harbor:** Eksplisit · ID
   Kebijakan pelaporan kerentanan akademi penerbangan dengan safe harbor eksplisit, dirujuk dari security.txt RFC 9116. Cakupan icpa-banyuwangi.ac.id dan subdomain; laporan ke tim TIK via email. Tanpa pengakuan yang dinyatakan.
@@ -639,7 +639,7 @@
 - [**UPTTIKK UNISRI Vulnerability Reporting (Universitas Slamet Riyadi)**](https://tikk.unisri.ac.id/) · `upttikk@unisri.ac.id` · **Safe harbor:** Tidak ada · ID
   UPTTIKK Universitas Slamet Riyadi menyediakan formulir pelaporan kerentanan aplikasi kampus di halamannya, dengan ketentuan responsible disclosure. Kontak: upttikk@unisri.ac.id. Tidak ada safe harbor atau imbalan. **Batasan:** Pelapor diharapkan tidak menyebarkan temuan sebelum proses validasi dan perbaikan selesai..
 
-### Kontak pelaporan pasif (45)
+### Kontak pelaporan pasif (47)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -658,6 +658,7 @@
 - [**CSIRT Universitas Negeri Surabaya (UNESA)**](https://csirt.unesa.ac.id/) (`csirt@unesa.ac.id`, ID) - CSIRT Universitas Negeri Surabaya (UNESA) yang terdaftar di BSSN. Laporan insiden melalui formulir Aduan Siber atau email csirt@unesa.ac.id; tim juga menyediakan advisory keamanan dan edukasi. Tidak ada kebijakan VDP, safe harbor, atau imbalan yang dipublikasikan.
 - **CSIRT Universitas Respati Indonesia (URINDO)** (`csirt@urindo.ac.id`, ID) - ACAD-CSIRT mencantumkan csirt.urindo.ac.id sebagai portal CSIRT Universitas Respati Indonesia yang terdaftar BSSN (STR), dengan csirt@urindo.ac.id. Portal mengembalikan HTTP 403 atau timeout dari lingkungan ini, sehingga kebijakan, formulir, dan safe harbor tidak dapat dibaca; email menjadi satu-satunya kanal yang terkonfirmasi.
 - [**CSIRT Universitas Sebelas Maret (UNS)**](https://dtik.uns.ac.id/csirt/) (`csirt@mail.uns.ac.id`, ID) - CSIRT UNS, ditetapkan melalui Keputusan Rektor 147/UN27/HK.02/2026, menangani insiden siber di lingkungan UNS. Laporan diterima melalui email csirt@mail.uns.ac.id; profil RFC 2350 dan kunci publik PGP tersedia. Tidak ada pernyataan safe harbor atau imbalan.
+- [**CSIRT Universitas Sriwijaya (CSIRT Unsri)**](https://csirt.unsri.ac.id/) (`csirt@unsri.ac.id`, ID) - CSIRT Unsri di Indralaya, Sumatera Selatan, adalah 'Portal resmi CSIRT Universitas Sriwijaya untuk pengaduan insiden keamanan siber, informasi terbaru, dan dokumen panduan'. Portal ini menerbitkan pengumuman dan artikel, dengan alur pelaporan berupa portal pengguna terdaftar serta csirt@unsri.ac.id. Tidak ada pernyataan safe harbor maupun imbalan. **Batasan:** Portal insiden memerlukan akun terdaftar (registrasi terbuka); laporan juga dapat dikirim melalui email ke csirt@unsri.ac.id..
 - [**CSIRT UNRAM (Universitas Mataram)**](https://csirt.unram.ac.id/) (`csirt@unram.ac.id`, ID) - CSIRT universitas yang secara eksplisit menerima laporan kerentanan dengan validasi, rekomendasi perbaikan, dan pengungkapan bertanggung jawab untuk sistem TI UNRAM. Tidak ditemukan teks safe harbor.
 - [**CSIRT UNTAR (Universitas Tarumanagara)**](https://csirt.untar.ac.id/) (`csirt@untar.ac.id`, ID) - Kanal pelaporan insiden CSIRT universitas (halaman laporan, RFC 2350, kunci PGP, helpdesk). Kanal pasif.
 - [**CSIRT UNY (Universitas Negeri Yogyakarta)**](https://csirt.uny.ac.id/) (ID) - Formulir pengaduan CSIRT universitas dengan halaman kredit Our Heroes (nama dan nomor surat apresiasi; laporan anonim diperbolehkan). Kebijakannya secara eksplisit tidak mengizinkan upaya penetrasi atau eksploitasi kerentanan, jadi ini kanal pelaporan pasif, bukan VDP. Formulir mewajibkan bukti identitas UNY (KTM atau kartu pegawai). **Batasan:** formulir pengaduan mewajibkan bukti identitas mahasiswa atau pegawai UNY.
@@ -687,6 +688,7 @@
 - [**UNIKU-CSIRT (Universitas Kuningan)**](https://csirt.uniku.ac.id/) (ID) - Kanal pelaporan insiden CSIRT universitas; laporan insiden wajib scan kartu identitas dan bukti. Kanal pasif. **Batasan:** laporan insiden wajib scan kartu identitas.
 - [**Universitas Indonesia CSIRT**](https://dtd.ui.ac.id/ui-csirt/) (ID) - Saluran pelaporan CSIRT untuk ekosistem digital Universitas Indonesia.
 - [**Universitas Teknokrat Indonesia**](http://csirt.teknokrat.ac.id/our-heroes/) (ID) - Situs CSIRT tidak terjangkau pada 2026-12-08: sertifikat TLS kedaluwarsa di HTTPS dan halaman akun tersuspensi di HTTP, sehingga Hall of Fame Our Heroes dan kanal pelaporan tidak dapat diverifikasi ulang.
+- [**UNNES CSIRT (Universitas Negeri Semarang)**](https://unnes.ac.id/csirt/) (`csirt@mail.unnes.ac.id`, ID) - UNNES CSIRT di Semarang menyediakan pemantauan ancaman siber, respons dan pemulihan insiden, advisori, serta bantuan teknis. Halaman ini mengundang laporan bug dan kerentanan ke csirt@mail.unnes.ac.id ('Send your Bug/Vulnerability Report here'). Tidak ada batasan peserta, pernyataan safe harbor, atau imbalan.
 - [**UNTAG Semarang**](https://untagsmg.ac.id/index.php/layanan-publik/akreditasi-ban-pt) (ID) - Tidak ada halaman CSIRT, security.txt, atau email keamanan khusus di untagsmg.ac.id. Sertifikat apresiasi ditandatangani Rektor No. 16/17/18/BPDIT/X/2026 (29-30 Okt & 5 Nov 2026) membuktikan laporan kerentanan ditangani (koordinasi via WhatsApp dengan tim TI kampus); direktori ACAD CSIRT mencantumkan tim tanggap insidennya. Minta izin dulu; cek langsung portal/subdomain CSIRT yang belum terindeks.
 - [**UNUJA-CSIRT (Universitas Nurul Jadid)**](https://csirt.unuja.ac.id/) (`csirt@unuja.ac.id`, ID) - UNUJA-CSIRT adalah pusat pertahanan siber Universitas Nurul Jadid. Laporan insiden dapat dikirim melalui formulir atau email csirt@unuja.ac.id, dan kunci PGP tersedia untuk laporan VDP kritis. Halaman tidak mempublikasikan kebijakan, safe harbor, atau imbalan.
 

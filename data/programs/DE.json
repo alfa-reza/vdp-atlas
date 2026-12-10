@@ -1201,6 +1201,86 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "security@hs-bremen.de",
+    "contact_url": "https://www.hs-bremen.de/en/security",
+    "country_code": "DE",
+    "domains": [
+      "hs-bremen.de"
+    ],
+    "featured_beginner": true,
+    "hall_of_fame_url": "https://www.hs-bremen.de/en/security/hall-of-fame",
+    "id": "de-hochschule-bremen",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Hochschule Bremen (HSB)",
+    "notes": {
+      "en": "Hochschule Bremen publishes a disclosure policy with a Hall of Fame and an OpenPGP key. The policy promises not to start criminal proceedings for reports that follow the rules and excludes only recognisable criminal intent.",
+      "id": "Hochschule Bremen menerbitkan kebijakan pengungkapan dengan Hall of Fame dan kunci OpenPGP. Kebijakan menjanjikan tidak akan memulai proses pidana untuk laporan yang mengikuti aturan dan hanya mengecualikan niat kriminal yang jelas terlihat."
+    },
+    "official_url": "https://www.hs-bremen.de/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.hs-bremen.de/en/security/disclosure-policy",
+    "program_type": "active",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "not to initiate criminal proceedings against you as long as you have complied with the principles. This does not apply if recognisable criminal intentions have been or are being pursued.",
+    "securitytxt_url": "https://www.hs-bremen.de/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "vulnerability@hu-berlin.de",
+    "contact_url": null,
+    "country_code": "DE",
+    "domains": [
+      "hu-berlin.de"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "de-hu-berlin",
+    "languages": [
+      "DE"
+    ],
+    "name": "Humboldt-Universität zu Berlin",
+    "notes": {
+      "en": "The HU information-security policy was read in full: it welcomes vulnerability reports to vulnerability@hu-berlin.de (S/MIME supported), asks for concrete URL, impact and reproduction steps, accepts anonymous reports, and forbids misuse, DoS, social engineering, spam and undocumented automated scan submissions. No legal-protection (safe harbor) statement is made.",
+      "id": "Kebijakan keamanan informasi HU dibaca lengkap: menerima laporan kerentanan di vulnerability@hu-berlin.de (dukungan S/MIME), meminta URL, dampak, dan langkah reproduksi yang konkret, menerima laporan anonim, serta melarang penyalahgunaan, DoS, social engineering, spam, dan kiriman hasil pemindaian otomatis tanpa dokumentasi. Tidak ada pernyataan perlindungan hukum (safe harbor)."
+    },
+    "official_url": "https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung",
+    "pgp_key_url": null,
+    "policy_url": "https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": {
+      "en": "The university states it cannot pay premiums for finding and reporting vulnerabilities.",
+      "id": "Universitas menyatakan tidak dapat membayar premi untuk penemuan dan pelaporan kerentanan."
+    },
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.hu-berlin.de/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "de-internetwache",
     "name": "Internetwache",
     "country_code": "DE",
@@ -1236,6 +1316,52 @@
       "en": "Internetwache is a Berlin-based security research firm with a dedicated security disclosure page. Listed in diodb as partial safe harbor (unverified).",
       "id": "Internetwache adalah perusahaan riset keamanan asal Berlin dengan halaman pengungkapan keamanan khusus. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "contact_email": "cert@kit.edu",
+    "contact_url": "https://www.cert.kit.edu/p/organisational_framework",
+    "country_code": "DE",
+    "domains": [
+      "kit.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "de-kit-cert",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "KIT-CERT (Karlsruhe Institute of Technology)",
+    "notes": {
+      "en": "KIT-CERT accepts vulnerability reports by mail and publishes a security.txt; the policy PDF itself is a stub, the intake details sit in the organisational framework.",
+      "id": "KIT-CERT menerima laporan kerentanan lewat email dan menyediakan security.txt; PDF kebijakannya hanya kerangka singkat, rincian penerimaan ada di dokumen organisasi."
+    },
+    "official_url": "https://cert.kit.edu/",
+    "pgp_key_url": null,
+    "policy_url": "https://cert.kit.edu/p/vulnerability_disclosure_policy",
+    "program_type": "passive",
+    "recognition": [
+      "letter"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Constituency is the KIT community (students, employees, professors) plus guests and partners.",
+      "id": "Sasaran layanan adalah komunitas KIT (mahasiswa, pegawai, profesor) ditambah tamu dan mitra."
+    },
+    "reward": "none",
+    "reward_details": {
+      "en": "No monetary or material compensation; letters of acknowledgement are provided.",
+      "id": "Tidak ada kompensasi uang atau materi; diberikan surat pengakuan."
+    },
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "de-landkreis-miltenberg",
@@ -1310,6 +1436,46 @@
       "en": "Medical device and pathology company headquartered in Nussloch, Germany, with a product security page.",
       "id": "Perusahaan alat medis dan patologi yang berkantor pusat di Nussloch, Jerman, dengan halaman keamanan produk."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "it.security@verwaltung.uni-muenchen.de",
+    "contact_url": null,
+    "country_code": "DE",
+    "domains": [
+      "lmu.de",
+      "uni-muenchen.de"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "de-lmu-munich",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Ludwig Maximilian University of Munich (LMU)",
+    "notes": {
+      "en": "The lmu.de security.txt (Expires 2026-12-16, Preferred-Languages de,en,be,uk) lists it.security@verwaltung.uni-muenchen.de and abuse@lrz.de. The LMU IT-Sicherheit page was read; it covers password, phishing and data-protection hygiene for users but publishes no VDP or testing authorization.",
+      "id": "security.txt di lmu.de (kedaluwarsa 2026-12-16, Preferred-Languages de,en,be,uk) mencantumkan it.security@verwaltung.uni-muenchen.de dan abuse@lrz.de. Halaman IT-Sicherheit LMU telah dibaca; isinya panduan kata sandi, phishing, dan perlindungan data bagi pengguna, tanpa VDP atau izin pengujian."
+    },
+    "official_url": "https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://lmu.de/.well-known/security.txt",
+    "source": "vdp-atlas"
   },
   {
     "id": "de-main-kinzig-kreis",
@@ -2255,6 +2421,45 @@
       "en": "HoF (9 entries, latest Oct 2026); no legal action if compliant; full report in email body",
       "id": "HoF (9 entri, terbaru Okt 2026); tanpa tindakan hukum bila patuh; laporan utuh di body email"
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "it-sicherheit@tum.de",
+    "contact_url": null,
+    "country_code": "DE",
+    "domains": [
+      "tum.de"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "de-tu-munich",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Technical University of Munich (TUM)",
+    "notes": {
+      "en": "The tum.de security.txt (Expires 2026-12-31) lists it-sicherheit@tum.de as the contact. The TUM IT security pages (it.tum.de) were read and provide general security guidance; no public vulnerability disclosure policy or testing rules were found.",
+      "id": "security.txt di tum.de (kedaluwarsa 2026-12-31) mencantumkan it-sicherheit@tum.de sebagai kontak. Halaman keamanan IT TUM (it.tum.de) telah dibaca dan berisi panduan keamanan umum; tidak ditemukan kebijakan pengungkapan kerentanan publik atau aturan pengujian."
+    },
+    "official_url": "https://www.it.tum.de/en/it/it-security/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://tum.de/.well-known/security.txt",
+    "source": "vdp-atlas"
   },
   {
     "id": "de-universit-t-augsburg",

@@ -280,6 +280,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "portal"
+    ],
+    "contact_email": "care@nu.edu.sa",
+    "contact_url": "https://portal.nu.edu.sa/en/w/report-a-security-vulnerability",
+    "country_code": "SA",
+    "domains": [
+      "nu.edu.sa"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "sa-najran-csirt",
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "name": "Najran University Cybersecurity Administration",
+    "notes": {
+      "en": "Najran University service page for reporting security vulnerabilities or cyber incidents to the Cyber Security Administration. The target audience is listed as \"Citizen\"; the service is free and is delivered through the university web app, and the page also gives care@nu.edu.sa as contact email. No policy, safe harbor or reward is stated.",
+      "id": "Halaman layanan Universitas Najran untuk melaporkan kerentanan keamanan atau insiden siber kepada Administrasi Keamanan Siber. Audiens sasaran tercantum sebagai \"Citizen\" (warga); layanan gratis melalui aplikasi web universitas, dan halaman juga mencantumkan care@nu.edu.sa sebagai email kontak. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan."
+    },
+    "official_url": "https://portal.nu.edu.sa/en/w/report-a-security-vulnerability",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "sa-paytabs-bug-bounty",
     "name": "PayTabs",
     "country_code": "SA",
@@ -516,6 +555,48 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "portal"
+    ],
+    "contact_email": null,
+    "contact_url": "https://www.su.edu.sa/en/services/cybersecurity-incident-response",
+    "country_code": "SA",
+    "domains": [
+      "su.edu.sa"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "sa-shaqra-csirt",
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "name": "Shaqra University Cybersecurity Incident Response",
+    "notes": {
+      "en": "University service for reporting cybersecurity incidents or requesting closure of discovered security vulnerabilities. The page lists the targeted audience as \"Faculty Staff and Members\" and the only channel as the Maak system, so reporting requires a university login. No policy, safe harbor or reward is stated.",
+      "id": "Layanan universitas untuk melaporkan insiden keamanan siber atau meminta penutupan kerentanan keamanan yang ditemukan. Halaman menyebut audiens sasaran \"Faculty Staff and Members\" dan satu-satunya kanal adalah sistem Maak, sehingga pelaporan memerlukan login universitas. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan."
+    },
+    "official_url": "https://www.su.edu.sa/en/services/cybersecurity-incident-response",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "The service is limited to \"Faculty Staff and Members\" and is delivered through login to the Maak system.",
+      "id": "Layanan ini terbatas untuk \"Faculty Staff and Members\" (dosen, staf, dan anggota) dan diakses melalui login ke sistem Maak."
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "sa-taibah-university",
     "name": "Taibah University",
     "country_code": "SA",
@@ -551,6 +632,49 @@
       "en": "Taibah University's information security page explains what to report (phishing, malware, data breaches, social engineering) and asks reporters to send details by email to ISMS@taibahu.edu.sa (phone 0148618888 ext 2332). It states that reports sent through official channels carry no liability for the reporter, but it does not authorize testing, reward or recognize researchers.",
       "id": "Halaman keamanan informasi Universitas Taibah menjelaskan hal yang perlu dilaporkan (phishing, malware, kebocoran data, rekayasa sosial) dan meminta pelapor mengirim detail melalui surel ke ISMS@taibahu.edu.sa (telepon 0148618888 ekst. 2332). Halaman ini menyatakan bahwa laporan melalui saluran resmi yang disetujui tidak menimbulkan tanggung jawab bagi pelapor, tetapi tidak memberikan otorisasi pengujian, hadiah, atau pengakuan bagi peneliti."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "form"
+    ],
+    "contact_email": "ir@tu.edu.sa",
+    "contact_url": "https://www.tu.edu.sa/Ar/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-/334/Pages/23313/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%D9%84%D9%84%D8%A5%D8%A8%D9%84%D8%A7%D8%BA-%D8%B9%D9%86-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%AB%D8%BA%D8%B1%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9",
+    "country_code": "SA",
+    "domains": [
+      "tu.edu.sa"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "sa-taif-csirt",
+    "languages": [
+      "AR",
+      "EN"
+    ],
+    "name": "Taif University Cybersecurity Administration",
+    "notes": {
+      "en": "Taif University Cybersecurity Administration page for reporting a cyber incident or security vulnerability. It addresses \"الأعزاء منسوبي جامعة الطائف\" (dear members of Taif University), points to an incident report form and gives ir@tu.edu.sa as the email channel. No policy, safe harbor or reward is stated.",
+      "id": "Halaman Administrasi Keamanan Siber Universitas Taif untuk melaporkan insiden siber atau kerentanan keamanan. Halaman ini ditujukan kepada \"الأعزاء منسوبي جامعة الطائف\" (para anggota Universitas Taif), menautkan formulir laporan insiden, dan mencantumkan ir@tu.edu.sa sebagai kanal email. Tidak ada kebijakan, safe harbor, atau hadiah yang dinyatakan."
+    },
+    "official_url": "https://www.tu.edu.sa/Ar/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-/334/Pages/23313/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%D9%84%D9%84%D8%A5%D8%A8%D9%84%D8%A7%D8%BA-%D8%B9%D9%86-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%AB%D8%BA%D8%B1%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "The notice addresses Taif University affiliates only (\"Dear members of Taif University\").",
+      "id": "Pemberitahuan ini hanya ditujukan kepada anggota Universitas Taif (\"para anggota Universitas Taif\")."
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "sa-tarabut-vdp",

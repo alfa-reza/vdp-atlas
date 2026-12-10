@@ -1,5 +1,44 @@
 [
   {
+    "category": "university",
+    "channels": [
+      "cert",
+      "email"
+    ],
+    "contact_email": "cert@auth.gr",
+    "contact_url": "https://it.auth.gr/en/service/cert-en/",
+    "country_code": "GR",
+    "domains": [
+      "auth.gr"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "gr-aristotle-university-thessaloniki-cert",
+    "languages": [
+      "EL",
+      "EN"
+    ],
+    "name": "AUTH-CERT (Aristotle University of Thessaloniki)",
+    "notes": {
+      "en": "The page is an incident-handling service description: report security breach incidents to abuse@auth.gr, general CERT inquiries to cert@auth.gr. No testing policy or safe harbor is stated.",
+      "id": "Halaman ini menjelaskan layanan penanganan insiden: laporkan insiden pelanggaran keamanan ke abuse@auth.gr, pertanyaan umum CERT ke cert@auth.gr. Tidak ada kebijakan pengujian atau safe harbor."
+    },
+    "official_url": "https://it.auth.gr/en/service/cert-en/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "gr-grnet-cert-cert-gr",
     "name": "GRNET CERT (CERT-GR)",
     "country_code": "GR",

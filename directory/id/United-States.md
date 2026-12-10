@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**319 VDP & bounty aktif** · **62 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (97)](#pemerintah-daerah-97) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (18)](#universitas--institusi-18) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**322 VDP & bounty aktif** · **64 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (97)](#pemerintah-daerah-97) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (72)
 
@@ -1393,13 +1393,30 @@
 - [**CAVA**](https://cava.com/.well-known/security.txt) (EN) - CAVA hanya menerbitkan security.txt yang mencantumkan cybersecurity@cava.com sebagai kontak keamanannya dalam bahasa Inggris, tanpa teks kebijakan pengungkapan atau tawaran imbalan.
 - [**ElementK12**](https://www.elementk12.com/security) (`security@elementk12.com`, EN) - Tanpa pengakuan dijanjikan; minta izin terlebih dahulu; hanya temuan pasif; vendor edtech K-12.
 
-## Universitas & institusi (18)
+## Universitas & institusi (23)
+
+- [**CHRR at The Ohio State University**](https://chrr.osu.edu/software/vulnerability-disclosure-policy) · `vulnerability-disclosure@chrr.osu.edu` · **Safe harbor:** Parsial · EN
+  Center for Human Resource Research (CHRR) menerbitkan kebijakan pengungkapan kerentanan sendiri yang hanya mencakup situs dan aplikasi publiknya; pengiriman anonim diterima di vulnerability-disclosure@chrr.osu.edu. DoS, uji fisik, dan social engineering dikecualikan. Ini kebijakan tingkat unit, bukan program OSU untuk seluruh universitas.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "CHRR authorizes good-faith research on its publicly accessible websites and applications as long as the research complies with this policy."
+
+  </details>
 
 - [**Drexel University**](https://drexel.edu/it/security/services-processes/bug-bounty/) · `InformationSecurity@drexel.edu` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Surat apresiasi · EN
   Surat CISO + HoF temuan high-risk tervalidasi; XSS/clickjacking tidak lagi dikreditkan.
 
 - [**Harvard University**](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
   Standar pelaporan kerentanan bertanggung jawab Harvard HUIT mewajibkan laporan lewat formulirnya dengan aturan ketat dan hanya menawarkan kemungkinan surat apresiasi untuk temuan dalam cakupan, tanpa pembayaran.
+
+- [**Indiana University**](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Panduan publik yang terbuka bagi peneliti luar: "Responsible researchers - whether students, staff, faculty, affiliates of IU, or members of the public - are welcome to provide constructive and well-intentioned reports." Laporan dikirim melalui formulir intake UISO/UIPO; peneliti diminta menjaga kerahasiaan temuan setidaknya 90 hari. Uji fisik, social engineering, dan DoS tidak diizinkan. Kredit atas nama diberikan bila diminta.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Moreover, if you comply with this guidance and do not cause any harm to IU, IU will not take any disciplinary or legal action against you."
+  - **Formulir laporan:** https://uiso-fireform.eas.iu.edu/online/form/authen/report
+
+  </details>
 
 - [**Library of Congress**](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) · **Safe harbor:** Eksplisit · EN
   Ruang lingkup *.loc.gov dan banyak properti .gov terkait (Congress.gov, Copyright.gov, dll.); bioguide.congress.gov dikecualikan; koordinasi 90 hari; konfirmasi penerimaan satu hari kerja. Tanpa batas peserta.
@@ -1442,7 +1459,10 @@
 
   </details>
 
-### Kontak pelaporan pasif (9)
+- [**University of Virginia**](https://security.virginia.edu/responsible-disclosure) · `it-security@virginia.edu` · **Safe harbor:** Tidak ada · EN
+  Standar Pengungkapan Bertanggung Jawab UVA (direvisi 2026-01-07, berlaku untuk Divisi Akademik) mengakui pengujian yang disengaja hanya setelah persetujuan tertulis, dan mewajibkan temuan tak sengaja dilaporkan dalam 24 jam. Ketidakpatuhan dapat menyebabkan kehilangan akses dan tindakan disipliner hingga pemutusan hubungan atau ekspulsi. Tidak ada jaminan safe harbor atau imbalan yang dinyatakan. **Batasan:** Pengujian memerlukan pemberitahuan email sebelumnya dan persetujuan tertulis dari Keamanan Informasi UVA; pengujian tanpa izin dianggap pengungkapan yang tidak bertanggung jawab..
+
+### Kontak pelaporan pasif (11)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -1454,6 +1474,8 @@
 - [**Stanford University**](https://uit.stanford.edu/security/vulnerability-disclosure) (`vulnerability-disclosure@lists.stanford.edu`, EN) - Halaman menyatakan Program Pengungkapan Kerentanan bukan undangan untuk memindai jaringan atau sistem Stanford. Safe harbor berlaku untuk riset yang dilakukan sesuai ketentuan program. **Batasan:** Izin tertulis dari pemilik sistem dan jaringan diperlukan sebelum memindai sistem Stanford secara aktif..
 - [**Texas State University**](https://www.txstate.edu/.well-known/security.txt) (`infosecurity@txstate.edu`, EN) - Berkas security.txt mengarah ke halaman insiden keamanan informasi universitas.
 - [**University of California, Santa Cruz**](https://www.ucsc.edu/.well-known/security.txt) (`raknight@ucsc.edu`, EN) - Berkas security.txt mencantumkan tiga alamat kontak UCSC (raknight@ucsc.edu, jchafin@ucsc.edu, ttran34@ucsc.edu) tanpa halaman kebijakan.
+- [**University of Minnesota**](https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities) (`security@umn.edu`, EN) - UMN meminta anggota komunitas melaporkan kerentanan ke Keamanan Informasi Universitas dan tidak mengungkapkannya secara publik atau mengakses data melebihi yang diperlukan untuk menunjukkan masalah. Peringatannya: "does not authorize automated scans of the University network. If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action." Tidak ada jaminan safe harbor. **Batasan:** Kewajiban pelaporan hanya berlaku bagi anggota komunitas Universitas; halaman menyatakan "does not apply to external parties." Pemindaian otomatis tidak diizinkan..
+- [**University of Pennsylvania**](https://isc.upenn.edu/security/bounties) (`security@isc.upenn.edu`, EN) - Penn secara eksplisit melarang pengujian: "The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities." Laporan pihak ketiga tetap diterima melalui email di security@isc.upenn.edu. Juga tercatat di dnt.json.
 - [**UNLV**](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental; pemindaian aktif atau pentest dilarang.
 - [**UT Austin**](https://security.utexas.edu/hall-of-fame) (`security@utexas.edu`, EN) - Hall of Fame yang sangat aktif sejak 2021; hubungi tim keamanan sebelum melakukan pengujian.
 

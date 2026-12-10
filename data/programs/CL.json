@@ -308,5 +308,43 @@
       "en": "Open to international researchers. report form open to anyone; permission first",
       "id": "Terbuka untuk peneliti internasional. formulir laporan terbuka siapa pun; izin dulu"
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "ciber.incidente@uss.cl",
+    "contact_url": null,
+    "country_code": "CL",
+    "domains": [
+      "uss.cl"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "cl-universidad-san-sebastian",
+    "languages": [
+      "ES"
+    ],
+    "name": "Universidad San Sebastián",
+    "notes": {
+      "en": "Institutional security.txt served at /.well-known/ from Universidad San Sebastián in Chile, with a cyber-incident mailbox in Spanish. The file canonical field names https://www.uss.cl/security.txt, which currently returns 404. No policy is linked, so safe-harbor and reward terms are not published.",
+      "id": "security.txt institusional yang disajikan di /.well-known/ dari Universidad San Sebastián di Chili, dengan kotak surat insiden siber berbahasa Spanyol. Kolom canonical di berkas menyebut https://www.uss.cl/security.txt, yang saat ini mengembalikan 404. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan."
+    },
+    "official_url": "https://www.uss.cl/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "unknown"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.uss.cl/.well-known/security.txt",
+    "source": "vdp-atlas"
   }
 ]

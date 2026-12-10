@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**37 active VDPs/bounties** · **22 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (15)](#subnational-governments-15) · [Companies & platforms (34)](#companies--platforms-34) · [Universities & institutions (4)](#universities--institutions-4)
+**38 active VDPs/bounties** · **23 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (15)](#subnational-governments-15) · [Companies & platforms (34)](#companies--platforms-34) · [Universities & institutions (6)](#universities--institutions-6)
 
 ## National government (6)
 
@@ -212,12 +212,20 @@
 - [**Westpac**](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) (`VulnDisclosure@westpac.com.au`, EN) - Responsible disclosure page on Westpac's own site. Technical issues can be sent to VulnDisclosure@westpac.com.au or through the linked vulnerability disclosure form (hosted on Bugcrowd). The page gives no safe-harbor statement and does not mention rewards.
 - [**WiseTech Global**](https://www.wisetechglobal.com) (`csirt@wisetechglobal.com`, EN) - Signed security.txt pointing to the CSIRT email address, with canonical copies on wisetechglobal.com and cargowise.com.
 
-## Universities & institutions (4)
+## Universities & institutions (6)
+
+- [**Monash University (MON-CSIRT)**](https://www.monash.edu/cybersecurity/about/mon-csirt) · `cyberteam+disclosure@monash.edu` · **Safe harbor:** Explicit · **Reward:** Paid bounty (Monash runs a Bug Bounty Program via Bugcrowd alongside its VDP; rewards are not provided for submissions via email.) · EN
+  Monash runs a Vulnerability Disclosure Program and a Bug Bounty Program. Reports go through the Monash reporting form or the security.txt contact; MON-CSIRT states it does not provide rewards for submissions by email.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Safe Harbour will be provided to vulnerability researchers in alignment with the BugCrowd policy when submitted via the Monash University Bug Bounty Program or Vulnerability Disclosure Program (VDP)."
+
+  </details>
 
 - [**Museum of Australian Democracy**](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
   Museum at Old Parliament House, Canberra. Covers systems it owns and third-party services used as part of its services; no automated scanners, no reverse engineering, no data exfiltration. Initial response within 4 business days. No participant limit.
 
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -225,6 +233,7 @@
 - [**Macquarie University**](https://policies.mq.edu.au/document/view.php?id=414) (EN) - Permission first.
 - [**Southern Cross University**](https://scu.edu.au/.well-known/security.txt) (`csec-reports+bugbounty@scu.edu.au`, EN) - Southern Cross University publishes an RFC 9116 security.txt signed with PGP, directing reports to csec-reports+bugbounty@scu.edu.au. No public policy page is referenced in the file.
 - [**The University of Western Australia (UWA)**](https://www.uwa.edu.au/.well-known/security.txt) (`hostmaster@uwa.edu.au`, EN) - UWA's security.txt lists hostmaster@uwa.edu.au, a phone number and a cyber security page as contacts. Its Policy link points to the university's generic policy library, not a dedicated VDP.
+- [**University of Sydney**](https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html) (`ict.askcyber@sydney.edu.au`, EN) - The University of Sydney cyber security page invites reports of suspicious activity. Members of the public are directed to ict.askcyber@sydney.edu.au, while staff, students, affiliates and contractors use ict.support@sydney.edu.au. No vulnerability disclosure policy or safe harbour statement is published.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

@@ -413,6 +413,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "other"
+    ],
+    "contact_email": "dpo@psu.ac.th",
+    "contact_url": "https://dg.psu.ac.th/index.php/cybersecurity",
+    "country_code": "TH",
+    "domains": [
+      "psu.ac.th"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "th-prince-of-songkla-university",
+    "languages": [
+      "TH",
+      "EN"
+    ],
+    "name": "Prince of Songkla University (PSU)",
+    "notes": {
+      "en": "PSU's data-governance page publishes its Cyber Security and Information Security Policy B.E. 2567 (2024) and a \"แจ้งเหตุเกี่ยวกับ CyberSecurity\" (report cybersecurity incidents) section: Tel 0 7428 2241-43, Email dpo@psu.ac.th. No VDP or safe harbour statement is published.",
+      "id": "Halaman tata kelola data PSU menerbitkan Kebijakan Keamanan Siber dan Keamanan Informasi B.E. 2567 (2024) serta bagian \"แจ้งเหตุเกี่ยวกับ CyberSecurity\" (lapor insiden keamanan siber): Tel 0 7428 2241-43, Email dpo@psu.ac.th. Tidak ada VDP atau pernyataan safe harbour yang dipublikasikan."
+    },
+    "official_url": "https://dg.psu.ac.th/index.php/cybersecurity",
+    "pgp_key_url": null,
+    "policy_url": "https://dg.psu.ac.th/index.php/cybersecurity",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "th-scb-vulnerability-exposure-program",
     "name": "SCB Vulnerability Exposure Program",
     "country_code": "TH",

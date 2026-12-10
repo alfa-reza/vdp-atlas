@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**6 active VDPs/bounties** · **10 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (12)](#subnational-governments-12) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
+**6 active VDPs/bounties** · **11 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (12)](#subnational-governments-12) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (2)
 
@@ -74,13 +74,14 @@
 
   </details>
 
-## Universities & institutions (1)
+## Universities & institutions (2)
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**esCERT-UPC (Universitat Politècnica de Catalunya)**](https://escert.upc.edu/) (`cert@escert.upc.edu`, ES/EN) - RFC 2350 profile gives cert@escert.upc.edu as the contact, PGP supported, and an incident form on the contact page. No testing authorization is stated. **Restriction:** The constituency is the UPC University community, with partial support to the Spanish Internet community; resolution services only for on-site UPC systems..
 - [**Universitat Politècnica de València (UPV)**](https://www.upv.es) (`direccion.ciberseguridad@upv.es`, ES/CA/EN) - The UPV security.txt lists direccion.ciberseguridad@upv.es and the CAU service desk for members, with a policy link. The policy states that UPV does not authorise any vulnerability scanning without prior express authorisation and asks for incidental reports only, without any security testing, on the isolated *.webs.upv.es domains. It offers public acknowledgement but no reward, since Spanish public administrations cannot run reward programmes. **Restriction:** Vulnerability testing on UPV systems requires prior express authorisation; only incidental findings, without security testing, are accepted..
 
 ---

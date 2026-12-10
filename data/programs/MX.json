@@ -37,6 +37,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "contact_email": "csirt@cudi.edu.mx",
+    "contact_url": "https://csirt.cudi.edu.mx/page3.html",
+    "country_code": "MX",
+    "domains": [
+      "cudi.edu.mx"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "mx-cudi-csirt",
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "name": "CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)",
+    "notes": {
+      "en": "Sectoral CSIRT of Mexico's national research and education network (RNIE), serving CUDI member higher-education and research institutions. The RFC 2350 profile and contact page give csirt@cudi.edu.mx for vulnerability and incident reports. No safe harbor, reward or recognition is stated.",
+      "id": "CSIRT sektoral jaringan riset dan pendidikan nasional Meksiko (RNIE) yang melayani institusi pendidikan tinggi dan riset anggota CUDI. Profil RFC 2350 dan halaman kontak mencantumkan csirt@cudi.edu.mx untuk laporan kerentanan dan insiden. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "official_url": "https://csirt.cudi.edu.mx/",
+    "pgp_key_url": null,
+    "policy_url": "https://csirt.cudi.edu.mx/page6.html",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "mx-ensep-escuela-normal-superior-del-estado-de-puebla-responsible-vuln",
     "name": "ENSEP (Escuela Normal Superior del Estado de Puebla): Responsible Vulnerability Disclosure",
     "country_code": "MX",
@@ -149,6 +188,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "contact_email": "csirt@correo.uady.mx",
+    "contact_url": null,
+    "country_code": "MX",
+    "domains": [
+      "uady.mx"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "mx-uady-csirt",
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "name": "CSIRT-UADY (Universidad Autónoma de Yucatán)",
+    "notes": {
+      "en": "CSIRT-UADY is the cybersecurity incident response team of the Universidad Autónoma de Yucatán. Its RFC 2350 profile gives csirt@correo.uady.mx for incident reports and seguridad@correo.uady.mx for general information, with a PGP key published. No safe harbor, reward or recognition is stated.",
+      "id": "CSIRT-UADY adalah tim tanggap insiden keamanan siber Universitas Autónoma de Yucatán. Profil RFC 2350 mereka mencantumkan csirt@correo.uady.mx untuk laporan insiden dan seguridad@correo.uady.mx untuk informasi umum, disertai kunci PGP. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "official_url": "https://cgtic.uady.mx/csirt-uady/RFC2350",
+    "pgp_key_url": null,
+    "policy_url": "https://cgtic.uady.mx/csirt-uady/RFC2350",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "mx-unam-cert",
     "name": "UNAM-CERT",
     "country_code": "MX",
@@ -184,5 +262,49 @@
       "en": "\"all reports handled\"; permission first",
       "id": "\"semua laporan ditangani\"; izin dulu"
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "form",
+      "cert"
+    ],
+    "contact_email": "contactocsirt@uv.mx",
+    "contact_url": "https://www.uv.mx/csirt/reporta-un-incidente-de-ciberseguridad/",
+    "country_code": "MX",
+    "domains": [
+      "uv.mx"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "mx-uv-csirt",
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "name": "UV-CSIRT (Universidad Veracruzana)",
+    "notes": {
+      "en": "UV-CSIRT is the cybersecurity incident management department of the Universidad Veracruzana. The reporting page says it gives \"a los usuarios de la comunidad universitaria\" the chance to report incidents affecting institutional IT systems or services, by email to contactocsirt@uv.mx or a web form. The RFC 2350 profile says the team serves regional coordinators and heads of academic entities belonging to the university. No safe harbor or reward is stated.",
+      "id": "UV-CSIRT adalah departemen penanganan insiden keamanan siber Universidad Veracruzana. Halaman pelaporan menyebut layanan ini tersedia bagi \"a los usuarios de la comunidad universitaria\" (pengguna komunitas universitas) untuk melaporkan insiden pada sistem atau layanan TI institusional, melalui email contactocsirt@uv.mx atau formulir web. Profil RFC 2350 menyatakan tim melayani koordinator regional dan pimpinan unit akademik universitas. Tidak ada safe harbor atau hadiah yang dinyatakan."
+    },
+    "official_url": "https://www.uv.mx/csirt/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.uv.mx/csirt/rfc-2350/",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "The incident reporting service is described as available to users of the Universidad Veracruzana community, and the CSIRT serves Universidad Veracruzana academic entities.",
+      "id": "Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut."
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   }
 ]

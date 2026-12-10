@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**43 active VDPs/bounties** · **24 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (30)](#companies--platforms-30) · [Universities & institutions (5)](#universities--institutions-5)
+**44 active VDPs/bounties** · **28 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (30)](#subnational-governments-30) · [Companies & platforms (30)](#companies--platforms-30) · [Universities & institutions (10)](#universities--institutions-10)
 
 ## National government (2)
 
@@ -258,18 +258,32 @@
 - [**Dataport / CERT Nord**](https://www.dataport.de/.well-known/security.txt) (DE/EN) - Dataport security.txt providing passive reporting contact without safe harbor terms.
 - [**Stadtwerke München (SWM)**](https://www.swm.de/.well-known/security.txt) (`security@swm.de`, EN/DE) - Contact security@swm.de; expires 2027-01-26. Utility of the City of Munich; the file is a contact channel only. Distinct from the already-catalogued City of Munich entry.
 
-## Universities & institutions (5)
+## Universities & institutions (10)
+
+- [**Hochschule Bremen (HSB)**](https://www.hs-bremen.de/) · `security@hs-bremen.de` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · DE/EN
+  Hochschule Bremen publishes a disclosure policy with a Hall of Fame and an OpenPGP key. The policy promises not to start criminal proceedings for reports that follow the rules and excludes only recognisable criminal intent.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "not to initiate criminal proceedings against you as long as you have complied with the principles. This does not apply if recognisable criminal intentions have been or are being pursued."
+  - **Hall of Fame link:** https://www.hs-bremen.de/en/security/hall-of-fame
+  - **Submission URL:** https://www.hs-bremen.de/en/security
+
+  </details>
 
 - [**Universität Stuttgart (RUS-CERT)**](https://cert.uni-stuttgart.de/responsible-disclosure) · `mail@cert.uni-stuttgart.de` · **Safe harbor:** None · **Recognition:** Letter · EN
   Rules prohibit downloading/uploading/changing/deleting data, code execution, DoS, social engineering, spam. "Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten." A "Dankesschreiben" (letter of thanks) can be issued for qualified vulnerabilities on request. No explicit no-legal-action promise.
 
-### Passive reporting channels (4)
+### Passive reporting channels (8)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**FH Aachen**](https://www.fh-aachen.de/.well-known/security.txt) (`soc@fh-aachen.de`, EN/DE) - Permission first.
 - [**Goethe-Universität Frankfurt**](https://assets.uni-frankfurt.de/.well-known/security.txt) (`it-sicherheit@uni-frankfurt.de`, EN/DE) - Contact it-sicherheit@uni-frankfurt.de; signed file. No policy or testing permission in the file itself.
+- [**Humboldt-Universität zu Berlin**](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) (`vulnerability@hu-berlin.de`, DE) - The HU information-security policy was read in full: it welcomes vulnerability reports to vulnerability@hu-berlin.de (S/MIME supported), asks for concrete URL, impact and reproduction steps, accepts anonymous reports, and forbids misuse, DoS, social engineering, spam and undocumented automated scan submissions. No legal-protection (safe harbor) statement is made.
+- [**KIT-CERT (Karlsruhe Institute of Technology)**](https://cert.kit.edu/) (`cert@kit.edu`, DE/EN) - KIT-CERT accepts vulnerability reports by mail and publishes a security.txt; the policy PDF itself is a stub, the intake details sit in the organisational framework. **Restriction:** Constituency is the KIT community (students, employees, professors) plus guests and partners..
+- [**Ludwig Maximilian University of Munich (LMU)**](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) (`it.security@verwaltung.uni-muenchen.de`, DE/EN) - The lmu.de security.txt (Expires 2026-12-16, Preferred-Languages de,en,be,uk) lists it.security@verwaltung.uni-muenchen.de and abuse@lrz.de. The LMU IT-Sicherheit page was read; it covers password, phishing and data-protection hygiene for users but publishes no VDP or testing authorization.
+- [**Technical University of Munich (TUM)**](https://www.it.tum.de/en/it/it-security/) (`it-sicherheit@tum.de`, DE/EN) - The tum.de security.txt (Expires 2026-12-31) lists it-sicherheit@tum.de as the contact. The TUM IT security pages (it.tum.de) were read and provide general security guidance; no public vulnerability disclosure policy or testing rules were found.
 - [**Universität Augsburg**](https://www.uni-augsburg.de/.well-known/security.txt) (`abuse@uni-augsburg.de`, EN) - Contact abuse@uni-augsburg.de; points to the university security page (https://www.uni-augsburg.de/sicherheit) and privacy policy. No testing authorization in the file.
 - [**Universität zu Köln**](https://uni-koeln.de/.well-known/security.txt) (`it-sicherheit@uni-koeln.de`, EN/DE) - Contact it-sicherheit@uni-koeln.de plus the ITCC security operations page; S/MIME certificates provided for encrypted mail. Reporting channel only.
 

@@ -38,6 +38,80 @@
     }
   },
   {
+    "id": "at-cert-at",
+    "name": "CERT.at",
+    "country_code": "AT",
+    "category": "national_government",
+    "program_type": "passive",
+    "official_url": "https://cert.at/de/ueber-uns/rfc2350/",
+    "policy_url": "https://cert.at/de/ueber-uns/rfc2350/",
+    "contact_url": null,
+    "contact_email": "team@cert.at",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.at"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT.at is Austria's national computer emergency response team and its RFC 2350 page explains how to report incidents.",
+      "id": "CERT.at adalah tim tanggap darurat komputer nasional Austria dan halaman RFC 2350-nya menjelaskan cara melaporkan insiden."
+    }
+  },
+  {
+    "id": "at-fluxiom",
+    "name": "Fluxiom",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.fluxiom.com/security",
+    "policy_url": "https://www.fluxiom.com/security",
+    "contact_url": null,
+    "contact_email": "security@fluxiom.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fluxiom.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Fluxiom is a Vienna-based digital asset management SaaS by Wollzelle with a security contact page.",
+      "id": "Fluxiom adalah SaaS manajemen aset digital milik Wollzelle yang berbasis di Wina, Austria, dengan halaman kontak keamanan."
+    }
+  },
+  {
     "id": "at-land-nieder-sterreich",
     "name": "Land Niederösterreich",
     "country_code": "AT",
@@ -226,6 +300,160 @@
     }
   },
   {
+    "id": "at-studo",
+    "name": "Studo",
+    "country_code": "AT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://studo.com/at/security",
+    "policy_url": "https://studo.com/at/security",
+    "contact_url": null,
+    "contact_email": "security@moshbit.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "studo.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Austrian student app maker with a security page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Pembuat aplikasi mahasiswa asal Austria dengan halaman keamanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "cert@tugraz.at",
+    "contact_url": null,
+    "country_code": "AT",
+    "domains": [
+      "tugraz.at"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "at-tu-graz",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "TU Graz (Graz University of Technology)",
+    "notes": {
+      "en": "The tugraz.at security.txt (Expires 2028) lists cert@tugraz.at, a CERT phone number and an encryption certificate. The ZID IT-Security page was read; it gives general security-policy guidance and links to CERT.at but publishes no vulnerability disclosure program.",
+      "id": "security.txt di tugraz.at (kedaluwarsa 2028) mencantumkan cert@tugraz.at, nomor telepon CERT, dan sertifikat enkripsi. Halaman IT-Security ZID telah dibaca; isinya panduan kebijakan keamanan umum dan tautan ke CERT.at, tanpa program pengungkapan kerentanan."
+    },
+    "official_url": "https://security.tugraz.at/",
+    "pgp_key_url": "https://security.tugraz.at/cert.pem",
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.tugraz.at/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "university",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "security@tuwien.ac.at",
+    "contact_url": "https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security",
+    "country_code": "AT",
+    "domains": [
+      "tuwien.at"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "at-tu-wien",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "TU Wien",
+    "notes": {
+      "en": "The Information Security page lists the ISMS policies and the CISO, and a live security.txt publishes security@tuwien.ac.at. A staff mailing list named bugbounty exists but is a staff list, not a public program.",
+      "id": "Halaman Information Security memuat kebijakan ISMS dan CISO, serta security.txt aktif yang mencantumkan security@tuwien.ac.at. Ada milis staf bernama bugbounty, tetapi itu daftar staf, bukan program publik."
+    },
+    "official_url": "https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.tuwien.at/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "university",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "security.zid@univie.ac.at",
+    "contact_url": null,
+    "country_code": "AT",
+    "domains": [
+      "univie.ac.at"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "at-university-of-vienna",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "University of Vienna",
+    "notes": {
+      "en": "The University of Vienna publishes a PGP-signed security.txt (Expires 2031-02-01) with Contact security.zid@univie.ac.at. No public vulnerability disclosure policy or testing authorization is linked.",
+      "id": "University of Vienna menerbitkan security.txt bertanda tangan PGP (kedaluwarsa 2031-02-01) dengan kontak security.zid@univie.ac.at. Tidak ada kebijakan pengungkapan kerentanan publik atau izin pengujian yang tertaut."
+    },
+    "official_url": "https://www.univie.ac.at/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.univie.ac.at/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "at-ustp-st-p-lten",
     "name": "USTP St. Pölten",
     "country_code": "AT",
@@ -298,117 +526,6 @@
     "notes": {
       "en": "city CERT contact (PGP published); no policy text",
       "id": "kontak CERT kota (PGP diterbitkan); tanpa teks kebijakan"
-    }
-  },
-  {
-    "id": "at-cert-at",
-    "name": "CERT.at",
-    "country_code": "AT",
-    "category": "national_government",
-    "program_type": "passive",
-    "official_url": "https://cert.at/de/ueber-uns/rfc2350/",
-    "policy_url": "https://cert.at/de/ueber-uns/rfc2350/",
-    "contact_url": null,
-    "contact_email": "team@cert.at",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "cert.at"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "CERT.at is Austria's national computer emergency response team and its RFC 2350 page explains how to report incidents.",
-      "id": "CERT.at adalah tim tanggap darurat komputer nasional Austria dan halaman RFC 2350-nya menjelaskan cara melaporkan insiden."
-    }
-  },
-  {
-    "id": "at-fluxiom",
-    "name": "Fluxiom",
-    "country_code": "AT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.fluxiom.com/security",
-    "policy_url": "https://www.fluxiom.com/security",
-    "contact_url": null,
-    "contact_email": "security@fluxiom.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "fluxiom.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Fluxiom is a Vienna-based digital asset management SaaS by Wollzelle with a security contact page.",
-      "id": "Fluxiom adalah SaaS manajemen aset digital milik Wollzelle yang berbasis di Wina, Austria, dengan halaman kontak keamanan."
-    }
-  },
-  {
-    "id": "at-studo",
-    "name": "Studo",
-    "country_code": "AT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://studo.com/at/security",
-    "policy_url": "https://studo.com/at/security",
-    "contact_url": null,
-    "contact_email": "security@moshbit.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "studo.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Austrian student app maker with a security page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Pembuat aplikasi mahasiswa asal Austria dengan halaman keamanan. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
     }
   }
 ]

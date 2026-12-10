@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**3 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2)
+**4 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (2)
 
@@ -32,6 +32,16 @@
 
   - **Safe harbor quote:** "Проведення будь-якого роду тестування вразливості (яка може вплинути на роботу комплексів банку , фін. операції і тд. ) повинно проходити виключно з попередженням банку через відповідний канал (канал пошуку ІТ вразливостей «Слабке місце» ) не менше ніж за 3 дні до проведення тесту."
   - **Submission URL:** https://bugbounty.privatbank.ua/login
+
+  </details>
+
+## Universities & institutions (1)
+
+- [**Kherson State University**](https://kspu.edu/) · `webmaster@ksu.ks.ua` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · UK/EN
+  Ukrainian-language vulnerability reporting page in force since 7 August 2026, with a machine-readable security.txt. It excludes social engineering, physical access and content modification, and says the university has no bug bounty but can publicly thank researchers on request.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження."
 
   </details>
 

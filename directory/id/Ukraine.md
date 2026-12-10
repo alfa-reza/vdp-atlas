@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+**4 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (2)
 
@@ -32,6 +32,16 @@
 
   - **Kutipan safe harbor:** "Проведення будь-якого роду тестування вразливості (яка може вплинути на роботу комплексів банку , фін. операції і тд. ) повинно проходити виключно з попередженням банку через відповідний канал (канал пошуку ІТ вразливостей «Слабке місце» ) не менше ніж за 3 дні до проведення тесту."
   - **Formulir laporan:** https://bugbounty.privatbank.ua/login
+
+  </details>
+
+## Universitas & institusi (1)
+
+- [**Kherson State University**](https://kspu.edu/) · `webmaster@ksu.ks.ua` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · UK/EN
+  Halaman pelaporan kerentanan berbahasa Ukraina yang berlaku sejak 7 Agustus 2026, dengan security.txt yang dapat dibaca mesin. Halaman ini mengecualikan social engineering, akses fisik, dan perubahan konten, serta menyatakan universitas tidak punya bug bounty tetapi dapat berterima kasih secara publik bila peneliti menginginkannya.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження."
 
   </details>
 

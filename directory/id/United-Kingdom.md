@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**89 VDP & bounty aktif** · **34 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (54)](#pemerintah-daerah-54) · [Perusahaan & platform (58)](#perusahaan--platform-58) · [Universitas & institusi (3)](#universitas--institusi-3) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**91 VDP & bounty aktif** · **35 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (54)](#pemerintah-daerah-54) · [Perusahaan & platform (58)](#perusahaan--platform-58) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (7)
 
@@ -413,10 +413,21 @@
 - [**Deliveroo**](https://deliveroo.co.uk/.well-known/security.txt) (`reports.vulnerability@deliveroo.com`, EN) - Deliveroo menerbitkan security.txt yang live (dibaca 2026-12-09) dengan reports.vulnerability@deliveroo.com dan kunci PGP di security-report.deliveroo.net; tidak ada halaman kebijakan publik yang bisa diakses, jadi safe harbor dan reward tidak diketahui.
 - [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live.
 
-## Universitas & institusi (3)
+## Universitas & institusi (6)
 
 - [**Bournemouth University BU-CERT**](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) · `cert@bournemouth.ac.uk` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Direklasifikasi dari pasif: kebijakan responsible disclosure resmi BU-CERT beserta Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). Kebijakan mencadangkan hak BU-CERT menerima/menolak laporan dan redaksi safe harbor-nya belum terkonfirmasi; email izin dulu sebelum pengujian aktif apa pun.
+
+- [**Heriot-Watt University**](https://www.hw.ac.uk/) · `ISHelp@hw.ac.uk` · **Safe harbor:** Tidak ada · EN
+  Heriot-Watt menerbitkan kebijakan pelaporan kerentanan yang ditautkan dari security.txt-nya. Kebijakan tidak menawarkan imbalan uang dan secara tegas tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Laporan dikirim ke ISHelp@hw.ac.uk.
+
+- [**London Metropolitan University**](https://www.londonmet.ac.uk/) · `security@londonmet.ac.uk` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  Universitas ini menerbitkan ITS Security Vulnerability Reporting Policy sendiri dengan halaman kredit. Kebijakan menyebut tidak ada imbalan uang dan tidak memberi izin bertindak di luar hukum, sehingga tidak ada janji safe harbor. Cakupannya londonmet.ac.uk dan lmu.ac.uk.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Tautan Hall of Fame:** https://www.londonmet.ac.uk/.well-known/credits.txt
+
+  </details>
 
 - [**The Alan Turing Institute**](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Cakupan: situs, sistem, dan layanan milik Institute (platform pihak ketiga dikecualikan). "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy." Konfirmasi penerimaan dalam 7 hari kerja; tanpa NDA; tanpa bug bounty. Pengakuan publik dengan persetujuan.
@@ -426,11 +437,12 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**University of Edinburgh**](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) (`Vulnerability.Reporting@ed.ac.uk`, EN) - Halaman pengungkapan bertanggung jawab yang singkat dengan saluran email; tidak menyebut safe harbor atau izin pengujian.
 - [**University of Warwick**](https://warwick.ac.uk/.well-known/security.txt) (`CSIIRT@warwick.ac.uk`, EN) - University of Warwick menerbitkan security.txt (kedaluwarsa 2027-02-28) yang mengarahkan laporan ke tim WAR-CSIIRT via email, dengan kunci PGP yang dipublikasikan. Tidak ditemukan halaman kebijakan disclosure terpisah saat verifikasi.
 
 ## Open-source & infrastruktur (1)

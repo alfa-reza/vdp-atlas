@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (3)](#universities--institutions-3)
+**7 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (4)](#universities--institutions-4)
 
 ## National government (1)
 
@@ -58,16 +58,17 @@
 
 - [**SK Telecom Security Center**](https://security.sktelecom.com/) (`securityreport@sktelecom.com`, KO) - SK Telecom's official security center lists securityreport@sktelecom.com as the channel for reporting security vulnerabilities. The separate SK Telecom Bug Bounty is a closed, invitation-only program that requires an NDA.
 
-## Universities & institutions (3)
+## Universities & institutions (4)
 
 - [**SKKU (Sungkyunkwan University) program**](https://bugbounty.skku.edu/bugbounty/intro.do) · `skku.secu@skku.edu` · **Safe harbor:** None · **Reward:** Paid bounty · KO
   Periodic competition restricted to university members. **Restriction:** SKKU students & staff only.
 
-### Passive reporting channels (2)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Pohang University of Science and Technology (POSTECH) - POSTECH-CERT**](https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches) (`hemos@postech.ac.kr`, KO/EN) - POSTECH's IT support team runs POSTECH-CERT and a public security-breach report page. It states that personal and system information collected in a report is used only for incident analysis and is not shared with third parties. Contact: hemos@postech.ac.kr, phone 054-279-2513. No safe harbour or reward is stated.
 - [**SNUCERT (Seoul National University)**](https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/) (`snucert@snu.ac.kr`, KO) - Seoul National University's Information Technology Center page lists snucert@snu.ac.kr as a security contact, and the same address appears on the SNUCERT subdomain. No public VDP policy or safe harbor statement was found.
 - [**Yonsei University Information Security Team**](https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do) (`security@yonsei.ac.kr`, KO) - Yonsei University's official IT security page lists security@yonsei.ac.kr as the contact of the information security team, which handles security monitoring and intrusion incident response. No public VDP policy or safe harbor statement was found.
 

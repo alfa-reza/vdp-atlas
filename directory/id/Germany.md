@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**43 VDP & bounty aktif** · **24 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (5)](#universitas--institusi-5)
+**44 VDP & bounty aktif** · **28 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (10)](#universitas--institusi-10)
 
 ## Pemerintah pusat (2)
 
@@ -258,18 +258,32 @@
 - [**Dataport / CERT Nord**](https://www.dataport.de/.well-known/security.txt) (DE/EN) - Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor.
 - [**Stadtwerke München (SWM)**](https://www.swm.de/.well-known/security.txt) (`security@swm.de`, EN/DE) - Kontak security@swm.de; berlaku hingga 2027-01-26. Perusahaan utilitas Kota Munich; file hanya saluran kontak. Berbeda dari entri Kota Munich yang sudah ada di katalog.
 
-## Universitas & institusi (5)
+## Universitas & institusi (10)
+
+- [**Hochschule Bremen (HSB)**](https://www.hs-bremen.de/) · `security@hs-bremen.de` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · DE/EN
+  Hochschule Bremen menerbitkan kebijakan pengungkapan dengan Hall of Fame dan kunci OpenPGP. Kebijakan menjanjikan tidak akan memulai proses pidana untuk laporan yang mengikuti aturan dan hanya mengecualikan niat kriminal yang jelas terlihat.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "not to initiate criminal proceedings against you as long as you have complied with the principles. This does not apply if recognisable criminal intentions have been or are being pursued."
+  - **Tautan Hall of Fame:** https://www.hs-bremen.de/en/security/hall-of-fame
+  - **Formulir laporan:** https://www.hs-bremen.de/en/security
+
+  </details>
 
 - [**Universität Stuttgart (RUS-CERT)**](https://cert.uni-stuttgart.de/responsible-disclosure) · `mail@cert.uni-stuttgart.de` · **Safe harbor:** Tidak ada · **Pengakuan:** Surat apresiasi · EN
   Aturan melarang mengunduh/mengunggah/mengubah/menghapus data, eksekusi kode, DoS, social engineering, spam. "Wir können leider keine finanziellen Belohnungen (Bug Bounty) anbieten." "Dankesschreiben" (surat terima kasih) dapat diterbitkan untuk kerentanan berkualitas atas permintaan. Tidak ada janji eksplisit tanpa tindakan hukum.
 
-### Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (8)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**FH Aachen**](https://www.fh-aachen.de/.well-known/security.txt) (`soc@fh-aachen.de`, EN/DE) - Izin dulu.
 - [**Goethe-Universität Frankfurt**](https://assets.uni-frankfurt.de/.well-known/security.txt) (`it-sicherheit@uni-frankfurt.de`, EN/DE) - Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri.
+- [**Humboldt-Universität zu Berlin**](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) (`vulnerability@hu-berlin.de`, DE) - Kebijakan keamanan informasi HU dibaca lengkap: menerima laporan kerentanan di vulnerability@hu-berlin.de (dukungan S/MIME), meminta URL, dampak, dan langkah reproduksi yang konkret, menerima laporan anonim, serta melarang penyalahgunaan, DoS, social engineering, spam, dan kiriman hasil pemindaian otomatis tanpa dokumentasi. Tidak ada pernyataan perlindungan hukum (safe harbor)
+- [**KIT-CERT (Karlsruhe Institute of Technology)**](https://cert.kit.edu/) (`cert@kit.edu`, DE/EN) - KIT-CERT menerima laporan kerentanan lewat email dan menyediakan security.txt; PDF kebijakannya hanya kerangka singkat, rincian penerimaan ada di dokumen organisasi. **Batasan:** Sasaran layanan adalah komunitas KIT (mahasiswa, pegawai, profesor) ditambah tamu dan mitra..
+- [**Ludwig Maximilian University of Munich (LMU)**](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) (`it.security@verwaltung.uni-muenchen.de`, DE/EN) - security.txt di lmu.de (kedaluwarsa 2026-12-16, Preferred-Languages de,en,be,uk) mencantumkan it.security@verwaltung.uni-muenchen.de dan abuse@lrz.de. Halaman IT-Sicherheit LMU telah dibaca; isinya panduan kata sandi, phishing, dan perlindungan data bagi pengguna, tanpa VDP atau izin pengujian.
+- [**Technical University of Munich (TUM)**](https://www.it.tum.de/en/it/it-security/) (`it-sicherheit@tum.de`, DE/EN) - security.txt di tum.de (kedaluwarsa 2026-12-31) mencantumkan it-sicherheit@tum.de sebagai kontak. Halaman keamanan IT TUM (it.tum.de) telah dibaca dan berisi panduan keamanan umum; tidak ditemukan kebijakan pengungkapan kerentanan publik atau aturan pengujian.
 - [**Universität Augsburg**](https://www.uni-augsburg.de/.well-known/security.txt) (`abuse@uni-augsburg.de`, EN) - Kontak abuse@uni-augsburg.de; merujuk halaman keamanan universitas (https://www.uni-augsburg.de/sicherheit) dan kebijakan privasi. Tidak ada izin pengujian di file tersebut.
 - [**Universität zu Köln**](https://uni-koeln.de/.well-known/security.txt) (`it-sicherheit@uni-koeln.de`, EN/DE) - Kontak it-sicherheit@uni-koeln.de plus halaman ITCC security operations; sertifikat S/MIME disediakan untuk email terenkripsi. Hanya saluran pelaporan.
 

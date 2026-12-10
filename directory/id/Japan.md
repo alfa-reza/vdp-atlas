@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**4 VDP & bounty aktif** · **49 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (42)](#pemerintah-daerah-42) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (4)](#universitas--institusi-4)
+**4 VDP & bounty aktif** · **50 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (42)](#pemerintah-daerah-42) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (5)](#universitas--institusi-5)
 
 ## Pemerintah pusat (2)
 
@@ -95,9 +95,9 @@
 - [**SoftBank CSIRT Vulnerability Reporting**](https://www.softbank.jp/corp/aboutus/governance/security/cooperation/) (`GRP-PSIRT@g.softbank.co.jp`, JA) - SoftBank CSIRT menerima laporan kerentanan situs dan layanan SoftBank melalui email. Alamatnya disamarkan dengan JavaScript di halaman; hasil dekodenya adalah GRP-PSIRT@g.softbank.co.jp, sama dengan ID pengguna kunci PGP yang diterbitkan di sana. Halaman menyatakan belum ada program bug bounty atau hadiah dan tidak memuat pernyataan perlindungan hukum (safe harbor)
 - [**Tokyo Kyosai**](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) (JA) - Temuan pasif saja.
 
-## Universitas & institusi (4)
+## Universitas & institusi (5)
 
-### Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -105,6 +105,7 @@
 - [**Keio CSIRT (Keio University)**](https://www.csirt.keio.ac.jp/) (`csirt@info.keio.ac.jp`, JA) - Keio CSIRT adalah tim tanggap insiden untuk sistem informasi dan jaringan Universitas Keio. Tim meminta siapa pun yang menemukan insiden keamanan pada layanan atau data Keio untuk melapor ke csirt@info.keio.ac.jp; tersedia pula formulir laporan internal yang memerlukan autentikasi keio.jp.
 - [**Kyoto University Information Security (IIMC)**](https://www.iimc.kyoto-u.ac.jp/ja/services/ismo) (JA/EN) - Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah.
 - [**Osaka University Information Security Contact**](https://www.osaka-u.ac.jp/ja/contact/info_security) (`security-admin@ml.office.osaka-u.ac.jp`, JA) - Kontak publik untuk gangguan atau insiden keamanan informasi di Universitas Osaka, dikelola Grup Keamanan Informasi dari Divisi Infrastruktur Informasi. Halaman mencantumkan telepon 06-6879-4482 dan memakai tanda @ lebar penuh yang harus diubah menjadi @ biasa. Alamat yang sama muncul di daftar kontak universitas.
+- [**Tokyo Metropolitan University CSIRT**](https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html) (`tmu_csirt@tmu.ac.jp`, JA) - Halaman ini mencantumkan telepon dan email CSIRT untuk melaporkan insiden keamanan informasi. Tidak ada VDP atau otorisasi pengujian yang dipublikasikan, dan baik saluran maupun manualnya terbatas untuk komunitas universitas. **Batasan:** Kontak CSIRT secara eksplisit ditujukan untuk dosen/staf dan mahasiswa ("東京都立大学CSIRT窓口（教職員、学生用）"), dan manual insiden terbatas untuk anggota universitas ("本学関係者限定")..
 - [**UTokyo-CERT (University of Tokyo)**](https://cert.u-tokyo.ac.jp/) (`office@cert.u-tokyo.ac.jp`, JA) - UTokyo-CERT menangani insiden keamanan yang melibatkan sistem informasi universitas. Halaman kontaknya memuat bagian khusus untuk pihak di luar universitas dan mencantumkan office@cert.u-tokyo.ac.jp (ditulis dengan spasi di halaman untuk mencegah spam). Pelapor dapat meminta datanya tidak diteruskan ke departemen penanganan.
 
 ---

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**2 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (1)
 
@@ -20,6 +20,16 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Няма да предявяваме правни действия, причинени от демонстрирането на уязвимостта. Предварителното условие е да сте спазили изискванията по-горе."
+
+  </details>
+
+## Universitas & institusi (1)
+
+- [**University of Economics - Varna**](https://ue-varna.bg/) · `i_center@ue-varna.bg` · **Safe harbor:** Tidak ada · **Pengakuan:** Suvenir · **Imbalan:** Suvenir / poin (Pilihan kaos, botol, atau cangkir keramik) · BG/EN
+  Halaman bug bounty yang dikelola universitas dengan formulir pelaporan sendiri; cakupannya meliputi ue-varna.bg, info.ue-varna.bg, dan ksp.ue-varna.bg.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Formulir laporan:** https://bugbounty.ue-varna.bg/
 
   </details>
 

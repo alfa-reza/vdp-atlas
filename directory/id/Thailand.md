@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **16 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (11)](#pemerintah-daerah-11) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**3 VDP & bounty aktif** · **17 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (11)](#pemerintah-daerah-11) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (3)
 
@@ -57,6 +57,15 @@
 
 - **DOT Knowledge** (`security@dot.go.th`) - Kontak security.txt security@dot.go.th (sumber agregator; verifikasi live)
 - [**UOB Thailand**](https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en) (EN/TH) - Tanpa pengakuan; ⚠️ kelas lemah: pelapor melepaskan ekspektasi insentif apa pun dan mengalihkan seluruh hak atas kerentanan; dalam praktik hanya temuan pasif.
+
+## Universitas & institusi (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Prince of Songkla University (PSU)**](https://dg.psu.ac.th/index.php/cybersecurity) (`dpo@psu.ac.th`, TH/EN) - Halaman tata kelola data PSU menerbitkan Kebijakan Keamanan Siber dan Keamanan Informasi B.E. 2567 (2024) serta bagian "แจ้งเหตุเกี่ยวกับ CyberSecurity" (lapor insiden keamanan siber): Tel 0 7428 2241-43, Email dpo@psu.ac.th. Tidak ada VDP atau pernyataan safe harbour yang dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

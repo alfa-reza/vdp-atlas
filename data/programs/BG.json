@@ -78,5 +78,48 @@
       "en": "Designated national CVD coordinator (ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor stated; public reporting procedure needs live verification; cert@govcert.bg.",
       "id": "Koordinator CVD nasional terdesignasi (daftar ENISA); layanan Vulnerability Management-nya menerima dan memproses laporan kerentanan hardware/software serta menyusun rekomendasi deteksi/mitigasi; tanpa izin pengujian atau safe harbor tertulis; prosedur pelaporan publik perlu verifikasi langsung; cert@govcert.bg."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "contact_email": "i_center@ue-varna.bg",
+    "contact_url": "https://bugbounty.ue-varna.bg/",
+    "country_code": "BG",
+    "domains": [
+      "ue-varna.bg"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "bg-university-of-economics-varna",
+    "languages": [
+      "BG",
+      "EN"
+    ],
+    "name": "University of Economics - Varna",
+    "notes": {
+      "en": "University-run bug bounty page with its own report form; scope covers ue-varna.bg, info.ue-varna.bg and ksp.ue-varna.bg.",
+      "id": "Halaman bug bounty yang dikelola universitas dengan formulir pelaporan sendiri; cakupannya meliputi ue-varna.bg, info.ue-varna.bg, dan ksp.ue-varna.bg."
+    },
+    "official_url": "https://ue-varna.bg/",
+    "pgp_key_url": null,
+    "policy_url": "https://bugbounty.ue-varna.bg/#bugSection",
+    "program_type": "active",
+    "recognition": [
+      "swag"
+    ],
+    "restriction": null,
+    "reward": "token",
+    "reward_details": {
+      "en": "Choice of t-shirt, bottle or ceramic cup",
+      "id": "Pilihan kaos, botol, atau cangkir keramik"
+    },
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://ue-varna.bg/.well-known/security.txt",
+    "source": "vdp-atlas"
   }
 ]

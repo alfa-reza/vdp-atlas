@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**13 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Perusahaan & platform (13)](#perusahaan--platform-13) · [Universitas & institusi (2)](#universitas--institusi-2)
+**13 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Perusahaan & platform (13)](#perusahaan--platform-13) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 ## Pemerintah pusat (6)
 
@@ -103,7 +103,7 @@
 - [**Grameenphone**](https://www.grameenphone.com/.well-known/security.txt) (`informationsecurity@grameenphone.com`, EN) - security.txt sesuai RFC 9116 dengan kontak keamanan informasi khusus. Tanggal Expires (2025-12-29) sudah lewat sehingga berkas ini kedaluwarsa, tetapi masih disajikan secara aktif.
 - [**SYSSOLUTION**](https://syssolution.com.bd/) (`security@syssolution.net`, EN) - Kebijakan keamanan mencakup bagian pengungkapan bertanggung jawab: laporan dikonfirmasi dalam 2 hari kerja dan dikoordinasikan. Tidak ada bug bounty berbayar.
 
-## Universitas & institusi (2)
+## Universitas & institusi (3)
 
 - [**NUSAIFA IT**](https://nusaifait.edu.bd/) · `info.nusaifaitbd@gmail.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Kirim email dengan subjek SECURITY; kredit diberikan kepada pelapor yang ingin disebutkan namanya. Jangan mengakses atau menghapus data institusi.
@@ -113,11 +113,12 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Bangladesh University**](https://bu.edu.bd/) (`security@bu.edu.bd`, BN/EN) - security.txt institusional dari Bangladesh University (Dhaka) dengan kotak surat keamanan khusus, bahasa Bengali dan Inggris sebagai bahasa pilihan, serta masa berlaku 2027. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan.
 - [**North South University**](https://northsouth.edu/.well-known/security.txt) (`infosec.it@northsouth.edu`, EN) - security.txt sesuai RFC 9116 dipublikasikan di /.well-known/security.txt dengan kontak infosec khusus; tidak ada teks kebijakan, safe harbor, atau imbalan yang dipublikasikan.
 
 ---

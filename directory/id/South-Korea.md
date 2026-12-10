@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (3)](#universitas--institusi-3)
+**7 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (4)](#universitas--institusi-4)
 
 ## Pemerintah pusat (1)
 
@@ -58,16 +58,17 @@
 
 - [**SK Telecom Security Center**](https://security.sktelecom.com/) (`securityreport@sktelecom.com`, KO) - Pusat keamanan resmi SK Telecom mencantumkan securityreport@sktelecom.com sebagai saluran pelaporan kerentanan keamanan. Program Bug Bounty SK Telecom terpisah dan bersifat tertutup: hanya untuk peserta yang diundang dan wajib menandatangani NDA.
 
-## Universitas & institusi (3)
+## Universitas & institusi (4)
 
 - [**SKKU (Sungkyunkwan University) program**](https://bugbounty.skku.edu/bugbounty/intro.do) · `skku.secu@skku.edu` · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar · KO
   Kompetisi berkala yang dibatasi untuk anggota universitas. **Batasan:** khusus mahasiswa dan staf SKKU.
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Pohang University of Science and Technology (POSTECH) - POSTECH-CERT**](https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches) (`hemos@postech.ac.kr`, KO/EN) - Tim dukungan TI POSTECH menjalankan POSTECH-CERT dan halaman publik untuk melaporkan insiden keamanan. Dinyatakan bahwa data pribadi dan sistem yang dikumpulkan hanya dipakai untuk analisis insiden dan tidak dibagikan ke pihak ketiga. Kontak: hemos@postech.ac.kr, telepon 054-279-2513. Tidak ada safe harbour atau imbalan yang dinyatakan.
 - [**SNUCERT (Seoul National University)**](https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/) (`snucert@snu.ac.kr`, KO) - Halaman Pusat Teknologi Informasi Universitas Nasional Seoul mencantumkan snucert@snu.ac.kr sebagai kontak keamanan, dan alamat yang sama muncul di subdomain SNUCERT. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor.
 - [**Yonsei University Information Security Team**](https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do) (`security@yonsei.ac.kr`, KO) - Halaman keamanan TI resmi Universitas Yonsei mencantumkan security@yonsei.ac.kr sebagai kontak tim keamanan informasi, yang juga menangani pemantauan dan respons insiden penyusupan. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor.
 

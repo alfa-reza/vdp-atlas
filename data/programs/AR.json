@@ -37,6 +37,44 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "form",
+      "cert"
+    ],
+    "contact_email": null,
+    "contact_url": "https://riu.edu.ar/reporte-incidente/",
+    "country_code": "AR",
+    "domains": [
+      "riu.edu.ar"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ar-ariu-csirt",
+    "languages": [
+      "ES"
+    ],
+    "name": "CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)",
+    "notes": {
+      "en": "CSIRT of ARIU, the association that runs the EDU.AR domain and interconnects Argentine national universities. The CSIRT page says its target community is the education system using EDU.AR domains, national universities and organisations on AS4270; incident reports are filed through an access-request form on the reporte-incidente page. An RFC 2350 profile is linked. No safe harbor or reward is stated.",
+      "id": "CSIRT milik ARIU, asosiasi yang mengelola domain EDU.AR dan menghubungkan universitas nasional Argentina. Halaman CSIRT menyatakan komunitas sasarannya adalah sistem pendidikan pengguna domain EDU.AR, universitas nasional, dan organisasi pada AS4270; laporan insiden diajukan melalui formulir permintaan akses di halaman reporte-incidente. Profil RFC 2350 tersedia lewat tautan. Tidak ada safe harbor atau hadiah yang dinyatakan."
+    },
+    "official_url": "https://riu.edu.ar/csirt-ciberseguridad/",
+    "pgp_key_url": null,
+    "policy_url": "https://riu.edu.ar/csirt-ciberseguridad/",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "ar-ba-csirt-caba",
     "name": "BA-CSIRT CABA",
     "country_code": "AR",
@@ -331,6 +369,44 @@
       "en": "portal content unverified (429); permission-first channel",
       "id": "isi portal belum terverifikasi (429); kanal izin-dulu"
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "contact_email": "incidentes@csirt.unc.edu.ar",
+    "contact_url": "https://csirt.unc.edu.ar/",
+    "country_code": "AR",
+    "domains": [
+      "unc.edu.ar"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ar-csirt-unc",
+    "languages": [
+      "ES"
+    ],
+    "name": "CSIRT UNC (Universidad Nacional de Córdoba)",
+    "notes": {
+      "en": "CSIRT of the Universidad Nacional de Córdoba. Its reporting page says anyone who believes they detected a cybersecurity incident linked to a UNC IT service can report it by email to incidentes@csirt.unc.edu.ar. No safe harbor, reward or recognition is stated.",
+      "id": "CSIRT Universitas Nasional Córdoba. Halaman pelaporannya menyatakan siapa pun yang menduga menemukan insiden keamanan siber pada layanan TI UNC dapat melaporkannya melalui email incidentes@csirt.unc.edu.ar. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "official_url": "https://csirt.unc.edu.ar/",
+    "pgp_key_url": null,
+    "policy_url": "https://csirt.unc.edu.ar/",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "ar-entre-r-os-direcci-n-general-de-inform-tica",
@@ -635,6 +711,82 @@
       "en": "public recognition with consent; non-prosecution guarantee; ack ≤5 workdays",
       "id": "pengakuan publik atas persetujuan; jaminan non-persekusi; ack ≤5 hari kerja"
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "dpizzoli@udesa.edu.ar",
+    "contact_url": null,
+    "country_code": "AR",
+    "domains": [
+      "udesa.edu.ar"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ar-udesa-security-txt",
+    "languages": [
+      "ES"
+    ],
+    "name": "Universidad de San Andrés",
+    "notes": {
+      "en": "Institutional security.txt (RFC 9116) published on the Universidad de San Andrés domain. It lists dpizzoli@udesa.edu.ar as the contact and expires on 2027-10-19. No policy, safe harbor, reward or recognition is stated.",
+      "id": "security.txt institusional (RFC 9116) yang dipublikasikan di domain Universidad de San Andrés. Berkas ini mencantumkan dpizzoli@udesa.edu.ar sebagai kontak dan kedaluwarsa pada 2027-10-19. Tidak ada kebijakan, safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "official_url": "https://www.udesa.edu.ar/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.udesa.edu.ar/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "contact_email": "ciberseguridad@central.uncoma.edu.ar",
+    "contact_url": "https://ciberseguridad.uncoma.edu.ar/index.php/reportar-un-incidente-informatico/",
+    "country_code": "AR",
+    "domains": [
+      "uncoma.edu.ar"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ar-uncoma-ciberseguridad",
+    "languages": [
+      "ES"
+    ],
+    "name": "Ciberseguridad UNCo (Universidad Nacional del Comahue)",
+    "notes": {
+      "en": "Cybersecurity area of the Universidad Nacional del Comahue. The site publishes security advisories and asks that computer incidents be reported to ciberseguridad@central.uncoma.edu.ar or by phone at +54 9299 4490317. No safe harbor, reward or recognition is stated.",
+      "id": "Bidang keamanan siber Universidad Nacional del Comahue. Situs ini menerbitkan peringatan keamanan dan meminta insiden komputer dilaporkan ke ciberseguridad@central.uncoma.edu.ar atau melalui telepon +54 9299 4490317. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan."
+    },
+    "official_url": "https://ciberseguridad.uncoma.edu.ar/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "ar-vanthal",

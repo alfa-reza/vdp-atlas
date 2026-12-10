@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (2)](#universitas--institusi-2)
+**10 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 ## Pemerintah pusat (1)
 
@@ -78,7 +78,16 @@
 
   </details>
 
-## Universitas & institusi (2)
+## Universitas & institusi (3)
+
+- [**Kristiania University College**](https://www.kristiania.no/) · `cyber@kristiania.no` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NO/EN
+  Kristiania memiliki Responsible Disclosure Policy sendiri dengan Security Hall of Fame; kebijakan menyebut tidak ada uang atau suvenir yang diberikan. Cakupannya layanan di kristiania.no kecuali layanan pihak ketiga. security.txt yang dipublikasikan berisi Expires 2024-08-31 sehingga sudah kedaluwarsa walau halaman kebijakannya masih aktif.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy."
+  - **Tautan Hall of Fame:** https://www.kristiania.no/responsible-disclosure-policy/
+
+  </details>
 
 ### Kontak pelaporan pasif (2)
 

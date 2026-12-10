@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**6 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (12)](#pemerintah-daerah-12) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**6 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (12)](#pemerintah-daerah-12) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (2)
 
@@ -74,13 +74,14 @@
 
   </details>
 
-## Universitas & institusi (1)
+## Universitas & institusi (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**esCERT-UPC (Universitat Politècnica de Catalunya)**](https://escert.upc.edu/) (`cert@escert.upc.edu`, ES/EN) - Profil RFC 2350 mencantumkan cert@escert.upc.edu sebagai kontak, mendukung PGP, dan menyediakan formulir insiden di halaman kontak. Tidak ada pernyataan izin pengujian. **Batasan:** Sasaran layanan adalah komunitas UPC, dengan dukungan sebagian untuk komunitas internet Spanyol; layanan penyelesaian hanya untuk sistem UPC di lokasi..
 - [**Universitat Politècnica de València (UPV)**](https://www.upv.es) (`direccion.ciberseguridad@upv.es`, ES/CA/EN) - security.txt UPV mencantumkan direccion.ciberseguridad@upv.es dan meja layanan CAU untuk anggota, dengan tautan kebijakan. Kebijakan menyatakan UPV tidak mengizinkan pemindaian kerentanan tanpa otorisasi tertulis sebelumnya dan hanya meminta laporan insidental, tanpa pengujian keamanan apa pun, pada domain terisolasi *.webs.upv.es. Tersedia pengakuan publik tetapi tanpa hadiah, karena administrasi publik Spanyol tidak dapat menjalankan program hadiah. **Batasan:** Pengujian kerentanan pada sistem UPV memerlukan otorisasi tertulis sebelumnya; hanya temuan insidental, tanpa pengujian keamanan, yang diterima..
 
 ---

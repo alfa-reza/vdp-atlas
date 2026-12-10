@@ -76,6 +76,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "vulnerability.disclosure@bfh.ch",
+    "contact_url": null,
+    "country_code": "CH",
+    "domains": [
+      "bfh.ch"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ch-berner-fachhochschule",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Berner Fachhochschule (BFH)",
+    "notes": {
+      "en": "Coordinated vulnerability disclosure programme run by BFH; the policy promises no civil or criminal action for good-faith reports and states the programme currently offers no compensation.",
+      "id": "Program coordinated vulnerability disclosure yang dikelola BFH; kebijakannya menjanjikan tidak ada tuntutan perdata atau pidana untuk laporan dengan itikad baik dan menyatakan program ini saat ini tidak memberikan kompensasi."
+    },
+    "official_url": "https://www.bfh.ch/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wenn eine Schwachstelle in Bezug auf die Systeme der BFH innerhalb der obgenannten Regeln und in gutem Glauben ohne betrügerische oder schädigende Absicht gemeldet wird, wird die BFH keine zivil- oder strafrechtlichen Schritte gegen Sie einleiten.",
+    "securitytxt_url": "https://www.bfh.ch/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "ch-canton-of-aargau",
     "name": "Canton of Aargau",
     "country_code": "CH",
@@ -417,6 +456,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "security@epfl.ch",
+    "contact_url": "https://www.epfl.ch/campus/services/en/it-services/security-it/",
+    "country_code": "CH",
+    "domains": [
+      "epfl.ch"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ch-epfl",
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "name": "EPFL (École polytechnique fédérale de Lausanne)",
+    "notes": {
+      "en": "The IT security page is marked 'For community members only' and the EPFL security.txt publishes security@epfl.ch (Expires 2026-01-02). A 2016 EPFL news item mentioned a possible discretionary reward for first reports by EPFL students. No safe harbor statement found.",
+      "id": "Halaman keamanan IT ditandai 'For community members only' dan security.txt EPFL mencantumkan security@epfl.ch (kedaluwarsa 2026-01-02). Berita EPFL 2016 menyebut kemungkinan imbalan diskresioner untuk laporan pertama mahasiswa EPFL. Tidak ditemukan pernyataan safe harbor."
+    },
+    "official_url": "https://www.epfl.ch/campus/services/en/it-services/security-it/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.epfl.ch/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "ch-eth-zurich",
     "name": "ETH Zurich",
     "country_code": "CH",
@@ -491,6 +569,45 @@
       "en": "Swiss cloud provider Exoscale maintains a security page for vulnerability reporting.",
       "id": "Penyedia cloud asal Swiss, Exoscale, memiliki halaman keamanan untuk pelaporan kerentanan."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "security@ffhs.ch",
+    "contact_url": null,
+    "country_code": "CH",
+    "domains": [
+      "ffhs.ch"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ch-ffhs-fernfachhochschule",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Fernfachhochschule Schweiz (FFHS)",
+    "notes": {
+      "en": "Signed security.txt from the Swiss Distance University of Applied Sciences pointing to its own CVD policy. The policy says it does not grant permission to conduct security testing against FFHS systems and that FFHS has no bug bounty and pays no financial reward.",
+      "id": "security.txt bertanda tangan dari Swiss Distance University of Applied Sciences yang menunjuk ke kebijakan CVD miliknya sendiri. Kebijakan menyatakan tidak memberi izin melakukan pengujian keamanan terhadap sistem FFHS dan bahwa FFHS tidak memiliki bug bounty serta tidak membayar imbalan uang."
+    },
+    "official_url": "https://www.ffhs.ch/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.ffhs.ch/.well-known/vdp.txt",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.ffhs.ch/.well-known/security.txt",
+    "source": "vdp-atlas"
   },
   {
     "id": "ch-kanton-freiburg-securitytxt",
@@ -918,5 +1035,44 @@
       "en": "Swiss academic network foundation SWITCH and its SWITCH-CERT security contact.",
       "id": "Yayasan jaringan akademik Swiss SWITCH dan kontak keamanan SWITCH-CERT."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "responsible-disclosure@unibe.ch",
+    "contact_url": "https://www.unibesecure.unibe.ch/vorfaelle_melden/index_ger.html",
+    "country_code": "CH",
+    "domains": [
+      "unibe.ch"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ch-university-of-bern",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Universität Bern",
+    "notes": {
+      "en": "Institutional security.txt from the University of Bern; the linked incident page asks for responsible disclosure by email and has no safe-harbor or reward statement.",
+      "id": "security.txt institusional dari Universitas Bern; halaman insiden yang tertaut meminta responsible disclosure lewat email dan tidak memuat pernyataan safe harbor atau imbalan."
+    },
+    "official_url": "https://www.unibe.ch/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.unibe.ch/.well-known/security.txt",
+    "source": "vdp-atlas"
   }
 ]

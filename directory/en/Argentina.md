@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**6 active VDPs/bounties** · **12 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (1)](#universities--institutions-1)
+**6 active VDPs/bounties** · **16 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (5)](#universities--institutions-5)
 
 ## National government (2)
 
@@ -72,14 +72,18 @@
 - [**Flybondi**](https://flybondi.com) (`engineering-security@flybondi.com`, ES/EN) - Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live.
 - [**Lemon Cash**](https://lemon.me) (`cybersecuri@lemon.me`, EN) - Lemon Cash, an Argentine crypto wallet, publishes an institutional security.txt with an email contact and asks researchers to use the exclusive subject BugBounty. The file has no Policy or safe-harbor clause, so no testing authorization is claimed.
 
-## Universities & institutions (1)
+## Universities & institutions (5)
 
-### Passive reporting channels (1)
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**CERTUNLP (Universidad Nacional de La Plata): CSIRT**](https://www.cert.unlp.edu.ar/) (ES) - University CSIRT for unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). It accepts reports of vulnerabilities in software and protocols from anyone who believes they detected an incident. No VDP terms, scope authorization or safe harbor are published; this is a passive incident channel.
+- [**Ciberseguridad UNCo (Universidad Nacional del Comahue)**](https://ciberseguridad.uncoma.edu.ar/) (`ciberseguridad@central.uncoma.edu.ar`, ES) - Cybersecurity area of the Universidad Nacional del Comahue. The site publishes security advisories and asks that computer incidents be reported to ciberseguridad@central.uncoma.edu.ar or by phone at +54 9299 4490317. No safe harbor, reward or recognition is stated.
+- [**CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)**](https://riu.edu.ar/csirt-ciberseguridad/) (ES) - CSIRT of ARIU, the association that runs the EDU.AR domain and interconnects Argentine national universities. The CSIRT page says its target community is the education system using EDU.AR domains, national universities and organisations on AS4270; incident reports are filed through an access-request form on the reporte-incidente page. An RFC 2350 profile is linked. No safe harbor or reward is stated.
+- [**CSIRT UNC (Universidad Nacional de Córdoba)**](https://csirt.unc.edu.ar/) (`incidentes@csirt.unc.edu.ar`, ES) - CSIRT of the Universidad Nacional de Córdoba. Its reporting page says anyone who believes they detected a cybersecurity incident linked to a UNC IT service can report it by email to incidentes@csirt.unc.edu.ar. No safe harbor, reward or recognition is stated.
+- [**Universidad de San Andrés**](https://www.udesa.edu.ar/) (`dpizzoli@udesa.edu.ar`, ES) - Institutional security.txt (RFC 9116) published on the Universidad de San Andrés domain. It lists dpizzoli@udesa.edu.ar as the contact and expires on 2027-10-19. No policy, safe harbor, reward or recognition is stated.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

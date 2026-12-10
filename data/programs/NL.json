@@ -2404,6 +2404,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "csirt@org.hanze.nl",
+    "contact_url": null,
+    "country_code": "NL",
+    "domains": [
+      "hanze.nl"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "nl-hanze-university-groningen",
+    "languages": [
+      "NL",
+      "EN"
+    ],
+    "name": "Hanze University of Applied Sciences Groningen (Hanze CSIRT)",
+    "notes": {
+      "en": "Hanze CSIRT publishes a signed security.txt and a Dutch/English CVD policy. The policy says the university will take no legal steps if its conditions are met, but the public prosecutor may still decide to prosecute. It also states the policy is not an invitation to actively scan the network.",
+      "id": "Hanze CSIRT menerbitkan security.txt bertanda tangan dan kebijakan CVD berbahasa Belanda/Inggris. Kebijakan menyatakan universitas tidak akan menempuh langkah hukum bila syaratnya dipenuhi, namun kejaksaan tetap dapat memutuskan menuntut. Kebijakan juga menegaskan ini bukan ajakan memindai jaringan secara aktif."
+    },
+    "official_url": "https://www.hanze.nl/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.hanze.nl/en/about-hanze/organization/coordinated-vulnerability-disclosure-cvd",
+    "program_type": "active",
+    "recognition": [
+      "unknown"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have complied with the conditions below, we will not take any legal action against you. However, the Public Prosecutor still has the right to decide whether to prosecute you.",
+    "securitytxt_url": "https://hanze.nl/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "nl-het-waterschapshuis",
     "name": "Het Waterschapshuis",
     "country_code": "NL",

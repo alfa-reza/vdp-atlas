@@ -39,6 +39,44 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "other"
+    ],
+    "contact_email": "urp@fudan.edu.cn",
+    "contact_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
+    "country_code": "CN",
+    "domains": [
+      "fudan.edu.cn"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "cn-fudan-university",
+    "languages": [
+      "ZH"
+    ],
+    "name": "Fudan University",
+    "notes": {
+      "en": "Fudan's IT office notice accepts reports about Fudan information systems from teachers, students, or any organization or individual by phone (021-65643555) or email. It promises to verify reports, follow up remediation and thank/commend valid reporters. No testing authorization or safe harbour is stated.",
+      "id": "Pemberitahuan kantor TI Fudan menerima laporan tentang sistem informasi Fudan dari dosen, mahasiswa, atau pihak mana pun melalui telepon (021-65643555) atau email. Pihaknya berjanji memverifikasi laporan, menindaklanjuti perbaikan, serta berterima kasih dan memberi penghargaan kepada pelapor yang valid. Tidak ada pernyataan otorisasi pengujian maupun safe harbour."
+    },
+    "official_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
+    "pgp_key_url": null,
+    "policy_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
+    "program_type": "passive",
+    "recognition": [
+      "thanks"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "cn-guangdong-cncert-branch",
     "name": "CNCERT Guangdong Branch (广东分中心)",
     "country_code": "CN",
@@ -111,6 +149,46 @@
       "en": "Meituan Security Response Center accepts reports via its portal for meituan.com, dianping.com and related properties, pays cash/security-coin rewards and publishes a monthly honor board.",
       "id": "Meituan Security Response Center menerima laporan lewat portalnya untuk meituan.com, dianping.com, dan properti terkait, membayar reward tunai/security-coin, serta menerbitkan papan kehormatan bulanan."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "portal"
+    ],
+    "contact_email": null,
+    "contact_url": "https://src.njupt.edu.cn/user.php?m=user&c=post&a=add",
+    "country_code": "CN",
+    "domains": [
+      "njupt.edu.cn"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": "https://src.njupt.edu.cn/index.php?m=&c=hall&a=index",
+    "id": "cn-nanjing-university-of-posts-and-telecommunications-src",
+    "languages": [
+      "ZH"
+    ],
+    "name": "Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)",
+    "notes": {
+      "en": "NJUPT SRC is described as a vulnerability reporting platform serving the education sector. Submission requires an account; the published scoring policy ranks findings 0-15 and awards security coins for a gift exchange, with a public contribution leaderboard.",
+      "id": "NJUPT SRC digambarkan sebagai platform pelaporan kerentanan untuk sektor pendidikan. Pengiriman laporan memerlukan akun; kebijakan penilaian yang dipublikasikan memberi peringkat 0-15 dan koin keamanan untuk ditukar hadiah, dengan papan kontribusi publik."
+    },
+    "official_url": "https://src.njupt.edu.cn/",
+    "pgp_key_url": null,
+    "policy_url": "https://src.njupt.edu.cn/index.php?a=view&c=page&id=2&m=",
+    "program_type": "active",
+    "recognition": [
+      "leaderboard"
+    ],
+    "restriction": null,
+    "reward": "token",
+    "reward_details": {
+      "en": "Reports earn security coins that can be exchanged for gifts in the gift center; no cash amounts are published.",
+      "id": "Laporan memperoleh koin keamanan yang dapat ditukar dengan hadiah di pusat hadiah; tidak ada nominal uang yang dipublikasikan."
+    },
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "cn-oppo",
@@ -222,5 +300,46 @@
       "en": "vivo's Chinese SRC portal shows points and physical-gift rewards with monthly settlement, but its live notice says new vulnerability submissions are paused from 2026-09-11 during a platform upgrade while existing reports continue to be processed.",
       "id": "Portal SRC vivo berbahasa Tionghoa menampilkan hadiah poin dan hadiah fisik dengan penyelesaian bulanan, tetapi pengumuman aktifnya menyatakan pengiriman kerentanan baru dihentikan sejak 2026-09-11 selama peningkatan platform sementara laporan yang sudah ada tetap diproses."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "other"
+    ],
+    "contact_email": null,
+    "contact_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
+    "country_code": "CN",
+    "domains": [
+      "xupt.edu.cn"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "cn-xi-an-university-of-posts-and-telecommunications",
+    "languages": [
+      "ZH"
+    ],
+    "name": "Xi'an University of Posts and Telecommunications (XUPT)",
+    "notes": {
+      "en": "XUPT's Information Network Center accepts vulnerability and risk reports from campus units, faculty and students by phone (029-88166121). It handles verification and remediation. The page is a service description, not a public VDP, and states no safe harbour.",
+      "id": "Pusat Jaringan Informasi XUPT menerima laporan kerentanan dan risiko dari unit kampus, dosen, dan mahasiswa melalui telepon (029-88166121). Mereka melakukan verifikasi dan perbaikan. Halaman ini merupakan deskripsi layanan, bukan VDP publik, dan tidak menyebut safe harbour."
+    },
+    "official_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
+    "pgp_key_url": null,
+    "policy_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "The service targets campus units, faculty and students only: \"服务对象：校内单位、教职工、学生\".",
+      "id": "Layanan ini hanya menyasar unit kampus, dosen, dan mahasiswa: \"服务对象：校内单位、教职工、学生\"."
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   }
 ]

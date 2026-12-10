@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**15 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (1)](#universities--institutions-1)
+**16 active VDPs/bounties** · **12 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (5)](#universities--institutions-5)
 
 ## National government (1)
 
@@ -107,10 +107,27 @@
 
   </details>
 
-## Universities & institutions (1)
+## Universities & institutions (5)
+
+- [**Berner Fachhochschule (BFH)**](https://www.bfh.ch/) · `vulnerability.disclosure@bfh.ch` · **Safe harbor:** Explicit · DE/EN
+  Coordinated vulnerability disclosure programme run by BFH; the policy promises no civil or criminal action for good-faith reports and states the programme currently offers no compensation.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Wenn eine Schwachstelle in Bezug auf die Systeme der BFH innerhalb der obgenannten Regeln und in gutem Glauben ohne betrügerische oder schädigende Absicht gemeldet wird, wird die BFH keine zivil- oder strafrechtlichen Schritte gegen Sie einleiten."
+
+  </details>
 
 - [**ETH Zurich**](https://www.ethz.ch/.well-known/security.txt) · `security@ethz.ch` · **Safe harbor:** None · EN/DE
   Reclassified from passive: the official security.txt (expires 2028-01-31) invites reports ("we encourage you to report it to us") under a Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) run by the CISEC unit; explicitly no bug bounties and no accreditation offered. Confirm the policy's safe-harbor wording live before active testing.
+
+### Passive reporting channels (3)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**EPFL (École polytechnique fédérale de Lausanne)**](https://www.epfl.ch/campus/services/en/it-services/security-it/) (`security@epfl.ch`, EN/FR) - The IT security page is marked 'For community members only' and the EPFL security.txt publishes security@epfl.ch (Expires 2026-01-02). A 2016 EPFL news item mentioned a possible discretionary reward for first reports by EPFL students. No safe harbor statement found.
+- [**Fernfachhochschule Schweiz (FFHS)**](https://www.ffhs.ch/) (`security@ffhs.ch`, DE/EN) - Signed security.txt from the Swiss Distance University of Applied Sciences pointing to its own CVD policy. The policy says it does not grant permission to conduct security testing against FFHS systems and that FFHS has no bug bounty and pays no financial reward.
+- [**Universität Bern**](https://www.unibe.ch/) (`responsible-disclosure@unibe.ch`, DE/EN) - Institutional security.txt from the University of Bern; the linked incident page asks for responsible disclosure by email and has no safe-harbor or reward statement.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

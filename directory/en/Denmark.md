@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (1)](#universities--institutions-1)
+**6 active VDPs/bounties** · **8 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (1)
 
@@ -54,7 +54,10 @@
 
   </details>
 
-## Universities & institutions (1)
+## Universities & institutions (2)
+
+- [**IT University of Copenhagen (ITU)**](https://www.itu.dk/) · `it@itu.dk` · **Safe harbor:** None · DA/EN
+  ITU publishes its Vulnerability Disclosure Policy as a well-known text file. It asks reporters to act in good faith, excludes social engineering, phishing and physical attacks, and explicitly states there is no bug bounty and no monetary compensation.
 
 ### Passive reporting channels (1)
 

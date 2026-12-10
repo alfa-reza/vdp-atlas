@@ -227,6 +227,44 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "seguridad@umariana.edu.co",
+    "contact_url": null,
+    "country_code": "CO",
+    "domains": [
+      "umariana.edu.co"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "co-universidad-mariana",
+    "languages": [
+      "ES"
+    ],
+    "name": "Universidad Mariana",
+    "notes": {
+      "en": "Institutional security.txt from Universidad Mariana in Popayán (Colombia) with a dedicated security mailbox and a 2027 expiry. The file links no policy, so no safe-harbor or reward terms are published.",
+      "id": "security.txt institusional dari Universidad Mariana di Popayán (Kolombia) dengan kotak surat keamanan khusus dan masa berlaku 2027. Berkas ini tidak menautkan kebijakan apa pun, sehingga tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "official_url": "https://www.umariana.edu.co/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "unknown"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.umariana.edu.co/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "co-zato-i-a-sas",
     "name": "ZATO I.A SAS",
     "country_code": "CO",

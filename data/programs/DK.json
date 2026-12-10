@@ -229,6 +229,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "it@itu.dk",
+    "contact_url": null,
+    "country_code": "DK",
+    "domains": [
+      "itu.dk"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "dk-it-university-of-copenhagen",
+    "languages": [
+      "DA",
+      "EN"
+    ],
+    "name": "IT University of Copenhagen (ITU)",
+    "notes": {
+      "en": "ITU publishes its Vulnerability Disclosure Policy as a well-known text file. It asks reporters to act in good faith, excludes social engineering, phishing and physical attacks, and explicitly states there is no bug bounty and no monetary compensation.",
+      "id": "ITU menerbitkan Vulnerability Disclosure Policy sebagai berkas teks well-known. Kebijakan meminta pelapor bertindak dengan itikad baik, mengecualikan social engineering, phishing, dan serangan fisik, serta menyatakan jelas tidak ada bug bounty dan tidak ada kompensasi uang."
+    },
+    "official_url": "https://www.itu.dk/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.itu.dk/.well-known/security-policy.txt",
+    "program_type": "active",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.itu.dk/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "dk-k-benhavns-kommune",
     "name": "Københavns Kommune",
     "country_code": "DK",

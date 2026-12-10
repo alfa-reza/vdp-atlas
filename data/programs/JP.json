@@ -1784,6 +1784,48 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "other"
+    ],
+    "contact_email": "tmu_csirt@tmu.ac.jp",
+    "contact_url": "https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html",
+    "country_code": "JP",
+    "domains": [
+      "tmu.ac.jp"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "jp-tokyo-metropolitan-university-csirt",
+    "languages": [
+      "JA"
+    ],
+    "name": "Tokyo Metropolitan University CSIRT",
+    "notes": {
+      "en": "The page lists the CSIRT phone and email for reporting information-security incidents. It does not publish a VDP or any testing authorization, and both the window and the manual are limited to the university community.",
+      "id": "Halaman ini mencantumkan telepon dan email CSIRT untuk melaporkan insiden keamanan informasi. Tidak ada VDP atau otorisasi pengujian yang dipublikasikan, dan baik saluran maupun manualnya terbatas untuk komunitas universitas."
+    },
+    "official_url": "https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html",
+    "pgp_key_url": null,
+    "policy_url": "https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "students_staff",
+      "en": "The CSIRT contact is explicitly for faculty/staff and students (\"東京都立大学CSIRT窓口（教職員、学生用）\"), and the incident manual is limited to university members (\"本学関係者限定\").",
+      "id": "Kontak CSIRT secara eksplisit ditujukan untuk dosen/staf dan mahasiswa (\"東京都立大学CSIRT窓口（教職員、学生用）\"), dan manual insiden terbatas untuk anggota universitas (\"本学関係者限定\")."
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "jp-tottori-prefecture-csirt",
     "name": "Tottori Prefecture CSIRT",
     "country_code": "JP",

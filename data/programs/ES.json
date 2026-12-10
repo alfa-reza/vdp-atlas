@@ -611,5 +611,49 @@
       "en": "The UPV security.txt lists direccion.ciberseguridad@upv.es and the CAU service desk for members, with a policy link. The policy states that UPV does not authorise any vulnerability scanning without prior express authorisation and asks for incidental reports only, without any security testing, on the isolated *.webs.upv.es domains. It offers public acknowledgement but no reward, since Spanish public administrations cannot run reward programmes.",
       "id": "security.txt UPV mencantumkan direccion.ciberseguridad@upv.es dan meja layanan CAU untuk anggota, dengan tautan kebijakan. Kebijakan menyatakan UPV tidak mengizinkan pemindaian kerentanan tanpa otorisasi tertulis sebelumnya dan hanya meminta laporan insidental, tanpa pengujian keamanan apa pun, pada domain terisolasi *.webs.upv.es. Tersedia pengakuan publik tetapi tanpa hadiah, karena administrasi publik Spanyol tidak dapat menjalankan program hadiah."
     }
+  },
+  {
+    "category": "university",
+    "channels": [
+      "cert",
+      "email",
+      "form"
+    ],
+    "contact_email": "cert@escert.upc.edu",
+    "contact_url": "https://escert.upc.edu/en/contact",
+    "country_code": "ES",
+    "domains": [
+      "upc.edu"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "es-upc-escert",
+    "languages": [
+      "ES",
+      "EN"
+    ],
+    "name": "esCERT-UPC (Universitat Politècnica de Catalunya)",
+    "notes": {
+      "en": "RFC 2350 profile gives cert@escert.upc.edu as the contact, PGP supported, and an incident form on the contact page. No testing authorization is stated.",
+      "id": "Profil RFC 2350 mencantumkan cert@escert.upc.edu sebagai kontak, mendukung PGP, dan menyediakan formulir insiden di halaman kontak. Tidak ada pernyataan izin pengujian."
+    },
+    "official_url": "https://escert.upc.edu/",
+    "pgp_key_url": null,
+    "policy_url": "https://escert.upc.edu/en/qui-som/rfc-2350",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "The constituency is the UPC University community, with partial support to the Spanish Internet community; resolution services only for on-site UPC systems.",
+      "id": "Sasaran layanan adalah komunitas UPC, dengan dukungan sebagian untuk komunitas internet Spanyol; layanan penyelesaian hanya untuk sistem UPC di lokasi."
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   }
 ]

@@ -1030,6 +1030,43 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "cybersec@iitj.ac.in",
+    "contact_url": "https://www.iitj.ac.in/cybersecurity/en/faq",
+    "country_code": "IN",
+    "domains": [
+      "iitj.ac.in"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "in-iit-jodhpur",
+    "languages": [
+      "EN"
+    ],
+    "name": "Indian Institute of Technology Jodhpur",
+    "notes": {
+      "en": "IIT Jodhpur's Cyber Security FAQ says: \"Report any suspected phishing, malware infection, account compromise, unauthorized access, or security incident to cybersec[at]iitj[dot]ac[dot]in (cybersec@iitj.ac.in) immediately.\" No safe harbour, reward or testing authorization is published.",
+      "id": "FAQ Keamanan Siber IIT Jodhpur menyatakan: \"Report any suspected phishing, malware infection, account compromise, unauthorized access, or security incident to cybersec[at]iitj[dot]ac[dot]in (cybersec@iitj.ac.in) immediately.\" Tidak ada safe harbour, imbalan, atau otorisasi pengujian yang dipublikasikan."
+    },
+    "official_url": "https://www.iitj.ac.in/cybersecurity/en/faq",
+    "pgp_key_url": null,
+    "policy_url": "https://www.iitj.ac.in/cybersecurity/en/faq",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "in-impactguru",
     "name": "ImpactGuru",
     "country_code": "IN",

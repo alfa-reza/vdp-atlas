@@ -38,6 +38,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "security@bu.edu.bd",
+    "contact_url": null,
+    "country_code": "BD",
+    "domains": [
+      "bu.edu.bd"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "bd-bangladesh-university",
+    "languages": [
+      "BN",
+      "EN"
+    ],
+    "name": "Bangladesh University",
+    "notes": {
+      "en": "Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published.",
+      "id": "security.txt institusional dari Bangladesh University (Dhaka) dengan kotak surat keamanan khusus, bahasa Bengali dan Inggris sebagai bahasa pilihan, serta masa berlaku 2027. Tidak ada kebijakan yang ditautkan, sehingga ketentuan safe harbor dan imbalan tidak dipublikasikan."
+    },
+    "official_url": "https://bu.edu.bd/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "unknown"
+    ],
+    "restriction": null,
+    "reward": "unknown",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://bu.edu.bd/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "bd-bangladeshexport-com",
     "name": "BangladeshExport.com",
     "country_code": "BD",

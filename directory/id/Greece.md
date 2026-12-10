@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**1 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (2)
 
@@ -32,6 +32,15 @@
   - **Kutipan safe harbor:** "When reporting a security vulnerability, viva.com will not pursue claims against you in response to your report."
 
   </details>
+
+## Universitas & institusi (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**AUTH-CERT (Aristotle University of Thessaloniki)**](https://it.auth.gr/en/service/cert-en/) (`cert@auth.gr`, EL/EN) - Halaman ini menjelaskan layanan penanganan insiden: laporkan insiden pelanggaran keamanan ke abuse@auth.gr, pertanyaan umum CERT ke cert@auth.gr. Tidak ada kebijakan pengujian atau safe harbor.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

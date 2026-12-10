@@ -229,6 +229,45 @@
     }
   },
   {
+    "category": "university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "cyber@kristiania.no",
+    "contact_url": null,
+    "country_code": "NO",
+    "domains": [
+      "kristiania.no"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": "https://www.kristiania.no/responsible-disclosure-policy/",
+    "id": "no-kristiania-university-college",
+    "languages": [
+      "NO",
+      "EN"
+    ],
+    "name": "Kristiania University College",
+    "notes": {
+      "en": "Kristiania runs its own Responsible Disclosure Policy with a Security Hall of Fame; the policy says no money or swag is offered. It covers any service on kristiania.no except third-party hosted services. The published security.txt has an Expires date of 2024-08-31, so it is stale even though the policy page is live.",
+      "id": "Kristiania memiliki Responsible Disclosure Policy sendiri dengan Security Hall of Fame; kebijakan menyebut tidak ada uang atau suvenir yang diberikan. Cakupannya layanan di kristiania.no kecuali layanan pihak ketiga. security.txt yang dipublikasikan berisi Expires 2024-08-31 sehingga sudah kedaluwarsa walau halaman kebijakannya masih aktif."
+    },
+    "official_url": "https://www.kristiania.no/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.kristiania.no/responsible-disclosure-policy/",
+    "program_type": "active",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy.",
+    "securitytxt_url": "https://www.kristiania.no/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "no-nrk",
     "name": "NRK",
     "country_code": "NO",

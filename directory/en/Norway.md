@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **11 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (2)](#universities--institutions-2)
+**10 active VDPs/bounties** · **11 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (10)](#subnational-governments-10) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (3)](#universities--institutions-3)
 
 ## National government (1)
 
@@ -78,7 +78,16 @@
 
   </details>
 
-## Universities & institutions (2)
+## Universities & institutions (3)
+
+- [**Kristiania University College**](https://www.kristiania.no/) · `cyber@kristiania.no` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NO/EN
+  Kristiania runs its own Responsible Disclosure Policy with a Security Hall of Fame; the policy says no money or swag is offered. It covers any service on kristiania.no except third-party hosted services. The published security.txt has an Expires date of 2024-08-31, so it is stale even though the policy page is live.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy."
+  - **Hall of Fame link:** https://www.kristiania.no/responsible-disclosure-policy/
+
+  </details>
 
 ### Passive reporting channels (2)
 

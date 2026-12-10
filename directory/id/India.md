@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**68 VDP & bounty aktif** · **21 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (69)](#perusahaan--platform-69) · [Universitas & institusi (1)](#universitas--institusi-1)
+**68 VDP & bounty aktif** · **22 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (69)](#perusahaan--platform-69) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (5)
 
@@ -407,13 +407,14 @@
 - [**Keka HR**](https://www.keka.com/security) (`bugbounty@keka.com`, EN) - Halaman keamanan Keka meminta peneliti mengirim email ke bugbounty@keka.com dan menyatakan temuan yang valid berpotensi mendapat imbalan. Tidak ada ruang lingkup, pernyataan safe harbor, atau nominal imbalan yang dipublikasikan.
 - [**M2P Fintech**](https://m2pfintech.com/) (`isoc@m2pfintech.com`, EN) - security.txt RFC 9116 di domain M2P Fintech (kolom Canonical mengarah ke produk idflow.com milik perusahaan) dengan kontak isoc@m2pfintech.com. Tidak ada halaman kebijakan atau pernyataan safe harbor.
 
-## Universitas & institusi (1)
+## Universitas & institusi (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Indian Institute of Technology Jodhpur**](https://www.iitj.ac.in/cybersecurity/en/faq) (`cybersec@iitj.ac.in`, EN) - FAQ Keamanan Siber IIT Jodhpur menyatakan: "Report any suspected phishing, malware infection, account compromise, unauthorized access, or security incident to cybersec[at]iitj[dot]ac[dot]in (cybersec@iitj.ac.in) immediately." Tidak ada safe harbour, imbalan, atau otorisasi pengujian yang dipublikasikan.
 - [**NIT Andhra Pradesh**](https://nitandhra.ac.in/main/wan.php) (`ciso@nitandhra.ac.in`, EN) - Halaman Pusat Web, Jaringan, dan Teleservices NIT Andhra Pradesh mencantumkan CISO institut dan kontak keamanan (ciso@nitandhra.ac.in). Tidak ada ketentuan VDP, safe harbor, pengakuan, atau hadiah yang dipublikasikan.
 
 ---
