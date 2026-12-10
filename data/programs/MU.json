@@ -35,5 +35,48 @@
       "en": "Open to international researchers. formal National Coordinated Vulnerability Disclosure (NCVD) framework open to researchers, organisations, and individuals; but findings must be obtained lawfully/authorised: ⚠️ unauthorised scanning or active testing is not permitted under this framework (passive findings only); vulnerability@cert.govmu.org",
       "id": "Terbuka untuk peneliti internasional. kerangka National Coordinated Vulnerability Disclosure (NCVD) formal yang terbuka bagi peneliti, organisasi, dan individu; tetapi temuan wajib diperoleh secara sah/terotorisasi: ⚠️ scanning atau pengujian aktif tanpa otorisasi tidak diizinkan dalam kerangka ini (temuan pasif saja); vulnerability@cert.govmu.org"
     }
+  },
+  {
+    "id": "mu-mauritius-telecom-vulnerability-disclosure",
+    "name": "Mauritius Telecom Vulnerability Disclosure Policy",
+    "country_code": "MU",
+    "category": "company",
+    "official_url": "https://www.myt.mu/",
+    "policy_url": "https://www.myt.mu/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "securityreporting@telecom.mu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "myt.mu",
+      "telecom.mu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you comply with the terms and conditions outlined in this Policy and act in good faith, the Company shall not initiate legal proceedings or seek criminal prosecution against security researchers who report any security vulnerability on our services or systems, where the researcher has acted in good faith and in accordance with this Policy.",
+    "recognition": [
+      "letter",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Reports must come from a natural person, not a robot or AI; use of automated tools must be disclosed. Testing is limited to accounts the researcher owns or has the account holder's explicit permission to test.",
+      "id": "Laporan harus berasal dari orang perseorangan, bukan robot atau AI; penggunaan alat otomatis harus diungkapkan. Pengujian terbatas pada akun milik peneliti sendiri atau dengan izin eksplisit pemilik akun."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Vulnerability disclosure policy of Mauritius Telecom Group for its public-facing websites, exposed APIs and mobile applications; report to securityreporting@telecom.mu. No bug bounty or hall of fame; MT acknowledges reports within 24 hours and aims to resolve issues within 90 days or less. Partners and employees are excluded from the policy.",
+      "id": "Kebijakan pengungkapan kerentanan Mauritius Telecom Group untuk situs web, API terbuka, dan aplikasi seluler yang menghadap publik; laporan dikirim ke securityreporting@telecom.mu. Tidak ada bug bounty atau hall of fame; MT mengonfirmasi laporan dalam 24 jam dan menargetkan penyelesaian dalam 90 hari atau kurang. Mitra dan karyawan tidak termasuk dalam cakupan kebijakan."
+    },
+    "program_type": "active"
   }
 ]

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3)
+**2 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (4)](#companies--platforms-4)
 
 ## National government (1)
 
@@ -13,7 +13,7 @@
 
 - [**CI-CERT / ANSSI**](https://signalement.anssi.gouv.ci/) (`cert.incidents@anssi.gouv.ci`, FR) - FIRST member, active alerts; signalement portal requires direct browser verification.
 
-## Companies & platforms (3)
+## Companies & platforms (4)
 
 - [**CLINIK Africa Responsible Disclosure**](https://clinik.africa/legal/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · FR/EN
   Health-tech company (ISOCELE SAS, RCCM Abidjan). Scope: clinik.africa and clinik.academy domains, public APIs, public pages, .well-known/security.txt, auth/KYC/payments/teleconsultation. 90-day maximum embargo before researcher may publish. PGP accepted. RFC 9116 compliant. No geographic restriction stated.
@@ -31,12 +31,13 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**JELOGO**](https://www.jelogo.net/securite.html) (FR) - Ack + updates; no testing authorization stated.
+- [**Tabora**](https://tabora.ci/) (`security@tabora.ci`, FR/EN) - Ivorian restaurant booking platform based in Abidjan. Its security page and RFC 9116 security.txt invite vulnerability reports to security@tabora.ci and promise that every report is read and answered. No safe harbor statement, recognition or reward is published.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

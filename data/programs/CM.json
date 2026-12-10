@@ -38,6 +38,47 @@
     }
   },
   {
+    "id": "cm-grace-technologie",
+    "name": "Grace Technologie",
+    "country_code": "CM",
+    "category": "company",
+    "official_url": "https://gracetechnologie.com/",
+    "policy_url": "https://gracetechnologie.com/security",
+    "contact_url": null,
+    "contact_email": "security@gracetechnologie.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "gracetechnologie.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "The responsible disclosure programme is described as open to accredited security researchers.",
+      "id": "Program pengungkapan bertanggung jawab disebut terbuka hanya bagi peneliti keamanan terakreditasi."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Technology company in Cameroon. Its security page describes a responsible disclosure programme with reports sent to security@gracetechnologie.com. No disclosure policy details, reward amounts or safe harbor statement are published.",
+      "id": "Perusahaan teknologi di Kamerun. Halaman keamanannya menjelaskan program pengungkapan bertanggung jawab dengan laporan dikirim ke security@gracetechnologie.com. Tidak ada rincian kebijakan divulgasi, nominal imbalan, atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "cm-otopcy",
     "name": "Otopcy",
     "country_code": "CM",

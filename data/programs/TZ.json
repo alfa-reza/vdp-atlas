@@ -1,5 +1,43 @@
 [
   {
+    "id": "tz-exim-bank-tanzania-security-txt",
+    "name": "Exim Bank Tanzania security.txt",
+    "country_code": "TZ",
+    "category": "company",
+    "official_url": "https://eximbank.co.tz/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@eximbank.co.tz",
+    "securitytxt_url": "https://eximbank.co.tz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "eximbank.co.tz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Minimal RFC 9116 security.txt on the bank's own domain: only a contact address (security@eximbank.co.tz), English as preferred language and the canonical URL. No policy page, safe harbor, reward or acknowledgement is offered.",
+      "id": "security.txt RFC 9116 minimal di domain bank: hanya alamat kontak (security@eximbank.co.tz), bahasa Inggris, dan URL kanonik. Tidak ada halaman kebijakan, safe harbor, hadiah, atau pengakuan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "tz-tz-cert",
     "name": "TZ-CERT",
     "country_code": "TZ",
@@ -35,6 +73,45 @@
       "en": "no recognition promised; incidents@tzcert.go.tz with \"Report Incident\" feature; passive-findings channel. Also publishes weekly honeypot reports on tzcert.go.tz.",
       "id": "tanpa pengakuan yang dijanjikan; incidents@tzcert.go.tz dengan fitur \"Report Incident\"; kanal temuan pasif. Juga menerbitkan laporan honeypot mingguan di tzcert.go.tz."
     }
+  },
+  {
+    "id": "tz-tz-fincert-report-incident",
+    "name": "TZ-FinCERT (Financial Sector CERT, Bank of Tanzania)",
+    "country_code": "TZ",
+    "category": "national_government",
+    "official_url": "https://tzfincert.bot.go.tz/",
+    "policy_url": null,
+    "contact_url": "https://tzfincert.bot.go.tz/",
+    "contact_email": "tz-fincert@bot.go.tz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tzfincert.bot.go.tz"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sectorial financial CERT hosted by the Bank of Tanzania and coordinated under TZ-CERT. Its site offers an incident report form (anonymous reporting allowed) and lists email tz-fincert@bot.go.tz and phone +255 26 2963182. The CERT services include receiving vulnerability information and vulnerability discovery. No safe harbor or reward statement appears on the site.",
+      "id": "CERT sektor keuangan yang dikelola Bank of Tanzania dan dikoordinasikan di bawah TZ-CERT. Situsnya menyediakan formulir pelaporan insiden (boleh anonim) serta email tz-fincert@bot.go.tz dan telepon +255 26 2963182. Layanannya mencakup penerimaan informasi kerentanan. Tidak ada pernyataan safe harbor atau hadiah di situs."
+    },
+    "program_type": "passive"
   },
   {
     "id": "tz-vodacom-tanzania-bug-bounty",

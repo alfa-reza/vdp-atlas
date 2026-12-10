@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **6 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (2)](#universities--institutions-2)
+**5 active VDPs/bounties** · **8 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (3)
 
@@ -29,7 +29,7 @@
 - [**Kwale County**](https://kwale.go.ke/.well-known/security.txt) (EN) - County contact.
 - [**NG-CDF Likoni**](https://likoni.cdf.go.ke/.well-known/security.txt) (`admin@likoni.cdf.go.ke`, EN) - Constituency development fund channel; passive findings only.
 
-## Companies & platforms (4)
+## Companies & platforms (6)
 
 - [**KVUC**](https://kvuc.ac.ke/security/report) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Opt-in credit; ack SLA ≤5 workdays (unproven); institution & program brand-new in 2026.
@@ -50,12 +50,14 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Diamond Trust Bank Responsible Disclosure**](https://dtbafrica.com/.well-known/security.txt) (`InternalSOC@dtbafrica.com`, EN/SW) - RFC 9116 security.txt on DTB Africa (group site, Kenya HQ) names the security contact InternalSOC@dtbafrica.com, a PGP key, a hall-of-fame page and a disclosure policy, with en and sw as preferred languages. The policy portal security.diamondtrustbank.co.ke is fronted by Cloudflare Access login, so the policy text could not be read: safe harbor, rewards and scope are unknown until DTB publishes an open policy page.
 - [**KENET-CERT (Kenya)**](https://www.kenet.or.ke/node/106) (`info@kenet.or.ke`, EN) - Education-network coordination channel (not open testing); portal https://cert.kenet.or.ke/; incidents reported via email/support portal/helpdesk.
+- [**TESPOK iCSIRT - Reporting a Security Breach/Incident**](https://www.tespok.co.ke/?page_id=6575) (`icsirt@tespok.co.ke`, EN) - Industry Computer Security Incident Response Team (iCSIRT) of TESPOK, the Kenyan technology service providers association. Security breaches are reported by email to icsirt@tespok.co.ke; the iCSIRT also offers vulnerability management, threat intelligence, information sharing and network monitoring. Services are framed around TESPOK members, and no safe harbor or payment is stated on the page.
 
 ## Universities & institutions (2)
 

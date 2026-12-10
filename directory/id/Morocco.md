@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (14)](#perusahaan--platform-14)
+**9 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (18)](#perusahaan--platform-18)
 
 ## Pemerintah pusat (2)
 
@@ -23,13 +23,21 @@
 
 - [**CARCS**](https://carcs.gov.ma/.well-known/security.txt) (`security@safe-hosting.net`) - Satu dari hanya 3 situs pemerintah Maroko (dari 195) dengan security.txt sendiri; kontaknya vendor hosting (security@safe-hosting.net); identitas institusi belum terkonfirmasi (dugaan kamar pertanian regional); temuan pasif saja.
 
-## Perusahaan & platform (14)
+## Perusahaan & platform (18)
 
 - [**delaware Morocco**](https://www.delaware.pro/en-ma/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Nama penemu dipublikasikan; respons 5 hari kerja berisi evaluasi + perkiraan resolusi; PGP tersedia; entitas Maroko grup konsultan IT (bukan Delaware, AS)
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "If you did follow the instructions as mentioned here above, we will not take any legal action against you in regard to the report,"
+
+  </details>
+
+- [**KaperX (Kaper Group SARL)**](https://kaperx.ma/) · `securite@kaperx.ma` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/FR/AR
+  Perusahaan layanan digital Maroko (Kaper Group, Casablanca) dengan kebijakan pengungkapan bertanggung jawab yang publik, security.txt sesuai RFC 9116, dan komitmen eksplisit untuk tidak menempuh jalur hukum bagi riset niat baik. Tidak ada bug bounty dan tidak ada pembayaran; peneliti dapat dicantumkan namanya.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We take no legal action against good-faith research that follows the rules on this page."
 
   </details>
 
@@ -48,6 +56,9 @@
   - **Kutipan safe harbor:** "Nous n'engagerons aucune action en justice contre vous à propos du signalement dès lors que vous respectez nos conditions."
 
   </details>
+
+- [**SecureWeb**](https://secureweb.ma/) · `report@secureweb.ma` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  Perusahaan keamanan web. Program Pengungkapan Kerentanannya mencakup secureweb.ma dan hack.secureweb.ma, dengan pelaporan lewat email report@secureweb.ma dan konfirmasi dalam dua hari kerja. Tidak ada imbalan uang; laporan yang valid dimaksudkan masuk Hall of Fame, tetapi URL pengakuan yang tercantum di security.txt mengembalikan HTTP 404 saat diperiksa.
 
 - [**Sentinel Studio**](https://www.sentinelstudio.ma/security-policy) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   Security Acknowledgments untuk setiap laporan valid; ack 48 jam.
@@ -81,7 +92,7 @@
 
   </details>
 
-### Kontak pelaporan pasif (7)
+### Kontak pelaporan pasif (9)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -93,6 +104,8 @@
 - [**Hisab.ma**](https://hisab.ma/en/security) (`contact@hisab.ma`, EN) - Founder membaca dan membalas laporan sendiri (contact@hisab.ma); platform e-invoicing; mulai dari temuan pasif.
 - [**KFC (kfc.ma)**](https://www.kfc.ma/security) (EN) - Halaman ini menjelaskan produk pengambilan keputusan/engineering asinkron, bukan jaringan restoran. Target konfirmasi 72 jam; tanpa cakupan, SLA, atau perlindungan hukum. Detail kontak RFC 9116 dirujuk. Pasif saja.
 - [**Sahha.ma**](https://sahha.ma/en/securite) (FR/EN) - Ack 48 jam, minta 90 hari sebelum disclosure; scope *.sahha.ma; ⚠️ data kesehatan; akun sendiri saja, jangan sentuh data pasien lain.
+- [**Tractis**](https://tractis.ma/) (`support@tractis.ma`, FR/AR/EN) - Platform SaaS pengadaan publik Maroko. security.txt sesuai RFC 9116 mencantumkan support@tractis.ma sebagai kontak pelaporan privat dan mengarah ke halaman keamanan serta perlindungan data; berkas itu menyatakan belum ada bug bounty saat ini dan meminta pelapor memberi waktu perbaikan sebelum pengungkapan publik.
+- [**VEXT-CERT (Vext Labs / Best Partner SARL)**](https://vext.ma/) (`cert@vext.ma`, FR/EN/ES/AR/PT) - Penyedia keamanan siber Maroko dan CSIRT swasta di Casablanca. security.txt sesuai RFC 9116 mencantumkan cert@vext.ma, security@vext.ma, dan abdel@vext.ma beserta kunci PGP, dan dokumen RFC 2350-nya menjelaskan kebijakan pengungkapan terkoordinasi dengan tenggat perbaikan 90 hari. Tidak ada pernyataan safe harbor atau imbalan yang dipublikasikan.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

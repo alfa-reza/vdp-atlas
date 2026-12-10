@@ -1,5 +1,44 @@
 [
   {
+    "id": "tn-cert-bourse-bvmt",
+    "name": "CERT-Bourse (Bourse de Tunis / BVMT)",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://www.cert-bourse.tn/",
+    "policy_url": "https://www.cert-bourse.tn/fr/RFC2350_CERT-Bourse_vf.pdf",
+    "contact_url": "https://www.cert-bourse.tn/",
+    "contact_email": "cert@bvmt.com.tn",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.cert-bourse.tn/cle-pgp.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert-bourse.tn"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Computer security incident response team of the Tunis Stock Exchange (BVMT). It publishes incident coordination contacts, a PGP key and an RFC 2350 description; the displayed email is cert@bvmt.com.tn, with cert@bourse.tn as alias. No safe harbor or reward terms are published.",
+      "id": "Tim tanggap insiden keamanan komputer Bursa Efek Tunis (BVMT). Tim ini mempublikasikan kontak koordinasi insiden, kunci PGP, dan deskripsi RFC 2350; email yang ditampilkan adalah cert@bvmt.com.tn dengan alias cert@bourse.tn. Tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "tn-go2-tn",
     "name": "go2.tn",
     "country_code": "TN",
@@ -75,6 +114,83 @@
     }
   },
   {
+    "id": "tn-iid-international-information-developments",
+    "name": "IID (International Information Developments)",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://www.iid.tn/",
+    "policy_url": "https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites.html",
+    "contact_url": "https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites/formulaire.html",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iid.tn"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tunisian technology subsidiary of Euro-Information (Crédit Mutuel group). It publishes a vulnerability disclosure policy with a dedicated declaration form handled by the CERT CM-EI. The policy states that no remuneration is provided and that vulnerabilities will not be published.",
+      "id": "Anak perusahaan teknologi asal Tunisia dari Euro-Information (grup Crédit Mutuel). Perusahaan ini menerbitkan kebijakan pengungkapan kerentanan dengan formulir deklarasi khusus yang ditangani oleh CERT CM-EI. Kebijakan menyebutkan tidak ada imbalan dan kerentanan tidak akan dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "tn-itberg",
+    "name": "ITBerg",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://itberg.tn/",
+    "policy_url": "https://itberg.tn/signaler-une-faille",
+    "contact_url": null,
+    "contact_email": "contact@itberg.tn",
+    "securitytxt_url": "https://itberg.tn/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "itberg.tn"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Si vous agissez de bonne foi et respectez ces règles, nous considérons votre recherche comme autorisée et n’engagerons pas de poursuites contre vous.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Tunisian AI and software company. Its responsible disclosure page and RFC 9116 security.txt ask for reports by email to contact@itberg.tn with [Securite] in the subject, and commit to acknowledging within 3 business days, a first assessment within 10 business days, and public thanks if the reporter wishes. No safe harbor statement or payment is published.",
+      "id": "Perusahaan AI dan perangkat lunak Tunisia. Halaman pengungkapan bertanggung jawab dan security.txt sesuai RFC 9116 meminta laporan lewat email ke contact@itberg.tn dengan kata [Securite] pada subjek, dan berjanji mengonfirmasi dalam 3 hari kerja, penilaian awal dalam 10 hari kerja, serta ucapan terima kasih publik jika pelapor menginginkannya. Tidak ada pernyataan safe harbor atau pembayaran yang dipublikasikan."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "tn-jortia",
     "name": "JORTIA",
     "country_code": "TN",
@@ -111,6 +227,43 @@
       "en": "Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing.",
       "id": "Pengakuan belum terverifikasi; konfirmasi 72 jam per cuplikan indeks; halaman kebijakan dirender JS; verifikasi langsung sebelum pengujian apa pun."
     }
+  },
+  {
+    "id": "tn-keystone-csirt-tn",
+    "name": "Keystone (CSIRT.TN)",
+    "country_code": "TN",
+    "category": "company",
+    "official_url": "https://csirt.tn/",
+    "policy_url": null,
+    "contact_url": "https://csirt.tn/report-incident",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.tn"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Private Tunisian cybersecurity company, listed by AfricaCERT as CSIRT.TN (Private). Its official site offers a public incident report form for triage and containment. No vulnerability disclosure policy, safe harbor statement or reward is published.",
+      "id": "Perusahaan keamanan siber swasta Tunisia, terdaftar di AfricaCERT sebagai CSIRT.TN (Private). Situs resminya menyediakan formulir pelaporan insiden publik untuk triase dan penanganan awal. Tidak ada kebijakan divulgasi kerentanan, pernyataan safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "tn-mynthism",
@@ -299,5 +452,83 @@
       "en": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated.",
       "id": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated."
     }
+  },
+  {
+    "id": "tn-tunisian-financialcert",
+    "name": "Tunisian FinancialCERT (CERT Bancaire)",
+    "country_code": "TN",
+    "category": "national_government",
+    "official_url": "https://www.financialcert.tn/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "incident@financialcert.tn",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.financialcert.tn/pgp-public-key-block-2/",
+    "hall_of_fame_url": null,
+    "domains": [
+      "financialcert.tn"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sectoral CERT for the Tunisian banking and financial sector, a FIRST member. Its published PGP key names the incident address incident@financialcert.tn; the contact form is restricted to members. No safe harbor or reward statement was found.",
+      "id": "CERT sektoral untuk sektor perbankan dan keuangan Tunisia, anggota FIRST. Kunci PGP yang dipublikasikan mencantumkan alamat insiden incident@financialcert.tn; formulir kontaknya khusus anggota. Tidak ditemukan pernyataan safe harbor atau imbalan."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "tn-universite-virtuelle-de-tunis",
+    "name": "Université Virtuelle de Tunis",
+    "country_code": "TN",
+    "category": "university",
+    "official_url": "https://www.uvt.rnu.tn/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "aymen.jabeur@uvt.tn",
+    "securitytxt_url": "https://www.uvt.rnu.tn/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uvt.rnu.tn"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Université Virtuelle de Tunis publishes an RFC 9116 security.txt with a contact address for security reports. No policy page or safe harbor statement is published.",
+      "id": "Université Virtuelle de Tunis menerbitkan security.txt sesuai RFC 9116 dengan alamat kontak untuk laporan keamanan. Tidak ada halaman kebijakan atau pernyataan safe harbor yang dipublikasikan."
+    },
+    "program_type": "passive"
   }
 ]

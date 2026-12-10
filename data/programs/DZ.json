@@ -189,5 +189,44 @@
       "en": "University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive. Additional official link: (security.txt: https://research.univ-eloued.dz/.well-known/security.txt)",
       "id": "University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive."
     }
+  },
+  {
+    "id": "dz-universite-ferhat-abbas-setif-1",
+    "name": "Université Ferhat Abbas Sétif 1",
+    "country_code": "DZ",
+    "category": "university",
+    "official_url": "https://www.univ-setif.dz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "djellal@univ-setif.dz",
+    "securitytxt_url": "https://www.univ-setif.dz/.well-known/security.txt",
+    "pgp_key_url": "https://www.univ-setif.dz/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "univ-setif.dz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Université Ferhat Abbas Sétif 1 publishes an RFC 9116 security.txt with a contact address and a PGP key. The file contains no disclosure policy, scope or safe harbor statement.",
+      "id": "Université Ferhat Abbas Sétif 1 menerbitkan security.txt sesuai RFC 9116 yang memuat alamat kontak dan kunci PGP. Berkas ini tidak memuat kebijakan divulgasi, cakupan, atau pernyataan safe harbor."
+    },
+    "program_type": "passive"
   }
 ]

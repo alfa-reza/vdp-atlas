@@ -72,5 +72,82 @@
       "en": "no recognition promised; passive-findings channel; csirt@knust.edu.gh verified; on-site systems only; ⚠️ Ghana sector sensitive after Nov-Dec 2026 university portal attack; passive only",
       "id": "tanpa pengakuan terjanji; kanal temuan pasif; csirt@knust.edu.gh terverifikasi; hanya sistem on-site; ⚠️ sektor Ghana sensitif pasca-serangan portal universitas Nov-Des 2026; pasif saja"
     }
+  },
+  {
+    "id": "gh-nca-cert",
+    "name": "NCA-CERT (National Communications Authority Computer Emergency Response Team)",
+    "country_code": "GH",
+    "category": "national_government",
+    "official_url": "https://nca-cert.org.gh/",
+    "policy_url": null,
+    "contact_url": "https://nca-cert.org.gh/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nca-cert.org.gh",
+      "nca.org.gh"
+    ],
+    "channels": [
+      "portal",
+      "cert"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Sectoral CERT for Ghana's communications industry, set up by the National Communications Authority (NCA) and part of the CERT-GH ecosystem. Its own site resolved but was unreachable from this research environment (no route to host); existence is confirmed by the NCA's official page https://nca.org.gh/nca-cert/. No safe-harbor text could be read.",
+      "id": "CERT sektoral untuk industri komunikasi Ghana, didirikan oleh Otoritas Komunikasi Nasional (NCA) dan bagian dari ekosistem CERT-GH. Situsnya dapat diresolusi tetapi tidak dapat dijangkau dari lingkungan penelitian ini (tidak ada rute ke host); keberadaannya dikonfirmasi oleh halaman resmi NCA https://nca.org.gh/nca-cert/. Tidak ada teks safe harbor yang dapat dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "gh-nita",
+    "name": "National Information Technology Agency (NITA)",
+    "country_code": "GH",
+    "category": "national_government",
+    "official_url": "https://nita.gov.gh/",
+    "policy_url": "https://nita.gov.gh/information-security-policy",
+    "contact_url": null,
+    "contact_email": "info@nita.gov.gh",
+    "securitytxt_url": "https://nita.gov.gh/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nita.gov.gh"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ghana's government ICT agency. Its RFC 9116 security.txt lists info@nita.gov.gh as contact and points to the Information Security Policy (ISMS aligned with ISO/IEC 27001). The policy page contains no safe-harbor statement.",
+      "id": "Badan TIK pemerintah Ghana. security.txt (RFC 9116) miliknya mencantumkan info@nita.gov.gh sebagai kontak dan menunjuk ke Kebijakan Keamanan Informasi (ISMS yang selaras dengan ISO/IEC 27001). Halaman kebijakan tersebut tidak memuat pernyataan safe harbor."
+    },
+    "program_type": "passive"
   }
 ]

@@ -37,6 +37,46 @@
     }
   },
   {
+    "id": "et-commercial-bank-of-ethiopia-vulnerability-disclosure",
+    "name": "Commercial Bank of Ethiopia Vulnerability Disclosure",
+    "country_code": "ET",
+    "category": "company",
+    "official_url": "https://combanketh.et/",
+    "policy_url": "https://combanketh.et/Security_Vulnerability_Disclosure_Standard_Procedure.pdf",
+    "contact_url": null,
+    "contact_email": "cybersecurity@cbe.com.et",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "combanketh.et",
+      "cbe.com.et",
+      "cbeib.com.et",
+      "cbebirr.com.et"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-published vulnerability disclosure procedure of Ethiopia's largest state-owned bank, first issued 25 March 2023. Scope covers *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, mobile applications and desktops. Reports go to cybersecurity@cbe.com.et (informationsecurity@cbe.com.et is also listed); researchers are asked to wait at least 120 working days before public disclosure. No rewards or recognition are offered. The policy PDF was unreachable during final verification on 2026-12-10, so the safe-harbor status is recorded as unknown.",
+      "id": "Prosedur pengungkapan kerentanan yang diterbitkan sendiri oleh bank milik negara terbesar di Ethiopia, pertama terbit 25 Maret 2023. Cakupannya meliputi *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, aplikasi seluler, dan desktop. Laporan dikirim ke cybersecurity@cbe.com.et (informationsecurity@cbe.com.et juga tercantum); peneliti diminta menunggu setidaknya 120 hari kerja sebelum mengungkapkan ke publik. Tidak ada hadiah maupun pengakuan. PDF kebijakan tidak dapat dijangkau saat verifikasi akhir pada 2026-12-10, jadi status safe harbor dicatat sebagai unknown."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "et-ethio-cert-insa",
     "name": "ETHIO-CERT / INSA",
     "country_code": "ET",

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**10 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10) · [Universities & institutions (2)](#universities--institutions-2)
+**12 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (14)](#companies--platforms-14) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (1)
 
@@ -22,7 +22,7 @@
 
 - [**Ndlambe Local Municipality**](https://ndlambe.gov.za/.well-known/security.txt) (EN) - Security contact.
 
-## Companies & platforms (10)
+## Companies & platforms (14)
 
 - [**Capitec Vulnerability Disclosure Policy**](https://www.capitecbank.co.za/globalassets/pages/documents-library/vulnerability-disclosure.pdf) · **Safe harbor:** None · EN
   Bank VDP PDF on Capitec's own domain. Rules: act in good faith, do not exfiltrate data, no social engineering, no automated scanners, stop after the first finding and request permission to continue. Capitec commits to investigate, patch and keep the reporter updated. No geographic restriction stated.
@@ -34,6 +34,9 @@
   - **Safe harbor quote:** "Electrum will not engage in legal action against security researchers or individuals who:"
 
   </details>
+
+- [**Hozit Responsible Vulnerability Disclosure**](https://www.hozit.co.za/) · `security@hozit.co.za` · **Safe harbor:** None · EN
+  Hozit Domain Hosting in Sandton publishes a responsible vulnerability disclosure policy with testing guidelines, prohibited activities and an email intake at security@hozit.co.za. A security.txt points to the policy. The policy sets conditions for research and does not grant a legal safe harbour; it explicitly does not authorise unlawful access.
 
 - [**Kief Skole**](https://app.kiefskole.co.za/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · **Reward:** Swag / points · EN
   HoF + letter of appreciation + premium account; ⚠️ child data; stop at minimal proof.
@@ -67,6 +70,14 @@
 
   </details>
 
+- [**Penlabs Responsible Disclosure**](https://penlabs.co.za/) · `security@penlabs.co.za` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  South African security company Penlabs publishes a responsible disclosure policy for its own website and systems. Reports go by email to security@penlabs.co.za, with acknowledgement targeted within 3 business days. No monetary rewards; credit is offered with permission. The published text still contains a few template placeholders, but the safe harbour section is explicit. The policy mentions a security.txt, which could not be read from outside.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you make a good-faith effort to comply with this policy during your research, we will consider your research authorised, we'll work with you to understand and resolve the issue quickly, and we will not pursue or recommend legal action against you in connection with it."
+
+  </details>
+
 - [**skillSYMS**](https://skillsyms.com/legal/security) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame, Letter · EN
   Hall of Fame + letter of appreciation on request; ack 24h.
   <details><summary>Safe harbor quote</summary>
@@ -81,12 +92,14 @@
 - [**Take A Lot**](https://www.takealot.com/help/responsible-disclosure-policy) · `security@takealot.com` · **Safe harbor:** Unknown
   South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
 
-### Passive reporting channels (1)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Bob Shop (bidorbuy) Vulnerability Disclosure**](https://www.bobshop.co.za) (`tech+vulnerability@bobshop.co.za`, EN) - Bob Shop (formerly bidorbuy), a South African marketplace run by Bob Group. The security.txt served at bidorbuy.co.za names tech+vulnerability@bobshop.co.za, a PGP key and a vulnerability disclosure policy on bobshop.co.za; the policy page sits behind a bot wall, so safe harbor could not be read.
 - [**SANReN CSIRT / TENET (South Africa)**](https://csirt.sanren.ac.za/) (`csirt@sanren.ac.za`, EN) - Education-network coordination channel (not open testing); RFC 2350 at https://csirt.ac.za/rfc_2350/ (charter v2.4, updated 2026-04-20); csirt@sanren.ac.za for proactive matters, csirt@tenet.ac.za for incident response; the previously noted expired-2024 security.txt is superseded by the active CSIRT site.
+- [**Yoco**](https://www.yoco.com/) (`security-tracker@yoco.com`, EN) - Yoco is a South African card payments company. Its RFC 9116 security.txt lists security-tracker@yoco.com and an OpenPGP key at /.well-known/pgp-key.txt. No policy page, scope or safe harbour statement is published in the file.
 
 ## Universities & institutions (2)
 

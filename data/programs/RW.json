@@ -37,6 +37,44 @@
     }
   },
   {
+    "id": "rw-mtn-rwanda-security-txt",
+    "name": "MTN Rwanda security.txt",
+    "country_code": "RW",
+    "category": "company",
+    "official_url": "https://www.mtn.co.rw/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "InformationSecurity.RW@mtn.com",
+    "securitytxt_url": "https://www.mtn.co.rw/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mtn.co.rw"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "RFC 9116 security.txt on MTN Rwanda's canonical host; contacts are InformationSecurity.RW@mtn.com and hubert.kwizera@mtn.com. The MTN Group HackerOne program is listed separately in GLOBAL; this entry records the Rwanda subsidiary's own channel. No policy, safe harbor or reward is stated.",
+      "id": "security.txt RFC 9116 di host kanonik MTN Rwanda; kontaknya InformationSecurity.RW@mtn.com dan hubert.kwizera@mtn.com. Program HackerOne MTN Group tercatat terpisah di GLOBAL; entri ini mencatat kanal anak perusahaan Rwanda. Tidak ada kebijakan, safe harbor, atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "rw-rw-csirt",
     "name": "Rw-CSIRT",
     "country_code": "RW",

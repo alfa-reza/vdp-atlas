@@ -1,5 +1,80 @@
 [
   {
+    "id": "zw-cliffsecurity",
+    "name": "Cliff Security Responsible Disclosure",
+    "country_code": "ZW",
+    "category": "company",
+    "official_url": "https://www.cliffsecurity.net/",
+    "policy_url": "https://www.cliffsecurity.net/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "info@cliffsecurity.co.zw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cliffsecurity.net",
+      "cliffsecurity.co.zw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Cliff Security, a Harare-based security company, publishes a coordinated disclosure page for cliffsecurity.net and its Sentinel360 platform. Reports go to info@cliffsecurity.co.zw with the subject Security report. The live page promises acknowledgement and updates, states no paid bug bounty, and contains no safe harbour statement.",
+      "id": "Cliff Security, perusahaan keamanan berbasis di Harare, menerbitkan halaman pengungkapan terkoordinasi untuk cliffsecurity.net dan platform Sentinel360. Laporan dikirim ke info@cliffsecurity.co.zw dengan subjek Security report. Halaman yang terbit menjanjikan konfirmasi dan pembaruan, menyatakan tidak ada bug bounty berbayar, dan tidak memuat pernyataan safe harbour."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "zw-erudyt",
+    "name": "Erudyt Responsible Disclosure",
+    "country_code": "ZW",
+    "category": "company",
+    "official_url": "https://www.erudyt.co.zw/",
+    "policy_url": "https://security.erudyt.co.zw/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@erudyt.co.zw",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "erudyt.co.zw"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "When you act in good faith and follow these rules, we regard your research as authorised, will work with you to understand and resolve the issue and will not pursue action against you.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Erudyt, a Zimbabwean school management and protected-books platform, publishes a responsible disclosure policy at security.erudyt.co.zw. Reports go to security@erudyt.co.zw, with acknowledgement within 3 working days. The policy offers an explicit safe harbour, pays no cash rewards and thanks reporters by name. Several template placeholders remain in the published text.",
+      "id": "Erudyt, platform manajemen sekolah dan buku terlindungi asal Zimbabwe, menerbitkan kebijakan pengungkapan yang bertanggung jawab di security.erudyt.co.zw. Laporan dikirim ke security@erudyt.co.zw, dengan konfirmasi dalam 3 hari kerja. Kebijakan memberi safe harbour eksplisit, tidak membayar hadiah uang, dan mencantumkan nama pelapor sebagai ucapan terima kasih. Beberapa placeholder templat masih tersisa di teks yang terbit."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "zw-zorithal",
     "name": "Zorithal",
     "country_code": "ZW",

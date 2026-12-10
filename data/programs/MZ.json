@@ -1,5 +1,45 @@
 [
   {
+    "id": "mz-cert-mz",
+    "name": "CERT-MZ",
+    "country_code": "MZ",
+    "category": "national_government",
+    "official_url": "https://cert.mz/",
+    "policy_url": "https://cert.mz/rfc2350",
+    "contact_url": "https://cert.mz/incidente",
+    "contact_email": "incident@cert.mz",
+    "securitytxt_url": "https://cert.mz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.mz"
+    ],
+    "channels": [
+      "email",
+      "portal",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only.",
+      "id": "CERT-MZ adalah CSIRT nasional independen di Maputo, Mozambik, dengan profil RFC 2350 dan halaman insiden berbahasa Portugis yang secara eksplisit menerima laporan kerentanan pada sistem di Mozambik. Laporan dikirim ke incident@cert.mz dan ditangani secara rahasia pada jam kerja. Tidak ada otorisasi pengujian; tim ini hanya berperan sebagai penasihat dan koordinator."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "mz-csirt-gov",
     "name": "CSIRT.GOV",
     "country_code": "MZ",

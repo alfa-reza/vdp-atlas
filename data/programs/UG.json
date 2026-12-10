@@ -74,6 +74,44 @@
     }
   },
   {
+    "id": "ug-mtn-uganda-security-txt",
+    "name": "MTN Uganda security.txt",
+    "country_code": "UG",
+    "category": "company",
+    "official_url": "https://www.mtn.co.ug/.well-known/security.txt",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "ITSSSecurity.UG@mtn.com",
+    "securitytxt_url": "https://www.mtn.co.ug/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mtn.co.ug"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Local RFC 9116 security.txt headed 'MTN Secure Vulnerability Disclosure'; contacts are cybersecurity@mtn.com (group) and ITSSSecurity.UG@mtn.com (Uganda). The MTN Group HackerOne program is already listed separately in GLOBAL; this entry records the Uganda subsidiary's own domain-level channel. No policy, safe harbor or reward is stated.",
+      "id": "security.txt RFC 9116 lokal berjudul 'MTN Secure Vulnerability Disclosure'; kontaknya cybersecurity@mtn.com (grup) dan ITSSSecurity.UG@mtn.com (Uganda). Program HackerOne MTN Group sudah tercatat terpisah di GLOBAL; entri ini mencatat kanal domain milik anak perusahaan Uganda. Tidak ada kebijakan, safe harbor, atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "ug-renu-cert-uganda",
     "name": "RENU-CERT (Uganda)",
     "country_code": "UG",

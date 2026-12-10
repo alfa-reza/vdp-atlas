@@ -148,6 +148,44 @@
     }
   },
   {
+    "id": "ng-jiji",
+    "name": "Jiji Vulnerability Disclosure",
+    "country_code": "NG",
+    "category": "company",
+    "official_url": "https://jiji.ng",
+    "policy_url": "https://jiji.ng/vdp.txt",
+    "contact_url": null,
+    "contact_email": "security@jijiafrica.com",
+    "securitytxt_url": "https://jiji.ng/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "jiji.ng"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read.",
+      "id": "Marketplace Jiji di Nigeria. security.txt mencantumkan security@jijiafrica.com dan kebijakan pengungkapan kerentanan di jiji.ng/vdp.txt; kebijakan tersebut terlindung tantangan Cloudflare sehingga teks dan safe harbor-nya tidak dapat dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "ng-jumia-group-security-vulnerability-disclosure",
     "name": "Jumia Group Security Vulnerability Disclosure",
     "country_code": "NG",
@@ -183,6 +221,46 @@
       "en": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated.",
       "id": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated."
     }
+  },
+  {
+    "id": "ng-kuda",
+    "name": "Kuda Microfinance Bank",
+    "country_code": "NG",
+    "category": "company",
+    "official_url": "https://www.kuda.com/",
+    "policy_url": "https://www.kuda.com/policies/",
+    "contact_url": null,
+    "contact_email": "disclosure@kuda.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kuda.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not take legal action against you concerning the report, provided you have strictly adhered to the Rules of Engagement and this responsible disclosure policy",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "No guaranteed bug bounty program. Any reward or recognition is at Kuda's sole discretion, based on severity, report quality and impact.",
+      "id": "Tidak ada program bug bounty yang dijamin. Setiap hadiah atau pengakuan diberikan sepenuhnya atas kebijaksanaan Kuda, berdasarkan tingkat keparahan, kualitas laporan, dan dampaknya."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public vulnerability disclosure policy published in the Policies page: report to disclosure@kuda.com, scope *.kuda.com, strict non-disclosure (public disclosure never permitted, even after resolution), discretionary rewards.",
+      "id": "Kebijakan pengungkapan kerentanan publik di halaman Policies: laporkan ke disclosure@kuda.com, cakupan *.kuda.com, non-disklosur ketat (pengungkapan publik tidak pernah diizinkan, bahkan setelah selesai), hadiah bersifat diskresioner."
+    },
+    "program_type": "active"
   },
   {
     "id": "ng-moniepoint-vulnerability-disclosure-policy",
@@ -222,6 +300,47 @@
     }
   },
   {
+    "id": "ng-ncc-csirt",
+    "name": "NCC-CSIRT (Nigerian Communications Commission Computer Security Incident Response Team)",
+    "country_code": "NG",
+    "category": "national_government",
+    "official_url": "https://csirt.ncc.gov.ng/",
+    "policy_url": "https://csirt.ncc.gov.ng/index.php/resources/rfc",
+    "contact_url": "https://csirt.ncc.gov.ng/vulnerability-report-form",
+    "contact_email": "incident@csirt.ncc.gov.ng",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://csirt.ncc.gov.ng/index.php/resources/rfc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.ncc.gov.ng",
+      "ncc.gov.ng"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "portal",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, incident@csirt.ncc.gov.ng, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement.",
+      "id": "CSIRT sektor telekomunikasi dari Komisi Komunikasi Nigeria. Saluran publik: formulir laporan insiden, formulir laporan kerentanan, incident@csirt.ncc.gov.ng, +234-9-624-4000 (saluran insiden), dan kunci PGP yang dipublikasikan. Halaman yang dibaca tidak memuat pernyataan safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "ng-ngcert-vulnerability-report",
     "name": "ngCERT Vulnerability Report",
     "country_code": "NG",
@@ -258,5 +377,85 @@
       "en": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)",
       "id": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499."
     }
+  },
+  {
+    "id": "ng-nitda-cerrt",
+    "name": "NITDA-CERRT (Computer Emergency Readiness and Response Team)",
+    "country_code": "NG",
+    "category": "national_government",
+    "official_url": "https://cerrt.nitda.gov.ng/",
+    "policy_url": null,
+    "contact_url": "https://cerrt.nitda.gov.ng/contact/",
+    "contact_email": "cerrt@nitda.gov.ng",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://cerrt.nitda.gov.ng/wp-content/uploads/2026/03/NITDA-CERRT-PGP-PUBLIC-KEY-1.pdf",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cerrt.nitda.gov.ng",
+      "nitda.gov.ng"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "portal",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read.",
+      "id": "CERT sektor pemerintah milik NITDA untuk institusi publik federal. Menyediakan hotline insiden 24/7 (+234 817 877 4580), formulir laporan insiden publik untuk phishing, malware, ransomware, akses tidak sah, kebocoran data, dan defacement, serta kunci PGP. Tidak ada pernyataan safe harbor publik di halaman yang dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "ng-whitehat-ng",
+    "name": "WhiteHat NG",
+    "country_code": "NG",
+    "category": "company",
+    "official_url": "https://whitehat.ng/",
+    "policy_url": "https://whitehat.ng/vdp/report/",
+    "contact_url": "https://whitehat.ng/contact/?type=vulnerability",
+    "contact_email": "cert@projectwhitehat.ng",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "whitehat.ng"
+    ],
+    "channels": [
+      "form",
+      "email",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Community CERT/ISAC for Nigeria's cyberspace with a public coordinated vulnerability disclosure program. Accepts reports affecting Nigerian government, critical infrastructure and partner organizations; valid reports may be acknowledged in advisories with permission. Partners with ngCERT and the Nigeria Police National Cyber Crime Center.",
+      "id": "CERT/ISAC komunitas untuk ruang siber Nigeria dengan program pengungkapan kerentanan terkoordinasi yang publik. Menerima laporan yang berdampak pada pemerintah Nigeria, infrastruktur kritis, dan organisasi mitra; laporan valid dapat diakui di advisory dengan izin. Bermitra dengan ngCERT dan Pusat Kejahatan Siber Nasional Kepolisian Nigeria."
+    },
+    "program_type": "passive"
   }
 ]

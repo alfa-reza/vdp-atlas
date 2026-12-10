@@ -480,6 +480,12 @@
     "name_id": "Kamboja"
   },
   {
+    "country_code": "KM",
+    "slug": "Comoros",
+    "name_en": "Comoros",
+    "name_id": "Komoro"
+  },
+  {
     "country_code": "KR",
     "slug": "South-Korea",
     "name_en": "South Korea",

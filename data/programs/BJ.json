@@ -72,5 +72,44 @@
       "en": "no recognition promised; 24/7, bjcsirt@asin.bj, PGP available; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; 24/7, bjcsirt@asin.bj, PGP tersedia; kanal temuan pasif"
     }
+  },
+  {
+    "id": "bj-iservices-csirt",
+    "name": "Iservices CSIRT (Iservices Systems SAS)",
+    "country_code": "BJ",
+    "category": "company",
+    "official_url": "https://iservices.africa/csirt",
+    "policy_url": "https://iservices.africa/csirt-rfc2350",
+    "contact_url": "https://iservices.africa/csirt/incident-report",
+    "contact_email": "csirt@iservices.africa",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "iservices.africa"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT of Iservices Systems SAS, a cybersecurity company in Cotonou, listed by AfricaCERT. It publishes an RFC 2350 mandate, a 24/7 contact (csirt@iservices.africa, incident@iservices.africa, phone) and an online incident form that includes a 'Vulnerability discovered' type. No safe harbor statement or reward is published.",
+      "id": "CSIRT milik Iservices Systems SAS, perusahaan keamanan siber di Cotonou, yang terdaftar di AfricaCERT. Lembaga ini menerbitkan mandat RFC 2350, kontak 24/7 (csirt@iservices.africa, incident@iservices.africa, telepon), dan formulir insiden daring yang mencakup jenis 'Vulnerability discovered'. Tidak ada pernyataan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   }
 ]

@@ -1,5 +1,44 @@
 [
   {
+    "id": "za-bob-shop-bidorbuy",
+    "name": "Bob Shop (bidorbuy) Vulnerability Disclosure",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://www.bobshop.co.za",
+    "policy_url": "https://www.bobshop.co.za/help/6743/Vulnerability-Disclosure",
+    "contact_url": null,
+    "contact_email": "tech+vulnerability@bobshop.co.za",
+    "securitytxt_url": "https://bidorbuy.co.za/.well-known/security.txt",
+    "pgp_key_url": "https://www.bobshop.co.za/bobshop-gpg-public-key.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "bobshop.co.za",
+      "bidorbuy.co.za"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bob Shop (formerly bidorbuy), a South African marketplace run by Bob Group. The security.txt served at bidorbuy.co.za names tech+vulnerability@bobshop.co.za, a PGP key and a vulnerability disclosure policy on bobshop.co.za; the policy page sits behind a bot wall, so safe harbor could not be read.",
+      "id": "Bob Shop (dahulu bidorbuy), marketplace Afrika Selatan yang dikelola Bob Group. security.txt di bidorbuy.co.za mencantumkan tech+vulnerability@bobshop.co.za, kunci PGP, dan kebijakan pengungkapan kerentanan di bobshop.co.za; halaman kebijakan terlindung dari bot sehingga safe harbor tidak dapat dibaca."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "za-capitec-vulnerability-disclosure-policy",
     "name": "Capitec Vulnerability Disclosure Policy",
     "country_code": "ZA",
@@ -110,6 +149,44 @@
       "en": "recognition unstated; request credit explicitly (full policy PDF unread); public payment-tech surface; customer-device testing needs customer permission; very low competition",
       "id": "pengakuan tidak dinyatakan; minta kredit eksplisit (PDF kebijakan penuh belum dibaca); permukaan teknologi pembayaran publik; pengujian perangkat pelanggan butuh izin pelanggan; kompetisi sangat rendah"
     }
+  },
+  {
+    "id": "za-hozit",
+    "name": "Hozit Responsible Vulnerability Disclosure",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://www.hozit.co.za/",
+    "policy_url": "https://www.hozit.co.za/responsible-disclosure.php",
+    "contact_url": null,
+    "contact_email": "security@hozit.co.za",
+    "securitytxt_url": "https://www.hozit.co.za/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hozit.co.za"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Hozit Domain Hosting in Sandton publishes a responsible vulnerability disclosure policy with testing guidelines, prohibited activities and an email intake at security@hozit.co.za. A security.txt points to the policy. The policy sets conditions for research and does not grant a legal safe harbour; it explicitly does not authorise unlawful access.",
+      "id": "Hozit Domain Hosting di Sandton menerbitkan kebijakan pengungkapan kerentanan yang bertanggung jawab dengan panduan pengujian, aktivitas terlarang, dan kanal email security@hozit.co.za. security.txt mengarah ke kebijakan tersebut. Kebijakan ini menetapkan syarat riset dan tidak memberikan safe harbour hukum; akses tidak sah secara tegas tidak diotorisasi."
+    },
+    "program_type": "active"
   },
   {
     "id": "za-kief-skole",
@@ -299,6 +376,43 @@
     }
   },
   {
+    "id": "za-penlabs",
+    "name": "Penlabs Responsible Disclosure",
+    "country_code": "ZA",
+    "category": "company",
+    "official_url": "https://penlabs.co.za/",
+    "policy_url": "https://penlabs.co.za/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "security@penlabs.co.za",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "penlabs.co.za"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you make a good-faith effort to comply with this policy during your research, we will consider your research authorised, we'll work with you to understand and resolve the issue quickly, and we will not pursue or recommend legal action against you in connection with it.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "South African security company Penlabs publishes a responsible disclosure policy for its own website and systems. Reports go by email to security@penlabs.co.za, with acknowledgement targeted within 3 business days. No monetary rewards; credit is offered with permission. The published text still contains a few template placeholders, but the safe harbour section is explicit. The policy mentions a security.txt, which could not be read from outside.",
+      "id": "Perusahaan keamanan Afrika Selatan Penlabs menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs dan sistemnya sendiri. Laporan dikirim lewat email ke security@penlabs.co.za, dengan target konfirmasi 3 hari kerja. Tidak ada hadiah uang; kredit diberikan dengan izin. Teks yang terbit masih memuat beberapa placeholder templat, tetapi bagian safe harbour-nya eksplisit. Kebijakan menyebut adanya security.txt, yang tidak dapat dibaca dari luar."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "za-sanren-csirt-tenet-south-africa",
     "name": "SANReN CSIRT / TENET (South Africa)",
     "country_code": "ZA",
@@ -412,6 +526,43 @@
     }
   },
   {
+    "id": "za-take-a-lot",
+    "name": "Take A Lot",
+    "country_code": "ZA",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.takealot.com/help/responsible-disclosure-policy",
+    "policy_url": "https://www.takealot.com/help/responsible-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@takealot.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "takealot.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Pengecer e-commerce asal Afrika Selatan dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
+    }
+  },
+  {
     "id": "za-uct-csirt-university-of-cape-town",
     "name": "UCT CSIRT; University of Cape Town",
     "country_code": "ZA",
@@ -486,40 +637,41 @@
     }
   },
   {
-    "id": "za-take-a-lot",
-    "name": "Take A Lot",
+    "id": "za-yoco",
+    "name": "Yoco",
     "country_code": "ZA",
     "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.takealot.com/help/responsible-disclosure-policy",
-    "policy_url": "https://www.takealot.com/help/responsible-disclosure-policy",
+    "official_url": "https://www.yoco.com/",
+    "policy_url": null,
     "contact_url": null,
-    "contact_email": "security@takealot.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
+    "contact_email": "security-tracker@yoco.com",
+    "securitytxt_url": "https://www.yoco.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.yoco.com/.well-known/pgp-key.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "takealot.com"
+      "yoco.com"
     ],
     "channels": [
+      "security_txt",
       "email"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "none"
     ],
-    "reward": "none",
+    "reward": "unknown",
     "reward_details": null,
     "languages": [
-      "unknown"
+      "EN"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "South African e-commerce retailer with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Pengecer e-commerce asal Afrika Selatan dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)."
-    }
+      "en": "Yoco is a South African card payments company. Its RFC 9116 security.txt lists security-tracker@yoco.com and an OpenPGP key at /.well-known/pgp-key.txt. No policy page, scope or safe harbour statement is published in the file.",
+      "id": "Yoco adalah perusahaan pembayaran kartu asal Afrika Selatan. security.txt sesuai RFC 9116 mencantumkan security-tracker@yoco.com dan kunci OpenPGP di /.well-known/pgp-key.txt. Tidak ada halaman kebijakan, ruang lingkup, atau pernyataan safe harbour dalam berkas tersebut."
+    },
+    "program_type": "passive"
   }
 ]

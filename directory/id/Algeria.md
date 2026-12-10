@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (1)](#universitas--institusi-1)
+**1 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (1)
 
@@ -26,14 +26,15 @@
 - [**Algeria Certify / TKAWEN**](https://apis.io/security/algeriacertify-com/algeriacertify-com-vulnerability-disclosure/) (`DIRECTION@takawen.dz`, EN/AR/FR) - Pengakuan tidak diketahui; platform verifikasi sertifikat first-mover Aljazair (logika QR/UUID); isi security.txt belum terverifikasi; cek live sebelum pengujian apa pun; kontak DIRECTION@takawen.dz.
 - [**AéroNéo Algérie**](https://aeroneo.dz/confidentialite/) (FR) - Proyek aeronautika pra-peluncuran; halaman privasi menyebut kebijakan responsible disclosure via security.txt, isi file belum terverifikasi; permukaan institusional kecil.
 
-## Universitas & institusi (1)
+## Universitas & institusi (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Université d'El Oued Research Portal Vulnerability Reporting**](https://research.univ-eloued.dz/ar/about/report-vulnerability/) (AR/FR/EN) - University research portal. Minimal policy: report to the university systems cell via the email published in security.txt; do not exploit or disclose before remediation. No scope list, SLA or safe harbor. Counted as passive.
+- [**Université Ferhat Abbas Sétif 1**](https://www.univ-setif.dz/) (`djellal@univ-setif.dz`, EN/FR) - Université Ferhat Abbas Sétif 1 menerbitkan security.txt sesuai RFC 9116 yang memuat alamat kontak dan kunci PGP. Berkas ini tidak memuat kebijakan divulgasi, cakupan, atau pernyataan safe harbor.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

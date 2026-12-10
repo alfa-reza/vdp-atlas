@@ -2,11 +2,11 @@
 
 # VDP Atlas
 
-**Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across 170 countries and global platforms.**
+**Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across 171 countries and global platforms.**
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-2511-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1763-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-392-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-2558-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1774-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-400-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-10**, this directory tracks **2,511 entries** (**1,763 active VDPs & bug bounties** and **748 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-10**, this directory tracks **2,558 entries** (**1,774 active VDPs & bug bounties** and **784 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
@@ -31,7 +31,7 @@
 
 ## Beginner-Friendly Targets
 
-All **22 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
+All **24 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
 
 | Program | Country | Recognition | Language |
 |---|---|---|---|
@@ -42,6 +42,7 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [**Five Digital Solutions**](https://five.sa/bug-bounty) | [Saudi Arabia](directory/en/Saudi-Arabia.md) | Hall of Fame | AR/EN |
 | [**Global IT Firm**](https://www.globalitfirm.net/security.html) | [Liberia](directory/en/Liberia.md) | Thank-you credit | EN |
 | [**GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)**](https://govhunter.madiunkab.go.id/) | [Indonesia](directory/en/Indonesia.md) | Hall of Fame | ID |
+| [**KaperX (Kaper Group SARL)**](https://kaperx.ma/) | [Morocco](directory/en/Morocco.md) | Thank-you credit | EN/FR/AR |
 | [**Khepee**](https://khepee.com) | [Nepal](directory/en/Nepal.md) | Thank-you credit | EN |
 | [**Lexxen**](https://www.lexxen.com/pt-br/security) | [Brazil](directory/en/Brazil.md) | Letter | PT/EN |
 | [**Neural Technology Solutions, SRL**](https://www.neural.com.do/vulnerability-disclosure/) | [Dominican Republic](directory/en/Dominican-Republic.md) | Thank-you credit | EN/ES |
@@ -57,6 +58,7 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [**TicketDaddy**](https://ticketdaddy.io/security/disclosure) | [Global](directory/en/global.md) | Hall of Fame, Letter | EN |
 | [**Treebo Hotels**](https://www.treebo.com) | [India](directory/en/India.md) | Thank-you credit | EN |
 | [**Verisure Perú**](https://www.verisure.pe/responsible-disclosure-policy) | [Peru](directory/en/Peru.md) | Thank-you credit | ES |
+| [**Wave Mobile Money Responsible Disclosure**](https://wave.com) | [Senegal](directory/en/Senegal.md) | Thank-you credit | EN/FR |
 
 ## Browse by Country
 
@@ -74,13 +76,13 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Australia](directory/en/Australia.md) | 32 | 11 |
 | [Canada](directory/en/Canada.md) | 17 | 6 |
 | [Switzerland](directory/en/Switzerland.md) | 14 | 2 |
-| [United Arab Emirates](directory/en/United-Arab-Emirates.md) | 12 | 3 |
+| [South Africa](directory/en/South-Africa.md) | 12 | 6 |
 
-<details><summary><strong>All countries with active VDPs & bounties (101)</strong></summary>
+<details><summary><strong>All countries with active VDPs & bounties (103)</strong></summary>
 
 | Country | Active VDPs & Bounties | Passive Channels |
 |---|---:|---:|
-| [Algeria](directory/en/Algeria.md) | 1 | 4 |
+| [Algeria](directory/en/Algeria.md) | 1 | 5 |
 | [Argentina](directory/en/Argentina.md) | 6 | 12 |
 | [Australia](directory/en/Australia.md) | 32 | 11 |
 | [Austria](directory/en/Austria.md) | 5 | 6 |
@@ -99,7 +101,7 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [China](directory/en/China.md) | 4 | 0 |
 | [Colombia](directory/en/Colombia.md) | 2 | 5 |
 | [Czech Republic](directory/en/Czech-Republic.md) | 5 | 5 |
-| [Côte d'Ivoire](directory/en/Cote-d-Ivoire.md) | 2 | 2 |
+| [Côte d'Ivoire](directory/en/Cote-d-Ivoire.md) | 2 | 3 |
 | [Denmark](directory/en/Denmark.md) | 5 | 4 |
 | [Dominican Republic](directory/en/Dominican-Republic.md) | 5 | 0 |
 | [Ecuador](directory/en/Ecuador.md) | 3 | 4 |
@@ -122,7 +124,7 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Japan](directory/en/Japan.md) | 4 | 20 |
 | [Jordan](directory/en/Jordan.md) | 1 | 3 |
 | [Kazakhstan](directory/en/Kazakhstan.md) | 3 | 3 |
-| [Kenya](directory/en/Kenya.md) | 5 | 6 |
+| [Kenya](directory/en/Kenya.md) | 5 | 8 |
 | [Kuwait](directory/en/Kuwait.md) | 2 | 2 |
 | [Latvia](directory/en/Latvia.md) | 8 | 1 |
 | [Lesotho](directory/en/Lesotho.md) | 1 | 1 |
@@ -134,14 +136,15 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Malaysia](directory/en/Malaysia.md) | 7 | 11 |
 | [Maldives](directory/en/Maldives.md) | 1 | 2 |
 | [Malta](directory/en/Malta.md) | 1 | 0 |
-| [Mauritius](directory/en/Mauritius.md) | 1 | 0 |
+| [Mauritius](directory/en/Mauritius.md) | 2 | 0 |
 | [Mexico](directory/en/Mexico.md) | 2 | 3 |
-| [Morocco](directory/en/Morocco.md) | 7 | 10 |
+| [Morocco](directory/en/Morocco.md) | 9 | 12 |
 | [Myanmar](directory/en/Myanmar.md) | 1 | 3 |
+| [Namibia](directory/en/Namibia.md) | 1 | 2 |
 | [Nepal](directory/en/Nepal.md) | 8 | 4 |
 | [Netherlands](directory/en/Netherlands.md) | 150 | 11 |
 | [New Zealand](directory/en/New-Zealand.md) | 11 | 4 |
-| [Nigeria](directory/en/Nigeria.md) | 4 | 3 |
+| [Nigeria](directory/en/Nigeria.md) | 5 | 7 |
 | [North Macedonia](directory/en/North-Macedonia.md) | 1 | 1 |
 | [Norway](directory/en/Norway.md) | 8 | 4 |
 | [Oman](directory/en/Oman.md) | 4 | 2 |
@@ -155,12 +158,12 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Qatar](directory/en/Qatar.md) | 2 | 1 |
 | [Romania](directory/en/Romania.md) | 4 | 1 |
 | [Russia](directory/en/Russia.md) | 1 | 0 |
-| [Rwanda](directory/en/Rwanda.md) | 1 | 1 |
+| [Rwanda](directory/en/Rwanda.md) | 1 | 2 |
 | [Saudi Arabia](directory/en/Saudi-Arabia.md) | 10 | 7 |
-| [Senegal](directory/en/Senegal.md) | 2 | 4 |
+| [Senegal](directory/en/Senegal.md) | 3 | 5 |
 | [Singapore](directory/en/Singapore.md) | 9 | 7 |
 | [Slovenia](directory/en/Slovenia.md) | 1 | 0 |
-| [South Africa](directory/en/South-Africa.md) | 10 | 4 |
+| [South Africa](directory/en/South-Africa.md) | 12 | 6 |
 | [South Korea](directory/en/South-Korea.md) | 7 | 3 |
 | [Spain](directory/en/Spain.md) | 6 | 7 |
 | [Sri Lanka](directory/en/Sri-Lanka.md) | 7 | 9 |
@@ -169,9 +172,9 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Switzerland](directory/en/Switzerland.md) | 14 | 2 |
 | [Syria](directory/en/Syria.md) | 1 | 1 |
 | [Taiwan](directory/en/Taiwan.md) | 9 | 6 |
-| [Tanzania](directory/en/Tanzania.md) | 1 | 1 |
+| [Tanzania](directory/en/Tanzania.md) | 1 | 3 |
 | [Thailand](directory/en/Thailand.md) | 3 | 8 |
-| [Tunisia](directory/en/Tunisia.md) | 5 | 3 |
+| [Tunisia](directory/en/Tunisia.md) | 6 | 8 |
 | [Turkey](directory/en/Turkey.md) | 8 | 4 |
 | [Ukraine](directory/en/Ukraine.md) | 1 | 0 |
 | [United Arab Emirates](directory/en/United-Arab-Emirates.md) | 12 | 3 |
@@ -181,10 +184,11 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Uzbekistan](directory/en/Uzbekistan.md) | 4 | 4 |
 | [Vietnam](directory/en/Vietnam.md) | 5 | 6 |
 | [Zambia](directory/en/Zambia.md) | 2 | 0 |
+| [Zimbabwe](directory/en/Zimbabwe.md) | 2 | 1 |
 
 </details>
 
-<details><summary><strong>Countries with passive reporting channels only (68 - no testing authorization)</strong></summary>
+<details><summary><strong>Countries with passive reporting channels only (67 - no testing authorization)</strong></summary>
 
 | Country | Passive Channels |
 |---|---:|
@@ -194,27 +198,28 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Armenia](directory/en/Armenia.md) | 1 |
 | [Azerbaijan](directory/en/Azerbaijan.md) | 1 |
 | [Barbados](directory/en/Barbados.md) | 4 |
-| [Benin](directory/en/Benin.md) | 2 |
+| [Benin](directory/en/Benin.md) | 3 |
 | [Bosnia and Herzegovina](directory/en/Bosnia-and-Herzegovina.md) | 1 |
-| [Botswana](directory/en/Botswana.md) | 2 |
+| [Botswana](directory/en/Botswana.md) | 3 |
 | [Bulgaria](directory/en/Bulgaria.md) | 1 |
 | [Burkina Faso](directory/en/Burkina-Faso.md) | 1 |
-| [Cabo Verde](directory/en/Cabo-Verde.md) | 1 |
-| [Cameroon](directory/en/Cameroon.md) | 2 |
+| [Cabo Verde](directory/en/Cabo-Verde.md) | 2 |
+| [Cameroon](directory/en/Cameroon.md) | 3 |
 | [Chad](directory/en/Chad.md) | 1 |
+| [Comoros](directory/en/Comoros.md) | 1 |
 | [Costa Rica](directory/en/Costa-Rica.md) | 3 |
 | [Croatia](directory/en/Croatia.md) | 1 |
 | [Cuba](directory/en/Cuba.md) | 1 |
 | [Curaçao](directory/en/Curacao.md) | 1 |
 | [Cyprus](directory/en/Cyprus.md) | 2 |
 | [Djibouti](directory/en/Djibouti.md) | 1 |
-| [DR Congo](directory/en/DR-Congo.md) | 2 |
+| [DR Congo](directory/en/DR-Congo.md) | 4 |
 | [El Salvador](directory/en/El-Salvador.md) | 1 |
 | [Eswatini](directory/en/Eswatini.md) | 1 |
-| [Ethiopia](directory/en/Ethiopia.md) | 2 |
+| [Ethiopia](directory/en/Ethiopia.md) | 3 |
 | [Fiji](directory/en/Fiji.md) | 1 |
 | [Gambia](directory/en/Gambia.md) | 1 |
-| [Ghana](directory/en/Ghana.md) | 2 |
+| [Ghana](directory/en/Ghana.md) | 4 |
 | [Greece](directory/en/Greece.md) | 1 |
 | [Grenada](directory/en/Grenada.md) | 1 |
 | [Guatemala](directory/en/Guatemala.md) | 1 |
@@ -226,18 +231,17 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Laos](directory/en/Laos.md) | 1 |
 | [Lebanon](directory/en/Lebanon.md) | 2 |
 | [Macau](directory/en/Macau.md) | 2 |
-| [Malawi](directory/en/Malawi.md) | 1 |
+| [Malawi](directory/en/Malawi.md) | 2 |
 | [Mali](directory/en/Mali.md) | 1 |
 | [Moldova](directory/en/Moldova.md) | 1 |
 | [Monaco](directory/en/Monaco.md) | 1 |
 | [Mongolia](directory/en/Mongolia.md) | 3 |
 | [Montenegro](directory/en/Montenegro.md) | 1 |
-| [Mozambique](directory/en/Mozambique.md) | 4 |
-| [Namibia](directory/en/Namibia.md) | 1 |
+| [Mozambique](directory/en/Mozambique.md) | 5 |
 | [Nicaragua](directory/en/Nicaragua.md) | 1 |
 | [Papua New Guinea](directory/en/Papua-New-Guinea.md) | 2 |
 | [Paraguay](directory/en/Paraguay.md) | 3 |
-| [Republic of the Congo](directory/en/Congo.md) | 2 |
+| [Republic of the Congo](directory/en/Congo.md) | 3 |
 | [Samoa](directory/en/Samoa.md) | 1 |
 | [Serbia](directory/en/Serbia.md) | 1 |
 | [Seychelles](directory/en/Seychelles.md) | 1 |
@@ -251,11 +255,10 @@ All **22 programs** below currently pass our stricter checks: **explicit written
 | [Togo](directory/en/Togo.md) | 2 |
 | [Tonga](directory/en/Tonga.md) | 1 |
 | [Trinidad and Tobago](directory/en/Trinidad-and-Tobago.md) | 1 |
-| [Uganda](directory/en/Uganda.md) | 5 |
+| [Uganda](directory/en/Uganda.md) | 6 |
 | [Vanuatu](directory/en/Vanuatu.md) | 1 |
 | [Venezuela](directory/en/Venezuela.md) | 2 |
 | [Yemen](directory/en/Yemen.md) | 1 |
-| [Zimbabwe](directory/en/Zimbabwe.md) | 1 |
 
 </details>
 

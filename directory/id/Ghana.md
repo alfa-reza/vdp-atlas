@@ -2,16 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**0 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Universitas & institusi (1)](#universitas--institusi-1)
+**0 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (3)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**CERT-GH Incident Reporting**](https://www.csa.gov.gh/report) (EN) - National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated.
+- [**National Information Technology Agency (NITA)**](https://nita.gov.gh/) (`info@nita.gov.gh`, EN) - Badan TIK pemerintah Ghana. security.txt (RFC 9116) miliknya mencantumkan info@nita.gov.gh sebagai kontak dan menunjuk ke Kebijakan Keamanan Informasi (ISMS yang selaras dengan ISO/IEC 27001). Halaman kebijakan tersebut tidak memuat pernyataan safe harbor.
+- [**NCA-CERT (National Communications Authority Computer Emergency Response Team)**](https://nca-cert.org.gh/) (EN) - CERT sektoral untuk industri komunikasi Ghana, didirikan oleh Otoritas Komunikasi Nasional (NCA) dan bagian dari ekosistem CERT-GH. Situsnya dapat diresolusi tetapi tidak dapat dijangkau dari lingkungan penelitian ini (tidak ada rute ke host); keberadaannya dikonfirmasi oleh halaman resmi NCA https://nca.org.gh/nca-cert/. Tidak ada teks safe harbor yang dapat dibaca.
 
 ## Universitas & institusi (1)
 

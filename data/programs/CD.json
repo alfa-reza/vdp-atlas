@@ -37,6 +37,44 @@
     }
   },
   {
+    "id": "cd-cnc-cyberalerte",
+    "name": "Conseil National de Cyberdéfense (CNC) - Cyber Alertes",
+    "country_code": "CD",
+    "category": "national_government",
+    "official_url": "https://cyberalerte.cnc.cd/",
+    "policy_url": null,
+    "contact_url": "https://cyberalerte.cnc.cd/signaler",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cnc.cd"
+    ],
+    "channels": [
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Official cybercrime reporting platform of the Conseil National de Cyberdéfense, a specialised service of the DRC Presidency created by Ordonnance-Loi n°23/170 of 2023. Reports can be made anonymously or with identity and receive a tracking number. A companion Alerte VIP portal targets public figures. No vulnerability disclosure terms, safe harbor or rewards are published.",
+      "id": "Platform pelaporan kejahatan siber resmi Conseil National de Cyberdéfense, layanan khusus Kepresidenan RDK yang dibentuk oleh Ordonnance-Loi n°23/170 tahun 2023. Laporan dapat dikirim anonim atau dengan identitas dan memperoleh nomor pelacakan. Portal pendamping Alerte VIP ditujukan bagi tokoh publik. Tidak ada ketentuan divulgasi kerentanan, safe harbor, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "cd-minist-re-de-l-int-rieur-security-txt",
     "name": "Ministère de l'Intérieur security.txt",
     "country_code": "CD",
@@ -73,5 +111,44 @@
       "en": "no recognition promised; local contact info@interieur.gouv.cd, no policy; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; kontak lokal info@interieur.gouv.cd, tanpa kebijakan; kanal temuan pasif"
     }
+  },
+  {
+    "id": "cd-yaboo-cd",
+    "name": "YABOO.CD (SENTECH RDC)",
+    "country_code": "CD",
+    "category": "company",
+    "official_url": "https://www.yaboo.cd/",
+    "policy_url": "https://www.yaboo.cd/securite",
+    "contact_url": null,
+    "contact_email": "securite@yaboo.cd",
+    "securitytxt_url": "https://www.yaboo.cd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "yaboo.cd"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Congolese (DRC) news, jobs and tenders portal operated by SENTECH RDC in Kinshasa. Its security page and RFC 9116 security.txt give securite@yaboo.cd and a phone number for vulnerability reports, with acknowledgement promised within 72 hours. No safe harbor statement, recognition or reward is published.",
+      "id": "Portal berita, lowongan, dan tender Kongo (RDK) yang dioperasikan SENTECH RDC di Kinshasa. Halaman keamanan dan security.txt sesuai RFC 9116 mencantumkan securite@yaboo.cd dan nomor telepon untuk laporan kerentanan, dengan janji konfirmasi dalam 72 jam. Tidak ada pernyataan safe harbor, pengakuan, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   }
 ]

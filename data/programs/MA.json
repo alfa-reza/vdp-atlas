@@ -302,6 +302,46 @@
     }
   },
   {
+    "id": "ma-kaperx",
+    "name": "KaperX (Kaper Group SARL)",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://kaperx.ma/",
+    "policy_url": "https://kaperx.ma/en/securite/",
+    "contact_url": null,
+    "contact_email": "securite@kaperx.ma",
+    "securitytxt_url": "https://kaperx.ma/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kaperx.ma"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We take no legal action against good-faith research that follows the rules on this page.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR",
+      "AR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Moroccan digital services company (Kaper Group, Casablanca) with a public responsible disclosure policy, an RFC 9116 security.txt and an explicit no-legal-action commitment for good-faith research. No bug bounty and no payment; researchers may be credited by name.",
+      "id": "Perusahaan layanan digital Maroko (Kaper Group, Casablanca) dengan kebijakan pengungkapan bertanggung jawab yang publik, security.txt sesuai RFC 9116, dan komitmen eksplisit untuk tidak menempuh jalur hukum bagi riset niat baik. Tidak ada bug bounty dan tidak ada pembayaran; peneliti dapat dicantumkan namanya."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "ma-karizma-conseil-karizma-one",
     "name": "Karizma Conseil / Karizma One",
     "country_code": "MA",
@@ -490,6 +530,44 @@
     }
   },
   {
+    "id": "ma-secureweb",
+    "name": "SecureWeb",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://secureweb.ma/",
+    "policy_url": "https://secureweb.ma/secureweb-vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": "report@secureweb.ma",
+    "securitytxt_url": "https://secureweb.ma/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "secureweb.ma"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Web security company. Its Vulnerability Disclosure Program covers secureweb.ma and hack.secureweb.ma, with email intake at report@secureweb.ma and acknowledgement within two business days. No monetary rewards; valid reports are meant to be listed in a Hall of Fame, although the acknowledgements URL published in security.txt returned HTTP 404 when checked.",
+      "id": "Perusahaan keamanan web. Program Pengungkapan Kerentanannya mencakup secureweb.ma dan hack.secureweb.ma, dengan pelaporan lewat email report@secureweb.ma dan konfirmasi dalam dua hari kerja. Tidak ada imbalan uang; laporan yang valid dimaksudkan masuk Hall of Fame, tetapi URL pengakuan yang tercantum di security.txt mengembalikan HTTP 404 saat diperiksa."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "ma-sentinel-studio",
     "name": "Sentinel Studio",
     "country_code": "MA",
@@ -605,6 +683,89 @@
       "en": "public thanks with permission; explicitly no monetary reward; ack ≤3 workdays; AI/automated tools under same scope rules, no unbounded autonomous pentesting",
       "id": "terima kasih publik dengan izin; eksplisit tanpa reward uang; ack ≤3 hari kerja; alat AI/otomatis tunduk aturan scope yang sama, tanpa pentest otonom tak terbatas"
     }
+  },
+  {
+    "id": "ma-tractis",
+    "name": "Tractis",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://tractis.ma/",
+    "policy_url": "https://tractis.ma/fr/securite",
+    "contact_url": null,
+    "contact_email": "support@tractis.ma",
+    "securitytxt_url": "https://tractis.ma/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tractis.ma"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "AR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Moroccan public-procurement SaaS platform. Its RFC 9116 security.txt gives support@tractis.ma as the private reporting contact and points to the security and data-protection page; the file states that no bug bounty runs at this time and asks reporters to allow time for remediation before public disclosure.",
+      "id": "Platform SaaS pengadaan publik Maroko. security.txt sesuai RFC 9116 mencantumkan support@tractis.ma sebagai kontak pelaporan privat dan mengarah ke halaman keamanan serta perlindungan data; berkas itu menyatakan belum ada bug bounty saat ini dan meminta pelapor memberi waktu perbaikan sebelum pengungkapan publik."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "ma-vext-cert",
+    "name": "VEXT-CERT (Vext Labs / Best Partner SARL)",
+    "country_code": "MA",
+    "category": "company",
+    "official_url": "https://vext.ma/",
+    "policy_url": "https://vext.ma/.well-known/rfc2350.txt",
+    "contact_url": "https://vext.ma/security",
+    "contact_email": "cert@vext.ma",
+    "securitytxt_url": "https://vext.ma/.well-known/security.txt",
+    "pgp_key_url": "https://vext.ma/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "vext.ma"
+    ],
+    "channels": [
+      "security_txt",
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN",
+      "ES",
+      "AR",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Moroccan cybersecurity provider and private CSIRT in Casablanca. Its RFC 9116 security.txt lists cert@vext.ma, security@vext.ma and abdel@vext.ma plus a PGP key, and its RFC 2350 document describes a coordinated disclosure policy with a 90-day remediation window. No safe harbor statement or reward is published.",
+      "id": "Penyedia keamanan siber Maroko dan CSIRT swasta di Casablanca. security.txt sesuai RFC 9116 mencantumkan cert@vext.ma, security@vext.ma, dan abdel@vext.ma beserta kunci PGP, dan dokumen RFC 2350-nya menjelaskan kebijakan pengungkapan terkoordinasi dengan tenggat perbaikan 90 hari. Tidak ada pernyataan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   },
   {
     "id": "ma-webnox-gestion-cloud",

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (2)](#universitas--institusi-2)
+**5 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (3)
 
@@ -29,7 +29,7 @@
 - [**Kwale County**](https://kwale.go.ke/.well-known/security.txt) (EN) - Kontak county.
 - [**NG-CDF Likoni**](https://likoni.cdf.go.ke/.well-known/security.txt) (`admin@likoni.cdf.go.ke`, EN) - Kanal dana pembangunan konstituensi; temuan pasif saja.
 
-## Perusahaan & platform (4)
+## Perusahaan & platform (6)
 
 - [**KVUC**](https://kvuc.ac.ke/security/report) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Kredit opt-in; SLA ack ≤5 hari kerja (belum terbukti); institusi & program brand-new 2026.
@@ -50,12 +50,14 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Diamond Trust Bank Responsible Disclosure**](https://dtbafrica.com/.well-known/security.txt) (`InternalSOC@dtbafrica.com`, EN/SW) - security.txt RFC 9116 di situs grup DTB Africa (kantor pusat Kenya) mencantumkan kontak keamanan InternalSOC@dtbafrica.com, kunci PGP, halaman hall of fame, dan kebijakan pengungkapan, dengan bahasa Inggris dan Swahili. Portal kebijakan security.diamondtrustbank.co.ke dilindungi login Cloudflare Access, sehingga teks kebijakan tidak dapat dibaca: status safe harbor, hadiah, dan cakupan belum diketahui.
 - [**KENET-CERT (Kenya)**](https://www.kenet.or.ke/node/106) (`info@kenet.or.ke`, EN) - Kanal koordinasi jaringan pendidikan (bukan pengujian terbuka); portal https://cert.kenet.or.ke/; insiden dilaporkan via email/portal dukungan/helpdesk.
+- [**TESPOK iCSIRT - Reporting a Security Breach/Incident**](https://www.tespok.co.ke/?page_id=6575) (`icsirt@tespok.co.ke`, EN) - Tim CSIRT industri (iCSIRT) milik TESPOK, asosiasi penyedia layanan teknologi Kenya. Insiden keamanan dilaporkan lewat email ke icsirt@tespok.co.ke; iCSIRT juga menyediakan manajemen kerentanan, intelijen ancaman, berbagi informasi, dan pemantauan jaringan. Layanan ditujukan bagi anggota TESPOK, dan halaman tidak menyebut safe harbor maupun imbalan.
 
 ## Universitas & institusi (2)
 

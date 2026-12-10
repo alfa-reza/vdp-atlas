@@ -1,5 +1,42 @@
 [
   {
+    "id": "cg-anssi-congo",
+    "name": "ANSSI Congo (Agence Nationale de la Sécurité des Systèmes d'Information)",
+    "country_code": "CG",
+    "category": "national_government",
+    "official_url": "https://anssi.cg/",
+    "policy_url": null,
+    "contact_url": "https://anssi.cg/agence/contact",
+    "contact_email": "contact@anssi.cg",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "anssi.cg"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National cybersecurity authority of the Republic of Congo. Its official contact page accepts cybersecurity incident reports by email or phone; it publishes no safe harbor or reward terms.",
+      "id": "Otoritas keamanan siber nasional Republik Kongo. Halaman kontak resminya menerima laporan insiden keamanan siber melalui email atau telepon; tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "cg-minist-re-du-d-veloppement-durable-security-txt-republic-of-congo",
     "name": "Ministère du Développement Durable security.txt (Republic of Congo)",
     "country_code": "CG",

@@ -148,5 +148,44 @@
       "en": "Ack + updates; passive-findings channel; no testing authorization stated.",
       "id": "Konfirmasi + pembaruan; kanal temuan pasif; tidak ada izin pengujian tertulis."
     }
+  },
+  {
+    "id": "ci-tabora",
+    "name": "Tabora",
+    "country_code": "CI",
+    "category": "company",
+    "official_url": "https://tabora.ci/",
+    "policy_url": "https://tabora.ci/security",
+    "contact_url": null,
+    "contact_email": "security@tabora.ci",
+    "securitytxt_url": "https://tabora.ci/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tabora.ci"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Ivorian restaurant booking platform based in Abidjan. Its security page and RFC 9116 security.txt invite vulnerability reports to security@tabora.ci and promise that every report is read and answered. No safe harbor statement, recognition or reward is published.",
+      "id": "Platform reservasi restoran Pantai Gading yang berbasis di Abidjan. Halaman keamanan dan security.txt sesuai RFC 9116 mengundang laporan kerentanan ke security@tabora.ci dan berjanji setiap laporan dibaca serta dijawab. Tidak ada pernyataan safe harbor, pengakuan, atau imbalan yang dipublikasikan."
+    },
+    "program_type": "passive"
   }
 ]
