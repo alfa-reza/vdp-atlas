@@ -38,6 +38,43 @@
     }
   },
   {
+    "id": "my-cybersarawak-incident-report",
+    "name": "CyberSarawak Helpdesk incident reporting",
+    "category": "subnational_government",
+    "official_url": "https://www.cybersarawak.gov.my/web/subpage/online_form/1",
+    "policy_url": null,
+    "contact_url": "https://www.cybersarawak.gov.my/web/subpage/online_form/1",
+    "contact_email": "cybersecurity@sma.gov.my",
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "cybersarawak.gov.my"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "CyberSarawak Helpdesk incident report form run by the Sarawak Multimedia Authority (SMA) Cyber Security Unit under the Sarawak state government; the form includes 'Vulnerabilities Report' among the incident types. No safe-harbour or testing authorisation is stated.",
+      "id": "Formulir pelaporan insiden Helpdesk CyberSarawak yang dikelola Unit Keamanan Siber Sarawak Multimedia Authority (SMA) di bawah pemerintah negara bagian Sarawak; formulir mencantumkan 'Vulnerabilities Report' sebagai salah satu jenis insiden. Tidak ada pernyataan safe harbour atau izin pengujian."
+    },
+    "featured_beginner": false,
+    "country_code": "MY",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
     "id": "my-department-of-fisheries",
     "name": "Department of Fisheries",
     "country_code": "MY",
@@ -147,6 +184,43 @@
     "notes": {
       "en": "Discretionary recognition only; partial safe harbor stated in policy (read live policy for scope and third-party terms); ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live.",
       "id": "Pengakuan hanya diskresioner; safe harbor bersyarat tertulis di kebijakan (baca kebijakan langsung untuk cakupan dan ketentuan pihak ketiga); konfirmasi ≤5 hari kerja; infrastruktur pembayaran produksi di luar cakupan; konfirmasi email pelaporan langsung."
+    }
+  },
+  {
+    "id": "my-integraxor-scada",
+    "name": "IntegraXor (SCADA)",
+    "country_code": "MY",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
+    "policy_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
+    "contact_url": "http://integraxor.com/support.htm",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "integraxor.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "IntegraXor, a SCADA product from Malaysia-based Ecava, publishes a dedicated bug bounty program page.",
+      "id": "IntegraXor, produk SCADA dari Ecava yang berbasis di Malaysia, menyediakan halaman program bug bounty khusus."
     }
   },
   {
@@ -300,6 +374,80 @@
     }
   },
   {
+    "id": "my-nacsa-incident-reporting",
+    "name": "NACSA (National Cyber Security Agency) cyber security incident reporting",
+    "category": "national_government",
+    "official_url": "https://www.nacsa.gov.my/incident_report_csirt.php",
+    "policy_url": null,
+    "contact_url": "https://www.nacsa.gov.my/incident_report_csirt.php",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "nacsa.gov.my"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Official incident report form of Malaysia's National Cyber Security Agency (NACSA) for non-NCII agencies; NCII agencies must report through the NC4 Portal. The site Security Policy states that attempts to break into or hack the portal are prohibited and an offence under the Computer Crimes Act 1997, so no testing authorisation is claimed.",
+      "id": "Formulir resmi pelaporan insiden Badan Keamanan Siber Nasional Malaysia (NACSA) untuk instansi non-NCII; instansi NCII wajib melapor melalui Portal NC4. Kebijakan Keamanan situs menyatakan bahwa upaya membobol atau meretas portal dilarang dan merupakan tindak pidana menurut Undang-Undang Kejahatan Komputer 1997, sehingga tidak ada klaim izin pengujian."
+    },
+    "featured_beginner": false,
+    "country_code": "MY",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
+    "id": "my-ocbc-bank-malaysia-vulnerability-disclosure-policy",
+    "name": "OCBC Bank (Malaysia) Vulnerability Disclosure Policy",
+    "category": "company",
+    "official_url": "https://www.ocbc.com.my/group/vdp",
+    "policy_url": "https://www.ocbc.com.my/group/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "ocbc.com.my"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Policy published on OCBC Bank (Malaysia) Berhad's own site and covering OCBC Bank (Malaysia) Berhad and OCBC Al-Amin Bank Berhad; the report form redirects to the Bank's appointed vendor at vdp.ocbc.com. The policy lists restricted actions and states reports are made without expectation of reward.",
+      "id": "Kebijakan diterbitkan di situs resmi OCBC Bank (Malaysia) Berhad dan mencakup OCBC Bank (Malaysia) Berhad serta OCBC Al-Amin Bank Berhad; formulir laporan dialihkan ke vendor yang ditunjuk Bank di vdp.ocbc.com. Kebijakan mencantumkan tindakan terlarang dan menyatakan laporan dibuat tanpa mengharapkan imbalan."
+    },
+    "featured_beginner": false,
+    "country_code": "MY",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "active"
+  },
+  {
     "id": "my-peripamo",
     "name": "Peripamo",
     "country_code": "MY",
@@ -451,40 +599,77 @@
     }
   },
   {
-    "id": "my-integraxor-scada",
-    "name": "IntegraXor (SCADA)",
-    "country_code": "MY",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
-    "policy_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
-    "contact_url": "http://integraxor.com/support.htm",
-    "contact_email": null,
+    "id": "my-um-umcert-incident-reporting",
+    "name": "UMCert (University of Malaya) ICT security incident reporting",
+    "category": "university",
+    "official_url": "https://it.um.edu.my/how-to-report",
+    "policy_url": null,
+    "contact_url": "https://it.um.edu.my/how-to-report",
+    "contact_email": "ictsecurity@um.edu.my",
     "securitytxt_url": null,
-    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "domains": [
-      "integraxor.com"
-    ],
     "channels": [
-      "form"
+      "email"
     ],
-    "safe_harbor": "unknown",
+    "domains": [
+      "um.edu.my"
+    ],
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "recognition": [
-      "swag"
-    ],
-    "reward": "paid",
+    "reward": "none",
     "reward_details": null,
-    "languages": [
-      "unknown"
+    "recognition": [
+      "none"
     ],
     "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
     "notes": {
-      "en": "IntegraXor, a SCADA product from Malaysia-based Ecava, publishes a dedicated bug bounty program page.",
-      "id": "IntegraXor, produk SCADA dari Ecava yang berbasis di Malaysia, menyediakan halaman program bug bounty khusus."
-    }
+      "en": "UMCert reporting channel from University of Malaya's Department of Digital Technology: ICT security incidents must be reported by email to ictsecurity@um.edu.my with details of the incident. No VDP, reward or safe-harbour statement.",
+      "id": "Saluran pelaporan UMCert dari Departemen Teknologi Digital University of Malaya: insiden keamanan ICT harus dilaporkan melalui email ke ictsecurity@um.edu.my dengan rincian insiden. Tidak ada VDP, imbalan, atau pernyataan safe harbour."
+    },
+    "featured_beginner": false,
+    "country_code": "MY",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
+    "id": "my-utm-security-txt",
+    "name": "Universiti Teknologi Malaysia security.txt",
+    "category": "university",
+    "official_url": "https://www.utm.my",
+    "policy_url": null,
+    "contact_url": "https://www.utm.my/.well-known/security.txt",
+    "contact_email": "webmaster@utm.my",
+    "securitytxt_url": "https://www.utm.my/.well-known/security.txt",
+    "hall_of_fame_url": null,
+    "channels": [
+      "security_txt"
+    ],
+    "domains": [
+      "utm.my"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "RFC 9116 security.txt with Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms and Canonical https://www.utm.my/.well-known/security.txt. No Policy field and no safe-harbour statement; the contact is a general webmaster mailbox.",
+      "id": "security.txt sesuai RFC 9116 dengan Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms, dan Canonical https://www.utm.my/.well-known/security.txt. Tidak ada kolom Policy dan tidak ada pernyataan safe harbour; kontaknya adalah kotak surat webmaster umum."
+    },
+    "featured_beginner": false,
+    "country_code": "MY",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
   }
 ]

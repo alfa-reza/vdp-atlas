@@ -1,5 +1,42 @@
 [
   {
+    "id": "sg-aztech",
+    "name": "Aztech",
+    "country_code": "SG",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
+    "policy_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security@aztech.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kylaconnect.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page.",
+      "id": "Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect."
+    }
+  },
+  {
     "id": "sg-changi-airport-group",
     "name": "Changi Airport Group",
     "country_code": "SG",
@@ -34,6 +71,87 @@
     "notes": {
       "en": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation; no response guarantee; passive reporting channel only.",
       "id": "⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif."
+    }
+  },
+  {
+    "id": "sg-csa-singcert-responsible-vulnerability-disclosure",
+    "name": "SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure",
+    "category": "national_government",
+    "official_url": "https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-",
+    "policy_url": "https://isomer-user-content.by.gov.sg/36/ceac5c0b-4381-4d20-9d9d-fbad9e92ce45/Responsible%20Vulnerability%20Disclosure%20Policy.pdf",
+    "contact_url": "https://go.gov.sg/vulnreport",
+    "contact_email": "SINGCERT@csa.gov.sg",
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form",
+      "email",
+      "cert"
+    ],
+    "domains": [
+      "csa.gov.sg"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "cve"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Report to the system owner first; SingCERT coordinates only when the owner cannot be reached. Obtain the owner's permission before testing where possible.",
+      "id": "Laporkan lebih dulu ke pemilik sistem; SingCERT hanya berkoordinasi bila pemilik tidak dapat dihubungi. Bila memungkinkan, minta izin pemilik sebelum melakukan pengujian."
+    },
+    "notes": {
+      "en": "National CSIRT coordination channel for Singapore. SingCERT acknowledges reports within 5 business days and may assign a CVE ID. The policy offers no reward and states it confers no protection from legal liability.",
+      "id": "Kanal koordinasi CSIRT nasional Singapura. SingCERT mengonfirmasi laporan dalam 5 hari kerja dan dapat memberikan ID CVE. Kebijakan ini tidak memberi imbalan dan menyatakan tidak memberikan perlindungan dari tanggung jawab hukum."
+    },
+    "featured_beginner": false,
+    "country_code": "SG",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
+    "id": "sg-dbs-bank",
+    "name": "DBS Bank",
+    "country_code": "SG",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+    "policy_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "dbs.com"
+    ],
+    "channels": [
+      "other"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme.",
+      "id": "DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus."
     }
   },
   {
@@ -72,6 +190,43 @@
       "en": "Open source security policy with credit for security commits.",
       "id": "Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan."
     }
+  },
+  {
+    "id": "sg-m1-vulnerability-disclosure-policy",
+    "name": "M1 Vulnerability Disclosure Policy",
+    "category": "company",
+    "official_url": "https://www.m1.com.sg/report-vulnerability",
+    "policy_url": "https://www.m1.com.sg/report-vulnerability",
+    "contact_url": "https://www.m1.com.sg/report-vulnerability",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "m1.com.sg"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Self-hosted disclosure form on M1's site. The policy explicitly does not authorise any action that may contravene applicable laws, and it offers no reward or recognition.",
+      "id": "Formulir pengungkapan yang dihosting sendiri di situs M1. Kebijakan secara tegas tidak mengizinkan tindakan yang melanggar hukum yang berlaku, dan tidak menawarkan imbalan maupun pengakuan."
+    },
+    "featured_beginner": false,
+    "country_code": "SG",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
   },
   {
     "id": "sg-ntuc-enterprise",
@@ -153,6 +308,118 @@
     "notes": {
       "en": "Periodic staff and student bug bounty challenge managed via HackerOne.",
       "id": "Tantangan bug bounty staf dan mahasiswa berkala yang dikelola melalui HackerOne."
+    }
+  },
+  {
+    "id": "sg-ocbc-vulnerability-disclosure-policy",
+    "name": "OCBC Vulnerability Disclosure Policy",
+    "category": "company",
+    "official_url": "https://www.ocbc.com/group/vdp.page",
+    "policy_url": "https://www.ocbc.com/group/vdp.page",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "ocbc.com"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Open to the public through a form. Reports are made without expectation of reward, and OCBC assigns ownership of the report. The form is hosted on a YesWeHack-powered VDP portal on OCBC's own domain.",
+      "id": "Terbuka untuk publik melalui formulir. Laporan dikirim tanpa mengharapkan imbalan, dan OCBC memperoleh hak atas laporan tersebut. Formulir dihosting di portal VDP bertenaga YesWeHack pada domain milik OCBC sendiri."
+    },
+    "featured_beginner": false,
+    "country_code": "SG",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "active"
+  },
+  {
+    "id": "sg-payboy",
+    "name": "Payboy",
+    "country_code": "SG",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://payboy.biz/security",
+    "policy_url": "https://payboy.biz/security",
+    "contact_url": null,
+    "contact_email": "security@payboy.biz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "payboy.biz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified).",
+      "id": "Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "sg-redstorm",
+    "name": "RedStorm",
+    "country_code": "SG",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "policy_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "contact_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "redstorm.io"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "ID"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall).",
+      "id": "Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty. Penyelenggara: Redstorm Information Security Pte. Ltd. (HQ Singapura, operasi Jakarta). Program mencakup platform web RedStorm sendiri; imbalan P1 IDR 2.000.000 sampai P5 poin menurut halaman program terindeks (pembacaan langsung menunggu bot-wall)."
     }
   },
   {
@@ -238,6 +505,80 @@
     }
   },
   {
+    "id": "sg-trust-bank-vulnerability-disclosure-policy",
+    "name": "Trust Bank Vulnerability Disclosure Policy",
+    "category": "company",
+    "official_url": "https://trustbank.sg/vulnerability-disclosure-policy",
+    "policy_url": "https://trustbank.sg/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "trustbank.sg"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward.",
+      "id": "VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan."
+    },
+    "featured_beginner": false,
+    "country_code": "SG",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
+    "id": "sg-uob-vulnerability-disclosure-programme",
+    "name": "UOB Vulnerability Disclosure Programme",
+    "category": "company",
+    "official_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
+    "policy_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "hall_of_fame_url": null,
+    "channels": [
+      "form"
+    ],
+    "domains": [
+      "uob.com.sg"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain.",
+      "id": "VDP tingkat grup yang terbuka bagi nasabah, peneliti, dan mitra. Kebijakan melarang eksploitasi dan pengungkapan publik serta tidak menawarkan imbalan. Formulir laporan berjalan di portal VDP bertenaga YesWeHack pada domain milik UOB sendiri."
+    },
+    "featured_beginner": false,
+    "country_code": "SG",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
     "id": "sg-zinc",
     "name": "Zinc",
     "country_code": "SG",
@@ -272,156 +613,6 @@
     "notes": {
       "en": "automated scanners banned; own accounts only",
       "id": "scanner otomatis dilarang; akun sendiri saja"
-    }
-  },
-  {
-    "id": "sg-aztech",
-    "name": "Aztech",
-    "country_code": "SG",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
-    "policy_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
-    "contact_url": null,
-    "contact_email": "security@aztech.com",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "kylaconnect.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page.",
-      "id": "Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect."
-    }
-  },
-  {
-    "id": "sg-dbs-bank",
-    "name": "DBS Bank",
-    "country_code": "SG",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
-    "policy_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "dbs.com"
-    ],
-    "channels": [
-      "other"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "ID"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme.",
-      "id": "DBS adalah bank yang berbasis di Singapura dan menjalankan program pengungkapan kerentanan khusus."
-    }
-  },
-  {
-    "id": "sg-payboy",
-    "name": "Payboy",
-    "country_code": "SG",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://payboy.biz/security",
-    "policy_url": "https://payboy.biz/security",
-    "contact_url": null,
-    "contact_email": "security@payboy.biz",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "payboy.biz"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified).",
-      "id": "Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)."
-    }
-  },
-  {
-    "id": "sg-redstorm",
-    "name": "RedStorm",
-    "country_code": "SG",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
-    "policy_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
-    "contact_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "redstorm.io"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "ID"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall).",
-      "id": "Perusahaan keamanan siber asal Indonesia dengan portal program peneliti dan bug bounty. Penyelenggara: Redstorm Information Security Pte. Ltd. (HQ Singapura, operasi Jakarta). Program mencakup platform web RedStorm sendiri; imbalan P1 IDR 2.000.000 sampai P5 poin menurut halaman program terindeks (pembacaan langsung menunggu bot-wall)."
     }
   }
 ]

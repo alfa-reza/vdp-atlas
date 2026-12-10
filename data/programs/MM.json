@@ -1,5 +1,43 @@
 [
   {
+    "id": "mm-ceir",
+    "name": "Central Equipment Identity Register (CEIR), Myanmar",
+    "category": "national_government",
+    "official_url": "https://www.ceir.gov.mm/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "support@eastwindmyanmar.com.mm",
+    "securitytxt_url": "https://www.ceir.gov.mm/.well-known/security.txt",
+    "hall_of_fame_url": null,
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "domains": [
+      "ceir.gov.mm"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "Government IMEI registration portal. security.txt is valid until 2027-03-06; its contact is East Wind Myanmar, the CEIR system vendor, not a ceir.gov.mm mailbox. No policy, safe-harbor or reward text is published.",
+      "id": "Portal pendaftaran IMEI pemerintah. security.txt berlaku hingga 2027-03-06; kontaknya adalah East Wind Myanmar, vendor sistem CEIR, bukan kotak surat ceir.gov.mm. Tidak ada teks kebijakan, safe harbor, atau hadiah yang dipublikasikan."
+    },
+    "featured_beginner": false,
+    "country_code": "MM",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
+  },
+  {
     "id": "mm-mmcert",
     "name": "mmCERT",
     "country_code": "MM",
@@ -72,5 +110,43 @@
       "en": "no Hall of Fame promised; request written acknowledgment; ack ≤3 workdays; anonymous reports + PGP accepted; security@wave.com; Myanmar context; test strictly inside the written scope, minimal PoC, never touch government systems",
       "id": "tanpa Hall of Fame yang dijanjikan; minta pengakuan tertulis; akui ≤3 hari kerja; laporan anonim + PGP diterima; security@wave.com; konteks Myanmar; uji ketat di dalam cakupan tertulis, PoC minimal, jangan sentuh sistem pemerintah"
     }
+  },
+  {
+    "id": "mm-yoma-bank",
+    "name": "Yoma Bank",
+    "category": "company",
+    "official_url": "https://www.yomabank.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@yomabank.com",
+    "securitytxt_url": "https://www.yomabank.com/.well-known/security.txt",
+    "hall_of_fame_url": null,
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "domains": [
+      "yomabank.com"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "notes": {
+      "en": "security.txt invites vulnerability reports to security@yomabank.com and publishes a PGP key; there is no policy, scope, safe-harbor or reward text, and no Expires field (required by RFC 9116).",
+      "id": "security.txt mengundang laporan kerentanan ke security@yomabank.com dan menerbitkan kunci PGP; tidak ada teks kebijakan, cakupan, safe harbor, atau hadiah, dan tidak ada kolom Expires (yang diwajibkan RFC 9116)."
+    },
+    "featured_beginner": false,
+    "country_code": "MM",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "passive"
   }
 ]

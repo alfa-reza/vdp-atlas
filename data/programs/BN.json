@@ -1,5 +1,47 @@
 [
   {
+    "id": "bn-bcsa-vulnerability-disclosure",
+    "name": "Brunei Cybersecurity Association (BCSA) Vulnerability Disclosure",
+    "category": "national_government",
+    "official_url": "https://bcsa.bn/security",
+    "policy_url": "https://bcsa.bn/security",
+    "contact_url": null,
+    "contact_email": "security@bcsa.bn",
+    "securitytxt_url": "https://bcsa.bn/.well-known/security.txt",
+    "hall_of_fame_url": null,
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "domains": [
+      "bcsa.bn"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who report in good faith and follow the guidance on this page.",
+    "reward": "none",
+    "reward_details": null,
+    "recognition": [
+      "thanks"
+    ],
+    "restriction": {
+      "type": "permission_first",
+      "en": "Only test accounts you own or have explicit permission to use.",
+      "id": "Hanya uji akun yang Anda miliki atau yang telah Anda dapatkan izin tegas untuk menggunakannya."
+    },
+    "notes": {
+      "en": "VDP of Brunei's national member-driven cybersecurity association. It acknowledges reports within 5 working days, offers public credit on request, runs no paid bounty, and publishes an RFC 9116 security.txt.",
+      "id": "VDP asosiasi keamanan siber nasional Brunei yang berbasis anggota. Laporan dikonfirmasi dalam 5 hari kerja, tersedia pengakuan publik bila diminta, tidak ada bounty berbayar, dan menerbitkan security.txt sesuai RFC 9116."
+    },
+    "featured_beginner": false,
+    "country_code": "BN",
+    "pgp_key_url": null,
+    "languages": [
+      "EN"
+    ],
+    "source": "vdp-atlas",
+    "program_type": "active"
+  },
+  {
     "id": "bn-brucert-cyber-security-brunei",
     "name": "BruCERT / Cyber Security Brunei",
     "country_code": "BN",

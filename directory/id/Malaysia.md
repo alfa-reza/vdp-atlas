@@ -2,14 +2,14 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**6 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (6)](#perusahaan--platform-6)
+**7 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-## Pemerintah pusat (5)
+## Pemerintah pusat (6)
 
 - [**MyCERT Coordinated Vulnerability Disclosure (CVD)**](https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c) · `cvd@cybersecurity.my` · **Safe harbor:** Tidak ada · EN
   Pengungkapan terkoordinasi oleh CERT nasional (CyberSecurity Malaysia). Laporan ke cvd@cybersecurity.my dengan detail produk/vendor dan PGP opsional. Tidak ada bounty, pernyataan safe harbor, atau Hall of Fame di halaman ini; pelapor dapat memilih dicantumkan namanya atau tidak.
 
-### Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -18,18 +18,20 @@
 - [**Department of Fisheries**](https://dof.gov.my/.well-known/security.txt) (`webmaster@dof.gov.my`) - Kontak security.txt webmaster@dof.gov.my.
 - [**JAKOA**](https://jakoa.gov.my/.well-known/security.txt) (`webmaster@jakoa.gov.my`) - Kontak security.txt webmaster@jakoa.gov.my.
 - [**JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting**](https://www.jmg.gov.my/en/csirt.html) (`helpdesk@jmg.gov.my`, EN/MS) - Insiden pada sistem, akun, situs, dan aplikasi JMG dilaporkan ke helpdesk@jmg.gov.my. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah; ini kanal respons insiden.
+- [**NACSA (National Cyber Security Agency) cyber security incident reporting**](https://www.nacsa.gov.my/incident_report_csirt.php) (EN) - Formulir resmi pelaporan insiden Badan Keamanan Siber Nasional Malaysia (NACSA) untuk instansi non-NCII; instansi NCII wajib melapor melalui Portal NC4. Kebijakan Keamanan situs menyatakan bahwa upaya membobol atau meretas portal dilarang dan merupakan tindak pidana menurut Undang-Undang Kejahatan Komputer 1997, sehingga tidak ada klaim izin pengujian.
 
-## Pemerintah daerah (2)
+## Pemerintah daerah (3)
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**CyberSarawak Helpdesk incident reporting**](https://www.cybersarawak.gov.my/web/subpage/online_form/1) (`cybersecurity@sma.gov.my`, EN) - Formulir pelaporan insiden Helpdesk CyberSarawak yang dikelola Unit Keamanan Siber Sarawak Multimedia Authority (SMA) di bawah pemerintah negara bagian Sarawak; formulir mencantumkan 'Vulnerabilities Report' sebagai salah satu jenis insiden. Tidak ada pernyataan safe harbour atau izin pengujian.
 - [**Sabah DAVETSA**](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) (`dvsskie@sabah.gov.my`, EN/MS) - Temuan pasif saja.
 - [**sgCSIRT (Sabah Government Cyber Security Incident Response Team)**](https://sgcsirt.org/?view=about) (`Keselamatan.JTDI@sabah.gov.my`, EN/MS) - CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah.
 
-## Perusahaan & platform (6)
+## Perusahaan & platform (7)
 
 - [**Funding Societies Malaysia**](https://fundingsocieties.com.my/vdp) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia.
@@ -58,6 +60,9 @@
 
   </details>
 
+- [**OCBC Bank (Malaysia) Vulnerability Disclosure Policy**](https://www.ocbc.com.my/group/vdp) · **Safe harbor:** Tidak ada · EN
+  Kebijakan diterbitkan di situs resmi OCBC Bank (Malaysia) Berhad dan mencakup OCBC Bank (Malaysia) Berhad serta OCBC Al-Amin Bank Berhad; formulir laporan dialihkan ke vendor yang ditunjuk Bank di vdp.ocbc.com. Kebijakan mencantumkan tindakan terlarang dan menyatakan laporan dibuat tanpa mengharapkan imbalan.
+
 - [**Peripamo**](https://www.peripamo.com/vulnerability-disclosure/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
   "Hall of thanks: to be populated"; masih kosong, kredit saat perbaikan dirilis; akui ≤3 hari kerja, triase ≤10 hari kerja; laporan murni pemindai tanpa dampak yang dapat dieksploitasi di luar cakupan; konfirmasi email pelaporan langsung di halaman resmi.
   <details><summary>Kutipan safe harbor</summary>
@@ -72,6 +77,16 @@
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**U Mobile**](https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1) (`Bugreport@u.com.my`, EN) - ⚠️ kelas lemah: hak atas laporan dialihkan dan bahkan mengungkap fakta telah melapor dilarang; respons tidak dijamin; dalam praktik hanya temuan pasif; Bugreport@u.com.my (slug URL resmi menyesatkan; isi halaman terverifikasi sebagai VDP)
+
+## Universitas & institusi (2)
+
+### Kontak pelaporan pasif (2)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**UMCert (University of Malaya) ICT security incident reporting**](https://it.um.edu.my/how-to-report) (`ictsecurity@um.edu.my`, EN) - Saluran pelaporan UMCert dari Departemen Teknologi Digital University of Malaya: insiden keamanan ICT harus dilaporkan melalui email ke ictsecurity@um.edu.my dengan rincian insiden. Tidak ada VDP, imbalan, atau pernyataan safe harbour.
+- [**Universiti Teknologi Malaysia security.txt**](https://www.utm.my) (`webmaster@utm.my`, EN) - security.txt sesuai RFC 9116 dengan Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms, dan Canonical https://www.utm.my/.well-known/security.txt. Tidak ada kolom Policy dan tidak ada pernyataan safe harbour; kontaknya adalah kotak surat webmaster umum.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

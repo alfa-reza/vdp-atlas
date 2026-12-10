@@ -2,9 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**2 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (3)](#universitas--institusi-3)
+**3 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (4)](#universitas--institusi-4)
 
-## Pemerintah pusat (3)
+## Pemerintah pusat (4)
+
+- [**DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program**](https://dict.gov.ph/) · `cert-ph@dict.gov.ph` · **Safe harbor:** Eksplisit · **Pengakuan:** Sertifikat, Hall of Fame · **Imbalan:** Imbalan opsional (Hadiah uang ditentukan dan dibayarkan oleh masing-masing entitas peserta. Pengakuan berkisar dari ucapan terima kasih dan pencantuman di Hall of Fame hingga Sertifikat Penghargaan, dengan Sertifikat + Hall of Fame untuk temuan kritis.) · EN
+  Program nasional yang dikelola Biro Keamanan Siber DICT (PMO) dengan CERT-PH sebagai unit pelaksana. URL portal VDPP belum diumumkan secara publik; sementara itu laporan dan masalah insiden dapat dikirim ke CERT-PH di cert-ph@dict.gov.ph. Program ini berlaku untuk lembaga pemerintah pusat, GOCC, GFI, SUC, operator infrastruktur informasi kritis, dan entitas swasta yang terdaftar. **Batasan:** Hadiah uang memerlukan verifikasi Know Your Contributor (KYC) DICT: ID resmi pemerintah yang valid, data kontak terverifikasi, dan Researcher Participation Agreement yang ditandatangani (ditambah NBI Clearance untuk program bug bounty privat). Laporan tanpa KYC tetap menerima pengakuan non-uang..
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Researchers acting in good faith shall not be subject to administrative, civil, or criminal liability under RA 10175, RA 10173, or other relevant laws, provided that: a. They test only declared in-scope systems; b. No unauthorized data exfiltration, alteration, or service disruption occurs; c. Vulnerabilities are reported responsibly and privately to DICT or the authorized entity; and d. No public disclosure occurs prior to resolution or express permission."
+  - **Formulir laporan:** https://cms-cdn.e.gov.ph/DICT/pdf/%5BSigned%5D_VDP%20Guidelines.pdf
+
+  </details>
 
 ### Kontak pelaporan pasif (3)
 
@@ -39,13 +48,14 @@
 
   </details>
 
-## Universitas & institusi (3)
+## Universitas & institusi (4)
 
-### Kontak pelaporan pasif (3)
+### Kontak pelaporan pasif (4)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Ateneo de Manila University - University Data Protection Office**](https://ateneo.edu/central/udpo/faqs/security-incidents) (`alert.udpo@ateneo.edu`, EN) - Kantor Perlindungan Data Universitas dan Tim Respons Insiden Keamanannya menerima laporan insiden keamanan dan kebocoran data melalui Formulir Kontak publik dan alert.udpo@ateneo.edu (keluhan; info.udpo@ateneo.edu untuk pertanyaan). Ini adalah saluran pelaporan insiden, bukan izin untuk menguji sistem; tidak ditemukan kebijakan pengungkapan kerentanan atau bug bounty.
 - [**University of Nueva Caceres**](https://unc.edu.ph/.well-known/security.txt) - security.txt hanya menurut agregator (unc.edu.ph); verifikasi live sebelum melapor.
 - [**UP Diliman**](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) (`dpo.updiliman@up.edu.ph`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan terjanji; kanal insiden privasi terbuka siapa pun (dpo.updiliman@up.edu.ph); pelaporan insiden, bukan VDP kerentanan.
 - [**UP Mindanao**](https://upmin.edu.ph/.well-known/security.txt) - security.txt hanya menurut agregator (upmin.edu.ph); verifikasi live sebelum melapor.

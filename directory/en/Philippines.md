@@ -2,9 +2,18 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**2 active VDPs/bounties** · **9 passive channels** · [National government (3)](#national-government-3) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (3)](#universities--institutions-3)
+**3 active VDPs/bounties** · **10 passive channels** · [National government (4)](#national-government-4) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (4)](#universities--institutions-4)
 
-## National government (3)
+## National government (4)
+
+- [**DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program**](https://dict.gov.ph/) · `cert-ph@dict.gov.ph` · **Safe harbor:** Explicit · **Recognition:** Certificate, Hall of Fame · **Reward:** Discretionary reward (Monetary incentives are determined and disbursed by each participating entity. Recognition ranges from acknowledgment and a Hall of Fame mention to a Certificate of Recognition, with Certificate + Hall of Fame for critical findings.) · EN
+  National program run by the DICT Cybersecurity Bureau (PMO) with CERT-PH as implementing unit. The VDPP portal URL has not been publicly announced yet; in the meantime reports and incident concerns can be sent to CERT-PH at cert-ph@dict.gov.ph. It applies to national government agencies, GOCCs, GFIs, SUCs, critical information infrastructure operators, and enrolled private entities. **Restriction:** Cash rewards require DICT Know Your Contributor (KYC) verification: a valid government-issued ID, verified contact details, and a signed Researcher Participation Agreement (plus NBI Clearance for the private bug bounty program). Reports without KYC still receive non-monetary recognition..
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Researchers acting in good faith shall not be subject to administrative, civil, or criminal liability under RA 10175, RA 10173, or other relevant laws, provided that: a. They test only declared in-scope systems; b. No unauthorized data exfiltration, alteration, or service disruption occurs; c. Vulnerabilities are reported responsibly and privately to DICT or the authorized entity; and d. No public disclosure occurs prior to resolution or express permission."
+  - **Submission URL:** https://cms-cdn.e.gov.ph/DICT/pdf/%5BSigned%5D_VDP%20Guidelines.pdf
+
+  </details>
 
 ### Passive reporting channels (3)
 
@@ -39,13 +48,14 @@
 
   </details>
 
-## Universities & institutions (3)
+## Universities & institutions (4)
 
-### Passive reporting channels (3)
+### Passive reporting channels (4)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Ateneo de Manila University - University Data Protection Office**](https://ateneo.edu/central/udpo/faqs/security-incidents) (`alert.udpo@ateneo.edu`, EN) - The University Data Protection Office and its Security Incident Response Team accept reports of security incidents and data breaches through a public Contact Form and alert.udpo@ateneo.edu (complaints; info.udpo@ateneo.edu for inquiries). This is an incident-reporting channel, not an authorization to test systems; no vulnerability disclosure policy or bug bounty was found.
 - [**University of Nueva Caceres**](https://unc.edu.ph/.well-known/security.txt) - security.txt per aggregator only (unc.edu.ph); verify live before reporting.
 - [**UP Diliman**](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) (`dpo.updiliman@up.edu.ph`, EN) - Open to international researchers. Privacy-incident channel open to anyone (dpo.updiliman@up.edu.ph); incident reporting, not a vuln VDP.
 - [**UP Mindanao**](https://upmin.edu.ph/.well-known/security.txt) - security.txt per aggregator only (upmin.edu.ph); verify live before reporting.

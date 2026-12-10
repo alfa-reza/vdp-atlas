@@ -2,9 +2,17 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**0 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
+**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (2)
+
+- [**Brunei Cybersecurity Association (BCSA) Vulnerability Disclosure**](https://bcsa.bn/security) · `security@bcsa.bn` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  VDP asosiasi keamanan siber nasional Brunei yang berbasis anggota. Laporan dikonfirmasi dalam 5 hari kerja, tersedia pengakuan publik bila diminta, tidak ada bounty berbayar, dan menerbitkan security.txt sesuai RFC 9116. **Batasan:** Hanya uji akun yang Anda miliki atau yang telah Anda dapatkan izin tegas untuk menggunakannya..
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue legal action against researchers who report in good faith and follow the guidance on this page."
+
+  </details>
 
 ### Kontak pelaporan pasif (1)
 

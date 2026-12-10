@@ -2,18 +2,19 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (2)](#universitas--institusi-2)
+**9 VDP & bounty aktif** · **7 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (2)
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**GovTech VDP**](https://www.tech.gov.sg/report-vulnerability/) (EN) - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
+- [**SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure**](https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-) (`SINGCERT@csa.gov.sg`, EN) - Kanal koordinasi CSIRT nasional Singapura. SingCERT mengonfirmasi laporan dalam 5 hari kerja dan dapat memberikan ID CVE. Kebijakan ini tidak memberi imbalan dan menyatakan tidak memberikan perlindungan dari tanggung jawab hukum. **Batasan:** Laporkan lebih dulu ke pemilik sistem; SingCERT hanya berkoordinasi bila pemilik tidak dapat dihubungi. Bila memungkinkan, minta izin pemilik sebelum melakukan pengujian..
 
-## Perusahaan & platform (8)
+## Perusahaan & platform (12)
 
 - [**Aztech**](https://kylaconnect.com/vulnerability-disclosure-policy/) · `security@aztech.com` · **Safe harbor:** Belum diketahui
   Grup elektronik Singapura yang berkantor pusat di Singapura dengan halaman pengungkapan kerentanan Kyla Connect.
@@ -23,6 +24,9 @@
 
 - [**Ghost**](https://docs.ghost.org/security) · `security@ghost.org` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kebijakan keamanan sumber terbuka dengan kredit untuk commit keamanan.
+
+- [**OCBC Vulnerability Disclosure Policy**](https://www.ocbc.com/group/vdp.page) · **Safe harbor:** Tidak ada · EN
+  Terbuka untuk publik melalui formulir. Laporan dikirim tanpa mengharapkan imbalan, dan OCBC memperoleh hak atas laporan tersebut. Formulir dihosting di portal VDP bertenaga YesWeHack pada domain milik OCBC sendiri.
 
 - [**Payboy**](https://payboy.biz/security) · `security@payboy.biz` · **Safe harbor:** Belum diketahui
   Payboy adalah perusahaan perangkat lunak HR asal Singapura dengan halaman keamanan; terdaftar di diodb sebagai safe harbor sebagian (belum diverifikasi)
@@ -38,13 +42,16 @@
 
   </details>
 
-### Kontak pelaporan pasif (2)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Changi Airport Group**](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif.
+- [**M1 Vulnerability Disclosure Policy**](https://www.m1.com.sg/report-vulnerability) (EN) - Formulir pengungkapan yang dihosting sendiri di situs M1. Kebijakan secara tegas tidak mengizinkan tindakan yang melanggar hukum yang berlaku, dan tidak menawarkan imbalan maupun pengakuan.
 - [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
+- [**Trust Bank Vulnerability Disclosure Policy**](https://trustbank.sg/vulnerability-disclosure-policy) (EN) - VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan.
+- [**UOB Vulnerability Disclosure Programme**](https://www.uob.com.sg/uobgroup/vdp-eg.page) (EN) - VDP tingkat grup yang terbuka bagi nasabah, peneliti, dan mitra. Kebijakan melarang eksploitasi dan pengungkapan publik serta tidak menawarkan imbalan. Formulir laporan berjalan di portal VDP bertenaga YesWeHack pada domain milik UOB sendiri.
 
 ## Universitas & institusi (2)
 

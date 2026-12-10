@@ -6,7 +6,7 @@
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-2410-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1722-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-364-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-2433-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1730-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-369-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
 
 > [!NOTE]
-> Per **2026-12-10**, direktori ini menghimpun **2.410 entri** (**1.722 VDP & bug bounty aktif** dan **688 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
+> Per **2026-12-10**, direktori ini menghimpun **2.433 entri** (**1.730 VDP & bug bounty aktif** dan **703 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.
 
 ## Navigasi Cepat
@@ -72,7 +72,7 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Swiss](directory/id/Switzerland.md) | 14 | 2 |
 | [Uni Emirat Arab](directory/id/United-Arab-Emirates.md) | 12 | 3 |
 
-<details><summary><strong>Semua negara dengan VDP & bounty aktif (98)</strong></summary>
+<details><summary><strong>Semua negara dengan VDP & bounty aktif (99)</strong></summary>
 
 | Negara | VDP & Bounty Aktif | Kontak Pasif |
 |---|---:|---:|
@@ -91,12 +91,13 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Bhutan](directory/id/Bhutan.md) | 1 | 1 |
 | [Bolivia](directory/id/Bolivia.md) | 2 | 0 |
 | [Brasil](directory/id/Brazil.md) | 6 | 31 |
+| [Brunei](directory/id/Brunei.md) | 1 | 1 |
 | [Ceko](directory/id/Czech-Republic.md) | 5 | 5 |
 | [Chili](directory/id/Chile.md) | 2 | 4 |
 | [Denmark](directory/id/Denmark.md) | 5 | 4 |
 | [Ekuador](directory/id/Ecuador.md) | 2 | 3 |
 | [Estonia](directory/id/Estonia.md) | 1 | 1 |
-| [Filipina](directory/id/Philippines.md) | 2 | 9 |
+| [Filipina](directory/id/Philippines.md) | 3 | 10 |
 | [Finlandia](directory/id/Finland.md) | 3 | 5 |
 | [Georgia](directory/id/Georgia.md) | 1 | 1 |
 | [Guinea](directory/id/Guinea.md) | 1 | 1 |
@@ -127,13 +128,13 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Madagascar](directory/id/Madagascar.md) | 1 | 0 |
 | [Makedonia Utara](directory/id/North-Macedonia.md) | 1 | 1 |
 | [Maladewa](directory/id/Maldives.md) | 1 | 0 |
-| [Malaysia](directory/id/Malaysia.md) | 6 | 7 |
+| [Malaysia](directory/id/Malaysia.md) | 7 | 11 |
 | [Malta](directory/id/Malta.md) | 1 | 0 |
 | [Maroko](directory/id/Morocco.md) | 7 | 10 |
 | [Mauritius](directory/id/Mauritius.md) | 1 | 0 |
 | [Meksiko](directory/id/Mexico.md) | 2 | 3 |
 | [Mesir](directory/id/Egypt.md) | 7 | 5 |
-| [Myanmar](directory/id/Myanmar.md) | 1 | 1 |
+| [Myanmar](directory/id/Myanmar.md) | 1 | 3 |
 | [Nepal](directory/id/Nepal.md) | 4 | 4 |
 | [Nigeria](directory/id/Nigeria.md) | 4 | 3 |
 | [Norwegia](directory/id/Norway.md) | 8 | 4 |
@@ -153,7 +154,7 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Rwanda](directory/id/Rwanda.md) | 1 | 1 |
 | [Selandia Baru](directory/id/New-Zealand.md) | 11 | 4 |
 | [Senegal](directory/id/Senegal.md) | 2 | 4 |
-| [Singapura](directory/id/Singapore.md) | 8 | 3 |
+| [Singapura](directory/id/Singapore.md) | 9 | 7 |
 | [Slovenia](directory/id/Slovenia.md) | 1 | 0 |
 | [Spanyol](directory/id/Spain.md) | 6 | 7 |
 | [Sri Lanka](directory/id/Sri-Lanka.md) | 5 | 6 |
@@ -163,7 +164,7 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Swiss](directory/id/Switzerland.md) | 14 | 2 |
 | [Taiwan](directory/id/Taiwan.md) | 9 | 6 |
 | [Tanzania](directory/id/Tanzania.md) | 1 | 1 |
-| [Thailand](directory/id/Thailand.md) | 2 | 7 |
+| [Thailand](directory/id/Thailand.md) | 3 | 8 |
 | [Tiongkok](directory/id/China.md) | 4 | 0 |
 | [Tunisia](directory/id/Tunisia.md) | 5 | 3 |
 | [Turki](directory/id/Turkey.md) | 8 | 4 |
@@ -171,13 +172,13 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Uni Emirat Arab](directory/id/United-Arab-Emirates.md) | 12 | 3 |
 | [Uruguay](directory/id/Uruguay.md) | 2 | 1 |
 | [Uzbekistan](directory/id/Uzbekistan.md) | 4 | 4 |
-| [Vietnam](directory/id/Vietnam.md) | 2 | 3 |
+| [Vietnam](directory/id/Vietnam.md) | 5 | 6 |
 | [Yordania](directory/id/Jordan.md) | 1 | 3 |
 | [Zambia](directory/id/Zambia.md) | 2 | 0 |
 
 </details>
 
-<details><summary><strong>Negara yang baru memiliki kontak pelaporan pasif (68 - tanpa izin menguji)</strong></summary>
+<details><summary><strong>Negara yang baru memiliki kontak pelaporan pasif (67 - tanpa izin menguji)</strong></summary>
 
 | Negara | Kontak Pasif |
 |---|---:|
@@ -191,7 +192,6 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Benin](directory/id/Benin.md) | 2 |
 | [Bosnia dan Herzegovina](directory/id/Bosnia-and-Herzegovina.md) | 1 |
 | [Botswana](directory/id/Botswana.md) | 2 |
-| [Brunei](directory/id/Brunei.md) | 1 |
 | [Bulgaria](directory/id/Bulgaria.md) | 1 |
 | [Burkina Faso](directory/id/Burkina-Faso.md) | 1 |
 | [Chad](directory/id/Chad.md) | 1 |
