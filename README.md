@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-2400-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1715-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-357-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-2410-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1722-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-364-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-10**, this directory tracks **2,400 entries** (**1,715 active VDPs & bug bounties** and **685 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-10**, this directory tracks **2,410 entries** (**1,722 active VDPs & bug bounties** and **688 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
@@ -62,7 +62,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [Global & Multi-Country Programs](directory/en/global.md) | 615 | 9 |
 | [United States](directory/en/United-States.md) | 301 | 19 |
 | [Netherlands](directory/en/Netherlands.md) | 150 | 11 |
-| [United Kingdom](directory/en/United-Kingdom.md) | 81 | 27 |
+| [United Kingdom](directory/en/United-Kingdom.md) | 88 | 30 |
 | [Indonesia](directory/en/Indonesia.md) | 79 | 168 |
 | [India](directory/en/India.md) | 60 | 6 |
 | [Germany](directory/en/Germany.md) | 43 | 11 |
@@ -167,7 +167,7 @@ All **17 programs** below currently pass our stricter checks: **explicit written
 | [Turkey](directory/en/Turkey.md) | 8 | 4 |
 | [Ukraine](directory/en/Ukraine.md) | 1 | 0 |
 | [United Arab Emirates](directory/en/United-Arab-Emirates.md) | 12 | 3 |
-| [United Kingdom](directory/en/United-Kingdom.md) | 81 | 27 |
+| [United Kingdom](directory/en/United-Kingdom.md) | 88 | 30 |
 | [United States](directory/en/United-States.md) | 301 | 19 |
 | [Uruguay](directory/en/Uruguay.md) | 2 | 1 |
 | [Uzbekistan](directory/en/Uzbekistan.md) | 4 | 4 |

@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**81 active VDPs/bounties** · **27 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (50)](#subnational-governments-50) · [Companies & platforms (48)](#companies--platforms-48) · [Universities & institutions (2)](#universities--institutions-2) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**88 active VDPs/bounties** · **30 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (50)](#subnational-governments-50) · [Companies & platforms (57)](#companies--platforms-57) · [Universities & institutions (3)](#universities--institutions-3) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (7)
 
@@ -161,7 +161,7 @@
 - [**Westminster City Council**](https://www.westminster.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via web agency Big Blue Door; NCSC baseline.
 - [**Worcestershire County Council**](https://www.worcestershire.gov.uk/.well-known/security.txt) (`cybersecurity@worcestershire.gov.uk`, EN) - Open to international researchers. None stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21.
 
-## Companies & platforms (48)
+## Companies & platforms (57)
 
 - [**AGS Airports**](https://www.agsairports.co.uk/report-a-vulnerability/) · **Safe harbor:** Partial · EN
   Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated.
@@ -180,6 +180,15 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy."
+
+  </details>
+
+- [**BT Group (incl. EE)**](https://www.bt.com/about/contact-bt/responsible-disclosure) · `btcertcc@bt.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  BT Group (including EE, Plusnet and Openreach) runs a responsible disclosure policy with a web reporting form and a 90-day resolution aim. No paid bounty; reporters of confirmed vulnerabilities are recognised in BT's Hall of Fame with their consent.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "To the extent compatible with its legal obligations, BT will not take civil action against or seek prosecution of security researchers who report any security vulnerability on a BT service or system, where the researcher has acted in good faith and in accordance with this disclosure policy."
+  - **Hall of Fame link:** https://www.bt.com/about/contact-bt/responsible-disclosure/hall-of-fame
 
   </details>
 
@@ -204,6 +213,14 @@
 - [**Contensis**](https://www.contensis.com/security) · `security@contensis.com` · **Safe harbor:** Unknown · EN
   Contensis is a UK content management system provider with a dedicated security page.
 
+- [**Darktrace**](https://www.darktrace.com/legal/vulnerability-disclosure-policy) · `vulnerability-disclosure@darktrace.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Cambridge-based Darktrace promises full credit in release notes and no legal action for in-scope reports (Darktrace appliances and sensors are the listed scope); initial contact by email, secure methods can follow. Policy body is a linked PDF.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Darktrace Limited will not engage in legal action against individuals who submit vulnerability reports through our Vulnerability Reporting Disclosure Program."
+
+  </details>
+
 - [**Dato Capital**](https://en.datocapital.com/report-security-issue.html) · `security@datocapital.com` · **Safe harbor:** Unknown
   Dato Capital is a UK-headquartered business information provider with a security issue reporting page.
 
@@ -221,6 +238,14 @@
 
 - [**EMBL-EBI**](https://www.ebi.ac.uk/security/) · `csirt@ebi.ac.uk` · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN
   Open to international researchers. Active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution.
+
+- [**GameChanger360**](https://gamechanger360.co.uk/legal/vulnerability-disclosure) · `security@gamechanger360.co.uk` · **Safe harbor:** Explicit · EN
+  UK govtech company with a detailed self-hosted disclosure policy covering its website; scope questions can be sent to security@gamechanger360.co.uk before testing. No monetary reward offered.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Where you act in good faith and within this policy, we will treat your research as authorised"
+
+  </details>
 
 - [**Global**](https://global.com/bug-bounty-policy/) · `bugbounty@global.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   UK media and entertainment company with a bug bounty policy; listed in diodb as full safe harbor (unverified)
@@ -255,6 +280,14 @@
 
 - [**Impero Software**](https://www.ativion.com/security) · `security@imperosoftware.com` · **Safe harbor:** Unknown
   UK-based education software vendor with a dedicated vulnerability reporting page.
+
+- [**IoT Technologies**](https://iottechnologies.co.uk/vulnerability-disclosure-policy) · `security@iottechnologies.co.uk` · **Safe harbor:** Explicit · EN
+  UK IoT security company; reports by email with encrypted submission available on request. Explicitly states it runs no bug bounty and pays no rewards, fees or gifts.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not take legal action against researchers acting in good faith under this policy."
+
+  </details>
 
 - [**Jisc**](https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy) · `vulnerability@jisc.ac.uk` · **Safe harbor:** Unknown
   UK education and research network Jisc vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)
@@ -296,6 +329,15 @@
 - [**Pitchero**](https://www.pitchero.com/security-policy) · `security@pitchero.com` · **Safe harbor:** Unknown
   UK sports club management platform with a public security policy. Listed in diodb as partial safe harbor (unverified)
 
+- [**Quarterwise**](https://quarterwise.co.uk/security/disclosure) · `security@quarterwise.co.uk` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Paid bounty (Rewards paid for the first report of a confirmed in-scope vulnerability with a working demonstration: Critical £500, High £250, Medium £100 (read 2026-12-09).) · EN
+  UK fintech for HMRC-related tax tools with a self-hosted policy: report via its security report form or email; credit is requested per researcher preference and rewards are paid by severity.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "If you make a good-faith effort to follow these rules, we will treat your research as authorised. We will not pursue or support legal action against you for it"
+  - **Submission URL:** https://quarterwise.co.uk/security/report
+
+  </details>
+
 - [**Recognise Bank**](https://recognisebank.co.uk/responsible-disclosure-policy/) · **Safe harbor:** None · EN
   UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit.
 
@@ -316,6 +358,22 @@
 
 - [**SureVine**](https://www.surevine.com/responsible-disclosure-policy/) · `security@surevine.com` · **Safe harbor:** Unknown
   UK secure collaboration software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+- [**swiftRMS**](https://swiftrms.co.uk/security-policy) · `security@swiftrms.co.uk` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  UK software-as-a-service provider for housing repair management; reports by email, public credit on request, no paid bug bounty.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue or support legal action against you for good-faith research that follows this policy."
+
+  </details>
+
+- [**Tesco Insurance**](https://www.tescoinsurance.com/security/disclosure/) · `SecurityDisclosure@tescoims.com` · **Safe harbor:** Explicit · EN
+  Vulnerability Disclosure Programme for Tesco Insurance assets; reports with all relevant information go to SecurityDisclosure@tescoims.com. Page verified live 2026-12-09; no bounty or safe-harbor statement found on the page.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, applicable anti-hacking, or anti-technology control circumvention laws if you have not caused harm to Tesco Insurance or its customers."
+
+  </details>
 
 - [**The Hut Group**](https://www.thg.com/security-issues) · `securitybugs@thehutgroup.com` · **Safe harbor:** Unknown
   British e-commerce group headquartered in Manchester with a bounty page and PGP key.
@@ -339,14 +397,16 @@
 
   </details>
 
-### Passive reporting channels (1)
+### Passive reporting channels (3)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
+- [**Co-op Group**](https://www.coop.co.uk/terms/vulnerability-disclosure) (`vulnerability.disclosure@coop.co.uk`, EN) - Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt)
+- [**Deliveroo**](https://deliveroo.co.uk/.well-known/security.txt) (`reports.vulnerability@deliveroo.com`, EN) - Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.
 - [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt.
 
-## Universities & institutions (2)
+## Universities & institutions (3)
 
 - [**Bournemouth University BU-CERT**](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) · `cert@bournemouth.ac.uk` · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing.
@@ -358,6 +418,13 @@
   - **Safe harbor quote:** "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy."
 
   </details>
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**University of Warwick**](https://warwick.ac.uk/.well-known/security.txt) (`CSIIRT@warwick.ac.uk`, EN) - University of Warwick publishes a security.txt (Expires 2027-02-28) directing reports to the WAR-CSIIRT team by email, with a published PGP key. No standalone vulnerability disclosure policy page was found at verification time.
 
 ## Open-source & infrastructure (1)
 

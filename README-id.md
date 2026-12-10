@@ -6,7 +6,7 @@
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-2400-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1715-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-357-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-2410-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1722-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-364-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
 
 > [!NOTE]
-> Per **2026-12-10**, direktori ini menghimpun **2.400 entri** (**1.715 VDP & bug bounty aktif** dan **685 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
+> Per **2026-12-10**, direktori ini menghimpun **2.410 entri** (**1.722 VDP & bug bounty aktif** dan **688 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.
 
 ## Navigasi Cepat
@@ -64,7 +64,7 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Program Global & Lintas Negara](directory/id/global.md) | 615 | 9 |
 | [Amerika Serikat](directory/id/United-States.md) | 301 | 19 |
 | [Belanda](directory/id/Netherlands.md) | 150 | 11 |
-| [Inggris](directory/id/United-Kingdom.md) | 81 | 27 |
+| [Inggris](directory/id/United-Kingdom.md) | 88 | 30 |
 | [India](directory/id/India.md) | 60 | 6 |
 | [Jerman](directory/id/Germany.md) | 43 | 11 |
 | [Australia](directory/id/Australia.md) | 32 | 11 |
@@ -103,7 +103,7 @@ Seluruh **17 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Hongaria](directory/id/Hungary.md) | 1 | 0 |
 | [India](directory/id/India.md) | 60 | 6 |
 | [Indonesia](directory/id/Indonesia.md) | 79 | 168 |
-| [Inggris](directory/id/United-Kingdom.md) | 81 | 27 |
+| [Inggris](directory/id/United-Kingdom.md) | 88 | 30 |
 | [Irak](directory/id/Iraq.md) | 3 | 4 |
 | [Irlandia](directory/id/Ireland.md) | 1 | 1 |
 | [Islandia](directory/id/Iceland.md) | 3 | 1 |

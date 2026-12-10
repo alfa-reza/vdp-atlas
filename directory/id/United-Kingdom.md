@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**81 VDP & bounty aktif** · **27 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (50)](#pemerintah-daerah-50) · [Perusahaan & platform (48)](#perusahaan--platform-48) · [Universitas & institusi (2)](#universitas--institusi-2) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**88 VDP & bounty aktif** · **30 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (50)](#pemerintah-daerah-50) · [Perusahaan & platform (57)](#perusahaan--platform-57) · [Universitas & institusi (3)](#universitas--institusi-3) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (7)
 
@@ -161,7 +161,7 @@
 - [**Westminster City Council**](https://www.westminster.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via agensi web Big Blue Door; baseline NCSC.
 - [**Worcestershire County Council**](https://www.worcestershire.gov.uk/.well-known/security.txt) (`cybersecurity@worcestershire.gov.uk`, EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21.
 
-## Perusahaan & platform (48)
+## Perusahaan & platform (57)
 
 - [**AGS Airports**](https://www.agsairports.co.uk/report-a-vulnerability/) · **Safe harbor:** Parsial · EN
   Operator bandara Aberdeen, Glasgow, Southampton; respons 5 hari kerja, triase 10 hari; tanpa DoS, tanpa laporan TLS/header, tanpa tuntutan kompensasi. Tidak ada batas peserta.
@@ -180,6 +180,15 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "It does not give you permission to act in any manner that is inconsistent with the law... However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy."
+
+  </details>
+
+- [**BT Group (incl. EE)**](https://www.bt.com/about/contact-bt/responsible-disclosure) · `btcertcc@bt.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+  BT Group (termasuk EE, Plusnet, dan Openreach) menjalankan kebijakan responsible disclosure dengan formulir laporan web dan target penyelesaian 90 hari. Tidak ada bounty berbayar; pelapor kerentanan terkonfirmasi diakui di Hall of Fame BT dengan persetujuan mereka.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "To the extent compatible with its legal obligations, BT will not take civil action against or seek prosecution of security researchers who report any security vulnerability on a BT service or system, where the researcher has acted in good faith and in accordance with this disclosure policy."
+  - **Tautan Hall of Fame:** https://www.bt.com/about/contact-bt/responsible-disclosure/hall-of-fame
 
   </details>
 
@@ -204,6 +213,14 @@
 - [**Contensis**](https://www.contensis.com/security) · `security@contensis.com` · **Safe harbor:** Belum diketahui · EN
   Contensis adalah penyedia sistem manajemen konten asal Inggris dengan halaman keamanan khusus.
 
+- [**Darktrace**](https://www.darktrace.com/legal/vulnerability-disclosure-policy) · `vulnerability-disclosure@darktrace.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Darktrace yang berbasis di Cambridge menjanjikan kredit penuh di release notes dan tidak akan menuntut secara hukum untuk laporan in-scope (Darktrace appliances dan sensors adalah scope yang tercantum); kontak awal via email, metode aman menyusul. Isi kebijakan berupa PDF tautan.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Darktrace Limited will not engage in legal action against individuals who submit vulnerability reports through our Vulnerability Reporting Disclosure Program."
+
+  </details>
+
 - [**Dato Capital**](https://en.datocapital.com/report-security-issue.html) · `security@datocapital.com` · **Safe harbor:** Belum diketahui
   Dato Capital adalah penyedia informasi bisnis yang berkantor pusat di Inggris dengan halaman pelaporan masalah keamanan.
 
@@ -221,6 +238,14 @@
 
 - [**EMBL-EBI**](https://www.ebi.ac.uk/security/) · `csirt@ebi.ac.uk` · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN
   Terbuka untuk peneliti internasional. Hall of Fame aktif dengan tautan LinkedIn/GitHub (peneliti Indonesia terbukti); ack ≤3 hari kerja; permukaan bioinformatika luas; hapus data terambil ≤1 bulan setelah resolusi.
+
+- [**GameChanger360**](https://gamechanger360.co.uk/legal/vulnerability-disclosure) · `security@gamechanger360.co.uk` · **Safe harbor:** Eksplisit · EN
+  Perusahaan govtech Inggris dengan kebijakan disclosure self-hosted yang rinci untuk situsnya; pertanyaan scope dapat dikirim ke security@gamechanger360.co.uk sebelum pengujian. Tidak menawarkan reward moneter.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Where you act in good faith and within this policy, we will treat your research as authorised"
+
+  </details>
 
 - [**Global**](https://global.com/bug-bounty-policy/) · `bugbounty@global.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
   Perusahaan media dan hiburan Inggris dengan kebijakan bug bounty dan tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -255,6 +280,14 @@
 
 - [**Impero Software**](https://www.ativion.com/security) · `security@imperosoftware.com` · **Safe harbor:** Belum diketahui
   Vendor perangkat lunak pendidikan yang berbasis di Inggris dengan halaman pelaporan kerentanan.
+
+- [**IoT Technologies**](https://iottechnologies.co.uk/vulnerability-disclosure-policy) · `security@iottechnologies.co.uk` · **Safe harbor:** Eksplisit · EN
+  Perusahaan keamanan IoT Inggris; laporan via email dengan pengiriman terenkripsi tersedia atas permintaan. Menyatakan eksplisit tidak menjalankan bug bounty dan tidak membayar reward, biaya, atau hadiah.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not take legal action against researchers acting in good faith under this policy."
+
+  </details>
 
 - [**Jisc**](https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy) · `vulnerability@jisc.ac.uk` · **Safe harbor:** Belum diketahui
   Kebijakan pengungkapan kerentanan jaringan pendidikan dan riset Inggris Jisc. Tercatat di diodb sebagai safe harbor penuh (belum diverifikasi)
@@ -296,6 +329,15 @@
 - [**Pitchero**](https://www.pitchero.com/security-policy) · `security@pitchero.com` · **Safe harbor:** Belum diketahui
   Platform manajemen klub olahraga asal Inggris dengan kebijakan keamanan publik. Tercatat di diodb sebagai partial safe harbor (belum terverifikasi)
 
+- [**Quarterwise**](https://quarterwise.co.uk/security/disclosure) · `security@quarterwise.co.uk` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (Hadiah dibayar untuk laporan pertama kerentanan in-scope yang terkonfirmasi dengan demonstrasi yang bekerja: Critical £500, High £250, Medium £100 (dibaca 2026-12-09).) · EN
+  Fintech Inggris untuk alat pajak terkait HMRC dengan kebijakan self-hosted: laporan via form security report atau email; kredit mengikuti preferensi peneliti dan reward dibayar berdasarkan severity.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "If you make a good-faith effort to follow these rules, we will treat your research as authorised. We will not pursue or support legal action against you for it"
+  - **Formulir laporan:** https://quarterwise.co.uk/security/report
+
+  </details>
+
 - [**Recognise Bank**](https://recognisebank.co.uk/responsible-disclosure-policy/) · **Safe harbor:** Tidak ada · EN
   Bank tantangan Inggris; layanan yang menghadap internet masuk lingkup; kunci PGP ditawarkan. Tanpa batas peserta.
 
@@ -316,6 +358,22 @@
 
 - [**SureVine**](https://www.surevine.com/responsible-disclosure-policy/) · `security@surevine.com` · **Safe harbor:** Belum diketahui
   Perusahaan perangkat lunak kolaborasi aman asal Inggris dengan kebijakan pengungkapan yang bertanggung jawab. Tercatat di diodb sebagai partial safe harbor (belum diverifikasi)
+
+- [**swiftRMS**](https://swiftrms.co.uk/security-policy) · `security@swiftrms.co.uk` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
+  Penyedia SaaS Inggris untuk manajemen perumahan; laporan via email, kredit publik atas permintaan, tanpa bug bounty berbayar.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not pursue or support legal action against you for good-faith research that follows this policy."
+
+  </details>
+
+- [**Tesco Insurance**](https://www.tescoinsurance.com/security/disclosure/) · `SecurityDisclosure@tescoims.com` · **Safe harbor:** Eksplisit · EN
+  Vulnerability Disclosure Programme untuk aset Tesco Insurance; laporan lengkap dikirim ke SecurityDisclosure@tescoims.com. Halaman terverifikasi live 2026-12-09; tidak ada bounty atau pernyataan safe harbor di halaman.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "We will not initiate or support legal action against you for accidental, good-faith violations of this policy, applicable anti-hacking, or anti-technology control circumvention laws if you have not caused harm to Tesco Insurance or its customers."
+
+  </details>
 
 - [**The Hut Group**](https://www.thg.com/security-issues) · `securitybugs@thehutgroup.com` · **Safe harbor:** Belum diketahui
   Grup e-commerce Inggris yang berbasis di Manchester dengan halaman bounty dan kunci PGP.
@@ -339,14 +397,16 @@
 
   </details>
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (3)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
+- [**Co-op Group**](https://www.coop.co.uk/terms/vulnerability-disclosure) (`vulnerability.disclosure@coop.co.uk`, EN) - Kebijakan menyatakan Co-op tidak menjalankan bug bounty atau program reward dan tidak dapat memberi pengakuan atau hadiah; laporan dikirim ke vulnerability.disclosure@coop.co.uk (juga ada di security.txt)
+- [**Deliveroo**](https://deliveroo.co.uk/.well-known/security.txt) (`reports.vulnerability@deliveroo.com`, EN) - Deliveroo menerbitkan security.txt yang live (dibaca 2026-12-09) dengan reports.vulnerability@deliveroo.com dan kunci PGP di security-report.deliveroo.net; tidak ada halaman kebijakan publik yang bisa diakses, jadi safe harbor dan reward tidak diketahui.
 - [**Nationwide Building Society**](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) (EN) - Pengakuan publik diskresioner, tanpa HoF tetap; temuan pasif saja / minta izin dulu; alur post-auth butuh akun Inggris; ambil email laporan dari security.txt live.
 
-## Universitas & institusi (2)
+## Universitas & institusi (3)
 
 - [**Bournemouth University BU-CERT**](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) · `cert@bournemouth.ac.uk` · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Direklasifikasi dari pasif: kebijakan responsible disclosure resmi BU-CERT beserta Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). Kebijakan mencadangkan hak BU-CERT menerima/menolak laporan dan redaksi safe harbor-nya belum terkonfirmasi; email izin dulu sebelum pengujian aktif apa pun.
@@ -358,6 +418,13 @@
   - **Kutipan safe harbor:** "The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy."
 
   </details>
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**University of Warwick**](https://warwick.ac.uk/.well-known/security.txt) (`CSIIRT@warwick.ac.uk`, EN) - University of Warwick menerbitkan security.txt (kedaluwarsa 2027-02-28) yang mengarahkan laporan ke tim WAR-CSIIRT via email, dengan kunci PGP yang dipublikasikan. Tidak ditemukan halaman kebijakan disclosure terpisah saat verifikasi.
 
 ## Open-source & infrastruktur (1)
 
