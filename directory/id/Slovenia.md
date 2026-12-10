@@ -2,7 +2,16 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**1 VDP & bounty aktif** · **0 kontak pasif** · [Perusahaan & platform (1)](#perusahaan--platform-1)
+**1 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1)
+
+## Pemerintah pusat (1)
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**SI-CERT / Nacionalni odzivni center za kibernetsko varnost**](https://cert.si/) (`cert@cert.si`, SL/EN) - CSIRT nasional Slovenia sekaligus koordinator resmi pengungkapan kerentanan secara terkoordinasi menurut Undang-Undang Keamanan Informasi (ZinfV-1). Kerentanan dilaporkan lewat email ke cert@cert.si; SI-CERT bertindak sebagai perantara tepercaya dan menjaga anonimitas pelapor.
 
 ## Perusahaan & platform (1)
 

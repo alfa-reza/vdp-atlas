@@ -1,5 +1,82 @@
 [
   {
+    "id": "rs-a1-srbija",
+    "name": "A1 Srbija",
+    "country_code": "RS",
+    "category": "company",
+    "official_url": "https://a1.rs/",
+    "policy_url": "https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje",
+    "contact_url": null,
+    "contact_email": "responsible.disclosure@a1.group",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://keys.openpgp.org/search?q=C45195B3EB908ADBCDD2982C8F522AE81AE885B2",
+    "hall_of_fame_url": null,
+    "domains": [
+      "a1.rs"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Nećemo podizati optužnicu kao rezultat demonstriranja ranjivosti. Preduslov je da poštuješ gore navedene uslove.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Serbian mobile operator. Its responsible disclosure page, in Serbian, offers an email contact and PGP fingerprint shared across A1 Group and states that no reward is promised.",
+      "id": "Operator seluler Serbia. Halaman pengungkapan bertanggung jawab dalam bahasa Serbia menyediakan kontak email dan sidik jari PGP yang dipakai bersama di grup A1 serta menyatakan tidak ada hadiah yang dijanjikan."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "rs-rnids",
+    "name": "RNIDS (Serbian National Internet Domain Registry)",
+    "country_code": "RS",
+    "category": "national_government",
+    "official_url": "https://www.rnids.rs/",
+    "policy_url": "https://www.rnids.rs/en/security-policy",
+    "contact_url": "https://www.rnids.rs/en/contact",
+    "contact_email": "security@rnids.rs",
+    "securitytxt_url": "https://www.rnids.rs/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rnids.rs"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "RNIDS considers vulnerability research conducted in accordance with this policy to be authorized. RNIDS will not initiate legal action against individuals who act in good faith, comply with this policy, and allow reasonable time for remediation prior to public disclosure.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SR"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Registry of the .rs and .срб national domains. Publishes an RFC 9116 security.txt and a coordinated disclosure policy with a legal safe harbor section; reports go to security@rnids.rs.",
+      "id": "Registri domain nasional .rs dan .срб. Menerbitkan security.txt RFC 9116 dan kebijakan pengungkapan terkoordinasi dengan bagian safe harbor hukum; laporan dikirim ke security@rnids.rs."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "rs-srb-cert-govcert-rs",
     "name": "SRB-CERT + GOVCERT.RS",
     "country_code": "RS",

@@ -1,5 +1,44 @@
 [
   {
+    "id": "gr-grnet-cert-cert-gr",
+    "name": "GRNET CERT (CERT-GR)",
+    "country_code": "GR",
+    "category": "national_government",
+    "official_url": "https://cert.grnet.gr/en/report",
+    "policy_url": null,
+    "contact_url": "https://cert.grnet.gr/en/report",
+    "contact_email": "cert@grnet.gr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "grnet.gr"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "EL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National research and education CERT of Greece (GRNET). Public incident reporting page with email contact cert@grnet.gr and PGP key fingerprint AB282D0F01688D2938E5470AEF9BCF8F79CD0710. No safe harbor statement on the page.",
+      "id": "CERT nasional untuk jaringan riset dan pendidikan Yunani (GRNET). Halaman pelaporan insiden publik dengan kontak email cert@grnet.gr dan sidik jari kunci PGP AB282D0F01688D2938E5470AEF9BCF8F79CD0710. Tidak ada pernyataan safe harbor di halaman tersebut."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "gr-ncsa",
     "name": "NCSA",
     "country_code": "GR",
@@ -36,5 +75,42 @@
       "en": "no recognition promised; competent security authority; municipal obligations recently extended; passive-findings channel. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary sources; confirm live on official portal before sending",
       "id": "tanpa pengakuan yang dijanjikan; otoritas keamanan kompeten; kewajiban baru diperluas; kanal temuan pasif. Kontak csirt@cyber.gov.gr / info@cyber.gov.gr berasal dari sumber sekunder; konfirmasi live di portal resmi sebelum mengirim"
     }
+  },
+  {
+    "id": "gr-viva-com",
+    "name": "Viva.com",
+    "country_code": "GR",
+    "category": "company",
+    "official_url": "https://www.viva.com/en-gr/responsible-vulnerability-disclosure",
+    "policy_url": "https://www.viva.com/en-gr/responsible-vulnerability-disclosure",
+    "contact_url": "https://www.viva.com/en-gr/responsible-vulnerability-disclosure",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "viva.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "When reporting a security vulnerability, viva.com will not pursue claims against you in response to your report.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Greek payments technology company (Athens). Responsible Vulnerability Disclosure programme with a submission form on the page. The policy asks researchers to act in good faith, requests 60-90 days before public disclosure, and states that viva.com will not pursue claims in response to a report. No reward is mentioned.",
+      "id": "Perusahaan teknologi pembayaran Yunani (Athena). Program Responsible Vulnerability Disclosure dengan formulir pengiriman di halaman tersebut. Kebijakan meminta peneliti bertindak dengan itikad baik, meminta waktu 60-90 hari sebelum pengungkapan publik, dan menyatakan viva.com tidak akan menuntut atas laporan yang dikirim. Tidak disebutkan adanya hadiah."
+    },
+    "program_type": "active"
   }
 ]

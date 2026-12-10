@@ -1,5 +1,43 @@
 [
   {
+    "id": "ee-bigbank",
+    "name": "Bigbank",
+    "country_code": "EE",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ca.bigbank.eu/security",
+    "policy_url": "https://ca.bigbank.eu/security",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bigbank.eu"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Bigbank's security.txt links a responsible disclosure policy at ca.bigbank.eu/security with reports to security@bigbank.eu and a public hall of fame, though the policy page returned empty content.",
+      "id": "security.txt Bigbank menautkan kebijakan responsible disclosure di ca.bigbank.eu/security dengan laporan ke security@bigbank.eu dan hall of fame publik, meskipun halaman kebijakannya mengembalikan konten kosong."
+    }
+  },
+  {
     "id": "ee-cert-ee-ria",
     "name": "CERT-EE / RIA",
     "country_code": "EE",
@@ -38,41 +76,165 @@
     }
   },
   {
-    "id": "ee-bigbank",
-    "name": "Bigbank",
+    "id": "ee-coop-pank",
+    "name": "Coop Pank",
     "country_code": "EE",
     "category": "company",
-    "program_type": "active",
-    "official_url": "https://ca.bigbank.eu/security",
-    "policy_url": "https://ca.bigbank.eu/security",
+    "official_url": "https://www.cooppank.ee/",
+    "policy_url": null,
     "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
+    "contact_email": "bug@cooppank.ee",
+    "securitytxt_url": "https://www.cooppank.ee/.well-known/security.txt",
+    "pgp_key_url": "https://www.cooppank.ee/.well-known/pgp-key.txt",
     "hall_of_fame_url": null,
     "domains": [
-      "bigbank.eu"
+      "cooppank.ee"
     ],
     "channels": [
-      "email",
-      "security_txt"
+      "security_txt",
+      "email"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
     "recognition": [
-      "hall_of_fame"
+      "unknown"
     ],
-    "reward": "none",
+    "reward": "unknown",
     "reward_details": null,
     "languages": [
       "EN"
     ],
     "restriction": null,
-    "source": "public-bugbounty-programs",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "Bigbank's security.txt links a responsible disclosure policy at ca.bigbank.eu/security with reports to security@bigbank.eu and a public hall of fame, though the policy page returned empty content.",
-      "id": "security.txt Bigbank menautkan kebijakan responsible disclosure di ca.bigbank.eu/security dengan laporan ke security@bigbank.eu dan hall of fame publik, meskipun halaman kebijakannya mengembalikan konten kosong."
-    }
+      "en": "Coop Pank publishes an RFC 9116 security.txt with a dedicated security mailbox (bug@cooppank.ee) and a PGP key. No public vulnerability disclosure policy page was found, so safe-harbor terms are unknown.",
+      "id": "Coop Pank menerbitkan security.txt sesuai RFC 9116 dengan kotak surel khusus keamanan (bug@cooppank.ee) dan kunci PGP. Tidak ditemukan halaman kebijakan pengungkapan kerentanan publik, sehingga ketentuan safe harbor tidak diketahui."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "ee-lhv-bank",
+    "name": "LHV Bank AS",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://www.lhv.ee/en/vulnerability-disclosure",
+    "policy_url": "https://www.lhv.ee/en/vulnerability-disclosure",
+    "contact_url": "https://www.lhv.ee/en/security",
+    "contact_email": "security@lhv.ee",
+    "securitytxt_url": "https://www.lhv.ee/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lhv.ee"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "You are authorized to perform limited good-faith security testing of LHV Bank’s publicly accessible services only if you comply with the rules below and act in accordance with applicable law.",
+    "recognition": [
+      "discretionary"
+    ],
+    "reward": "discretionary",
+    "reward_details": {
+      "en": "LHV does not currently operate a public bug bounty program. Depending on the impact and quality of your report, LHV may, at its discretion, acknowledge your contribution. Any acknowledgement, including a financial reward, is not guaranteed.",
+      "id": "LHV saat ini tidak menjalankan program bug bounty publik. Bergantung pada dampak dan kualitas laporan Anda, LHV dapat memberikan pengakuan atas kontribusi Anda sesuai kebijakannya sendiri. Pengakuan apa pun, termasuk imbalan finansial, tidak dijamin."
+    },
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "LHV Bank AS publishes a vulnerability disclosure policy, a security.txt and an embedded PGP key. Testing is authorized for publicly accessible services under the rules in the policy; DoS, access to other users' data, social engineering and malware are prohibited. LHV says it does not run a public bug bounty and that acknowledgement, including any financial reward, is discretionary.",
+      "id": "LHV Bank AS menerbitkan kebijakan pengungkapan kerentanan, security.txt, dan kunci PGP yang disematkan. Pengujian diizinkan pada layanan yang dapat diakses publik dengan mengikuti aturan kebijakan; DoS, akses ke data pengguna lain, social engineering, dan malware dilarang. LHV menyatakan tidak menjalankan bug bounty publik dan bahwa pengakuan, termasuk imbalan finansial, bersifat diskresioner."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "ee-seb-pank",
+    "name": "SEB Pank",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://www.seb.ee/en/vulnerability-reporting",
+    "policy_url": "https://www.seb.ee/en/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": "vulnerability.reporting@seb.ee",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.seb.ee/sites/default/files/AS%20SEB%20Pank.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "seb.ee"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "SEB does not provide any financial reward for reporting vulnerabilities.",
+      "id": "SEB tidak memberikan imbalan finansial untuk pelaporan kerentanan."
+    },
+    "languages": [
+      "EN",
+      "ET"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SEB Pank's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given.",
+      "id": "Halaman pelaporan kerentanan SEB Pank menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "ee-swedbank",
+    "name": "Swedbank",
+    "country_code": "EE",
+    "category": "company",
+    "official_url": "https://www.swedbank.ee/",
+    "policy_url": "https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@swedbank.com",
+    "securitytxt_url": "https://www.swedbank.ee/.well-known/security.txt",
+    "pgp_key_url": "https://online.swedbank.se/ConditionsEarchive/download?bankid=1111&id=WEBDOC-PRODE23972153",
+    "hall_of_fame_url": null,
+    "domains": [
+      "swedbank.ee",
+      "swedbank.lv",
+      "swedbank.lt"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "SV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Group-wide vulnerability disclosure page of Swedbank (Swedish parent site) with the address responsible-disclosure@swedbank.com and a PGP key. Identical security.txt files are published on swedbank.ee, swedbank.lv and swedbank.lt. Anonymous reports are accepted, but the page makes no safe-harbor or reward commitment.",
+      "id": "Halaman pengungkapan kerentanan tingkat grup Swedbank (situs induk di Swedia) dengan alamat responsible-disclosure@swedbank.com dan kunci PGP. Berkas security.txt yang sama diterbitkan di swedbank.ee, swedbank.lv, dan swedbank.lt. Laporan anonim diterima, tetapi halaman tersebut tidak memberikan komitmen safe harbor atau imbalan."
+    },
+    "program_type": "passive"
   }
 ]

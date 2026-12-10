@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**8 active VDPs/bounties** · **1 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (2)](#universities--institutions-2)
+**9 active VDPs/bounties** · **2 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (2)
 
@@ -28,17 +28,31 @@
 - [**Ropaži Municipality**](https://cvd.cert.lv/programs/view/23) · **Safe harbor:** Partial · **Recognition:** Letter · EN
   Official cvd.cert.lv program covering ropazi.lv, the "Ropažu novads" mobile app, Ulbroka secondary school site and other municipal resources. "Finansiāla atlīdzība ... šobrīd netiek piedāvāta." Positive publicity/support after remediation may be provided on request.
 
-## Companies & platforms (2)
+## Companies & platforms (4)
+
+- [**airBaltic**](https://www.airbaltic.com/) · `itsec@airbaltic.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/LV
+  Latvian airline headquartered in Riga. The VDP covers its mobile app and airbaltic domains; reports by email to itsec@airbaltic.com or through the CERT.lv CVD platform. Explicit safe harbor for good-faith researchers. PGP key on the policy page. No paid bounty.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "We accept vulnerability reports for our products listed above according to “Reporting a Vulnerability” guidelines and airBaltic agrees not to pursue legal action against good faith individuals who:
+- Comply with this policy during security research;
+- Engage in testing products and services without harming airBaltic and/or its customers;
+- Refrain from disclosing any discovered vulnerability details to the public before a mutually agreed-upon timeframe expires;
+- Adhere to the laws of their location and the location of airBaltic;"
+  - **Submission URL:** https://cvd.cert.lv/
+
+  </details>
 
 - [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Domain registry security contact; vulnerability reporting channel; operational infrastructure protection.
 
-### Passive reporting channels (1)
+### Passive reporting channels (2)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**mikrotik.com**](https://mikrotik.com/supportsec) - MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker.
+- [**SEB banka**](https://www.seb.lv/en/vulnerability-reporting) (`vulnerability.reporting@seb.lv`, EN/LV) - SEB banka's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Latvian-language version of the page is also published.
 
 ## Universities & institutions (2)
 

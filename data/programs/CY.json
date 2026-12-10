@@ -1,5 +1,44 @@
 [
   {
+    "id": "cy-cyprus-connect",
+    "name": "Cyprus Connect (Topify Consulting Ltd)",
+    "country_code": "CY",
+    "category": "company",
+    "official_url": "https://cyprusconnect.net/legal/vulnerability-disclosure",
+    "policy_url": "https://cyprusconnect.net/legal/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security@cyprusconnect.net",
+    "securitytxt_url": "https://cyprusconnect.net/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cyprusconnect.net"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you act in good faith and follow this policy, we will consider your research authorised, we will not take legal action against you for it, and we will support you if a third party does.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "EL"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Compliance and hosting software company in Limassol, Cyprus (Topify Consulting Ltd). Vulnerability Disclosure Policy v1.1 with a published security.txt (Contact security@cyprusconnect.net, Policy link). No paid bounty; researchers can be credited publicly on request.",
+      "id": "Perusahaan perangkat lunak kepatuhan dan hosting di Limassol, Siprus (Topify Consulting Ltd). Kebijakan Vulnerability Disclosure v1.1 dengan security.txt yang dipublikasikan (kontak security@cyprusconnect.net, tautan kebijakan). Tidak ada bounty berbayar; peneliti dapat menerima kredit publik atas permintaan."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "cy-cyprus-municipalities-via-csirt-cy",
     "name": "Cyprus; municipalities via CSIRT-CY",
     "country_code": "CY",

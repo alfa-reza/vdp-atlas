@@ -2,11 +2,11 @@
 
 # VDP Atlas
 
-**Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di 171 negara serta platform global.**
+**Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di 172 negara serta platform global.**
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-2558-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1774-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-400-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-2602-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1795-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-417-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
 
 > [!NOTE]
-> Per **2026-12-10**, direktori ini menghimpun **2.558 entri** (**1.774 VDP & bug bounty aktif** dan **784 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
+> Per **2026-12-10**, direktori ini menghimpun **2.602 entri** (**1.795 VDP & bug bounty aktif** dan **807 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.
 
 ## Navigasi Cepat
@@ -32,20 +32,25 @@
 
 ## Target Pilihan untuk Pemula
 
-Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**, halaman kebijakannya telah diperiksa saat audit QA, serta menawarkan **apresiasi publik yang terverifikasi**.
+Seluruh **30 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**, halaman kebijakannya telah diperiksa saat audit QA, serta menawarkan **apresiasi publik yang terverifikasi**.
 
 | Program | Negara | Bentuk Apresiasi | Bahasa |
 |---|---|---|---|
 | [**2degrees Coordinated Vulnerability Disclosure**](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) | [Selandia Baru](directory/id/New-Zealand.md) | Ucapan terima kasih | EN |
+| [**airBaltic**](https://www.airbaltic.com/) | [Latvia](directory/id/Latvia.md) | Ucapan terima kasih | EN/LV |
 | [**Astrum Company**](https://www.astrum.company/legal/seguridad/) | [Chili](directory/id/Chile.md) | Ucapan terima kasih | ES |
 | [**Banda Aceh-CSIRT**](https://csirt.bandaacehkota.go.id/persyaratan-sertifikat-apresiasi.html) | [Indonesia](directory/id/Indonesia.md) | Sertifikat | ID |
+| [**BlackDogs CSIRT Andorra (BD-CSIRT-AD)**](https://blackdogs.io/) | [Andorra](directory/id/Andorra.md) | Ucapan terima kasih | EN/ES/CA |
+| [**Bookify Malta**](https://bookify.mt/legal/vulnerability-disclosure/) | [Malta](directory/id/Malta.md) | Ucapan terima kasih | EN |
 | [**Canton of Jura / RCJU**](https://www.jura.ch/scripts/index.aspx?idn=12853) | [Swiss](directory/id/Switzerland.md) | Kredit CVE, Ucapan terima kasih | FR/EN |
+| [**Cyprus Connect (Topify Consulting Ltd)**](https://cyprusconnect.net/legal/vulnerability-disclosure) | [Siprus](directory/id/Cyprus.md) | Ucapan terima kasih | EN/EL |
 | [**Five Digital Solutions**](https://five.sa/bug-bounty) | [Arab Saudi](directory/id/Saudi-Arabia.md) | Hall of Fame | AR/EN |
 | [**Global IT Firm**](https://www.globalitfirm.net/security.html) | [Liberia](directory/id/Liberia.md) | Ucapan terima kasih | EN |
 | [**GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)**](https://govhunter.madiunkab.go.id/) | [Indonesia](directory/id/Indonesia.md) | Hall of Fame | ID |
 | [**KaperX (Kaper Group SARL)**](https://kaperx.ma/) | [Maroko](directory/id/Morocco.md) | Ucapan terima kasih | EN/FR/AR |
 | [**Khepee**](https://khepee.com) | [Nepal](directory/id/Nepal.md) | Ucapan terima kasih | EN |
 | [**Lexxen**](https://www.lexxen.com/pt-br/security) | [Brasil](directory/id/Brazil.md) | Surat apresiasi | PT/EN |
+| [**MC (MCretail, SGPS, S.A. / Sonae MC)**](https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/) | [Portugal](directory/id/Portugal.md) | Ucapan terima kasih | PT/EN |
 | [**Neural Technology Solutions, SRL**](https://www.neural.com.do/vulnerability-disclosure/) | [Republik Dominika](directory/id/Dominican-Republic.md) | Ucapan terima kasih | EN/ES |
 | [**ONGSEC**](https://www.ongsec.com/en/security.html) | [Turki](directory/id/Turkey.md) | Kredit CVE, Surat apresiasi, Ucapan terima kasih | TR/EN |
 | [**Prendy (VENDLY S.A.S.)**](https://prendy.ec/es/security) | [Ekuador](directory/id/Ecuador.md) | Ucapan terima kasih | ES/EN |
@@ -59,6 +64,7 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [**TicketDaddy**](https://ticketdaddy.io/security/disclosure) | [Global](directory/id/global.md) | Hall of Fame, Surat apresiasi | EN |
 | [**Treebo Hotels**](https://www.treebo.com) | [India](directory/id/India.md) | Ucapan terima kasih | EN |
 | [**Verisure Perú**](https://www.verisure.pe/responsible-disclosure-policy) | [Peru](directory/id/Peru.md) | Ucapan terima kasih | ES |
+| [**VF Empire Corp Ltd**](https://vfempire.com/legal/security-policy) | [Malta](directory/id/Malta.md) | Ucapan terima kasih | EN/MT/DE |
 | [**Wave Mobile Money Responsible Disclosure**](https://wave.com) | [Senegal](directory/id/Senegal.md) | Ucapan terima kasih | EN/FR |
 
 ## Jelajahi per Negara
@@ -71,7 +77,7 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Program Global & Lintas Negara](directory/id/global.md) | 616 | 9 |
 | [Amerika Serikat](directory/id/United-States.md) | 301 | 19 |
 | [Belanda](directory/id/Netherlands.md) | 150 | 11 |
-| [Inggris](directory/id/United-Kingdom.md) | 88 | 30 |
+| [Inggris](directory/id/United-Kingdom.md) | 89 | 30 |
 | [India](directory/id/India.md) | 68 | 16 |
 | [Jerman](directory/id/Germany.md) | 43 | 11 |
 | [Australia](directory/id/Australia.md) | 32 | 11 |
@@ -79,17 +85,19 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Swiss](directory/id/Switzerland.md) | 14 | 2 |
 | [Afrika Selatan](directory/id/South-Africa.md) | 12 | 6 |
 
-<details><summary><strong>Semua negara dengan VDP & bounty aktif (103)</strong></summary>
+<details><summary><strong>Semua negara dengan VDP & bounty aktif (111)</strong></summary>
 
 | Negara | VDP & Bounty Aktif | Kontak Pasif |
 |---|---:|---:|
 | [Afrika Selatan](directory/id/South-Africa.md) | 12 | 6 |
 | [Aljazair](directory/id/Algeria.md) | 1 | 5 |
 | [Amerika Serikat](directory/id/United-States.md) | 301 | 19 |
+| [Andorra](directory/id/Andorra.md) | 1 | 1 |
 | [Arab Saudi](directory/id/Saudi-Arabia.md) | 10 | 7 |
 | [Argentina](directory/id/Argentina.md) | 6 | 12 |
 | [Australia](directory/id/Australia.md) | 32 | 11 |
 | [Austria](directory/id/Austria.md) | 5 | 6 |
+| [Azerbaijan](directory/id/Azerbaijan.md) | 1 | 2 |
 | [Bahamas](directory/id/Bahamas.md) | 1 | 1 |
 | [Bahrain](directory/id/Bahrain.md) | 2 | 1 |
 | [Bangladesh](directory/id/Bangladesh.md) | 10 | 7 |
@@ -100,22 +108,23 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Bolivia](directory/id/Bolivia.md) | 2 | 1 |
 | [Brasil](directory/id/Brazil.md) | 6 | 39 |
 | [Brunei](directory/id/Brunei.md) | 1 | 1 |
-| [Ceko](directory/id/Czech-Republic.md) | 5 | 5 |
+| [Bulgaria](directory/id/Bulgaria.md) | 1 | 1 |
+| [Ceko](directory/id/Czech-Republic.md) | 7 | 9 |
 | [Chili](directory/id/Chile.md) | 3 | 5 |
 | [Denmark](directory/id/Denmark.md) | 5 | 4 |
 | [Ekuador](directory/id/Ecuador.md) | 3 | 4 |
-| [Estonia](directory/id/Estonia.md) | 1 | 1 |
+| [Estonia](directory/id/Estonia.md) | 2 | 4 |
 | [Filipina](directory/id/Philippines.md) | 3 | 10 |
 | [Finlandia](directory/id/Finland.md) | 3 | 5 |
-| [Georgia](directory/id/Georgia.md) | 1 | 1 |
+| [Georgia](directory/id/Georgia.md) | 2 | 2 |
 | [Guinea](directory/id/Guinea.md) | 1 | 1 |
-| [Hongaria](directory/id/Hungary.md) | 1 | 0 |
+| [Hongaria](directory/id/Hungary.md) | 1 | 1 |
 | [India](directory/id/India.md) | 68 | 16 |
 | [Indonesia](directory/id/Indonesia.md) | 79 | 168 |
-| [Inggris](directory/id/United-Kingdom.md) | 88 | 30 |
+| [Inggris](directory/id/United-Kingdom.md) | 89 | 30 |
 | [Irak](directory/id/Iraq.md) | 3 | 4 |
 | [Irlandia](directory/id/Ireland.md) | 1 | 1 |
-| [Islandia](directory/id/Iceland.md) | 3 | 1 |
+| [Islandia](directory/id/Iceland.md) | 3 | 2 |
 | [Israel](directory/id/Israel.md) | 4 | 1 |
 | [Italia](directory/id/Italy.md) | 9 | 12 |
 | [Jamaica](directory/id/Jamaica.md) | 2 | 3 |
@@ -127,18 +136,19 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Kenya](directory/id/Kenya.md) | 5 | 8 |
 | [Kolombia](directory/id/Colombia.md) | 2 | 5 |
 | [Korea Selatan](directory/id/South-Korea.md) | 7 | 3 |
+| [Kroasia](directory/id/Croatia.md) | 1 | 2 |
 | [Kuwait](directory/id/Kuwait.md) | 2 | 2 |
-| [Latvia](directory/id/Latvia.md) | 8 | 1 |
+| [Latvia](directory/id/Latvia.md) | 9 | 2 |
 | [Lesotho](directory/id/Lesotho.md) | 1 | 1 |
 | [Liberia](directory/id/Liberia.md) | 1 | 0 |
 | [Libya](directory/id/Libya.md) | 1 | 1 |
-| [Lituania](directory/id/Lithuania.md) | 1 | 2 |
+| [Lituania](directory/id/Lithuania.md) | 1 | 3 |
 | [Luksemburg](directory/id/Luxembourg.md) | 2 | 1 |
 | [Madagascar](directory/id/Madagascar.md) | 1 | 0 |
 | [Makedonia Utara](directory/id/North-Macedonia.md) | 1 | 1 |
 | [Maladewa](directory/id/Maldives.md) | 1 | 2 |
 | [Malaysia](directory/id/Malaysia.md) | 7 | 11 |
-| [Malta](directory/id/Malta.md) | 1 | 0 |
+| [Malta](directory/id/Malta.md) | 3 | 0 |
 | [Maroko](directory/id/Morocco.md) | 9 | 12 |
 | [Mauritius](directory/id/Mauritius.md) | 2 | 0 |
 | [Meksiko](directory/id/Mexico.md) | 2 | 3 |
@@ -155,7 +165,7 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Pantai Gading](directory/id/Cote-d-Ivoire.md) | 2 | 3 |
 | [Peru](directory/id/Peru.md) | 5 | 3 |
 | [Polandia](directory/id/Poland.md) | 4 | 2 |
-| [Portugal](directory/id/Portugal.md) | 3 | 5 |
+| [Portugal](directory/id/Portugal.md) | 5 | 6 |
 | [Prancis](directory/id/France.md) | 8 | 24 |
 | [Qatar](directory/id/Qatar.md) | 2 | 1 |
 | [Republik Dominika](directory/id/Dominican-Republic.md) | 5 | 0 |
@@ -164,8 +174,11 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Rwanda](directory/id/Rwanda.md) | 1 | 2 |
 | [Selandia Baru](directory/id/New-Zealand.md) | 11 | 4 |
 | [Senegal](directory/id/Senegal.md) | 3 | 5 |
+| [Serbia](directory/id/Serbia.md) | 2 | 1 |
 | [Singapura](directory/id/Singapore.md) | 9 | 7 |
-| [Slovenia](directory/id/Slovenia.md) | 1 | 0 |
+| [Siprus](directory/id/Cyprus.md) | 1 | 2 |
+| [Slovenia](directory/id/Slovenia.md) | 1 | 1 |
+| [Slowakia](directory/id/Slovakia.md) | 1 | 1 |
 | [Spanyol](directory/id/Spain.md) | 6 | 7 |
 | [Sri Lanka](directory/id/Sri-Lanka.md) | 7 | 9 |
 | [Sudan](directory/id/Sudan.md) | 1 | 4 |
@@ -178,31 +191,29 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Tiongkok](directory/id/China.md) | 4 | 0 |
 | [Tunisia](directory/id/Tunisia.md) | 6 | 8 |
 | [Turki](directory/id/Turkey.md) | 8 | 4 |
-| [Ukraina](directory/id/Ukraine.md) | 1 | 0 |
+| [Ukraina](directory/id/Ukraine.md) | 3 | 1 |
 | [Uni Emirat Arab](directory/id/United-Arab-Emirates.md) | 12 | 3 |
 | [Uruguay](directory/id/Uruguay.md) | 4 | 3 |
 | [Uzbekistan](directory/id/Uzbekistan.md) | 4 | 4 |
 | [Vietnam](directory/id/Vietnam.md) | 5 | 6 |
 | [Yordania](directory/id/Jordan.md) | 1 | 3 |
+| [Yunani](directory/id/Greece.md) | 1 | 2 |
 | [Zambia](directory/id/Zambia.md) | 2 | 0 |
 | [Zimbabwe](directory/id/Zimbabwe.md) | 2 | 1 |
 
 </details>
 
-<details><summary><strong>Negara yang baru memiliki kontak pelaporan pasif (67 - tanpa izin menguji)</strong></summary>
+<details><summary><strong>Negara yang baru memiliki kontak pelaporan pasif (61 - tanpa izin menguji)</strong></summary>
 
 | Negara | Kontak Pasif |
 |---|---:|
 | [Albania](directory/id/Albania.md) | 2 |
-| [Andorra](directory/id/Andorra.md) | 1 |
 | [Antigua dan Barbuda](directory/id/Antigua-and-Barbuda.md) | 1 |
 | [Armenia](directory/id/Armenia.md) | 1 |
-| [Azerbaijan](directory/id/Azerbaijan.md) | 1 |
 | [Barbados](directory/id/Barbados.md) | 4 |
 | [Benin](directory/id/Benin.md) | 3 |
 | [Bosnia dan Herzegovina](directory/id/Bosnia-and-Herzegovina.md) | 1 |
 | [Botswana](directory/id/Botswana.md) | 3 |
-| [Bulgaria](directory/id/Bulgaria.md) | 1 |
 | [Burkina Faso](directory/id/Burkina-Faso.md) | 1 |
 | [Chad](directory/id/Chad.md) | 1 |
 | [Curaçao](directory/id/Curacao.md) | 1 |
@@ -224,28 +235,26 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Komoro](directory/id/Comoros.md) | 1 |
 | [Kongo](directory/id/Congo.md) | 3 |
 | [Kosta Rika](directory/id/Costa-Rica.md) | 3 |
-| [Kroasia](directory/id/Croatia.md) | 1 |
 | [Kuba](directory/id/Cuba.md) | 1 |
 | [Kyrgyzstan](directory/id/Kyrgyzstan.md) | 1 |
 | [Laos](directory/id/Laos.md) | 1 |
 | [Lebanon](directory/id/Lebanon.md) | 2 |
+| [Liechtenstein](directory/id/Liechtenstein.md) | 1 |
 | [Macau](directory/id/Macau.md) | 2 |
 | [Malawi](directory/id/Malawi.md) | 2 |
 | [Mali](directory/id/Mali.md) | 1 |
-| [Moldova](directory/id/Moldova.md) | 1 |
+| [Moldova](directory/id/Moldova.md) | 3 |
 | [Monaco](directory/id/Monaco.md) | 1 |
 | [Mongolia](directory/id/Mongolia.md) | 3 |
-| [Montenegro](directory/id/Montenegro.md) | 1 |
+| [Montenegro](directory/id/Montenegro.md) | 2 |
 | [Mozambique](directory/id/Mozambique.md) | 5 |
 | [Nikaragua](directory/id/Nicaragua.md) | 1 |
 | [Papua Nugini](directory/id/Papua-New-Guinea.md) | 2 |
 | [Paraguay](directory/id/Paraguay.md) | 3 |
 | [RD Kongo](directory/id/DR-Congo.md) | 4 |
 | [Samoa](directory/id/Samoa.md) | 1 |
-| [Serbia](directory/id/Serbia.md) | 1 |
 | [Seychelles](directory/id/Seychelles.md) | 1 |
 | [Sierra Leone](directory/id/Sierra-Leone.md) | 2 |
-| [Siprus](directory/id/Cyprus.md) | 2 |
 | [Somalia](directory/id/Somalia.md) | 1 |
 | [Sudan Selatan](directory/id/South-Sudan.md) | 2 |
 | [Suriname](directory/id/Suriname.md) | 1 |
@@ -259,7 +268,6 @@ Seluruh **24 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Vanuatu](directory/id/Vanuatu.md) | 1 |
 | [Venezuela](directory/id/Venezuela.md) | 2 |
 | [Yaman](directory/id/Yemen.md) | 1 |
-| [Yunani](directory/id/Greece.md) | 1 |
 
 </details>
 

@@ -40,5 +40,45 @@
       "en": "Security Researcher Wall of Fame (confirm; policy principles contradict commitment); ⚠️ written authorization required before any testing (email first; incidental findings may be reported directly); response ≤5 workdays",
       "id": "Security Researcher Wall of Fame (konfirmasi; prinsip kebijakan bertentangan dengan komitmen); ⚠️ otorisasi tertulis wajib sebelum pengujian apa pun (email dulu; temuan insidental boleh dilaporkan langsung); respons ≤5 hari kerja"
     }
+  },
+  {
+    "id": "si-si-cert",
+    "name": "SI-CERT / Nacionalni odzivni center za kibernetsko varnost",
+    "country_code": "SI",
+    "category": "national_government",
+    "official_url": "https://cert.si/",
+    "policy_url": "https://cert.si/koordinirano-razkrivanje-ranljivosti/",
+    "contact_url": null,
+    "contact_email": "cert@cert.si",
+    "securitytxt_url": "https://cert.si/.well-known/security.txt",
+    "pgp_key_url": "https://cert.si/fileadmin/dokumenti/si-cert/si-cert-pgp.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.si"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SL",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CSIRT of Slovenia and the statutory coordinator for coordinated vulnerability disclosure under the Information Security Act (ZInfV-1). Vulnerabilities are reported by email to cert@cert.si; SI-CERT acts as a trusted intermediary and keeps the reporter anonymous.",
+      "id": "CSIRT nasional Slovenia sekaligus koordinator resmi pengungkapan kerentanan secara terkoordinasi menurut Undang-Undang Keamanan Informasi (ZinfV-1). Kerentanan dilaporkan lewat email ke cert@cert.si; SI-CERT bertindak sebagai perantara tepercaya dan menjaga anonimitas pelapor."
+    },
+    "program_type": "passive"
   }
 ]

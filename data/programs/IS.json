@@ -79,43 +79,6 @@
     }
   },
   {
-    "id": "is-isnic-is-registry",
-    "name": "ISNIC; .is registry",
-    "country_code": "IS",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.isnic.is/en/about/disclosure",
-    "policy_url": "https://www.isnic.is/en/about/disclosure",
-    "contact_url": null,
-    "contact_email": "isnic@isnic.is",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "isnic.is"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first",
-      "id": "kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); isnic@isnic.is; temuan pasif/minimal saja, koordinasikan linimasa dulu"
-    }
-  },
-  {
     "id": "is-eve-online",
     "name": "EVE Online",
     "country_code": "IS",
@@ -150,6 +113,82 @@
     "notes": {
       "en": "Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online.",
       "id": "Studio game asal Islandia, CCP Games, menerbitkan kebijakan pengungkapan bertanggung jawab untuk EVE Online."
+    }
+  },
+  {
+    "id": "is-islandsbanki",
+    "name": "Íslandsbanki",
+    "country_code": "IS",
+    "category": "company",
+    "official_url": "https://www.islandsbanki.is/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "secops@islandsbanki.is",
+    "securitytxt_url": "https://www.islandsbanki.is/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.islandsbanki.is/en/article/thanks",
+    "domains": [
+      "islandsbanki.is"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "IS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Íslandsbanki publishes an RFC 9116 security.txt with a direct SecOps mailbox (secops@islandsbanki.is), a public thanks page listing responsible disclosures, and Icelandic/English language preferences. Its BugBounty field points to the Defend Iceland platform; no own policy page with safe-harbor terms was found.",
+      "id": "Íslandsbanki menerbitkan security.txt sesuai RFC 9116 dengan kotak surel SecOps langsung (secops@islandsbanki.is), halaman ucapan terima kasih publik yang mencantumkan pengungkapan bertanggung jawab, serta preferensi bahasa Islandia/Inggris. Kolom BugBounty mengarah ke platform Defend Iceland; tidak ditemukan halaman kebijakan sendiri dengan ketentuan safe harbor."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "is-isnic-is-registry",
+    "name": "ISNIC; .is registry",
+    "country_code": "IS",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.isnic.is/en/about/disclosure",
+    "policy_url": "https://www.isnic.is/en/about/disclosure",
+    "contact_url": null,
+    "contact_email": "isnic@isnic.is",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "isnic.is"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first",
+      "id": "kredit publik di situs web + media sosial, eksplisit tanpa kompensasi uang; kebijakan sangat ringkas pola RFPolicy 2.0 (beri tahu, beri waktu, koordinasikan linimasa); isnic@isnic.is; temuan pasif/minimal saja, koordinasikan linimasa dulu"
     }
   }
 ]

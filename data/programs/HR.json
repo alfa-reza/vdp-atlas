@@ -36,5 +36,83 @@
       "en": "no recognition promised; CERT.hr officially routes state bodies and local/regional self-government units to NCSC-HR; the official path for grad/županija assets; incident@cert.hr; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; CERT.hr resmi merutekan badan negara dan unit pemerintahan lokal/regional ke NCSC-HR; jalur resmi untuk aset grad/županija; incident@cert.hr; kanal temuan pasif"
     }
+  },
+  {
+    "id": "hr-resilix",
+    "name": "Resilix d.o.o.",
+    "country_code": "HR",
+    "category": "company",
+    "official_url": "https://www.resilix.hr/",
+    "policy_url": "https://www.resilix.hr/odgovorno-prijavljivanje",
+    "contact_url": null,
+    "contact_email": "info@resilix.hr",
+    "securitytxt_url": "https://www.resilix.hr/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "resilix.hr"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Potvrdu primitka šaljemo u roku od tri radna dana, a istraživače koji poštuju ova pravila ne prijavljujemo i ne tužimo.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "HR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Croatian cybersecurity consultancy based in Bjelovar. Its responsible disclosure page and RFC 9116 security.txt promise no legal action against good-faith researchers, public thanks and no cash rewards.",
+      "id": "Konsultan keamanan siber Kroasia yang berbasis di Bjelovar. Halaman pengungkapan bertanggung jawab dan security.txt RFC 9116 menjanjikan tidak ada tindakan hukum terhadap peneliti niat baik, ucapan terima kasih publik, dan tanpa hadiah uang."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "hr-zagrebacka-banka",
+    "name": "Zagrebačka banka",
+    "country_code": "HR",
+    "category": "company",
+    "official_url": "https://www.zaba.hr/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "security@unicreditgroup.zaba.hr",
+    "securitytxt_url": "https://www.zaba.hr/.well-known/security.txt",
+    "pgp_key_url": "https://www.zaba.hr/.well-known/pgp-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "zaba.hr"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "HR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Croatian bank in the UniCredit group. A security.txt served with an HTML wrapper lists a security email, an encryption key URL and a 2027 expiry, but no disclosure policy, safe harbor or reward.",
+      "id": "Bank Kroasia dalam grup UniCredit. security.txt yang disajikan dengan pembungkus HTML mencantumkan email keamanan, URL kunci enkripsi, dan masa berlaku 2027, tetapi tanpa kebijakan pengungkapan, safe harbor, atau hadiah."
+    },
+    "program_type": "passive"
   }
 ]

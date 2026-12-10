@@ -840,6 +840,12 @@
     "name_id": "Slovenia"
   },
   {
+    "country_code": "SK",
+    "slug": "Slovakia",
+    "name_en": "Slovakia",
+    "name_id": "Slowakia"
+  },
+  {
     "country_code": "SL",
     "slug": "Sierra-Leone",
     "name_en": "Sierra Leone",

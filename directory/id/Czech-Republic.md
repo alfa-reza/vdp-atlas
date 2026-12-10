@@ -2,9 +2,18 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (2)](#universitas--institusi-2)
+**7 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-## Pemerintah pusat (1)
+## Pemerintah pusat (2)
+
+- [**NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost**](https://nukib.gov.cz/) · `cvd@nukib.gov.cz` · **Safe harbor:** Eksplisit · CS/EN
+  Otoritas keamanan siber nasional dan markas CERT pemerintah yang menjadi koordinator nasional pengungkapan kerentanan terkoordinasi. Kebijakan CVD untuk nukib.gov.cz menyediakan safe harbor; formulir portal publik dan cvd@nukib.gov.cz menerima laporan kerentanan untuk sistem apa pun, bahkan secara anonim. **Batasan:** Otorisasi pengujian dalam kebijakan CVD mencakup situs nukib.gov.cz; kerentanan pada sistem lain dapat dilaporkan ke koordinator CVD nasional..
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "V případě, že objevitel zranitelnosti dodrží veškeré podmínky Politiky CVD, vzdávají se NÚKIB a společnost Active24, s.r.o., práva na náhradu škody vzniklé při objevování zranitelnosti, ledaže škoda byla způsobena hrubou nedbalostí nebo úmyslně."
+  - **Formulir laporan:** https://portal.nukib.gov.cz/chci-vyridit/hlaseni-zranitelnosti
+
+  </details>
 
 ### Kontak pelaporan pasif (1)
 
@@ -22,7 +31,7 @@
 
 - [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS) - Kontak kybez@brno.cz (unit keamanan siber kota); file sudah kedaluwarsa, jadi kontak bersifat best-effort. Tidak ada kebijakan atau izin pengujian.
 
-## Perusahaan & platform (6)
+## Perusahaan & platform (11)
 
 - [**Active24**](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) · `csirt@active24.cz` · **Safe harbor:** Belum diketahui
   Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan.
@@ -33,18 +42,30 @@
 - [**Kiwi.com**](https://www.kiwi.com/.well-known/security.txt) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (bug bounty HackerOne; nominal belum terverifikasi) · EN
   Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta.
 
+- [**Raiffeisenbank a.s. (Czech Republic)**](https://www.rb.cz/) · `csirt@rb.cz` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · CS/EN
+  Kebijakan Coordinated Vulnerability Disclosure Raiffeisenbank Ceko. Laporan melalui email ke alamat CSIRT di security.txt. Dijanjikan konfirmasi dalam 8 hari kerja dan penilaian dalam 30 hari kerja; NUKIB disebut sebagai koordinator CVD. Tidak ada bug bounty. **Batasan:** Pengujian terbatas pada aplikasi seluler bank sendiri dan API-nya; sistem pihak ketiga dan cloud di luar cakupan..
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If conditions are met according to the version of CVD policy in effect on the date the vulnerability was reported, Researcher acts in good faith and complies with applicable law: no civil claims, no criminal complaint filed."
+
+  </details>
+
 - [**T-Mobile Czech Republic**](https://www.t-mobile.cz/bug-bounty) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · CS
   Bug bounty T-Mobile Czech Republic berbahasa Ceko mencakup www.t-mobile.cz dan muj.t-mobile.cz, membayar hingga CZK 40.000 untuk SQL injection atau RCE yang dapat dieksploitasi dan hingga CZK 20.000 untuk CSRF terautentikasi, dengan laporan melalui email dan hall of fame.
 
 - [**Václav Havel Airport Prague / Letiště Praha**](https://www.prg.aero/en/vulnerability-disclosure-policy) · **Safe harbor:** Parsial · **Pengakuan:** Hall of Fame · EN/CS
   Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta.
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**CESNET**](https://csirt.cesnet.cz/en/vulnerability_report) - CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan.
+- [**CSIRT.CZ / Národní CSIRT České republiky**](https://csirt.cz/) (CS/EN) - CSIRT nasional Republik Ceko yang dioperasikan oleh CZ.NIC. Menerima laporan insiden dari publik dan entitas non-regulasi melalui formulir publik dan menyediakan security.txt (kontak abuse@nic.cz)
+- [**Komerční banka**](https://www.kb.cz/) (`itsoc@kb.cz`, EN/CS) - Hanya security.txt (Kontak itsoc@kb.cz, Expires 2030-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat operasi keamanan IT bank.
+- [**O2 Czech Republic CERT**](https://www.o2.cz/soukromi/cert) (`cert@o2.cz`, CS/EN) - CERT milik operator telekomunikasi yang terakreditasi Trusted Introducer sejak 2013. Laporan insiden dikirim ke abuse@o2.cz, masalah routing ke router@o2.cz, dan komunikasi keamanan lainnya ke cert@o2.cz (didukung PGP); deskripsi tim RFC 2350 tersedia. Program bug bounty O2 terpisah berjalan di HackerOne dan tidak dicantumkan di sini.
+- [**Česká spořitelna**](https://www.csas.cz/) (`cdc@csas.cz`, CS/EN) - Hanya security.txt (Kontak cdc@csas.cz, Expires 2099-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat pertahanan siber bank.
 
 ## Universitas & institusi (2)
 

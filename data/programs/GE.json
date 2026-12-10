@@ -72,5 +72,82 @@
       "en": "no recognition promised; cert@dga.gov.ge; Digital Governance Agency CERT covering government sites; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; cert@dga.gov.ge; CERT Digital Governance Agency yang mencakup situs pemerintah; kanal temuan pasif"
     }
+  },
+  {
+    "id": "ge-cert-ge",
+    "name": "CERT-GE (GRENA)",
+    "country_code": "GE",
+    "category": "national_government",
+    "official_url": "https://cert.ge/eng/about",
+    "policy_url": null,
+    "contact_url": "https://cert.ge/eng/contact",
+    "contact_email": "cert@cert.ge",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.ge",
+      "grena.ge"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "KA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT of the Georgian Research and Educational Networking Association (GRENA), established in 2007. It provides incident handling consultations and accepts reports at cert@cert.ge or through the incident reporting form.",
+      "id": "CERT dari Asosiasi Jaringan Riset dan Pendidikan Georgia (GRENA), didirikan pada 2007. Tim ini memberikan konsultasi penanganan insiden dan menerima laporan di cert@cert.ge atau melalui formulir pelaporan insiden."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "ge-tbc-insurance",
+    "name": "TBC Insurance",
+    "country_code": "GE",
+    "category": "company",
+    "official_url": "https://tbcinsurance.ge/",
+    "policy_url": "https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf",
+    "contact_url": null,
+    "contact_email": "websecurity@tbcinsurance.ge",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tbcinsurance.ge"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you adhere to the guidelines outlined above, we will not pursue or support any legal action related to your research",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TBC Insurance publishes a responsible disclosure policy for *.tbcinsurance.ge. Reports go to websecurity@tbcinsurance.ge; the company offers Hall of Fame recognition but no monetary bounty.",
+      "id": "TBC Insurance menerbitkan kebijakan pengungkapan bertanggung jawab untuk *.tbcinsurance.ge. Laporan dikirim ke websecurity@tbcinsurance.ge; perusahaan memberikan pengakuan Hall of Fame tetapi tidak ada hadiah uang."
+    },
+    "program_type": "active"
   }
 ]

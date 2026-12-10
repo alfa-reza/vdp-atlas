@@ -1,5 +1,44 @@
 [
   {
+    "id": "me-abiis",
+    "name": "ABIIS (Asocijacija za Bezbjednost i Istraživanje Informacionih Sistema)",
+    "country_code": "ME",
+    "category": "company",
+    "official_url": "https://abiis.me/",
+    "policy_url": "https://abiis.me/povjerenje-i-bezbjednost",
+    "contact_url": "https://abiis.me/kontakt",
+    "contact_email": "security@abiis.me",
+    "securitytxt_url": "https://abiis.me/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "abiis.me"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SR",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Montenegrin non-profit cybersecurity association in Herceg Novi. Publishes security.txt plus a trust page with a vulnerability reporting section; no safe harbor or reward is stated.",
+      "id": "Asosiasi nirlaba keamanan siber Montenegro di Herceg Novi. Menerbitkan security.txt serta halaman kepercayaan dengan bagian pelaporan kerentanan; tidak ada safe harbor atau hadiah."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "me-cirt-me-government-cirt",
     "name": "CIRT.ME / Government CIRT",
     "country_code": "ME",

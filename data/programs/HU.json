@@ -1,5 +1,44 @@
 [
   {
+    "id": "hu-nki-csirt",
+    "name": "NBSZ-NKI / Nemzeti Kiberbiztonsági Intézet (National Cyber Security Centre, Hungary)",
+    "country_code": "HU",
+    "category": "national_government",
+    "official_url": "https://nki.gov.hu/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "CSIRT@nki.gov.hu",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://nki.gov.hu/wp-content/uploads/2019/08/Nemzeti-Kibervédelmi-Intézet_0x1D16DFE7_public-1.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "nki.gov.hu"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "HU",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CSIRT of Hungary (NCSC-HU, operated by the Special Service for National Security). Incidents and vulnerabilities can be reported by email to CSIRT@nki.gov.hu or anonymously to hacker@nki.gov.hu, by phone at +36 1 336 4833, or via the incidens.nki.gov.hu reporting interface.",
+      "id": "CSIRT nasional Hungaria (NCSC-HU, di bawah Special Service for National Security). Insiden dan kerentanan dapat dilaporkan lewat email ke CSIRT@nki.gov.hu atau secara anonim ke hacker@nki.gov.hu, melalui telepon +36 1 336 4833, atau lewat antarmuka pelaporan incidens.nki.gov.hu."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "hu-webonic",
     "name": "webonic.hu",
     "country_code": "HU",

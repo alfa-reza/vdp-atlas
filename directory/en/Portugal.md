@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**3 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (2)](#universities--institutions-2)
+**5 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (1)
 
@@ -28,7 +28,23 @@
 - [**Madeira GCPD / Direção Regional de Informática**](https://www.madeira.gov.pt/gcpd/) (`gcpd@madeira.gov.pt`, PT) - Regional digital-compliance/cybersecurity office; weak channel; CERT.PT remains the main route.
 - [**Município de Braga - CISIC**](https://form.jotform.com/231852291963361) (`tic.incidentes@cm-braga.pt`, PT) - Municipal incident-communication form; tic.incidentes@cm-braga.pt (from the official CISIC form PDF; linking page on cm-braga.pt not found; verify live)
 
-## Companies & platforms (1)
+## Companies & platforms (4)
+
+- [**Altice Labs**](https://www.alticelabs.com/vdp/) · **Safe harbor:** None · EN
+  Technology arm of the Altice group in Portugal (Aveiro). Coordinated Vulnerability Disclosure Policy covering products, software and services developed by Altice Labs; reports via the form at alticelabs.com/vdp-submit. The policy lists prohibited activities but makes no explicit safe-harbor commitment.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.alticelabs.com/vdp-submit
+
+  </details>
+
+- [**MC (MCretail, SGPS, S.A. / Sonae MC)**](https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/) · `rvd@mc.pt` · **Safe harbor:** Explicit · PT/EN
+  Portuguese retail group (Continente supermarkets and other brands). Reports by email to rvd@mc.pt in Portuguese or English, PGP key available (fingerprint CFAD33CFBE9F567E6ABF60D6AF94843AA68B876E6). The policy explicitly states it is not a bug bounty programme. Scope covers the MC brand web services listed on the page.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Caso as atividades de descoberta de vulnerabilidades sejam realizadas de boa-fé e de acordo com as disposições e espírito do presente documento, a MC considerará as atividades como autorizadas e não recomendará ou perseguirá qualquer ação judicial contra os responsáveis, promovendo sim a colaboração por forma a perceber e remediar as vulnerabilidades reportadas."
+
+  </details>
 
 - [**NOS Comunicações S.A.**](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities) · `sec.rvd@nos.pt` · **Safe harbor:** Unknown · **Recognition:** Hall of Fame · EN/PT
   NOS Comunicações, a Portuguese media and telecommunications company, runs a public vulnerability disclosure program. Listed in diodb as partial safe harbor (unverified)
@@ -38,6 +54,13 @@
   - **Submission URL:** https://www.nos.pt/.well-known/security.txt
 
   </details>
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**TAP Air Portugal**](https://www.flytap.com/) (`vdr@tap.pt`, EN/PT) - Portugal's flag carrier. Self-published VDP at flytap.com covering flytap.com, tapairportugal.com, tap.pt and related domains. Reports by email to vdr@tap.pt (PGP encouraged) or via the linked form. No financial rewards; TAP may name reporters as a reference with approval. No safe-harbor commitment.
 
 ## Universities & institutions (2)
 

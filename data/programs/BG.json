@@ -1,5 +1,47 @@
 [
   {
+    "id": "bg-a1-bulgaria",
+    "name": "A1 Bulgaria",
+    "country_code": "BG",
+    "category": "company",
+    "official_url": "https://www.a1.bg/mscontacts",
+    "policy_url": "https://www.a1.bg/mscontacts",
+    "contact_url": "https://www.a1.bg/mscontacts",
+    "contact_email": "responsible.disclosure@a1.group",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "a1.bg"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Няма да предявяваме правни действия, причинени от демонстрирането на уязвимостта. Предварителното условие е да сте спазили изискванията по-горе.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "BG",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Demonstration only: no DoS, no data manipulation or loss, no sharing of findings with third parties; physical security, social engineering, DDoS, spam/phishing and customer-dedicated systems are out of scope.",
+      "id": "Hanya untuk demonstrasi: tanpa DoS, tanpa manipulasi atau kehilangan data, dan temuan tidak boleh dibagikan ke pihak ketiga; keamanan fisik, social engineering, DDoS, spam/phishing, dan sistem khusus pelanggan di luar cakupan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Telecom operator's responsible disclosure section published on its official contact page. Reports go to responsible.disclosure@a1.group; A1 states it will not press legal charges for demonstrating a vulnerability if the conditions are met. PGP key ID C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2.",
+      "id": "Bagian pengungkapan bertanggung jawab milik operator telekomunikasi ini dipublikasikan di halaman kontak resminya. Laporan dikirim ke responsible.disclosure@a1.group; A1 menyatakan tidak akan menempuh jalur hukum atas demonstrasi kerentanan jika syarat terpenuhi. ID kunci PGP C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "bg-cert-bulgaria",
     "name": "CERT Bulgaria",
     "country_code": "BG",

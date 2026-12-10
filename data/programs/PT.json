@@ -39,6 +39,43 @@
     }
   },
   {
+    "id": "pt-altice-labs",
+    "name": "Altice Labs",
+    "country_code": "PT",
+    "category": "company",
+    "official_url": "https://www.alticelabs.com/vdp/",
+    "policy_url": "https://www.alticelabs.com/vdp/",
+    "contact_url": "https://www.alticelabs.com/vdp-submit",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "alticelabs.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Technology arm of the Altice group in Portugal (Aveiro). Coordinated Vulnerability Disclosure Policy covering products, software and services developed by Altice Labs; reports via the form at alticelabs.com/vdp-submit. The policy lists prohibited activities but makes no explicit safe-harbor commitment.",
+      "id": "Lengan teknologi grup Altice di Portugal (Aveiro). Kebijakan Coordinated Vulnerability Disclosure yang mencakup produk, perangkat lunak, dan layanan yang dikembangkan Altice Labs; laporan melalui formulir di alticelabs.com/vdp-submit. Kebijakan mencantumkan aktivitas yang dilarang tetapi tidak memberikan komitmen safe harbor yang eksplisit."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "pt-cert-pt-cncs",
     "name": "CERT.PT / CNCS",
     "country_code": "PT",
@@ -151,6 +188,57 @@
     }
   },
   {
+    "id": "pt-mc-retail-sonae",
+    "name": "MC (MCretail, SGPS, S.A. / Sonae MC)",
+    "country_code": "PT",
+    "category": "company",
+    "official_url": "https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/",
+    "policy_url": "https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/",
+    "contact_url": null,
+    "contact_email": "rvd@mc.pt",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mc.sonae.pt",
+      "continente.pt",
+      "cartaocontinente.pt",
+      "meusuper.pt",
+      "wells.pt",
+      "noteonline.pt",
+      "zu.pt",
+      "gonatural.pt",
+      "homestory.pt",
+      "elergone.pt",
+      "arenal.com",
+      "drwells.pt",
+      "bagga.pt",
+      "washy.pt"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Caso as atividades de descoberta de vulnerabilidades sejam realizadas de boa-fé e de acordo com as disposições e espírito do presente documento, a MC considerará as atividades como autorizadas e não recomendará ou perseguirá qualquer ação judicial contra os responsáveis, promovendo sim a colaboração por forma a perceber e remediar as vulnerabilidades reportadas.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "PT",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Portuguese retail group (Continente supermarkets and other brands). Reports by email to rvd@mc.pt in Portuguese or English, PGP key available (fingerprint CFAD33CFBE9F567E6ABF60D6AF94843AA68B876E6). The policy explicitly states it is not a bug bounty programme. Scope covers the MC brand web services listed on the page.",
+      "id": "Grup ritel Portugal (supermarket Continente dan merek lainnya). Laporan melalui email ke rvd@mc.pt dalam bahasa Portugis atau Inggris, tersedia kunci PGP (fingerprint CFAD33CFBE9F567E6ABF60D6AF94843AA68B876E6). Kebijakan ini secara eksplisit menyatakan bukan program bug bounty. Cakupannya meliputi layanan web merek MC yang tercantum di halaman."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "pt-munic-pio-de-braga-cisic",
     "name": "Município de Braga; CISIC",
     "country_code": "PT",
@@ -187,6 +275,90 @@
       "en": "no recognition promised; municipal incident-communication form; tic.incidentes@cm-braga.pt (from the official CISIC form PDF; linking page on cm-braga.pt not found; verify live); passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; formulir komunikasi insiden município; tic.incidentes@cm-braga.pt (dari PDF formulir CISIC resmi; halaman penghubung di cm-braga.pt tidak ditemukan; verifikasi live); kanal temuan pasif"
     }
+  },
+  {
+    "id": "pt-nos-comunica-es-s-a",
+    "name": "NOS Comunicações S.A.",
+    "country_code": "PT",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities",
+    "policy_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities",
+    "contact_url": "https://www.nos.pt/.well-known/security.txt",
+    "contact_email": "sec.rvd@nos.pt",
+    "securitytxt_url": "https://www.nos.pt/.well-known/security.txt",
+    "pgp_key_url": "https://www.nos.pt/content/dam/nos/institucional/sustentabilidade/pt/gest%C3%A3o-%C3%A9tica-e-responsavel/sec.rvd_nos-pgp.txt",
+    "hall_of_fame_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities/cybersecurity-and-recognition",
+    "domains": [
+      "nos.pt"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "security_txt"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "NOS Comunicações, a Portuguese media and telecommunications company, runs a public vulnerability disclosure program. Listed in diodb as partial safe harbor (unverified).",
+      "id": "NOS Comunicações, perusahaan media dan telekomunikasi Portugal, menjalankan program pengungkapan kerentanan publik. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
+    }
+  },
+  {
+    "id": "pt-tap-air-portugal",
+    "name": "TAP Air Portugal",
+    "country_code": "PT",
+    "category": "company",
+    "official_url": "https://www.flytap.com/",
+    "policy_url": "https://www.flytap.com/en-gb/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "vdr@tap.pt",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "flytap.com",
+      "tapairportugal.com",
+      "tap.pt"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "TAP does not offer financial compensation for the submission of vulnerabilities.",
+      "id": "TAP tidak memberikan kompensasi finansial atas pengiriman laporan kerentanan."
+    },
+    "languages": [
+      "EN",
+      "PT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Portugal's flag carrier. Self-published VDP at flytap.com covering flytap.com, tapairportugal.com, tap.pt and related domains. Reports by email to vdr@tap.pt (PGP encouraged) or via the linked form. No financial rewards; TAP may name reporters as a reference with approval. No safe-harbor commitment.",
+      "id": "Maskapai nasional Portugal. VDP diterbitkan sendiri di flytap.com untuk domain flytap.com, tapairportugal.com, tap.pt dan domain terkait. Laporan melalui email vdr@tap.pt (disarankan PGP) atau formulir tertaut. Tidak ada imbalan finansial; TAP dapat mencantumkan pelapor sebagai referensi dengan persetujuan. Tidak ada komitmen safe harbor."
+    },
+    "program_type": "passive"
   },
   {
     "id": "pt-universidade-de-vora",
@@ -263,46 +435,6 @@
     "notes": {
       "en": "CSIRT vulnerability disclosure policy with explicit safe harbor and official recommendation letters.",
       "id": "Kebijakan pengungkapan kerentanan CSIRT dengan safe harbor eksplisit dan surat rekomendasi resmi."
-    }
-  },
-  {
-    "id": "pt-nos-comunica-es-s-a",
-    "name": "NOS Comunicações S.A.",
-    "country_code": "PT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities",
-    "policy_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities",
-    "contact_url": "https://www.nos.pt/.well-known/security.txt",
-    "contact_email": "sec.rvd@nos.pt",
-    "securitytxt_url": "https://www.nos.pt/.well-known/security.txt",
-    "pgp_key_url": "https://www.nos.pt/content/dam/nos/institucional/sustentabilidade/pt/gest%C3%A3o-%C3%A9tica-e-responsavel/sec.rvd_nos-pgp.txt",
-    "hall_of_fame_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities/cybersecurity-and-recognition",
-    "domains": [
-      "nos.pt"
-    ],
-    "channels": [
-      "email",
-      "form",
-      "security_txt"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "PT"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "NOS Comunicações, a Portuguese media and telecommunications company, runs a public vulnerability disclosure program. Listed in diodb as partial safe harbor (unverified).",
-      "id": "NOS Comunicações, perusahaan media dan telekomunikasi Portugal, menjalankan program pengungkapan kerentanan publik. Tercatat di diodb sebagai safe harbor sebagian (belum diverifikasi)."
     }
   }
 ]

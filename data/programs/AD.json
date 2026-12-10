@@ -1,5 +1,48 @@
 [
   {
+    "id": "ad-blackdogs-csirt-andorra",
+    "name": "BlackDogs CSIRT Andorra (BD-CSIRT-AD)",
+    "country_code": "AD",
+    "category": "company",
+    "official_url": "https://blackdogs.io/",
+    "policy_url": "https://blackdogs.io/csirt/vulnerability-disclosure",
+    "contact_url": "https://blackdogs.io/csirt/andorra/rfc2350",
+    "contact_email": "csirt@blackdogs.io",
+    "securitytxt_url": "https://blackdogs.io/.well-known/security.txt",
+    "pgp_key_url": "https://blackdogs.io/csirt/csirt-blackdogs.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "blackdogs.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "BlackDogs Security will not initiate or support legal action against researchers who act in good faith and in accordance with this policy. We consider such research to be authorised conduct, and we will not report it to law enforcement as an attack.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "BlackDogs does not operate a bug bounty programme and does not offer monetary rewards; credit is offered with the researcher's permission.",
+      "id": "BlackDogs tidak menjalankan program bug bounty dan tidak menawarkan imbalan uang; kredit diberikan dengan izin peneliti."
+    },
+    "languages": [
+      "EN",
+      "ES",
+      "CA"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Private CSIRT operated by BlackDogs Security Andorra, S.L. in Andorra la Vella, sister team of BlackDogs CSIRT in Barcelona. Publishes an RFC 2350 team description and a CVD policy with explicit safe harbor. Not the national CSIRT-AD; the documents mention coordination with CSIRT-AD for Andorran entities. No bounty; credit offered.",
+      "id": "CSIRT swasta yang dijalankan BlackDogs Security Andorra, S.L. di Andorra la Vella, tim saudara BlackDogs CSIRT di Barcelona. Menerbitkan deskripsi tim RFC 2350 dan kebijakan CVD dengan safe harbor eksplisit. Bukan CSIRT-AD nasional; dokumen menyebutkan koordinasi dengan CSIRT-AD untuk entitas Andorra. Tidak ada bounty; kredit tersedia."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "ad-csirt-ad-anc-ad",
     "name": "CSIRT-AD / ANC-AD",
     "country_code": "AD",

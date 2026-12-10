@@ -39,6 +39,47 @@
     }
   },
   {
+    "id": "lt-seb-bankas",
+    "name": "SEB bankas",
+    "country_code": "LT",
+    "category": "company",
+    "official_url": "https://www.seb.lt/en/vulnerability-reporting",
+    "policy_url": "https://www.seb.lt/en/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": "vulnerability.reporting@seb.lt",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.seb.lt/sites/default/files/AB%20SEB%20bankas.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "seb.lt"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "SEB does not provide any financial reward for reporting vulnerabilities.",
+      "id": "SEB tidak memberikan imbalan finansial untuk pelaporan kerentanan."
+    },
+    "languages": [
+      "EN",
+      "LT"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SEB bankas's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Lithuanian-language version of the page is also published.",
+      "id": "Halaman pelaporan kerentanan SEB bankas menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor; versi halaman dalam bahasa Lituania juga tersedia."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "lt-vilnius-cyber-grid",
     "name": "Vilnius Cyber Grid",
     "country_code": "LT",

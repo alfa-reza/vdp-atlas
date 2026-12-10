@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**88 active VDPs/bounties** · **30 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (50)](#subnational-governments-50) · [Companies & platforms (57)](#companies--platforms-57) · [Universities & institutions (3)](#universities--institutions-3) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**89 active VDPs/bounties** · **30 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (50)](#subnational-governments-50) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (3)](#universities--institutions-3) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (7)
 
@@ -161,7 +161,7 @@
 - [**Westminster City Council**](https://www.westminster.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via web agency Big Blue Door; NCSC baseline.
 - [**Worcestershire County Council**](https://www.worcestershire.gov.uk/.well-known/security.txt) (`cybersecurity@worcestershire.gov.uk`, EN) - Open to international researchers. None stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21.
 
-## Companies & platforms (57)
+## Companies & platforms (58)
 
 - [**AGS Airports**](https://www.agsairports.co.uk/report-a-vulnerability/) · **Safe harbor:** Partial · EN
   Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated.
@@ -349,6 +349,9 @@
 
 - [**Simply Business**](https://www.simplybusiness.com/responsible-disclosure/) · `bugreports@simplybusiness.co.uk` · **Safe harbor:** Unknown
   UK-based small business insurance provider with a responsible disclosure page.
+
+- [**Smart Communications (SmartComms SC Limited)**](https://www.smartcommunications.com/) · `security_disclosures@smartcommunications.com` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN
+  SmartComms SC Limited (registered in England) publishes a vulnerability disclosure policy and an RFC 9116 security.txt. Reports go to security_disclosures@smartcommunications.com. No monetary rewards. The policy does not authorize testing; it only says the company may make a compliant researcher's position known if a third party takes legal action. No hall of fame.
 
 - [**Smile**](https://www.smile.co.uk/global/security/responsible-security-disclosure) · **Safe harbor:** Unknown
   UK bank Smile with a responsible security disclosure page.

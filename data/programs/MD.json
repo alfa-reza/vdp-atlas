@@ -1,5 +1,84 @@
 [
   {
+    "id": "md-cert-gov-md",
+    "name": "CERT-GOV-MD / STISC",
+    "country_code": "MD",
+    "category": "national_government",
+    "official_url": "https://stisc.gov.md/ro/cert-gov-md",
+    "policy_url": null,
+    "contact_url": "https://stisc.gov.md/ro/raspuns-la-incidente",
+    "contact_email": "incidents@cert.gov.md",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "stisc.gov.md",
+      "cert.gov.md"
+    ],
+    "channels": [
+      "email",
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "RO"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Governmental CERT operated by the Information Technology and Cyber Security Service (STISC). Incidents can be reported by email to incidents@cert.gov.md or through the reporting form; PGP encryption and an emergency phone line are offered.",
+      "id": "CERT pemerintah yang dijalankan oleh Dinas Teknologi Informasi dan Keamanan Siber (STISC). Insiden dapat dilaporkan melalui email incidents@cert.gov.md atau formulir pelaporan; tersedia enkripsi PGP dan saluran telepon darurat."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "md-md-cert",
+    "name": "MD-CERT (RENAM)",
+    "country_code": "MD",
+    "category": "national_government",
+    "official_url": "https://cert.md/",
+    "policy_url": null,
+    "contact_url": "https://cert.md/submit-an-incident/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "cert.md",
+      "renam.md"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "RO",
+      "RU"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CERT of the Moldovan research and education network (RENAM). Incident reports are accepted through a public web form; the team handles computer-security incidents affecting network resources in Moldova, primarily research and education users.",
+      "id": "CERT jaringan riset dan pendidikan Moldova (RENAM). Laporan insiden diterima melalui formulir web publik; tim menangani insiden keamanan komputer yang memengaruhi sumber daya jaringan di Moldova, terutama pengguna riset dan pendidikan."
+    },
+    "program_type": "passive"
+  },
+  {
     "id": "md-ncsc-md-asc",
     "name": "NCSC-MD / ASC",
     "country_code": "MD",

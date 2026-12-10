@@ -1,5 +1,82 @@
 [
   {
+    "id": "az-azercell-csirt",
+    "name": "Azercell CSIRT (Telecom CERT)",
+    "country_code": "AZ",
+    "category": "company",
+    "official_url": "https://www.azercell.com/en/about-us/rfc2350.html",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "incident@azercell.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "azercell.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "AZ"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Azercell's Telecom CERT, a FIRST member since 2026, publishes an RFC 2350 description. Incident reports go to incident@azercell.com; cert@azercell.com is the general collaboration address, with PGP available.",
+      "id": "Telecom CERT Azercell, anggota FIRST sejak 2026, menerbitkan deskripsi RFC 2350. Laporan insiden dikirim ke incident@azercell.com; cert@azercell.com adalah alamat kolaborasi umum, dengan dukungan PGP."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "az-azercosmos",
+    "name": "Azercosmos",
+    "country_code": "AZ",
+    "category": "national_government",
+    "official_url": "https://azercosmos.az/",
+    "policy_url": "https://azercosmos.az/.well-known/security-policy.txt",
+    "contact_url": null,
+    "contact_email": "security@azercosmos.az",
+    "securitytxt_url": "https://azercosmos.az/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "azercosmos.az"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers who act in good faith and follow this policy.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "AZ",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Azerbaijan's space agency publishes security.txt and a vulnerability disclosure policy. Reports go to security@azercosmos.az; the policy promises acknowledgement within 3 business days and an initial assessment within 10 business days, and states it will not pursue legal action against good-faith researchers.",
+      "id": "Badan antariksa Azerbaijan menerbitkan security.txt dan kebijakan pengungkapan kerentanan. Laporan dikirim ke security@azercosmos.az; kebijakan menjanjikan konfirmasi dalam 3 hari kerja dan penilaian awal dalam 10 hari kerja, serta menyatakan tidak akan menempuh tindakan hukum terhadap peneliti yang beriktikad baik."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "az-cert-gov-az",
     "name": "CERT.GOV.AZ",
     "country_code": "AZ",

@@ -3402,6 +3402,47 @@
     }
   },
   {
+    "id": "gb-smart-communications",
+    "name": "Smart Communications (SmartComms SC Limited)",
+    "country_code": "GB",
+    "category": "company",
+    "official_url": "https://www.smartcommunications.com/",
+    "policy_url": "https://www.smartcommunications.com/smart-communications-security-vulnerability-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "security_disclosures@smartcommunications.com",
+    "securitytxt_url": "https://www.smartcommunications.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "smartcommunications.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "Smart Communications does not offer monetary rewards for vulnerability disclosures.",
+      "id": "Smart Communications tidak memberikan imbalan uang atas pengungkapan kerentanan."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SmartComms SC Limited (registered in England) publishes a vulnerability disclosure policy and an RFC 9116 security.txt. Reports go to security_disclosures@smartcommunications.com. No monetary rewards. The policy does not authorize testing; it only says the company may make a compliant researcher's position known if a third party takes legal action. No hall of fame.",
+      "id": "SmartComms SC Limited (terdaftar di Inggris) menerbitkan kebijakan pengungkapan kerentanan dan security.txt sesuai RFC 9116. Laporan dikirim ke security_disclosures@smartcommunications.com. Tidak ada imbalan uang. Kebijakan ini tidak memberikan izin pengujian; hanya menyatakan bahwa posisi peneliti yang patuh dapat disampaikan jika pihak ketiga mengambil tindakan hukum. Tidak ada hall of fame."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "gb-smile",
     "name": "Smile",
     "country_code": "GB",

@@ -1,5 +1,48 @@
 [
   {
+    "id": "lv-airbaltic",
+    "name": "airBaltic",
+    "country_code": "LV",
+    "category": "company",
+    "official_url": "https://www.airbaltic.com/",
+    "policy_url": "https://www.airbaltic.com/en/rules-and-regulations/vulnerability-disclosure-policy",
+    "contact_url": "https://cvd.cert.lv/",
+    "contact_email": "itsec@airbaltic.com",
+    "securitytxt_url": "https://www.airbaltic.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "airbaltic.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We accept vulnerability reports for our products listed above according to “Reporting a Vulnerability” guidelines and airBaltic agrees not to pursue legal action against good faith individuals who:\n- Comply with this policy during security research;\n- Engage in testing products and services without harming airBaltic and/or its customers;\n- Refrain from disclosing any discovered vulnerability details to the public before a mutually agreed-upon timeframe expires;\n- Adhere to the laws of their location and the location of airBaltic;",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "airBaltic does not offer paid bug bounty programs.",
+      "id": "airBaltic tidak menawarkan program bug bounty berbayar."
+    },
+    "languages": [
+      "EN",
+      "LV"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Latvian airline headquartered in Riga. The VDP covers its mobile app and airbaltic domains; reports by email to itsec@airbaltic.com or through the CERT.lv CVD platform. Explicit safe harbor for good-faith researchers. PGP key on the policy page. No paid bounty.",
+      "id": "Maskapai Latvia yang berkantor pusat di Riga. VDP mencakup aplikasi seluler dan domain airbaltic; laporan melalui email itsec@airbaltic.com atau platform CVD CERT.lv. Safe harbor eksplisit bagi peneliti yang beritikad baik. Kunci PGP ada di halaman kebijakan. Tidak ada bounty berbayar."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "lv-cert-lv-cvd-platform",
     "name": "CERT.LV CVD Platform",
     "country_code": "LV",
@@ -232,6 +275,43 @@
     }
   },
   {
+    "id": "lv-mikrotik-com",
+    "name": "mikrotik.com",
+    "country_code": "LV",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://mikrotik.com/supportsec",
+    "policy_url": "https://mikrotik.com/supportsec",
+    "contact_url": "https://mikrotik.com/support",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "mikrotik.com"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker.",
+      "id": "Halaman dukungan MikroTik berfungsi sebagai saluran kontak pasif untuk produsen perangkat jaringan asal Latvia."
+    }
+  },
+  {
     "id": "lv-nic-lv-lv-registry",
     "name": "NIC.LV; .lv registry",
     "country_code": "LV",
@@ -306,40 +386,44 @@
     }
   },
   {
-    "id": "lv-mikrotik-com",
-    "name": "mikrotik.com",
+    "id": "lv-seb-banka",
+    "name": "SEB banka",
     "country_code": "LV",
     "category": "company",
-    "program_type": "passive",
-    "official_url": "https://mikrotik.com/supportsec",
-    "policy_url": "https://mikrotik.com/supportsec",
-    "contact_url": "https://mikrotik.com/support",
-    "contact_email": null,
+    "official_url": "https://www.seb.lv/en/vulnerability-reporting",
+    "policy_url": "https://www.seb.lv/en/vulnerability-reporting",
+    "contact_url": null,
+    "contact_email": "vulnerability.reporting@seb.lv",
     "securitytxt_url": null,
-    "pgp_key_url": null,
+    "pgp_key_url": "https://www.seb.lv/sites/default/files/AS%20SEB%20banka.asc",
     "hall_of_fame_url": null,
     "domains": [
-      "mikrotik.com"
+      "seb.lv"
     ],
     "channels": [
-      "form"
+      "email"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "none",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "none"
     ],
-    "reward": "unknown",
-    "reward_details": null,
+    "reward": "none",
+    "reward_details": {
+      "en": "SEB does not provide any financial reward for reporting vulnerabilities.",
+      "id": "SEB tidak memberikan imbalan finansial untuk pelaporan kerentanan."
+    },
     "languages": [
-      "unknown"
+      "EN",
+      "LV"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "vdp-atlas",
     "featured_beginner": false,
     "notes": {
-      "en": "MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker.",
-      "id": "Halaman dukungan MikroTik berfungsi sebagai saluran kontak pasif untuk produsen perangkat jaringan asal Latvia."
-    }
+      "en": "SEB banka's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Latvian-language version of the page is also published.",
+      "id": "Halaman pelaporan kerentanan SEB banka menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor; versi halaman dalam bahasa Latvia juga tersedia."
+    },
+    "program_type": "passive"
   }
 ]

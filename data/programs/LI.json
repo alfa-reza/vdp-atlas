@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "id": "li-lgt",
+    "name": "LGT Group Foundation (LGT Bank)",
+    "country_code": "LI",
+    "category": "company",
+    "official_url": "https://www.lgt.com/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability-disclosure@lgt.com",
+    "securitytxt_url": "https://www.lgt.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "lgt.com"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt published by LGT Group Foundation, a private bank headquartered in Vaduz, Liechtenstein. Contact is vulnerability-disclosure@lgt.com; no public policy page was found, so this is recorded as a passive channel only.",
+      "id": "security.txt diterbitkan oleh LGT Group Foundation, bank swasta yang berkantor pusat di Vaduz, Liechtenstein. Kontak: vulnerability-disclosure@lgt.com; tidak ditemukan halaman kebijakan publik, sehingga dicatat hanya sebagai saluran pasif."
+    },
+    "program_type": "passive"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "sk-csirt-sk",
+    "name": "CSIRT.SK",
+    "country_code": "SK",
+    "category": "national_government",
+    "official_url": "https://csirt.sk/",
+    "policy_url": "https://csirt.sk/nahlasit-zranitelnost.html",
+    "contact_url": null,
+    "contact_email": "incident@csirt.sk",
+    "securitytxt_url": "https://csirt.sk/.well-known/security.txt",
+    "pgp_key_url": "https://csirt.sk/pgp-key",
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.sk"
+    ],
+    "channels": [
+      "email",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "SK",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Reporting is intended for public administration IT systems (ITVS) and CSIRT.SK services.",
+      "id": "Pelaporan ditujukan untuk sistem TI administrasi publik (ITVS) dan layanan CSIRT.SK."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Governmental CSIRT for the Slovak public administration. Vulnerabilities are reported by email to incident@csirt.sk with the subject 'Nahlásenie zraniteľnosti v systéme ITVS' under Act 95/2019 (Section 23a). PGP encryption is supported.",
+      "id": "CSIRT pemerintah untuk administrasi publik Slovakia. Kerentanan dilaporkan lewat email ke incident@csirt.sk dengan subjek 'Nahlásenie zraniteľnosti v systéme ITVS' berdasarkan UU 95/2019 (Pasal 23a). Enkripsi PGP didukung."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "sk-slovak-telekom-bug-bounty",
+    "name": "Slovak Telekom Bug Bounty",
+    "country_code": "SK",
+    "category": "company",
+    "official_url": "https://www.telekom.sk/wiki/ostatne/program-bug-bounty",
+    "policy_url": "https://www.telekom.sk/wiki/ostatne/program-bug-bounty",
+    "contact_url": "https://www.telekom.sk/wiki/ostatne/program-bug-bounty",
+    "contact_email": "bugbounty@telekom.sk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.telekom.sk/wiki/ostatne/program-bug-bounty",
+    "domains": [
+      "telekom.sk"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "Ako sa hovorí „Viac očí viac vidí“– a preto vyhlasujeme lov na chyby s programom Bug Bounty!",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Program rules list rewards of up to 1 500 € for SQL Injection (exploitable) and Remote Code Execution, up to 750 € for CSRF (authenticated) and up to 300 € for LFI/RFI, capped at 4 000 € per participant over the whole program.",
+      "id": "Aturan program mencantumkan hadiah hingga 1 500 € untuk SQL Injection (exploitable) dan Remote Code Execution, hingga 750 € untuk CSRF (authenticated), dan hingga 300 € untuk LFI/RFI, dengan batas 4 000 € per peserta selama program berlangsung."
+    },
+    "languages": [
+      "SK"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Open to anyone aged 18 or older except current or former employees of Deutsche Telekom group companies and their relatives; scope is the www.telekom.sk portal.",
+      "id": "Terbuka untuk siapa saja berusia 18 tahun ke atas kecuali karyawan Deutsche Telekom Group saat ini atau mantan karyawan dan kerabat mereka; cakupan adalah portal www.telekom.sk."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Self-hosted public bug bounty run by Slovak Telekom for the www.telekom.sk portal. Reports go by email to bugbounty@telekom.sk with a PoC; successful researchers are listed in the program's Hall of Fame. The published rules contain no formal legal safe-harbor clause.",
+      "id": "Program bug bounty publik milik Slovak Telekom untuk portal www.telekom.sk. Laporan dikirim lewat email ke bugbounty@telekom.sk dengan PoC; peneliti yang berhasil dicantumkan di Hall of Fame program. Aturan yang dipublikasikan tidak memuat klausul safe harbor hukum yang formal."
+    },
+    "program_type": "active"
+  }
+]

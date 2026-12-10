@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**1 active VDPs/bounties** · **2 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Universities & institutions (1)](#universities--institutions-1)
+**1 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (1)](#companies--platforms-1) · [Universities & institutions (1)](#universities--institutions-1)
 
 ## National government (1)
 
@@ -22,6 +22,15 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Vilnius Cyber Grid**](https://www.first.org/members/teams/vcg) (`csirt@vilnius.lt`, LT/EN) - Open to international researchers. No Hall of Fame verified; city CSIRT for *.vilnius.lt, mailboxes monitored continuously; active testing only inside the official paid competition (see PAID)
+
+## Companies & platforms (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**SEB bankas**](https://www.seb.lt/en/vulnerability-reporting) (`vulnerability.reporting@seb.lt`, EN/LT) - SEB bankas's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Lithuanian-language version of the page is also published.
 
 ## Universities & institutions (1)
 

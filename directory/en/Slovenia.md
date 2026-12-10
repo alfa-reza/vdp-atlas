@@ -2,7 +2,16 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**1 active VDPs/bounties** · **0 passive channels** · [Companies & platforms (1)](#companies--platforms-1)
+**1 active VDPs/bounties** · **1 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (1)](#companies--platforms-1)
+
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**SI-CERT / Nacionalni odzivni center za kibernetsko varnost**](https://cert.si/) (`cert@cert.si`, SL/EN) - National CSIRT of Slovenia and the statutory coordinator for coordinated vulnerability disclosure under the Information Security Act (ZInfV-1). Vulnerabilities are reported by email to cert@cert.si; SI-CERT acts as a trusted intermediary and keeps the reporter anonymous.
 
 ## Companies & platforms (1)
 

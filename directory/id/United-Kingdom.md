@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**88 VDP & bounty aktif** · **30 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (50)](#pemerintah-daerah-50) · [Perusahaan & platform (57)](#perusahaan--platform-57) · [Universitas & institusi (3)](#universitas--institusi-3) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**89 VDP & bounty aktif** · **30 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (50)](#pemerintah-daerah-50) · [Perusahaan & platform (58)](#perusahaan--platform-58) · [Universitas & institusi (3)](#universitas--institusi-3) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (7)
 
@@ -161,7 +161,7 @@
 - [**Westminster City Council**](https://www.westminster.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via agensi web Big Blue Door; baseline NCSC.
 - [**Worcestershire County Council**](https://www.worcestershire.gov.uk/.well-known/security.txt) (`cybersecurity@worcestershire.gov.uk`, EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); kotak surat cybersecurity@worcestershire.gov.uk milik council sendiri (bukan agensi), berlaku s.d. 2027-02-21.
 
-## Perusahaan & platform (57)
+## Perusahaan & platform (58)
 
 - [**AGS Airports**](https://www.agsairports.co.uk/report-a-vulnerability/) · **Safe harbor:** Parsial · EN
   Operator bandara Aberdeen, Glasgow, Southampton; respons 5 hari kerja, triase 10 hari; tanpa DoS, tanpa laporan TLS/header, tanpa tuntutan kompensasi. Tidak ada batas peserta.
@@ -349,6 +349,9 @@
 
 - [**Simply Business**](https://www.simplybusiness.com/responsible-disclosure/) · `bugreports@simplybusiness.co.uk` · **Safe harbor:** Belum diketahui
   Penyedia asuransi usaha kecil yang berbasis di Inggris dengan halaman pengungkapan yang bertanggung jawab.
+
+- [**Smart Communications (SmartComms SC Limited)**](https://www.smartcommunications.com/) · `security_disclosures@smartcommunications.com` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
+  SmartComms SC Limited (terdaftar di Inggris) menerbitkan kebijakan pengungkapan kerentanan dan security.txt sesuai RFC 9116. Laporan dikirim ke security_disclosures@smartcommunications.com. Tidak ada imbalan uang. Kebijakan ini tidak memberikan izin pengujian; hanya menyatakan bahwa posisi peneliti yang patuh dapat disampaikan jika pihak ketiga mengambil tindakan hukum. Tidak ada hall of fame.
 
 - [**Smile**](https://www.smile.co.uk/global/security/responsible-security-disclosure) · **Safe harbor:** Belum diketahui
   Bank Inggris Smile dengan halaman pengungkapan keamanan yang bertanggung jawab.

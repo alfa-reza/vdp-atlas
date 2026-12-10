@@ -1,5 +1,43 @@
 [
   {
+    "id": "mt-bookify-malta",
+    "name": "Bookify Malta",
+    "country_code": "MT",
+    "category": "company",
+    "official_url": "https://bookify.mt/legal/vulnerability-disclosure/",
+    "policy_url": "https://bookify.mt/legal/vulnerability-disclosure/",
+    "contact_url": null,
+    "contact_email": "legal@bookify.mt",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bookify.mt",
+      "app.bookify.mt"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy in good faith, Bookify Malta will not pursue legal action or file a law-enforcement complaint against you for your research.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Maltese salon booking software (Christian Azzopardi trading as Bookify Malta, Qala, Gozo). Vulnerability Disclosure Policy v1.0 of August 2026: report by email to legal@bookify.mt, acknowledgement within 72 hours. No monetary bounty, public acknowledgement on request.",
+      "id": "Perangkat lunak pemesanan salon asal Malta (Christian Azzopardi berdagang sebagai Bookify Malta, Qala, Gozo). Kebijakan Vulnerability Disclosure v1.0 Agustus 2026: laporkan melalui email ke legal@bookify.mt, konfirmasi dalam 72 jam. Tidak ada bounty uang, pengakuan publik tersedia atas permintaan."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "mt-malta-government-via-govmtcsirt",
     "name": "Malta Government via govmtCSIRT",
     "country_code": "MT",
@@ -35,5 +73,45 @@
       "en": "Open to international researchers. coordinated publication after remediation, no Hall of Fame; response ≤5 workdays, assessment ≤10 workdays, remediation 90/180/365 days by severity; scope only government systems publishing a security.txt; verify the target domain first; real contact details required (not anonymous)",
       "id": "Terbuka untuk peneliti internasional. publikasi terkoordinasi setelah remediasi, tanpa Hall of Fame; respons ≤5 hari kerja, asesmen ≤10 hari kerja, remediasi 90/180/365 hari per severity; cakupan hanya sistem pemerintah yang menerbitkan security.txt; verifikasi domain target dulu; detail kontak asli wajib (tidak anonim); safe harbor eksplisit (§8) untuk aktivitas dalam scope"
     }
+  },
+  {
+    "id": "mt-vf-empire",
+    "name": "VF Empire Corp Ltd",
+    "country_code": "MT",
+    "category": "company",
+    "official_url": "https://vfempire.com/legal/security-policy",
+    "policy_url": "https://vfempire.com/legal/security-policy",
+    "contact_url": null,
+    "contact_email": "info@vfempire.com",
+    "securitytxt_url": "https://vfempire.com/.well-known/security.txt",
+    "pgp_key_url": "https://vfempire.com/.well-known/pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "vfempire.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "For research that meets those conditions, VF Empire will not bring a legal claim against you, and will not make a complaint to a law-enforcement body about you.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "MT",
+      "DE"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": true,
+    "notes": {
+      "en": "Maltese software house (Gozo). Vulnerability disclosure policy effective 15 September 2026, linked from security.txt (RFC 9116) and covering its products, GitHub repositories and vfempire.com. Reports to info@vfempire.com, response within 24 hours; reporters credited in public post-mortems unless they ask to stay anonymous. No bounty.",
+      "id": "Rumah perangkat lunak Malta (Gozo). Kebijakan pengungkapan kerentanan berlaku 15 September 2026, tertaut dari security.txt (RFC 9116) dan mencakup produk, repositori GitHub, serta vfempire.com. Laporan ke info@vfempire.com, respons dalam 24 jam; pelapor diberi kredit pada post-mortem publik kecuali meminta anonim. Tidak ada bounty."
+    },
+    "program_type": "active"
   }
 ]

@@ -1,5 +1,118 @@
 [
   {
+    "id": "cz-active24",
+    "name": "Active24",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "policy_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "contact_url": null,
+    "contact_email": "csirt@active24.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "faq.active24.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech hosting provider publishing a security vulnerability reporting FAQ.",
+      "id": "Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan."
+    }
+  },
+  {
+    "id": "cz-ceska-sporitelna",
+    "name": "Česká spořitelna",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.csas.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "cdc@csas.cz",
+    "securitytxt_url": "https://www.csas.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csas.cz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt only (Contact cdc@csas.cz, Expires 2099-12-31) with no policy link; recorded as a passive channel to the bank's cyber defence centre.",
+      "id": "Hanya security.txt (Kontak cdc@csas.cz, Expires 2099-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat pertahanan siber bank."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "cz-cesnet",
+    "name": "CESNET",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "passive",
+    "official_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "policy_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "contact_url": "https://csirt.cesnet.cz/en/contact",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.cesnet.cz"
+    ],
+    "channels": [
+      "form"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.",
+      "id": "CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan."
+    }
+  },
+  {
     "id": "cz-charles-university-prague",
     "name": "Charles University Prague",
     "country_code": "CZ",
@@ -37,6 +150,83 @@
       "en": "researcher recognition evidenced (security.txt program); passive-findings channel; ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; abuse@cuni.cz; official policy page unverified",
       "id": "pengakuan peneliti terbukti (program security.txt); kanal temuan pasif; ⚠️ SENSITIF: insiden SIS Nov 2026 dalam investigasi; jangan pengujian aktif; abuse@cuni.cz; halaman kebijakan resmi belum terverifikasi"
     }
+  },
+  {
+    "id": "cz-csfd",
+    "name": "CSFD",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.csfd.cz/vyvojari/",
+    "policy_url": "https://www.csfd.cz/vyvojari/",
+    "contact_url": null,
+    "contact_email": "security@csfd.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csfd.cz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "unknown"
+    ],
+    "restriction": null,
+    "source": "diodb",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Czech film database whose developer page carries security contact information for researchers.",
+      "id": "Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti."
+    }
+  },
+  {
+    "id": "cz-csirt-cz",
+    "name": "CSIRT.CZ / Národní CSIRT České republiky",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://csirt.cz/",
+    "policy_url": "https://csirt.cz/cs/hlaseni-incidentu/",
+    "contact_url": "https://csirt.cz/cs/hlaseni-incidentu/formular-na-hlaseni/",
+    "contact_email": null,
+    "securitytxt_url": "https://csirt.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "csirt.cz"
+    ],
+    "channels": [
+      "form",
+      "security_txt",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National CSIRT of the Czech Republic, operated by CZ.NIC. It accepts incident reports from the public and unregulated entities through a public form and publishes a security.txt (contact abuse@nic.cz).",
+      "id": "CSIRT nasional Republik Ceko yang dioperasikan oleh CZ.NIC. Menerima laporan insiden dari publik dan entitas non-regulasi melalui formulir publik dan menyediakan security.txt (kontak abuse@nic.cz)."
+    },
+    "program_type": "passive"
   },
   {
     "id": "cz-kiwi-com",
@@ -77,6 +267,45 @@
       "en": "Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)",
       "id": "Agen travel online Ceko. Target berbayar sekunder; pembayaran HackerOne butuh akun dan data pajak/pembayaran (payout ke luar negeri mungkin berlaku). Tanpa batas peserta."
     }
+  },
+  {
+    "id": "cz-komercni-banka",
+    "name": "Komerční banka",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.kb.cz/",
+    "policy_url": null,
+    "contact_url": null,
+    "contact_email": "itsoc@kb.cz",
+    "securitytxt_url": "https://www.kb.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kb.cz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "CS"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "security.txt only (Contact itsoc@kb.cz, Expires 2030-12-31) with no policy link; recorded as a passive channel to the bank's IT security operations centre.",
+      "id": "Hanya security.txt (Kontak itsoc@kb.cz, Expires 2030-12-31) tanpa tautan kebijakan; dicatat sebagai saluran pasif ke pusat operasi keamanan IT bank."
+    },
+    "program_type": "passive"
   },
   {
     "id": "cz-masaryk-university",
@@ -157,6 +386,136 @@
     }
   },
   {
+    "id": "cz-nukib",
+    "name": "NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost",
+    "country_code": "CZ",
+    "category": "national_government",
+    "official_url": "https://nukib.gov.cz/",
+    "policy_url": "https://nukib.gov.cz/cs/kontakty/cvd-politika/",
+    "contact_url": "https://portal.nukib.gov.cz/chci-vyridit/hlaseni-zranitelnosti",
+    "contact_email": "cvd@nukib.gov.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "nukib.gov.cz",
+      "nukib.cz"
+    ],
+    "channels": [
+      "email",
+      "form",
+      "portal"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "V případě, že objevitel zranitelnosti dodrží veškeré podmínky Politiky CVD, vzdávají se NÚKIB a společnost Active24, s.r.o., práva na náhradu škody vzniklé při objevování zranitelnosti, ledaže škoda byla způsobena hrubou nedbalostí nebo úmyslně.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "The CVD policy's testing authorization covers the nukib.gov.cz website; vulnerabilities in other systems can be reported to the national CVD coordinator.",
+      "id": "Otorisasi pengujian dalam kebijakan CVD mencakup situs nukib.gov.cz; kerentanan pada sistem lain dapat dilaporkan ke koordinator CVD nasional."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "National cyber security authority and home of the governmental CERT, which is the national coordinator for coordinated vulnerability disclosure. The CVD policy for nukib.gov.cz offers a safe harbor; the public portal form and cvd@nukib.gov.cz accept vulnerability reports for any affected system, even anonymously.",
+      "id": "Otoritas keamanan siber nasional dan markas CERT pemerintah yang menjadi koordinator nasional pengungkapan kerentanan terkoordinasi. Kebijakan CVD untuk nukib.gov.cz menyediakan safe harbor; formulir portal publik dan cvd@nukib.gov.cz menerima laporan kerentanan untuk sistem apa pun, bahkan secara anonim."
+    },
+    "program_type": "active"
+  },
+  {
+    "id": "cz-o2-czech-republic-cert",
+    "name": "O2 Czech Republic CERT",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.o2.cz/soukromi/cert",
+    "policy_url": "https://www.o2.cz/-a174899?field=data&field=data",
+    "contact_url": "https://www.o2.cz/soukromi/cert",
+    "contact_email": "cert@o2.cz",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://www.o2.cz/soukromi/o2cz_cert_0xcfeacc7c/O2cz_CERT_0xCFEACC7C_public.asc?field=data",
+    "hall_of_fame_url": null,
+    "domains": [
+      "o2.cz"
+    ],
+    "channels": [
+      "email",
+      "cert"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Telecom operator's CERT, accredited by Trusted Introducer since 2013. Incident reports go to abuse@o2.cz, routing issues to router@o2.cz and other security communication to cert@o2.cz (PGP supported); an RFC 2350 team description is published. The separate O2 bug bounty runs on HackerOne and is not listed here.",
+      "id": "CERT milik operator telekomunikasi yang terakreditasi Trusted Introducer sejak 2013. Laporan insiden dikirim ke abuse@o2.cz, masalah routing ke router@o2.cz, dan komunikasi keamanan lainnya ke cert@o2.cz (didukung PGP); deskripsi tim RFC 2350 tersedia. Program bug bounty O2 terpisah berjalan di HackerOne dan tidak dicantumkan di sini."
+    },
+    "program_type": "passive"
+  },
+  {
+    "id": "cz-raiffeisenbank",
+    "name": "Raiffeisenbank a.s. (Czech Republic)",
+    "country_code": "CZ",
+    "category": "company",
+    "official_url": "https://www.rb.cz/",
+    "policy_url": "https://www.rb.cz/cvd-policy",
+    "contact_url": null,
+    "contact_email": "csirt@rb.cz",
+    "securitytxt_url": "https://www.rb.cz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "rb.cz"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If conditions are met according to the version of CVD policy in effect on the date the vulnerability was reported, Researcher acts in good faith and complies with applicable law: no civil claims, no criminal complaint filed.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": {
+      "en": "No financial rewards (bug bounty) are offered; personal recognition is given for high and critical findings (CVSS >= 7.0).",
+      "id": "Tidak ada imbalan finansial (bug bounty); pengakuan personal diberikan untuk temuan tinggi dan kritis (CVSS >= 7.0)."
+    },
+    "languages": [
+      "CS",
+      "EN"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Testing is limited to the bank's own mobile applications and their APIs; third-party and cloud systems are out of scope.",
+      "id": "Pengujian terbatas pada aplikasi seluler bank sendiri dan API-nya; sistem pihak ketiga dan cloud di luar cakupan."
+    },
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Coordinated Vulnerability Disclosure policy of the Czech Raiffeisenbank. Reports by email to the CSIRT address in security.txt. Acknowledgement within 8 business days and assessment within 30 business days are promised; NUKIB is named as CVD coordinator. No bug bounty.",
+      "id": "Kebijakan Coordinated Vulnerability Disclosure Raiffeisenbank Ceko. Laporan melalui email ke alamat CSIRT di security.txt. Dijanjikan konfirmasi dalam 8 hari kerja dan penilaian dalam 30 hari kerja; NUKIB disebut sebagai koordinator CVD. Tidak ada bug bounty."
+    },
+    "program_type": "active"
+  },
+  {
     "id": "cz-statut-rn-m-sto-brno",
     "name": "Statutární město Brno",
     "country_code": "CZ",
@@ -196,6 +555,43 @@
     }
   },
   {
+    "id": "cz-t-mobile-czech-republic",
+    "name": "T-Mobile Czech Republic",
+    "country_code": "CZ",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.t-mobile.cz/bug-bounty",
+    "policy_url": "https://www.t-mobile.cz/bug-bounty",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "t-mobile.cz"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "CS"
+    ],
+    "restriction": null,
+    "source": "public-bugbounty-programs",
+    "featured_beginner": false,
+    "notes": {
+      "en": "T-Mobile Czech Republic's Czech bug bounty covers www.t-mobile.cz and muj.t-mobile.cz, pays up to CZK 40,000 for exploitable SQL injection or RCE and up to CZK 20,000 for authenticated CSRF, with reports by email and a hall of fame.",
+      "id": "Bug bounty T-Mobile Czech Republic berbahasa Ceko mencakup www.t-mobile.cz dan muj.t-mobile.cz, membayar hingga CZK 40.000 untuk SQL injection atau RCE yang dapat dieksploitasi dan hingga CZK 20.000 untuk CSRF terautentikasi, dengan laporan melalui email dan hall of fame."
+    }
+  },
+  {
     "id": "cz-v-clav-havel-airport-prague-leti-t-praha",
     "name": "Václav Havel Airport Prague / Letiště Praha",
     "country_code": "CZ",
@@ -231,154 +627,6 @@
     "notes": {
       "en": "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.",
       "id": "Operator bandara (CSOC LKPR). Laporan hanya format PDF; respons satu hari kerja; ruang lingkup semua sistem milik/dikelola perusahaan. Tim 24/7, kunci PGP dipublikasikan. Tidak ada batas peserta."
-    }
-  },
-  {
-    "id": "cz-active24",
-    "name": "Active24",
-    "country_code": "CZ",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
-    "policy_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
-    "contact_url": null,
-    "contact_email": "csirt@active24.cz",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "faq.active24.com"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Czech hosting provider publishing a security vulnerability reporting FAQ.",
-      "id": "Penyedia hosting Ceko yang menerbitkan FAQ pelaporan kerentanan keamanan."
-    }
-  },
-  {
-    "id": "cz-cesnet",
-    "name": "CESNET",
-    "country_code": "CZ",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://csirt.cesnet.cz/en/vulnerability_report",
-    "policy_url": "https://csirt.cesnet.cz/en/vulnerability_report",
-    "contact_url": "https://csirt.cesnet.cz/en/contact",
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "csirt.cesnet.cz"
-    ],
-    "channels": [
-      "form"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.",
-      "id": "CSIRT CESNET adalah tim keamanan jaringan riset akademik Ceko yang menerbitkan prosedur pelaporan kerentanan."
-    }
-  },
-  {
-    "id": "cz-csfd",
-    "name": "CSFD",
-    "country_code": "CZ",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.csfd.cz/vyvojari/",
-    "policy_url": "https://www.csfd.cz/vyvojari/",
-    "contact_url": null,
-    "contact_email": "security@csfd.cz",
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "csfd.cz"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "languages": [
-      "unknown"
-    ],
-    "restriction": null,
-    "source": "diodb",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Czech film database whose developer page carries security contact information for researchers.",
-      "id": "Basis data film Ceko yang halaman pengembangnya memuat informasi kontak keamanan bagi peneliti."
-    }
-  },
-  {
-    "id": "cz-t-mobile-czech-republic",
-    "name": "T-Mobile Czech Republic",
-    "country_code": "CZ",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.t-mobile.cz/bug-bounty",
-    "policy_url": "https://www.t-mobile.cz/bug-bounty",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "t-mobile.cz"
-    ],
-    "channels": [
-      "email"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": null,
-    "languages": [
-      "CS"
-    ],
-    "restriction": null,
-    "source": "public-bugbounty-programs",
-    "featured_beginner": false,
-    "notes": {
-      "en": "T-Mobile Czech Republic's Czech bug bounty covers www.t-mobile.cz and muj.t-mobile.cz, pays up to CZK 40,000 for exploitable SQL injection or RCE and up to CZK 20,000 for authenticated CSRF, with reports by email and a hall of fame.",
-      "id": "Bug bounty T-Mobile Czech Republic berbahasa Ceko mencakup www.t-mobile.cz dan muj.t-mobile.cz, membayar hingga CZK 40.000 untuk SQL injection atau RCE yang dapat dieksploitasi dan hingga CZK 20.000 untuk CSRF terautentikasi, dengan laporan melalui email dan hall of fame."
     }
   }
 ]

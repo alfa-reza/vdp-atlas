@@ -2,9 +2,18 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **5 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (2)](#universities--institutions-2)
+**7 active VDPs/bounties** · **9 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (2)](#universities--institutions-2)
 
-## National government (1)
+## National government (2)
+
+- [**NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost**](https://nukib.gov.cz/) · `cvd@nukib.gov.cz` · **Safe harbor:** Explicit · CS/EN
+  National cyber security authority and home of the governmental CERT, which is the national coordinator for coordinated vulnerability disclosure. The CVD policy for nukib.gov.cz offers a safe harbor; the public portal form and cvd@nukib.gov.cz accept vulnerability reports for any affected system, even anonymously. **Restriction:** The CVD policy's testing authorization covers the nukib.gov.cz website; vulnerabilities in other systems can be reported to the national CVD coordinator..
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "V případě, že objevitel zranitelnosti dodrží veškeré podmínky Politiky CVD, vzdávají se NÚKIB a společnost Active24, s.r.o., práva na náhradu škody vzniklé při objevování zranitelnosti, ledaže škoda byla způsobena hrubou nedbalostí nebo úmyslně."
+  - **Submission URL:** https://portal.nukib.gov.cz/chci-vyridit/hlaseni-zranitelnosti
+
+  </details>
 
 ### Passive reporting channels (1)
 
@@ -22,7 +31,7 @@
 
 - [**Statutární město Brno**](https://www.brno.cz/.well-known/security.txt) (`kybez@brno.cz`, EN/CS) - Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission.
 
-## Companies & platforms (6)
+## Companies & platforms (11)
 
 - [**Active24**](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD) · `csirt@active24.cz` · **Safe harbor:** Unknown
   Czech hosting provider publishing a security vulnerability reporting FAQ.
@@ -33,18 +42,30 @@
 - [**Kiwi.com**](https://www.kiwi.com/.well-known/security.txt) · **Safe harbor:** None · **Reward:** Paid bounty (HackerOne bug bounty; amounts not verified) · EN
   Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)
 
+- [**Raiffeisenbank a.s. (Czech Republic)**](https://www.rb.cz/) · `csirt@rb.cz` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · CS/EN
+  Coordinated Vulnerability Disclosure policy of the Czech Raiffeisenbank. Reports by email to the CSIRT address in security.txt. Acknowledgement within 8 business days and assessment within 30 business days are promised; NUKIB is named as CVD coordinator. No bug bounty. **Restriction:** Testing is limited to the bank's own mobile applications and their APIs; third-party and cloud systems are out of scope..
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If conditions are met according to the version of CVD policy in effect on the date the vulnerability was reported, Researcher acts in good faith and complies with applicable law: no civil claims, no criminal complaint filed."
+
+  </details>
+
 - [**T-Mobile Czech Republic**](https://www.t-mobile.cz/bug-bounty) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Paid bounty · CS
   T-Mobile Czech Republic's Czech bug bounty covers www.t-mobile.cz and muj.t-mobile.cz, pays up to CZK 40,000 for exploitable SQL injection or RCE and up to CZK 20,000 for authenticated CSRF, with reports by email and a hall of fame.
 
 - [**Václav Havel Airport Prague / Letiště Praha**](https://www.prg.aero/en/vulnerability-disclosure-policy) · **Safe harbor:** Partial · **Recognition:** Hall of Fame · EN/CS
   Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated.
 
-### Passive reporting channels (1)
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**CESNET**](https://csirt.cesnet.cz/en/vulnerability_report) - CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.
+- [**CSIRT.CZ / Národní CSIRT České republiky**](https://csirt.cz/) (CS/EN) - National CSIRT of the Czech Republic, operated by CZ.NIC. It accepts incident reports from the public and unregulated entities through a public form and publishes a security.txt (contact abuse@nic.cz)
+- [**Komerční banka**](https://www.kb.cz/) (`itsoc@kb.cz`, EN/CS) - security.txt only (Contact itsoc@kb.cz, Expires 2030-12-31) with no policy link; recorded as a passive channel to the bank's IT security operations centre.
+- [**O2 Czech Republic CERT**](https://www.o2.cz/soukromi/cert) (`cert@o2.cz`, CS/EN) - Telecom operator's CERT, accredited by Trusted Introducer since 2013. Incident reports go to abuse@o2.cz, routing issues to router@o2.cz and other security communication to cert@o2.cz (PGP supported); an RFC 2350 team description is published. The separate O2 bug bounty runs on HackerOne and is not listed here.
+- [**Česká spořitelna**](https://www.csas.cz/) (`cdc@csas.cz`, CS/EN) - security.txt only (Contact cdc@csas.cz, Expires 2099-12-31) with no policy link; recorded as a passive channel to the bank's cyber defence centre.
 
 ## Universities & institutions (2)
 

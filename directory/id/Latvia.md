@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**8 VDP & bounty aktif** · **1 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (2)](#universitas--institusi-2)
+**9 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (2)
 
@@ -28,17 +28,31 @@
 - [**Ropaži Municipality**](https://cvd.cert.lv/programs/view/23) · **Safe harbor:** Parsial · **Pengakuan:** Surat apresiasi · EN
   Program resmi cvd.cert.lv yang mencakup ropazi.lv, aplikasi mobile "Ropažu novads", situs sekolah menengah Ulbroka, dan sumber daya kotamadya lain. "Finansiāla atlīdzība ... šobrīd netiek piedāvāta." Publisitas/dukungan positif setelah perbaikan dapat diberikan atas permintaan.
 
-## Perusahaan & platform (2)
+## Perusahaan & platform (4)
+
+- [**airBaltic**](https://www.airbaltic.com/) · `itsec@airbaltic.com` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/LV
+  Maskapai Latvia yang berkantor pusat di Riga. VDP mencakup aplikasi seluler dan domain airbaltic; laporan melalui email itsec@airbaltic.com atau platform CVD CERT.lv. Safe harbor eksplisit bagi peneliti yang beritikad baik. Kunci PGP ada di halaman kebijakan. Tidak ada bounty berbayar.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "We accept vulnerability reports for our products listed above according to “Reporting a Vulnerability” guidelines and airBaltic agrees not to pursue legal action against good faith individuals who:
+- Comply with this policy during security research;
+- Engage in testing products and services without harming airBaltic and/or its customers;
+- Refrain from disclosing any discovered vulnerability details to the public before a mutually agreed-upon timeframe expires;
+- Adhere to the laws of their location and the location of airBaltic;"
+  - **Formulir laporan:** https://cvd.cert.lv/
+
+  </details>
 
 - [**NIC.LV - .lv registry**](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) · `security@nic.lv` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Kontak keamanan registry domain; kanal pelaporan kerentanan; perlindungan infrastruktur operasional.
 
-### Kontak pelaporan pasif (1)
+### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**mikrotik.com**](https://mikrotik.com/supportsec) - Halaman dukungan MikroTik berfungsi sebagai saluran kontak pasif untuk produsen perangkat jaringan asal Latvia.
+- [**SEB banka**](https://www.seb.lv/en/vulnerability-reporting) (`vulnerability.reporting@seb.lv`, EN/LV) - Halaman pelaporan kerentanan SEB banka menerima laporan melalui surel dengan kunci PGP opsional dan memungkinkan laporan anonim. Halaman tersebut menyatakan bahwa penemuan kerentanan tidak menjadi alasan untuk aktivitas melanggar hukum dan SEB tidak membayar imbalan finansial. Tidak ada pernyataan safe harbor; versi halaman dalam bahasa Latvia juga tersedia.
 
 ## Universitas & institusi (2)
 
