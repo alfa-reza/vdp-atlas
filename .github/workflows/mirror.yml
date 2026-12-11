@@ -2,9 +2,9 @@ name: Mirror to GitLab & Codeberg
 
 on:
   schedule:
-    # Jalankan setiap 24 jam sekali (00:00 UTC / 07:00 WIB / 08:00 WITA)
+    # Run once every 24 hours (00:00 UTC / 07:00 WIB / 08:00 WITA)
     - cron: '0 0 * * *'
-  # Memungkinkan trigger manual dari tab Actions untuk uji coba
+  # Allow manual trigger from the Actions tab for testing
   workflow_dispatch:
 
 permissions:
@@ -25,11 +25,11 @@ jobs:
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: |
           if [ -z "$GITLAB_TOKEN" ]; then
-            echo "::error::Secret GITLAB_TOKEN belum diatur di GitHub Repository Secrets."
+            echo "::error::Secret GITLAB_TOKEN is not set in GitHub Repository Secrets."
             exit 1
           fi
 
-          # 1. Ambil state terbaru branch main dari GitHub
+          # 1. Fetch the latest main branch state from GitHub
           git clone --depth 1 --branch main \
             "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" gh-repo
 
@@ -37,7 +37,7 @@ jobs:
           SYNC_DATE=$(TZ='Asia/Jakarta' date '+%d-%m-%Y')
           COMMIT_MSG="sync github ${SYNC_DATE} - ${LAST_GH_SHA}"
 
-          # 2. Clone branch main GitLab (atau inisialisasi jika repo GitLab masih kosong)
+          # 2. Clone GitLab main branch (or initialize if the GitLab repo is empty)
           GITLAB_URL="https://oauth2:${GITLAB_TOKEN}@gitlab.com/alfa-reza/vdp-atlas.git"
           if git clone --depth 1 --branch main "$GITLAB_URL" gl-repo 2>/dev/null; then
             echo "Cloned existing main branch from GitLab."
@@ -47,11 +47,11 @@ jobs:
             git -C gl-repo remote add origin "$GITLAB_URL"
           fi
 
-          # 3. Samakan isi file GitLab dengan GitHub (termasuk file yang dihapus)
+          # 3. Sync GitLab working tree with GitHub (including deleted files)
           find gl-repo -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
           tar -C gh-repo --exclude='.git' -cf - . | tar -C gl-repo -xf -
 
-          # 4. Commit sebagai bot (tetap commit meski tidak ada perubahan file)
+          # 4. Commit as bot (always commit even if there are no file changes)
           git -C gl-repo config user.name "github-mirror-bot"
           git -C gl-repo config user.email "github-mirror-bot@users.noreply.gitlab.com"
           git -C gl-repo add -A
@@ -74,7 +74,7 @@ jobs:
           CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
         run: |
           if [ -z "$CODEBERG_TOKEN" ]; then
-            echo "::error::Secret CODEBERG_TOKEN belum diatur di GitHub Repository Secrets."
+            echo "::error::Secret CODEBERG_TOKEN is not set in GitHub Repository Secrets."
             exit 1
           fi
           cd mirror.git
