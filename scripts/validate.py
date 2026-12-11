@@ -15,7 +15,7 @@ if _SCRIPTS_DIR not in sys.path:
 
 from platforms import PLATFORM_DOMAINS, host_of_url, is_platform_host  # noqa: E402
 
-_SCHEMA_PATH = pathlib.Path(__file__).resolve().parent.parent / "schema" / "programs.schema.json"
+_SCHEMA_PATH = pathlib.Path(__file__).resolve().parent.parent / "schema" / "self-hosted.schema.json"
 
 
 def _load_schema_enums(schema_path: pathlib.Path = _SCHEMA_PATH) -> dict[str, tuple[str, ...]]:
@@ -60,10 +60,10 @@ def has_dash_abuse(obj) -> bool:
 def validate_all(data_dir: pathlib.Path) -> list[str]:
     errors: list[str] = []
     programs = []
-    for pfile in sorted((data_dir / "programs").glob("*.json")):
+    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
         items = json.loads(pfile.read_text(encoding="utf-8"))
         for item in items:
-            if item.get("country_code") != pfile.stem:
+            if item.get("country_code") != pfile.stem.upper():
                 errors.append(f"{pfile.name}: country_code {item.get('country_code')!r} does not match filename")
         programs.extend(items)
     countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
@@ -216,7 +216,7 @@ if __name__ == "__main__":
             print(" -", e)
         sys.exit(1)
     progs = []
-    for pfile in sorted((data_dir / "programs").glob("*.json")):
+    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
         progs.extend(json.loads(pfile.read_text(encoding="utf-8")))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
     print("OK! Zero validation errors.")

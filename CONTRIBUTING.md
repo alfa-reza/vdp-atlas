@@ -18,7 +18,9 @@ Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction tem
 ### Option B: Edit JSON Directly via Pull Request
 
 > [!IMPORTANT]
-> **Never hand-edit** `README.md`, `README-id.md`, or files under `directory/`. They are auto-generated from [`data/`](data/).
+> **Never hand-edit** `README.md`, `README-id.md`, `directory/`, or `data/platforms/*.json`.
+> - `README*.md` and `directory/` are auto-generated from [`data/`](data/).
+> - `data/platforms/*.json` is synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper); contributor PRs touching `data/platforms/` are rejected by CI. To fix a platform scraper, open an issue/PR in `vdp-atlas-scraper`.
 
 #### Accepted vs Rejected Submissions
 | Accepted | Rejected |
@@ -29,8 +31,8 @@ Use the [New VDP template](.github/ISSUE_TEMPLATE/new-vdp.md) or [Correction tem
 | Setting `safe_harbor` after reading the live official page | Default vendor `security.txt` files (Moodle/Nextcloud/Atlassian on client domains) |
 | Verified `do-not-test.json` warnings with primary source URLs | Unreviewed AI-generated bulk PRs without live source quotes |
 
-#### JSON Schema & Minimal Entry Example (`data/programs/<COUNTRY_CODE>.json`)
-Each entry in `data/programs/<COUNTRY_CODE>.json` (e.g., `data/programs/NL.json`, `data/programs/ID.json`, `data/programs/GLOBAL.json`) is validated against [`schema/programs.schema.json`](schema/programs.schema.json) using [`scripts/validate.py`](scripts/validate.py):
+#### JSON Schema & Minimal Entry Example (`data/self-hosted/<country_code>.json`)
+Each entry in `data/self-hosted/<country_code>.json` (e.g., `data/self-hosted/nl.json`, `data/self-hosted/id.json`, `data/self-hosted/global.json`) is validated against [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json) using [`scripts/validate.py`](scripts/validate.py):
 
 ```json
 {
@@ -82,7 +84,8 @@ Key enum rules (checked automatically by [`scripts/validate.py`](scripts/validat
 Run Python 3 (stdlib only, zero extra packages required):
 ```bash
 python3 scripts/validate.py data
+python3 scripts/validate_platforms.py data
 python3 scripts/build.py .
 python3 scripts/export.py   # interactive local export to dist/ (gitignored)
 ```
-CI (`.github/workflows/validate.yml`) runs `validate.py` and `build.py` on every PR. **You only need to edit and commit `data/*.json` in your PR**; GitHub Actions automatically rebuilds and commits `README.md`, `README-id.md`, and `directory/` after merge to `main`. Exported datasets in `dist/` are generated locally on demand via `scripts/export.py` and are intentionally ignored by Git.
+CI (`.github/workflows/validate.yml`) runs `validate.py`, `validate_platforms.py`, and `build.py` on every PR. **You only need to edit and commit `data/self-hosted/*.json` or `data/do-not-test.json` in your PR**; GitHub Actions automatically rebuilds and commits `README.md`, `README-id.md`, and `directory/` after merge to `main`. Exported datasets in `dist/` are generated locally on demand via `scripts/export.py` and are intentionally ignored by Git.

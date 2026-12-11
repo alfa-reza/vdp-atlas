@@ -13,5 +13,6 @@
 /README.md linguist-generated=true
 /README-id.md linguist-generated=true
 directory/*.md linguist-generated=true
-directory/en/*.md linguist-generated=true
-directory/id/*.md linguist-generated=true
+directory/self-hosted/en/*.md linguist-generated=true
+directory/self-hosted/id/*.md linguist-generated=true
+directory/platforms/*.md linguist-generated=true

@@ -1,0 +1,103 @@
+# Belgium
+
+[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+
+**13 active VDPs/bounties** · **3 passive channels** · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (4)](#universities--institutions-4)
+
+## Subnational governments (4)
+
+- [**Antwerp city group / Digipolis**](https://www.antwerpen.be/info/responsible-disclosure-policy) · `soc@digipolis.be` · **Safe harbor:** Explicit · NL/EN
+  Open to international researchers. Official City of Antwerp responsible-disclosure policy: explicit commitment to take no legal steps against good-faith reporters who follow the rules; response ≤5 workdays where possible; scope = all Antwerp city-group systems.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
+
+  </details>
+
+- [**Ghent University**](https://helpdesk.ugent.be/security/en/cvdp.php) · **Safe harbor:** None · EN
+  Public path unpaid (paid YesWeHack track is invite-only); response not guaranteed.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://vdp.ugent.be
+
+  </details>
+
+- [**Stad Gent / District09**](https://stad.gent/nl/responsible-disclosure) · `security@district09.gent` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL
+  The Responsible Disclosure Policy applies to all systems of Stad Gent and District09. Contact for questions: security@district09.gent.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Als je je aan bovenstaande voorwaarden van de Responsible Disclosure Policy hebt gehouden en geen andere inbreuken hebt begaan, zullen wij geen juridische stappen tegen je ondernemen."
+
+  </details>
+
+- [**Vivalis / Iriscare Brussels**](https://www.vivalis.brussels/fr/form/responsible-disclosure) · `cybersecurity@ccc-ggc.brussels` · **Safe harbor:** Explicit · FR
+  Official Vivalis (Iriscare) responsible-disclosure page/form: explicit safe harbor (no legal action for compliant reports); response ≤5 workdays; scope = all Iriscare systems; health/social domain; extra care.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "N’intenter aucune action en justice contre vous ;"
+
+  </details>
+
+## Companies & platforms (8)
+
+- [**Council of European National Top-Level Domain Registries**](https://centr.org/content_page/uncategorised/responsible-disclosure-policy.html) · `security@centr.org` · **Safe harbor:** Unknown
+  CENTR is a Brussels-based association of European country-code TLD registries with a responsible disclosure policy.
+
+- [**Delaware Consulting**](https://www.delawareconsulting.com/en-us/responsible-disclosure) · `delaware.itsecurity@delaware.pro` · **Safe harbor:** Unknown
+  Delaware Consulting is a Belgian IT consultancy with a responsible disclosure page.
+
+- [**Hex-Rays**](https://hex-rays.com/bug-bounty) · `bugbounty@hex-rays.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
+  Belgian software company known for IDA Pro, with a bug bounty page.
+
+- [**Port of Antwerp-Bruges**](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) · **Safe harbor:** Explicit · EN
+  Major European port; research via Intigriti only; Intigriti programme page https://app.intigriti.com/programs/portofantwerp/portofantwerp/detail. Duplicate reports across shared codebase are treated as duplicates. No participant limit stated.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you have followed the instructions above, we will not take any legal action against you in respect of the report."
+
+  </details>
+
+- [**PSA Antwerp / PSA Zeebrugge**](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) · **Safe harbor:** Partial · EN
+  Container-terminal operator; scope limited to psa-eportal.antwerpterminals.be, antwerpterminalservices.be, psa-antwerp.be, psa-zeebrugge.be and the PSA Optritruck/Optibarge apps; excludes third-party products. Belgian CVDP model; report via structured form (Annex I). Additional official link: (Zeebrugge mirror: https://www.psa-zeebrugge.be/sites/psa-zeebrugge/files/2026-09/psaz---responsible-disclosure.pdf)
+
+- [**SNCB-NMBS**](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · FR/NL/EN
+  Wall of Fame (only 3 names); answer ≤2 weeks; operator runs deeper testing itself; report initial findings only; take exact report email/PGP from live page.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If your actions meet the above criteria, we will not bring any legal proceedings against you."
+
+  </details>
+
+- [**VRT**](https://www.vrt.be/en/responsible-disclosure-policy-english-version/) · `InfoSec@vrt.be` · **Safe harbor:** Unknown
+  VRT is the Flemish public broadcaster in Belgium and it runs a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Brussels Airlines**](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) (EN) - Airline statement: "We investigate all reports of security vulnerabilities affecting our web presence." No policy details, SLA or safe harbor published. Passive channel.
+
+## Universities & institutions (4)
+
+- [**KU Leuven (Coordinated Vulnerability Disclosure)**](https://admin.kuleuven.be/icts/english/responsible-disclosure) · `beveiligingscoordinator@kuleuven.be` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit, Leaderboard · **Reward:** Discretionary reward (In exceptional cases, a financial bounty may be awarded for vulnerabilities of significant value to KU Leuven.) · NL/EN
+  KU Leuven runs a CVD program (previously responsible disclosure) that provides legal certainty for cooperating researchers. Findings are registered through the Intigriti partner platform; if that is not possible, reports are accepted by email at beveiligingscoordinator@kuleuven.be under the same conditions. Rules ban physical attacks, social engineering, DDoS, spam, third-party applications and handling of third-party data. Last update 19 June 2026.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you have complied with the conditions above, we will not take legal action against you regarding the report."
+
+  </details>
+
+- [**VUB Bug Hunt**](https://ivp.vub.be/en/bug-hunt/) · `helpdesk@vub.be` · **Safe harbor:** None · **Recognition:** Thank-you credit · EN/NL
+  VUB student bug hunt program with no safe harbor and historical contributor recognition. **Restriction:** VUB students only.
+
+### Passive reporting channels (2)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**UCLouvain (Université catholique de Louvain)**](https://uclouvain.be/) (`abuse@uclouvain.be`, FR/EN) - The uclouvain.be security.txt lists abuse@uclouvain.be with Preferred-Languages fr,en and a long-dated Expires (2039). No linked public disclosure policy or testing rules were found.
+- [**University of Liège (Coordinated Vulnerability Disclosure)**](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) (`soc.segi@uliege.be`, FR/EN) - Covers ULiège and the CHU de Liège. The page states it is not an invitation to actively scan networks or systems; when in doubt, ask soc.segi@uliege.be in writing before acting.
+
+---
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

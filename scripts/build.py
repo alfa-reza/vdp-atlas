@@ -258,7 +258,7 @@ def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str) ->
 def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: list) -> None:
     dir_root = root / "directory"
     for sub in ("en", "id"):
-        (dir_root / sub).mkdir(parents=True, exist_ok=True)
+        (dir_root / "self-hosted" / sub).mkdir(parents=True, exist_ok=True)
 
     cmap = {c["country_code"]: c for c in countries}
     by_country = defaultdict(list)
@@ -322,16 +322,16 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
         is_global = (cc == "GLOBAL")
         for lang, cats, back_lbl, back_path, guide_path, passive_warn, empty_msg, notice in (
             (
-                "en", CATEGORIES_EN, "Back to Home", "../../README.md", "../../GUIDE.md",
+                "en", CATEGORIES_EN, "Back to Home", "../../../README.md", "../../../GUIDE.md",
                 "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
                 "No programs or reporting channels currently listed.",
-                "\n\n---\n*Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*\n",
+                "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n",
             ),
             (
-                "id", CATEGORIES_ID, "Kembali ke Beranda", "../../README-id.md", "../../GUIDE-id.md",
+                "id", CATEGORIES_ID, "Kembali ke Beranda", "../../../README-id.md", "../../../GUIDE-id.md",
                 "> [!WARNING]\n> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.",
                 "Belum ada program atau kontak pelaporan yang tercatat.",
-                "\n\n---\n*Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
+                "\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
             ),
         ):
             title = c[f"name_{lang}"]
@@ -387,7 +387,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                         out.append("")
 
             content_str = "\n".join(out).rstrip() + notice
-            (dir_root / lang / f"{c['slug']}.md").write_text(content_str, encoding="utf-8")
+            (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text(content_str, encoding="utf-8")
 
 
 def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list) -> None:
@@ -447,7 +447,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "|---|---|",
         "| Learn what labels mean and safe testing rules | [Researcher Guide & Safety Rules](GUIDE.md) |",
         f"| Avoid prohibited, broken, or high-risk targets ({len(dnt)}) | [Do-Not-Test Warnings](directory/do-not-test.md) |",
-        "| Browse global & open-source targets | [Global & Multi-Country Programs](directory/en/global.md) |",
+        "| Browse global & open-source targets | [Global & Multi-Country Programs](directory/self-hosted/en/global.md) |",
+        "| Browse automated platform-hosted listings (unverified) | [Platform Programs](directory/platforms/README.md) |",
         "| Contribute or verify a program via GitHub | [Contribute / Verify a Program](CONTRIBUTING.md) |",
         "| Export JSON / SQLite / CSV / domains locally | [Dataset & Automation](#dataset--automation) |",
         "",
@@ -464,7 +465,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         dname = clean_display_name(p["name"], cname, cc == "GLOBAL")
         rec = format_human_recog(p["recognition"], "en") or "Thank-you credit"
         langs = "/".join(x for x in p["languages"] if x != "unknown") or "-"
-        en.append(f"| [**{dname}**]({p['official_url']}) | [{cname}](directory/en/{cmap[cc]['slug']}.md) | {rec} | {langs} |")
+        en.append(f"| [**{dname}**]({p['official_url']}) | [{cname}](directory/self-hosted/en/{cmap[cc]['slug']}.md) | {rec} | {langs} |")
 
     en.extend([
         "",
@@ -474,11 +475,11 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "| Country / Scope | Active VDPs & Bounties | Passive Channels |",
         "|---|---:|---:|",
-        f"| [Global & Multi-Country Programs](directory/en/global.md) | {by_country_vdp['GLOBAL']} | {by_country_passive['GLOBAL']} |",
+        f"| [Global & Multi-Country Programs](directory/self-hosted/en/global.md) | {by_country_vdp['GLOBAL']} | {by_country_passive['GLOBAL']} |",
     ])
     for c in top_hubs:
         cc = c["country_code"]
-        en.append(f"| [{c['name_en']}](directory/en/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
+        en.append(f"| [{c['name_en']}](directory/self-hosted/en/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
 
     en.extend([
         "",
@@ -489,7 +490,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     ])
     for c in sorted(active_countries, key=lambda x: x["name_en"].lower()):
         cc = c["country_code"]
-        en.append(f"| [{c['name_en']}](directory/en/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
+        en.append(f"| [{c['name_en']}](directory/self-hosted/en/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
     en.extend([
         "",
         "</details>",
@@ -501,7 +502,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     ])
     for c in sorted(passive_countries, key=lambda x: x["name_en"].lower()):
         cc = c["country_code"]
-        en.append(f"| [{c['name_en']}](directory/en/{c['slug']}.md) | {by_country_passive[cc]} |")
+        en.append(f"| [{c['name_en']}](directory/self-hosted/en/{c['slug']}.md) | {by_country_passive[cc]} |")
     en.extend([
         "",
         "</details>",
@@ -553,10 +554,11 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "| Kebutuhan | Tautan |",
         "|---|---|",
-        f"| Mulai dari target aman di Indonesia | [Direktori Indonesia ({by_country_vdp['ID']} VDP, {by_country_passive['ID']} pasif)](directory/id/Indonesia.md) |",
+        f"| Mulai dari target aman di Indonesia | [Direktori Indonesia ({by_country_vdp['ID']} VDP, {by_country_passive['ID']} pasif)](directory/self-hosted/id/Indonesia.md) |",
         "| Pahami arti label & etika pengujian aman | [Panduan Peneliti & Etika Pengujian](GUIDE-id.md) |",
         f"| Hindari target terlarang atau berisiko tinggi ({len(dnt)}) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |",
-        "| Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/id/global.md) |",
+        "| Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/self-hosted/id/global.md) |",
+        "| Jelajahi program dari platform (hasil scraping otomatis) | [Program Platform](directory/platforms/README.md) |",
         "| Kontribusi atau verifikasi program via GitHub | [Kontribusi / Verifikasi Program](CONTRIBUTING.md) |",
         "| Ekspor JSON / SQLite / CSV / domain secara lokal | [Dataset & Otomasi](#dataset--otomasi) |",
         "",
@@ -573,7 +575,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         dname = clean_display_name(p["name"], cmap[cc]["name_en"], cc == "GLOBAL")
         rec = format_human_recog(p["recognition"], "id") or "Ucapan terima kasih"
         langs = "/".join(x for x in p["languages"] if x != "unknown") or "-"
-        id_lines.append(f"| [**{dname}**]({p['official_url']}) | [{cname}](directory/id/{cmap[cc]['slug']}.md) | {rec} | {langs} |")
+        id_lines.append(f"| [**{dname}**]({p['official_url']}) | [{cname}](directory/self-hosted/id/{cmap[cc]['slug']}.md) | {rec} | {langs} |")
 
     id_lines.extend([
         "",
@@ -583,14 +585,14 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "| Negara / Cakupan | VDP & Bounty Aktif | Kontak Pasif |",
         "|---|---:|---:|",
-        f"| [Indonesia](directory/id/Indonesia.md) | {by_country_vdp['ID']} | {by_country_passive['ID']} |",
-        f"| [Program Global & Lintas Negara](directory/id/global.md) | {by_country_vdp['GLOBAL']} | {by_country_passive['GLOBAL']} |",
+        f"| [Indonesia](directory/self-hosted/id/Indonesia.md) | {by_country_vdp['ID']} | {by_country_passive['ID']} |",
+        f"| [Program Global & Lintas Negara](directory/self-hosted/id/global.md) | {by_country_vdp['GLOBAL']} | {by_country_passive['GLOBAL']} |",
     ])
     for c in top_hubs:
         cc = c["country_code"]
         if cc == "ID":
             continue
-        id_lines.append(f"| [{c['name_id']}](directory/id/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
+        id_lines.append(f"| [{c['name_id']}](directory/self-hosted/id/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
 
     id_lines.extend([
         "",
@@ -601,7 +603,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     ])
     for c in sorted(active_countries, key=lambda x: x["name_id"].lower()):
         cc = c["country_code"]
-        id_lines.append(f"| [{c['name_id']}](directory/id/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
+        id_lines.append(f"| [{c['name_id']}](directory/self-hosted/id/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
     id_lines.extend([
         "",
         "</details>",
@@ -613,7 +615,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
     ])
     for c in sorted(passive_countries, key=lambda x: x["name_id"].lower()):
         cc = c["country_code"]
-        id_lines.append(f"| [{c['name_id']}](directory/id/{c['slug']}.md) | {by_country_passive[cc]} |")
+        id_lines.append(f"| [{c['name_id']}](directory/self-hosted/id/{c['slug']}.md) | {by_country_passive[cc]} |")
     id_lines.extend([
         "",
         "</details>",
@@ -640,13 +642,19 @@ def main() -> None:
     root = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(".")
     data_dir = root / "data"
     programs = []
-    for pfile in sorted((data_dir / "programs").glob("*.json")):
+    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
         programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
     countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
 
     build_directory(root, programs, countries, dnt)
     build_readmes(root, programs, countries, dnt)
+
+    scripts_dir = str(pathlib.Path(__file__).resolve().parent)
+    if scripts_dir not in sys.path:
+        sys.path.insert(0, scripts_dir)
+    from build_platforms import build_platforms
+    build_platforms(root)
 
     print(f"Built {len(countries)*2} country/global listings + do-not-test tables + READMEs for {len(programs)} programs.")
 

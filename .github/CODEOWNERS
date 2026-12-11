@@ -1,0 +1,4 @@
+# Automated platform datasets are managed solely by CircleCI sync from vdp-atlas-scraper.
+/data/platforms/ @alfa-reza
+/.github/workflows/ @alfa-reza
+/.circleci/ @alfa-reza

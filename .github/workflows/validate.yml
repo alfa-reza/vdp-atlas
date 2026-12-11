@@ -25,8 +25,23 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Reject contributor PRs touching automated platform data or generated outputs
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch origin ${{ github.base_ref }} --depth=1
+          CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
+          if echo "$CHANGED" | grep -qE '^data/platforms/'; then
+            if [ "${{ github.event.pull_request.head.repo.full_name }}" != "${{ github.repository }}" ] || [ "${{ github.head_ref }}" != "sync/platforms" ]; then
+              echo "ERROR: Direct edits to data/platforms/ are not allowed in contributor PRs."
+              echo "Platform data is synced automatically from vdp-atlas-scraper. Submit self-hosted programs under data/self-hosted/ instead."
+              exit 1
+            fi
+          fi
+
       - name: Validate JSON data, enums, duplicates & EN/ID parity
-        run: python3 scripts/validate.py data
+        run: |
+          python3 scripts/validate.py data
+          python3 scripts/validate_platforms.py data
 
       - name: Build directory listings & READMEs (dry-run on PRs)
         run: python3 scripts/build.py .
@@ -41,7 +56,7 @@ jobs:
           out = pathlib.Path(sys.argv[1])
 
           programs = []
-          for pfile in sorted((root / "data" / "programs").glob("*.json")):
+          for pfile in sorted((root / "data" / "self-hosted").glob("*.json")):
               programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
           total = len(programs)
           n_active = sum(1 for p in programs if p["program_type"] == "active")

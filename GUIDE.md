@@ -23,8 +23,8 @@ flowchart TD
 > [!WARNING]
 > **Passive programs (`program_type: "passive"`) are NOT authorization to test.** These are contact-only channels such as CSIRTs or `security.txt` entries with no VDP or bug bounty. Never scan or probe passive targets; report only vulnerabilities discovered incidentally.
 
-### Anti-platform policy
-The directory only lists programs whose disclosure page is hosted on the organisation's own website. Programs that exist solely on a third-party bug bounty platform (HackerOne, Bugcrowd, Intigriti, YesWeHack, HackenProof, and other platforms listed in `scripts/platforms.py`) are not included. When a program's official page is the organisation's own but reporting also runs through a platform, the platform is recorded as a channel of type `portal` so the listing remains tied to the organisation's own page.
+### Self-hosted vs platform-hosted programs
+The curated **self-hosted directory** (`directory/self-hosted/`) only lists programs whose disclosure page is hosted on the organisation's own website, hand-verified against live policy pages. Programs hosted solely on third-party bug bounty platforms (HackerOne, Bugcrowd, Intigriti, YesWeHack, and other platforms listed in `scripts/platforms.py`) are listed separately under [`directory/platforms/`](directory/platforms/README.md) via automated daily sync from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). For platform entries, `country_code` and `org_type` are domain-derived inferences for initial discovery only; always inspect the live program page on the platform before testing. When a program's official page is the organisation's own but reporting also runs through a platform, the platform is recorded as a channel of type `portal` in `data/self-hosted/` so the listing remains tied to the organisation's own page.
 
 ---
 

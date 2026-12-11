@@ -1,6 +1,6 @@
 # Panduan Peneliti & Etika Pengujian Aman
 
-[Kembali ke Beranda (ID)](README-id.md) · [English Version](GUIDE.md) · [Direktori Indonesia](directory/id/Indonesia.md) · [Daftar Do-Not-Test](directory/do-not-test-id.md)
+[Kembali ke Beranda (ID)](README-id.md) · [English Version](GUIDE.md) · [Direktori Indonesia](directory/self-hosted/id/Indonesia.md) · [Program Platform](directory/platforms/README.md) · [Daftar Do-Not-Test](directory/do-not-test-id.md)
 
 > [!NOTE]
 > Selalu baca **kebijakan resmi terbaru** langsung di situs organisasi sebelum menguji sistem apa pun.
@@ -23,8 +23,8 @@ flowchart TD
 > [!WARNING]
 > **Program pasif (`program_type: "passive"`) BUKAN izin pengujian.** Ini adalah saluran kontak saja seperti CSIRT atau entri `security.txt` tanpa VDP atau bug bounty. Jangan memindai atau mengeksploitasi target tersebut; laporkan hanya kerentanan yang ditemukan secara tidak sengaja.
 
-### Kebijakan anti-platform
-Direktori hanya mencantumkan program yang halaman pengungkapan publisinya berada di situs organisasi sendiri. Program yang hanya ada di platform bug bounty pihak ketiga (HackerOne, Bugcrowd, Intigriti, YesWeHack, HackenProof, dan platform lain yang terdaftar di `scripts/platforms.py`) tidak dicantumkan. Jika halaman resmi program adalah milik organisasi sendiri tetapi pelaporan juga berjalan melalui platform, maka platform dicatat sebagai saluran bertipe `portal` agar entri tetap terikat pada halaman milik organisasi.
+### Pemisahan direktori self-hosted vs program platform
+Direktori **self-hosted** (`directory/self-hosted/`) hanya mencantumkan program yang halaman pengungkapan resminya berada di situs organisasi sendiri dan diverifikasi secara manual. Program yang hanya ada di platform bug bounty pihak ketiga (HackerOne, Bugcrowd, Intigriti, YesWeHack, dan platform lain yang terdaftar di `scripts/platforms.py`) dipisahkan ke [`directory/platforms/`](directory/platforms/README.md) melalui sinkronisasi otomatis dari [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). Pada daftar platform, `country_code` dan `org_type` merupakan inferensi otomatis dari domain untuk informasi awal; selalu periksa halaman resmi program di platform sebelum menguji. Jika halaman resmi program adalah milik organisasi sendiri tetapi pelaporan juga berjalan melalui platform, maka platform dicatat sebagai saluran bertipe `portal` di `data/self-hosted/`.
 
 ---
 

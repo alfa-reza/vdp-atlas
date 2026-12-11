@@ -53,7 +53,7 @@ class Config:
 def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]]:
     data_dir = root / "data"
     programs: list[dict] = []
-    for pfile in sorted((data_dir / "programs").glob("*.json")):
+    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
         programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
     countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
