@@ -1,0 +1,83 @@
+name: Mirror to GitLab & Codeberg
+
+on:
+  schedule:
+    # Jalankan setiap 24 jam sekali (00:00 UTC / 07:00 WIB / 08:00 WITA)
+    - cron: '0 0 * * *'
+  # Memungkinkan trigger manual dari tab Actions untuk uji coba
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror-sync
+  cancel-in-progress: false
+
+jobs:
+  mirror-gitlab:
+    name: Mirror to GitLab (Bot Daily Commit)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync snapshot to GitLab as bot
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          if [ -z "$GITLAB_TOKEN" ]; then
+            echo "::error::Secret GITLAB_TOKEN belum diatur di GitHub Repository Secrets."
+            exit 1
+          fi
+
+          # 1. Ambil state terbaru branch main dari GitHub
+          git clone --depth 1 --branch main \
+            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" gh-repo
+
+          LAST_GH_SHA=$(git -C gh-repo rev-parse --short HEAD)
+          SYNC_DATE=$(TZ='Asia/Jakarta' date '+%d-%m-%Y')
+          COMMIT_MSG="sync github ${SYNC_DATE} - ${LAST_GH_SHA}"
+
+          # 2. Clone branch main GitLab (atau inisialisasi jika repo GitLab masih kosong)
+          GITLAB_URL="https://oauth2:${GITLAB_TOKEN}@gitlab.com/alfa-reza/vdp-atlas.git"
+          if git clone --depth 1 --branch main "$GITLAB_URL" gl-repo 2>/dev/null; then
+            echo "Cloned existing main branch from GitLab."
+          else
+            echo "GitLab main branch not found, initializing new repo."
+            git init -b main gl-repo
+            git -C gl-repo remote add origin "$GITLAB_URL"
+          fi
+
+          # 3. Samakan isi file GitLab dengan GitHub (termasuk file yang dihapus)
+          find gl-repo -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          tar -C gh-repo --exclude='.git' -cf - . | tar -C gl-repo -xf -
+
+          # 4. Commit sebagai bot (tetap commit meski tidak ada perubahan file)
+          git -C gl-repo config user.name "github-mirror-bot"
+          git -C gl-repo config user.email "github-mirror-bot@users.noreply.gitlab.com"
+          git -C gl-repo add -A
+          git -C gl-repo commit --allow-empty -m "$COMMIT_MSG"
+          git -C gl-repo push -u origin main
+
+  mirror-codeberg:
+    name: Mirror to Codeberg (alfa-reza)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone bare repository from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --bare \
+            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" mirror.git
+
+      - name: Push all branches and tags to Codeberg
+        env:
+          CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
+        run: |
+          if [ -z "$CODEBERG_TOKEN" ]; then
+            echo "::error::Secret CODEBERG_TOKEN belum diatur di GitHub Repository Secrets."
+            exit 1
+          fi
+          cd mirror.git
+          git push --prune "https://alfa-reza:${CODEBERG_TOKEN}@codeberg.org/alfa-reza/vdp-atlas.git" \
+            "+refs/heads/*:refs/heads/*" \
+            "+refs/tags/*:refs/tags/*"
