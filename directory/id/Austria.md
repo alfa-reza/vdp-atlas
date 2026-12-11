@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**5 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (5)](#pemerintah-daerah-5) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (3)](#universitas--institusi-3)
+**5 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (3)](#universitas--institusi-3)
 
 ## Pemerintah pusat (1)
 
@@ -13,12 +13,12 @@
 
 - [**CERT.at**](https://cert.at/de/ueber-uns/rfc2350/) (`team@cert.at`) - CERT.at adalah tim tanggap darurat komputer nasional Austria dan halaman RFC 2350-nya menjelaskan cara melaporkan insiden.
 
-## Pemerintah daerah (5)
+## Pemerintah daerah (6)
 
 - [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · `security+disclosure@ustp.at` · **Safe harbor:** Tidak ada · EN
   ⚠️ Kebijakan menyatakan bukan jaminan mengikat; program baru.
 
-### Kontak pelaporan pasif (4)
+### Kontak pelaporan pasif (5)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -26,6 +26,7 @@
 - [**Land Niederösterreich**](https://noel.gv.at/.well-known/security.txt) (DE) - Contact-only; ⚠️ "laporan usaha rendah seperti AI slop bisa diabaikan"; verifikasi manual + PoC visual wajib.
 - [**Land Oberösterreich**](https://ooe.gv.at/.well-known/security.txt) (`Security@ooe.gv.at`, DE) - Contact-only; temuan pasif.
 - [**Land Tirol**](https://tirol.gv.at/.well-known/security.txt) (DE) - Via DVT; contact-only; temuan pasif.
+- [**Stadt Wels**](https://www.wels.gv.at) (`security@wels.gv.at`, DE/EN) - security.txt dibaca langsung di domain resmi; alamat email keamanan khusus security@wels.gv.at, file berlaku hingga 2027-11-30; tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file.
 - [**Vienna / WienCERT**](https://digitales.wien.gv.at/en/wiencert/) (EN/DE) - Kontak CERT kota (PGP diterbitkan); tanpa teks kebijakan.
 
 ## Perusahaan & platform (5)

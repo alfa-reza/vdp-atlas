@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**91 active VDPs/bounties** · **35 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (54)](#subnational-governments-54) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**91 active VDPs/bounties** · **36 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (7)
 
@@ -36,7 +36,7 @@
 
 - [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition.
 
-## Subnational governments (54)
+## Subnational governments (55)
 
 - [**ACE Learning - multi-academy trust**](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) · `security@ace-learning.org.uk` · **Safe harbor:** Partial · **Recognition:** Thank-you credit · EN
   Public thanks on request after fix; good-faith reports under the policy "will not seek legal action or refer you to the police", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; small trust (3 sites); pupil data = safeguarding; stop and report immediately. **Restriction:** Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities.
@@ -131,7 +131,7 @@
 - [**West Suffolk Council**](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) · `cyber.security@westsuffolk.gov.uk` · **Safe harbor:** Partial · EN
   Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days.
 
-### Passive reporting channels (28)
+### Passive reporting channels (29)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -150,6 +150,7 @@
 - [**Islington Council**](https://www.islington.gov.uk/.well-known/security.txt) (`cybersecurity@islington.gov.uk`, EN) - Open to international researchers. NCSC baseline.
 - [**Lancashire County Council**](https://www.lancashire.gov.uk/) (EN) - Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.
 - [**Leicester City Council**](https://www.leicester.gov.uk/) (`security@bigbluedoor.net`, EN) - Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.
+- [**Manchester City Council**](https://www.manchester.gov.uk/) (EN) - Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel.
 - [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.
 - [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Open to international researchers. None stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive.
 - [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Open to international researchers. Via Big Blue Door; NCSC baseline.

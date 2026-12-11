@@ -300,6 +300,45 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "security@wels.gv.at",
+    "contact_url": null,
+    "country_code": "AT",
+    "domains": [
+      "wels.gv.at"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "at-stadt-wels",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Stadt Wels",
+    "notes": {
+      "en": "security.txt read directly on the official domain; dedicated security mailbox security@wels.gv.at, file valid until 2027-11-30; no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
+      "id": "security.txt dibaca langsung di domain resmi; alamat email keamanan khusus security@wels.gv.at, file berlaku hingga 2027-11-30; tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
+    },
+    "official_url": "https://www.wels.gv.at",
+    "pgp_key_url": null,
+    "policy_url": "https://www.wels.gv.at/.well-known/security.txt",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.wels.gv.at/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "at-studo",
     "name": "Studo",
     "country_code": "AT",

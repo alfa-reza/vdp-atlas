@@ -925,6 +925,82 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "form"
+    ],
+    "contact_email": null,
+    "contact_url": "https://www.stadtluzern.ch/impressum",
+    "country_code": "CH",
+    "domains": [
+      "stadtluzern.ch"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ch-stadt-luzern",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Stadt Luzern",
+    "notes": {
+      "en": "Official imprint page read directly; anyone who finds a vulnerability in a city IT system is asked to report it via the contact form to the Fachstelle Digitale Sicherheit und Privatsphäre; reporting channel only, no testing invitation, scope or safe harbor promise; city entry, distinct from the catalogued Canton of Lucerne program",
+      "id": "Halaman imprint resmi dibaca langsung; siapa pun yang menemukan kerentanan pada sistem TI kota diminta melaporkannya melalui formulir kontak ke Fachstelle Digitale Sicherheit und Privatsphäre; hanya kanal pelaporan, tanpa undangan pengujian, scope atau janji safe harbor; entri pemerintah kota, berbeda dari program Kanton Luzern yang sudah tercatat"
+    },
+    "official_url": "https://www.stadtluzern.ch",
+    "pgp_key_url": null,
+    "policy_url": "https://www.stadtluzern.ch/impressum",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "email"
+    ],
+    "contact_email": "it-security@thun.ch",
+    "contact_url": null,
+    "country_code": "CH",
+    "domains": [
+      "thun.ch"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": "https://www.thun.ch/index.php/_rtr/thema2_84964",
+    "id": "ch-stadt-thun",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "name": "Stadt Thun",
+    "notes": {
+      "en": "Official VDP page read directly; explicit legal safe harbor for guideline-compliant research; scope covers city systems under thun.ch, findings on www.thun.ch also to csirt@i-web.ch; first response within a week; public Hall of Fame on the policy page with entries from November 2024 and July 2025; no monetary reward stated",
+      "id": "Halaman VDP resmi dibaca langsung; safe harbor hukum eksplisit bagi riset yang mematuhi pedoman; scope mencakup sistem kota di bawah thun.ch, temuan pada www.thun.ch juga ke csirt@i-web.ch; respons pertama dalam satu minggu; Hall of Fame publik di halaman kebijakan dengan entri November 2024 dan Juli 2025; tidak ada reward uang yang dinyatakan"
+    },
+    "official_url": "https://www.thun.ch",
+    "pgp_key_url": null,
+    "policy_url": "https://www.thun.ch/index.php/_rtr/thema2_84964",
+    "program_type": "active",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Actions that comply with the guidelines in this document will be interpreted as authorised access and we will not take legal actions against you.",
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "ch-swiss-national-cyber-security-center-ncsc-ch",
     "name": "Swiss National Cyber Security Center (NCSC.ch)",
     "country_code": "CH",

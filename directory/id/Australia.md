@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**38 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (15)](#pemerintah-daerah-15) · [Perusahaan & platform (34)](#perusahaan--platform-34) · [Universitas & institusi (6)](#universitas--institusi-6)
+**39 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (16)](#pemerintah-daerah-16) · [Perusahaan & platform (34)](#perusahaan--platform-34) · [Universitas & institusi (6)](#universitas--institusi-6)
 
 ## Pemerintah pusat (6)
 
@@ -22,7 +22,7 @@
 - [**Department of the Treasury (Australia)**](https://treasury.gov.au/.well-known/security.txt) (`itsecurity@treasury.gov.au`, EN) - security.txt Perbendaharaan Pemerintah Australia mencantumkan itsecurity@treasury.gov.au sebagai kontak. Tanggal kedaluwarsa (2026-06-30) sudah lewat saat penelitian, jadi kontaknya mungkin tidak lagi aktif.
 - [**Services Australia (myGov, Centrelink, Medicare, Child Support)**](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) (`public.disclosure@servicesaustralia.gov.au`, EN) - Kebijakan Pengungkapan Risiko Sistem Keamanan Siber untuk Centrelink, Medicare, Child Support, dan myGov. Laporan dikirim ke public.disclosure@servicesaustralia.gov.au; halaman ini menjanjikan konfirmasi dalam 5 hari kerja, balasan dalam 21 hari kerja bila risiko terkonfirmasi, kredit publik yang bersifat opsional, dan menyatakan tidak ada kompensasi. **Batasan:** Kebijakan ini tidak mengizinkan pengujian terhadap sistem Services Australia. Potensi risiko dilaporkan lewat email tanpa melakukan pengujian atau mencoba mengakses sistem..
 
-## Pemerintah daerah (15)
+## Pemerintah daerah (16)
 
 - [**ACT Government VDP**](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   VDP Pemerintah ACT untuk berbagi temuan dengan Hall of Fame opsional; secara eksplisit tidak mengizinkan pengujian penetrasi atau memberikan safe harbor.
@@ -40,6 +40,9 @@
   - **Formulir laporan:** https://www.education.wa.edu.au/web/form/submit/-/form/pws/website-vulnerability-report
 
   </details>
+
+- [**NSW Department of Customer Service Vulnerability Disclosure Program Pilot**](https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
+  Halaman VDP pilot resmi dibaca langsung; mengundang peneliti keamanan profesional dan publik untuk melaporkan potensi kerentanan pada domain DCS yang terdaftar, dengan Bugcrowd mengelola pengiriman di bawah kebijakan yang diterbitkan sendiri; pengakuan opsional di Hall of Thanks bila laporan menghasilkan perbaikan; tidak ada janji safe harbor yang dipublikasikan, aktivitas harus tetap dalam hukum Australia. **Batasan:** Scope pilot terbatas pada domain DCS yang terdaftar di bagian target formulir pengiriman; jangan mengakses, mengubah atau menghapus data yang bukan milik Anda; hindari pengujian yang dapat berdampak pada layanan atau pengguna seperti spam atau DDoS.
 
 - [**Queensland**](https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement) · **Safe harbor:** Tidak ada · EN
   Terbuka untuk peneliti internasional. Tanpa tindakan hukum untuk riset good-faith yang patuh; kontak ≤3 hari kerja.

@@ -1283,6 +1283,48 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "AU",
+    "domains": [
+      "nsw.gov.au"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "au-nsw-department-of-customer-service-vdp",
+    "languages": [
+      "EN"
+    ],
+    "name": "NSW Department of Customer Service Vulnerability Disclosure Program Pilot",
+    "notes": {
+      "en": "Official pilot VDP page read directly; invites professional security researchers and the public to report potential vulnerabilities on listed DCS domains, with Bugcrowd managing submissions under the self-published policy; optional Hall of Thanks recognition when a report leads to a fix; no safe harbor promise published, activities must stay within Australian law",
+      "id": "Halaman VDP pilot resmi dibaca langsung; mengundang peneliti keamanan profesional dan publik untuk melaporkan potensi kerentanan pada domain DCS yang terdaftar, dengan Bugcrowd mengelola pengiriman di bawah kebijakan yang diterbitkan sendiri; pengakuan opsional di Hall of Thanks bila laporan menghasilkan perbaikan; tidak ada janji safe harbor yang dipublikasikan, aktivitas harus tetap dalam hukum Australia"
+    },
+    "official_url": "https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program",
+    "pgp_key_url": null,
+    "policy_url": "https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program",
+    "program_type": "active",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "restriction": {
+      "type": "other",
+      "en": "Pilot scope limited to DCS domains listed in the submission form target section; do not access, change or delete data that is not yours; avoid testing that could impact services or users such as spamming or DDoS",
+      "id": "Scope pilot terbatas pada domain DCS yang terdaftar di bagian target formulir pengiriman; jangan mengakses, mengubah atau menghapus data yang bukan milik Anda; hindari pengujian yang dapat berdampak pada layanan atau pengguna seperti spam atau DDoS"
+    },
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.nsw.gov.au/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "au-openbook-clinical",
     "name": "OpenBook Clinical",
     "country_code": "AU",

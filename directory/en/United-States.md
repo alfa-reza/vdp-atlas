@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**322 active VDPs/bounties** · **64 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (97)](#subnational-governments-97) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**322 active VDPs/bounties** · **73 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (106)](#subnational-governments-106) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (72)
 
@@ -242,7 +242,7 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Unknown
   The U.S. International Trade Commission is a federal agency with a vulnerability disclosure policy.
 
-## Subnational governments (97)
+## Subnational governments (106)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. HackerOne credit; wildcard *.aacounty.org scope, federal-template safe harbor; SLA on HackerOne portal needs live check.
@@ -548,7 +548,7 @@
 
   </details>
 
-### Passive reporting channels (51)
+### Passive reporting channels (60)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -561,19 +561,25 @@
 - [**City of Cape Coral, Florida**](https://www.capecoral.gov/departments/information_technology_services/security.php) (`infosec@capecoral.gov`, EN) - The page gives reporting guidelines and asks reporters not to publicize issues before remediation, but does not state a testing scope or safe harbor.
 - [**City of Carey, Ohio**](https://careyohio.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - PGP-signed security.txt lists the security contact of the city's website provider, Muni-Link; no public policy page.
 - [**City of El Paso, Texas**](https://www.elpasotexas.gov/.well-known/security.txt) (`security@elpasotexas.gov`, EN) - The security.txt file lists a security email, a PGP key and a policy URL (https://www.elpasotexas.gov/disclosure) that.
+- [**City of Kingman, Arizona**](https://www.cityofkingman.gov/.well-known/security.txt) (`it@cityofkingman.gov`, EN) - security.txt lists the city IT mailbox (it@cityofkingman.gov) expiring 2035-07-01; no public policy page and no testing authorization, so this is a passive-findings channel only.
 - [**City of Ojai, California**](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) (`security@ojai.ca.gov`, EN) - The page provides an email reporting channel but does not publish a testing scope or authorization statement.
+- [**City of Orange City, Florida**](https://www.orangecityfl.gov/.well-known/security.txt) (`mplace@orangecityfl.gov`, EN) - security.txt lists two city staff contacts (mplace@orangecityfl.gov and djohnson@orangecityfl.gov) expiring 2035-01-01; no public policy page and no testing authorization, so this is a passive-findings channel only.
+- [**City of Redlands, California**](https://www.redlands.gov/.well-known/security.txt) (`security@redlands.gov`, EN) - security.txt lists a dedicated security mailbox (security@redlands.gov) expiring 2027-08-01; no public policy page and no testing authorization, so this is a passive-findings channel only.
 - [**City of Santa Ana, California**](https://santa-ana.org/.well-known/security.txt) (EN) - The security.txt file lists a contact URL on the City's website vendor (proudcity.com/report-vulnerability) rather than a City-hosted policy; no policy page is published on santa-ana.org.
 - [**Clackamas County, Oregon**](https://clackamas.us/.well-known/security.txt) (`vulnerabilitymanagement@clackamas.us`, EN) - The security.txt file lists a vulnerability management contact and no policy page.
 - [**Colorado Governor's Office of Information Technology (OIT)**](https://oit.colorado.gov/security) (`infosec@state.co.us`, EN) - Colorado OIT publishes cybersecurity guidance and an incident reporting route (OIT Service Desk, infosec@state.co.us). No public testing invitation or safe harbor statement is published.
 - [**Douglas County**](https://douglascountyor.gov/.well-known/security.txt) (EN) - Open to international researchers. douglascountyor.gov security.txt; read live before use.
 - [**Emergency Medical Services Authority (EMSA), Oklahoma**](https://emsaok.gov/.well-known/security.txt) (`security@emsa.net`, EN)
+- [**Florida Digital Service Cybersecurity Operations Center (CSOC)**](https://ir.digital.fl.gov/) (`CSOC@digital.fl.gov`, EN) - The Florida Digital Service runs a cybersecurity incident reporting page for state and local governments. Reports go to the Cybersecurity Operations Center by email (CSOC@digital.fl.gov), phone, or web form, and FLDS passes the information to the Florida Department of Law Enforcement. Under Florida Statutes 282.318 and 282.3185, state and local governments must report ransomware incidents and level 3 to 5 cybersecurity incidents within 12 hours of discovery, with an after-action report within one week of remediation. The page is an incident-reporting channel for governments; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.
 - [**Gwinnett County, Georgia**](https://www.gwinnettcounty.com/.well-known/security.txt) (`securitycontact@gwinnettcounty.com`, EN) - The security.txt file states Testing-Consent: None and says its existence does not imply consent to perform security tests against www.gwinnettcounty.com.
 - [**Hawaii Department of Transportation**](https://hidot.hawaii.gov/security-txt/) (`dotadmin_vulnerabilityresponse@hawaii.gov`, EN) - The published security.txt expired on 2024-12-31 and lists only an email contact.
 - [**Hocking County, Ohio**](https://hocking.oh.gov/.well-known/security.txt) (`pcsupport@hocking.oh.gov`, EN) - The security.txt expired on 2025-05-31 and lists only an email contact.
 - [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Open to international researchers. Passive reporting channel without explicit testing authorization.
 - [**Indiana Cybersecurity Hub**](https://www.in.gov/cybersecurity/report-a-cyber-incident/) (EN) - Incident-reporting guidance page: counties, municipalities, townships, school corporations and other local entities must report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery.
 - [**Indiana Office of Technology (IOT) / IN-ISAC**](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) (EN) - Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. No public testing invitation or safe harbor statement is published.
+- [**Iowa Courts**](https://www.iowacourts.gov/.well-known/security.txt) (`it.security@iowacourts.gov`, EN) - security.txt for the Iowa judicial branch site lists it.security@iowacourts.gov expiring 2040-12-31; no public policy page and no testing authorization, so this is a passive-findings channel only.
 - [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Open to international researchers. ironwoodmi.gov security.txt; read live before use.
+- [**Kansas Information Security Office (KISO)**](https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting) (EN) - The Kansas Information Security Office publishes an incident reporting page with a report form and a 24/7 phone line (785-296-6069). Under KSA 75-7244, Kansas public entities must report significant cybersecurity incidents within 12 hours of discovery and government contractors within 72 hours (12 hours when state systems are directly impacted). The page is an incident-reporting channel for public entities and contractors; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.
 - [**Kent County, Delaware**](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) (EN) - The page hosts a digital content vulnerability reporting form.
 - [**Michigan Cyber Command Center (MC3)**](https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3) (`mc3@michigan.gov`, EN) - MC3 coordinates cyber emergency response in Michigan and accepts incident reports from businesses, non-profits, public entities and critical infrastructure at mc3@michigan.gov. No public testing invitation or safe harbor statement is published.
 - [**Mississippi Department of Information Technology Services (ITS)**](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) (EN) - Enterprise cybersecurity incident report form; state agencies must report by the close of the next business day. Governing authorities may voluntarily participate.
@@ -593,10 +599,13 @@
 - [**State of Rhode Island (RI.gov security.txt)**](https://health.ri.gov/.well-known/security.txt) (EN) - The security.txt on the Rhode Island Department of Health site points to the statewide ETSS contact page and a RI.gov policy search.
 - [**Stutsman County**](https://stutsmancounty.gov/.well-known/security.txt) (EN) - Open to international researchers. stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use.
 - [**Texas Comptroller of Public Accounts**](https://comptroller.texas.gov/about/policies/security.php) (`Report.Vulnerable@cpa.texas.gov`, EN) - The page provides an email channel for vulnerability reports but does not publish a testing scope or authorization statement.
+- [**Texas Department of Information Resources (DIR)**](https://dir.texas.gov/information-security/cybersecurity-incident-management-and-reporting) (EN) - The Texas Department of Information Resources publishes cybersecurity incident management and reporting guidance for Texas state agencies, higher education institutions, local governments and school districts. State agencies report urgent incidents through the SPECTRIM portal, preferably within 24 hours; since 1 September 2023 local governments must report security incidents to DIR within 48 hours of discovery through the Archer Engage secure webform, and school districts report under Education Code section 11.175. The page is an incident-reporting channel for Texas public entities; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.
 - [**Town of Apex, North Carolina**](https://apexnc.gov/.well-known/security.txt) (`fernando.guzman@apexnc.org`, EN) - security.txt lists a Town staff email as the security contact; no public policy or testing rules are linked.
+- [**Town of Coosada, Alabama**](https://coosadaal.gov/.well-known/security.txt) (`technical@coosadaal.gov`, EN) - security.txt carries a short security policy: report vulnerabilities to technical@coosadaal.gov and allow up to 7 business days for an initial response; no testing authorization or safe harbor promise, so this is a passive-findings channel only.
 - [**Town of Dagsboro, Delaware**](https://dagsboro.delaware.gov/.well-known/security.txt) (EN) - The security.txt points to the State of Delaware responsible disclosure form.
 - [**Town of Georgetown, Delaware**](https://www.georgetowndel.com/vulnerability-disclosure-reporting.htm) (`info@georgetowndel.com`, EN) - The town asks reporters not to share or publicize vulnerabilities they find.
 - [**Town of Islip**](https://islipny.gov/.well-known/security.txt) (EN) - Open to international researchers. islipny.gov security.txt; read live before use.
+- [**Town of Ledyard, Connecticut**](https://www.ledyardct.gov/.well-known/security.txt) (`justind@ledyardct.gov`, EN) - security.txt lists two town staff contacts (justind@ledyardct.gov and kirkl@ledyardct.gov) expiring 2029-03-31; no public policy page and no testing authorization, so this is a passive-findings channel only.
 - [**TxDMV**](https://www.txdmv.gov/about-us) (EN) - Open to international researchers. Open the live page in a browser to obtain the Security Office email.
 - [**Utah Cyber Center**](https://cybercenter.utah.gov/Report-a-Breach) (EN) - Breach-notification form for Utah government entities, local education agencies and non-government entities; completing it satisfies statutory notification to the Attorney General and Cyber Center.
 - [**Village of Ada, Ohio**](https://adaoh.gov/.well-known/security.txt) (`webpresence-security@muni-link.com`, EN) - PGP-signed security.txt lists the security contact of the village's website provider, Muni-Link; no public policy page.

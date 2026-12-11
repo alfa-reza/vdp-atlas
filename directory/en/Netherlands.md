@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**160 active VDPs/bounties** · **12 passive channels** · [National government (8)](#national-government-8) · [Subnational governments (63)](#subnational-governments-63) · [Companies & platforms (75)](#companies--platforms-75) · [Universities & institutions (24)](#universities--institutions-24) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
+**163 active VDPs/bounties** · **13 passive channels** · [National government (8)](#national-government-8) · [Subnational governments (67)](#subnational-governments-67) · [Companies & platforms (75)](#companies--platforms-75) · [Universities & institutions (24)](#universities--institutions-24) · [Open-source & infrastructure (2)](#open-source--infrastructure-2)
 
 ## National government (8)
 
@@ -50,7 +50,7 @@
 
   </details>
 
-## Subnational governments (63)
+## Subnational governments (67)
 
 - [**Alkmaar**](https://www.alkmaar.nl/responsible-disclosure/) · `security@alkmaar.nl` · **Safe harbor:** Explicit · NL
   Official responsible-disclosure page; explicit safe harbor; explicitly no monetary reward; very strict scope (only new, substantially impactful vulnerabilities; known CVEs and missing DNSSEC/SPF/DKIM/DMARC are rejected); ack 5 days, response/solution target 60 days.
@@ -150,6 +150,14 @@
 
   </details>
 
+- [**Gemeente Arnhem**](https://www.arnhem.nl) · `cert@connectie.nl` · **Safe harbor:** Explicit · NL/EN
+  Official CVD page of De Connectie read directly; De Connectie is the ICT partnership of Arnhem, Renkum and Rheden and the arnhem.nl security.txt points to it; explicit safe harbor; reports to cert@connectie.nl, Zivver upload offered; demonstration limited to what is necessary, directory listing named as the alternative to copying data.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Als u bij melding aan bovenstaande voorwaarden voldoet, zal De Connectie geen juridische consequenties verbinden aan deze melding."
+
+  </details>
+
 - [**Gemeente Den Haag**](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) · **Safe harbor:** Explicit · **Reward:** Discretionary reward · EN
   "onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden." Reward per report, based on severity and quality. Anonymous reports accepted (but then no contact possible). Confidential handling; pseudonyms allowed.
   <details><summary>Safe harbor quote</summary>
@@ -190,6 +198,23 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "Wij doen geen strafrechtelijke aangifte tegen u en spannen ook geen civielrechtelijke zaak tegen u aan wanneer u aan alle bovenstaande voorwaarden voldoet."
+
+  </details>
+
+- [**Gemeente Maastricht**](https://www.maastricht.nl) · `cvd@cert-gm.net` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN/NL
+  Official CVD policy read directly; explicit safe harbor section; scope covers all digital assets owned, operated or maintained by the municipality; reports to cvd@cert-gm.net with PGP preferred; acknowledgement within 5 business days; 90-day disclosure window; bug bounties not supported.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you follow this policy in good faith, we will not pursue legal action against you."
+
+  </details>
+
+- [**Gemeente Nijmegen**](https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · NL/EN
+  Official responsible disclosure page read directly; explicit safe harbor; report via form with PGP encryption offered, anonymous reporting possible; response within 3 days with assessment and expected solution date; wall of fame on the page lists finders from 2016 to 2026; no monetary reward stated.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Wij nemen geen juridische stappen als u zich houdt aan bovenstaande verzoeken"
+  - **Hall of Fame link:** https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/
 
   </details>
 
@@ -411,12 +436,13 @@
 
   </details>
 
-### Passive reporting channels (7)
+### Passive reporting channels (8)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [**Drenthe Province**](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) (NL) - Passive reporting channel: the province asks reporters not to search further at the slightest suspicion of a weakness ("bij het geringste vermoeden niet verder te zoeken") and to report incidental findings via the general contact form or anonymously via NCSC. Its legal sentence is defective as published (it states legal consequences will in principle attach to a report), so no safe harbor is recorded; do not test. A fitting token of appreciation may be offered.
+- [**Gemeente Almere**](https://www.almere.nl/.well-known/security.txt) (`securitymanagement@almere.nl`, NL/EN) - security.txt read directly on the official domain; the file names almere.nl as the central reporting point for vulnerabilities and incidents on municipality-managed websites; contact only, no policy page, testing invitation or safe harbor promise in the file.
 - [**Gemeente Hilversum**](https://hilversum.nl/.well-known/security.txt) (`privacy@hilversum.nl`, NL/EN) - PGP-signed security.txt. Reports can also go to incident@IBDgemeenten.nl, the shared municipal incident service.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Reporting point for vulnerabilities: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." No testing rules or no-action promise retrieved; treat as a reporting channel.
 - [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Safety region; recognition not promised; passive findings fit best.

@@ -2357,6 +2357,44 @@
     "source": "vdp-atlas"
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "form",
+      "security_txt"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "GB",
+    "domains": [
+      "manchester.gov.uk"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "gb-manchester-city-council",
+    "languages": [
+      "EN"
+    ],
+    "name": "Manchester City Council",
+    "notes": {
+      "en": "Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel",
+      "id": "Kebijakan pengungkapan kerentanan resmi dibaca langsung pada jalur security.txt; laporan meminta website, IP atau halaman terdampak, deskripsi dan langkah reproduksi yang jinak dan tidak destruktif; respons dalam 5 hari kerja, target triase 10 hari kerja; imbalan uang tidak ditawarkan; pengiriman menggunakan formulir tertanam HackerOne yang ditautkan dari kebijakan mandiri, sehingga contact_url diisi null; tanpa ruang lingkup pengujian yang ditentukan atau undangan pengujian eksplisit, kanal temuan pasif"
+    },
+    "official_url": "https://www.manchester.gov.uk/",
+    "pgp_key_url": null,
+    "policy_url": "https://www.manchester.gov.uk/.well-known/security.txt",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
+    "securitytxt_url": "https://www.manchester.gov.uk/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "gb-merton-council",
     "name": "Merton Council",
     "country_code": "GB",

@@ -829,6 +829,44 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "ssi@grandlyon.com",
+    "contact_url": null,
+    "country_code": "FR",
+    "domains": [
+      "grandlyon.com"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "fr-grand-lyon",
+    "languages": [
+      "FR"
+    ],
+    "name": "Grand Lyon (Métropole de Lyon)",
+    "notes": {
+      "en": "security.txt read directly on the official domain; contact ssi@grandlyon.com only, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
+      "id": "security.txt dibaca langsung di domain resmi; hanya kontak ssi@grandlyon.com, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
+    },
+    "official_url": "https://www.grandlyon.com",
+    "pgp_key_url": null,
+    "policy_url": "https://www.grandlyon.com/security.txt",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.grandlyon.com/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "fr-la-fabrique-de-la-cite",
     "name": "La Fabrique de la Cite",
     "country_code": "FR",

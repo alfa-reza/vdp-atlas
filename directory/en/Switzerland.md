@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**16 active VDPs/bounties** · **12 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (5)](#universities--institutions-5)
+**17 active VDPs/bounties** · **13 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (18)](#subnational-governments-18) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (5)](#universities--institutions-5)
 
 ## National government (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Subnational governments (16)
+## Subnational governments (18)
 
 - [**Canton of Aargau**](https://www.ag.ch/en/vdp) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Canton-level VDP welcoming international researchers.
@@ -62,7 +62,16 @@
 
   </details>
 
-### Passive reporting channels (9)
+- [**Stadt Thun**](https://www.thun.ch) · `it-security@thun.ch` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · DE/EN
+  Official VDP page read directly; explicit legal safe harbor for guideline-compliant research; scope covers city systems under thun.ch, findings on www.thun.ch also to csirt@i-web.ch; first response within a week; public Hall of Fame on the policy page with entries from November 2024 and July 2025; no monetary reward stated.
+  <details><summary>Policy links</summary>
+
+  - **Safe harbor quote:** "Actions that comply with the guidelines in this document will be interpreted as authorised access and we will not take legal actions against you."
+  - **Hall of Fame link:** https://www.thun.ch/index.php/_rtr/thema2_84964
+
+  </details>
+
+### Passive reporting channels (10)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -74,6 +83,7 @@
 - [**Kanton St. Gallen**](https://www.sg.ch/.well-known/security.txt) (`cms.sk@sg.ch`, EN/DE/FR) - Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
 - [**Kanton Waadt / Canton de Vaud**](https://www.vd.ch/.well-known/security.txt) (`securite.ssi@vd.ch`, FR/EN) - security.txt points to a VDP at vd.ch/vdp and to securite.ssi@vd.ch; the policy page could not be read by the crawler.
 - [**Kanton Zug**](https://www.zg.ch/.well-known/security.txt) (`it.security@zg.ch`, DE/EN) - security.txt asks researchers to report technical vulnerabilities to the cantonal IT security organisation.
+- [**Stadt Luzern**](https://www.stadtluzern.ch) (DE/EN) - Official imprint page read directly; anyone who finds a vulnerability in a city IT system is asked to report it via the contact form to the Fachstelle Digitale Sicherheit und Privatsphäre; reporting channel only, no testing invitation, scope or safe harbor promise; city entry, distinct from the catalogued Canton of Lucerne program.
 - [**Ville de Genève**](https://www.ville-geneve.ch/.well-known/security.txt) (`rssi.dsic@geneve.ch`, FR/EN) - security.txt published by the city with the contact of its information security officer.
 - [**Ville de Lausanne**](https://www.lausanne.ch/.well-known/security.txt) (`securite.informatique@lausanne.ch`, FR/EN) - security.txt encourages reporting of technical vulnerabilities to the city IT security unit.
 

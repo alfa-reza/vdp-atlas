@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**13 active VDPs/bounties** · **9 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (14)](#companies--platforms-14)
+**13 active VDPs/bounties** · **10 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (14)](#companies--platforms-14)
 
 ## National government (7)
 
@@ -42,10 +42,17 @@
 - [**NCSC NZ**](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) (EN) - Intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details.
 - [**NZITF Coordinated Disclosure**](https://nzitf.org.nz/coordinated-disclosure) (`disclosure@nzitf.org.nz`, EN) - NZITF (New Zealand Internet Task Force) coordinated disclosure service. It accepts vulnerability reports by email at disclosure@nzitf.org.nz (PGP key available) and provides a coordination route for getting them to affected organisations. It is an industry coordination channel, not a CERT or incident response team, and it does not grant safe harbour itself.
 
-## Subnational governments (1)
+## Subnational governments (2)
 
 - [**University of Canterbury**](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Bugcrowd; HoF (100 names); confirm exact engagement URL live.
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+- [**Bay of Plenty Regional Council**](https://www.boprc.govt.nz) (`security@boprc.govt.nz`, EN) - security.txt read directly on the official domain; security contact security@boprc.govt.nz plus a phone contact, with no policy page, testing invitation or safe harbor promise in the file.
 
 ## Companies & platforms (14)
 

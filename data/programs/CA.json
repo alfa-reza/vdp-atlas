@@ -410,6 +410,44 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "vulnerability@mississauga.ca",
+    "contact_url": null,
+    "country_code": "CA",
+    "domains": [
+      "mississauga.ca"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "ca-mississauga-securitytxt",
+    "languages": [
+      "EN"
+    ],
+    "name": "City of Mississauga, Ontario",
+    "notes": {
+      "en": "security.txt lists a dedicated vulnerability mailbox (vulnerability@mississauga.ca) expiring 2035-12-31; no public policy page and no testing authorization, so this is a passive-findings channel only.",
+      "id": "security.txt mencantumkan kotak surat kerentanan khusus (vulnerability@mississauga.ca) yang kedaluwarsa 2035-12-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "official_url": "https://mississauga.ca/.well-known/security.txt",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://mississauga.ca/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "ca-qu-bec",
     "name": "Québec",
     "country_code": "CA",

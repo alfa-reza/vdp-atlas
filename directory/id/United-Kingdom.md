@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**91 VDP & bounty aktif** · **35 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (54)](#pemerintah-daerah-54) · [Perusahaan & platform (58)](#perusahaan--platform-58) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**91 VDP & bounty aktif** · **36 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (55)](#pemerintah-daerah-55) · [Perusahaan & platform (58)](#perusahaan--platform-58) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (7)
 
@@ -36,7 +36,7 @@
 
 - [**NHS England VDP**](https://www.england.nhs.uk/security-vulnerability-disclosure/) (EN) - Terbuka untuk peneliti internasional. ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Pengakuan profil HackerOne.
 
-## Pemerintah daerah (54)
+## Pemerintah daerah (55)
 
 - [**ACE Learning - multi-academy trust**](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) · `security@ace-learning.org.uk` · **Safe harbor:** Parsial · **Pengakuan:** Ucapan terima kasih · EN
   Ucapan terima kasih publik atas permintaan setelah perbaikan; laporan itikad baik sesuai kebijakan "tidak akan menempuh tindakan hukum atau merujuk Anda ke polisi", tetapi pengujian aktif/penetration testing butuh izin tertulis di muka; temuan pasif adalah jalur aman; tanda terima ≤5 hari kerja, triase ≤10, target perbaikan ≤90 hari; trust kecil (3 situs); data pupil = safeguarding; berhenti dan lapor segera. **Batasan:** Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik.
@@ -131,7 +131,7 @@
 - [**West Suffolk Council**](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) · `cyber.security@westsuffolk.gov.uk` · **Safe harbor:** Parsial · EN
   Terbuka untuk peneliti internasional. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 hari.
 
-### Kontak pelaporan pasif (28)
+### Kontak pelaporan pasif (29)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -150,6 +150,7 @@
 - [**Islington Council**](https://www.islington.gov.uk/.well-known/security.txt) (`cybersecurity@islington.gov.uk`, EN) - Terbuka untuk peneliti internasional. Baseline NCSC.
 - [**Lancashire County Council**](https://www.lancashire.gov.uk/) (EN) - Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.
 - [**Leicester City Council**](https://www.leicester.gov.uk/) (`security@bigbluedoor.net`, EN) - Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.
+- [**Manchester City Council**](https://www.manchester.gov.uk/) (EN) - Kebijakan pengungkapan kerentanan resmi dibaca langsung pada jalur security.txt; laporan meminta website, IP atau halaman terdampak, deskripsi dan langkah reproduksi yang jinak dan tidak destruktif; respons dalam 5 hari kerja, target triase 10 hari kerja; imbalan uang tidak ditawarkan; pengiriman menggunakan formulir tertanam HackerOne yang ditautkan dari kebijakan mandiri, sehingga contact_url diisi null; tanpa ruang lingkup pengujian yang ditentukan atau undangan pengujian eksplisit, kanal temuan pasif.
 - [**Merton Council**](https://www.merton.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 - [**National Records of Scotland**](https://nrscotland.gov.uk/security.txt) (EN) - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif.
 - [**Reading Borough Council**](https://www.reading.gov.uk/.well-known/security.txt) (EN) - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.

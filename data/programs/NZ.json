@@ -112,6 +112,44 @@
     "program_type": "active"
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "contact_email": "security@boprc.govt.nz",
+    "contact_url": null,
+    "country_code": "NZ",
+    "domains": [
+      "boprc.govt.nz"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "nz-bay-of-plenty-regional-council",
+    "languages": [
+      "EN"
+    ],
+    "name": "Bay of Plenty Regional Council",
+    "notes": {
+      "en": "security.txt read directly on the official domain; security contact security@boprc.govt.nz plus a phone contact, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
+      "id": "security.txt dibaca langsung di domain resmi; kontak keamanan security@boprc.govt.nz plus kontak telepon, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file; kanal temuan pasif"
+    },
+    "official_url": "https://www.boprc.govt.nz",
+    "pgp_key_url": null,
+    "policy_url": "https://www.boprc.govt.nz/.well-known/security.txt",
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.boprc.govt.nz/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "nz-fisher-paykel",
     "name": "Fisher & Paykel Appliances",
     "country_code": "NZ",

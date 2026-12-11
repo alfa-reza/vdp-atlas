@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **29 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (18)](#pemerintah-daerah-18) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (9)](#universitas--institusi-9)
+**9 VDP & bounty aktif** · **30 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (19)](#pemerintah-daerah-19) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (9)](#universitas--institusi-9)
 
 ## Pemerintah pusat (3)
 
@@ -15,7 +15,7 @@
 - [**CERT Santé**](https://esante.gouv.fr/produits-services/cybersecurite/cert-sante) (FR) - CERT sektoral kesehatan; jalur eskalasi untuk paparan serius CHU/hôpital; jangan pernah mengakses data pasien, bukti pasif seminimal mungkin.
 - [**Musée du Louvre**](https://www.louvre.fr/.well-known/security.txt) (FR/EN) - security.txt resmi sudah kedaluwarsa (Expires: 2024-01-01) tetapi masih dipublikasikan. Pedoman meminta waktu remediasi wajar dan melarang DoS/DDoS, pengujian fisik, dan social engineering. Kanal pasif; keandalan kontak rendah.
 
-## Pemerintah daerah (18)
+## Pemerintah daerah (19)
 
 - [**AP-HP Paris**](https://www.aphp.fr/politique-en-matiere-de-divulgation-des-vulnerabilites) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · FR/EN
   Terbuka untuk peneliti internasional. HoF resmi 1 entri; SLA evaluasi 3 hari kerja; ⚠️ data pasien.
@@ -35,7 +35,7 @@
 
   </details>
 
-### Kontak pelaporan pasif (14)
+### Kontak pelaporan pasif (15)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -47,6 +47,7 @@
 - [**CSIRT Pays de la Loire Cyber Assistance**](https://cyberassistance.fr) (`cyberassistance@paysdelaloire.fr`, FR) - CSIRT respons insiden regional Pays de la Loire (Gigalis). RFC 2350 menyebutkan penerima manfaat adalah organisasi yang berlokasi di Pays de la Loire (UKM, perusahaan menengah, pemerintah daerah, asosiasi). Hotline insiden 0 800 100 200, tersedia 24/7 kecuali hari libur; kunci PGP 0x2C3D542D. Tidak ada aturan pengujian atau safe harbor. **Batasan:** Dukungan terbatas pada organisasi yang berlokasi di wilayah Pays de la Loire..
 - [**Cyber Assistance Auvergne-Rhône-Alpes**](https://www.cyber-assistance-aura.fr) (FR) - Pusat respons insiden siber regional (CSIRT territorial) untuk Auvergne-Rhône-Alpes, terdaftar di CERT-FR. Insiden dilaporkan melalui 04 72 40 56 56 atau halaman kontak; situs menawarkan diagnosis dan pendampingan bersama pakar bersertifikat. Tidak ada aturan pengujian atau safe harbor. **Batasan:** Layanan ditujukan bagi organisasi di wilayah Auvergne-Rhône-Alpes..
 - [**CybeRéponse - Centre-Val de Loire**](https://www.cybereponse.fr) (FR) - CSIRT regional (GIP RECIA) untuk PME/collectivités; jalur eskalasi regional untuk kawasan Bourges.
+- [**Grand Lyon (Métropole de Lyon)**](https://www.grandlyon.com) (`ssi@grandlyon.com`, FR) - security.txt dibaca langsung di domain resmi; hanya kontak ssi@grandlyon.com, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file.
 - [**Normandie Cyber**](https://adnormandie.fr/normandie-cyber/) (FR) - Pusat darurat siber regional (CSIRT) untuk Normandie, dijalankan oleh AD Normandie bersama Région Normandie dan ANSSI. Menyediakan hotline insiden dan bantuan tingkat pertama bagi UKM, perusahaan menengah, dan pemerintah daerah setempat. Halaman tidak memuat aturan pengujian atau safe harbor. **Batasan:** Layanan ditujukan bagi UKM, perusahaan menengah, dan pemerintah daerah berukuran menengah di Normandie..
 - [**SIPF / DSI Polynésie française**](https://www.service-public.pf/dsi/category/securite/) (FR) - Layanan TI teritorial dengan tim keamanan khusus; CRC/CSIRT (Clusir Tahiti) sedang dibentuk menjelang Jeux du Pacifique 2027; jendela early-mover; laporkan temuan pasif .pf dengan sopan dalam bahasa Prancis.
 - [**Urgence Cyber Région Sud**](https://www.urgencecyber-regionsud.fr) (`contact@urgencecyber-regionsud.fr`, FR) - CSIRT territorial PACA (Région Sud + ANSSI)

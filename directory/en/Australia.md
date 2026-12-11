@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**38 active VDPs/bounties** · **23 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (15)](#subnational-governments-15) · [Companies & platforms (34)](#companies--platforms-34) · [Universities & institutions (6)](#universities--institutions-6)
+**39 active VDPs/bounties** · **23 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (34)](#companies--platforms-34) · [Universities & institutions (6)](#universities--institutions-6)
 
 ## National government (6)
 
@@ -22,7 +22,7 @@
 - [**Department of the Treasury (Australia)**](https://treasury.gov.au/.well-known/security.txt) (`itsecurity@treasury.gov.au`, EN) - Australian Government Treasury security.txt gives itsecurity@treasury.gov.au as the contact. The Expires date (2026-06-30) had passed at the time of research, so the contact may be stale.
 - [**Services Australia (myGov, Centrelink, Medicare, Child Support)**](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) (`public.disclosure@servicesaustralia.gov.au`, EN) - Cyber Security System Risk Disclosure Policy for Centrelink, Medicare, Child Support and myGov. Reports go to public.disclosure@servicesaustralia.gov.au; the page promises acknowledgement within 5 business days, a reply within 21 business days if the risk is confirmed, optional public credit, and states that no compensation is provided. **Restriction:** The policy does not allow testing of Services Australia systems. Potential risks are to be reported by email without testing or trying to access systems..
 
-## Subnational governments (15)
+## Subnational governments (16)
 
 - [**ACT Government VDP**](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   ACT Government VDP for sharing findings with optional Hall of Fame; explicitly does not authorize penetration testing or provide safe harbor.
@@ -40,6 +40,9 @@
   - **Submission URL:** https://www.education.wa.edu.au/web/form/submit/-/form/pws/website-vulnerability-report
 
   </details>
+
+- [**NSW Department of Customer Service Vulnerability Disclosure Program Pilot**](https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
+  Official pilot VDP page read directly; invites professional security researchers and the public to report potential vulnerabilities on listed DCS domains, with Bugcrowd managing submissions under the self-published policy; optional Hall of Thanks recognition when a report leads to a fix; no safe harbor promise published, activities must stay within Australian law. **Restriction:** Pilot scope limited to DCS domains listed in the submission form target section; do not access, change or delete data that is not yours; avoid testing that could impact services or users such as spamming or DDoS.
 
 - [**Queensland**](https://www.forgov.qld.gov.au/information-technology/cyber-security/report-a-cyber-security-incident2/cyber-security-vulnerability-disclosure-statement) · **Safe harbor:** None · EN
   Open to international researchers. No legal action for compliant good-faith research; contact ≤3 workdays.

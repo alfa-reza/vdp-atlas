@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-3034-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1888-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-479-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-3063-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1893-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-483-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-10**, this directory tracks **3,034 entries** (**1,888 active VDPs & bug bounties** and **1,146 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-10**, this directory tracks **3,063 entries** (**1,893 active VDPs & bug bounties** and **1,170 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
@@ -75,15 +75,15 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | Country / Scope | Active VDPs & Bounties | Passive Channels |
 |---|---:|---:|
 | [Global & Multi-Country Programs](directory/en/global.md) | 625 | 26 |
-| [United States](directory/en/United-States.md) | 322 | 64 |
-| [Netherlands](directory/en/Netherlands.md) | 160 | 12 |
-| [United Kingdom](directory/en/United-Kingdom.md) | 91 | 35 |
-| [Indonesia](directory/en/Indonesia.md) | 88 | 231 |
+| [United States](directory/en/United-States.md) | 322 | 73 |
+| [Netherlands](directory/en/Netherlands.md) | 163 | 13 |
+| [United Kingdom](directory/en/United-Kingdom.md) | 91 | 36 |
+| [Indonesia](directory/en/Indonesia.md) | 88 | 239 |
 | [India](directory/en/India.md) | 68 | 22 |
 | [Germany](directory/en/Germany.md) | 44 | 28 |
-| [Australia](directory/en/Australia.md) | 38 | 23 |
-| [Canada](directory/en/Canada.md) | 18 | 7 |
-| [Switzerland](directory/en/Switzerland.md) | 16 | 12 |
+| [Australia](directory/en/Australia.md) | 39 | 23 |
+| [Canada](directory/en/Canada.md) | 18 | 8 |
+| [Switzerland](directory/en/Switzerland.md) | 17 | 13 |
 | [South Africa](directory/en/South-Africa.md) | 15 | 10 |
 
 <details><summary><strong>All countries with active VDPs & bounties (111)</strong></summary>
@@ -93,8 +93,8 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Algeria](directory/en/Algeria.md) | 1 | 5 |
 | [Andorra](directory/en/Andorra.md) | 1 | 1 |
 | [Argentina](directory/en/Argentina.md) | 6 | 16 |
-| [Australia](directory/en/Australia.md) | 38 | 23 |
-| [Austria](directory/en/Austria.md) | 5 | 9 |
+| [Australia](directory/en/Australia.md) | 39 | 23 |
+| [Austria](directory/en/Austria.md) | 5 | 10 |
 | [Azerbaijan](directory/en/Azerbaijan.md) | 3 | 3 |
 | [Bahamas](directory/en/Bahamas.md) | 1 | 1 |
 | [Bahrain](directory/en/Bahrain.md) | 2 | 1 |
@@ -107,7 +107,7 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Brunei](directory/en/Brunei.md) | 1 | 1 |
 | [Bulgaria](directory/en/Bulgaria.md) | 2 | 1 |
 | [Cambodia](directory/en/Cambodia.md) | 1 | 1 |
-| [Canada](directory/en/Canada.md) | 18 | 7 |
+| [Canada](directory/en/Canada.md) | 18 | 8 |
 | [Chile](directory/en/Chile.md) | 3 | 6 |
 | [China](directory/en/China.md) | 5 | 4 |
 | [Colombia](directory/en/Colombia.md) | 2 | 6 |
@@ -121,7 +121,7 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Egypt](directory/en/Egypt.md) | 7 | 5 |
 | [Estonia](directory/en/Estonia.md) | 2 | 4 |
 | [Finland](directory/en/Finland.md) | 3 | 8 |
-| [France](directory/en/France.md) | 9 | 29 |
+| [France](directory/en/France.md) | 9 | 30 |
 | [Georgia](directory/en/Georgia.md) | 3 | 3 |
 | [Germany](directory/en/Germany.md) | 44 | 28 |
 | [Greece](directory/en/Greece.md) | 1 | 4 |
@@ -129,7 +129,7 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Hungary](directory/en/Hungary.md) | 1 | 1 |
 | [Iceland](directory/en/Iceland.md) | 3 | 2 |
 | [India](directory/en/India.md) | 68 | 22 |
-| [Indonesia](directory/en/Indonesia.md) | 88 | 231 |
+| [Indonesia](directory/en/Indonesia.md) | 88 | 239 |
 | [Iraq](directory/en/Iraq.md) | 3 | 4 |
 | [Ireland](directory/en/Ireland.md) | 1 | 1 |
 | [Israel](directory/en/Israel.md) | 4 | 3 |
@@ -156,8 +156,8 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Myanmar](directory/en/Myanmar.md) | 1 | 3 |
 | [Namibia](directory/en/Namibia.md) | 1 | 2 |
 | [Nepal](directory/en/Nepal.md) | 9 | 5 |
-| [Netherlands](directory/en/Netherlands.md) | 160 | 12 |
-| [New Zealand](directory/en/New-Zealand.md) | 13 | 9 |
+| [Netherlands](directory/en/Netherlands.md) | 163 | 13 |
+| [New Zealand](directory/en/New-Zealand.md) | 13 | 10 |
 | [Nigeria](directory/en/Nigeria.md) | 5 | 8 |
 | [North Macedonia](directory/en/North-Macedonia.md) | 1 | 1 |
 | [Norway](directory/en/Norway.md) | 10 | 11 |
@@ -185,7 +185,7 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Sri Lanka](directory/en/Sri-Lanka.md) | 9 | 10 |
 | [Sudan](directory/en/Sudan.md) | 1 | 4 |
 | [Sweden](directory/en/Sweden.md) | 10 | 23 |
-| [Switzerland](directory/en/Switzerland.md) | 16 | 12 |
+| [Switzerland](directory/en/Switzerland.md) | 17 | 13 |
 | [Syria](directory/en/Syria.md) | 1 | 1 |
 | [Taiwan](directory/en/Taiwan.md) | 9 | 7 |
 | [Tanzania](directory/en/Tanzania.md) | 1 | 3 |
@@ -194,8 +194,8 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Turkey](directory/en/Turkey.md) | 8 | 5 |
 | [Ukraine](directory/en/Ukraine.md) | 4 | 1 |
 | [United Arab Emirates](directory/en/United-Arab-Emirates.md) | 12 | 5 |
-| [United Kingdom](directory/en/United-Kingdom.md) | 91 | 35 |
-| [United States](directory/en/United-States.md) | 322 | 64 |
+| [United Kingdom](directory/en/United-Kingdom.md) | 91 | 36 |
+| [United States](directory/en/United-States.md) | 322 | 73 |
 | [Uruguay](directory/en/Uruguay.md) | 4 | 3 |
 | [Uzbekistan](directory/en/Uzbekistan.md) | 6 | 6 |
 | [Vietnam](directory/en/Vietnam.md) | 5 | 7 |

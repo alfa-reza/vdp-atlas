@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**5 active VDPs/bounties** · **9 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (5)](#subnational-governments-5) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (3)](#universities--institutions-3)
+**5 active VDPs/bounties** · **10 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (5)](#companies--platforms-5) · [Universities & institutions (3)](#universities--institutions-3)
 
 ## National government (1)
 
@@ -13,12 +13,12 @@
 
 - [**CERT.at**](https://cert.at/de/ueber-uns/rfc2350/) (`team@cert.at`) - CERT.at is Austria's national computer emergency response team and its RFC 2350 page explains how to report incidents.
 
-## Subnational governments (5)
+## Subnational governments (6)
 
 - [**USTP St. Pölten**](https://www.ustp.at/en/security-disclosure-policy) · `security+disclosure@ustp.at` · **Safe harbor:** None · EN
   ⚠️ Policy states it is not a binding waiver; new program.
 
-### Passive reporting channels (4)
+### Passive reporting channels (5)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -26,6 +26,7 @@
 - [**Land Niederösterreich**](https://noel.gv.at/.well-known/security.txt) (DE) - Contact-only; ⚠️ "low-effort reports such as AI slop might be ignored"; manual verification + visual PoC required.
 - [**Land Oberösterreich**](https://ooe.gv.at/.well-known/security.txt) (`Security@ooe.gv.at`, DE) - Contact-only; passive findings.
 - [**Land Tirol**](https://tirol.gv.at/.well-known/security.txt) (DE) - Via DVT; contact-only; passive findings.
+- [**Stadt Wels**](https://www.wels.gv.at) (`security@wels.gv.at`, DE/EN) - security.txt read directly on the official domain; dedicated security mailbox security@wels.gv.at, file valid until 2027-11-30; no policy page, testing invitation or safe harbor promise in the file.
 - [**Vienna / WienCERT**](https://digitales.wien.gv.at/en/wiencert/) (EN/DE) - City CERT contact (PGP published); no policy text.
 
 ## Companies & platforms (5)

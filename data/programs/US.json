@@ -3575,6 +3575,44 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "technical@coosadaal.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "coosadaal.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-coosada-al-securitytxt",
+    "languages": [
+      "EN"
+    ],
+    "name": "Town of Coosada, Alabama",
+    "notes": {
+      "en": "security.txt carries a short security policy: report vulnerabilities to technical@coosadaal.gov and allow up to 7 business days for an initial response; no testing authorization or safe harbor promise, so this is a passive-findings channel only.",
+      "id": "security.txt memuat kebijakan keamanan singkat: laporkan kerentanan ke technical@coosadaal.gov dan beri waktu hingga 7 hari kerja untuk respons awal; tidak ada izin pengujian atau janji safe harbor, jadi ini hanya kanal temuan pasif."
+    },
+    "official_url": "https://coosadaal.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://coosadaal.gov/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-council-of-the-inspectors-general-on-integrity-and",
     "name": "Council of the Inspectors General on Integrity and Efficiency",
     "country_code": "US",
@@ -6209,6 +6247,45 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "email",
+      "form"
+    ],
+    "contact_email": "CSOC@digital.fl.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "digital.fl.gov",
+      "ir.digital.fl.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-florida-flds-csoc-incident-reporting",
+    "languages": [
+      "EN"
+    ],
+    "name": "Florida Digital Service Cybersecurity Operations Center (CSOC)",
+    "notes": {
+      "en": "The Florida Digital Service runs a cybersecurity incident reporting page for state and local governments. Reports go to the Cybersecurity Operations Center by email (CSOC@digital.fl.gov), phone, or web form, and FLDS passes the information to the Florida Department of Law Enforcement. Under Florida Statutes 282.318 and 282.3185, state and local governments must report ransomware incidents and level 3 to 5 cybersecurity incidents within 12 hours of discovery, with an after-action report within one week of remediation. The page is an incident-reporting channel for governments; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.",
+      "id": "Florida Digital Service menjalankan halaman pelaporan insiden keamanan siber untuk pemerintah negara bagian dan pemerintah lokal. Laporan dikirim ke Cybersecurity Operations Center melalui surel (CSOC@digital.fl.gov), telepon, atau formulir web, dan FLDS meneruskan informasi tersebut ke Florida Department of Law Enforcement. Berdasarkan Florida Statutes 282.318 dan 282.3185, pemerintah negara bagian dan lokal wajib melaporkan insiden ransomware dan insiden keamanan siber level 3 sampai 5 dalam 12 jam sejak ditemukan, dengan laporan tindak lanjut dalam satu minggu setelah remediasi. Halaman ini adalah kanal pelaporan insiden untuk pemerintah; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10."
+    },
+    "official_url": "https://ir.digital.fl.gov/",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-follow-up-boss",
     "name": "Follow Up Boss",
     "country_code": "US",
@@ -7704,6 +7781,44 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "it.security@iowacourts.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "iowacourts.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-iowa-courts-securitytxt",
+    "languages": [
+      "EN"
+    ],
+    "name": "Iowa Courts",
+    "notes": {
+      "en": "security.txt for the Iowa judicial branch site lists it.security@iowacourts.gov expiring 2040-12-31; no public policy page and no testing authorization, so this is a passive-findings channel only.",
+      "id": "security.txt situs cabang yudikatif Iowa mencantumkan it.security@iowacourts.gov yang kedaluwarsa 2040-12-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "official_url": "https://www.iowacourts.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.iowacourts.gov/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-iowa-secretary-of-state",
     "name": "Iowa Secretary of State",
     "country_code": "US",
@@ -8040,6 +8155,45 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "form",
+      "other"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "ebit.ks.gov",
+      "ks.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-kansas-kiso-incident-reporting",
+    "languages": [
+      "EN"
+    ],
+    "name": "Kansas Information Security Office (KISO)",
+    "notes": {
+      "en": "The Kansas Information Security Office publishes an incident reporting page with a report form and a 24/7 phone line (785-296-6069). Under KSA 75-7244, Kansas public entities must report significant cybersecurity incidents within 12 hours of discovery and government contractors within 72 hours (12 hours when state systems are directly impacted). The page is an incident-reporting channel for public entities and contractors; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.",
+      "id": "Kansas Information Security Office menerbitkan halaman pelaporan insiden dengan formulir laporan dan jalur telepon 24/7 (785-296-6069). Berdasarkan KSA 75-7244, entitas publik Kansas wajib melaporkan insiden keamanan siber signifikan dalam 12 jam sejak ditemukan dan kontraktor pemerintah dalam 72 jam (12 jam bila sistem negara bagian terdampak langsung). Halaman ini adalah kanal pelaporan insiden untuk entitas publik dan kontraktor; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10."
+    },
+    "official_url": "https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-kent-county-de-responsible-disclosure",
     "name": "Kent County, Delaware",
     "country_code": "US",
@@ -8116,6 +8270,44 @@
     }
   },
   {
+    "category": "subnational_government",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "it@cityofkingman.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "cityofkingman.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-kingman-az-securitytxt",
+    "languages": [
+      "EN"
+    ],
+    "name": "City of Kingman, Arizona",
+    "notes": {
+      "en": "security.txt lists the city IT mailbox (it@cityofkingman.gov) expiring 2035-07-01; no public policy page and no testing authorization, so this is a passive-findings channel only.",
+      "id": "security.txt mencantumkan kotak surat TI kota (it@cityofkingman.gov) yang kedaluwarsa 2035-07-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "official_url": "https://www.cityofkingman.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.cityofkingman.gov/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
     "id": "us-kiss-investments",
     "name": "KISS Investments",
     "country_code": "US",
@@ -8188,6 +8380,44 @@
       "en": "Kroger is a US grocery retailer that publishes security contact information for vulnerability reports.",
       "id": "Kroger adalah peritel bahan makanan asal Amerika Serikat yang menyediakan kontak keamanan untuk laporan kerentanan."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "justind@ledyardct.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "ledyardct.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-ledyard-ct-securitytxt",
+    "languages": [
+      "EN"
+    ],
+    "name": "Town of Ledyard, Connecticut",
+    "notes": {
+      "en": "security.txt lists two town staff contacts (justind@ledyardct.gov and kirkl@ledyardct.gov) expiring 2029-03-31; no public policy page and no testing authorization, so this is a passive-findings channel only.",
+      "id": "security.txt mencantumkan dua kontak staf kota kecil (justind@ledyardct.gov dan kirkl@ledyardct.gov) yang kedaluwarsa 2029-03-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "official_url": "https://www.ledyardct.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.ledyardct.gov/.well-known/security.txt",
+    "source": "vdp-atlas"
   },
   {
     "id": "us-library-of-congress",
@@ -10464,6 +10694,44 @@
   {
     "category": "subnational_government",
     "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "mplace@orangecityfl.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "orangecityfl.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-orange-city-fl-securitytxt",
+    "languages": [
+      "EN"
+    ],
+    "name": "City of Orange City, Florida",
+    "notes": {
+      "en": "security.txt lists two city staff contacts (mplace@orangecityfl.gov and djohnson@orangecityfl.gov) expiring 2035-01-01; no public policy page and no testing authorization, so this is a passive-findings channel only.",
+      "id": "security.txt mencantumkan dua kontak staf kota (mplace@orangecityfl.gov dan djohnson@orangecityfl.gov) yang kedaluwarsa 2035-01-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "official_url": "https://www.orangecityfl.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.orangecityfl.gov/.well-known/security.txt",
+    "source": "vdp-atlas"
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
       "other"
     ],
     "contact_email": null,
@@ -11254,6 +11522,44 @@
       "en": "Realtor.com is a US real estate marketplace operated by Move, Inc.; listed in diodb as partial safe harbor (unverified).",
       "id": "Realtor.com adalah marketplace properti Amerika Serikat milik Move, Inc.; terdaftar di diodb sebagai safe harbor parsial (belum diverifikasi)."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "contact_email": "security@redlands.gov",
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "redlands.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-redlands-ca-securitytxt",
+    "languages": [
+      "EN"
+    ],
+    "name": "City of Redlands, California",
+    "notes": {
+      "en": "security.txt lists a dedicated security mailbox (security@redlands.gov) expiring 2027-08-01; no public policy page and no testing authorization, so this is a passive-findings channel only.",
+      "id": "security.txt mencantumkan kotak surat keamanan khusus (security@redlands.gov) yang kedaluwarsa 2027-08-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif."
+    },
+    "official_url": "https://www.redlands.gov/.well-known/security.txt",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": "https://www.redlands.gov/.well-known/security.txt",
+    "source": "vdp-atlas"
   },
   {
     "id": "us-regions",
@@ -12707,6 +13013,45 @@
       "en": "The page provides an email channel for vulnerability reports but does not publish a testing scope or authorization statement.",
       "id": "Halaman ini menyediakan saluran email untuk laporan kerentanan tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi."
     }
+  },
+  {
+    "category": "subnational_government",
+    "channels": [
+      "portal",
+      "form"
+    ],
+    "contact_email": null,
+    "contact_url": null,
+    "country_code": "US",
+    "domains": [
+      "dir.texas.gov",
+      "texas.gov"
+    ],
+    "featured_beginner": false,
+    "hall_of_fame_url": null,
+    "id": "us-texas-dir-incident-reporting",
+    "languages": [
+      "EN"
+    ],
+    "name": "Texas Department of Information Resources (DIR)",
+    "notes": {
+      "en": "The Texas Department of Information Resources publishes cybersecurity incident management and reporting guidance for Texas state agencies, higher education institutions, local governments and school districts. State agencies report urgent incidents through the SPECTRIM portal, preferably within 24 hours; since 1 September 2023 local governments must report security incidents to DIR within 48 hours of discovery through the Archer Engage secure webform, and school districts report under Education Code section 11.175. The page is an incident-reporting channel for Texas public entities; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.",
+      "id": "Texas Department of Information Resources menerbitkan panduan manajemen dan pelaporan insiden keamanan siber untuk lembaga negara bagian Texas, institusi pendidikan tinggi, pemerintah lokal, dan distrik sekolah. Lembaga negara bagian melaporkan insiden mendesak melalui portal SPECTRIM, sebaiknya dalam 24 jam; sejak 1 September 2023 pemerintah lokal wajib melaporkan insiden keamanan ke DIR dalam 48 jam sejak ditemukan melalui formulir web aman Archer Engage, dan distrik sekolah melaporkan berdasarkan Education Code section 11.175. Halaman ini adalah kanal pelaporan insiden untuk entitas publik Texas; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10."
+    },
+    "official_url": "https://dir.texas.gov/information-security/cybersecurity-incident-management-and-reporting",
+    "pgp_key_url": null,
+    "policy_url": null,
+    "program_type": "passive",
+    "recognition": [
+      "none"
+    ],
+    "restriction": null,
+    "reward": "none",
+    "reward_details": null,
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "securitytxt_url": null,
+    "source": "vdp-atlas"
   },
   {
     "id": "us-texas-state-university",

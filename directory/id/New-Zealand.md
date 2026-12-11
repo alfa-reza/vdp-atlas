@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**13 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (14)](#perusahaan--platform-14)
+**13 VDP & bounty aktif** · **10 kontak pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (14)](#perusahaan--platform-14)
 
 ## Pemerintah pusat (7)
 
@@ -42,10 +42,17 @@
 - [**NCSC NZ**](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) (EN) - Perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya.
 - [**NZITF Coordinated Disclosure**](https://nzitf.org.nz/coordinated-disclosure) (`disclosure@nzitf.org.nz`, EN) - Layanan pengungkapan terkoordinasi NZITF (New Zealand Internet Task Force). Laporan kerentanan diterima lewat email di disclosure@nzitf.org.nz (tersedia kunci PGP) dan menjadi jalur koordinasi untuk meneruskannya ke organisasi yang terdampak. Ini kanal koordinasi industri, bukan CERT atau tim respons insiden, dan tidak memberikan perlindungan hukum dengan sendirinya.
 
-## Pemerintah daerah (1)
+## Pemerintah daerah (2)
 
 - [**University of Canterbury**](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Bugcrowd; HoF (100 nama); konfirmasi URL engagement persis live.
+
+### Kontak pelaporan pasif (1)
+
+> [!WARNING]
+> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
+
+- [**Bay of Plenty Regional Council**](https://www.boprc.govt.nz) (`security@boprc.govt.nz`, EN) - security.txt dibaca langsung di domain resmi; kontak keamanan security@boprc.govt.nz plus kontak telepon, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file.
 
 ## Perusahaan & platform (14)
 

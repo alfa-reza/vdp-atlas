@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**160 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (63)](#pemerintah-daerah-63) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (24)](#universitas--institusi-24) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
+**163 VDP & bounty aktif** · **13 kontak pasif** · [Pemerintah pusat (8)](#pemerintah-pusat-8) · [Pemerintah daerah (67)](#pemerintah-daerah-67) · [Perusahaan & platform (75)](#perusahaan--platform-75) · [Universitas & institusi (24)](#universitas--institusi-24) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 
 ## Pemerintah pusat (8)
 
@@ -50,7 +50,7 @@
 
   </details>
 
-## Pemerintah daerah (63)
+## Pemerintah daerah (67)
 
 - [**Alkmaar**](https://www.alkmaar.nl/responsible-disclosure/) · `security@alkmaar.nl` · **Safe harbor:** Eksplisit · NL
   Halaman responsible disclosure resmi; safe harbor eksplisit; eksplisit tanpa reward uang; scope sangat ketat (hanya kerentanan baru berdampak substansial; CVE dikenal dan absennya DNSSEC/SPF/DKIM/DMARC ditolak); ack 5 hari, target respons/solusi 60 hari.
@@ -150,6 +150,14 @@
 
   </details>
 
+- [**Gemeente Arnhem**](https://www.arnhem.nl) · `cert@connectie.nl` · **Safe harbor:** Eksplisit · NL/EN
+  Halaman CVD resmi De Connectie dibaca langsung; De Connectie adalah kemitraan ICT Arnhem, Renkum dan Rheden dan security.txt arnhem.nl menunjuk ke sana; safe harbor eksplisit; laporan ke cert@connectie.nl, unggah via Zivver ditawarkan; demonstrasi dibatasi pada yang diperlukan, directory listing disebut sebagai alternatif menyalin data.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "Als u bij melding aan bovenstaande voorwaarden voldoet, zal De Connectie geen juridische consequenties verbinden aan deze melding."
+
+  </details>
+
 - [**Gemeente Den Haag**](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) · **Safe harbor:** Eksplisit · **Imbalan:** Imbalan opsional · EN
   "onderneemt de gemeente geen juridische stappen tegen u over de melding, als u zich aan de voorwaarden heeft gehouden." Hadiah per laporan, berdasarkan keparahan dan kualitas. Laporan anonim diterima (tetapi tidak mungkin dihubungi). Penanganan rahasia; nama samaran diperbolehkan.
   <details><summary>Kutipan safe harbor</summary>
@@ -190,6 +198,23 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "Wij doen geen strafrechtelijke aangifte tegen u en spannen ook geen civielrechtelijke zaak tegen u aan wanneer u aan alle bovenstaande voorwaarden voldoet."
+
+  </details>
+
+- [**Gemeente Maastricht**](https://www.maastricht.nl) · `cvd@cert-gm.net` · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN/NL
+  Kebijakan CVD resmi dibaca langsung; bagian safe harbor eksplisit; scope mencakup semua aset digital yang dimiliki, dioperasikan atau dikelola gemeente; laporan ke cvd@cert-gm.net dengan PGP diutamakan; tanda terima dalam 5 hari kerja; jendela disclosure 90 hari; bug bounty tidak didukung.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you follow this policy in good faith, we will not pursue legal action against you."
+
+  </details>
+
+- [**Gemeente Nijmegen**](https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · NL/EN
+  Halaman responsible disclosure resmi dibaca langsung; safe harbor eksplisit; laporan via formulir dengan enkripsi PGP, laporan anonim dimungkinkan; respons dalam 3 hari dengan penilaian dan perkiraan tanggal solusi; wall of fame di halaman mencantumkan penemu dari 2016 hingga 2026; tidak ada reward uang yang dinyatakan.
+  <details><summary>Tautan kebijakan</summary>
+
+  - **Kutipan safe harbor:** "Wij nemen geen juridische stappen als u zich houdt aan bovenstaande verzoeken"
+  - **Tautan Hall of Fame:** https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/
 
   </details>
 
@@ -411,12 +436,13 @@
 
   </details>
 
-### Kontak pelaporan pasif (7)
+### Kontak pelaporan pasif (8)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
 - [**Drenthe Province**](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) (NL) - Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun ("bij het geringste vermoeden niet verder te zoeken") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan.
+- [**Gemeente Almere**](https://www.almere.nl/.well-known/security.txt) (`securitymanagement@almere.nl`, NL/EN) - security.txt dibaca langsung di domain resmi; file menyebut almere.nl sebagai titik pelaporan pusat untuk kerentanan dan insiden pada situs web yang dikelola gemeente; hanya kontak, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file.
 - [**Gemeente Hilversum**](https://hilversum.nl/.well-known/security.txt) (`privacy@hilversum.nl`, NL/EN) - security.txt bertanda tangan PGP. Laporan juga dapat dikirim ke incident@IBDgemeenten.nl, layanan insiden bersama pemerintah kota.
 - [**Hoogheemraadschap van Rijnland**](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) (EN) - Titik pelaporan kerentanan: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan.
 - [**Veiligheidsregio Rotterdam-Rijnmond**](https://vr-rr.nl/contact/) (`info@vr-rr.nl`, NL) - Regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok.
