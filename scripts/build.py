@@ -428,7 +428,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         f"![Entries](https://img.shields.io/badge/entries-{total}-2563eb) "
         f"![Active VDPs](https://img.shields.io/badge/active_VDPs-{total_vdp}-16a34a) "
         f"![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-{cnt_explicit}-0d9488) "
-        "[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)",
+        "[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)",
         "",
         "</div>",
         "",
@@ -521,6 +521,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "- See [CONTRIBUTING.md](CONTRIBUTING.md) to add or verify a program via GitHub Issues or Pull Requests.",
         "- Licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).",
+        "",
+        "[![CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)",
     ])
     (root / "README.md").write_text("\n".join(en) + "\n", encoding="utf-8")
 
@@ -537,7 +539,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         f"![Total Entri](https://img.shields.io/badge/entri-{total}-2563eb) "
         f"![VDP Aktif](https://img.shields.io/badge/VDP_aktif-{total_vdp}-16a34a) "
         f"![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-{cnt_explicit}-0d9488) "
-        "[![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)",
+        "[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)",
         "",
         "</div>",
         "",
@@ -634,6 +636,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         "",
         "- Baca [CONTRIBUTING.md (EN)](CONTRIBUTING.md) untuk menambah atau memperbarui entri via GitHub Issue maupun Pull Request.",
         "- Dilisensikan di bawah [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).",
+        "",
+        "[![CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)",
     ])
     (root / "README-id.md").write_text("\n".join(id_lines) + "\n", encoding="utf-8")
 

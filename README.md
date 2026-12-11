@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-3077-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1908-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-500-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-3077-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1908-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-500-0d9488) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
 
 </div>
 
@@ -287,3 +287,5 @@ python3 scripts/export.py
 
 - See [CONTRIBUTING.md](CONTRIBUTING.md) to add or verify a program via GitHub Issues or Pull Requests.
 - Licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).
+
+[![CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
