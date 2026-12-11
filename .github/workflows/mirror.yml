@@ -59,25 +59,44 @@ jobs:
           git -C gl-repo push -u origin main
 
   mirror-codeberg:
-    name: Mirror to Codeberg (alfa-reza)
+    name: Mirror to Codeberg (alfa-reza Daily Commit)
     runs-on: ubuntu-latest
     steps:
-      - name: Clone bare repository from GitHub
+      - name: Sync snapshot to Codeberg as alfa-reza
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          git clone --bare \
-            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" mirror.git
-
-      - name: Push all branches and tags to Codeberg
-        env:
           CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
         run: |
           if [ -z "$CODEBERG_TOKEN" ]; then
             echo "::error::Secret CODEBERG_TOKEN is not set in GitHub Repository Secrets."
             exit 1
           fi
-          cd mirror.git
-          git push --prune "https://alfa-reza:${CODEBERG_TOKEN}@codeberg.org/alfa-reza/vdp-atlas.git" \
-            "+refs/heads/*:refs/heads/*" \
-            "+refs/tags/*:refs/tags/*"
+
+          # 1. Fetch the latest main branch state from GitHub
+          git clone --depth 1 --branch main \
+            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" gh-repo
+
+          LAST_GH_SHA=$(git -C gh-repo rev-parse --short HEAD)
+          SYNC_DATE=$(TZ='Asia/Jakarta' date '+%d-%m-%Y')
+          COMMIT_MSG="sync github ${SYNC_DATE} - ${LAST_GH_SHA}"
+
+          # 2. Clone Codeberg main branch (or initialize if the Codeberg repo is empty)
+          CODEBERG_URL="https://alfa-reza:${CODEBERG_TOKEN}@codeberg.org/alfa-reza/vdp-atlas.git"
+          if git clone --depth 1 --branch main "$CODEBERG_URL" cb-repo 2>/dev/null; then
+            echo "Cloned existing main branch from Codeberg."
+          else
+            echo "Codeberg main branch not found, initializing new repo."
+            git init -b main cb-repo
+            git -C cb-repo remote add origin "$CODEBERG_URL"
+          fi
+
+          # 3. Sync Codeberg working tree with GitHub (including deleted files)
+          find cb-repo -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          tar -C gh-repo --exclude='.git' -cf - . | tar -C cb-repo -xf -
+
+          # 4. Commit as alfa-reza (always commit even if there are no file changes)
+          git -C cb-repo config user.name "Faturahman Alfareza"
+          git -C cb-repo config user.email "alfareza.dv@gmail.com"
+          git -C cb-repo add -A
+          git -C cb-repo commit --allow-empty -m "$COMMIT_MSG"
+          git -C cb-repo push -u origin main

@@ -1,6 +1,9 @@
 # Contributing to VDP Atlas
 
-Contributions are welcome via **GitHub Issues** (no Git setup needed) or **Pull Requests**. Primary source URLs are mandatory.
+> [!NOTE]
+> **Primary Repository:** All contributions, issues, and pull requests must be submitted on **GitHub** at [https://github.com/alfa-reza/vdp-atlas](https://github.com/alfa-reza/vdp-atlas). The **GitLab** and **Codeberg** repositories are read-only mirrors synced daily from GitHub.
+
+Contributions are welcome via **GitHub Issues** (no Git setup needed) or **Pull Requests** at [https://github.com/alfa-reza/vdp-atlas](https://github.com/alfa-reza/vdp-atlas). Primary source URLs are mandatory.
 
 ## Ways to Contribute
 
