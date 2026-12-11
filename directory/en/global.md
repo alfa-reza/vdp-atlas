@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**625 active VDPs/bounties** · **26 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (581)](#companies--platforms-581) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
+**641 active VDPs/bounties** · **26 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (597)](#companies--platforms-597) · [Universities & institutions (1)](#universities--institutions-1) · [Open-source & infrastructure (68)](#open-source--infrastructure-68)
 
 ## National government (1)
 
@@ -14,7 +14,7 @@
 
   </details>
 
-## Companies & platforms (581)
+## Companies & platforms (597)
 
 - [**0x**](https://docs.0x.org/docs/developer-resources/bounties) · `security@0x.org` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Crypto DEX protocol with a documentation-based bug bounty program.
@@ -41,6 +41,14 @@
 
 - [**ABB**](https://www.abb.com/cybersecurity) · `cybersecurity@ch.abb.com` · **Safe harbor:** Unknown
   Swiss industrial technology group with a cybersecurity page and vulnerability reporting contact.
+
+- [**Ably**](https://ably.com/disclosure) · `disclosure@ably.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Paid bounty · EN
+  Public vulnerability disclosure policy for Ably services. Reports must be sent directly by email; the policy publishes scope, coordinated disclosure guidance, and monetary rewards for eligible first reports.
+  <details><summary>Policy links</summary>
+
+  - **Hall of Fame link:** https://ably.com/acknowledgements
+
+  </details>
 
 - [**Accenture**](https://www.accenture.com/us-en/about/company/accenture-responsible-disclosure) · **Safe harbor:** Unknown
   Irish-headquartered professional services firm with a responsible disclosure program. Listed in diodb as full safe harbor (unverified)
@@ -140,6 +148,9 @@
   - **Safe harbor quote:** "We consider activities conducted under this policy to constitute "authorized" conduct under applicable anti-hacking laws, and we will not initiate legal action against you for such activities, provided you do not act maliciously or with malicious intent."
 
   </details>
+
+- [**Arctic Wolf**](https://arcticwolf.com/vulnerability-disclosure) · `security.report@arcticwolf.com` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  Public vulnerability disclosure policy published on Arctic Wolf’s own site. The policy directs reports to the contact in Arctic Wolf security.txt and describes safe-harbor and coordinated reporting rules; it does not offer rewards.
 
 - [**Ark**](https://ark.dev/docs/program-incentives/security-vulnerability-program) · `security@ark.io` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Global crypto blockchain project with a development and security bounty post.
@@ -271,6 +282,14 @@
 
 - [**Carbon Black**](https://www.broadcom.com/support/vmware-services/security-response) · `security@vmware.com` · **Safe harbor:** Unknown
   HQ: United States. Carbon Black is a security software platform now part of VMware.
+
+- [**CCV Group**](https://www.ccv.eu/en/over-ccv/responsible-disclosure) · `responsible-disclosure@ccv.eu` · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · **Reward:** Discretionary reward · EN
+  CCV Group’s public responsible disclosure policy requests reports directly by email, provides a conditional no-legal-action commitment, lists qualifying vulnerability classes, and maintains a public Hall of Fame. A reward may be offered at CCV’s discretion.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you have met the above terms, we will not take legal action regarding the responsible disclosure."
+
+  </details>
 
 - [**Chameleon**](https://www.trychameleon.com/security/disclosure) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Chameleon is a SaaS product onboarding platform.
@@ -505,8 +524,8 @@
 - [**DNSimple**](https://dnsimple.com/responsible-disclosure) · `security@dnsimple.com` · **Safe harbor:** Unknown
   HQ: United States. DNS and domain management service with a security disclosure page.
 
-- [**Docker**](https://www.docker.com/trust/vulnerability-disclosure-policy/) · `security@docker.com` · **Safe harbor:** Unknown
-  HQ: United States. Docker is a developer tools company that publishes security disclosure guidance.
+- [**Docker**](https://www.docker.com/trust/vulnerability-disclosure-policy/) · `security@docker.com` · **Safe harbor:** Explicit · **Recognition:** Swag · **Reward:** Discretionary reward
+  Docker publishes a public vulnerability disclosure policy. Reports are accepted by email at security@docker.com; the policy provides an explicit safe-harbor commitment, swag recognition, and discretionary rewards.
   <details><summary>Policy links</summary>
 
   - **Submission URL:** https://www.docker.com/legal/security
@@ -663,8 +682,19 @@
 - [**Fireeye**](https://support.trellix.com/s/article/KB95563) · `security@fireeye.com` · **Safe harbor:** Unknown
   HQ: United States. FireEye describes its security and vulnerability reporting process; listed in diodb as full safe harbor (unverified)
 
+- [**Five9**](https://www.five9.com/trust/vdp) · `cybersecurity@five9.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Five9’s public VDP covers Five9-owned assets and accepts reports directly by email; encrypted email is preferred. The policy provides safe harbor and credits researchers by mutual agreement, with no monetary rewards.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against researchers acting in good faith within the scope of this policy."
+
+  </details>
+
 - [**Flo**](https://flo.health/responsible-vulnerability-disclosure-program) · `security@flo.health` · **Safe harbor:** Unknown
   HQ: United Kingdom. Flo is a global consumer health app with a dedicated vulnerability disclosure program.
+
+- [**Flock Safety**](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) · `vulnerability.reporting@flocksafety.com` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Flock Safety’s public vulnerability policy accepts reports directly at its security contact and provides safe harbor for good-faith research. It restricts testing against live customer deployments and law-enforcement/customer data.
 
 - [**Flow**](https://developers.flow.com/ecosystem/bug-bounty) · `security@onflow.org` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Flow is a blockchain platform with a dedicated responsible disclosure policy.
@@ -1091,6 +1121,14 @@
 - [**LINE**](https://bugbounty.linecorp.com/en/) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: Japan. LINE is a cross-border messaging platform that runs a bug bounty program.
 
+- [**Linear**](https://linear.app/security/vulnerability) · `security@linear.app` · **Safe harbor:** Explicit · **Reward:** Paid bounty · EN
+  Linear’s public vulnerability policy defines in-scope services, requests direct email reports, offers financial compensation informed by CVSS 4.0 and provides an explicit safe-harbor commitment.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you."
+
+  </details>
+
 - [**Liquid Web**](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) · `bugbounty@liquidweb.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Managed hosting provider with a bug bounty program.
 
@@ -1270,6 +1308,14 @@
 - [**Mozilla**](https://www.mozilla.org/en-US/security/bug-bounty/) · **Safe harbor:** Partial · **Recognition:** CVE credit, Thank-you credit · **Reward:** Paid bounty (category-based bounty amounts listed on the program page) · EN
   Firefox, Thunderbird, web services; duplicates within 48h split bounty; internal-report rules apply. HQ: United States.
 
+- [**Mullvad VPN**](https://mullvad.net/en/help/how-report-bug-or-vulnerability) · `support@mullvadvpn.net` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
+  Mullvad’s current coordinated disclosure page (updated 2026-09-30) accepts direct email reports and supports PGP encryption. It promises not to pursue legal action against researchers who report vulnerabilities and explicitly states there is no bug bounty.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Mullvad VPN will not pursue legal actions against security researchers that report bugs or vulnerabilities to us."
+
+  </details>
+
 - [**Mural**](https://www.mural.co/security/vdp) · `security@mural.co` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: United States. Mural runs a vulnerability disclosure program for its visual collaboration SaaS. Listed in diodb as full safe harbor (unverified)
 
@@ -1292,6 +1338,9 @@
 
 - [**Netskope**](https://www.netskope.com/vulnerability-disclosure-policy) · `PSIRT@netskope.com` · **Safe harbor:** Unknown
   HQ: United States. Netskope publishes a vulnerability disclosure policy for its cloud security products.
+
+- [**Nexthink**](https://www.nexthink.com/responsible-disclosure-policy/) · `responsible-disclosure@nexthink.com` · **Safe harbor:** Explicit · EN/FR/ES
+  Nexthink’s public responsible disclosure policy accepts reports through its official disclosure email and provides a PGP key. It publishes a legal safe-harbor commitment; no reward is stated.
 
 - [**Nextiva**](https://www.nextiva.com/security-policy.html) · **Safe harbor:** None · **Reward:** Paid bounty · EN
   Nextiva's responsible disclosure policy requires reports via its web form (security@nextiva.com for questions), is points-only except $1000 case-by-case for P1s, and gives no safe-harbor promise.
@@ -1469,6 +1518,9 @@
 - [**Palantir**](https://www.palantir.com/responsible-disclosure/) · `cirt@palantir.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Palantir, a US data analytics company headquartered in Denver, runs this responsible disclosure program with a bounty.
 
+- [**Panic Inc.**](https://help.panic.com/general/disclosure/) · **Safe harbor:** Explicit · EN
+  Panic’s public vulnerability disclosure policy covers its products, services, infrastructure and documentation. Reports are directed through Panic’s own security.txt; the policy provides an explicit safe harbor and says no bounty or reward is currently offered.
+
 - [**Parabol**](https://www.parabol.co/security-disclosure) · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: US. Parabol publishes a security and vulnerability reporting page for its team collaboration platform.
   <details><summary>Policy links</summary>
@@ -1520,8 +1572,24 @@
 
   </details>
 
+- [**Pleo**](https://www.pleo.io/en/vulnerability-disclosure-policy) · `security-vd@pleo.io` · **Safe harbor:** Explicit · EN
+  Pleo’s public VDP accepts direct reports at security-vd@pleo.io. Its security.txt lists the policy and an expiry of 2030-12-31; the policy gives an explicit safe harbor and does not state a reward.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "we will not initiate or support legal action against you for accidental, good-faith violations of this policy"
+
+  </details>
+
 - [**Plex**](https://support.plex.tv/articles/reporting-security-issues/) · `security@plex.tv` · **Safe harbor:** Unknown
   HQ: United States. Plex runs a media streaming platform and publishes a support article on reporting security issues.
+
+- [**Poki**](https://poki.com/en/c/vulnerability-disclosure-policy) · `security@poki.com` · **Safe harbor:** Explicit · EN
+  Poki’s public disclosure policy accepts reports directly by email, provides an explicit no-legal-action commitment for researchers following its guidelines, and excludes third-party-managed shop.poki.com.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "We will not pursue legal action against individuals who follow the aforementioned guidelines."
+
+  </details>
 
 - [**Porkbun**](https://porkbun.com/products/bug_bounty) · **Safe harbor:** None · **Recognition:** Discretionary · **Reward:** Paid bounty · EN
   Porkbun pays $750/$500/$250 for P1-P3 (and $0-$100 for P4) vulnerabilities in porkbun.com and api.porkbun.com emailed to bug-bounty@porkbun.com, with possible recommendation credit for low-priority reports.
@@ -1545,8 +1613,19 @@
 
   </details>
 
+- [**Precisely**](https://support.precisely.com/vulnerability-disclosure-program/) · `vulnerability.disclosure@precisely.com` · **Safe harbor:** Explicit · EN
+  Precisely’s public VDP is published on its official support site and sends reports to vulnerability.disclosure@precisely.com, corroborated by Precisely security.txt. It includes a safe-harbor statement and requests detailed reproducible reports.
+
 - [**Prezi**](https://bugbounty.prezi.com/) · `security@infogr.am` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   HQ: Hungary. Prezi is a presentation software company with a public bug bounty program.
+
+- [**Privacy.com**](https://www.privacy.com/legal/security) · `vdp@privacy.com` · **Safe harbor:** Explicit · EN
+  Privacy.com’s public vulnerability disclosure policy accepts reports through its official vdp@privacy.com channel, defines in-scope resources, and extends explicit safe harbor to research under the policy.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "Extend Safe Harbor for your vulnerability research that is related to this policy."
+
+  </details>
 
 - [**Procter & Gamble (P&G)**](https://vdp.pg.com) · `vdp@shared.pg.com` · **Safe harbor:** Explicit · EN
   The program does not provide monetary rewards. Reports go through GitHub Security Advisories; one vulnerability per report and social engineering is prohibited.
@@ -1675,6 +1754,14 @@
 
 - [**Redstor**](https://www.redstor.com/en-us/about/vulnerability-disclosure-policy/) · `security@redstor.com` · **Safe harbor:** Unknown
   HQ: United Kingdom. Redstor is a cloud data backup SaaS provider with a vulnerability disclosure policy.
+
+- [**Reedsy**](https://reedsy.com/security) · `security@reedsy.com` · **Safe harbor:** Explicit · **Reward:** Paid bounty (Published reward tiers: $10 (low), $25 (medium), $50 (high), and $100 (critical); final rewards depend on severity, impact, reproducibility, report quality, and whether the issue was previously known.) · EN
+  Reedsy’s public security page accepts reports directly at security@reedsy.com, publishes severity-based monetary reward tiers, and provides explicit safe harbor for good-faith policy-compliant research.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you follow this policy, we will treat your research as authorized and will not initiate legal action or revoke access solely because you made a good-faith report."
+
+  </details>
 
 - [**Relaso**](https://relaso.com/disclosure) · `security@relaso.com` · **Safe harbor:** Unknown
   Relaso is a cloud CRM SaaS platform with a disclosure page and security@ contact; listed in diodb as partial safe harbor (unverified)
@@ -1807,6 +1894,14 @@
 - [**Scraping Hub**](https://scrapinghub.com/responsible-disclosure-policy/) · `bughunt@scrapinghub.com` · **Safe harbor:** Unknown · **Reward:** Paid bounty
   Web scraping platform with a responsible disclosure policy and a bug bounty contact.
 
+- [**Screenly**](https://www.screenly.io/security/vulnerability-disclosure/) · `security-advisory@screenly.io` · **Safe harbor:** Explicit · EN
+  Screenly’s active public VDP directs reports to its own email contact and security.txt. The current policy accepts and triages valid reports and states that no bounties are paid for new reports; its former bounty applies only to reports sent before 2026-05-14.
+  <details><summary>Policy links</summary>
+
+  - **Submission URL:** https://www.screenly.io/security/report-a-vulnerability/
+
+  </details>
+
 - [**scroll.com**](https://docs.scroll.io/en/technology/security/audits-and-bug-bounty/) · `security@scroll.com` · **Safe harbor:** Unknown
   Consumer subscription service whose help article covers its responsible disclosure program.
 
@@ -1842,6 +1937,9 @@
   - **Submission URL:** https://www.sendsafely.com/security/bug-report
 
   </details>
+
+- [**SendX**](https://www.sendx.io/security) · `security@sendx.io` · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · **Reward:** Discretionary reward · EN
+  SendX’s public security policy accepts reports directly by email and covers SendX/SendPost services. It provides explicit safe harbor and discretionary, recognition-first rewards for valid in-scope reports.
 
 - [**Sentry**](https://sentry.io/security/) · `security@sentry.io` · **Safe harbor:** Unknown
   HQ: United States. Developer error-monitoring platform with a security page covering vulnerability reports.

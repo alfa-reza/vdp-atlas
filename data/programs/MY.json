@@ -599,6 +599,41 @@
     }
   },
   {
+    "id": "my-tvh-responsible-disclosure",
+    "name": "TVH Malaysia Responsible Disclosure",
+    "country_code": "MY",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.tvh.com/en-my/responsible-disclosure",
+    "policy_url": "https://www.tvh.com/en-my/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have followed the instructions above, we will not take any legal action against you in regard to the report",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "TVH Malaysia publishes a public responsible disclosure policy that asks researchers to email findings directly, promises not to take legal action when the rules are followed, and offers Hall of Fame recognition.",
+      "id": "TVH Malaysia menerbitkan kebijakan responsible disclosure publik yang meminta peneliti mengirim temuan langsung melalui email, berjanji tidak menempuh tindakan hukum bila aturan dipatuhi, dan menawarkan pengakuan di Hall of Fame."
+    }
+  },
+  {
     "id": "my-u-mobile",
     "name": "U Mobile",
     "country_code": "MY",

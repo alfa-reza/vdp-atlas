@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**7 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (2)](#universitas--institusi-2)
+**8 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (2)](#universitas--institusi-2)
 
 ## Pemerintah pusat (6)
 
@@ -32,7 +32,7 @@
 - [**Sabah DAVETSA**](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) (`dvsskie@sabah.gov.my`, EN/MS) - Temuan pasif saja.
 - [**sgCSIRT (Sabah Government Cyber Security Incident Response Team)**](https://sgcsirt.org/?view=about) (`Keselamatan.JTDI@sabah.gov.my`, EN/MS) - CSIRT negara bagian Sabah di bawah Sabah Digital Technology and Innovation Department; menangani insiden, kerentanan, dan artifak untuk sektor publik negara bagian. Laporan ke Keselamatan.JTDI@sabah.gov.my atau +06 088 368890. Tidak ada kebijakan VDP publik, safe harbor, Hall of Fame, atau hadiah.
 
-## Perusahaan & platform (7)
+## Perusahaan & platform (8)
 
 - [**Funding Societies Malaysia**](https://fundingsocieties.com.my/vdp) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · EN
   Hall of Fame untuk kontributor substansial; saudara dari Modalku Indonesia.
@@ -69,6 +69,14 @@
   <details><summary>Kutipan safe harbor</summary>
 
   - **Kutipan safe harbor:** "We will not pursue legal action against researchers who act in good faith, follow this policy, and give us a reasonable opportunity to remediate before any public disclosure."
+
+  </details>
+
+- [**TVH Malaysia Responsible Disclosure**](https://www.tvh.com/en-my/responsible-disclosure) · **Safe harbor:** Eksplisit · **Pengakuan:** Hall of Fame · EN
+  TVH Malaysia menerbitkan kebijakan responsible disclosure publik yang meminta peneliti mengirim temuan langsung melalui email, berjanji tidak menempuh tindakan hukum bila aturan dipatuhi, dan menawarkan pengakuan di Hall of Fame.
+  <details><summary>Kutipan safe harbor</summary>
+
+  - **Kutipan safe harbor:** "If you have followed the instructions above, we will not take any legal action against you in regard to the report"
 
   </details>
 

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**322 VDP & bounty aktif** · **73 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (106)](#pemerintah-daerah-106) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
+**322 VDP & bounty aktif** · **72 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (105)](#pemerintah-daerah-105) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
 ## Pemerintah pusat (72)
 
@@ -242,7 +242,7 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Belum diketahui
   Komisi Perdagangan Internasional Amerika Serikat adalah lembaga federal dengan kebijakan pengungkapan kerentanan.
 
-## Pemerintah daerah (106)
+## Pemerintah daerah (105)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
   Terbuka untuk peneliti internasional. Kredit HackerOne; scope wildcard *.aacounty.org, safe harbor template federal; SLA portal HackerOne perlu cek live.
@@ -548,7 +548,7 @@
 
   </details>
 
-### Kontak pelaporan pasif (60)
+### Kontak pelaporan pasif (59)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
@@ -575,8 +575,7 @@
 - [**Hawaii Department of Transportation**](https://hidot.hawaii.gov/security-txt/) (`dotadmin_vulnerabilityresponse@hawaii.gov`, EN) - security.txt yang diterbitkan kedaluwarsa pada 2024-12-31 dan hanya mencantumkan kontak email.
 - [**Hocking County, Ohio**](https://hocking.oh.gov/.well-known/security.txt) (`pcsupport@hocking.oh.gov`, EN) - security.txt kedaluwarsa pada 2025-05-31 dan hanya mencantumkan kontak email.
 - [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Terbuka untuk peneliti internasional. Saluran pelaporan pasif tanpa izin pengujian eksplisit.
-- [**Indiana Cybersecurity Hub**](https://www.in.gov/cybersecurity/report-a-cyber-incident/) (EN) - Halaman panduan pelaporan insiden: county, kotamadya, township, korporasi sekolah dan entitas lokal lain wajib melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan.
-- [**Indiana Office of Technology (IOT) / IN-ISAC**](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) (EN) - Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
+- [**Indiana Office of Technology (IOT) / IN-ISAC**](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) (EN) - Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Panduan negara bagian juga mengarahkan county, kotamadya, township, korporasi sekolah dan entitas lokal lain untuk melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 - [**Iowa Courts**](https://www.iowacourts.gov/.well-known/security.txt) (`it.security@iowacourts.gov`, EN) - security.txt situs cabang yudikatif Iowa mencantumkan it.security@iowacourts.gov yang kedaluwarsa 2040-12-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif.
 - [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ironwoodmi.gov; baca live sebelum memakai.
 - [**Kansas Information Security Office (KISO)**](https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting) (EN) - Kansas Information Security Office menerbitkan halaman pelaporan insiden dengan formulir laporan dan jalur telepon 24/7 (785-296-6069). Berdasarkan KSA 75-7244, entitas publik Kansas wajib melaporkan insiden keamanan siber signifikan dalam 12 jam sejak ditemukan dan kontraktor pemerintah dalam 72 jam (12 jam bila sistem negara bagian terdampak langsung). Halaman ini adalah kanal pelaporan insiden untuk entitas publik dan kontraktor; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10.

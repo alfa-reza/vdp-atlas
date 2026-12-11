@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README-id.md)
 
-![Entries](https://img.shields.io/badge/entries-3063-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1893-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-483-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-3077-2563eb) ![Active VDPs](https://img.shields.io/badge/active_VDPs-1908-16a34a) ![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-500-0d9488) [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Always read the live official policy before touching any target.**
 
 > [!NOTE]
-> As of **2026-12-10**, this directory tracks **3,063 entries** (**1,893 active VDPs & bug bounties** and **1,170 passive reporting channels**). Human review PRs are welcome.
+> As of **2026-12-10**, this directory tracks **3,077 entries** (**1,908 active VDPs & bug bounties** and **1,169 passive reporting channels**). Human review PRs are welcome.
 > **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.
 
 ## Quick Links
@@ -31,7 +31,7 @@
 
 ## Beginner-Friendly Targets
 
-All **32 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
+All **31 programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.
 
 | Program | Country | Recognition | Language |
 |---|---|---|---|
@@ -66,7 +66,6 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [**Treebo Hotels**](https://www.treebo.com) | [India](directory/en/India.md) | Thank-you credit | EN |
 | [**Verisure Perú**](https://www.verisure.pe/responsible-disclosure-policy) | [Peru](directory/en/Peru.md) | Thank-you credit | ES |
 | [**VF Empire Corp Ltd**](https://vfempire.com/legal/security-policy) | [Malta](directory/en/Malta.md) | Thank-you credit | EN/MT/DE |
-| [**Wave Mobile Money Responsible Disclosure**](https://wave.com) | [Senegal](directory/en/Senegal.md) | Thank-you credit | EN/FR |
 
 ## Browse by Country
 
@@ -74,8 +73,8 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 
 | Country / Scope | Active VDPs & Bounties | Passive Channels |
 |---|---:|---:|
-| [Global & Multi-Country Programs](directory/en/global.md) | 625 | 26 |
-| [United States](directory/en/United-States.md) | 322 | 73 |
+| [Global & Multi-Country Programs](directory/en/global.md) | 641 | 26 |
+| [United States](directory/en/United-States.md) | 322 | 72 |
 | [Netherlands](directory/en/Netherlands.md) | 163 | 13 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 91 | 36 |
 | [Indonesia](directory/en/Indonesia.md) | 88 | 239 |
@@ -147,7 +146,7 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Lithuania](directory/en/Lithuania.md) | 1 | 3 |
 | [Luxembourg](directory/en/Luxembourg.md) | 2 | 1 |
 | [Madagascar](directory/en/Madagascar.md) | 1 | 0 |
-| [Malaysia](directory/en/Malaysia.md) | 7 | 12 |
+| [Malaysia](directory/en/Malaysia.md) | 8 | 12 |
 | [Maldives](directory/en/Maldives.md) | 1 | 2 |
 | [Malta](directory/en/Malta.md) | 3 | 0 |
 | [Mauritius](directory/en/Mauritius.md) | 2 | 0 |
@@ -174,9 +173,9 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Russia](directory/en/Russia.md) | 1 | 0 |
 | [Rwanda](directory/en/Rwanda.md) | 1 | 2 |
 | [Saudi Arabia](directory/en/Saudi-Arabia.md) | 10 | 10 |
-| [Senegal](directory/en/Senegal.md) | 3 | 5 |
+| [Senegal](directory/en/Senegal.md) | 2 | 5 |
 | [Serbia](directory/en/Serbia.md) | 2 | 1 |
-| [Singapore](directory/en/Singapore.md) | 9 | 9 |
+| [Singapore](directory/en/Singapore.md) | 7 | 9 |
 | [Slovakia](directory/en/Slovakia.md) | 1 | 2 |
 | [Slovenia](directory/en/Slovenia.md) | 1 | 1 |
 | [South Africa](directory/en/South-Africa.md) | 15 | 10 |
@@ -189,13 +188,13 @@ All **32 programs** below currently pass our stricter checks: **explicit written
 | [Syria](directory/en/Syria.md) | 1 | 1 |
 | [Taiwan](directory/en/Taiwan.md) | 9 | 7 |
 | [Tanzania](directory/en/Tanzania.md) | 1 | 3 |
-| [Thailand](directory/en/Thailand.md) | 3 | 17 |
+| [Thailand](directory/en/Thailand.md) | 4 | 17 |
 | [Tunisia](directory/en/Tunisia.md) | 6 | 8 |
 | [Turkey](directory/en/Turkey.md) | 8 | 5 |
 | [Ukraine](directory/en/Ukraine.md) | 4 | 1 |
 | [United Arab Emirates](directory/en/United-Arab-Emirates.md) | 12 | 5 |
 | [United Kingdom](directory/en/United-Kingdom.md) | 91 | 36 |
-| [United States](directory/en/United-States.md) | 322 | 73 |
+| [United States](directory/en/United-States.md) | 322 | 72 |
 | [Uruguay](directory/en/Uruguay.md) | 4 | 3 |
 | [Uzbekistan](directory/en/Uzbekistan.md) | 6 | 6 |
 | [Vietnam](directory/en/Vietnam.md) | 5 | 7 |

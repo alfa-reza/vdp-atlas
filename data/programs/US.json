@@ -7479,43 +7479,6 @@
     }
   },
   {
-    "id": "us-indiana-cybersecurity-report-incident",
-    "name": "Indiana Cybersecurity Hub",
-    "country_code": "US",
-    "category": "subnational_government",
-    "program_type": "passive",
-    "official_url": "https://www.in.gov/cybersecurity/report-a-cyber-incident/",
-    "policy_url": "https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "in.gov"
-    ],
-    "channels": [
-      "other"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Incident-reporting guidance page: counties, municipalities, townships, school corporations and other local entities must report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery.",
-      "id": "Halaman panduan pelaporan insiden: county, kotamadya, township, korporasi sekolah dan entitas lokal lain wajib melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan."
-    }
-  },
-  {
     "category": "subnational_government",
     "channels": [
       "form"
@@ -7534,8 +7497,8 @@
     ],
     "name": "Indiana Office of Technology (IOT) / IN-ISAC",
     "notes": {
-      "en": "Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. No public testing invitation or safe harbor statement is published.",
-      "id": "Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
+      "en": "Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. The state guidance also directs counties, municipalities, townships, school corporations and other local entities to report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery. No public testing invitation or safe harbor statement is published.",
+      "id": "Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Panduan negara bagian juga mengarahkan county, kotamadya, township, korporasi sekolah dan entitas lokal lain untuk melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan."
     },
     "official_url": "https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/",
     "pgp_key_url": null,

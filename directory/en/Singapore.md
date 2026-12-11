@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**9 active VDPs/bounties** · **9 passive channels** · [National government (4)](#national-government-4) · [Companies & platforms (12)](#companies--platforms-12) · [Universities & institutions (2)](#universities--institutions-2)
+**7 active VDPs/bounties** · **9 passive channels** · [National government (4)](#national-government-4) · [Companies & platforms (12)](#companies--platforms-12)
 
 ## National government (4)
 
@@ -54,14 +54,6 @@
 - [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Testing prohibited; passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice.
 - [**Trust Bank Vulnerability Disclosure Policy**](https://trustbank.sg/vulnerability-disclosure-policy) (EN) - Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward.
 - [**UOB Vulnerability Disclosure Programme**](https://www.uob.com.sg/uobgroup/vdp-eg.page) (EN) - Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain.
-
-## Universities & institutions (2)
-
-- [**NUS Bug Bounty Challenge**](https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/) · **Safe harbor:** None · **Recognition:** Hall of Fame · **Reward:** Paid bounty (up to S$3,000 (2026 edition via YesWeHack)) · EN
-  Periodic staff and student bug bounty challenge managed via HackerOne. **Restriction:** students & staff only.
-
-- [**SMU InterUni Hacking Challenge**](https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge) · **Safe harbor:** None · **Recognition:** Thank-you credit · **Reward:** Paid bounty (challenge prizes (per edition)) · EN
-  Inter-university hacking challenge jointly organized with NUS via HackerOne. **Restriction:** students & staff only.
 
 ---
 *Auto-generated from [`data/`](../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../CONTRIBUTING.md) to suggest updates.*

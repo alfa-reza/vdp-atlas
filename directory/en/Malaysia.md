@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**7 active VDPs/bounties** · **12 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (2)](#universities--institutions-2)
+**8 active VDPs/bounties** · **12 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (8)](#companies--platforms-8) · [Universities & institutions (2)](#universities--institutions-2)
 
 ## National government (6)
 
@@ -32,7 +32,7 @@
 - [**Sabah DAVETSA**](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) (`dvsskie@sabah.gov.my`, EN/MS) - Passive findings only.
 - [**sgCSIRT (Sabah Government Cyber Security Incident Response Team)**](https://sgcsirt.org/?view=about) (`Keselamatan.JTDI@sabah.gov.my`, EN/MS) - Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward.
 
-## Companies & platforms (7)
+## Companies & platforms (8)
 
 - [**Funding Societies Malaysia**](https://fundingsocieties.com.my/vdp) · **Safe harbor:** None · **Recognition:** Hall of Fame · EN
   Hall of Fame for substantial contributors; sibling of Modalku Indonesia.
@@ -69,6 +69,14 @@
   <details><summary>Safe harbor quote</summary>
 
   - **Safe harbor quote:** "We will not pursue legal action against researchers who act in good faith, follow this policy, and give us a reasonable opportunity to remediate before any public disclosure."
+
+  </details>
+
+- [**TVH Malaysia Responsible Disclosure**](https://www.tvh.com/en-my/responsible-disclosure) · **Safe harbor:** Explicit · **Recognition:** Hall of Fame · EN
+  TVH Malaysia publishes a public responsible disclosure policy that asks researchers to email findings directly, promises not to take legal action when the rules are followed, and offers Hall of Fame recognition.
+  <details><summary>Safe harbor quote</summary>
+
+  - **Safe harbor quote:** "If you have followed the instructions above, we will not take any legal action against you in regard to the report"
 
   </details>
 

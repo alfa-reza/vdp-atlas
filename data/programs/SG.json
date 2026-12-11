@@ -340,51 +340,6 @@
     }
   },
   {
-    "id": "sg-nus-bug-bounty-challenge",
-    "name": "NUS Bug Bounty Challenge",
-    "country_code": "SG",
-    "category": "university",
-    "program_type": "active",
-    "official_url": "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
-    "policy_url": "https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "nusit.nus.edu.sg"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "hall_of_fame"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "up to S$3,000 (2026 edition via YesWeHack)",
-      "id": "hingga S$3.000 (edisi 2026 via YesWeHack)"
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "students_staff",
-      "en": "students & staff only",
-      "id": "khusus mahasiswa dan staf"
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Periodic staff and student bug bounty challenge managed via HackerOne.",
-      "id": "Tantangan bug bounty staf dan mahasiswa berkala yang dikelola melalui HackerOne."
-    }
-  },
-  {
     "id": "sg-ocbc-vulnerability-disclosure-policy",
     "name": "OCBC Vulnerability Disclosure Policy",
     "category": "company",
@@ -531,51 +486,6 @@
     "notes": {
       "en": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting.",
       "id": "⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak."
-    }
-  },
-  {
-    "id": "sg-smu-interuni-hacking-challenge",
-    "name": "SMU InterUni Hacking Challenge",
-    "country_code": "SG",
-    "category": "university",
-    "program_type": "active",
-    "official_url": "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
-    "policy_url": "https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge",
-    "contact_url": null,
-    "contact_email": null,
-    "securitytxt_url": null,
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "domains": [
-      "computing.smu.edu.sg"
-    ],
-    "channels": [
-      "form",
-      "portal"
-    ],
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "thanks"
-    ],
-    "reward": "paid",
-    "reward_details": {
-      "en": "challenge prizes (per edition)",
-      "id": "hadiah kompetisi per edisi"
-    },
-    "languages": [
-      "EN"
-    ],
-    "restriction": {
-      "type": "students_staff",
-      "en": "students & staff only",
-      "id": "khusus mahasiswa dan staf"
-    },
-    "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": {
-      "en": "Inter-university hacking challenge jointly organized with NUS via HackerOne.",
-      "id": "Tantangan peretasan antar-universitas yang diselenggarakan bersama NUS melalui HackerOne."
     }
   },
   {

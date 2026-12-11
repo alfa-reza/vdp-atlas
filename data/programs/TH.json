@@ -223,6 +223,43 @@
     "program_type": "passive"
   },
   {
+    "id": "th-funding-societies-vdp",
+    "name": "Funding Societies Thailand Vulnerability Disclosure Program",
+    "country_code": "TH",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://fundingsocieties.co.th/en-us/vdp",
+    "policy_url": "https://fundingsocieties.co.th/en-us/vdp",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame",
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "TH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Funding Societies Thailand publishes a public VDP for website, cloud and mobile assets and accepts reports directly by email. It offers email acknowledgement and optional Hall of Fame recognition, but publishes no safe-harbor legal promise and no bounty.",
+      "id": "Funding Societies Thailand menerbitkan VDP publik untuk aset situs web, cloud, dan mobile serta menerima laporan langsung melalui email. Program memberi konfirmasi melalui email dan pengakuan Hall of Fame opsional, tetapi tidak menerbitkan janji safe harbor hukum atau bounty."
+    }
+  },
+  {
     "id": "th-itue-municipality",
     "name": "Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin",
     "country_code": "TH",

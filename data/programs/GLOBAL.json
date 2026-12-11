@@ -297,6 +297,47 @@
     }
   },
   {
+    "id": "global-ably",
+    "name": "Ably",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://ably.com/disclosure",
+    "policy_url": "https://ably.com/disclosure",
+    "contact_url": null,
+    "contact_email": "disclosure@ably.com",
+    "securitytxt_url": "https://ably.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://ably.com/acknowledgements",
+    "domains": [
+      "ably.com",
+      "ably.net",
+      "ably.io",
+      "ably-realtime.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public vulnerability disclosure policy for Ably services. Reports must be sent directly by email; the policy publishes scope, coordinated disclosure guidance, and monetary rewards for eligible first reports.",
+      "id": "Kebijakan pengungkapan kerentanan publik untuk layanan Ably. Laporan harus dikirim langsung melalui email; kebijakan menerbitkan cakupan, panduan pengungkapan terkoordinasi, dan imbalan uang untuk laporan pertama yang memenuhi syarat."
+    }
+  },
+  {
     "id": "global-accenture",
     "name": "Accenture",
     "country_code": "GLOBAL",
@@ -1392,6 +1433,42 @@
     "notes": {
       "en": "Aramex publishes a Vulnerability Disclosure Policy covering Aramex Group systems on domains such as *.aramex.com and *.aramex.net. Reports go to reportcyber@aramex.com; the policy offers an explicit safe harbour for good-faith research, acknowledgment within two business days, credit, and paid rewards from $10 to $5,000 by severity. Public disclosure requires written consent.",
       "id": "Aramex menerbitkan Kebijakan Pengungkapan Kerentanan yang mencakup sistem Aramex Group pada domain seperti *.aramex.com dan *.aramex.net. Laporan dikirim ke reportcyber@aramex.com; kebijakan ini menawarkan safe harbor eksplisit untuk riset dengan itikad baik, konfirmasi dalam dua hari kerja, kredit, dan hadiah berbayar dari $10 hingga $5.000 berdasarkan keparahan. Pengungkapan publik memerlukan persetujuan tertulis."
+    }
+  },
+  {
+    "id": "global-arctic-wolf",
+    "name": "Arctic Wolf",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://arcticwolf.com/vulnerability-disclosure",
+    "policy_url": "https://arcticwolf.com/vulnerability-disclosure",
+    "contact_url": null,
+    "contact_email": "security.report@arcticwolf.com",
+    "securitytxt_url": "https://arcticwolf.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Public vulnerability disclosure policy published on Arctic Wolf’s own site. The policy directs reports to the contact in Arctic Wolf security.txt and describes safe-harbor and coordinated reporting rules; it does not offer rewards.",
+      "id": "Kebijakan pengungkapan kerentanan publik yang diterbitkan di situs resmi Arctic Wolf. Kebijakan mengarahkan laporan ke kontak pada security.txt Arctic Wolf dan menjelaskan safe harbor serta aturan pelaporan terkoordinasi; tidak menawarkan imbalan."
     }
   },
   {
@@ -2810,6 +2887,43 @@
     "notes": {
       "en": "HQ: United States. Carbon Black is a security software platform now part of VMware.",
       "id": "Carbon Black (HQ Amerika Serikat) adalah platform perangkat lunak keamanan yang kini bagian dari VMware."
+    }
+  },
+  {
+    "id": "global-ccv",
+    "name": "CCV Group",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.ccv.eu/en/over-ccv/responsible-disclosure",
+    "policy_url": "https://www.ccv.eu/en/over-ccv/responsible-disclosure",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@ccv.eu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ccv.eu"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you have met the above terms, we will not take legal action regarding the responsible disclosure.",
+    "recognition": [
+      "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "CCV Group’s public responsible disclosure policy requests reports directly by email, provides a conditional no-legal-action commitment, lists qualifying vulnerability classes, and maintains a public Hall of Fame. A reward may be offered at CCV’s discretion.",
+      "id": "Kebijakan responsible disclosure publik CCV Group meminta laporan langsung melalui email, memberikan komitmen bersyarat untuk tidak menempuh tindakan hukum, mencantumkan kelas kerentanan yang memenuhi syarat, dan memelihara Hall of Fame publik. Imbalan dapat ditawarkan atas kebijakan CCV."
     }
   },
   {
@@ -5215,28 +5329,29 @@
     "pgp_key_url": null,
     "hall_of_fame_url": null,
     "domains": [
-      "docker.com"
+      "docker.com",
+      "docker.io",
+      "dhi.io"
     ],
     "channels": [
-      "email",
-      "form"
+      "email"
     ],
-    "safe_harbor": "unknown",
+    "safe_harbor": "explicit",
     "safe_harbor_evidence": null,
     "recognition": [
-      "unknown"
+      "swag"
     ],
-    "reward": "unknown",
+    "reward": "discretionary",
     "reward_details": null,
     "languages": [
       "unknown"
     ],
     "restriction": null,
-    "source": "diodb",
+    "source": "merged",
     "featured_beginner": false,
     "notes": {
-      "en": "HQ: United States. Docker is a developer tools company that publishes security disclosure guidance.",
-      "id": "HQ: Amerika Serikat. Docker adalah perusahaan alat pengembang yang menerbitkan panduan pengungkapan keamanan."
+      "en": "Docker publishes a public vulnerability disclosure policy. Reports are accepted by email at security@docker.com; the policy provides an explicit safe-harbor commitment, swag recognition, and discretionary rewards.",
+      "id": "Docker menerbitkan kebijakan pengungkapan kerentanan publik. Laporan diterima melalui email security@docker.com; kebijakan memberikan komitmen safe harbor eksplisit, pengakuan berupa merchandise, dan imbalan diskresioner."
     }
   },
   {
@@ -6886,6 +7001,44 @@
     }
   },
   {
+    "id": "global-five9",
+    "name": "Five9",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.five9.com/trust/vdp",
+    "policy_url": "https://www.five9.com/trust/vdp",
+    "contact_url": null,
+    "contact_email": "cybersecurity@five9.com",
+    "securitytxt_url": "https://www.five9.com/.well-known/security.txt",
+    "pgp_key_url": "https://www.five9.com/.well-known/publickey.txt",
+    "hall_of_fame_url": null,
+    "domains": [
+      "five9.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against researchers acting in good faith within the scope of this policy.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Five9’s public VDP covers Five9-owned assets and accepts reports directly by email; encrypted email is preferred. The policy provides safe harbor and credits researchers by mutual agreement, with no monetary rewards.",
+      "id": "VDP publik Five9 mencakup aset milik Five9 dan menerima laporan langsung melalui email; email terenkripsi diutamakan. Kebijakan memberikan safe harbor dan mengkreditkan peneliti berdasarkan kesepakatan bersama, tanpa imbalan uang."
+    }
+  },
+  {
     "id": "global-flo",
     "name": "Flo",
     "country_code": "GLOBAL",
@@ -6920,6 +7073,42 @@
     "notes": {
       "en": "HQ: United Kingdom. Flo is a global consumer health app with a dedicated vulnerability disclosure program.",
       "id": "Berkantor pusat di Inggris, Flo adalah aplikasi kesehatan konsumen global dengan program pengungkapan kerentanan khusus."
+    }
+  },
+  {
+    "id": "global-flock-safety",
+    "name": "Flock Safety",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.flocksafety.com/legal/vulnerability-disclosure-policy",
+    "policy_url": "https://www.flocksafety.com/legal/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "vulnerability.reporting@flocksafety.com",
+    "securitytxt_url": "https://www.flocksafety.com/.well-known/security.txt",
+    "pgp_key_url": "https://flocksafety.com/.well-known/pgp.txt",
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Flock Safety’s public vulnerability policy accepts reports directly at its security contact and provides safe harbor for good-faith research. It restricts testing against live customer deployments and law-enforcement/customer data.",
+      "id": "Kebijakan kerentanan publik Flock Safety menerima laporan langsung di kontak keamanan resminya dan memberikan safe harbor untuk riset beritikad baik. Kebijakan membatasi pengujian terhadap deployment pelanggan aktif serta data penegak hukum/pelanggan."
     }
   },
   {
@@ -11197,6 +11386,49 @@
     }
   },
   {
+    "id": "global-linear",
+    "name": "Linear",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://linear.app/security/vulnerability",
+    "policy_url": "https://linear.app/security/vulnerability",
+    "contact_url": null,
+    "contact_email": "security@linear.app",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "linear.app",
+      "client-api.linear.app",
+      "sync.linear.app",
+      "uploads.linear.app",
+      "intake.linear.app",
+      "api.linear.app",
+      "mcp.linear.app"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Any activities conducted in a manner consistent with this policy will be considered authorized conduct and we will not initiate legal action against you.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "paid",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Linear’s public vulnerability policy defines in-scope services, requests direct email reports, offers financial compensation informed by CVSS 4.0 and provides an explicit safe-harbor commitment.",
+      "id": "Kebijakan kerentanan publik Linear menetapkan layanan dalam cakupan, meminta laporan langsung melalui email, menawarkan kompensasi finansial berdasarkan CVSS 4.0, dan memberikan komitmen safe harbor eksplisit."
+    }
+  },
+  {
     "id": "global-liquid-web",
     "name": "Liquid Web",
     "country_code": "GLOBAL",
@@ -13033,6 +13265,43 @@
     }
   },
   {
+    "id": "global-mullvad",
+    "name": "Mullvad VPN",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://mullvad.net/en/help/how-report-bug-or-vulnerability",
+    "policy_url": "https://mullvad.net/en/help/how-report-bug-or-vulnerability",
+    "contact_url": null,
+    "contact_email": "support@mullvadvpn.net",
+    "securitytxt_url": null,
+    "pgp_key_url": "https://mullvad.net/static/gpg/mullvadvpn-support-mail.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "mullvad.net"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Mullvad VPN will not pursue legal actions against security researchers that report bugs or vulnerabilities to us.",
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Mullvad’s current coordinated disclosure page (updated 2026-09-30) accepts direct email reports and supports PGP encryption. It promises not to pursue legal action against researchers who report vulnerabilities and explicitly states there is no bug bounty.",
+      "id": "Halaman coordinated disclosure Mullvad saat ini (diperbarui 2026-09-30) menerima laporan langsung melalui email dan mendukung enkripsi PGP. Mullvad berjanji tidak menempuh tindakan hukum terhadap peneliti yang melaporkan kerentanan dan secara eksplisit menyatakan tidak memiliki bug bounty."
+    }
+  },
+  {
     "id": "global-multichain",
     "name": "Multichain",
     "country_code": "GLOBAL",
@@ -13400,6 +13669,44 @@
     "notes": {
       "en": "HQ: United States. Netskope publishes a vulnerability disclosure policy for its cloud security products.",
       "id": "Netskope menerbitkan kebijakan pengungkapan kerentanan untuk produk keamanan cloudnya."
+    }
+  },
+  {
+    "id": "global-nexthink",
+    "name": "Nexthink",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.nexthink.com/responsible-disclosure-policy/",
+    "policy_url": "https://www.nexthink.com/responsible-disclosure-policy/",
+    "contact_url": null,
+    "contact_email": "responsible-disclosure@nexthink.com",
+    "securitytxt_url": "https://nexthink.com/en/.well-known/security.txt",
+    "pgp_key_url": "https://www.nexthink.com/security-team.pub",
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN",
+      "FR",
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Nexthink’s public responsible disclosure policy accepts reports through its official disclosure email and provides a PGP key. It publishes a legal safe-harbor commitment; no reward is stated.",
+      "id": "Kebijakan responsible disclosure publik Nexthink menerima laporan melalui email resmi dan menyediakan kunci PGP. Kebijakan menerbitkan komitmen safe harbor hukum; tidak menyebutkan imbalan."
     }
   },
   {
@@ -15036,6 +15343,43 @@
     }
   },
   {
+    "id": "global-panic",
+    "name": "Panic Inc.",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://help.panic.com/general/disclosure/",
+    "policy_url": "https://help.panic.com/general/disclosure/",
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://panic.com/.well-known/security.txt",
+    "pgp_key_url": "https://panic.com/.well-known/panic-public.asc",
+    "hall_of_fame_url": null,
+    "domains": [
+      "panic.com"
+    ],
+    "channels": [
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Panic’s public vulnerability disclosure policy covers its products, services, infrastructure and documentation. Reports are directed through Panic’s own security.txt; the policy provides an explicit safe harbor and says no bounty or reward is currently offered.",
+      "id": "Kebijakan pengungkapan kerentanan publik Panic mencakup produk, layanan, infrastruktur, dan dokumentasi. Laporan diarahkan melalui security.txt milik Panic; kebijakan memberikan safe harbor eksplisit dan menyatakan saat ini tidak ada bug bounty atau imbalan."
+    }
+  },
+  {
     "id": "global-parabol",
     "name": "Parabol",
     "country_code": "GLOBAL",
@@ -15666,6 +16010,44 @@
     }
   },
   {
+    "id": "global-pleo",
+    "name": "Pleo",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.pleo.io/en/vulnerability-disclosure-policy",
+    "policy_url": "https://www.pleo.io/en/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security-vd@pleo.io",
+    "securitytxt_url": "https://www.pleo.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "pleo.io"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "we will not initiate or support legal action against you for accidental, good-faith violations of this policy",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Pleo’s public VDP accepts direct reports at security-vd@pleo.io. Its security.txt lists the policy and an expiry of 2030-12-31; the policy gives an explicit safe harbor and does not state a reward.",
+      "id": "VDP publik Pleo menerima laporan langsung di security-vd@pleo.io. Security.txt mencantumkan kebijakan dan masa berlaku hingga 2030-12-31; kebijakan memberikan safe harbor eksplisit dan tidak menyebutkan imbalan."
+    }
+  },
+  {
     "id": "global-plex",
     "name": "Plex",
     "country_code": "GLOBAL",
@@ -15700,6 +16082,44 @@
     "notes": {
       "en": "HQ: United States. Plex runs a media streaming platform and publishes a support article on reporting security issues.",
       "id": "Plex mengoperasikan platform streaming media dan menerbitkan artikel dukungan tentang pelaporan masalah keamanan."
+    }
+  },
+  {
+    "id": "global-poki",
+    "name": "Poki",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://poki.com/en/c/vulnerability-disclosure-policy",
+    "policy_url": "https://poki.com/en/c/vulnerability-disclosure-policy",
+    "contact_url": null,
+    "contact_email": "security@poki.com",
+    "securitytxt_url": "https://poki.com/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "poki.com"
+    ],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "We will not pursue legal action against individuals who follow the aforementioned guidelines.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Poki’s public disclosure policy accepts reports directly by email, provides an explicit no-legal-action commitment for researchers following its guidelines, and excludes third-party-managed shop.poki.com.",
+      "id": "Kebijakan pengungkapan publik Poki menerima laporan langsung melalui email, memberikan komitmen eksplisit untuk tidak menempuh tindakan hukum bagi peneliti yang mengikuti panduan, dan mengecualikan shop.poki.com yang dikelola pihak ketiga."
     }
   },
   {
@@ -15851,6 +16271,42 @@
     }
   },
   {
+    "id": "global-precisely",
+    "name": "Precisely",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://support.precisely.com/vulnerability-disclosure-program/",
+    "policy_url": "https://support.precisely.com/vulnerability-disclosure-program/",
+    "contact_url": null,
+    "contact_email": "vulnerability.disclosure@precisely.com",
+    "securitytxt_url": "https://precisely.com/.well-known/security.txt",
+    "pgp_key_url": "https://precisely.com/.well-known/public-PGP-key.txt",
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Precisely’s public VDP is published on its official support site and sends reports to vulnerability.disclosure@precisely.com, corroborated by Precisely security.txt. It includes a safe-harbor statement and requests detailed reproducible reports.",
+      "id": "VDP publik Precisely diterbitkan di situs dukungan resminya dan mengarahkan laporan ke vulnerability.disclosure@precisely.com, dikonfirmasi oleh security.txt Precisely. Kebijakan memuat pernyataan safe harbor dan meminta laporan rinci yang dapat direproduksi."
+    }
+  },
+  {
     "id": "global-prezi",
     "name": "Prezi",
     "country_code": "GLOBAL",
@@ -15885,6 +16341,45 @@
     "notes": {
       "en": "HQ: Hungary. Prezi is a presentation software company with a public bug bounty program.",
       "id": "Prezi adalah perusahaan perangkat lunak presentasi asal Hongaria dengan program bug bounty publik."
+    }
+  },
+  {
+    "id": "global-privacy-com",
+    "name": "Privacy.com",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.privacy.com/legal/security",
+    "policy_url": "https://www.privacy.com/legal/security",
+    "contact_url": null,
+    "contact_email": "vdp@privacy.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "api.privacy.com",
+      "demo.privacy.com",
+      "sandbox.privacy.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Extend Safe Harbor for your vulnerability research that is related to this policy.",
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Privacy.com’s public vulnerability disclosure policy accepts reports through its official vdp@privacy.com channel, defines in-scope resources, and extends explicit safe harbor to research under the policy.",
+      "id": "Kebijakan pengungkapan kerentanan publik Privacy.com menerima laporan melalui kanal resmi vdp@privacy.com, menetapkan sumber daya dalam cakupan, dan memberikan safe harbor eksplisit untuk riset sesuai kebijakan."
     }
   },
   {
@@ -17301,6 +17796,47 @@
     }
   },
   {
+    "id": "global-reedsy",
+    "name": "Reedsy",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://reedsy.com/security",
+    "policy_url": "https://reedsy.com/security",
+    "contact_url": null,
+    "contact_email": "security@reedsy.com",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "reedsy.com",
+      "editor.reedsy.com"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "If you follow this policy, we will treat your research as authorized and will not initiate legal action or revoke access solely because you made a good-faith report.",
+    "recognition": [
+      "none"
+    ],
+    "reward": "paid",
+    "reward_details": {
+      "en": "Published reward tiers: $10 (low), $25 (medium), $50 (high), and $100 (critical); final rewards depend on severity, impact, reproducibility, report quality, and whether the issue was previously known.",
+      "id": "Tingkatan imbalan yang dipublikasikan: $10 (rendah), $25 (menengah), $50 (tinggi), dan $100 (kritis); imbalan akhir bergantung pada tingkat keparahan, dampak, reproduktibilitas, kualitas laporan, dan apakah isu sudah diketahui."
+    },
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Reedsy’s public security page accepts reports directly at security@reedsy.com, publishes severity-based monetary reward tiers, and provides explicit safe harbor for good-faith policy-compliant research.",
+      "id": "Halaman keamanan publik Reedsy menerima laporan langsung di security@reedsy.com, menerbitkan tingkatan imbalan uang berdasarkan keparahan, dan memberikan safe harbor eksplisit untuk riset beritikad baik yang mematuhi kebijakan."
+    }
+  },
+  {
     "id": "global-relaso",
     "name": "Relaso",
     "country_code": "GLOBAL",
@@ -18526,6 +19062,42 @@
     }
   },
   {
+    "id": "global-screenly",
+    "name": "Screenly",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.screenly.io/security/vulnerability-disclosure/",
+    "policy_url": "https://www.screenly.io/security/vulnerability-disclosure/",
+    "contact_url": "https://www.screenly.io/security/report-a-vulnerability/",
+    "contact_email": "security-advisory@screenly.io",
+    "securitytxt_url": "https://www.screenly.io/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "Screenly’s active public VDP directs reports to its own email contact and security.txt. The current policy accepts and triages valid reports and states that no bounties are paid for new reports; its former bounty applies only to reports sent before 2026-05-14.",
+      "id": "VDP publik Screenly yang masih aktif mengarahkan laporan ke email miliknya dan security.txt. Kebijakan saat ini menerima dan menilai laporan valid serta menyatakan tidak membayar bounty untuk laporan baru; program bounty lama hanya berlaku untuk laporan sebelum 2026-05-14."
+    }
+  },
+  {
     "id": "global-scroll-com",
     "name": "scroll.com",
     "country_code": "GLOBAL",
@@ -18782,6 +19354,41 @@
     "notes": {
       "en": "HQ: United States. Secure file transfer SaaS with a dedicated bug bounty page.",
       "id": "Layanan SaaS transfer file aman asal Amerika Serikat dengan halaman bug bounty khusus."
+    }
+  },
+  {
+    "id": "global-sendx",
+    "name": "SendX",
+    "country_code": "GLOBAL",
+    "category": "company",
+    "program_type": "active",
+    "official_url": "https://www.sendx.io/security",
+    "policy_url": "https://www.sendx.io/security",
+    "contact_url": null,
+    "contact_email": "security@sendx.io",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "thanks"
+    ],
+    "reward": "discretionary",
+    "reward_details": null,
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "featured_beginner": false,
+    "notes": {
+      "en": "SendX’s public security policy accepts reports directly by email and covers SendX/SendPost services. It provides explicit safe harbor and discretionary, recognition-first rewards for valid in-scope reports.",
+      "id": "Kebijakan keamanan publik SendX menerima laporan langsung melalui email dan mencakup layanan SendX/SendPost. Kebijakan memberikan safe harbor eksplisit serta imbalan diskresioner yang mengutamakan pengakuan untuk laporan valid dalam cakupan."
     }
   },
   {

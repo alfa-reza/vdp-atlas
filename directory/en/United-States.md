@@ -2,7 +2,7 @@
 
 [Back to Home](../../README.md) · [Guide](../../GUIDE.md)
 
-**322 active VDPs/bounties** · **73 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (106)](#subnational-governments-106) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
+**322 active VDPs/bounties** · **72 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (105)](#subnational-governments-105) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
 ## National government (72)
 
@@ -242,7 +242,7 @@
 - [**United States International Trade Commission**](https://www.usitc.gov/vulnerability-disclosure-policy) · `VDP@usitc.gov` · **Safe harbor:** Unknown
   The U.S. International Trade Commission is a federal agency with a vulnerability disclosure policy.
 
-## Subnational governments (106)
+## Subnational governments (105)
 
 - [**Anne Arundel County**](https://www.aacounty.org/oit/vulnerability-disclosure-program) · **Safe harbor:** Explicit · **Recognition:** Thank-you credit · EN
   Open to international researchers. HackerOne credit; wildcard *.aacounty.org scope, federal-template safe harbor; SLA on HackerOne portal needs live check.
@@ -548,7 +548,7 @@
 
   </details>
 
-### Passive reporting channels (60)
+### Passive reporting channels (59)
 
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
@@ -575,8 +575,7 @@
 - [**Hawaii Department of Transportation**](https://hidot.hawaii.gov/security-txt/) (`dotadmin_vulnerabilityresponse@hawaii.gov`, EN) - The published security.txt expired on 2024-12-31 and lists only an email contact.
 - [**Hocking County, Ohio**](https://hocking.oh.gov/.well-known/security.txt) (`pcsupport@hocking.oh.gov`, EN) - The security.txt expired on 2025-05-31 and lists only an email contact.
 - [**Humble, Texas**](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) (EN) - Open to international researchers. Passive reporting channel without explicit testing authorization.
-- [**Indiana Cybersecurity Hub**](https://www.in.gov/cybersecurity/report-a-cyber-incident/) (EN) - Incident-reporting guidance page: counties, municipalities, townships, school corporations and other local entities must report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery.
-- [**Indiana Office of Technology (IOT) / IN-ISAC**](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) (EN) - Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. No public testing invitation or safe harbor statement is published.
+- [**Indiana Office of Technology (IOT) / IN-ISAC**](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) (EN) - Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. The state guidance also directs counties, municipalities, townships, school corporations and other local entities to report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery. No public testing invitation or safe harbor statement is published.
 - [**Iowa Courts**](https://www.iowacourts.gov/.well-known/security.txt) (`it.security@iowacourts.gov`, EN) - security.txt for the Iowa judicial branch site lists it.security@iowacourts.gov expiring 2040-12-31; no public policy page and no testing authorization, so this is a passive-findings channel only.
 - [**Ironwood**](https://ironwoodmi.gov/.well-known/security.txt) (`ironwood@ironwoodmi.gov`, EN) - Open to international researchers. ironwoodmi.gov security.txt; read live before use.
 - [**Kansas Information Security Office (KISO)**](https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting) (EN) - The Kansas Information Security Office publishes an incident reporting page with a report form and a 24/7 phone line (785-296-6069). Under KSA 75-7244, Kansas public entities must report significant cybersecurity incidents within 12 hours of discovery and government contractors within 72 hours (12 hours when state systems are directly impacted). The page is an incident-reporting channel for public entities and contractors; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.

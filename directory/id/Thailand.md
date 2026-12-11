@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **17 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (11)](#pemerintah-daerah-11) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (1)](#universitas--institusi-1)
+**4 VDP & bounty aktif** · **17 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (11)](#pemerintah-daerah-11) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (3)
 
@@ -34,10 +34,13 @@
 - [**Trang City**](https://trangcity.go.th/.well-known/security.txt) (TH) - Kontak Gmail pribadi; temuan pasif saja.
 - [**Uthai Thani City**](https://www.uthaicity.go.th/.well-known/security.txt) (`security@uthaicity.go.th`, TH/EN) - Kebijakan responsible disclosure eksplisit + SLA (kontak pertama 3 hari kerja, perbaikan/roadmap 30 hari); tanpa HoF; minta balasan tertulis.
 
-## Perusahaan & platform (5)
+## Perusahaan & platform (6)
 
 - [**AIS**](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) · `vulnerability@ais.co.th` · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Janji pengakuan samar ("recognize your generosity"); minta pengakuan tertulis; CVD resmi operator terbesar Thailand; pemindai kerentanan eksplisit dilarang; pengujian manual minimal saja; PGP diminta; laporan wajib bernama (tidak anonim)
+
+- [**Funding Societies Thailand Vulnerability Disclosure Program**](https://fundingsocieties.co.th/en-us/vdp) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame, Ucapan terima kasih · EN/TH
+  Funding Societies Thailand menerbitkan VDP publik untuk aset situs web, cloud, dan mobile serta menerima laporan langsung melalui email. Program memberi konfirmasi melalui email dan pengakuan Hall of Fame opsional, tetapi tidak menerbitkan janji safe harbor hukum atau bounty.
 
 - [**SCB Vulnerability Exposure Program**](https://www.scb.co.th/en/about-us/scb-vulnerability-exposure) · **Safe harbor:** Tidak ada · **Imbalan:** Berbayar (nominal tidak dipublikasikan sesuai panduan SCBX Group Bug Bounty) · EN/TH
   Mencakup seluruh produk dan layanan SCB serta komponen pihak ketiga; tidak termasuk phishing, social engineering, keamanan fisik, dan DoS. Laporan melalui formulir pada platform Vulnerability Disclosure Policy. Hanya laporan baru yang valid yang diberi hadiah, dan satu hadiah per kerentanan di seluruh SCBX Group. Tidak ada klausul safe harbor hukum eksplisit atau Hall of Fame publik di halaman tersebut.

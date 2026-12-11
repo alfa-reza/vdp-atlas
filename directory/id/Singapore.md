@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**9 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (2)](#universitas--institusi-2)
+**7 VDP & bounty aktif** · **9 kontak pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (12)](#perusahaan--platform-12)
 
 ## Pemerintah pusat (4)
 
@@ -54,14 +54,6 @@
 - [**NTUC Enterprise**](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) (EN) - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
 - [**Trust Bank Vulnerability Disclosure Policy**](https://trustbank.sg/vulnerability-disclosure-policy) (EN) - VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan.
 - [**UOB Vulnerability Disclosure Programme**](https://www.uob.com.sg/uobgroup/vdp-eg.page) (EN) - VDP tingkat grup yang terbuka bagi nasabah, peneliti, dan mitra. Kebijakan melarang eksploitasi dan pengungkapan publik serta tidak menawarkan imbalan. Formulir laporan berjalan di portal VDP bertenaga YesWeHack pada domain milik UOB sendiri.
-
-## Universitas & institusi (2)
-
-- [**NUS Bug Bounty Challenge**](https://nusit.nus.edu.sg/its/announcements/bug-bounty-challenge-2021/) · **Safe harbor:** Tidak ada · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar (hingga S$3.000 (edisi 2026 via YesWeHack)) · EN
-  Tantangan bug bounty staf dan mahasiswa berkala yang dikelola melalui HackerOne. **Batasan:** khusus mahasiswa dan staf.
-
-- [**SMU InterUni Hacking Challenge**](https://computing.smu.edu.sg/news/2020/sep/30/nus-smu-concludes-first-ever-interuni-hacking-challenge) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · **Imbalan:** Berbayar (hadiah kompetisi per edisi) · EN
-  Tantangan peretasan antar-universitas yang diselenggarakan bersama NUS melalui HackerOne. **Batasan:** khusus mahasiswa dan staf.
 
 ---
 *Dibuat otomatis dari [`data/`](../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

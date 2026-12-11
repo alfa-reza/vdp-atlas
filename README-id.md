@@ -6,7 +6,7 @@
 
 **Bahasa Indonesia** · [English](README.md)
 
-![Total Entri](https://img.shields.io/badge/entri-3063-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1893-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-483-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
+![Total Entri](https://img.shields.io/badge/entri-3077-2563eb) ![VDP Aktif](https://img.shields.io/badge/VDP_aktif-1908-16a34a) ![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-500-0d9488) [![Lisensi: CC BY-SA 4.0](https://img.shields.io/badge/lisensi-CC_BY--SA_4.0-lightgrey.svg)](LICENSE)
 
 </div>
 
@@ -16,7 +16,7 @@
 > **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**
 
 > [!NOTE]
-> Per **2026-12-10**, direktori ini menghimpun **3.063 entri** (**1.893 VDP & bug bounty aktif** dan **1.170 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
+> Per **2026-12-10**, direktori ini menghimpun **3.077 entri** (**1.908 VDP & bug bounty aktif** dan **1.169 kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.
 > **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.
 
 ## Navigasi Cepat
@@ -32,7 +32,7 @@
 
 ## Target Pilihan untuk Pemula
 
-Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**, halaman kebijakannya telah diperiksa saat audit QA, serta menawarkan **apresiasi publik yang terverifikasi**.
+Seluruh **31 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**, halaman kebijakannya telah diperiksa saat audit QA, serta menawarkan **apresiasi publik yang terverifikasi**.
 
 | Program | Negara | Bentuk Apresiasi | Bahasa |
 |---|---|---|---|
@@ -67,7 +67,6 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [**Treebo Hotels**](https://www.treebo.com) | [India](directory/id/India.md) | Ucapan terima kasih | EN |
 | [**Verisure Perú**](https://www.verisure.pe/responsible-disclosure-policy) | [Peru](directory/id/Peru.md) | Ucapan terima kasih | ES |
 | [**VF Empire Corp Ltd**](https://vfempire.com/legal/security-policy) | [Malta](directory/id/Malta.md) | Ucapan terima kasih | EN/MT/DE |
-| [**Wave Mobile Money Responsible Disclosure**](https://wave.com) | [Senegal](directory/id/Senegal.md) | Ucapan terima kasih | EN/FR |
 
 ## Jelajahi per Negara
 
@@ -76,8 +75,8 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | Negara / Cakupan | VDP & Bounty Aktif | Kontak Pasif |
 |---|---:|---:|
 | [Indonesia](directory/id/Indonesia.md) | 88 | 239 |
-| [Program Global & Lintas Negara](directory/id/global.md) | 625 | 26 |
-| [Amerika Serikat](directory/id/United-States.md) | 322 | 73 |
+| [Program Global & Lintas Negara](directory/id/global.md) | 641 | 26 |
+| [Amerika Serikat](directory/id/United-States.md) | 322 | 72 |
 | [Belanda](directory/id/Netherlands.md) | 163 | 13 |
 | [Inggris](directory/id/United-Kingdom.md) | 91 | 36 |
 | [India](directory/id/India.md) | 68 | 22 |
@@ -93,7 +92,7 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 |---|---:|---:|
 | [Afrika Selatan](directory/id/South-Africa.md) | 15 | 10 |
 | [Aljazair](directory/id/Algeria.md) | 1 | 5 |
-| [Amerika Serikat](directory/id/United-States.md) | 322 | 73 |
+| [Amerika Serikat](directory/id/United-States.md) | 322 | 72 |
 | [Andorra](directory/id/Andorra.md) | 1 | 1 |
 | [Arab Saudi](directory/id/Saudi-Arabia.md) | 10 | 10 |
 | [Argentina](directory/id/Argentina.md) | 6 | 16 |
@@ -149,7 +148,7 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Madagascar](directory/id/Madagascar.md) | 1 | 0 |
 | [Makedonia Utara](directory/id/North-Macedonia.md) | 1 | 1 |
 | [Maladewa](directory/id/Maldives.md) | 1 | 2 |
-| [Malaysia](directory/id/Malaysia.md) | 7 | 12 |
+| [Malaysia](directory/id/Malaysia.md) | 8 | 12 |
 | [Malta](directory/id/Malta.md) | 3 | 0 |
 | [Maroko](directory/id/Morocco.md) | 9 | 12 |
 | [Mauritius](directory/id/Mauritius.md) | 2 | 0 |
@@ -175,9 +174,9 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Rusia](directory/id/Russia.md) | 1 | 0 |
 | [Rwanda](directory/id/Rwanda.md) | 1 | 2 |
 | [Selandia Baru](directory/id/New-Zealand.md) | 13 | 10 |
-| [Senegal](directory/id/Senegal.md) | 3 | 5 |
+| [Senegal](directory/id/Senegal.md) | 2 | 5 |
 | [Serbia](directory/id/Serbia.md) | 2 | 1 |
-| [Singapura](directory/id/Singapore.md) | 9 | 9 |
+| [Singapura](directory/id/Singapore.md) | 7 | 9 |
 | [Siprus](directory/id/Cyprus.md) | 1 | 2 |
 | [Slovenia](directory/id/Slovenia.md) | 1 | 1 |
 | [Slowakia](directory/id/Slovakia.md) | 1 | 2 |
@@ -189,7 +188,7 @@ Seluruh **32 program** di bawah ini memiliki **jaminan *safe harbor* tertulis**,
 | [Swiss](directory/id/Switzerland.md) | 17 | 13 |
 | [Taiwan](directory/id/Taiwan.md) | 9 | 7 |
 | [Tanzania](directory/id/Tanzania.md) | 1 | 3 |
-| [Thailand](directory/id/Thailand.md) | 3 | 17 |
+| [Thailand](directory/id/Thailand.md) | 4 | 17 |
 | [Tiongkok](directory/id/China.md) | 5 | 4 |
 | [Tunisia](directory/id/Tunisia.md) | 6 | 8 |
 | [Turki](directory/id/Turkey.md) | 8 | 5 |

@@ -2,7 +2,7 @@
 
 [Kembali ke Beranda](../../README-id.md) · [Panduan](../../GUIDE-id.md)
 
-**3 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (1)](#universitas--institusi-1)
+**2 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
 
 ## Pemerintah pusat (2)
 
@@ -14,21 +14,13 @@
 - [**Senegal Customs (Douanes) security.txt**](https://douanes.sn/.well-known/security.txt) (FR/EN) - Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit.
 - [**SNCSIRT**](https://stcc-ssi.sn/sncert/) (FR) - CSIRT nasional (DCSSI); email kontak tidak tercantum di halaman; halaman resmi perlu diverifikasi langsung di browser.
 
-## Perusahaan & platform (5)
+## Perusahaan & platform (4)
 
 - [**221 / Orvene Labs**](https://221.orvlabs.com/en/securite) · **Safe harbor:** Tidak ada · **Pengakuan:** Ucapan terima kasih · EN
   Kredit di release notes atas permintaan; gateway pembayaran; mode test peneliti wajib (sk_221_pay_test_); mulai dari pasif/mode test saja.
 
 - [**Digiropay**](https://www.digiropay.com/securite) · **Safe harbor:** Parsial · FR
   Platform pembayaran kreator; laporan beritikad baik tidak dituntut; kompetisi sangat rendah.
-
-- [**Wave Mobile Money Responsible Disclosure**](https://wave.com) · `security@wave.com` · **Safe harbor:** Eksplisit · EN/FR
-  Perusahaan uang elektronik yang berkantor pusat di Dakar. Menerbitkan security.txt sesuai RFC 9116 dan kebijakan Responsible Disclosure yang mengizinkan riset dengan itikad baik dalam cakupan tertentu (wave.com, aplikasi web, aplikasi seluler dan merchant); laporan dikirim ke security@wave.com. Tidak disebutkan adanya hadiah atau hall of fame. Tanggal Expires pada security.txt (2026-01-01) sudah lewat, tetapi halaman pengungkapan masih aktif.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this statement during your security research, we will consider your research to be authorized, and Wave agrees not to pursue or support any legal action related to your research."
-
-  </details>
 
 ### Kontak pelaporan pasif (2)
 

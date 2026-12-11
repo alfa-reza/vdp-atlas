@@ -259,44 +259,5 @@
       "en": "no recognition promised; national CSIRT (DCSSI); contact email not listed on page; official page requires direct browser verification; passive-findings channel",
       "id": "tanpa pengakuan yang dijanjikan; CSIRT nasional (DCSSI); email kontak tidak tercantum di halaman; halaman resmi perlu diverifikasi langsung di browser; kanal temuan pasif"
     }
-  },
-  {
-    "id": "sn-wave-mobile-money",
-    "name": "Wave Mobile Money Responsible Disclosure",
-    "country_code": "SN",
-    "category": "company",
-    "official_url": "https://wave.com",
-    "policy_url": "https://www.wave.com/en/security/responsible_disclosure/index.html",
-    "contact_url": null,
-    "contact_email": "security@wave.com",
-    "securitytxt_url": "https://wave.com/.well-known/security.txt",
-    "pgp_key_url": "https://www.wave.com/security/wave.pgp.txt",
-    "hall_of_fame_url": null,
-    "domains": [
-      "wave.com"
-    ],
-    "channels": [
-      "security_txt",
-      "email"
-    ],
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "If you make a good faith effort to comply with this statement during your security research, we will consider your research to be authorized, and Wave agrees not to pursue or support any legal action related to your research.",
-    "recognition": [
-      "none"
-    ],
-    "reward": "none",
-    "reward_details": null,
-    "languages": [
-      "EN",
-      "FR"
-    ],
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": {
-      "en": "Dakar-headquartered mobile money company. Publishes an RFC 9116 security.txt and a Responsible Disclosure policy authorizing good-faith research within a defined scope (wave.com, web apps, mobile and merchant apps); reports go to security@wave.com. No rewards or hall of fame are mentioned. The security.txt Expires date (2026-01-01) has passed, but the disclosure page is still live.",
-      "id": "Perusahaan uang elektronik yang berkantor pusat di Dakar. Menerbitkan security.txt sesuai RFC 9116 dan kebijakan Responsible Disclosure yang mengizinkan riset dengan itikad baik dalam cakupan tertentu (wave.com, aplikasi web, aplikasi seluler dan merchant); laporan dikirim ke security@wave.com. Tidak disebutkan adanya hadiah atau hall of fame. Tanggal Expires pada security.txt (2026-01-01) sudah lewat, tetapi halaman pengungkapan masih aktif."
-    },
-    "program_type": "active"
   }
 ]
