@@ -1,0 +1,17 @@
+# Source of truth: JSON in data/ is hand-written and reviewed in PRs.
+# Keep normal diffs for JSON, normalize line endings, and make JSON
+# detectable so it is counted in GitHub language stats (JSON is type
+# "data" in Linguist and is excluded by default; Python is counted
+# automatically as a "programming" language).
+*.json text eol=lf linguist-detectable
+
+# Auto-generated from JSON by scripts/build.py (CI rebuilds and
+# auto-commits these on push to main; see .github/workflows/validate.yml).
+# Marking them linguist-generated collapses their diffs and excludes
+# them from language stats. Manual markdown (GUIDE, CONTRIBUTING, ...)
+# is intentionally not matched.
+/README.md linguist-generated=true
+/README-id.md linguist-generated=true
+directory/*.md linguist-generated=true
+directory/en/*.md linguist-generated=true
+directory/id/*.md linguist-generated=true
