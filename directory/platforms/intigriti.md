@@ -39,10 +39,10 @@
 | [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) | NL | unknown | up to 2,200 EUR | unknown | 4 | open |
 | [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) | BE | unknown | up to 15,000 EUR | unknown | 19 | open |
 | [DHL Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail) | DE | unknown | VDP | unknown | 7 | open |
-| [DIGI Responsible Disclosure Program](https://www.intigriti.com/programs/digi/digi-vdp/detail) | BE | unknown | VDP | unknown | 7 | open |
+| [DIGI Responsible Disclosure Program](https://www.intigriti.com/programs/digi/digi-vdp/detail) | GLOBAL | unknown | VDP | unknown | 7 | open |
 | [DigitalOcean](https://www.intigriti.com/programs/digitalocean/digitalocean/detail) | GLOBAL | unknown | up to 10,000 USD | unknown | 16 | open |
 | [Donorbox Vulnerability Disclosure Project](https://www.intigriti.com/programs/donorbox/donorboxvdp/detail) | GLOBAL | unknown | VDP | unknown | 7 | open |
-| [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) | BE | unknown | up to 500 EUR | unknown | 3 | open |
+| [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) | GLOBAL | unknown | up to 500 EUR | unknown | 3 | open |
 | [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail) | NL | unknown | VDP | unknown | 2 | open |
 | [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) | GLOBAL | unknown | up to 10,000 USD | unknown | 26 | open |
 | [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail) | GLOBAL | unknown | VDP | unknown | 1 | open |

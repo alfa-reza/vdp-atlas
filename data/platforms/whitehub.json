@@ -1,6 +1,6 @@
 {
   "platform": "whitehub",
-  "synced_at": "2026-12-11",
+  "synced_at": "2026-12-12",
   "programs": [
     {
       "id": "wh-cystack",
@@ -35,7 +35,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
+      "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true
@@ -92,7 +92,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
+      "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true
@@ -149,7 +149,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
+      "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": true

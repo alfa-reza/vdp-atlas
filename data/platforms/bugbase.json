@@ -1,6 +1,6 @@
 {
   "platform": "bugbase",
-  "synced_at": "2026-12-11",
+  "synced_at": "2026-12-12",
   "programs": [
     {
       "id": "bb-airmeet",
@@ -17,7 +17,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 0,
-      "scope_out_count": 6,
+      "scope_out_count": 5,
       "submission_state": "open",
       "managed": false
     },
@@ -45,7 +45,7 @@
       "platform": "bugbase",
       "name": "boAt Lifestyle",
       "program_url": "https://bugbase.ai/programs/boat-lifestyle",
-      "website": "https://support.boat-lifestyle.com",
+      "website": "https://boat-lifestyle.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -54,8 +54,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 10,
-      "scope_out_count": 20,
+      "scope_in_count": 1,
+      "scope_out_count": 15,
       "submission_state": "open",
       "managed": true
     },
@@ -73,8 +73,8 @@
       "reward_max": 500,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 12,
-      "scope_out_count": 0,
+      "scope_in_count": 4,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": true
     },
@@ -92,8 +92,8 @@
       "reward_max": 10000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 2,
       "submission_state": "open",
       "managed": false
     },
@@ -111,8 +111,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_in_count": 0,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
     },
@@ -131,7 +131,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 0,
-      "scope_out_count": 2,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
     },
@@ -149,8 +149,8 @@
       "reward_max": 3000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 54,
+      "scope_in_count": 0,
+      "scope_out_count": 49,
       "submission_state": "open",
       "managed": false
     },
@@ -169,7 +169,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 0,
-      "scope_out_count": 2,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
     },
@@ -206,8 +206,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 0,
+      "scope_out_count": 4,
       "submission_state": "open",
       "managed": true
     },
@@ -225,8 +225,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 0,
+      "scope_out_count": 3,
       "submission_state": "open",
       "managed": false
     },
@@ -245,7 +245,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 4,
+      "scope_out_count": 3,
       "submission_state": "open",
       "managed": false
     },
@@ -283,7 +283,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 0,
-      "scope_out_count": 3,
+      "scope_out_count": 2,
       "submission_state": "open",
       "managed": false
     },
@@ -301,7 +301,7 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
+      "scope_in_count": 2,
       "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
@@ -320,8 +320,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_in_count": 0,
+      "scope_out_count": 2,
       "submission_state": "open",
       "managed": false
     },
@@ -340,7 +340,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 0,
-      "scope_out_count": 2,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": true
     },
@@ -358,8 +358,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 2,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
     },
@@ -378,7 +378,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 0,
-      "scope_out_count": 2,
+      "scope_out_count": 1,
       "submission_state": "open",
       "managed": false
     }

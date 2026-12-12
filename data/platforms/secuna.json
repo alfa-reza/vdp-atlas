@@ -1,6 +1,6 @@
 {
   "platform": "secuna",
-  "synced_at": "2026-12-11",
+  "synced_at": "2026-12-12",
   "programs": [
     {
       "id": "sec-012de047",
@@ -45,8 +45,8 @@
       "platform": "secuna",
       "name": "Coins.ph Bug Bounty",
       "program_url": "https://platform.secuna.io/programs/2e0268bb-33c6-4fca-968c-06eec165e372",
-      "website": "https://coins.ph",
-      "country_code": "PH",
+      "website": null,
+      "country_code": "GLOBAL",
       "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": true,
@@ -54,7 +54,7 @@
       "reward_max": 5000,
       "reward_currency": "USD",
       "safe_harbor": "stated",
-      "scope_in_count": 2,
+      "scope_in_count": 0,
       "scope_out_count": 0,
       "submission_state": "open",
       "managed": false
