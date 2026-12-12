@@ -1,0 +1,92 @@
+version: 2.1
+
+commands:
+  sync-mirror:
+    description: "Sync repository snapshot to a remote mirror with a daily commit"
+    parameters:
+      target_name:
+        type: string
+      repo_url_template:
+        type: string
+        description: "Git remote URL (may reference environment variables)"
+      token_var:
+        type: string
+        description: "Name of the environment variable holding the auth token"
+      git_user_name:
+        type: string
+      git_user_email:
+        type: string
+    steps:
+      - checkout
+      - run:
+          name: Sync snapshot to << parameters.target_name >>
+          command: |
+            set -euo pipefail
+
+            TOKEN_VALUE="${<< parameters.token_var >>:-}"
+            if [ -z "$TOKEN_VALUE" ]; then
+              echo "ERROR: Environment variable << parameters.token_var >> is not set in CircleCI Project Settings or Context."
+              exit 1
+            fi
+
+            LAST_GH_SHA=$(git rev-parse --short HEAD)
+            SYNC_DATE=$(TZ='Asia/Jakarta' date '+%d-%m-%Y')
+            COMMIT_MSG="sync github ${SYNC_DATE} - ${LAST_GH_SHA}"
+
+            TARGET_DIR="/tmp/mirror-target"
+            rm -rf "$TARGET_DIR"
+
+            REMOTE_URL="<< parameters.repo_url_template >>"
+            if git clone --depth 1 --branch main "$REMOTE_URL" "$TARGET_DIR" 2>/dev/null; then
+              echo "Cloned existing main branch from << parameters.target_name >>."
+            else
+              echo "<< parameters.target_name >> main branch not found, initializing new repo."
+              git init -b main "$TARGET_DIR"
+              git -C "$TARGET_DIR" remote add origin "$REMOTE_URL"
+            fi
+
+            # Sync working tree with source repo (including deleted files)
+            find "$TARGET_DIR" -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+            tar --exclude='.git' -cf - . | tar -C "$TARGET_DIR" -xf -
+
+            # Commit (always commit even if there are no file changes)
+            git -C "$TARGET_DIR" config user.name "<< parameters.git_user_name >>"
+            git -C "$TARGET_DIR" config user.email "<< parameters.git_user_email >>"
+            git -C "$TARGET_DIR" add -A
+            git -C "$TARGET_DIR" commit --allow-empty -m "$COMMIT_MSG"
+            git -C "$TARGET_DIR" push -u origin main
+
+jobs:
+  mirror-gitlab:
+    docker:
+      - image: cimg/base:current
+    resource_class: small
+    steps:
+      - sync-mirror:
+          target_name: "GitLab"
+          repo_url_template: 'https://oauth2:${GITLAB_TOKEN}@gitlab.com/alfa-reza/vdp-atlas.git'
+          token_var: "GITLAB_TOKEN"
+          git_user_name: "github-mirror-bot"
+          git_user_email: "github-mirror-bot@users.noreply.gitlab.com"
+
+  mirror-codeberg:
+    docker:
+      - image: cimg/base:current
+    resource_class: small
+    steps:
+      - sync-mirror:
+          target_name: "Codeberg"
+          repo_url_template: 'https://alfa-reza:${CODEBERG_TOKEN}@codeberg.org/alfa-reza/vdp-atlas.git'
+          token_var: "CODEBERG_TOKEN"
+          git_user_name: "Faturahman Alfareza"
+          git_user_email: "alfareza.dv@gmail.com"
+
+workflows:
+  mirror:
+    when:
+      or:
+        - equal: [ schedule, << pipeline.trigger.type >> ]
+        - equal: [ api, << pipeline.trigger.type >> ]
+    jobs:
+      - mirror-gitlab
+      - mirror-codeberg
