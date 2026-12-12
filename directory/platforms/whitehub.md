@@ -5,16 +5,16 @@
 > [!NOTE]
 > **8 public programs** synced from WhiteHub (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
-| Program | Country | Type | Reward | Safe harbor | In-scope | State |
-|---|---|---|---|---|---:|---|
-| [Android-ZBLibrary](https://whitehub.net/programs/zblibrary) | VN | unknown | VDP | unknown | 1 | open |
-| [CyStack](https://whitehub.net/programs/cystack) | VN | unknown | up to 100 USD | unknown | 4 | open |
-| [Farm](https://whitehub.net/programs/farm) | VN | unknown | VDP | unknown | 1 | open |
-| [Hackme](https://whitehub.net/programs/hackme) | VN | unknown | VDP | unknown | 0 | open |
-| [Locker Password Manager](https://whitehub.net/programs/locker) | VN | unknown | up to 100 USD | unknown | 1 | open |
-| [NukeViet](https://whitehub.net/programs/nukeviet) | VN | unknown | VDP | unknown | 1 | open |
-| [One Mount Group](https://whitehub.net/programs/one-mount) | VN | unknown | up to 20,000,000 VND | unknown | 0 | open |
-| [Vulnerability Disclosure](https://whitehub.net/programs/vdp) | VN | unknown | VDP | unknown | 0 | open |
+| Program | Country | Type | Reward | In-scope | State |
+|---|---|---|---|---:|---|
+| [Android-ZBLibrary](https://whitehub.net/programs/zblibrary) | VN | unknown | VDP | 1 | open |
+| [CyStack](https://whitehub.net/programs/cystack) | VN | unknown | up to 100 USD | 4 | open |
+| [Farm](https://whitehub.net/programs/farm) | VN | unknown | VDP | 1 | open |
+| [Hackme](https://whitehub.net/programs/hackme) | VN | unknown | VDP | 0 | open |
+| [Locker Password Manager](https://whitehub.net/programs/locker) | VN | unknown | up to 100 USD | 1 | open |
+| [NukeViet](https://whitehub.net/programs/nukeviet) | VN | unknown | VDP | 1 | open |
+| [One Mount Group](https://whitehub.net/programs/one-mount) | VN | unknown | up to 20,000,000 VND | 0 | open |
+| [Vulnerability Disclosure](https://whitehub.net/programs/vdp) | VN | unknown | VDP | 0 | open |
 
 ---
 *Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*

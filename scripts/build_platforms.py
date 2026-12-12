@@ -73,15 +73,15 @@ def _render_hosted_page(name: str, entries: list, synced_at: str) -> list[str]:
         "",
         f"> [!NOTE]\n> **{len(entries)} public programs** synced from {name} (last synced `{synced_at}`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.",
         "",
-        "| Program | Country | Type | Reward | Safe harbor | In-scope | State |",
-        "|---|---|---|---|---|---:|---|",
+        "| Program | Country | Type | Reward | In-scope | State |",
+        "|---|---|---|---|---:|---|",
     ]
     for e in entries:
         sc_in = e.get("scope_in_count")
         sc_cell = "-" if sc_in is None else str(sc_in)
         state = e.get("submission_state") or "unknown"
         lines.append(
-            f"| [{_esc_cell(e['name'])}]({e['program_url']}) | {_esc_cell(e['country_code'])} | {_esc_cell(e.get('org_type', 'unknown'))} | {_esc_cell(_reward(e))} | {_esc_cell(e['safe_harbor'])} | {sc_cell} | {_esc_cell(state)} |"
+            f"| [{_esc_cell(e['name'])}]({e['program_url']}) | {_esc_cell(e['country_code'])} | {_esc_cell(e.get('org_type', 'unknown'))} | {_esc_cell(_reward(e))} | {sc_cell} | {_esc_cell(state)} |"
         )
     return lines
 
