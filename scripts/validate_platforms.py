@@ -12,8 +12,10 @@ import re
 import sys
 
 PLATFORMS = {
-    "hackerone", "bugcrowd", "intigriti", "yeswehack", "immunefi",
-    "bugbountych", "gobugfree", "whitehub", "bugbase", "redstorm", "secuna",
+    "hackerone-hosted", "hackerone-external", "bugcrowd", "intigriti",
+    "yeswehack", "immunefi", "bugbountych", "gobugfree", "whitehub",
+    "bugbase", "hackenproof", "bugbop", "standoff365", "issuehunt",
+    "redstorm", "secuna",
 }
 SAFE_HARBOR = {"stated", "partial", "unknown"}
 COUNTRY_BASIS = {"domain", "platform"}
@@ -87,9 +89,13 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
                 errors.append(f"{where}: empty name")
             if not URL_RE.match(str(e.get("program_url", ""))):
                 errors.append(f"{where}: bad program_url")
-            web = e.get("website")
-            if web is not None and not URL_RE.match(str(web)):
-                errors.append(f"{where}: bad website")
+            for url_field in ("website", "policy_url", "disclosure_url"):
+                uval = e.get(url_field)
+                if uval is not None and not URL_RE.match(str(uval)):
+                    errors.append(f"{where}: bad {url_field}")
+            email = e.get("contact_email")
+            if email is not None and (not isinstance(email, str) or not email.strip()):
+                errors.append(f"{where}: bad contact_email")
             cc = str(e.get("country_code", ""))
             if cc not in valid_countries:
                 errors.append(f"{where}: invalid country_code {cc!r}")
@@ -99,15 +105,18 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
                 errors.append(f"{where}: bad org_type")
             if e.get("safe_harbor") not in SAFE_HARBOR:
                 errors.append(f"{where}: bad safe_harbor")
-            if e.get("submission_state") not in SUBMISSION_STATE:
+            sub_state = e.get("submission_state")
+            if sub_state is not None and sub_state not in SUBMISSION_STATE:
                 errors.append(f"{where}: bad submission_state")
-            for field in ("offers_bounties", "managed"):
-                if not isinstance(e.get(field), bool):
-                    errors.append(f"{where}: {field} must be boolean")
+            offers = e.get("offers_bounties")
+            if offers is not None and not isinstance(offers, bool):
+                errors.append(f"{where}: offers_bounties must be boolean or null")
+            if not isinstance(e.get("managed"), bool):
+                errors.append(f"{where}: managed must be boolean")
             for field in ("scope_in_count", "scope_out_count"):
                 v = e.get(field)
-                if type(v) is not int or v < 0:
-                    errors.append(f"{where}: {field} must be non-negative integer")
+                if v is not None and (type(v) is not int or v < 0):
+                    errors.append(f"{where}: {field} must be non-negative integer or null")
             for field in ("reward_min", "reward_max"):
                 v = e.get(field)
                 if v is not None and (isinstance(v, bool) or not isinstance(v, (int, float))):

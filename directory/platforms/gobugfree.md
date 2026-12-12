@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **28 public programs** synced from GoBugFree (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, and safe harbor directly on the platform before testing.
+> **28 public programs** synced from GoBugFree (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | Safe harbor | In-scope | State |
 |---|---|---|---|---|---:|---|

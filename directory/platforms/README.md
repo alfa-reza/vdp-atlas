@@ -3,7 +3,9 @@
 [Back to Home](../../README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **1405 public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md).
+> **1552 public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md).
+
+## Hosted Platforms
 
 | Platform | Programs | Last synced |
 |---|---:|---|
@@ -11,10 +13,19 @@
 | [Bug Bounty CH (SignalFisher)](bugbountych.md) | 45 | `2026-12-11` |
 | [Bugcrowd](bugcrowd.md) | 505 | `2026-12-11` |
 | [GoBugFree](gobugfree.md) | 28 | `2026-12-11` |
-| [HackerOne](hackerone.md) | 447 | `2026-12-12` |
+| [HackerOne (Hosted)](hackerone-hosted.md) | 594 | `2026-12-12` |
 | [Immunefi](immunefi.md) | 155 | `2026-12-12` |
 | [Intigriti](intigriti.md) | 143 | `2026-12-12` |
 | [RedStorm](redstorm.md) | 2 | `2026-12-11` |
 | [Secuna](secuna.md) | 4 | `2026-12-11` |
 | [WhiteHub](whitehub.md) | 8 | `2026-12-11` |
 | [YesWeHack](yeswehack.md) | 48 | `2026-12-12` |
+
+## External Directories (Unverified References)
+
+> [!WARNING]
+> External Directory lists **5583 program and security-contact references** collected automatically from third-party directories. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the self-hosted directory or other platforms.
+
+| Directory | Reference entries | Last synced |
+|---|---:|---|
+| [HackerOne (External Directory)](hackerone-external.md) | 5583 | `2026-12-12` |

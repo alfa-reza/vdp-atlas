@@ -9,4 +9,4 @@ This directory holds automated platform listings synced daily from [`vdp-atlas-s
 
 ## Schema Notes
 
-Each `<platform>.json` file is validated against [`schema/platforms.schema.json`](../../schema/platforms.schema.json) and stores compact metadata only (`country_code`, `org_type`, reward summary, `scope_in_count`, `scope_out_count`, and `submission_state`) so researchers can inspect full details directly on the platform page.
+Each `<platform>.json` file is validated against [`schema/platforms.schema.json`](../../schema/platforms.schema.json) and stores compact discovery metadata only (`country_code`, `org_type`, reward summary, `scope_in_count`, `scope_out_count`, `submission_state`, and optional external reference links when available) so researchers can inspect full details directly on the official source. Hosted platform datasets (`hackerone-hosted.json`, etc.) and external directory references (`hackerone-external.json`) are kept in separate files and displayed separately under [`directory/platforms/`](../../directory/platforms/README.md).
