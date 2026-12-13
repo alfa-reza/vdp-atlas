@@ -6628,8 +6628,8 @@
       "reward_max": 15000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 55,
-      "scope_out_count": 3,
+      "scope_in_count": 54,
+      "scope_out_count": 6,
       "submission_state": "open",
       "managed": true
     },
