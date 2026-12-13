@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -43,7 +51,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [FSSAI (Food Safety and Standards Authority of India)](https://fssai.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [FSSAI (Food Safety and Standards Authority of India)](https://fssai.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,7 +62,7 @@
   - security.txt (RFC 9116) institusional milik Food Safety and Standards Authority of India dengan kontak keamanan (cito@fssai.gov.in). Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan.
 
   </details>
-- [National Cyber Crime Reporting Portal (cybercrime.gov.in)](https://www.cybercrime.gov.in/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [National Cyber Crime Reporting Portal (cybercrime.gov.in)](https://www.cybercrime.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -65,7 +73,7 @@
   - Central government portal operated by the Ministry of Home Affairs for reporting cybercrime incidents/complaints; citizen-facing incident reporting intake, not an authorised-testing program. Does not invite good-faith security testing and has no safe-harbor statement on the page verified.
 
   </details>
-- [OpenForge](https://openforge.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [OpenForge](https://openforge.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -90,7 +98,7 @@
 
   </details>
 
-- [SBTE Bihar](https://sbte.bihar.gov.in/.well-known/security.txt) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [SBTE Bihar](https://sbte.bihar.gov.in/.well-known/security.txt) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -107,7 +115,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-Kerala (CERT-K)](https://www.eitd.kerala.gov.in/en/cert-k/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [CERT-Kerala (CERT-K)](https://www.eitd.kerala.gov.in/en/cert-k/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -118,7 +126,7 @@
   - CERT negara bagian Kerala, berdiri Mei 2010 di bawah Departemen Elektronika & TI. Nomor kontak bagian E&IT dan secy.itd@kerala.gov.in. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah; ini kanal respons/pelaporan insiden.
 
   </details>
-- [CSIRT Tamil Nadu (CSIRT TN)](https://csirt.tn.gov.in/index.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [CSIRT Tamil Nadu (CSIRT TN)](https://csirt.tn.gov.in/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -129,7 +137,7 @@
   - CSIRT negara bagian Tamil Nadu dengan pelaporan insiden ke info.csatn@tn.gov.in dan nomor telepon yang dipublikasikan. Formulir pelaporan kerentanan tersedia di https://csirt.tn.gov.in/documents/csirt_vulnerability_form.pdf. Tidak ditemukan safe harbor, Hall of Fame, atau hadiah publik. Entri Tamil Nadu lain (TTFC) sudah ada di direktori.
 
   </details>
-- [Government of Haryana (haryana.gov.in)](https://haryana.gov.in/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Government of Haryana (haryana.gov.in)](https://haryana.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -139,7 +147,7 @@
   - Subnational state government portal with robots.txt reachable (301 www->non-www). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
 
   </details>
-- [Government of Jharkhand (Jharkhand portal)](https://jharkhand.gov.in/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Government of Jharkhand (Jharkhand portal)](https://jharkhand.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -149,7 +157,7 @@
   - Subnational state government portal with a reachable robots.txt but no verified security.txt or disclosure policy page openable server-side; flagged passive as an incidental-contact category placeholder pending a real verified intake path.
 
   </details>
-- [Government of Meghalaya (meghalaya.gov.in)](https://meghalaya.gov.in/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Government of Meghalaya (meghalaya.gov.in)](https://meghalaya.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -159,7 +167,7 @@
   - Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
 
   </details>
-- [Government of Nagaland (nagaland.gov.in)](https://nagaland.gov.in/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Government of Nagaland (nagaland.gov.in)](https://nagaland.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -169,7 +177,7 @@
   - Subnational state government portal with robots.txt reachable (200). No verified security.txt or disclosure intake page openable server-side; flagged passive as incidental-contact placeholder pending a real verified intake path.
 
   </details>
-- [MJP - Maharashtra Jeevan Pradhikaran](https://mjp.maharashtra.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [MJP - Maharashtra Jeevan Pradhikaran](https://mjp.maharashtra.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -180,7 +188,7 @@
   - security.txt kedaluwarsa 2023; kanal temuan pasif saja; bila sudah memegang temuan pasif, satu laporan sopan dapat mengonfirmasi apakah mailbox masih dipantau; jangan mem-probe atau menguji target.
 
   </details>
-- [MP-CERT (Madhya Pradesh Computer Emergency Response Team)](https://cert.mp.gov.in/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [MP-CERT (Madhya Pradesh Computer Emergency Response Team)](https://cert.mp.gov.in/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -192,7 +200,7 @@
   - CERT negara bagian Madhya Pradesh di bawah Departemen Sains dan Teknologi; halaman kontak mencantumkan mpcert@cert.mp.gov.in untuk pelaporan insiden. Tidak ada ketentuan VDP, safe harbor, hall of fame, atau hadiah yang dipublikasikan.
 
   </details>
-- [NIIS Nagaland (Department of Information & Public Relations)](https://niisnagaland.in/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [NIIS Nagaland (Department of Information & Public Relations)](https://niisnagaland.in/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -203,7 +211,7 @@
   - Kebijakan keamanan platform Departemen Informasi dan Humas Nagaland; meminta peneliti melaporkan celah ke support@niisnagaland.in dan tidak mengungkapkannya ke publik sebelum diperbaiki. Tidak ada safe harbor, hall of fame, atau hadiah.
 
   </details>
-- [State Common Entrance Test Cell, Government of Maharashtra](https://cet.maharashtra.gov.in/security-policy/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [State Common Entrance Test Cell, Government of Maharashtra](https://cet.maharashtra.gov.in/security-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -214,7 +222,7 @@
   - Kebijakan keamanan State Common Entrance Test Cell, Pemerintah Maharashtra; meminta kerentanan dilaporkan ke cetcell@mahacet.org dengan subjek 'Website security'. Pengujian tanpa izin dilarang; tidak ada safe harbor, hall of fame, atau hadiah.
 
   </details>
-- [TTFC - Tamil Nadu](https://ttfc.tn.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [TTFC - Tamil Nadu](https://ttfc.tn.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -225,7 +233,7 @@
   - Kontak vendor info@q-tether.com; identitas entitas belum terkonfirmasi; verifikasi live; temuan pasif saja.
 
   </details>
-- [Ulhasnagar Municipal Corporation](https://library.umc.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Ulhasnagar Municipal Corporation](https://library.umc.gov.in/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -238,7 +246,7 @@
 
 ## Perusahaan & platform (69)
 
-- [Apna](https://apna.co/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Apna](https://apna.co/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -274,7 +282,7 @@
 
   </details>
 
-- [BrowserStack](https://www.browserstack.com/vulnerability-disclosure-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pengiriman laporan melalui program HackerOne BrowserStack; peneliti terlebih dahulu mengirim ringkasan ke security@browserstack.com untuk menerima undangan. Kebijakannya sendiri diterbitkan di browserstack.com.
+- [BrowserStack](https://www.browserstack.com/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengiriman laporan melalui program HackerOne BrowserStack; peneliti terlebih dahulu mengirim ringkasan ke security@browserstack.com untuk menerima undangan. Kebijakannya sendiri diterbitkan di browserstack.com.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -289,7 +297,7 @@
 
   </details>
 
-- [BYJU'S](https://byjus.com/reporting-issues-on-byjus-website/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [BYJU'S](https://byjus.com/reporting-issues-on-byjus-website/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -315,7 +323,7 @@
 
   </details>
 
-- [CognoShift Sanad](https://www.cognoshift.in/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [CognoShift Sanad](https://www.cognoshift.in/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -330,7 +338,7 @@
 
   </details>
 
-- [CoinSwitch](https://coinswitch.co/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [CoinSwitch](https://coinswitch.co/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -345,7 +353,7 @@
 
   </details>
 
-- [cult.fit (Curefit Healthcare)](https://www.cult.fit/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [cult.fit (Curefit Healthcare)](https://www.cult.fit/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -359,7 +367,7 @@
 
   </details>
 
-- [Devi Prime Care](https://deviprimecare.com/vulnerability-report.php) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Devi Prime Care](https://deviprimecare.com/vulnerability-report.php) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -373,7 +381,7 @@
 
   </details>
 
-- [DIGIT - eGov Foundation](https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [DIGIT - eGov Foundation](https://github.com/egovernments/Digit-Core/blob/master/SECURITY.md) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -395,7 +403,7 @@
 
   </details>
 
-- [Fingpay (Tapits Technologies)](https://www.fingpay.co.in/responsible_disclosure_policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Fingpay (Tapits Technologies)](https://www.fingpay.co.in/responsible_disclosure_policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -410,7 +418,7 @@
 
   </details>
 
-- [Flipkart](https://www.flipkart.com/pages/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Flipkart](https://www.flipkart.com/pages/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -444,7 +452,7 @@
 
   </details>
 
-- [IISc](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [IISc](https://iso.iisc.ac.in/wp-content/uploads/2025/08/RVDP.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -459,7 +467,7 @@
 
   </details>
 
-- [ImpactGuru](https://www.impactguru.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [ImpactGuru](https://www.impactguru.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -472,7 +480,7 @@
 
   </details>
 
-- [INDmoney](https://www.indmoney.com/page/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [INDmoney](https://www.indmoney.com/page/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -496,7 +504,7 @@
 
   </details>
 
-- [Intucate](https://www.intucate.com/vdp/) <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Intucate](https://www.intucate.com/vdp/) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -523,7 +531,7 @@
 
   </details>
 
-- [Jupiter Money (Amica Financial Technologies)](https://jupiter.money/security/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Jupiter Money (Amica Financial Technologies)](https://jupiter.money/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -537,7 +545,7 @@
 
   </details>
 
-- [Juspay Hyperswitch](https://hyperswitch.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Juspay Hyperswitch](https://hyperswitch.io/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -552,7 +560,7 @@
 
   </details>
 
-- [Layers Education](https://layers.education/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Layers Education](https://layers.education/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -565,7 +573,7 @@
 
   </details>
 
-- [Licious](https://www.licious.in/bug-bounty-guidelines) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Licious](https://www.licious.in/bug-bounty-guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -580,7 +588,7 @@
 
   </details>
 
-- [MAGDOX](https://magdox.io/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [MAGDOX](https://magdox.io/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -594,7 +602,7 @@
 
   </details>
 
-- [MakeMyTrip](https://www.makemytrip.com/pwa-hlp/mmtbb/report) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [MakeMyTrip](https://www.makemytrip.com/pwa-hlp/mmtbb/report) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -618,7 +626,7 @@
 
   </details>
 
-- [McDelivery (McDonald's India West & South)](https://mcdelivery.co.in/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [McDelivery (McDonald's India West & South)](https://mcdelivery.co.in/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -631,7 +639,7 @@
 
   </details>
 
-- [MoEngage](https://www.moengage.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [MoEngage](https://www.moengage.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -647,7 +655,7 @@
 
   </details>
 
-- [MPL (Mobile Premier League)](https://www.mpl.live/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [MPL (Mobile Premier League)](https://www.mpl.live/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -673,7 +681,7 @@
 
   </details>
 
-- [NPPA - National Positive Psychology Association](https://nppassociation.org/page/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [NPPA - National Positive Psychology Association](https://nppassociation.org/page/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -699,7 +707,7 @@
 
   </details>
 
-- [OLAcabs](https://www.olacabs.com/whitehat) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [OLAcabs](https://www.olacabs.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -711,7 +719,7 @@
 
   </details>
 
-- [OYO](https://www.oyorooms.com) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [OYO](https://www.oyorooms.com) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -726,7 +734,7 @@
 
   </details>
 
-- [OZiva](https://www.oziva.com/pages/oziva-responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [OZiva](https://www.oziva.com/pages/oziva-responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -738,7 +746,7 @@
 
   </details>
 
-- [PayTm](https://bugbounty.paytm.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [PayTm](https://bugbounty.paytm.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -761,7 +769,7 @@
 
   </details>
 
-- [PharmEasy](https://pharmeasy.in/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [PharmEasy](https://pharmeasy.in/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -776,7 +784,7 @@
 
   </details>
 
-- [PhonePe](https://www.phonepe.com/report-vulnerability/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [PhonePe](https://www.phonepe.com/report-vulnerability/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -790,7 +798,7 @@
 
   </details>
 
-- [Pine Labs](https://www.pinelabs.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Pine Labs](https://www.pinelabs.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -803,7 +811,7 @@
 
   </details>
 
-- [Pingovo](https://pingovo.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Pingovo](https://pingovo.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -816,7 +824,7 @@
 
   </details>
 
-- [Policybazaar](https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Peneliti wajib mendaftar sebagai applicant dan mendapat otorisasi tertulis sebelum menguji.
+- [Policybazaar](https://static.pbcdn.in/cdn/pdf/pb-bug-bounty-guidelines.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Peneliti wajib mendaftar sebagai applicant dan mendapat otorisasi tertulis sebelum menguji.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -840,7 +848,7 @@
 
   </details>
 
-- [Rang De](https://rangde.in/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Rang De](https://rangde.in/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -854,7 +862,7 @@
 
   </details>
 
-- [Secure Cyber Future](https://www.securecyberfuture.com/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Secure Cyber Future](https://www.securecyberfuture.com/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -866,7 +874,7 @@
 
   </details>
 
-- [ShopClues](https://www.shopclues.com/wall-of-fame.html) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [ShopClues](https://www.shopclues.com/wall-of-fame.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -878,7 +886,7 @@
 
   </details>
 
-- [Swiggy](https://www.swiggy.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Swiggy](https://www.swiggy.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -902,7 +910,7 @@
 
   </details>
 
-- [TeenFounders](https://teenfounders.in/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [TeenFounders](https://teenfounders.in/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -915,7 +923,7 @@
 
   </details>
 
-- [Thyrocare](https://archive.thyrocare.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Thyrocare](https://archive.thyrocare.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -930,7 +938,7 @@
 
   </details>
 
-- [Times Internet](https://timesinternet.in/responsible-disclosure/policy.html) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian.
+- [Times Internet](https://timesinternet.in/responsible-disclosure/policy.html) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Permission-first: pengujian tanpa izin dilarang dan dapat berujung tindakan hukum; peneliti harus mengirim email ke tim keamanan dengan scope dan metode yang diusulkan sebelum pengujian.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -942,7 +950,7 @@
 
   </details>
 
-- [Treebo Hotels](https://www.treebo.com) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Treebo Hotels](https://www.treebo.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -958,7 +966,7 @@
 
   </details>
 
-- [Upstox](https://upstox.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Upstox](https://upstox.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -970,7 +978,7 @@
 
   </details>
 
-- [Vodafone Idea (Vi)](https://www.myvi.in/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
+- [Vodafone Idea (Vi)](https://www.myvi.in/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -985,7 +993,7 @@
 
   </details>
 
-- [WazirX](https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [WazirX](https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -998,7 +1006,7 @@
 
   </details>
 
-- [Whatfix](https://whatfix.com/trust/vulnerability-disclosure-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Whatfix](https://whatfix.com/trust/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1035,7 +1043,7 @@
 
   </details>
 
-- [Yubi](https://www.go-yubi.com/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Yubi](https://www.go-yubi.com/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1050,7 +1058,7 @@
 
   </details>
 
-- [Zerodha](https://zerodha.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Zerodha](https://zerodha.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1062,7 +1070,7 @@
 
   </details>
 
-- [Zomato](https://www.zomato.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Zomato](https://www.zomato.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1079,7 +1087,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [AMUL](https://amul.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [AMUL](https://amul.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1089,7 +1097,7 @@
   - Saluran pelaporan pasif melalui kontak security.txt tanpa izin pengujian aktif.
 
   </details>
-- [CRED (Dreamplug Technologies)](https://cred.club/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [CRED (Dreamplug Technologies)](https://cred.club/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1100,7 +1108,7 @@
   - CRED meminta peneliti mengirim laporan bug beserta langkah reproduksi ke security@cred.club dan meminta masalah tersebut tidak dipublikasikan. Tidak ada ruang lingkup, pernyataan safe harbor, atau imbalan yang dipublikasikan.
 
   </details>
-- [Hindustan Petroleum Corporation Limited (HPCL)](https://hindustanpetroleum.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Hindustan Petroleum Corporation Limited (HPCL)](https://hindustanpetroleum.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1111,7 +1119,7 @@
   - security.txt (RFC 9116) institusional milik Hindustan Petroleum Corporation Limited (BUMN minyak); kontaknya adalah kotak surat dukungan TI support@teckat.com. Tidak ada kebijakan, safe harbor, hall of fame, atau hadiah yang dinyatakan.
 
   </details>
-- [Keka HR](https://www.keka.com/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Keka HR](https://www.keka.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1123,7 +1131,7 @@
   - Halaman keamanan Keka meminta peneliti mengirim email ke bugbounty@keka.com dan menyatakan temuan yang valid berpotensi mendapat imbalan. Tidak ada ruang lingkup, pernyataan safe harbor, atau nominal imbalan yang dipublikasikan.
 
   </details>
-- [M2P Fintech](https://m2pfintech.com/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [M2P Fintech](https://m2pfintech.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1143,7 +1151,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Indian Institute of Technology Jodhpur](https://www.iitj.ac.in/cybersecurity/en/faq) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Indian Institute of Technology Jodhpur](https://www.iitj.ac.in/cybersecurity/en/faq) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1154,7 +1162,7 @@
   - FAQ Keamanan Siber IIT Jodhpur menyatakan: "Report any suspected phishing, malware infection, account compromise, unauthorized access, or security incident to cybersec[at]iitj[dot]ac[dot]in (cybersec@iitj.ac.in) immediately." Tidak ada safe harbour, imbalan, atau otorisasi pengujian yang dipublikasikan.
 
   </details>
-- [NIT Andhra Pradesh](https://nitandhra.ac.in/main/wan.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [NIT Andhra Pradesh](https://nitandhra.ac.in/main/wan.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

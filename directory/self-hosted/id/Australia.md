@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (6)
 
-- [Department of Health, Disability and Ageing](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
+- [Department of Health, Disability and Ageing](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -28,7 +36,7 @@
 
   </details>
 
-- [Department of Home Affairs (Australia)](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/vulnerability-disclosure-program) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Department of Home Affairs (Australia)](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/vulnerability-disclosure-program) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -47,7 +55,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ASD/ACSC](https://www.cyber.gov.au/report-a-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [ASD/ACSC](https://www.cyber.gov.au/report-a-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -58,7 +66,7 @@
   - Intake CVD formal ASD: formulir "Report a vulnerability" di cyber.gov.au menerima kerentanan sistem/produk Australia berdampak tinggi yang belum diketahui vendor (scope produk/sistem; bukan lisensi umum menguji sistem pemerintah; agency menjalankan VDP mereka sendiri di bawah kerangka ini); tanpa kredit publik dijanjikan.
 
   </details>
-- [Australian Securities and Investments Commission (ASIC)](https://www.asic.gov.au/about-asic/dealing-with-asic/vulnerability-disclosure-program) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Australian Securities and Investments Commission (ASIC)](https://www.asic.gov.au/about-asic/dealing-with-asic/vulnerability-disclosure-program) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -71,7 +79,7 @@
   - Program Pengungkapan Kerentanan ASIC menerima laporan lewat email vulnerability.disclosures@asic.gov.au. Tidak ada kompensasi; ASIC mencantumkan nama atau alias pelapor atas permintaan. Cakupan mencakup asic.gov.au, moneysmart.gov.au, dan layanan ASIC lainnya.
 
   </details>
-- [Department of the Treasury (Australia)](https://treasury.gov.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Department of the Treasury (Australia)](https://treasury.gov.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -82,7 +90,7 @@
   - security.txt Perbendaharaan Pemerintah Australia mencantumkan itsecurity@treasury.gov.au sebagai kontak. Tanggal kedaluwarsa (2026-06-30) sudah lewat saat penelitian, jadi kontaknya mungkin tidak lagi aktif.
 
   </details>
-- [Services Australia (myGov, Centrelink, Medicare, Child Support)](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Kebijakan ini tidak mengizinkan pengujian terhadap sistem Services Australia. Potensi risiko dilaporkan lewat email tanpa melakukan pengujian atau mencoba mengakses sistem.
+- [Services Australia (myGov, Centrelink, Medicare, Child Support)](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Kebijakan ini tidak mengizinkan pengujian terhadap sistem Services Australia. Potensi risiko dilaporkan lewat email tanpa melakukan pengujian atau mencoba mengakses sistem.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -97,7 +105,7 @@
 
 ## Pemerintah daerah (16)
 
-- [ACT Government VDP](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [ACT Government VDP](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,7 +117,7 @@
 
   </details>
 
-- [CEnet Limited](https://cenet.catholic.edu.au/vulnerabilitydisclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [CEnet Limited](https://cenet.catholic.edu.au/vulnerabilitydisclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -121,7 +129,7 @@
 
   </details>
 
-- [City of Stirling](https://www.stirling.wa.gov.au/privacy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [City of Stirling](https://www.stirling.wa.gov.au/privacy) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -147,7 +155,7 @@
 
   </details>
 
-- [NSW Department of Customer Service Vulnerability Disclosure Program Pilot](https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Scope pilot terbatas pada domain DCS yang terdaftar di bagian target formulir pengiriman; jangan mengakses, mengubah atau menghapus data yang bukan milik Anda; hindari pengujian yang dapat berdampak pada layanan atau pengguna seperti spam atau DDoS
+- [NSW Department of Customer Service Vulnerability Disclosure Program Pilot](https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Scope pilot terbatas pada domain DCS yang terdaftar di bagian target formulir pengiriman; jangan mengakses, mengubah atau menghapus data yang bukan milik Anda; hindari pengujian yang dapat berdampak pada layanan atau pengguna seperti spam atau DDoS
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -171,7 +179,7 @@
 
   </details>
 
-- [QUT - Queensland University of Technology](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [QUT - Queensland University of Technology](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -186,7 +194,7 @@
 
   </details>
 
-- [Service NSW](https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Service NSW](https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -211,7 +219,7 @@
 
   </details>
 
-- [Tasmania Department of Education](https://tracshelp.tasc.tas.gov.au/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Tasmania Department of Education](https://tracshelp.tasc.tas.gov.au/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -224,7 +232,7 @@
 
   </details>
 
-- [University of Melbourne](https://www.unimelb.edu.au/cybersecurity/report/vdp) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Melbourne](https://www.unimelb.edu.au/cybersecurity/report/vdp) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -236,7 +244,7 @@
 
   </details>
 
-- [Victoria API Platform](https://www.developer.vic.gov.au/policy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Victoria API Platform](https://www.developer.vic.gov.au/policy) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -248,7 +256,7 @@
 
   </details>
 
-- [Western Australia - CITS](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Western Australia - CITS](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -260,7 +268,7 @@
 
   </details>
 
-- [Western Australia - DTMI Transport](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Western Australia - DTMI Transport](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -277,7 +285,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [City of Bendigo (Greater Bendigo City Council)](https://www.bendigo.vic.gov.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [City of Bendigo (Greater Bendigo City Council)](https://www.bendigo.vic.gov.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -289,7 +297,7 @@
   - security.txt memuat alamat email pelaporan kerentanan untuk dewan kota. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour.
 
   </details>
-- [Lake Macquarie City Council](https://security.lakemac.com.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Lake Macquarie City Council](https://security.lakemac.com.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -328,7 +336,7 @@
 
   </details>
 
-- [Aussie Broadband](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Aussie Broadband](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -342,7 +350,7 @@
 
   </details>
 
-- [Australia Post](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Australia Post](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -368,7 +376,7 @@
 
   </details>
 
-- [Bendigo Bank](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
+- [Bendigo Bank](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -382,7 +390,7 @@
 
   </details>
 
-- [Bupa Australia](https://www.bupa.com.au/help/privacy-and-security-trust-centre) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Bupa Australia](https://www.bupa.com.au/help/privacy-and-security-trust-centre) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -394,7 +402,7 @@
 
   </details>
 
-- [Commonwealth Bank of Australia (CommBank)](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Commonwealth Bank of Australia (CommBank)](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -408,7 +416,7 @@
 
   </details>
 
-- [Digital Surge](https://www.digitalsurge.com.au/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Digital Surge](https://www.digitalsurge.com.au/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -449,7 +457,7 @@
 
   </details>
 
-- [Frollo](https://frollo.com.au/vulnerability-disclosures/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Frollo](https://frollo.com.au/vulnerability-disclosures/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -472,7 +480,7 @@
 
   </details>
 
-- [Heidi Health](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Heidi Health](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -497,7 +505,7 @@
 
   </details>
 
-- [OpenBook Clinical](https://www.openbookclinical.com.au/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [OpenBook Clinical](https://www.openbookclinical.com.au/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -522,7 +530,7 @@
 
   </details>
 
-- [Shell Energy Powershop](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Shell Energy Powershop](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -546,7 +554,7 @@
 
   </details>
 
-- [Victorian Chamber of Commerce and Industry / VCCI](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Victorian Chamber of Commerce and Industry / VCCI](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -558,7 +566,7 @@
 
   </details>
 
-- [Volkis](https://www.volkis.com.au/vulnerability-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Volkis](https://www.volkis.com.au/vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -581,7 +589,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Airtasker](https://www.airtasker.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Airtasker](https://www.airtasker.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -593,7 +601,7 @@
   - security.txt memuat alamat kontak keamanan. Kolom Expires sudah lewat, sehingga berkas mungkin kedaluwarsa.
 
   </details>
-- [Athena Home Loans](https://www.athena.com.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Athena Home Loans](https://www.athena.com.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -606,7 +614,7 @@
   - security.txt mencantumkan email keamanan dan kunci PGP; tidak ada halaman kebijakan yang dipublikasikan.
 
   </details>
-- [Australian Broadcasting Corporation (ABC)](https://www.abc.net.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Australian Broadcasting Corporation (ABC)](https://www.abc.net.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -618,7 +626,7 @@
   - security.txt mencantumkan kontak keamanan dan Pedoman Pengungkapan Bertanggung Jawab. Halaman pedoman berada di balik tantangan bot saat diperiksa, sehingga ketentuannya tidak dapat dibaca.
 
   </details>
-- [Cricket Australia](https://www.cricket.com.au/vulnerability-disclosure-program) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Cricket Australia](https://www.cricket.com.au/vulnerability-disclosure-program) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -628,7 +636,7 @@
   - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Register pengakuan publik (38 nama, peneliti internasional terbukti); program tidak mengizinkan pengujian aktif; laporkan temuan insidental saja atau minta izin tertulis dulu; ack ≤5 hari kerja.
 
   </details>
-- [Education Services Australia](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Education Services Australia](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -637,7 +645,7 @@
   - Temuan non-invasif saja; tidak ada safe harbor formal.
 
   </details>
-- [Halaxy](https://www.halaxy.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Halaxy](https://www.halaxy.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -649,7 +657,7 @@
   - security.txt hanya memuat email kontak keamanan.
 
   </details>
-- [HealthEngine](https://www.healthengine.com.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [HealthEngine](https://www.healthengine.com.au) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -661,7 +669,7 @@
   - security.txt bertanda tangan dengan alamat kontak keamanan dan referensi kunci PGP.
 
   </details>
-- [Megaport](https://www.megaport.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Megaport](https://www.megaport.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -674,7 +682,7 @@
   - security.txt menyediakan alamat email pengungkapan kerentanan dan kunci PGP.
 
   </details>
-- [Prospa](https://www.prospa.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Prospa](https://www.prospa.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -686,7 +694,7 @@
   - security.txt hanya memuat alamat email pengungkapan kerentanan.
 
   </details>
-- [ServiceM8](https://www.servicem8.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [ServiceM8](https://www.servicem8.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -698,7 +706,7 @@
   - security.txt hanya memuat email kontak keamanan.
 
   </details>
-- [TPG Telecom](https://www.tpgtelecom.com.au/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [TPG Telecom](https://www.tpgtelecom.com.au/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -710,7 +718,7 @@
   - Saluran pasif: TPG Telecom menerbitkan security.txt sesuai RFC 9116 di tpgtelecom.com.au/.well-known/security.txt (terverifikasi aktif, berlaku hingga 2027-01-01) dengan kontak keamanan vulnerability@tpgtelecom.com.au. Tidak ada tautan kebijakan publik atau teks safe harbor di dalamnya.
 
   </details>
-- [Westpac](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Westpac](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -721,7 +729,7 @@
   - Halaman pengungkapan bertanggung jawab di situs Westpac sendiri. Masalah teknis dapat dikirim ke VulnDisclosure@westpac.com.au atau melalui formulir pengungkapan kerentanan yang ditautkan (dikelola di Bugcrowd). Halaman ini tidak memuat pernyataan safe harbor dan tidak menyebut imbalan.
 
   </details>
-- [WiseTech Global](https://www.wisetechglobal.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [WiseTech Global](https://www.wisetechglobal.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -736,7 +744,7 @@
 
 ## Universitas & institusi (6)
 
-- [Monash University (MON-CSIRT)](https://www.monash.edu/cybersecurity/about/mon-csirt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Monash University (MON-CSIRT)](https://www.monash.edu/cybersecurity/about/mon-csirt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -752,7 +760,7 @@
 
   </details>
 
-- [Museum of Australian Democracy](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Museum of Australian Democracy](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -769,7 +777,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Macquarie University](https://policies.mq.edu.au/document/view.php?id=414) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Macquarie University](https://policies.mq.edu.au/document/view.php?id=414) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -778,7 +786,7 @@
   - Izin dulu.
 
   </details>
-- [Southern Cross University](https://scu.edu.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Southern Cross University](https://scu.edu.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -789,7 +797,7 @@
   - Southern Cross University menerbitkan security.txt RFC 9116 yang ditandatangani PGP, mengarahkan laporan ke csec-reports+bugbounty@scu.edu.au. Tidak ada halaman kebijakan publik yang dirujuk dalam berkas tersebut.
 
   </details>
-- [The University of Western Australia (UWA)](https://www.uwa.edu.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [The University of Western Australia (UWA)](https://www.uwa.edu.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -802,7 +810,7 @@
   - security.txt UWA mencantumkan hostmaster@uwa.edu.au, nomor telepon, dan halaman keamanan siber sebagai kontak. Tautan Policy-nya mengarah ke perpustakaan kebijakan umum universitas, bukan VDP khusus.
 
   </details>
-- [University of Sydney](https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [University of Sydney](https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

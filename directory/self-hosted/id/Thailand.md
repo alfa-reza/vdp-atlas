@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Electronic Transactions Development Agency (ETDA)](https://www.etda.or.th/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Electronic Transactions Development Agency (ETDA)](https://www.etda.or.th/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -33,7 +41,7 @@
   - ETDA adalah Badan Pengembangan Transaksi Elektronik Thailand, lembaga pemerintah di bawah MDES. security.txt-nya berada di jalur lama dan tanggal Expires-nya (2026-01-01) sudah lewat; isinya helpdesk@etda.or.th dan tautan ke Kebijakan Keamanan Informasi lembaga tersebut. Tidak ada pernyataan safe harbor atau imbalan.
 
   </details>
-- [NABC - National Agricultural Big Data Center](https://nabc.go.th/privacy-policy) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [NABC - National Agricultural Big Data Center](https://nabc.go.th/privacy-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -44,7 +52,7 @@
   - Kebijakan privasi secara eksplisit menginstruksikan laporan kerentanan ke nabc@oae.go.th.
 
   </details>
-- [ThaiCERT (NCERT) incident coordination](https://www.thaicert.or.th/en/support-coordination-activities/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [ThaiCERT (NCERT) incident coordination](https://www.thaicert.or.th/en/support-coordination-activities/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -63,7 +71,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Arphon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลอาโพน), Surin](https://www.arpon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Arphon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลอาโพน), Surin](https://www.arpon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -74,7 +82,7 @@
   - Kebijakan keamanan situs web organisasi administratif kecamatan Arphon (provinsi Surin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06321306@dla.go.th, akun LINE @assystem atau telepon 044-558959. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Ban Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลบ้านดง), Phitsanulok](https://www.bandong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Ban Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลบ้านดง), Phitsanulok](https://www.bandong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -85,7 +93,7 @@
   - Kebijakan keamanan situs web organisasi administratif kecamatan Ban Dong (provinsi Phitsanulok) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06650306@dla.go.th, akun LINE @assystem atau telepon 055-009-820. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Chom Sa-at Subdistrict Municipality (เทศบาลตำบลชมสะอาด), Roi Et](https://www.chomsa-at.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Chom Sa-at Subdistrict Municipality (เทศบาลตำบลชมสะอาด), Roi Et](https://www.chomsa-at.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -96,7 +104,7 @@
   - Kebijakan keamanan situs web kotamadya kecamatan Chom Sa-at (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05451503@dla.go.th, akun LINE @assystem atau telepon 043-577330. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin](https://www.itue.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Itue Subdistrict Municipality (เทศบาลตำบลอิตื้อ), Kalasin](https://www.itue.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -107,7 +115,7 @@
   - Kebijakan keamanan situs web kotamadya kecamatan Itue (provinsi Kalasin) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban@itue.go.th, akun LINE @assystem atau telepon 043840637. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Na An Subdistrict Municipality (เทศบาลตำบลนาอาน), Loei](https://www.naanloei.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Na An Subdistrict Municipality (เทศบาลตำบลนาอาน), Loei](https://www.naanloei.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -118,7 +126,7 @@
   - Kebijakan keamanan situs web kotamadya kecamatan Na An (provinsi Loei) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_05420107@dla.go.th, akun LINE @assystem atau telepon 042-833514; halaman menjanjikan respons dalam 24-48 jam. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Na Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลนาดง), Bueng Kan](https://nadong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Na Dong Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลนาดง), Bueng Kan](https://nadong.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -129,7 +137,7 @@
   - Kebijakan keamanan situs web organisasi administratif kecamatan Na Dong (provinsi Bueng Kan) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06380505@dla.go.th, akun LINE @assystem atau telepon 042-490-864. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Phitsanulok Municipality](https://phsmun.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Phitsanulok Municipality](https://phsmun.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -140,7 +148,7 @@
   - Temuan pasif saja.
 
   </details>
-- [Tha Song Khon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลท่าสองคอน), Maha Sarakham](https://thasongkhon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Tha Song Khon Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลท่าสองคอน), Maha Sarakham](https://thasongkhon.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -151,7 +159,7 @@
   - Kebijakan keamanan situs web organisasi administratif kecamatan Tha Song Khon (provinsi Maha Sarakham) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06440106@dla.go.th, akun LINE @assystem atau telepon 043-758099. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Thung Khao Luang Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลทุ่งเขาหลวง), Roi Et](https://www.tklsao.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Thung Khao Luang Subdistrict Administrative Organization (องค์การบริหารส่วนตำบลทุ่งเขาหลวง), Roi Et](https://www.tklsao.go.th/policy/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -162,7 +170,7 @@
   - Kebijakan keamanan situs web organisasi administratif kecamatan Thung Khao Luang (provinsi Roi Et) dengan bagian pengungkapan bertanggung jawab. Laporan dikirim ke saraban_06452001@dla.go.th, akun LINE @assystem atau telepon 043-658044. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [Trang City](https://trangcity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Trang City](https://trangcity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -172,7 +180,7 @@
   - Kontak Gmail pribadi; temuan pasif saja.
 
   </details>
-- [Uthai Thani City](https://www.uthaicity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Uthai Thani City](https://www.uthaicity.go.th/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -186,7 +194,7 @@
 
 ## Perusahaan & platform (6)
 
-- [AIS](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [AIS](https://www.ais.th/content/dam/ais/consumer/pdf/CVD-en.pdf) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -199,7 +207,7 @@
 
   </details>
 
-- [Funding Societies Thailand Vulnerability Disclosure Program](https://fundingsocieties.co.th/en-us/vdp) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Funding Societies Thailand Vulnerability Disclosure Program](https://fundingsocieties.co.th/en-us/vdp) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -210,7 +218,7 @@
 
   </details>
 
-- [SCB Vulnerability Exposure Program](https://www.scb.co.th/en/about-us/scb-vulnerability-exposure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [SCB Vulnerability Exposure Program](https://www.scb.co.th/en/about-us/scb-vulnerability-exposure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -222,7 +230,7 @@
 
   </details>
 
-- [Wongnai (LINE MAN Wongnai)](https://www.wongnai.com/security?locale=en) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Wongnai (LINE MAN Wongnai)](https://www.wongnai.com/security?locale=en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -242,7 +250,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- **DOT Knowledge** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- **DOT Knowledge** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -251,7 +259,7 @@
   - Kontak security.txt security@dot.go.th (sumber agregator; verifikasi live)
 
   </details>
-- [UOB Thailand](https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [UOB Thailand](https://www.uob.co.th/personal-en/vdp-eg.page?i_cid=default-top-menu-en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -269,7 +277,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Prince of Songkla University (PSU)](https://dg.psu.ac.th/index.php/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Prince of Songkla University (PSU)](https://dg.psu.ac.th/index.php/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

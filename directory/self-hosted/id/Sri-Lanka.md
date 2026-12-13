@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [PDASL](https://pdasl.gov.lk/contact) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [PDASL](https://pdasl.gov.lk/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -29,7 +37,7 @@
   - Kanal: email
 
   </details>
-- [President's Fund / President's Office](https://www.presidentsfund.gov.lk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [President's Fund / President's Office](https://www.presidentsfund.gov.lk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -39,7 +47,7 @@
   - Kontak security.txt security@presidentfund.gov.lk.
 
   </details>
-- [President's Media Division (PMD)](https://pmd.gov.lk) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [President's Media Division (PMD)](https://pmd.gov.lk) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -49,7 +57,7 @@
   - pmd.gov.lk; tidak ada halaman keamanan publik; info@pmd.gov.lk yang sebelumnya tercantum belum terkonfirmasi.
 
   </details>
-- [Prime Minister's Office](https://www.pmoffice.gov.lk/divisions/8) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Prime Minister's Office](https://www.pmoffice.gov.lk/divisions/8) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -59,7 +67,7 @@
   - Kanal temuan pasif (juga secpm@pmoffice.gov.lk). Koreksi identitas: pmd.gov.lk adalah President's Media Division, bukan Prime Minister's Division; entri ini sebelumnya mencampur keduanya; PM Office adalah pmoffice.gov.lk.
 
   </details>
-- [Sri Lanka CERT](https://www.cert.gov.lk/faqs) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Sri Lanka CERT](https://www.cert.gov.lk/faqs) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -73,7 +81,7 @@
 
 ## Perusahaan & platform (13)
 
-- [AnyBanQ](https://anybanq.lk/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [AnyBanQ](https://anybanq.lk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -88,7 +96,7 @@
 
   </details>
 
-- [Arimac Vulnerability Disclosure Policy](https://arimac.digital/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Arimac Vulnerability Disclosure Policy](https://arimac.digital/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -102,7 +110,7 @@
 
   </details>
 
-- [Asyntax](https://www.asyntax.com/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Asyntax](https://www.asyntax.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -117,7 +125,7 @@
 
   </details>
 
-- [Digital Trust Alliance (DigiT Portal) Responsible Disclosure](https://portal.digitaltrust.lk/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Digital Trust Alliance (DigiT Portal) Responsible Disclosure](https://portal.digitaltrust.lk/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -132,7 +140,7 @@
 
   </details>
 
-- [SriLankan Airlines](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [SriLankan Airlines](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -158,7 +166,7 @@
 
   </details>
 
-- [Tryso](https://tryso.lk/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pengujian dibatasi pada akun dan organisasi Anda sendiri, atau organisasi uji yang Anda buat.
+- [Tryso](https://tryso.lk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengujian dibatasi pada akun dan organisasi Anda sendiri, atau organisasi uji yang Anda buat.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -192,7 +200,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Aitken Spence](https://www.aitkenspence.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Aitken Spence](https://www.aitkenspence.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -204,7 +212,7 @@
   - Grup Sri Lanka yang salah satu bisnisnya adalah operasi hotel. security.txt-nya mencantumkan itmanager@aitkenspence.lk sebagai kontak keamanan dan berlaku hingga 2030; tidak ada halaman kebijakan, hadiah, atau pernyataan safe harbor yang dipublikasikan.
 
   </details>
-- [Cozy Hub Digital](https://cozyhub.lk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Cozy Hub Digital](https://cozyhub.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -216,7 +224,7 @@
   - Bagian pengungkapan bertanggung jawab singkat di halaman keamanan; tidak ada cakupan, aturan, atau pernyataan safe harbor.
 
   </details>
-- [INVORG](https://websitesdemo.invorg.com/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [INVORG](https://websitesdemo.invorg.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -227,7 +235,7 @@
   - Subdomain demo; verifikasi legitimasi sebagai halaman produksi dulu.
 
   </details>
-- [Kapruka](https://www.kapruka.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Kapruka](https://www.kapruka.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -239,7 +247,7 @@
   - Pengecer e-commerce Sri Lanka. security.txt-nya mencantumkan dua kontak (gayathri@kapruka.com dan madushanka@kapruka.com) dan meminta pengungkapan secara privat sampai masalah diperbaiki; tidak ada halaman kebijakan, hadiah, atau safe harbor yang disebutkan.
 
   </details>
-- [Moneta (FinTech Hive)](https://moneta.lk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Moneta (FinTech Hive)](https://moneta.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -254,7 +262,7 @@
 
 ## Universitas & institusi (1)
 
-- [Lyceum International School](https://www.lyceum.lk/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Lyceum International School](https://www.lyceum.lk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

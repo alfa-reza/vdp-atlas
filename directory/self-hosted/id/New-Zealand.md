@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (7)
 
-- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -30,7 +38,7 @@
 
   </details>
 
-- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
+- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -57,7 +65,7 @@
 
   </details>
 
-- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
+- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -77,7 +85,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -89,7 +97,7 @@
   - security.txt Kementerian Kesehatan mengarahkan laporan ke vulnerability-disclosures@health.govt.nz dan merujuk panduan pengungkapan yang bertanggung jawab. Halaman panduan menolak akses otomatis (HTTP 403), sehingga isinya tidak dapat dibaca.
 
   </details>
-- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -98,7 +106,7 @@
   - Perantara ke vendor, anonim dimungkinkan; buka halaman kebijakan resmi langsung di browser untuk memastikan seluruh ketentuan sebelum menggunakannya.
 
   </details>
-- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -113,7 +121,7 @@
 
 ## Pemerintah daerah (2)
 
-- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -130,7 +138,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -157,7 +165,7 @@
 
   </details>
 
-- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -174,7 +182,7 @@
 
   </details>
 
-- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -187,7 +195,7 @@
 
   </details>
 
-- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -234,7 +242,7 @@
 
   </details>
 
-- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -256,7 +264,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -269,7 +277,7 @@
   - security.txt memuat alamat email keamanan informasi dan kunci OpenPGP. Tidak ada halaman kebijakan, cakupan, atau pernyataan safe harbour.
 
   </details>
-- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -281,7 +289,7 @@
   - security.txt hanya memuat email kontak keamanan; tidak ada kebijakan, cakupan, atau informasi hadiah.
 
   </details>
-- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -294,7 +302,7 @@
   - security.txt mencantumkan email dan telepon keamanan. Halaman online-security yang ditautkan menjelaskan cara melaporkan aktivitas mencurigakan, bukan program pengujian; tidak ada cakupan atau safe harbour.
 
   </details>
-- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -305,7 +313,7 @@
   - Program pengungkapan yang bertanggung jawab dari Kiwibank, mencakup kiwibank.co.nz dan aplikasi seluler Kiwibank. Laporan dikirim melalui formulir online yang ditautkan dari halaman kebijakan. Kiwibank berjanji mengonfirmasi laporan dalam 10 hari kerja, tidak menawarkan bug bounty atau insentif finansial, dan halaman ini tidak memuat pernyataan perlindungan hukum.
 
   </details>
-- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -317,7 +325,7 @@
   - security.txt memberikan email keamanan dan menyatakan bahwa Pushpay tidak membayar bug bounty.
 
   </details>
-- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

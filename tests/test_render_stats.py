@@ -47,7 +47,7 @@ class TestSelfRender(unittest.TestCase):
         p = self_prog(safe_harbor="explicit", reward="paid", recognition=["hall_of_fame"],
                       restriction={"type": "permission_first", "en": "Ask permission first.", "id": "x"})
         out = render_self_entry(p, "Xland", False, "en")
-        self.assertIn("banknote.svg", out.splitlines()[0])
+        self.assertIn("coins.svg", out.splitlines()[0])
         self.assertIn("shield-check.svg", out.splitlines()[0])
         self.assertIn("trophy.svg", out.splitlines()[0])
         self.assertIn("Ask permission first.", out.splitlines()[0])

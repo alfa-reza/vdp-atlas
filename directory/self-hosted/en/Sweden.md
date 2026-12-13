@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-SE (Swedish national CERT)](https://www.cert.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT-SE (Swedish national CERT)](https://www.cert.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -35,7 +43,7 @@
 
 ## Subnational governments (21)
 
-- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -49,7 +57,7 @@
 
   </details>
 
-- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -62,7 +70,7 @@
 
   </details>
 
-- [Täby kommun](https://www.taby.se/sakerhetsbrist) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Täby kommun](https://www.taby.se/sakerhetsbrist) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -81,7 +89,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Alingsås kommun](https://www.alingsas.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Alingsås kommun](https://www.alingsas.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -93,7 +101,7 @@
   - The security.txt is past its Expires date (2026-09-30) but is still published at alingsas.se/security.txt.
 
   </details>
-- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -104,7 +112,7 @@
   - Contact it-sak-soc@intraservice.goteborg.se; expires 2027-02-09. Contact channel only, no policy, testing permission or safe-harbor language in the file.
 
   </details>
-- [Helsingborgs stad](https://helsingborg.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Helsingborgs stad](https://helsingborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -115,7 +123,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Karlskrona kommun](https://www.karlskrona.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Karlskrona kommun](https://www.karlskrona.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -126,7 +134,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Partille kommun](https://www.partille.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Partille kommun](https://www.partille.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -137,7 +145,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Gävleborg](https://regiongavleborg.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Region Gävleborg](https://regiongavleborg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -150,7 +158,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Jämtland Härjedalen](https://regionjh.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Jämtland Härjedalen](https://regionjh.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -162,7 +170,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Kalmar län](https://regionkalmar.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Kalmar län](https://regionkalmar.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +181,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Kronoberg](https://regionkronoberg.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Kronoberg](https://regionkronoberg.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -184,7 +192,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Stockholm](https://regionstockholm.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Stockholm](https://regionstockholm.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -195,7 +203,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Sörmland](https://regionsormland.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Sörmland](https://regionsormland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -206,7 +214,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Uppsala](https://regionuppsala.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Uppsala](https://regionuppsala.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -218,7 +226,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Region Västerbotten](https://regionvasterbotten.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Västerbotten](https://regionvasterbotten.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -231,7 +239,7 @@
   - The Contact line in security.txt is written without a mailto: prefix. The file is PGP-signed.
 
   </details>
-- [Region Östergötland](https://regionostergotland.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Region Östergötland](https://regionostergotland.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -242,7 +250,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Skövde kommun](https://www.skovde.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Skövde kommun](https://www.skovde.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -253,7 +261,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Sunne kommun](https://sunne.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Sunne kommun](https://sunne.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -264,7 +272,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Södertälje kommun](https://www.sodertalje.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Södertälje kommun](https://www.sodertalje.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -275,7 +283,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Trollhättans stad](https://www.trollhattan.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Trollhättans stad](https://www.trollhattan.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -344,7 +352,7 @@
 
   </details>
 
-- [Trustly](https://www.trustly.com/security/disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Trustly](https://www.trustly.com/security/disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -358,7 +366,7 @@
 
   </details>
 
-- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -378,7 +386,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Karlstads universitet](https://kau.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Karlstads universitet](https://kau.se/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -390,7 +398,7 @@
   - The security.txt is past its Expires date (2026-06-04) but is still published.
 
   </details>
-- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -401,7 +409,7 @@
   - security.txt contact abuse@kth.se (expires 31 Dec 2026)
 
   </details>
-- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -412,7 +420,7 @@
   - security.txt contacts abuse@lu.se / security@lu.se (expires 31 Dec 2027)
 
   </details>
-- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

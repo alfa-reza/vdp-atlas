@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -15,7 +23,7 @@
 
 ## National government (2)
 
-- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -27,7 +35,7 @@
 
   </details>
 
-- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -44,7 +52,7 @@
 
 ## Subnational governments (30)
 
-- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -57,7 +65,7 @@
 
   </details>
 
-- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -72,7 +80,7 @@
 
   </details>
 
-- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -85,7 +93,7 @@
 
   </details>
 
-- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -99,7 +107,7 @@
 
   </details>
 
-- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -113,7 +121,7 @@
 
   </details>
 
-- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -139,7 +147,7 @@
 
   </details>
 
-- [Oberhausen](https://www.oberhausen.de/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Oberhausen](https://www.oberhausen.de/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -153,7 +161,7 @@
 
   </details>
 
-- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -165,7 +173,7 @@
 
   </details>
 
-- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -178,7 +186,7 @@
 
   </details>
 
-- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -193,7 +201,7 @@
 
   </details>
 
-- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -205,7 +213,7 @@
 
   </details>
 
-- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -224,7 +232,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -235,7 +243,7 @@
   - Constituency is Bavarian authorities; passive findings/coordination only.
 
   </details>
-- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -246,7 +254,7 @@
   - Computer emergency team for municipal and state bodies in Mecklenburg-Vorpommern. A PGP key and an RFC2350 description are published.
 
   </details>
-- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -257,7 +265,7 @@
   - CERT for the state administrations of Schleswig-Holstein, Hamburg, Bremen and Sachsen-Anhalt, operated at Dataport. Incident reports by email or phone; a reporting form is published as PDF.
 
   </details>
-- [CERT NRW](https://cert.nrw.de/disclosure.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT NRW](https://cert.nrw.de/disclosure.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -269,7 +277,7 @@
   - CERT of the North Rhine-Westphalia state administration. It publishes a coordinated disclosure policy and can be reached at cert@it.nrw.de.
 
   </details>
-- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -283,7 +291,7 @@
   - CERT of the Rhineland-Palatinate state administration. RFC2350 lists soc@cert.rlp.de; the rlp.de security.txt lists security@cert.rlp.de as contact.
 
   </details>
-- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -293,7 +301,7 @@
   - CERT-Brandenburg service page accepting passive vulnerability reports without safe harbor.
 
   </details>
-- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -305,7 +313,7 @@
   - security.txt of the Hessian state capital Wiesbaden with a city IT security contact.
 
   </details>
-- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -316,7 +324,7 @@
   - security.txt of the Free State of Saxony for incident response contacts, including a phone number.
 
   </details>
-- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -328,7 +336,7 @@
   - security.txt of the City of Aachen. Intake is handled by KomCERT of regio iT, the regional municipal IT provider, with a published PGP key.
 
   </details>
-- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -339,7 +347,7 @@
   - security.txt of the City of Augsburg with its own IT security contact address.
 
   </details>
-- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -350,7 +358,7 @@
   - security.txt of the City of Freiburg. Intake is handled by the incident response team of komm.one, the municipal IT service provider for Baden-Wuerttemberg municipalities.
 
   </details>
-- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -361,7 +369,7 @@
   - security.txt of the City of Cologne with a technical contact for security reports.
 
   </details>
-- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -372,7 +380,7 @@
   - security.txt of the City of Leipzig pointing to its information security contact.
 
   </details>
-- [Stuttgart](https://stuttgart.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stuttgart](https://stuttgart.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -382,7 +390,7 @@
   - Open to international researchers. security.txt contact only; passive findings.
 
   </details>
-- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -393,7 +401,7 @@
   - CERT of the Thuringian state administration at the Thüringer Landesrechenzentrum. External reports can be sent to cert@tlrz.thueringen.de.
 
   </details>
-- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -405,7 +413,7 @@
   - Dated acknowledgments list; latest entry 23 Nov 2026.
 
   </details>
-- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -430,7 +438,7 @@
 
   </details>
 
-- [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -442,7 +450,7 @@
 
   </details>
 
-- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -455,7 +463,7 @@
 
   </details>
 
-- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -554,7 +562,7 @@
 
   </details>
 
-- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -568,7 +576,7 @@
 
   </details>
 
-- [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> (partial)
+- [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -693,7 +701,7 @@
 
   </details>
 
-- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -706,7 +714,7 @@
 
   </details>
 
-- [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -734,7 +742,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -744,7 +752,7 @@
   - AKDB vulnerability reporting portal for passive findings without safe harbor or recognition.
 
   </details>
-- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -754,7 +762,7 @@
   - Dataport security.txt providing passive reporting contact without safe harbor terms.
 
   </details>
-- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -768,7 +776,7 @@
 
 ## Universities & institutions (10)
 
-- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -787,7 +795,7 @@
 
   </details>
 
-- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -805,7 +813,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -816,7 +824,7 @@
   - Permission first.
 
   </details>
-- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -827,7 +835,7 @@
   - Contact it-sicherheit@uni-frankfurt.de; signed file. No policy or testing permission in the file itself.
 
   </details>
-- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -839,7 +847,7 @@
   - The HU information-security policy was read in full: it welcomes vulnerability reports to vulnerability@hu-berlin.de (S/MIME supported), asks for concrete URL, impact and reproduction steps, accepts anonymous reports, and forbids misuse, DoS, social engineering, spam and undocumented automated scan submissions. No legal-protection (safe harbor) statement is made.
 
   </details>
-- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Constituency is the KIT community (students, employees, professors) plus guests and partners.
+- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Constituency is the KIT community (students, employees, professors) plus guests and partners.
   <details>
   <summary>Additional information</summary>
 
@@ -853,7 +861,7 @@
   - KIT-CERT accepts vulnerability reports by mail and publishes a security.txt; the policy PDF itself is a stub, the intake details sit in the organisational framework.
 
   </details>
-- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -865,7 +873,7 @@
   - The lmu.de security.txt (Expires 2026-12-16, Preferred-Languages de,en,be,uk) lists it.security@verwaltung.uni-muenchen.de and abuse@lrz.de. The LMU IT-Sicherheit page was read; it covers password, phishing and data-protection hygiene for users but publishes no VDP or testing authorization.
 
   </details>
-- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -877,7 +885,7 @@
   - The tum.de security.txt (Expires 2026-12-31) lists it-sicherheit@tum.de as the contact. The TUM IT security pages (it.tum.de) were read and provide general security guidance; no public vulnerability disclosure policy or testing rules were found.
 
   </details>
-- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -888,7 +896,7 @@
   - Contact abuse@uni-augsburg.de; points to the university security page (https://www.uni-augsburg.de/sicherheit) and privacy policy. No testing authorization in the file.
 
   </details>
-- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

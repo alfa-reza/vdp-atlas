@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-BAM (Bank Al-Maghrib)](https://www.bkam.ma/fr/Cert-bam) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT-BAM (Bank Al-Maghrib)](https://www.bkam.ma/fr/Cert-bam) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -30,7 +38,7 @@
   - Central-bank CERT with PGP key (0xF4A63015). Incident reporting only; no public VDP, scope, recognition or SLA. MaCERT (already catalogued) is the national channel.
 
   </details>
-- [maCERT / DGSSI](https://www.dgssi.gov.ma/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [maCERT / DGSSI](https://www.dgssi.gov.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -49,7 +57,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CARCS](https://carcs.gov.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CARCS](https://carcs.gov.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -62,7 +70,7 @@
 
 ## Companies & platforms (18)
 
-- [delaware Morocco](https://www.delaware.pro/en-ma/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [delaware Morocco](https://www.delaware.pro/en-ma/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -76,7 +84,7 @@
 
   </details>
 
-- [KaperX (Kaper Group SARL)](https://kaperx.ma/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [KaperX (Kaper Group SARL)](https://kaperx.ma/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -93,7 +101,7 @@
 
   </details>
 
-- [Karizma Conseil / Karizma One](https://www.karizma.ma/centre-de-confiance) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Karizma Conseil / Karizma One](https://www.karizma.ma/centre-de-confiance) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -107,7 +115,7 @@
 
   </details>
 
-- [Pathé Cinémas Maroc](https://www.pathe.ma/fr/info/cvd) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Pathé Cinémas Maroc](https://www.pathe.ma/fr/info/cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -122,7 +130,7 @@
 
   </details>
 
-- [SecureWeb](https://secureweb.ma/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [SecureWeb](https://secureweb.ma/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -137,7 +145,7 @@
 
   </details>
 
-- [Sentinel Studio](https://www.sentinelstudio.ma/security-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Sentinel Studio](https://www.sentinelstudio.ma/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -151,7 +159,7 @@
 
   </details>
 
-- [Sisal Jeux Maroc](https://www.coteetsport.ma/politique-divulgation-responsable) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> minimum age 18
+- [Sisal Jeux Maroc](https://www.coteetsport.ma/politique-divulgation-responsable) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> minimum age 18
   <details>
   <summary>Additional information</summary>
 
@@ -165,7 +173,7 @@
 
   </details>
 
-- [Skyline IS](https://www.skylineis.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Skyline IS](https://www.skylineis.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -179,7 +187,7 @@
 
   </details>
 
-- [Webnox Gestion Cloud](https://www.webnox-gestion.com/mentions-legales) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Webnox Gestion Cloud](https://www.webnox-gestion.com/mentions-legales) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -197,7 +205,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [datasouv.ma](https://datasouv.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [datasouv.ma](https://datasouv.ma/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -207,7 +215,7 @@
   - security.txt points its Policy field to a privacy-policy anchor (`#securite-divulgation-responsable`). No standalone VDP text, scope or SLA observed. Passive only.
 
   </details>
-- [EDU-CERT / MARWAN](http://www.educert.ma/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [EDU-CERT / MARWAN](http://www.educert.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -216,7 +224,7 @@
   - Academic CSIRT for MARWAN institutions; email/PGP not yet obtained.
 
   </details>
-- [EnvoiSMS.ma](https://envoisms.ma/en/security/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [EnvoiSMS.ma](https://envoisms.ma/en/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -226,7 +234,7 @@
   - Ack 24 working hours; CPaaS SMS/OTP/WhatsApp API surface; confirm safe harbor in the live security.txt Policy before active testing.
 
   </details>
-- [Harch Atelier](https://atelier.harchcorp.com/atelier/trust) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Harch Atelier](https://atelier.harchcorp.com/atelier/trust) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -236,7 +244,7 @@
   - Ack 24 work hours, critical first response 4 hours; confirm security email + authorization in writing before active testing.
 
   </details>
-- [Hisab.ma](https://hisab.ma/en/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Hisab.ma](https://hisab.ma/en/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -247,7 +255,7 @@
   - Founder reads and answers reports personally (contact@hisab.ma); e-invoicing platform; start with passive findings.
 
   </details>
-- [KFC (kfc.ma)](https://www.kfc.ma/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [KFC (kfc.ma)](https://www.kfc.ma/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -258,7 +266,7 @@
   - The page describes an async decision/engineering product, not the restaurant chain. 72-hour acknowledgement target; no scope, SLA or legal protection. RFC 9116 contact details referenced. Passive only.
 
   </details>
-- [Sahha.ma](https://sahha.ma/en/securite) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Sahha.ma](https://sahha.ma/en/securite) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -268,7 +276,7 @@
   - Ack 48h, asks 90 days before disclosure; scope *.sahha.ma; ⚠️ health data; own account only, never touch other patients' data.
 
   </details>
-- [Tractis](https://tractis.ma/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Tractis](https://tractis.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -281,7 +289,7 @@
   - Moroccan public-procurement SaaS platform. Its RFC 9116 security.txt gives support@tractis.ma as the private reporting contact and points to the security and data-protection page; the file states that no bug bounty runs at this time and asks reporters to allow time for remediation before public disclosure.
 
   </details>
-- [VEXT-CERT (Vext Labs / Best Partner SARL)](https://vext.ma/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [VEXT-CERT (Vext Labs / Best Partner SARL)](https://vext.ma/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

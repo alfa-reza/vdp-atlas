@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Banco Central do Brasil](https://www.bcb.gov.br/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Banco Central do Brasil](https://www.bcb.gov.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -32,7 +40,7 @@
   - Institutional RFC 9116 security.txt of Brazil's central bank, listing security@bcb.gov.br as the contact for vulnerability reports; the file also points to an OpenBugBounty profile. No policy or safe-harbor text is included.
 
   </details>
-- [CNJ / ETIR-CNJ](https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CNJ / ETIR-CNJ](https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -43,7 +51,7 @@
   - Open to international researchers. ETIR-CNJ also accepts reports from "qualquer pessoa" via abuse@cnj.jus.br per official FAQ.
 
   </details>
-- [CTIR Gov](https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CTIR Gov](https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -54,7 +62,7 @@
   - Report to the asset-owning ETIR first, CTIR as coordinator/fallback.
 
   </details>
-- [MAPA ETIR](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [MAPA ETIR](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -65,7 +73,7 @@
   - Structured email report format.
 
   </details>
-- [MIDR ETIR](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [MIDR ETIR](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -76,7 +84,7 @@
   - etir@mdr.gov.br + PGP.
 
   </details>
-- **TRF1** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- **TRF1** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -85,7 +93,7 @@
   - Channels: email
 
   </details>
-- [TRF3 CLRI](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TRF3 CLRI](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -96,7 +104,7 @@
   - CERT.br-registered.
 
   </details>
-- [TRT16](https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TRT16](https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -106,7 +114,7 @@
   - Channels: email
 
   </details>
-- **TST** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- **TST** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -118,7 +126,7 @@
 
 ## Subnational governments (9)
 
-- [Afya](https://security.afya.com.br/vdp/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Afya](https://security.afya.com.br/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -132,7 +140,7 @@
 
   </details>
 
-- [Network Education](https://network.education/seguranca) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Network Education](https://network.education/seguranca) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -146,7 +154,7 @@
 
   </details>
 
-- [Santana de Parnaíba: Anna-IA Responsible Disclosure](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Santana de Parnaíba: Anna-IA Responsible Disclosure](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -163,7 +171,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ATI-PE](https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [ATI-PE](https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -174,7 +182,7 @@
   - "any citizen may notify"; permission-first channel.
 
   </details>
-- [CSIRT Sefaz-SP](https://www.sfp.sp.gov.br/sefaz/servicos/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CSIRT Sefaz-SP](https://www.sfp.sp.gov.br/sefaz/servicos/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -185,7 +193,7 @@
   - Email reply ≤2 workdays; permission-first channel.
 
   </details>
-- **Itanhaém** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- **Itanhaém** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -195,7 +203,7 @@
   - Municipal-level find.
 
   </details>
-- [TJDFT ETIR](https://www.tjdft.jus.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TJDFT ETIR](https://www.tjdft.jus.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -206,7 +214,7 @@
   - Federal judiciary security.txt cluster; read the live security.txt before use.
 
   </details>
-- [TJGO](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TJGO](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -216,7 +224,7 @@
   - State judiciary security.txt/ETIR; verify public ETIR email directly on the live page.
 
   </details>
-- [TJRJ DESEG](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TJRJ DESEG](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -230,7 +238,7 @@
 
 ## Companies & platforms (12)
 
-- [Lexxen](https://www.lexxen.com/pt-br/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [Lexxen](https://www.lexxen.com/pt-br/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -244,7 +252,7 @@
 
   </details>
 
-- [Planton / Planton Genius](https://planton.eco.br/es/seguridad) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Planton / Planton Genius](https://planton.eco.br/es/seguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -257,7 +265,7 @@
 
   </details>
 
-- [SentinelHub](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [SentinelHub](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -276,7 +284,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CAIS/RNP](https://plataforma.rnp.br/cais/rfc2350) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CAIS/RNP](https://plataforma.rnp.br/cais/rfc2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -287,7 +295,7 @@
   - National academic-network coordinator; referral route for Brazilian universities without their own channel.
 
   </details>
-- [Claro Brasil CSIRT](https://www.claro.com.br/seguranca) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Claro Brasil CSIRT](https://www.claro.com.br/seguranca) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -298,7 +306,7 @@
   - Claro's security page offers a CSIRT form for reporting suspicious communications sent in Claro's name or compromised devices, and its privacy policy and supplier security rules publish csirt@claro.com.br as the incident contact. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- [CSIRT CAIXA (Caixa Econômica Federal)](https://ri.caixa.gov.br/aviso-de-privacidade/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CSIRT CAIXA (Caixa Econômica Federal)](https://ri.caixa.gov.br/aviso-de-privacidade/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -309,7 +317,7 @@
   - Caixa's official privacy notice directs anyone who suspects a fake email, message or call in Caixa's name to abuse@caixa.gov.br; the CSIRT CAIXA team is also registered with CERT.br under the same address. No vulnerability disclosure policy or safe-harbor statement is published.
 
   </details>
-- **CSIRT PRODESP** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- **CSIRT PRODESP** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -319,7 +327,7 @@
   - Permission-first channel.
 
   </details>
-- [CSIRT Vivo (Telefônica Brasil)](https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CSIRT Vivo (Telefônica Brasil)](https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -330,7 +338,7 @@
   - Telefônica Brasil (Vivo) publishes csirt.br@telefonica.com for vulnerability or threat reports affecting Vivo infrastructure. The CSIRT Telefônica/Vivo team is also listed in the CERT.br Brazilian CSIRT registry, with abuse.br@telefonica.com for 24x7 contact. The official page.
 
   </details>
-- [Nubank](https://nubank.com.br/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Nubank](https://nubank.com.br/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -343,7 +351,7 @@
   - Nubank publishes a PGP-signed security.txt on its own domain with security@nubank.com.br as the contact; the same file points to a Bugcrowd-hosted VDP mailbox and bug bounty. The self-hosted file contains no safe-harbor text.
 
   </details>
-- [Procempa TRI Porto Alegre](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Procempa TRI Porto Alegre](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -354,7 +362,7 @@
   - Permission-first channel.
 
   </details>
-- [Prodam-AM](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Prodam-AM](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -365,7 +373,7 @@
   - Permission-first channel.
 
   </details>
-- [VTEX](https://www.vtex.com/.well-known/security-disclosure-policy.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [VTEX](https://www.vtex.com/.well-known/security-disclosure-policy.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -384,7 +392,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CEFET-RJ](https://chamados.cefet-rj.br/open.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CEFET-RJ](https://chamados.cefet-rj.br/open.php) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -394,7 +402,7 @@
   - ETIR ticket system; permission first.
 
   </details>
-- [CSIRT Unicamp (Universidade Estadual de Campinas)](https://www.security.unicamp.br/contato/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CSIRT Unicamp (Universidade Estadual de Campinas)](https://www.security.unicamp.br/contato/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -406,7 +414,7 @@
   - CSIRT Unicamp handles security incidents on the university network. Reports go by email to security@unicamp.br or abuse@unicamp.br, by phone (19) 3521-2289 or 3521-2290, or through the PGP key published on the contact page. The incident service is open to the internal and external community on business days.
 
   </details>
-- [ETIR-UFGD (Universidade Federal da Grande Dourados)](https://portal.ufgd.edu.br/coordenadoria/coin/etir) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [ETIR-UFGD (Universidade Federal da Grande Dourados)](https://portal.ufgd.edu.br/coordenadoria/coin/etir) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -416,7 +424,7 @@
   - University incident team created by Resolution 12/2023. Its duties include "tratamento de vulnerabilidades". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published.
 
   </details>
-- [ETIR-UFMG (Universidade Federal de Minas Gerais)](https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [ETIR-UFMG (Universidade Federal de Minas Gerais)](https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -427,7 +435,7 @@
   - ETIR-UFMG is the university's cyber incident prevention, treatment and response team. Security incidents on the UFMG network are reported by email to etir@ufmg.br; the service runs on business days from 8:00 to 18:00 with a response deadline of two business days.
 
   </details>
-- [IFAP](https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [IFAP](https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -436,7 +444,7 @@
   - Permission first.
 
   </details>
-- [IFRN](https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [IFRN](https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -445,7 +453,7 @@
   - Permission first.
 
   </details>
-- [UFCA](https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UFCA](https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -454,7 +462,7 @@
   - UFCA ETIR incident response page supporting passive reporting without testing permission or safe harbor.
 
   </details>
-- [UFG](https://protic.ufg.br/p/etir) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UFG](https://protic.ufg.br/p/etir) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -463,7 +471,7 @@
   - ETIR channel; permission first.
 
   </details>
-- [UFOB](https://ufob.edu.br) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UFOB](https://ufob.edu.br) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -472,7 +480,7 @@
   - UFOB institutional portal with passive reporting channel and no safe harbor or recognition policy.
 
   </details>
-- [UFRGS TRI](https://www.ufrgs.br/tri/reportar-incidente/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UFRGS TRI](https://www.ufrgs.br/tri/reportar-incidente/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -483,7 +491,7 @@
   - Open to international researchers. Incident-notification service explicitly open to the general public.
 
   </details>
-- [UFRJ SegTIC / TROTI (Universidade Federal do Rio de Janeiro)](https://seguranca.tic.ufrj.br/denuncie-um-incidente/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UFRJ SegTIC / TROTI (Universidade Federal do Rio de Janeiro)](https://seguranca.tic.ufrj.br/denuncie-um-incidente/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -495,7 +503,7 @@
   - UFRJ's DivSEG/TROTI incident response team accepts information security incident reports through an online form or by email to incidentes@tic.ufrj.br. The university service catalog says the service is open to any citizen, can be anonymous through the form, and has a 7-business-day deadline.
 
   </details>
-- [UFSCar security.txt (Universidade Federal de São Carlos)](https://www.ufscar.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UFSCar security.txt (Universidade Federal de São Carlos)](https://www.ufscar.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -505,7 +513,7 @@
   - RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file.
 
   </details>
-- [UnB - Universidade de Brasília](https://etir.unb.br/quem-somos/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UnB - Universidade de Brasília](https://etir.unb.br/quem-somos/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -514,7 +522,7 @@
   - ETIR central contact; permission first.
 
   </details>
-- [Unifor](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Unifor](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -524,7 +532,7 @@
   - Open to international researchers. Security/data incident form open to anyone.
 
   </details>
-- [USP CSIRT](https://CERT.br/csirts/brazil/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [USP CSIRT](https://CERT.br/csirts/brazil/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

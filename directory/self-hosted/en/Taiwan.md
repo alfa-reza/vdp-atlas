@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -15,7 +23,7 @@
 
 ## National government (3)
 
-- [TWCERT/CC Coordinated Vulnerability Disclosure](https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [TWCERT/CC Coordinated Vulnerability Disclosure](https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -33,7 +41,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Financial Information Sharing and Analysis Center (F-ISAC Taiwan)](https://www.fisac.tw/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Financial Information Sharing and Analysis Center (F-ISAC Taiwan)](https://www.fisac.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -45,7 +53,7 @@
   - Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw.
 
   </details>
-- [TANet CERT](https://info.cert.tanet.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TANet CERT](https://info.cert.tanet.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -58,7 +66,7 @@
 
 ## Subnational governments (2)
 
-- [HITCON ZeroDay](https://zeroday.hitcon.org) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [HITCON ZeroDay](https://zeroday.hitcon.org) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -75,7 +83,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)](https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Taipei City Government Cybersecurity Center (臺北市政府資訊局資通安全中心)](https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -88,7 +96,7 @@
 
 ## Companies & platforms (10)
 
-- [ASUS PSIRT](https://www.asus.com/security-advisory) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [ASUS PSIRT](https://www.asus.com/security-advisory) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -101,7 +109,7 @@
 
   </details>
 
-- [AUO Display Plus](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [AUO Display Plus](https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -126,7 +134,7 @@
 
   </details>
 
-- [ITE Tech PSIRT](https://www.ite.com.tw/en/about/vision) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [ITE Tech PSIRT](https://www.ite.com.tw/en/about/vision) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -152,7 +160,7 @@
 
   </details>
 
-- [MediaTek Product Security](https://corp.mediatek.com/product-security-bulletin/January-2026) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [MediaTek Product Security](https://corp.mediatek.com/product-security-bulletin/January-2026) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -164,7 +172,7 @@
 
   </details>
 
-- [Synology](https://www.synology.com/de-de/security/bounty_program#scope_and_reward) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Synology](https://www.synology.com/de-de/security/bounty_program#scope_and_reward) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -181,7 +189,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [D-Link Security](http://securityadvisories.dlink.com/security/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit">
+- [D-Link Security](http://securityadvisories.dlink.com/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -193,7 +201,7 @@
   - Advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit.
 
   </details>
-- [ZyTemp / Radiant Innovation](https://www.zytemp.com/support/security/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [ZyTemp / Radiant Innovation](https://www.zytemp.com/support/security/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -204,7 +212,7 @@
   - No recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition.
 
   </details>
-- [Zyxel PSIRT](https://www.zyxel.com/global/en/support/security-psirt-policy) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Zyxel PSIRT](https://www.zyxel.com/global/en/support/security-psirt-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -223,7 +231,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NTU Information Security Center (臺大資訊安全中心)](https://cert.ntu.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [NTU Information Security Center (臺大資訊安全中心)](https://cert.ntu.edu.tw/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

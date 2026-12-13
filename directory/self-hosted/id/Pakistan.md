@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (3)
 
-- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -32,7 +40,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -42,7 +50,7 @@
   - Kontak security.txt admin@nccia.gov.pk; lembaga siber pemerintah; temuan pasif saja, jangan pernah menguji aktif.
 
   </details>
-- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -57,7 +65,7 @@
 
 ## Perusahaan & platform (7)
 
-- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -71,7 +79,7 @@
 
   </details>
 
-- [Meri Pharmacy](https://meripharmacy.pk/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Meri Pharmacy](https://meripharmacy.pk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -86,7 +94,7 @@
 
   </details>
 
-- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -102,7 +110,7 @@
 
   </details>
 
-- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -117,7 +125,7 @@
 
   </details>
 
-- [Pak-LLM Coder](https://coder.pak-llm.com/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Pak-LLM Coder](https://coder.pak-llm.com/security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -130,7 +138,7 @@
 
   </details>
 
-- [ROZEE.PK](https://www.rozee.pk/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [ROZEE.PK](https://www.rozee.pk/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -146,7 +154,7 @@
 
   </details>
 
-- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

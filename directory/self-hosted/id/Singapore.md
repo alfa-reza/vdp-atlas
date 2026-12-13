@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [GovTech VDP](https://www.tech.gov.sg/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [GovTech VDP](https://www.tech.gov.sg/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -30,7 +38,7 @@
   - ⚠️ Amati-dan-laporkan saja: pengujian dan eksploitasi dilarang serta tanpa safe harbor tertulis; pengakuan dapat diberikan atas diskresi penuh GovTech; konfirmasi ketentuan kebijakan langsung di browser sebelum bertindak.
 
   </details>
-- [IMDA Cyber Security Vulnerability Reporting (CSVR) Guide](https://www.imda.gov.sg/regulations-and-licensing-listing/cyber-security-vulnerability-reporting--csvr--guide) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [IMDA Cyber Security Vulnerability Reporting (CSVR) Guide](https://www.imda.gov.sg/regulations-and-licensing-listing/cyber-security-vulnerability-reporting--csvr--guide) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -41,7 +49,7 @@
   - IMDA mengoordinasikan laporan kerentanan pada aplikasi dan jaringan publik milik penyedia layanan telekomunikasi, penyiaran, media cetak dan pos di Singapura. Laporan dikirim via email ke ISG_CERT@imda.gov.sg dengan awalan subjek [CSVR], opsional terenkripsi PGP dengan kunci di halaman. IMDA menyatakan tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata atau pidana.
 
   </details>
-- [Maritime and Port Authority of Singapore - OCEANS-X Report Vulnerability](https://oceans-x.mpa.gov.sg/report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Maritime and Port Authority of Singapore - OCEANS-X Report Vulnerability](https://oceans-x.mpa.gov.sg/report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -52,7 +60,7 @@
   - Halaman Report Vulnerability layanan data maritim OCEANS-X milik MPA. Halaman berterima kasih atas pengungkapan bertanggung jawab dan meminta kerentanan dikirim via email ke OCEANS-X@mpa.gov.sg. Tidak ada cakupan, hadiah atau ketentuan safe harbor.
 
   </details>
-- [SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure](https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Laporkan lebih dulu ke pemilik sistem; SingCERT hanya berkoordinasi bila pemilik tidak dapat dihubungi. Bila memungkinkan, minta izin pemilik sebelum melakukan pengujian.
+- [SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure](https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Laporkan lebih dulu ke pemilik sistem; SingCERT hanya berkoordinasi bila pemilik tidak dapat dihubungi. Bila memungkinkan, minta izin pemilik sebelum melakukan pengujian.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -91,7 +99,7 @@
 
   </details>
 
-- [Ghost](https://docs.ghost.org/security) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Ghost](https://docs.ghost.org/security) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -126,7 +134,7 @@
 
   </details>
 
-- [RedStorm](https://www.redstorm.io/researcher/programs/rswebapppltf) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [RedStorm](https://www.redstorm.io/researcher/programs/rswebapppltf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -138,7 +146,7 @@
 
   </details>
 
-- [Zinc](https://www.zinc.sg/disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Zinc](https://www.zinc.sg/disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -156,7 +164,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Changi Airport Group](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Changi Airport Group](https://www.changiairport.com/en/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -166,7 +174,7 @@
   - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Halaman VDP resmi secara tegas melarang pengujian atau eksploitasi; tanpa jaminan respons; hanya kanal pelaporan pasif.
 
   </details>
-- [M1 Vulnerability Disclosure Policy](https://www.m1.com.sg/report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [M1 Vulnerability Disclosure Policy](https://www.m1.com.sg/report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -176,7 +184,7 @@
   - Formulir pengungkapan yang dihosting sendiri di situs M1. Kebijakan secara tegas tidak mengizinkan tindakan yang melanggar hukum yang berlaku, dan tidak menawarkan imbalan maupun pengakuan.
 
   </details>
-- [NTUC Enterprise](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [NTUC Enterprise](https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -186,7 +194,7 @@
   - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Konfirmasi bila diterima, tanpa remunerasi; respons awal ≤3 hari kerja; 37 aset termasuk FairPrice.
 
   </details>
-- [Trust Bank Vulnerability Disclosure Policy](https://trustbank.sg/vulnerability-disclosure-policy) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Trust Bank Vulnerability Disclosure Policy](https://trustbank.sg/vulnerability-disclosure-policy) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -196,7 +204,7 @@
   - VDP bank digital. Pengujian terbatas pada akun dan layanan milik Anda sendiri, dan kebijakan menyatakan Trust Bank tidak memberikan perlindungan atau kekebalan dari tanggung jawab perdata maupun pidana serta tidak memberi imbalan.
 
   </details>
-- [UOB Vulnerability Disclosure Programme](https://www.uob.com.sg/uobgroup/vdp-eg.page) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [UOB Vulnerability Disclosure Programme](https://www.uob.com.sg/uobgroup/vdp-eg.page) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

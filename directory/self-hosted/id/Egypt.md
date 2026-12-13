@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [EG-CERT](https://egcert.eg) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [EG-CERT](https://egcert.eg) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -31,7 +39,7 @@
   - Dukungan infrastruktur kritis 24 jam, anggota FIRST sejak 2012.
 
   </details>
-- [EG-FinCIRT (Central Bank of Egypt)](https://www.egfincirt.org.eg/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [EG-FinCIRT (Central Bank of Egypt)](https://www.egfincirt.org.eg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -46,7 +54,7 @@
 
 ## Perusahaan & platform (8)
 
-- [AFDEI / Arab Unified Market](https://afdei.org/en/market/legal/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [AFDEI / Arab Unified Market](https://afdei.org/en/market/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -60,7 +68,7 @@
 
   </details>
 
-- [Al-Azab Construction](https://alazab.com/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Al-Azab Construction](https://alazab.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -74,7 +82,7 @@
 
   </details>
 
-- [AlZayat International Law Firm](https://alzayatfirm.com/security-policy/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Kebijakan tidak memberi izin untuk menyelidiki melebihi yang diperlukan untuk menunjukkan temuan; minta konfirmasi tertulis terlebih dahulu
+- [AlZayat International Law Firm](https://alzayatfirm.com/security-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Kebijakan tidak memberi izin untuk menyelidiki melebihi yang diperlukan untuk menunjukkan temuan; minta konfirmasi tertulis terlebih dahulu
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -87,7 +95,7 @@
 
   </details>
 
-- [My App Solutions / MAS](https://myappmas.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [My App Solutions / MAS](https://myappmas.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -101,7 +109,7 @@
 
   </details>
 
-- [Nezam / Nomeda](https://nezam.nomeda.tech/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Nezam / Nomeda](https://nezam.nomeda.tech/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -113,7 +121,7 @@
 
   </details>
 
-- [Nomakkin](https://nomakkin.com/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Nomakkin](https://nomakkin.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -127,7 +135,7 @@
 
   </details>
 
-- [Rabbit](https://www.rabbitmart.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pelapor harus berusia minimal 18 tahun dan bukan karyawan, kontraktor, vendor Rabbit saat ini atau baru-baru ini, maupun anggota keluarga mereka.
+- [Rabbit](https://www.rabbitmart.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pelapor harus berusia minimal 18 tahun dan bukan karyawan, kontraktor, vendor Rabbit saat ini atau baru-baru ini, maupun anggota keluarga mereka.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -149,7 +157,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [onebank](https://onebank.eg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [onebank](https://onebank.eg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -167,7 +175,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Tanta University security.txt](https://tanta.edu.eg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Tanta University security.txt](https://tanta.edu.eg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -177,7 +185,7 @@
   - University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel.
 
   </details>
-- [The American University in Cairo](https://www.aucegypt.edu/digital-transformation/information-security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [The American University in Cairo](https://www.aucegypt.edu/digital-transformation/information-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -15,7 +23,7 @@
 
 ## National government (7)
 
-- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [GCSB / New Zealand Intelligence Community](https://www.gcsb.govt.nz/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -30,7 +38,7 @@
 
   </details>
 
-- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [Ministry of Education (New Zealand)](https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -57,7 +65,7 @@
 
   </details>
 
-- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -77,7 +85,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Ministry of Health (New Zealand), Manatu Hauora](https://health.govt.nz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -89,7 +97,7 @@
   - Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page.
 
   </details>
-- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [NCSC NZ](https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -98,7 +106,7 @@
   - Intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details.
 
   </details>
-- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [NZITF Coordinated Disclosure](https://nzitf.org.nz/coordinated-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -113,7 +121,7 @@
 
 ## Subnational governments (2)
 
-- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Canterbury](https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -130,7 +138,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Bay of Plenty Regional Council](https://www.boprc.govt.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -157,7 +165,7 @@
 
   </details>
 
-- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -174,7 +182,7 @@
 
   </details>
 
-- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Air New Zealand](https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -187,7 +195,7 @@
 
   </details>
 
-- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [ASB Bank Responsible Disclosure Programme](https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -234,7 +242,7 @@
 
   </details>
 
-- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Vend](https://www.vend.com/responsible-disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -256,7 +264,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Fisher & Paykel Appliances](https://www.fisherpaykel.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -269,7 +277,7 @@
   - security.txt publishes an information-security email address and an OpenPGP key. No policy page, scope or safe-harbour statement is published.
 
   </details>
-- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Genesis Energy](https://www.genesisenergy.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -281,7 +289,7 @@
   - security.txt publishes a security contact email only; no policy, scope or reward information is published.
 
   </details>
-- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Heartland Bank](https://www.heartland.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -294,7 +302,7 @@
   - security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published.
 
   </details>
-- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Kiwibank Responsible Disclosure Programme](https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -305,7 +313,7 @@
   - Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.
 
   </details>
-- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Pushpay](https://www.pushpay.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -317,7 +325,7 @@
   - security.txt gives a security email and states that Pushpay does not pay bug bounties.
 
   </details>
-- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Trade Me](https://www.trademe.co.nz) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

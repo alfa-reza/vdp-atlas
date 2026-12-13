@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (8)
 
-- [De Rechtspraak](https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [De Rechtspraak](https://www.rechtspraak.nl/English/Contact/Pages/Contact-point-vulnerabilities-responsible-disclosure.aspx) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -29,7 +37,7 @@
 
   </details>
 
-- [DeNederlandscheBank](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [DeNederlandscheBank](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -41,7 +49,7 @@
 
   </details>
 
-- [Dutch Tax / FIOD / Toeslagen CVD](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
+- [Dutch Tax / FIOD / Toeslagen CVD](https://belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,7 +62,7 @@
 
   </details>
 
-- [Eerste Kamer der Staten-Generaal](https://www.eerstekamer.nl/begrip/responsible_disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
+- [Eerste Kamer der Staten-Generaal](https://www.eerstekamer.nl/begrip/responsible_disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -79,7 +87,7 @@
 
   </details>
 
-- [NCSC-NL CVD](https://www.ncsc.nl/en/services/report-a-vulnerability) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [NCSC-NL CVD](https://www.ncsc.nl/en/services/report-a-vulnerability) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -92,7 +100,7 @@
 
   </details>
 
-- [Nederlandse Omroep Stichting (NOS)](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Nederlandse Omroep Stichting (NOS)](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -107,7 +115,7 @@
 
   </details>
 
-- [Statistics Netherlands (CBS)](https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
+- [Statistics Netherlands (CBS)](https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -123,7 +131,7 @@
 
 ## Pemerintah daerah (67)
 
-- [Alkmaar](https://www.alkmaar.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Alkmaar](https://www.alkmaar.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -137,7 +145,7 @@
 
   </details>
 
-- [Amsterdam](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Amsterdam](https://www.amsterdam.nl/en/general-items/items-footer/privacy-city-of-amsterdam/information-security/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -149,7 +157,7 @@
 
   </details>
 
-- [Apeldoorn](https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Apeldoorn](https://www.apeldoorn.nl/en/coordinated-vulnerability-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -163,7 +171,7 @@
 
   </details>
 
-- [Beverwijk](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Beverwijk](https://www.beverwijk.nl/coordinated-vulnerability-disclosure-nl) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -176,7 +184,7 @@
 
   </details>
 
-- [Breda](https://www.breda.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Breda](https://www.breda.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -189,7 +197,7 @@
 
   </details>
 
-- [CERT-WM](https://www.cert-wm.nl/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [CERT-WM](https://www.cert-wm.nl/coordinated-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -204,7 +212,7 @@
 
   </details>
 
-- [De Fryske Marren](https://www.defryskemarren.nl/privacy/datalek-melden-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [De Fryske Marren](https://www.defryskemarren.nl/privacy/datalek-melden-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -219,7 +227,7 @@
 
   </details>
 
-- [Emmen](https://gemeente.emmen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Emmen](https://gemeente.emmen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -234,7 +242,7 @@
 
   </details>
 
-- [Enschede](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Enschede](https://www.enschede.nl/kwetsbaarheid-melden-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -249,7 +257,7 @@
 
   </details>
 
-- [Epe](https://www.epe.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Epe](https://www.epe.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -262,7 +270,7 @@
 
   </details>
 
-- [Flevoland Province](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Flevoland Province](https://www.flevoland.nl/loket/doorgeven/zwakke-plek-informatiesystemen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -276,7 +284,7 @@
 
   </details>
 
-- [Fryslân Province](https://www.fryslan.frl/over-deze-site) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Fryslân Province](https://www.fryslan.frl/over-deze-site) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -291,7 +299,7 @@
 
   </details>
 
-- [Gelderland Province](https://www.gelderland.nl/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Gelderland Province](https://www.gelderland.nl/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -304,7 +312,7 @@
 
   </details>
 
-- [Gemeente Alphen aan den Rijn](https://www.alphenaandenrijn.nl/Over_deze_website/Kwetsbaarheid_computersysteem_melden) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Alphen aan den Rijn](https://www.alphenaandenrijn.nl/Over_deze_website/Kwetsbaarheid_computersysteem_melden) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -317,7 +325,7 @@
 
   </details>
 
-- [Gemeente Amersfoort](https://www.amersfoort.nl/over-deze-website) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Amersfoort](https://www.amersfoort.nl/over-deze-website) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -330,7 +338,7 @@
 
   </details>
 
-- [Gemeente Amstelveen](https://www.amstelveen.nl/beveiligingslek-andere-kwetsbaarheid-melden-cvd) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Amstelveen](https://www.amstelveen.nl/beveiligingslek-andere-kwetsbaarheid-melden-cvd) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -345,7 +353,7 @@
 
   </details>
 
-- [Gemeente Arnhem](https://www.arnhem.nl) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Gemeente Arnhem](https://www.arnhem.nl) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -362,7 +370,7 @@
 
   </details>
 
-- [Gemeente Den Haag](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Gemeente Den Haag](https://www.denhaag.nl/nl/digitaal-den-haag/kwetsbaarheid-melden-cvd/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -376,7 +384,7 @@
 
   </details>
 
-- [Gemeente Deventer](https://www.deventer.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Deventer](https://www.deventer.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -392,7 +400,7 @@
 
   </details>
 
-- [Gemeente Dordrecht](https://cms.dordrecht.nl/Configuratie/Footer/Over_de_website/Over_de_website/Zwakke_plek_in_onze_systemen) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Dordrecht](https://cms.dordrecht.nl/Configuratie/Footer/Over_de_website/Over_de_website/Zwakke_plek_in_onze_systemen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -408,7 +416,7 @@
 
   </details>
 
-- [Gemeente Gouda](https://www.gouda.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Gouda](https://www.gouda.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -423,7 +431,7 @@
 
   </details>
 
-- [Gemeente Heerlen](https://www.heerlen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Heerlen](https://www.heerlen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -436,7 +444,7 @@
 
   </details>
 
-- [Gemeente Leeuwarden](https://www.leeuwarden.nl/privacy-en-avg/datalek-of-ander-incident-melden/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Gemeente Leeuwarden](https://www.leeuwarden.nl/privacy-en-avg/datalek-of-ander-incident-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -450,7 +458,7 @@
 
   </details>
 
-- [Gemeente Maastricht](https://www.maastricht.nl) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Maastricht](https://www.maastricht.nl) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -468,7 +476,7 @@
 
   </details>
 
-- [Gemeente Nijmegen](https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Gemeente Nijmegen](https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -484,7 +492,7 @@
 
   </details>
 
-- [Gemeente Raalte](https://www.raalte.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Gemeente Raalte](https://www.raalte.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -497,7 +505,7 @@
 
   </details>
 
-- [Gemeente Sittard-Geleen](https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/kwetsbaarheidsmelding/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gemeente Sittard-Geleen](https://sittard-geleen.nl/onderwerpen/regelen/melding-of-klacht/kwetsbaarheidsmelding/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -511,7 +519,7 @@
 
   </details>
 
-- [Gemeente Sluis](https://www.gemeentesluis.nl/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> (parsial)
+- [Gemeente Sluis](https://www.gemeentesluis.nl/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -524,7 +532,7 @@
 
   </details>
 
-- [Gemeente Waalwijk](https://www.waalwijk.nl/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> (parsial)
+- [Gemeente Waalwijk](https://www.waalwijk.nl/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -537,7 +545,7 @@
 
   </details>
 
-- [Gemeente Wageningen](https://www.wageningen.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Gemeente Wageningen](https://www.wageningen.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -551,7 +559,7 @@
 
   </details>
 
-- [Groningen city](https://gemeente.groningen.nl/file/beleid-responsible-disclosure-gemeente-groningen) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Groningen city](https://gemeente.groningen.nl/file/beleid-responsible-disclosure-gemeente-groningen) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -566,7 +574,7 @@
 
   </details>
 
-- [Groningen Province](https://www.provinciegroningen.nl/service/kwetsbaarheid-melden-/-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Groningen Province](https://www.provinciegroningen.nl/service/kwetsbaarheid-melden-/-responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -580,7 +588,7 @@
 
   </details>
 
-- [Het Waterschapshuis](https://www.hetwaterschapshuis.nl/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> (parsial)
+- [Het Waterschapshuis](https://www.hetwaterschapshuis.nl/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -593,7 +601,7 @@
 
   </details>
 
-- [Hoorn](https://www.hoorn.nl/responsibledisclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Hoorn](https://www.hoorn.nl/responsibledisclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -608,7 +616,7 @@
 
   </details>
 
-- [Leiden](https://gemeente.leiden.nl/responsible-disclosure-meld-een-zwakke-plek-in-onze-systemen/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Leiden](https://gemeente.leiden.nl/responsible-disclosure-meld-een-zwakke-plek-in-onze-systemen/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -624,7 +632,7 @@
 
   </details>
 
-- [Limburg Province](https://www.limburg.nl/publish/pages/133/beleid_responsible_disclosure_provincie_limburg_1.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Limburg Province](https://www.limburg.nl/publish/pages/133/beleid_responsible_disclosure_provincie_limburg_1.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -639,7 +647,7 @@
 
   </details>
 
-- [Maasdriel](https://www.maasdriel.nl/inwoner-en-ondernemer/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Maasdriel](https://www.maasdriel.nl/inwoner-en-ondernemer/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -655,7 +663,7 @@
 
   </details>
 
-- [Moerdijk](https://werkenbij.moerdijk.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Moerdijk](https://werkenbij.moerdijk.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -670,7 +678,7 @@
 
   </details>
 
-- [Noord-Brabant Province](https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Noord-Brabant Province](https://www.brabant.nl/loket/klachten-bezwaar/@5679/responsible-disclosure-provincie/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -685,7 +693,7 @@
 
   </details>
 
-- [Noord-Holland Province](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Noord-Holland Province](https://www.noord-holland.nl/Home/Beheer/Meta/Responsible_Disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -698,7 +706,7 @@
 
   </details>
 
-- [Omgevingsdienst Zuidoost-Brabant](https://odzob.nl/file-download/download/public/2962) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Omgevingsdienst Zuidoost-Brabant](https://odzob.nl/file-download/download/public/2962) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -713,7 +721,7 @@
 
   </details>
 
-- [Overbetuwe](https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Overbetuwe](https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -727,7 +735,7 @@
 
   </details>
 
-- [Overijssel Province](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Overijssel Province](https://www.overijssel.nl/over-overijssel/informatiebeveiliging) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -740,7 +748,7 @@
 
   </details>
 
-- [RID Utrecht](https://www.rid-utrecht.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [RID Utrecht](https://www.rid-utrecht.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -756,7 +764,7 @@
 
   </details>
 
-- [Rotterdam](https://www.rotterdam.nl/responsible-disclosure) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Rotterdam](https://www.rotterdam.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -768,7 +776,7 @@
 
   </details>
 
-- [Súdwest-Fryslân](https://sudwestfryslan.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Súdwest-Fryslân](https://sudwestfryslan.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -783,7 +791,7 @@
 
   </details>
 
-- [Tilburg](https://www.tilburg.nl/proclaimer/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Tilburg](https://www.tilburg.nl/proclaimer/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -795,7 +803,7 @@
 
   </details>
 
-- [Utrecht Province](https://www.provincie-utrecht.nl/responsible-disclosure) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Utrecht Province](https://www.provincie-utrecht.nl/responsible-disclosure) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -808,7 +816,7 @@
 
   </details>
 
-- [Veenendaal](https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Veenendaal](https://www.veenendaal.nl/algemeen/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -823,7 +831,7 @@
 
   </details>
 
-- [Veere](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Veere](https://www.veere.nl/coordinated-vulnerability-disclosure-veere) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -836,7 +844,7 @@
 
   </details>
 
-- [Veiligheidsregio IJsselland](https://www.vrijsselland.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Veiligheidsregio IJsselland](https://www.vrijsselland.nl/kwetsbaarheid-melden/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -851,7 +859,7 @@
 
   </details>
 
-- [Velsen](https://www.velsen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Velsen](https://www.velsen.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -867,7 +875,7 @@
 
   </details>
 
-- [VNG](https://vng.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [VNG](https://vng.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -881,7 +889,7 @@
 
   </details>
 
-- [Zaanstad](https://www.zaanstad.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Zaanstad](https://www.zaanstad.nl/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -894,7 +902,7 @@
 
   </details>
 
-- [Zaltbommel](https://www.zaltbommel.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Zaltbommel](https://www.zaltbommel.nl/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -910,7 +918,7 @@
 
   </details>
 
-- [Zeeland Province](https://www.zeeland.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Zeeland Province](https://www.zeeland.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -937,7 +945,7 @@
 
   </details>
 
-- [Zutphen](https://zutphen.nl/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Zutphen](https://zutphen.nl/privacy/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -951,7 +959,7 @@
 
   </details>
 
-- [Zwolle](https://www.zwolle.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Zwolle](https://www.zwolle.nl/kwetsbaarheid-melden) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -972,7 +980,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Drenthe Province](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Drenthe Province](https://www.provincie.drenthe.nl/loket/klachten-bezwaar/melding-vermoeden-kwetsbaarheid/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -984,7 +992,7 @@
   - Kanal pelaporan pasif: provinsi meminta pelapor tidak mencari lebih jauh pada kecurigaan sekecil apa pun ("bij het geringste vermoeden niet verder te zoeken") dan melaporkan temuan insidental lewat formulir kontak umum atau secara anonim via NCSC. Kalimat hukumnya cacat sebagaimana diterbitkan (menyatakan konsekuensi hukum pada prinsipnya akan melekat pada laporan), sehingga tidak ada safe harbor yang dicatat; jangan melakukan pengujian. Tanda terima kasih yang layak dapat diberikan.
 
   </details>
-- [Gemeente Almere](https://www.almere.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Gemeente Almere](https://www.almere.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -995,7 +1003,7 @@
   - security.txt dibaca langsung di domain resmi; file menyebut almere.nl sebagai titik pelaporan pusat untuk kerentanan dan insiden pada situs web yang dikelola gemeente; hanya kontak, tanpa halaman kebijakan, undangan pengujian atau janji safe harbor di file.
 
   </details>
-- [Gemeente Hilversum](https://hilversum.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Gemeente Hilversum](https://hilversum.nl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1010,7 +1018,7 @@
   - security.txt bertanda tangan PGP. Laporan juga dapat dikirim ke incident@IBDgemeenten.nl, layanan insiden bersama pemerintah kota.
 
   </details>
-- [Hoogheemraadschap van Rijnland](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Hoogheemraadschap van Rijnland](https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1021,7 +1029,7 @@
   - Titik pelaporan kerentanan: "Bij ontdekking van een onbekend beveiligingsprobleem bieden we een passende beloning, afhankelijk van de ernst en kwaliteit van de melding." Tidak ada aturan pengujian atau janji tanpa tindakan hukum yang diambil; anggap sebagai saluran pelaporan.
 
   </details>
-- [Veiligheidsregio Rotterdam-Rijnmond](https://vr-rr.nl/contact/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Veiligheidsregio Rotterdam-Rijnmond](https://vr-rr.nl/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1032,7 +1040,7 @@
   - Regio keamanan; pengakuan tidak dijanjikan; temuan pasif paling cocok.
 
   </details>
-- [Veiligheidsregio Zeeland](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Veiligheidsregio Zeeland](https://www.veiligheidsregiozeeland.nl/melden-kwetsbaarheden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1043,7 +1051,7 @@
   - Halaman resmi "Melden kwetsbaarheden"; tanpa safe harbor eksplisit (penyalahgunaan dapat berujung laporan polisi; eksplisit bukan undangan scan aktif); tanpa janji pengakuan; kontak balik ≤2 hari kerja.
 
   </details>
-- [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Waterschap Hollandse Delta](https://www.wshd.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1053,7 +1061,7 @@
   - Kerentanan dilaporkan melalui CERT-WM (Computer Emergency Response Team - Watermanagement), CERT sektoral; halaman ini adalah rujukan, bukan program pengujian mandiri.
 
   </details>
-- [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Waterschap Rijn en IJssel](https://www.wrij.nl/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1067,7 +1075,7 @@
 
 ## Perusahaan & platform (75)
 
-- [Abn Amro](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Abn Amro](https://www.abnamro.nl/en/personal/overabnamro/secure-banking/responsible-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1079,7 +1087,7 @@
 
   </details>
 
-- [Achmea](https://www.achmea.nl/en/responsibledisclosure) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Achmea](https://www.achmea.nl/en/responsibledisclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1090,7 +1098,7 @@
 
   </details>
 
-- [Ahold Delhaize](https://aholddelhaize.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Ahold Delhaize](https://aholddelhaize.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1103,7 +1111,7 @@
 
   </details>
 
-- [Air Miles](https://product.airmiles.nl/nl/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Air Miles](https://product.airmiles.nl/nl/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1115,7 +1123,7 @@
 
   </details>
 
-- [Apptimate Academy](https://apptimate.academy/en/legal/security/download) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Apptimate Academy](https://apptimate.academy/en/legal/security/download) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1141,7 +1149,7 @@
 
   </details>
 
-- [AVROTROS](https://www.avrotros.nl/privacy/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [AVROTROS](https://www.avrotros.nl/privacy/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1156,7 +1164,7 @@
 
   </details>
 
-- [Bitsoffreedom](https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Bitsoffreedom](https://www.bitsoffreedom.nl/en/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1179,7 +1187,7 @@
 
   </details>
 
-- [Bunq](https://www.bunq.com/documents/responsible-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Bunq](https://www.bunq.com/documents/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1214,7 +1222,7 @@
 
   </details>
 
-- [Conclusion](https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Conclusion](https://www.conclusion.com/nl-nl/privacy-security/coordinated-vulnerability-disclosure-report) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1237,7 +1245,7 @@
 
   </details>
 
-- [D66](https://d66.nl/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [D66](https://d66.nl/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1296,7 +1304,7 @@
 
   </details>
 
-- [Gamma](https://www.gamma.nl/klantenservice/veiligheid-privacy/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Gamma](https://www.gamma.nl/klantenservice/veiligheid-privacy/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1374,7 +1382,7 @@
 
   </details>
 
-- [HTM](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [HTM](https://www.htm.nl/en/general-terms-and-conditions/responsible-disclosure/hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1397,7 +1405,7 @@
 
   </details>
 
-- [Independer](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Independer](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1409,7 +1417,7 @@
 
   </details>
 
-- [Ing](https://ing.com/pages/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Ing](https://ing.com/pages/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1464,7 +1472,7 @@
 
   </details>
 
-- [MMC](https://www.mmc.nl/disclaimer/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [MMC](https://www.mmc.nl/disclaimer/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1488,7 +1496,7 @@
 
   </details>
 
-- [NWB Bank](https://www.nwbbank.com/en/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [NWB Bank](https://www.nwbbank.com/en/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1522,7 +1530,7 @@
 
   </details>
 
-- [OV-chipkaart / Translink](https://www.ov-chipkaart.nl/en/responsible-disclocure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [OV-chipkaart / Translink](https://www.ov-chipkaart.nl/en/responsible-disclocure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1538,7 +1546,7 @@
 
   </details>
 
-- [PGGM](https://www.pggm.nl/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [PGGM](https://www.pggm.nl/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1562,7 +1570,7 @@
 
   </details>
 
-- [Pon Cat](https://www.pon-cat.com/en-nl/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Pon Cat](https://www.pon-cat.com/en-nl/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1585,7 +1593,7 @@
 
   </details>
 
-- [Port of Amsterdam](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Port of Amsterdam](https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1600,7 +1608,7 @@
 
   </details>
 
-- [Port of Rotterdam Authority](https://www.portofrotterdam.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Port of Rotterdam Authority](https://www.portofrotterdam.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1615,7 +1623,7 @@
 
   </details>
 
-- [Portbase](https://www.portbase.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Portbase](https://www.portbase.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1630,7 +1638,7 @@
 
   </details>
 
-- [PostNL](https://www.postnl.nl/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [PostNL](https://www.postnl.nl/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1666,7 +1674,7 @@
 
   </details>
 
-- [SIDN](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [SIDN](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1700,7 +1708,7 @@
 
   </details>
 
-- [Stedin](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Stedin](https://www.stedin.net/responsible-disclosure/responsible-disclosure-in-english) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1714,7 +1722,7 @@
 
   </details>
 
-- [SURF](https://www.surf.nl/en/hall-of-fame-0) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [SURF](https://www.surf.nl/en/hall-of-fame-0) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1726,7 +1734,7 @@
 
   </details>
 
-- [Taxi2Airport / Transferz](https://www.taxi2airport.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Taxi2Airport / Transferz](https://www.taxi2airport.com/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1763,7 +1771,7 @@
 
   </details>
 
-- [Touch Incentive](https://touchincentive.com/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Touch Incentive](https://touchincentive.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1800,7 +1808,7 @@
 
   </details>
 
-- [VI Company](https://www.vicompany.nl/legal/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [VI Company](https://www.vicompany.nl/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1834,7 +1842,7 @@
 
   </details>
 
-- [Waterschap Limburg](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Waterschap Limburg](https://www.waterschaplimburg.nl/info/coordinated-vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1848,7 +1856,7 @@
 
   </details>
 
-- [Waterschap Noorderzijlvest](https://www.noorderzijlvest.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Waterschap Noorderzijlvest](https://www.noorderzijlvest.nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1875,7 +1883,7 @@
 
   </details>
 
-- [WebOké](https://www.weboke.mt/report-a-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
+- [WebOké](https://www.weboke.mt/report-a-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1889,7 +1897,7 @@
 
   </details>
 
-- [Wefact](https://www.wefact.nl/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Wefact](https://www.wefact.nl/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1917,7 +1925,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Brabant Water](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Brabant Water](https://www.brabantwater.nl/index%2ephp/beveiligingslek-melden) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1927,7 +1935,7 @@
   - Tanpa pengakuan publik terjanji; ⚠️ penyalahgunaan dapat berujung laporan polisi; temuan pasif saja; pelaporan hanya via formulir; kontak ≤5 hari kerja.
 
   </details>
-- [Groningen Seaports](https://www.groningen-seaports.com/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Groningen Seaports](https://www.groningen-seaports.com/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1937,7 +1945,7 @@
   - Hanya paragraf singkat responsible disclosure; tanpa detail kebijakan, SLA, atau teks safe harbor. Kanal pasif.
 
   </details>
-- [Mediawijzer.net](https://www.mediawijzer.net/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Mediawijzer.net](https://www.mediawijzer.net/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1948,7 +1956,7 @@
   - Mediawijzer.net adalah organisasi literasi media Belanda yang menerbitkan kebijakan pengungkapan yang bertanggung jawab untuk situs Media Ukkie Dagen.
 
   </details>
-- [Omroep Gelderland](https://www.gld.nl) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Omroep Gelderland](https://www.gld.nl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1960,7 +1968,7 @@
   - Menunggu verifikasi URL kebijakan pengungkapan bertanggung jawab resmi.
 
   </details>
-- [Royal Schiphol Group](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Royal Schiphol Group](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-hall-of-fame/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1976,7 +1984,7 @@
 
 ## Universitas & institusi (24)
 
-- [Amsterdam University of Applied Sciences (AUAS)](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Amsterdam University of Applied Sciences (AUAS)](https://www.amsterdamuas.com/practical-matters/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1989,7 +1997,7 @@
 
   </details>
 
-- [Avans UAS](https://www.avans.nl/en/int/about-avans/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Avans UAS](https://www.avans.nl/en/int/about-avans/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2004,7 +2012,7 @@
 
   </details>
 
-- [Erasmus University Rotterdam](https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Erasmus University Rotterdam](https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2020,7 +2028,7 @@
 
   </details>
 
-- [Fontys](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Fontys](https://www.fontys.nl/en/About-Fontys/Who-we-are/Our-organisation/Rules-regulations/Report-a-Vulnerability-to-Fontys-Coordinated-Vulnerability-Disclosure.htm) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2033,7 +2041,7 @@
 
   </details>
 
-- [HAN UAS](https://www.han.nl/contact/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [HAN UAS](https://www.han.nl/contact/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2049,7 +2057,7 @@
 
   </details>
 
-- [Hanze University of Applied Sciences Groningen (Hanze CSIRT)](https://www.hanze.nl/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Hanze University of Applied Sciences Groningen (Hanze CSIRT)](https://www.hanze.nl/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2065,7 +2073,7 @@
 
   </details>
 
-- [Hogeschool Rotterdam](https://www.hogeschoolrotterdam.nl/footer-pages/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Hogeschool Rotterdam](https://www.hogeschoolrotterdam.nl/footer-pages/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2081,7 +2089,7 @@
 
   </details>
 
-- [Inholland UAS](https://www.inholland.nl/inhollandcom/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Inholland UAS](https://www.inholland.nl/inhollandcom/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2097,7 +2105,7 @@
 
   </details>
 
-- [Leiden University](https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Leiden University](https://www.staff.universiteitleiden.nl/security/information-security-and-privacy/working-securely-online/reporting-incidents) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2113,7 +2121,7 @@
 
   </details>
 
-- [Radboud University](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Radboud University](https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2128,7 +2136,7 @@
 
   </details>
 
-- [ROC Midden Nederland](https://www.rocmn.nl/responsible-disclosure-en) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [ROC Midden Nederland](https://www.rocmn.nl/responsible-disclosure-en) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2142,7 +2150,7 @@
 
   </details>
 
-- [Saxion](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Saxion](https://www.saxion.edu/about-saxion/our-organisation/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2154,7 +2162,7 @@
 
   </details>
 
-- [Tilburg University](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Tilburg University](https://www.tilburguniversity.edu/sites/default/files/download/Responsible%20Disclosure%20CERT%20mei%202024.pdf) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2168,7 +2176,7 @@
 
   </details>
 
-- [TU Delft](https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [TU Delft](https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2183,7 +2191,7 @@
 
   </details>
 
-- [TU/e Eindhoven](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [TU/e Eindhoven](https://www.tue.nl/en/our-university/about-the-university/support-services/library-and-information-services/ict-security/hall-of-fame-responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2198,7 +2206,7 @@
 
   </details>
 
-- [University of Amsterdam](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [University of Amsterdam](https://www.uva.nl/en/content/a-z/coordinated-vulnerability-disclosure/coordinated-vulnerability-disclosure.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2211,7 +2219,7 @@
 
   </details>
 
-- [University of Groningen](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Groningen](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2224,7 +2232,7 @@
 
   </details>
 
-- [University of Twente](https://www.utwente.nl/en/cyber-safety/responsible/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Twente](https://www.utwente.nl/en/cyber-safety/responsible/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2236,7 +2244,7 @@
 
   </details>
 
-- [Utrecht University](https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
+- [Utrecht University](https://www.uu.nl/en/organisation/information-and-technology-services-its/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2251,7 +2259,7 @@
 
   </details>
 
-- [Van Gogh Museum](https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Van Gogh Museum](https://www.vangoghmuseum.nl/en/about/organisation/terms-and-conditions/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2263,7 +2271,7 @@
 
   </details>
 
-- [VU Amsterdam](https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
+- [VU Amsterdam](https://vu.nl/nl/over-de-vu/meer-over/security-and-operations-control-center) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2278,7 +2286,7 @@
 
   </details>
 
-- [Wageningen WUR](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Wageningen WUR](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2289,7 +2297,7 @@
 
   </details>
 
-- [Windesheim UAS](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Windesheim UAS](https://www.windesheim.nl/over-windesheim/disclaimer/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2304,7 +2312,7 @@
 
   </details>
 
-- [Zuyd](https://www.zuyd.nl/en/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Zuyd](https://www.zuyd.nl/en/responsible-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2319,7 +2327,7 @@
 
 ## Open-source & infrastruktur (2)
 
-- [Internet Standards Platform (Internet.nl)](https://internet.nl/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Internet Standards Platform (Internet.nl)](https://internet.nl/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

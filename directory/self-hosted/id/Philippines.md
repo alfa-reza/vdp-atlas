@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (4)
 
-- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://dict.gov.ph/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Hadiah uang memerlukan verifikasi Know Your Contributor (KYC) DICT: ID resmi pemerintah yang valid, data kontak terverifikasi, dan Researcher Participation Agreement yang ditandatangani (ditambah NBI Clearance untuk program bug bounty privat). Laporan tanpa KYC tetap menerima pengakuan non-uang.
+- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://dict.gov.ph/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Hadiah uang memerlukan verifikasi Know Your Contributor (KYC) DICT: ID resmi pemerintah yang valid, data kontak terverifikasi, dan Researcher Participation Agreement yang ditandatangani (ditambah NBI Clearance untuk program bug bounty privat). Laporan tanpa KYC tetap menerima pengakuan non-uang.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,7 +46,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Department of Energy](https://doe.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Department of Energy](https://doe.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -48,7 +56,7 @@
   - security.txt terverifikasi (kedaluwarsa 2027-07-01)
 
   </details>
-- [National Computer Emergency Response Team (NCERT / CERT-PH) incident submission](https://www.ncert.gov.ph/submit-an-incident/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [National Computer Emergency Response Team (NCERT / CERT-PH) incident submission](https://www.ncert.gov.ph/submit-an-incident/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -58,7 +66,7 @@
   - CERT nasional di bawah Biro Keamanan Siber DICT menerima laporan insiden (lihat halaman resmi untuk kontak email dan telepon terkini). NCERT juga menerbitkan advisory. Tidak ada ketentuan VDP publik, safe harbor, Hall of Fame, atau bounty.
 
   </details>
-- [PCSSD](https://pcssd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [PCSSD](https://pcssd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -76,7 +84,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Bago City Water District](https://bagocitywd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Bago City Water District](https://bagocitywd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -86,7 +94,7 @@
   - Kontak Gmail (sinyal lemah)
 
   </details>
-- [Davao City Water District](https://davao-water.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Davao City Water District](https://davao-water.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -96,7 +104,7 @@
   - Kontak infosec.
 
   </details>
-- [Iligan City Cyber Incident Response System (CIRS)](https://ictc.iligan.gov.ph/iims/cirs/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Iligan City Cyber Incident Response System (CIRS)](https://ictc.iligan.gov.ph/iims/cirs/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -107,7 +115,7 @@
   - Portal pelaporan insiden siber yang dikelola Pusat Teknologi Informasi dan Komunikasi Kota Iligan. Warga dan pegawai kota dapat melaporkan phishing, malware, ransomware, kebocoran data, akses tidak sah dan sejenisnya tanpa akun; laporan ditangani secara rahasia sesuai Data Privacy Act.
 
   </details>
-- [Valenzuela City security.txt](https://nocontact.valenzuela.gov.ph/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Valenzuela City security.txt](https://nocontact.valenzuela.gov.ph/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -121,7 +129,7 @@
 
 ## Perusahaan & platform (2)
 
-- [Asian Development Bank](https://www.adb.org/who-we-are/cybersecurity) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Asian Development Bank](https://www.adb.org/who-we-are/cybersecurity) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -133,7 +141,7 @@
 
   </details>
 
-- [GCash](https://gcash.com/vulnerability-disclosure-program-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [GCash](https://gcash.com/vulnerability-disclosure-program-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -154,7 +162,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Ateneo de Manila University - University Data Protection Office](https://ateneo.edu/central/udpo/faqs/security-incidents) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Ateneo de Manila University - University Data Protection Office](https://ateneo.edu/central/udpo/faqs/security-incidents) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -165,7 +173,7 @@
   - Kantor Perlindungan Data Universitas dan Tim Respons Insiden Keamanannya menerima laporan insiden keamanan dan kebocoran data melalui Formulir Kontak publik dan alert.udpo@ateneo.edu (keluhan; info.udpo@ateneo.edu untuk pertanyaan). Ini adalah saluran pelaporan insiden, bukan izin untuk menguji sistem; tidak ditemukan kebijakan pengungkapan kerentanan atau bug bounty.
 
   </details>
-- [University of Nueva Caceres](https://unc.edu.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [University of Nueva Caceres](https://unc.edu.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -174,7 +182,7 @@
   - security.txt hanya menurut agregator (unc.edu.ph); verifikasi live sebelum melapor.
 
   </details>
-- [UP Diliman](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [UP Diliman](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -185,7 +193,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan terjanji; kanal insiden privasi terbuka siapa pun (dpo.updiliman@up.edu.ph); pelaporan insiden, bukan VDP kerentanan.
 
   </details>
-- [UP Mindanao](https://upmin.edu.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [UP Mindanao](https://upmin.edu.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

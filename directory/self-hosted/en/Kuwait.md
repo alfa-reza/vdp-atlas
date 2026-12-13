@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CITRA (Kuwait) cybersecurity and emergency response](https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CITRA (Kuwait) cybersecurity and emergency response](https://www.citra.gov.kw/sites/en/Pages/cybersecurity.aspx) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -31,7 +39,7 @@
   - CITRA is Kuwait's communications and IT regulator and states on this page that it carries out national cybersecurity and emergency-response duties for individuals, the public sector and the private sector. The cybersecurity contact is cs@citra.gov.kw (phone 125, WhatsApp 22330125). Security alerts and awareness material are published, but no vulnerability disclosure policy, safe harbor or reward is offered.
 
   </details>
-- [Kuwait Visa](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Kuwait Visa](https://kuwaitvisa.moi.gov.kw/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -45,7 +53,7 @@
 
 ## Companies & platforms (2)
 
-- [Alshaya Group](https://www.alshaya.com/kw/en/vdp/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Alshaya Group](https://www.alshaya.com/kw/en/vdp/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -59,7 +67,7 @@
 
   </details>
 
-- [Gulf Bank](https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Gulf Bank](https://www.e-gulfbank.com/en/direct-banking/safe-banking/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NCSC-FI Vulnerability Coordination](https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [NCSC-FI Vulnerability Coordination](https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -32,7 +40,7 @@
   - Terbuka untuk peneliti internasional. Layanan koordinasi kerentanan formal (Traficom/NCSC-FI): lapor ke sini bila pemilik layanan tidak punya kanal, tidak merespons, atau Anda ingin anonim; NCSC-FI membantu menemukan kontak yang tepat dan mengoordinasikan penanganan; e-service gratis "Report vulnerabilities"; tanpa safe harbor; berhenti menguji begitu kerentanan terkonfirmasi dan ikuti program organisasi target.
 
   </details>
-- [Traficom (Finnish Transport and Communications Agency)](https://www.traficom.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Traficom (Finnish Transport and Communications Agency)](https://www.traficom.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -51,7 +59,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- **Helsinki** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- **Helsinki** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -61,7 +69,7 @@
   - Terbuka untuk peneliti internasional. Contact-only; temuan pasif. csirt@hel.fi yang sebelumnya tercantum tidak terkonfirmasi di hel.fi; alamat resmi situasi keamanan informasi kota adalah kaskotietoturvatilanne@hel.fi (perlindungan data: tietosuoja@hel.fi). https://www.hel.fi/data-breach ditujukan bagi korban kebocoran data, bukan peneliti; tidak ada halaman keamanan peneliti publik.
 
   </details>
-- [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -75,7 +83,7 @@
 
 ## Perusahaan & platform (3)
 
-- [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -98,7 +106,7 @@
 
   </details>
 
-- [Verisure](https://www.verisure.fi/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Verisure](https://www.verisure.fi/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -118,7 +126,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Tampere University](https://www.tuni.fi/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Tampere University](https://www.tuni.fi/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -129,7 +137,7 @@
   - Kontak sec-report@tuni.fi dengan kunci PGP; tanggal Expires telah lewat, jadi kontak mungkin sudah usang. Tidak ada kebijakan atau izin pengujian di file tersebut.
 
   </details>
-- [University of Helsinki](https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [University of Helsinki](https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -140,7 +148,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan terjanji; pihak luar eksplisit diharapkan melapor deviasi keamanan (tietoturva@helsinki.fi)
 
   </details>
-- [University of Oulu](https://www.oulu.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [University of Oulu](https://www.oulu.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -151,7 +159,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [University of Turku](https://security.utu.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Turku](https://security.utu.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

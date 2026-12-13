@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -15,7 +23,7 @@
 
 ## National government (2)
 
-- [INCIBE-CERT CVD](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [INCIBE-CERT CVD](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -32,7 +40,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CCN-CERT](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CCN-CERT](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -46,7 +54,7 @@
 
 ## Subnational governments (12)
 
-- [City of Madrid](https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [City of Madrid](https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -60,7 +68,7 @@
 
   </details>
 
-- [Cyberzaintza / Basque Country](https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Cyberzaintza / Basque Country](https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -74,7 +82,7 @@
 
   </details>
 
-- [EducaMadrid "007"](https://www.educa2.madrid.org/.well-known/halloffame.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [EducaMadrid "007"](https://www.educa2.madrid.org/.well-known/halloffame.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -105,7 +113,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Andalucía SOC / AndalucíaCERT](https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Andalucía SOC / AndalucíaCERT](https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -116,7 +124,7 @@
   - Regional SOC for Junta systems.
 
   </details>
-- [Canarias CSIRT-CAN / CiberCentro](https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Canarias CSIRT-CAN / CiberCentro](https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -127,7 +135,7 @@
   - Shared CSIRT for 95 local entities (cabildos/ayuntamientos), 24/7 operation.
 
   </details>
-- [CATALONIA-CERT](https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CATALONIA-CERT](https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -138,7 +146,7 @@
   - Generalitat CSIRT (FIRST member); separate controlled-access bug bounty in PAID.
 
   </details>
-- [CSIRT de la Comunidad de Madrid - Agencia de Ciberseguridad de la Comunidad de Madrid](https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The CSIRT and coordination services of the Agencia de Ciberseguridad de la Comunidad de Madrid are directed at the public administrations and local entities of the Comunidad de Madrid.
+- [CSIRT de la Comunidad de Madrid - Agencia de Ciberseguridad de la Comunidad de Madrid](https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The CSIRT and coordination services of the Agencia de Ciberseguridad de la Comunidad de Madrid are directed at the public administrations and local entities of the Comunidad de Madrid.
   <details>
   <summary>Additional information</summary>
 
@@ -149,7 +157,7 @@
   - Regional cyber agency and CSIRT of the Comunidad de Madrid, created by Ley 14/2023. The Agencia de Ciberseguridad coordinates regional cybersecurity and runs a CSIRT for public administrations and support to local entities. Incident and cybersecurity contact: agencia@cibermad.com. The public page does not publish testing rules or safe harbor.
 
   </details>
-- [CSIRT.gal / Amtega](https://amtega.xunta.gal/gl/tematica/ciberseguridade) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CSIRT.gal / Amtega](https://amtega.xunta.gal/gl/tematica/ciberseguridade) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -160,7 +168,7 @@
   - Galician CSIRT covering local administration; no direct researcher email found; use 012@xunta.gal with a clear CSIRT.gal subject.
 
   </details>
-- [Illes Balears - IB Digital / Consell de Mallorca](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Illes Balears - IB Digital / Consell de Mallorca](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -169,7 +177,7 @@
   - New Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites.
 
   </details>
-- [Navarra Cybersecurity Center (NavCC)](https://www.navcc.es) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Navarra Cybersecurity Center (NavCC)](https://www.navcc.es) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -181,7 +189,7 @@
   - Cybersecurity center of the Government of Navarra, run by its Telecommunications, Infrastructure and Cybersecurity service. The contact page publishes info@navcc.es. No vulnerability disclosure policy, testing rules or safe harbor are published.
 
   </details>
-- [Talaia / CSIRT-CV](https://talaia.gva.es/es/contacte-csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Talaia / CSIRT-CV](https://talaia.gva.es/es/contacte-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -213,7 +221,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [esCERT-UPC (Universitat Politècnica de Catalunya)](https://escert.upc.edu/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The constituency is the UPC University community, with partial support to the Spanish Internet community; resolution services only for on-site UPC systems.
+- [esCERT-UPC (Universitat Politècnica de Catalunya)](https://escert.upc.edu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The constituency is the UPC University community, with partial support to the Spanish Internet community; resolution services only for on-site UPC systems.
   <details>
   <summary>Additional information</summary>
 
@@ -226,7 +234,7 @@
   - RFC 2350 profile gives cert@escert.upc.edu as the contact, PGP supported, and an incident form on the contact page. No testing authorization is stated.
 
   </details>
-- [Universitat Politècnica de València (UPV)](https://www.upv.es) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Vulnerability testing on UPV systems requires prior express authorisation; only incidental findings, without security testing, are accepted.
+- [Universitat Politècnica de València (UPV)](https://www.upv.es) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Vulnerability testing on UPV systems requires prior express authorisation; only incidental findings, without security testing, are accepted.
   <details>
   <summary>Additional information</summary>
 

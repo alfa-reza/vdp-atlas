@@ -8,13 +8,21 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
 </details>
 
-- [0x](https://immunefi.com/bug-bounty/0x/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [0x](https://immunefi.com/bug-bounty/0x/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -25,7 +33,7 @@
   - Platform-managed program
 
   </details>
-- [1inch - Aqua](https://immunefi.com/bug-bounty/1inch-aqua/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [1inch - Aqua](https://immunefi.com/bug-bounty/1inch-aqua/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -37,7 +45,7 @@
   - Platform-managed program
 
   </details>
-- [1inch - Aqua Improvement](https://immunefi.com/bug-bounty/1inch-aqua-improvement/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [1inch - Aqua Improvement](https://immunefi.com/bug-bounty/1inch-aqua-improvement/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -49,7 +57,7 @@
   - Platform-managed program
 
   </details>
-- [1inch - Business](https://immunefi.com/bug-bounty/1inch-business/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [1inch - Business](https://immunefi.com/bug-bounty/1inch-business/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -61,7 +69,7 @@
   - Platform-managed program
 
   </details>
-- [1inch - Infrastructure](https://immunefi.com/bug-bounty/1inch-infrastructure/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [1inch - Infrastructure](https://immunefi.com/bug-bounty/1inch-infrastructure/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -73,7 +81,7 @@
   - Platform-managed program
 
   </details>
-- [1inch - Smart Contracts](https://immunefi.com/bug-bounty/1inch-SmartContracts/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [1inch - Smart Contracts](https://immunefi.com/bug-bounty/1inch-SmartContracts/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -85,7 +93,7 @@
   - Platform-managed program
 
   </details>
-- [1inch - Wallet](https://immunefi.com/bug-bounty/1inch-wallet/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [1inch - Wallet](https://immunefi.com/bug-bounty/1inch-wallet/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -96,7 +104,7 @@
   - Platform-managed program
 
   </details>
-- [1inch - Web](https://immunefi.com/bug-bounty/1inch-web/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [1inch - Web](https://immunefi.com/bug-bounty/1inch-web/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -108,7 +116,7 @@
   - Platform-managed program
 
   </details>
-- [AAVE](https://immunefi.com/bug-bounty/aave/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [AAVE](https://immunefi.com/bug-bounty/aave/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -119,7 +127,7 @@
   - Platform-managed program
 
   </details>
-- [Aera](https://immunefi.com/bug-bounty/aera/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Aera](https://immunefi.com/bug-bounty/aera/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -131,7 +139,7 @@
   - Platform-managed program
 
   </details>
-- [Aevo](https://immunefi.com/bug-bounty/Aevo/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Aevo](https://immunefi.com/bug-bounty/Aevo/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -142,7 +150,7 @@
   - Platform-managed program
 
   </details>
-- [Alchemix](https://immunefi.com/bug-bounty/alchemix-1/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Alchemix](https://immunefi.com/bug-bounty/alchemix-1/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -155,7 +163,7 @@
   - Platform-managed program
 
   </details>
-- [Aleo](https://immunefi.com/bug-bounty/aleo/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Aleo](https://immunefi.com/bug-bounty/aleo/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -167,7 +175,7 @@
   - Platform-managed program
 
   </details>
-- [Ankr](https://immunefi.com/bug-bounty/ankr/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ankr](https://immunefi.com/bug-bounty/ankr/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -178,7 +186,7 @@
   - Platform-managed program
 
   </details>
-- [Ante Finance](https://immunefi.com/bug-bounty/antefinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ante Finance](https://immunefi.com/bug-bounty/antefinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -189,7 +197,7 @@
   - Platform-managed program
 
   </details>
-- [Arbitrum](https://immunefi.com/bug-bounty/arbitrum/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Arbitrum](https://immunefi.com/bug-bounty/arbitrum/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -200,7 +208,7 @@
   - Platform-managed program
 
   </details>
-- [Arkadiko](https://immunefi.com/bug-bounty/arkadiko/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Arkadiko](https://immunefi.com/bug-bounty/arkadiko/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -211,7 +219,7 @@
   - Platform-managed program
 
   </details>
-- [Aster](https://immunefi.com/bug-bounty/aster/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Aster](https://immunefi.com/bug-bounty/aster/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -223,7 +231,7 @@
   - Platform-managed program
 
   </details>
-- [Audit Comp \| Intmax V3](https://immunefi.com/bug-bounty/audit-comp-intmax-v3/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Audit Comp \| Intmax V3](https://immunefi.com/bug-bounty/audit-comp-intmax-v3/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -235,7 +243,7 @@
   - Platform-managed program
 
   </details>
-- [Audit Comp \| Polyester](https://immunefi.com/bug-bounty/audit-comp-polyester/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Audit Comp \| Polyester](https://immunefi.com/bug-bounty/audit-comp-polyester/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -247,7 +255,7 @@
   - Platform-managed program
 
   </details>
-- [Autonolas](https://immunefi.com/bug-bounty/autonolas/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Autonolas](https://immunefi.com/bug-bounty/autonolas/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -259,7 +267,7 @@
   - Platform-managed program
 
   </details>
-- [Ava Labs](https://immunefi.com/bug-bounty/avalabs/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [Ava Labs](https://immunefi.com/bug-bounty/avalabs/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -270,7 +278,7 @@
   - Platform-managed program
 
   </details>
-- [Ava Labs Avalanche](https://immunefi.com/bug-bounty/avalanche/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [Ava Labs Avalanche](https://immunefi.com/bug-bounty/avalanche/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -281,7 +289,7 @@
   - Platform-managed program
 
   </details>
-- [Avail](https://immunefi.com/bug-bounty/avail/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Avail](https://immunefi.com/bug-bounty/avail/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -293,7 +301,7 @@
   - Platform-managed program
 
   </details>
-- [Axelar Network](https://immunefi.com/bug-bounty/axelarnetwork/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Axelar Network](https://immunefi.com/bug-bounty/axelarnetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -304,7 +312,7 @@
   - Platform-managed program
 
   </details>
-- [Balancer Foundation](https://immunefi.com/bug-bounty/balancer/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [Balancer Foundation](https://immunefi.com/bug-bounty/balancer/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -317,7 +325,7 @@
   - Platform-managed program
 
   </details>
-- [Beefy Finance](https://immunefi.com/bug-bounty/beefyfinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Beefy Finance](https://immunefi.com/bug-bounty/beefyfinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -328,7 +336,7 @@
   - Platform-managed program
 
   </details>
-- [Beets](https://immunefi.com/bug-bounty/beets/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Beets](https://immunefi.com/bug-bounty/beets/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -339,7 +347,7 @@
   - Platform-managed program
 
   </details>
-- [BENQI](https://immunefi.com/bug-bounty/benqi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [BENQI](https://immunefi.com/bug-bounty/benqi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -352,7 +360,7 @@
   - Platform-managed program
 
   </details>
-- [Berachain](https://immunefi.com/bug-bounty/berachain/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Berachain](https://immunefi.com/bug-bounty/berachain/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -364,7 +372,7 @@
   - Platform-managed program
 
   </details>
-- [Berachain (Web/Apps)](https://immunefi.com/bug-bounty/berachain-webapps/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Berachain (Web/Apps)](https://immunefi.com/bug-bounty/berachain-webapps/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -375,7 +383,7 @@
   - Platform-managed program
 
   </details>
-- [BlockPI Network](https://immunefi.com/bug-bounty/blockpinetwork/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [BlockPI Network](https://immunefi.com/bug-bounty/blockpinetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -386,7 +394,7 @@
   - Platform-managed program
 
   </details>
-- [Boba Network](https://immunefi.com/bug-bounty/bobanetwork/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Boba Network](https://immunefi.com/bug-bounty/bobanetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -397,7 +405,7 @@
   - Platform-managed program
 
   </details>
-- [CapyFi](https://immunefi.com/bug-bounty/capyfi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [CapyFi](https://immunefi.com/bug-bounty/capyfi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -409,7 +417,7 @@
   - Platform-managed program
 
   </details>
-- [Celer](https://immunefi.com/bug-bounty/celer/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Celer](https://immunefi.com/bug-bounty/celer/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -420,7 +428,7 @@
   - Platform-managed program
 
   </details>
-- [Chainlink](https://immunefi.com/bug-bounty/chainlink/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Chainlink](https://immunefi.com/bug-bounty/chainlink/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -431,7 +439,7 @@
   - Platform-managed program
 
   </details>
-- [Charm](https://immunefi.com/bug-bounty/charm/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Charm](https://immunefi.com/bug-bounty/charm/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -442,7 +450,7 @@
   - Platform-managed program
 
   </details>
-- [Compound Finance](https://immunefi.com/bug-bounty/compoundfinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Compound Finance](https://immunefi.com/bug-bounty/compoundfinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -453,7 +461,7 @@
   - Platform-managed program
 
   </details>
-- [Cosmos](https://immunefi.com/bug-bounty/cosmos/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Cosmos](https://immunefi.com/bug-bounty/cosmos/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -465,7 +473,7 @@
   - Platform-managed program
 
   </details>
-- [CoW Protocol](https://immunefi.com/bug-bounty/cowprotocol/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [CoW Protocol](https://immunefi.com/bug-bounty/cowprotocol/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -478,7 +486,7 @@
   - Platform-managed program
 
   </details>
-- [DAWN USD.infra Vault](https://immunefi.com/bug-bounty/dawn/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [DAWN USD.infra Vault](https://immunefi.com/bug-bounty/dawn/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -490,7 +498,7 @@
   - Platform-managed program
 
   </details>
-- [deBridge](https://immunefi.com/bug-bounty/debridge/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [deBridge](https://immunefi.com/bug-bounty/debridge/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -501,7 +509,7 @@
   - Platform-managed program
 
   </details>
-- [DeFi Saver](https://immunefi.com/bug-bounty/defisaver/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [DeFi Saver](https://immunefi.com/bug-bounty/defisaver/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -512,7 +520,7 @@
   - Platform-managed program
 
   </details>
-- [Derive](https://immunefi.com/bug-bounty/derive/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [Derive](https://immunefi.com/bug-bounty/derive/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -523,7 +531,7 @@
   - Platform-managed program
 
   </details>
-- [DeXe Protocol](https://immunefi.com/bug-bounty/dexeprotocol/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [DeXe Protocol](https://immunefi.com/bug-bounty/dexeprotocol/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -534,7 +542,7 @@
   - Platform-managed program
 
   </details>
-- [dHEDGE](https://immunefi.com/bug-bounty/dhedge/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [dHEDGE](https://immunefi.com/bug-bounty/dhedge/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -546,7 +554,7 @@
   - Platform-managed program
 
   </details>
-- [edgeX](https://immunefi.com/bug-bounty/edgex/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [edgeX](https://immunefi.com/bug-bounty/edgex/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -558,7 +566,7 @@
   - Platform-managed program
 
   </details>
-- [ENS](https://immunefi.com/bug-bounty/ens/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [ENS](https://immunefi.com/bug-bounty/ens/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -570,7 +578,7 @@
   - Platform-managed program
 
   </details>
-- [Enzyme Blue](https://immunefi.com/bug-bounty/enzymefinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Enzyme Blue](https://immunefi.com/bug-bounty/enzymefinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -581,7 +589,7 @@
   - Platform-managed program
 
   </details>
-- [Enzyme Onyx](https://immunefi.com/bug-bounty/enzyme-onyx/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Enzyme Onyx](https://immunefi.com/bug-bounty/enzyme-onyx/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -592,7 +600,7 @@
   - Platform-managed program
 
   </details>
-- [Ethena](https://immunefi.com/bug-bounty/ethena/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ethena](https://immunefi.com/bug-bounty/ethena/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -604,7 +612,7 @@
   - Platform-managed program
 
   </details>
-- [Ether.fi](https://immunefi.com/bug-bounty/etherfi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ether.fi](https://immunefi.com/bug-bounty/etherfi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -615,7 +623,7 @@
   - Platform-managed program
 
   </details>
-- [Extra Finance](https://immunefi.com/bug-bounty/extrafinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Extra Finance](https://immunefi.com/bug-bounty/extrafinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -626,7 +634,7 @@
   - Platform-managed program
 
   </details>
-- [FBTC](https://immunefi.com/bug-bounty/fbtc/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [FBTC](https://immunefi.com/bug-bounty/fbtc/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -638,7 +646,7 @@
   - Platform-managed program
 
   </details>
-- [Filecoin](https://immunefi.com/bug-bounty/filecoin/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Filecoin](https://immunefi.com/bug-bounty/filecoin/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -650,7 +658,7 @@
   - Platform-managed program
 
   </details>
-- [Flux Finance](https://immunefi.com/bug-bounty/fluxfinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Flux Finance](https://immunefi.com/bug-bounty/fluxfinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -661,7 +669,7 @@
   - Platform-managed program
 
   </details>
-- [Folks Finance](https://immunefi.com/bug-bounty/folksfinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Folks Finance](https://immunefi.com/bug-bounty/folksfinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -673,7 +681,7 @@
   - Platform-managed program
 
   </details>
-- [Gamma](https://immunefi.com/bug-bounty/gamma/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Gamma](https://immunefi.com/bug-bounty/gamma/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -684,7 +692,7 @@
   - Platform-managed program
 
   </details>
-- [GammaSwap](https://immunefi.com/bug-bounty/gammaswap/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [GammaSwap](https://immunefi.com/bug-bounty/gammaswap/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -695,7 +703,7 @@
   - Platform-managed program
 
   </details>
-- [Gearbox](https://immunefi.com/bug-bounty/gearbox/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Gearbox](https://immunefi.com/bug-bounty/gearbox/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -706,7 +714,7 @@
   - Platform-managed program
 
   </details>
-- [GMTrade](https://immunefi.com/bug-bounty/gmtrade/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [GMTrade](https://immunefi.com/bug-bounty/gmtrade/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -718,7 +726,7 @@
   - Platform-managed program
 
   </details>
-- [GMX](https://immunefi.com/bug-bounty/gmx/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [GMX](https://immunefi.com/bug-bounty/gmx/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -729,7 +737,7 @@
   - Platform-managed program
 
   </details>
-- [Gnosis Chain](https://immunefi.com/bug-bounty/gnosischain/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Gnosis Chain](https://immunefi.com/bug-bounty/gnosischain/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -740,7 +748,7 @@
   - Platform-managed program
 
   </details>
-- [Granite Protocol](https://immunefi.com/bug-bounty/granite-protocol/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Granite Protocol](https://immunefi.com/bug-bounty/granite-protocol/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -752,7 +760,7 @@
   - Platform-managed program
 
   </details>
-- [Harvest Finance](https://immunefi.com/bug-bounty/harvest/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Harvest Finance](https://immunefi.com/bug-bounty/harvest/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -763,7 +771,7 @@
   - Platform-managed program
 
   </details>
-- [Hashflow](https://immunefi.com/bug-bounty/hashflow/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hashflow](https://immunefi.com/bug-bounty/hashflow/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -774,7 +782,7 @@
   - Platform-managed program
 
   </details>
-- [Hedera](https://immunefi.com/bug-bounty/hedera/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hedera](https://immunefi.com/bug-bounty/hedera/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -786,7 +794,7 @@
   - Platform-managed program
 
   </details>
-- [Hermetica](https://immunefi.com/bug-bounty/hermetica/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hermetica](https://immunefi.com/bug-bounty/hermetica/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -799,7 +807,7 @@
   - Platform-managed program
 
   </details>
-- [Hibachi](https://immunefi.com/bug-bounty/hibachi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hibachi](https://immunefi.com/bug-bounty/hibachi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -810,7 +818,7 @@
   - Platform-managed program
 
   </details>
-- [Horizen](https://immunefi.com/bug-bounty/horizen/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Horizen](https://immunefi.com/bug-bounty/horizen/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -822,7 +830,7 @@
   - Platform-managed program
 
   </details>
-- [Hydration](https://immunefi.com/bug-bounty/hydration/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hydration](https://immunefi.com/bug-bounty/hydration/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -833,7 +841,7 @@
   - Platform-managed program
 
   </details>
-- [Hyperlane](https://immunefi.com/bug-bounty/hyperlane/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hyperlane](https://immunefi.com/bug-bounty/hyperlane/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -844,7 +852,7 @@
   - Platform-managed program
 
   </details>
-- [Ichi](https://immunefi.com/bug-bounty/ichi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ichi](https://immunefi.com/bug-bounty/ichi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -855,7 +863,7 @@
   - Platform-managed program
 
   </details>
-- [Immunefi](https://immunefi.com/bug-bounty/immunefi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Immunefi](https://immunefi.com/bug-bounty/immunefi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -866,7 +874,7 @@
   - Platform-managed program
 
   </details>
-- [Immutable](https://immunefi.com/bug-bounty/immutable/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Immutable](https://immunefi.com/bug-bounty/immutable/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -878,7 +886,7 @@
   - Platform-managed program
 
   </details>
-- [Instadapp](https://immunefi.com/bug-bounty/instadapp/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Instadapp](https://immunefi.com/bug-bounty/instadapp/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -889,7 +897,7 @@
   - Platform-managed program
 
   </details>
-- [Intuition](https://immunefi.com/bug-bounty/intuition/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Intuition](https://immunefi.com/bug-bounty/intuition/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -901,7 +909,7 @@
   - Platform-managed program
 
   </details>
-- [IPOR](https://immunefi.com/bug-bounty/ipor/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [IPOR](https://immunefi.com/bug-bounty/ipor/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -912,7 +920,7 @@
   - Platform-managed program
 
   </details>
-- [JustLend DAO](https://immunefi.com/bug-bounty/justlenddao/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [JustLend DAO](https://immunefi.com/bug-bounty/justlenddao/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -924,7 +932,7 @@
   - Platform-managed program
 
   </details>
-- [Katana](https://immunefi.com/bug-bounty/katana/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Katana](https://immunefi.com/bug-bounty/katana/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -936,7 +944,7 @@
   - Platform-managed program
 
   </details>
-- [Kelp DAO](https://immunefi.com/bug-bounty/kelp-dao/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Kelp DAO](https://immunefi.com/bug-bounty/kelp-dao/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -947,7 +955,7 @@
   - Platform-managed program
 
   </details>
-- [Kleidi](https://immunefi.com/bug-bounty/kleidi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Kleidi](https://immunefi.com/bug-bounty/kleidi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -959,7 +967,7 @@
   - Platform-managed program
 
   </details>
-- [LayerZero](https://immunefi.com/bug-bounty/layerzero/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [LayerZero](https://immunefi.com/bug-bounty/layerzero/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -971,7 +979,7 @@
   - Platform-managed program
 
   </details>
-- [Leather](https://immunefi.com/bug-bounty/leather/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Leather](https://immunefi.com/bug-bounty/leather/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -983,7 +991,7 @@
   - Platform-managed program
 
   </details>
-- [Lido](https://immunefi.com/bug-bounty/lido/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Lido](https://immunefi.com/bug-bounty/lido/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -996,7 +1004,7 @@
   - Platform-managed program
 
   </details>
-- [Lido Lend](https://immunefi.com/bug-bounty/lido-lend/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Lido Lend](https://immunefi.com/bug-bounty/lido-lend/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1009,7 +1017,7 @@
   - Platform-managed program
 
   </details>
-- [Lista DAO](https://immunefi.com/bug-bounty/listadao/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Lista DAO](https://immunefi.com/bug-bounty/listadao/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1020,7 +1028,7 @@
   - Platform-managed program
 
   </details>
-- [Livepeer](https://immunefi.com/bug-bounty/livepeer/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Livepeer](https://immunefi.com/bug-bounty/livepeer/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1032,7 +1040,7 @@
   - Platform-managed program
 
   </details>
-- [Lombard Finance](https://immunefi.com/bug-bounty/lombard-finance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Lombard Finance](https://immunefi.com/bug-bounty/lombard-finance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1044,7 +1052,7 @@
   - Platform-managed program
 
   </details>
-- [MagpieXYZ](https://immunefi.com/bug-bounty/magpiexyz/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [MagpieXYZ](https://immunefi.com/bug-bounty/magpiexyz/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1055,7 +1063,7 @@
   - Platform-managed program
 
   </details>
-- [Maple](https://immunefi.com/bug-bounty/maple/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Maple](https://immunefi.com/bug-bounty/maple/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1067,7 +1075,7 @@
   - Platform-managed program
 
   </details>
-- [Marinade](https://immunefi.com/bug-bounty/marinade/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Marinade](https://immunefi.com/bug-bounty/marinade/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1078,7 +1086,7 @@
   - Platform-managed program
 
   </details>
-- [mETH Protocol](https://immunefi.com/bug-bounty/mETH/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [mETH Protocol](https://immunefi.com/bug-bounty/mETH/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1089,7 +1097,7 @@
   - Platform-managed program
 
   </details>
-- [Metric](https://immunefi.com/bug-bounty/metric/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Metric](https://immunefi.com/bug-bounty/metric/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1101,7 +1109,7 @@
   - Platform-managed program
 
   </details>
-- [Money on Chain / RIF on Chain](https://immunefi.com/bug-bounty/moneyonchain/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Money on Chain / RIF on Chain](https://immunefi.com/bug-bounty/moneyonchain/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1113,7 +1121,7 @@
   - Platform-managed program
 
   </details>
-- [Mt Pelerin](https://immunefi.com/bug-bounty/mtpelerin/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Mt Pelerin](https://immunefi.com/bug-bounty/mtpelerin/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1125,7 +1133,7 @@
   - Platform-managed program
 
   </details>
-- [Nexus Mutual](https://immunefi.com/bug-bounty/nexusmutual/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Nexus Mutual](https://immunefi.com/bug-bounty/nexusmutual/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1136,7 +1144,7 @@
   - Platform-managed program
 
   </details>
-- [NUVA](https://immunefi.com/bug-bounty/nuva/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [NUVA](https://immunefi.com/bug-bounty/nuva/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1148,7 +1156,7 @@
   - Platform-managed program
 
   </details>
-- [Obyte](https://immunefi.com/bug-bounty/obyte/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Obyte](https://immunefi.com/bug-bounty/obyte/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1160,7 +1168,7 @@
   - Platform-managed program
 
   </details>
-- [Olympus](https://immunefi.com/bug-bounty/olympus/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Olympus](https://immunefi.com/bug-bounty/olympus/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1171,7 +1179,7 @@
   - Platform-managed program
 
   </details>
-- [Ondo Finance](https://immunefi.com/bug-bounty/ondofinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ondo Finance](https://immunefi.com/bug-bounty/ondofinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1182,7 +1190,7 @@
   - Platform-managed program
 
   </details>
-- [OnRe](https://immunefi.com/bug-bounty/onre/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [OnRe](https://immunefi.com/bug-bounty/onre/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1194,7 +1202,7 @@
   - Platform-managed program
 
   </details>
-- [OpenZeppelin](https://immunefi.com/bug-bounty/openzeppelin/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [OpenZeppelin](https://immunefi.com/bug-bounty/openzeppelin/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1205,7 +1213,7 @@
   - Platform-managed program
 
   </details>
-- [OpenZeppelin on Stellar](https://immunefi.com/bug-bounty/openzeppelin-stellar/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [OpenZeppelin on Stellar](https://immunefi.com/bug-bounty/openzeppelin-stellar/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1216,7 +1224,7 @@
   - Platform-managed program
 
   </details>
-- [Optimism](https://immunefi.com/bug-bounty/optimism/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Optimism](https://immunefi.com/bug-bounty/optimism/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1227,7 +1235,7 @@
   - Platform-managed program
 
   </details>
-- [Orca](https://immunefi.com/bug-bounty/orca/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Orca](https://immunefi.com/bug-bounty/orca/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1239,7 +1247,7 @@
   - Platform-managed program
 
   </details>
-- [Origin Protocol](https://immunefi.com/bug-bounty/originprotocol/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Origin Protocol](https://immunefi.com/bug-bounty/originprotocol/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1251,7 +1259,7 @@
   - Platform-managed program
 
   </details>
-- [Ostium](https://immunefi.com/bug-bounty/ostium/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ostium](https://immunefi.com/bug-bounty/ostium/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1263,7 +1271,7 @@
   - Platform-managed program
 
   </details>
-- [PancakeSwap](https://immunefi.com/bug-bounty/pancakeswap/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [PancakeSwap](https://immunefi.com/bug-bounty/pancakeswap/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1275,7 +1283,7 @@
   - Platform-managed program
 
   </details>
-- [Parallel](https://immunefi.com/bug-bounty/parallel/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Parallel](https://immunefi.com/bug-bounty/parallel/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1287,7 +1295,7 @@
   - Platform-managed program
 
   </details>
-- [Pareto Credit](https://immunefi.com/bug-bounty/pareto/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Pareto Credit](https://immunefi.com/bug-bounty/pareto/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1299,7 +1307,7 @@
   - Platform-managed program
 
   </details>
-- [Paxos Labs](https://immunefi.com/bug-bounty/paxos-labs/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Paxos Labs](https://immunefi.com/bug-bounty/paxos-labs/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1311,7 +1319,7 @@
   - Platform-managed program
 
   </details>
-- [Polygon](https://immunefi.com/bug-bounty/polygon/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Polygon](https://immunefi.com/bug-bounty/polygon/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1323,7 +1331,7 @@
   - Platform-managed program
 
   </details>
-- [Pyth Network](https://immunefi.com/bug-bounty/pythnetwork/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Pyth Network](https://immunefi.com/bug-bounty/pythnetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1334,7 +1342,7 @@
   - Platform-managed program
 
   </details>
-- [Raydium](https://immunefi.com/bug-bounty/raydium/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Raydium](https://immunefi.com/bug-bounty/raydium/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1345,7 +1353,7 @@
   - Platform-managed program
 
   </details>
-- [Rhino.fi](https://immunefi.com/bug-bounty/rhinofi/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Rhino.fi](https://immunefi.com/bug-bounty/rhinofi/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1356,7 +1364,7 @@
   - Platform-managed program
 
   </details>
-- [Rocket Pool](https://immunefi.com/bug-bounty/rocketpool/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Rocket Pool](https://immunefi.com/bug-bounty/rocketpool/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1368,7 +1376,7 @@
   - Platform-managed program
 
   </details>
-- [RootstockLabs](https://immunefi.com/bug-bounty/rootstocklabs/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [RootstockLabs](https://immunefi.com/bug-bounty/rootstocklabs/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1380,7 +1388,7 @@
   - Platform-managed program
 
   </details>
-- [Royco](https://immunefi.com/bug-bounty/royco/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Royco](https://immunefi.com/bug-bounty/royco/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1392,7 +1400,7 @@
   - Platform-managed program
 
   </details>
-- [Rysk Finance](https://immunefi.com/bug-bounty/rysk-finance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Rysk Finance](https://immunefi.com/bug-bounty/rysk-finance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1404,7 +1412,7 @@
   - Platform-managed program
 
   </details>
-- [sBTC](https://immunefi.com/bug-bounty/sbtc/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [sBTC](https://immunefi.com/bug-bounty/sbtc/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1416,7 +1424,7 @@
   - Platform-managed program
 
   </details>
-- [Sei](https://immunefi.com/bug-bounty/sei/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Sei](https://immunefi.com/bug-bounty/sei/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1427,7 +1435,7 @@
   - Platform-managed program
 
   </details>
-- [Serai](https://immunefi.com/bug-bounty/serai/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Serai](https://immunefi.com/bug-bounty/serai/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1439,7 +1447,7 @@
   - Platform-managed program
 
   </details>
-- [Silo Finance (v2 & v3)](https://immunefi.com/bug-bounty/silofinance-v2/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Silo Finance (v2 & v3)](https://immunefi.com/bug-bounty/silofinance-v2/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1451,7 +1459,7 @@
   - Platform-managed program
 
   </details>
-- [Sky](https://immunefi.com/bug-bounty/sky/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Sky](https://immunefi.com/bug-bounty/sky/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1462,7 +1470,7 @@
   - Platform-managed program
 
   </details>
-- [SP1](https://immunefi.com/bug-bounty/sp1/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [SP1](https://immunefi.com/bug-bounty/sp1/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1474,7 +1482,7 @@
   - Platform-managed program
 
   </details>
-- [Spark](https://immunefi.com/bug-bounty/sparklend/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Spark](https://immunefi.com/bug-bounty/sparklend/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1485,7 +1493,7 @@
   - Platform-managed program
 
   </details>
-- [Spark (Lightspark)](https://immunefi.com/bug-bounty/spark-lightspark/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [Spark (Lightspark)](https://immunefi.com/bug-bounty/spark-lightspark/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1497,7 +1505,7 @@
   - Platform-managed program
 
   </details>
-- [SSV Network](https://immunefi.com/bug-bounty/ssvnetwork/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [SSV Network](https://immunefi.com/bug-bounty/ssvnetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1509,7 +1517,7 @@
   - Platform-managed program
 
   </details>
-- [StackingDAO](https://immunefi.com/bug-bounty/stackingdao/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [StackingDAO](https://immunefi.com/bug-bounty/stackingdao/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1520,7 +1528,7 @@
   - Platform-managed program
 
   </details>
-- [Stacks](https://immunefi.com/bug-bounty/stacks/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Stacks](https://immunefi.com/bug-bounty/stacks/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1532,7 +1540,7 @@
   - Platform-managed program
 
   </details>
-- [Stader for ETH](https://immunefi.com/bug-bounty/staderforeth/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Stader for ETH](https://immunefi.com/bug-bounty/staderforeth/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1543,7 +1551,7 @@
   - Platform-managed program
 
   </details>
-- [Stargate](https://immunefi.com/bug-bounty/stargate/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Stargate](https://immunefi.com/bug-bounty/stargate/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1555,7 +1563,7 @@
   - Platform-managed program
 
   </details>
-- [Strata](https://immunefi.com/bug-bounty/strata/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Strata](https://immunefi.com/bug-bounty/strata/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1567,7 +1575,7 @@
   - Platform-managed program
 
   </details>
-- [SushiSwap](https://immunefi.com/bug-bounty/sushiswap/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [SushiSwap](https://immunefi.com/bug-bounty/sushiswap/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1578,7 +1586,7 @@
   - Platform-managed program
 
   </details>
-- [Symbiosis](https://immunefi.com/bug-bounty/symbiosis/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Symbiosis](https://immunefi.com/bug-bounty/symbiosis/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1589,7 +1597,7 @@
   - Platform-managed program
 
   </details>
-- [Synthetix](https://immunefi.com/bug-bounty/synthetix/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Synthetix](https://immunefi.com/bug-bounty/synthetix/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1601,7 +1609,7 @@
   - Platform-managed program
 
   </details>
-- [Tetu](https://immunefi.com/bug-bounty/tetu/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> (invite-only)
+- [Tetu](https://immunefi.com/bug-bounty/tetu/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> (invite-only)
   <details>
   <summary>Additional information</summary>
 
@@ -1612,7 +1620,7 @@
   - Platform-managed program
 
   </details>
-- [The Graph](https://immunefi.com/bug-bounty/thegraph/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [The Graph](https://immunefi.com/bug-bounty/thegraph/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1624,7 +1632,7 @@
   - Platform-managed program
 
   </details>
-- [Threshold Network](https://immunefi.com/bug-bounty/thresholdnetwork/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Threshold Network](https://immunefi.com/bug-bounty/thresholdnetwork/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1636,7 +1644,7 @@
   - Platform-managed program
 
   </details>
-- [TruYields](https://immunefi.com/bug-bounty/trufin/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [TruYields](https://immunefi.com/bug-bounty/trufin/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1648,7 +1656,7 @@
   - Platform-managed program
 
   </details>
-- [Twyne](https://immunefi.com/bug-bounty/twyne/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Twyne](https://immunefi.com/bug-bounty/twyne/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1660,7 +1668,7 @@
   - Platform-managed program
 
   </details>
-- [Unstoppable Wallet](https://immunefi.com/bug-bounty/unstoppablewallet/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [Unstoppable Wallet](https://immunefi.com/bug-bounty/unstoppablewallet/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1672,7 +1680,7 @@
   - Platform-managed program
 
   </details>
-- [USDT0](https://immunefi.com/bug-bounty/usdt0/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [USDT0](https://immunefi.com/bug-bounty/usdt0/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1683,7 +1691,7 @@
   - Platform-managed program
 
   </details>
-- [Utix](https://immunefi.com/bug-bounty/utix/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Utix](https://immunefi.com/bug-bounty/utix/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1694,7 +1702,7 @@
   - Platform-managed program
 
   </details>
-- [Variational](https://immunefi.com/bug-bounty/variational/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Variational](https://immunefi.com/bug-bounty/variational/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1706,7 +1714,7 @@
   - Platform-managed program
 
   </details>
-- [Velvet Capital](https://immunefi.com/bug-bounty/velvetcapital/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Velvet Capital](https://immunefi.com/bug-bounty/velvetcapital/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1717,7 +1725,7 @@
   - Platform-managed program
 
   </details>
-- [Velvet Capital V2](https://immunefi.com/bug-bounty/velvet-capital-v2/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Velvet Capital V2](https://immunefi.com/bug-bounty/velvet-capital-v2/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1728,7 +1736,7 @@
   - Platform-managed program
 
   </details>
-- [Yearn Finance](https://immunefi.com/bug-bounty/yearnfinance/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Yearn Finance](https://immunefi.com/bug-bounty/yearnfinance/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1741,7 +1749,7 @@
   - Platform-managed program
 
   </details>
-- [YO Protocol](https://immunefi.com/bug-bounty/yo-protocol/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [YO Protocol](https://immunefi.com/bug-bounty/yo-protocol/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1752,7 +1760,7 @@
   - Platform-managed program
 
   </details>
-- [Zama](https://immunefi.com/bug-bounty/zama/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Zama](https://immunefi.com/bug-bounty/zama/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1764,7 +1772,7 @@
   - Platform-managed program
 
   </details>
-- [Zerion](https://immunefi.com/bug-bounty/zerion/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
+- [Zerion](https://immunefi.com/bug-bounty/zerion/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1775,7 +1783,7 @@
   - Platform-managed program
 
   </details>
-- [Zest Protocol V2](https://immunefi.com/bug-bounty/zest-protocol-v2/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Zest Protocol V2](https://immunefi.com/bug-bounty/zest-protocol-v2/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1786,7 +1794,7 @@
   - Platform-managed program
 
   </details>
-- [ZKsync Era](https://immunefi.com/bug-bounty/zksyncera/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [ZKsync Era](https://immunefi.com/bug-bounty/zksyncera/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1797,7 +1805,7 @@
   - Platform-managed program
 
   </details>
-- [ZKsync OS](https://immunefi.com/bug-bounty/zksync-os/information/) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [ZKsync OS](https://immunefi.com/bug-bounty/zksync-os/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

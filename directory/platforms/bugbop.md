@@ -8,7 +8,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -25,7 +33,7 @@
   - Website: https://acquireglobal.com
 
   </details>
-- [Belvo Technologies Inc.](https://bugbop.com/programs/1a81a23b-23b2-4112-b37e-741ba53d5424) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Belvo Technologies Inc.](https://bugbop.com/programs/1a81a23b-23b2-4112-b37e-741ba53d5424) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -36,7 +44,7 @@
   - Website: https://belvo.com/
 
   </details>
-- [Bugbop](https://bugbop.com/programs/867e047f-c918-4f35-9d6c-09cce96d053a) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Bugbop](https://bugbop.com/programs/867e047f-c918-4f35-9d6c-09cce96d053a) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -58,7 +66,7 @@
   - Website: https://github.com/fleetdm/fleet
 
   </details>
-- [Kurodyne](https://bugbop.com/programs/213748e1-3919-4da1-9249-c694e533324b) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Kurodyne](https://bugbop.com/programs/213748e1-3919-4da1-9249-c694e533324b) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -69,7 +77,7 @@
   - Website: https://kurodyne.com
 
   </details>
-- [Leda Bug Bounty Program](https://bugbop.com/programs/7cd5f471-e6ea-4700-ba1f-ab591b9c2595) <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> (invite-only)
+- [Leda Bug Bounty Program](https://bugbop.com/programs/7cd5f471-e6ea-4700-ba1f-ab591b9c2595) <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> (invite-only)
   <details>
   <summary>Additional information</summary>
 
@@ -80,7 +88,7 @@
   - Website: https://getleda.com
 
   </details>
-- [NowSecure Bug Bounty](https://bugbop.com/programs/6cd18c88-7066-431b-a595-0d9ec9c94bf4) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [NowSecure Bug Bounty](https://bugbop.com/programs/6cd18c88-7066-431b-a595-0d9ec9c94bf4) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -91,7 +99,7 @@
   - Website: https://www.nowsecure.com/
 
   </details>
-- [SyncEzy Bug Bounty Program](https://bugbop.com/programs/d5bd18a3-fd0e-45d6-8eb8-99ebb3c6222d) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [SyncEzy Bug Bounty Program](https://bugbop.com/programs/d5bd18a3-fd0e-45d6-8eb8-99ebb3c6222d) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -102,7 +110,7 @@
   - Website: https://SyncEzy.com
 
   </details>
-- [Tappr - Bounty Program](https://bugbop.com/programs/7da3ca9e-300c-4bae-a287-d5fdeb3f727b) <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> (invite-only)
+- [Tappr - Bounty Program](https://bugbop.com/programs/7da3ca9e-300c-4bae-a287-d5fdeb3f727b) <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> (invite-only)
   <details>
   <summary>Additional information</summary>
 
@@ -113,7 +121,7 @@
   - Website: https://usetappr.com/
 
   </details>
-- [Tuple Bug Bounty Program](https://bugbop.com/programs/d0caf5ea-eead-4794-9d3c-f161c4793212) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> (invite-only)
+- [Tuple Bug Bounty Program](https://bugbop.com/programs/d0caf5ea-eead-4794-9d3c-f161c4793212) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> (invite-only)
   <details>
   <summary>Additional information</summary>
 
@@ -124,7 +132,7 @@
   - Website: https://tuple.app
 
   </details>
-- [Unify Bug Bounty](https://bugbop.com/programs/69b2fd6f-1308-41e7-994e-274263bb373d) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> (invite-only)
+- [Unify Bug Bounty](https://bugbop.com/programs/69b2fd6f-1308-41e7-994e-274263bb373d) <img src="../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../assets/icons/lock.svg" width="16" height="16" alt=""> (invite-only)
   <details>
   <summary>Additional information</summary>
 

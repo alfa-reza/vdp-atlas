@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [KZ-CERT](https://www.cert.gov.kz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [KZ-CERT](https://www.cert.gov.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -30,7 +38,7 @@
   - Telegram @kzcert, hotline 1400; kerentanan situs pemerintah lewat TumarOne (lihat PAID)
 
   </details>
-- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -41,7 +49,7 @@
   - Departemen Informasi dan Keamanan Siber dari Badan Regulasi dan Pengembangan Pasar Keuangan menjalankan KZ-FinCERT untuk sektor keuangan Kazakhstan. Halaman resminya mencantumkan e-mail kontak cyberalarm@finreg.kz dan telepon +7 (727) 237-10-28. Tidak ditemukan VDP publik, imbalan, atau pernyataan safe harbor.
 
   </details>
-- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -56,7 +64,7 @@
 
 ## Perusahaan & platform (5)
 
-- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -73,7 +81,7 @@
 
   </details>
 
-- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -86,7 +94,7 @@
 
   </details>
 
-- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -100,7 +108,7 @@
 
   </details>
 
-- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
+- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -119,7 +127,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

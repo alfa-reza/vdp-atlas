@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -15,7 +23,7 @@
 
 ## National government (1)
 
-- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -32,7 +40,7 @@
 
 ## Companies & platforms (597)
 
-- [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -44,7 +52,7 @@
 
   </details>
 
-- [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -58,7 +66,7 @@
 
   </details>
 
-- [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -69,7 +77,7 @@
 
   </details>
 
-- [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -115,7 +123,7 @@
 
   </details>
 
-- [Ably](https://ably.com/disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Ably](https://ably.com/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -143,7 +151,7 @@
 
   </details>
 
-- [Accredible](https://www.accredible.com/whitehat) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Accredible](https://www.accredible.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -166,7 +174,7 @@
 
   </details>
 
-- [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -203,7 +211,7 @@
 
   </details>
 
-- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -240,7 +248,7 @@
 
   </details>
 
-- [Agicap](https://agicap.com/en/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Agicap](https://agicap.com/en/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -263,7 +271,7 @@
 
   </details>
 
-- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -275,7 +283,7 @@
 
   </details>
 
-- [AirVPN](https://airvpn.org/security_policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [AirVPN](https://airvpn.org/security_policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -298,7 +306,7 @@
 
   </details>
 
-- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -324,7 +332,7 @@
 
   </details>
 
-- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -338,7 +346,7 @@
 
   </details>
 
-- [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -364,7 +372,7 @@
 
   </details>
 
-- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -378,7 +386,7 @@
 
   </details>
 
-- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -393,7 +401,7 @@
 
   </details>
 
-- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -405,7 +413,7 @@
 
   </details>
 
-- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Researchers must not publicly disclose without written consent; coordinated disclosure happens after 90 days or once a fix is deployed.
+- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Researchers must not publicly disclose without written consent; coordinated disclosure happens after 90 days or once a fix is deployed.
   <details>
   <summary>Additional information</summary>
 
@@ -421,7 +429,7 @@
 
   </details>
 
-- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -435,7 +443,7 @@
 
   </details>
 
-- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -469,7 +477,7 @@
 
   </details>
 
-- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -493,7 +501,7 @@
 
   </details>
 
-- [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -516,7 +524,7 @@
 
   </details>
 
-- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -552,7 +560,7 @@
 
   </details>
 
-- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -576,7 +584,7 @@
 
   </details>
 
-- [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -590,7 +598,7 @@
 
   </details>
 
-- [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -613,7 +621,7 @@
 
   </details>
 
-- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -658,7 +666,7 @@
 
   </details>
 
-- [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -682,7 +690,7 @@
 
   </details>
 
-- [Buffer](https://buffer.com/legal#security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Buffer](https://buffer.com/legal#security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -695,7 +703,7 @@
 
   </details>
 
-- [Bug Circuit](http://bugcircuit.com/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Bug Circuit](http://bugcircuit.com/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -764,7 +772,7 @@
 
   </details>
 
-- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -778,7 +786,7 @@
 
   </details>
 
-- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -790,7 +798,7 @@
 
   </details>
 
-- [Canva](https://www.canva.com/security/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Canva](https://www.canva.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -813,7 +821,7 @@
 
   </details>
 
-- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -829,7 +837,7 @@
 
   </details>
 
-- [Chameleon](https://www.trychameleon.com/security/disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Chameleon](https://www.trychameleon.com/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -851,7 +859,7 @@
 
   </details>
 
-- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -863,7 +871,7 @@
 
   </details>
 
-- [CircleCi](https://circleci.com/security/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [CircleCi](https://circleci.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -875,7 +883,7 @@
 
   </details>
 
-- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -900,7 +908,7 @@
 
   </details>
 
-- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -934,7 +942,7 @@
 
   </details>
 
-- [ClickUp](https://clickup.com/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [ClickUp](https://clickup.com/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -947,7 +955,7 @@
 
   </details>
 
-- [Clio](https://www.clio.com/security/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Clio](https://www.clio.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -981,7 +989,7 @@
 
   </details>
 
-- [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1026,7 +1034,7 @@
 
   </details>
 
-- [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1039,7 +1047,7 @@
 
   </details>
 
-- [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1054,7 +1062,7 @@
 
   </details>
 
-- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1066,7 +1074,7 @@
 
   </details>
 
-- [CoinJar](https://www.coinjar.com/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [CoinJar](https://www.coinjar.com/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1078,7 +1086,7 @@
 
   </details>
 
-- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1090,7 +1098,7 @@
 
   </details>
 
-- [Cointracker](https://www.cointracker.io/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Cointracker](https://www.cointracker.io/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1102,7 +1110,7 @@
 
   </details>
 
-- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1175,7 +1183,7 @@
 
   </details>
 
-- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1244,7 +1252,7 @@
 
   </details>
 
-- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1300,7 +1308,7 @@
 
   </details>
 
-- [Deedster](https://deedster.com/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Deedster](https://deedster.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1314,7 +1322,7 @@
 
   </details>
 
-- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1326,7 +1334,7 @@
 
   </details>
 
-- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1341,7 +1349,7 @@
 
   </details>
 
-- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1375,7 +1383,7 @@
 
   </details>
 
-- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1398,7 +1406,7 @@
 
   </details>
 
-- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1422,7 +1430,7 @@
 
   </details>
 
-- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1435,7 +1443,7 @@
 
   </details>
 
-- [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="leaderboard"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1459,7 +1467,7 @@
 
   </details>
 
-- [Discord](https://discord.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Discord](https://discord.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1474,7 +1482,7 @@
 
   </details>
 
-- [DJI](https://security.dji.com/en/guidelines) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [DJI](https://security.dji.com/en/guidelines) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1508,7 +1516,7 @@
 
   </details>
 
-- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1534,7 +1542,7 @@
 
   </details>
 
-- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1548,7 +1556,7 @@
 
   </details>
 
-- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> (partial)
+- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1573,7 +1581,7 @@
 
   </details>
 
-- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Reports and the fact they were submitted must not be disclosed to third parties; automated scanning and DoS testing are prohibited.
+- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Reports and the fact they were submitted must not be disclosed to third parties; automated scanning and DoS testing are prohibited.
   <details>
   <summary>Additional information</summary>
 
@@ -1585,7 +1593,7 @@
 
   </details>
 
-- [DPD](https://getdpd.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [DPD](https://getdpd.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1641,7 +1649,7 @@
 
   </details>
 
-- [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1653,7 +1661,7 @@
 
   </details>
 
-- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1679,7 +1687,7 @@
 
   </details>
 
-- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1692,7 +1700,7 @@
 
   </details>
 
-- [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1716,7 +1724,7 @@
 
   </details>
 
-- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1739,7 +1747,7 @@
 
   </details>
 
-- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1754,7 +1762,7 @@
 
   </details>
 
-- [Etherscan](https://etherscan.io/bugbounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Etherscan](https://etherscan.io/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1777,7 +1785,7 @@
 
   </details>
 
-- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1789,7 +1797,7 @@
 
   </details>
 
-- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1851,7 +1859,7 @@
 
   </details>
 
-- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1874,7 +1882,7 @@
 
   </details>
 
-- [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1886,7 +1894,7 @@
 
   </details>
 
-- [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1898,7 +1906,7 @@
 
   </details>
 
-- [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1923,7 +1931,7 @@
 
   </details>
 
-- [Five9](https://www.five9.com/trust/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Five9](https://www.five9.com/trust/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1951,7 +1959,7 @@
 
   </details>
 
-- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -1966,7 +1974,7 @@
 
   </details>
 
-- [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2023,7 +2031,7 @@
 
   </details>
 
-- [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2037,7 +2045,7 @@
 
   </details>
 
-- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2093,7 +2101,7 @@
 
   </details>
 
-- [Fuga](https://cyso.com/responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Fuga](https://cyso.com/responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2126,7 +2134,7 @@
 
   </details>
 
-- [Gcore](https://gcore.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Gcore](https://gcore.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2162,7 +2170,7 @@
 
   </details>
 
-- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit">
+- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2177,7 +2185,7 @@
 
   </details>
 
-- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2233,7 +2241,7 @@
 
   </details>
 
-- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2244,7 +2252,7 @@
 
   </details>
 
-- [Gitpod](https://www.gitpod.io/security/report) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Gitpod](https://www.gitpod.io/security/report) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2258,7 +2266,7 @@
 
   </details>
 
-- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2273,7 +2281,7 @@
 
   </details>
 
-- [Globant](https://www.globant.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Globant](https://www.globant.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2298,7 +2306,7 @@
 
   </details>
 
-- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2344,7 +2352,7 @@
 
   </details>
 
-- [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2356,7 +2364,7 @@
 
   </details>
 
-- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2381,7 +2389,7 @@
 
   </details>
 
-- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2394,7 +2402,7 @@
 
   </details>
 
-- [Hellosign](https://www.hellosign.com/trust/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hellosign](https://www.hellosign.com/trust/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2406,7 +2414,7 @@
 
   </details>
 
-- [Heroku](https://www.heroku.com/policy/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Heroku](https://www.heroku.com/policy/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2430,7 +2438,7 @@
 
   </details>
 
-- [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2485,7 +2493,7 @@
 
   </details>
 
-- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2497,7 +2505,7 @@
 
   </details>
 
-- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2531,7 +2539,7 @@
 
   </details>
 
-- [Hunter.io](https://hunter.io/security-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Hunter.io](https://hunter.io/security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2543,7 +2551,7 @@
 
   </details>
 
-- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2579,7 +2587,7 @@
 
   </details>
 
-- [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2635,7 +2643,7 @@
 
   </details>
 
-- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2701,7 +2709,7 @@
 
   </details>
 
-- [Ivanti](https://www.ivanti.com/support/contact-security) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Ivanti](https://www.ivanti.com/support/contact-security) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2713,7 +2721,7 @@
 
   </details>
 
-- [Jackal Protocol](https://www.jackalprotocol.com/bounties) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Jackal Protocol](https://www.jackalprotocol.com/bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2734,7 +2742,7 @@
 
   </details>
 
-- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> (partial)
+- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2746,7 +2754,7 @@
 
   </details>
 
-- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2758,7 +2766,7 @@
 
   </details>
 
-- [JivoChat](https://jivochat.com/bugbounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [JivoChat](https://jivochat.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2771,7 +2779,7 @@
 
   </details>
 
-- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2819,7 +2827,7 @@
 
   </details>
 
-- [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2842,7 +2850,7 @@
 
   </details>
 
-- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2868,7 +2876,7 @@
 
   </details>
 
-- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2883,7 +2891,7 @@
 
   </details>
 
-- [Kissflow](https://kissflow.com/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Kissflow](https://kissflow.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2940,7 +2948,7 @@
 
   </details>
 
-- [Kraken](https://www.kraken.com/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Kraken](https://www.kraken.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -2985,7 +2993,7 @@
 
   </details>
 
-- [Latent Patterns](https://latentpatterns.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Latent Patterns](https://latentpatterns.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3001,7 +3009,7 @@
 
   </details>
 
-- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3045,7 +3053,7 @@
 
   </details>
 
-- [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3068,7 +3076,7 @@
 
   </details>
 
-- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3114,7 +3122,7 @@
 
   </details>
 
-- [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> (partial)
+- [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3127,7 +3135,7 @@
 
   </details>
 
-- [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3138,7 +3146,7 @@
 
   </details>
 
-- [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3153,7 +3161,7 @@
 
   </details>
 
-- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3165,7 +3173,7 @@
 
   </details>
 
-- [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3177,7 +3185,7 @@
 
   </details>
 
-- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3189,7 +3197,7 @@
 
   </details>
 
-- [LoginRadius](https://www.loginradius.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [LoginRadius](https://www.loginradius.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3212,7 +3220,7 @@
 
   </details>
 
-- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3324,7 +3332,7 @@
 
   </details>
 
-- [Make](https://www.make.com/en/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Make](https://www.make.com/en/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3336,7 +3344,7 @@
 
   </details>
 
-- [Malwarebytes](https://www.malwarebytes.org/secure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Malwarebytes](https://www.malwarebytes.org/secure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3348,7 +3356,7 @@
 
   </details>
 
-- [MarketMind AI](https://marketmindai.cloud/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [MarketMind AI](https://marketmindai.cloud/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3465,7 +3473,7 @@
 
   </details>
 
-- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3477,7 +3485,7 @@
 
   </details>
 
-- [Mega.co.nz](https://mega.io/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Mega.co.nz](https://mega.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3503,7 +3511,7 @@
 
   </details>
 
-- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3530,7 +3538,7 @@
 
   </details>
 
-- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3545,7 +3553,7 @@
 
   </details>
 
-- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3633,7 +3641,7 @@
 
   </details>
 
-- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit">
+- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3647,7 +3655,7 @@
 
   </details>
 
-- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3661,7 +3669,7 @@
 
   </details>
 
-- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3677,7 +3685,7 @@
 
   </details>
 
-- [Mural](https://www.mural.co/security/vdp) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Mural](https://www.mural.co/security/vdp) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3711,7 +3719,7 @@
 
   </details>
 
-- [N26](https://n26.com/en-eu/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [N26](https://n26.com/en-eu/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3747,7 +3755,7 @@
 
   </details>
 
-- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3761,7 +3769,7 @@
 
   </details>
 
-- [Nextiva](https://www.nextiva.com/security-policy.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Nextiva](https://www.nextiva.com/security-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3806,7 +3814,7 @@
 
   </details>
 
-- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3819,7 +3827,7 @@
 
   </details>
 
-- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3842,7 +3850,7 @@
 
   </details>
 
-- [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3866,7 +3874,7 @@
 
   </details>
 
-- [Nozbe](https://nozbe.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Nozbe](https://nozbe.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3880,7 +3888,7 @@
 
   </details>
 
-- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3907,7 +3915,7 @@
 
   </details>
 
-- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3921,7 +3929,7 @@
 
   </details>
 
-- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3945,7 +3953,7 @@
 
   </details>
 
-- [Octopus Deploy](https://octopus.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Octopus Deploy](https://octopus.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -3980,7 +3988,7 @@
 
   </details>
 
-- [Olark](https://www.olark.com/help/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Olark](https://www.olark.com/help/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4004,7 +4012,7 @@
 
   </details>
 
-- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4028,7 +4036,7 @@
 
   </details>
 
-- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4063,7 +4071,7 @@
 
   </details>
 
-- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4075,7 +4083,7 @@
 
   </details>
 
-- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit">
+- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4119,7 +4127,7 @@
 
   </details>
 
-- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4132,7 +4140,7 @@
 
   </details>
 
-- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4158,7 +4166,7 @@
 
   </details>
 
-- [Oro Inc.](https://oroinc.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Oro Inc.](https://oroinc.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4192,7 +4200,7 @@
 
   </details>
 
-- [Palantir](https://www.palantir.com/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Palantir](https://www.palantir.com/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4204,7 +4212,7 @@
 
   </details>
 
-- [Panic Inc.](https://help.panic.com/general/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Panic Inc.](https://help.panic.com/general/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4218,7 +4226,7 @@
 
   </details>
 
-- [Parabol](https://www.parabol.co/security-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Parabol](https://www.parabol.co/security-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4230,7 +4238,7 @@
 
   </details>
 
-- [Parity Technologies](https://www.parity.io/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Parity Technologies](https://www.parity.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4310,7 +4318,7 @@
 
   </details>
 
-- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4323,7 +4331,7 @@
 
   </details>
 
-- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4346,7 +4354,7 @@
 
   </details>
 
-- [Plausible Analytics](https://plausible.io) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Plausible Analytics](https://plausible.io) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4360,7 +4368,7 @@
 
   </details>
 
-- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4386,7 +4394,7 @@
 
   </details>
 
-- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4401,7 +4409,7 @@
 
   </details>
 
-- [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4425,7 +4433,7 @@
 
   </details>
 
-- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4448,7 +4456,7 @@
 
   </details>
 
-- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4462,7 +4470,7 @@
 
   </details>
 
-- [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4474,7 +4482,7 @@
 
   </details>
 
-- [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4488,7 +4496,7 @@
 
   </details>
 
-- [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4503,7 +4511,7 @@
 
   </details>
 
-- [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4527,7 +4535,7 @@
 
   </details>
 
-- [Protectstar](https://www.protectstar.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Protectstar](https://www.protectstar.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4542,7 +4550,7 @@
 
   </details>
 
-- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4554,7 +4562,7 @@
 
   </details>
 
-- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4588,7 +4596,7 @@
 
   </details>
 
-- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4644,7 +4652,7 @@
 
   </details>
 
-- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4691,7 +4699,7 @@
 
   </details>
 
-- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4745,7 +4753,7 @@
 
   </details>
 
-- [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4779,7 +4787,7 @@
 
   </details>
 
-- [Razer](https://www.razer.com/security/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Razer](https://www.razer.com/security/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4792,7 +4800,7 @@
 
   </details>
 
-- [Razorpay](https://razorpay.com/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Razorpay](https://razorpay.com/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4826,7 +4834,7 @@
 
   </details>
 
-- [Recorded Future](https://www.recordedfuture.com/security/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Recorded Future](https://www.recordedfuture.com/security/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4902,7 +4910,7 @@
 
   </details>
 
-- [Reedsy](https://reedsy.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Reedsy](https://reedsy.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4928,7 +4936,7 @@
 
   </details>
 
-- [Remitano](https://security.remitano.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Remitano](https://security.remitano.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4962,7 +4970,7 @@
 
   </details>
 
-- [reportgarden](https://reportgarden.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [reportgarden](https://reportgarden.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -4974,7 +4982,7 @@
 
   </details>
 
-- [Research Gate](https://www.researchgate.net/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Research Gate](https://www.researchgate.net/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5006,7 +5014,7 @@
 
   </details>
 
-- [Ribose](https://www.ribose.com/cve-policy/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Ribose](https://www.ribose.com/cve-policy/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5018,7 +5026,7 @@
 
   </details>
 
-- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5041,7 +5049,7 @@
 
   </details>
 
-- [Ripple](https://ripple.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ripple](https://ripple.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5064,7 +5072,7 @@
 
   </details>
 
-- [Roadie](https://roadie.io/security/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Roadie](https://roadie.io/security/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5077,7 +5085,7 @@
 
   </details>
 
-- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> (partial)
+- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5092,7 +5100,7 @@
 
   </details>
 
-- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5115,7 +5123,7 @@
 
   </details>
 
-- [Rynoh](https://rynoh.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Rynoh](https://rynoh.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5141,7 +5149,7 @@
 
   </details>
 
-- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5187,7 +5195,7 @@
 
   </details>
 
-- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5212,7 +5220,7 @@
 
   </details>
 
-- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5224,7 +5232,7 @@
 
   </details>
 
-- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5260,7 +5268,7 @@
 
   </details>
 
-- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5272,7 +5280,7 @@
 
   </details>
 
-- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5341,7 +5349,7 @@
 
   </details>
 
-- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5355,7 +5363,7 @@
 
   </details>
 
-- [SendSafely](https://www.sendsafely.com/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [SendSafely](https://www.sendsafely.com/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5367,7 +5375,7 @@
 
   </details>
 
-- [SendX](https://www.sendx.io/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [SendX](https://www.sendx.io/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5425,7 +5433,7 @@
 
   </details>
 
-- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5492,7 +5500,7 @@
 
   </details>
 
-- [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5517,7 +5525,7 @@
 
   </details>
 
-- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5529,7 +5537,7 @@
 
   </details>
 
-- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5541,7 +5549,7 @@
 
   </details>
 
-- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5576,7 +5584,7 @@
 
   </details>
 
-- [Soldera](https://www.soldera.org/terms/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Soldera](https://www.soldera.org/terms/vdp) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5644,7 +5652,7 @@
 
   </details>
 
-- [Spreaker](https://www.spreaker.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Spreaker](https://www.spreaker.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5666,7 +5674,7 @@
 
   </details>
 
-- [Staked](https://staked.us/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Staked](https://staked.us/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5688,7 +5696,7 @@
 
   </details>
 
-- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5711,7 +5719,7 @@
 
   </details>
 
-- [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5746,7 +5754,7 @@
 
   </details>
 
-- [SUSE](https://www.suse.com/support/security/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [SUSE](https://www.suse.com/support/security/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5795,7 +5803,7 @@
 
   </details>
 
-- [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5807,7 +5815,7 @@
 
   </details>
 
-- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5832,7 +5840,7 @@
 
   </details>
 
-- [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5856,7 +5864,7 @@
 
   </details>
 
-- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5890,7 +5898,7 @@
 
   </details>
 
-- [TECNO](https://security.tecno.com/dashboard) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [TECNO](https://security.tecno.com/dashboard) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -5903,7 +5911,7 @@
 
   </details>
 
-- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5926,7 +5934,7 @@
 
   </details>
 
-- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5973,7 +5981,7 @@
 
   </details>
 
-- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6020,7 +6028,7 @@
 
   </details>
 
-- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6056,7 +6064,7 @@
 
   </details>
 
-- [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6071,7 +6079,7 @@
 
   </details>
 
-- [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6094,7 +6102,7 @@
 
   </details>
 
-- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6117,7 +6125,7 @@
 
   </details>
 
-- [Trezor](https://trezor.io/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Trezor](https://trezor.io/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6153,7 +6161,7 @@
 
   </details>
 
-- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6166,7 +6174,7 @@
 
   </details>
 
-- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6189,7 +6197,7 @@
 
   </details>
 
-- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6236,7 +6244,7 @@
 
   </details>
 
-- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6250,7 +6258,7 @@
 
   </details>
 
-- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6264,7 +6272,7 @@
 
   </details>
 
-- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6278,7 +6286,7 @@
 
   </details>
 
-- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6324,7 +6332,7 @@
 
   </details>
 
-- [UsabilityHub](https://app.lyssna.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [UsabilityHub](https://app.lyssna.com/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6336,7 +6344,7 @@
 
   </details>
 
-- [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Do not search for vulnerabilities on ushahidi.com or other Ushahidi properties; test your own installed copy or arrange staging-server access with Ushahidi first
+- [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Do not search for vulnerabilities on ushahidi.com or other Ushahidi properties; test your own installed copy or arrange staging-server access with Ushahidi first
   <details>
   <summary>Additional information</summary>
 
@@ -6349,7 +6357,7 @@
 
   </details>
 
-- [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6396,7 +6404,7 @@
 
   </details>
 
-- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6420,7 +6428,7 @@
 
   </details>
 
-- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6478,7 +6486,7 @@
 
   </details>
 
-- [VPNArea](https://vpnarea.com/front/home/bugbounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [VPNArea](https://vpnarea.com/front/home/bugbounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6490,7 +6498,7 @@
 
   </details>
 
-- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6504,7 +6512,7 @@
 
   </details>
 
-- [Vultr](https://www.vultr.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Vultr](https://www.vultr.com/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6527,7 +6535,7 @@
 
   </details>
 
-- [WalletConnect](https://walletconnect.com/.well-known/security.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [WalletConnect](https://walletconnect.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6539,7 +6547,7 @@
 
   </details>
 
-- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6564,7 +6572,7 @@
 
   </details>
 
-- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6576,7 +6584,7 @@
 
   </details>
 
-- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6588,7 +6596,7 @@
 
   </details>
 
-- [Wickr](https://wickr.com/security/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Wickr](https://wickr.com/security/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6600,7 +6608,7 @@
 
   </details>
 
-- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6645,7 +6653,7 @@
 
   </details>
 
-- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6667,7 +6675,7 @@
 
   </details>
 
-- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6680,7 +6688,7 @@
 
   </details>
 
-- [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6695,7 +6703,7 @@
 
   </details>
 
-- [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6717,7 +6725,7 @@
 
   </details>
 
-- [Zaful](https://www.zaful.com/report-security-issues) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Zaful](https://www.zaful.com/report-security-issues) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6729,7 +6737,7 @@
 
   </details>
 
-- [Zapier](https://zapier.com/engineering/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Zapier](https://zapier.com/engineering/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6763,7 +6771,7 @@
 
   </details>
 
-- [Zivver](https://security.zivver.com/p/Policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Zivver](https://security.zivver.com/p/Policy) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6777,7 +6785,7 @@
 
   </details>
 
-- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6790,7 +6798,7 @@
 
   </details>
 
-- [Zoho](https://bugbounty.zoho.com/bb/info#guide) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Zoho](https://bugbounty.zoho.com/bb/info#guide) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6802,7 +6810,7 @@
 
   </details>
 
-- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6836,7 +6844,7 @@
 
   </details>
 
-- [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6865,7 +6873,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6876,7 +6884,7 @@
   - Responsible disclosure to security@africa.airtel.com.
 
   </details>
-- [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6885,7 +6893,7 @@
   - Passive: the former security page (arrival.com/legal/security) no longer resolves to a disclosure policy (origin errors, then the generic homepage, checked 2026-12-10). No live reporting channel or testing invitation could be verified; do not test.
 
   </details>
-- [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6896,7 +6904,7 @@
   - The security.txt lists the ASML information security contact; no separate public policy page was published there.
 
   </details>
-- [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6907,7 +6915,7 @@
   - The security.txt lists a Barclays responsible-disclosure portal and the internet security email address.
 
   </details>
-- [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6920,7 +6928,7 @@
   - Passive reporting contact: the project SECURITY.md only asks finders to contact the lead developer by email with reproduction details. No testing invitation, scope, or safe harbor is published; test only your own installation.
 
   </details>
-- [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6932,7 +6940,7 @@
   - The security.txt contact is the Databricks security email; the listed policy is the general trust centre.
 
   </details>
-- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6943,7 +6951,7 @@
   - Security and privacy researchers email the CS team; automatic acknowledgement; no public bounty. HQ: UAE (Dubai)
 
   </details>
-- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6958,7 +6966,7 @@
   - Reporters must not exploit the vulnerability or disclose it to others before it is resolved.
 
   </details>
-- [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6969,7 +6977,7 @@
   - The security.txt gives a responsible-disclosure email; the Policy line points to a privacy page, not a security policy.
 
   </details>
-- [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6981,7 +6989,7 @@
   - The security.txt lists the security email address and a PGP key for encrypted reports.
 
   </details>
-- [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -6992,7 +7000,7 @@
   - Only the security.txt is published on the HSBC domain; it gives a Bugcrowd VDP engagement link and the responsible-disclosure email. The platform policy was not read.
 
   </details>
-- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7003,7 +7011,7 @@
   - Handles product issues; CERT@infineon.com handles internet-exposed systems, IT systems, network devices and HTTP endpoints.
 
   </details>
-- [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7014,7 +7022,7 @@
   - The security.txt contact is operated by Hyundai AutoEver Europe.
 
   </details>
-- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7026,7 +7034,7 @@
   - The Lufthansa Group cyber security page is a contact channel for phishing and account-integrity concerns via cert@dlh.de; testing authorisation is not stated.
 
   </details>
-- [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7037,7 +7045,7 @@
   - The security.txt routes security reports to the Maersk security operations centre by email.
 
   </details>
-- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7050,7 +7058,7 @@
   - Reports are accepted through the web form and answered within five business days. Mitsubishi Electric is a CNA and assigns CVE IDs; contributors are acknowledged in advisories after agreement.
 
   </details>
-- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7060,7 +7068,7 @@
   - The responsible disclosure program is managed by a third-party vendor. Morgan Stanley does not waive any rights or claims for activities in violation of the law or that could be interpreted as such.
 
   </details>
-- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7071,7 +7079,7 @@
   - Feedback within a reasonable timeframe; verify contact details directly in a browser (bot protection blocks automated checks)
 
   </details>
-- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7082,7 +7090,7 @@
   - The security.txt gives the security email and points to a bug bounty page, which was not readable when checked.
 
   </details>
-- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -7093,7 +7101,7 @@
   - The airline's security page points to the feedback form for vulnerability reports; no dedicated public VDP page was confirmed. HQ: Singapore.
 
   </details>
-- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7106,7 +7114,7 @@
   - Reports go through a login-required product security advisory portal, with psirt@ti.com as fallback. TI PSIRT follows a responsible handling policy based on the CERT guide to CVD.
 
   </details>
-- [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7121,7 +7129,7 @@
   - This is not a bug bounty and the public is not encouraged or allowed to actively search for vulnerabilities; reports are for issues discovered incidentally and must be in English or French.
 
   </details>
-- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7131,7 +7139,7 @@
   - Passive channel: reports welcomed but testing is not authorized; CVE page and unsupported-device list provided. HQ: United States (New York / Basking Ridge)
 
   </details>
-- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7142,7 +7150,7 @@
   - Car-related reports go to vulnerability@volkswagen.de; other reports to cert-vw@volkswagen.de. PGP fingerprints are published in the security.txt.
 
   </details>
-- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7159,7 +7167,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7206,7 +7214,7 @@
 
   </details>
 
-- [Apache](https://www.apache.org/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Apache](https://www.apache.org/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7229,7 +7237,7 @@
 
   </details>
 
-- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7241,7 +7249,7 @@
 
   </details>
 
-- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7253,7 +7261,7 @@
 
   </details>
 
-- [Augur](https://www.augur.net/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Augur](https://www.augur.net/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7276,7 +7284,7 @@
 
   </details>
 
-- [Commonsware](https://commonsware.com/bounty.html) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Commonsware](https://commonsware.com/bounty.html) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7367,7 +7375,7 @@
 
   </details>
 
-- [ENS](https://docs.ens.domains/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [ENS](https://docs.ens.domains/bug-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7379,7 +7387,7 @@
 
   </details>
 
-- [Ethereum Foundation](https://bounty.ethereum.org/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Ethereum Foundation](https://bounty.ethereum.org/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7406,7 +7414,7 @@
 
   </details>
 
-- [Filecoin](https://security.filecoin.io/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Filecoin](https://security.filecoin.io/bug-bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7440,7 +7448,7 @@
 
   </details>
 
-- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7452,7 +7460,7 @@
 
   </details>
 
-- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7464,7 +7472,7 @@
 
   </details>
 
-- [Idena](https://www.idena.io/contribute#contribute-3-1) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Idena](https://www.idena.io/contribute#contribute-3-1) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7553,7 +7561,7 @@
 
   </details>
 
-- [MuJS](https://mujs.com/security.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [MuJS](https://mujs.com/security.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7565,7 +7573,7 @@
 
   </details>
 
-- [Multichain](https://docs.multichain.org/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Multichain](https://docs.multichain.org/security/bug-bounty) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7610,7 +7618,7 @@
 
   </details>
 
-- [Nginx](https://nginx.org/en/security_advisories.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Nginx](https://nginx.org/en/security_advisories.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7655,7 +7663,7 @@
 
   </details>
 
-- [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7677,7 +7685,7 @@
 
   </details>
 
-- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7689,7 +7697,7 @@
 
   </details>
 
-- [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7734,7 +7742,7 @@
 
   </details>
 
-- [Python](https://www.python.org/dev/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Python](https://www.python.org/dev/security/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7746,7 +7754,7 @@
 
   </details>
 
-- [Qmail](https://cr.yp.to/qmail/guarantee.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Qmail](https://cr.yp.to/qmail/guarantee.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7757,7 +7765,7 @@
 
   </details>
 
-- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7791,7 +7799,7 @@
 
   </details>
 
-- [SerenityOS](https://www.serenityos.org/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [SerenityOS](https://www.serenityos.org/bounty/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7814,7 +7822,7 @@
 
   </details>
 
-- [Stellar](https://www.stellar.org/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Stellar](https://www.stellar.org/bug-bounty-program/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7893,7 +7901,7 @@
 
   </details>
 
-- [web3 foundation](https://web3.foundation/security-report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [web3 foundation](https://web3.foundation/security-report/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -7926,7 +7934,7 @@
 
   </details>
 
-- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

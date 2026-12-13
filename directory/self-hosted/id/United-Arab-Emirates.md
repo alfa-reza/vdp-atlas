@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (5)
 
-- [Central Bank of the UAE (CBUAE)](https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Central Bank of the UAE (CBUAE)](https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -30,7 +38,7 @@
 
   </details>
 
-- [Cyber Security Council National Vulnerability Disclosure Program](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Hanya penguji yang memenuhi syarat dan disetujui serta terdaftar di platform VDP CSC yang boleh menguji entitas UEA yang terdaftar; pengujian di luar kebijakan ini ilegal menurut hukum kejahatan siber UEA. Imbalannya berupa pengakuan non-moneter.
+- [Cyber Security Council National Vulnerability Disclosure Program](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Hanya penguji yang memenuhi syarat dan disetujui serta terdaftar di platform VDP CSC yang boleh menguji entitas UEA yang terdaftar; pengujian di luar kebijakan ini ilegal menurut hukum kejahatan siber UEA. Imbalannya berupa pengakuan non-moneter.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -50,7 +58,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [aeCERT / TDRA](https://tdra.gov.ae/en/Services/report-a-cyber-incident) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Layanan respons insiden siber ini hanya untuk entitas pemerintah dan memerlukan login UAE Pass.
+- [aeCERT / TDRA](https://tdra.gov.ae/en/Services/report-a-cyber-incident) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Layanan respons insiden siber ini hanya untuk entitas pemerintah dan memerlukan login UAE Pass.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -61,7 +69,7 @@
   - AeCERT adalah tim tanggap darurat komputer nasional UEA yang dijalankan TDRA dan menawarkan remediasi insiden, analisis IoC, serta bantuan penurunan situs web penipuan atau berbahaya. Insiden dilaporkan melalui portal digital TDRA dengan UAE Pass, atau dengan menelepon 800 12. Layanan daring ini ditujukan untuk entitas pemerintah, dan tidak ada kebijakan pengungkapan kerentanan, safe harbor, atau hadiah yang dipublikasikan di halaman yang dibaca.
 
   </details>
-- [General Commercial Gaming Regulatory Authority (GCGRA)](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [General Commercial Gaming Regulatory Authority (GCGRA)](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -73,7 +81,7 @@
   - Otoritas Regulasi Perjudian Komersial Umum UEA menerbitkan security.txt di salah satu host aplikasinya yang mencantumkan security@gcgra.gov.ae dan kunci PGP di gcgra.gov.ae. Kebijakan yang dicantumkan hanyalah kebijakan privasi otoritas tersebut. Tidak ada safe harbor, pengakuan, atau hadiah yang dinyatakan.
 
   </details>
-- [General Secretariat of the NAMLCFTPFC (UAE)](https://namlcftc.gov.ae/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [General Secretariat of the NAMLCFTPFC (UAE)](https://namlcftc.gov.ae/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -92,7 +100,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Abu Dhabi Police - Aman Service](https://www.adpolice.gov.ae/en/ContactUs) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Abu Dhabi Police - Aman Service](https://www.adpolice.gov.ae/en/ContactUs) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -104,7 +112,7 @@
   - Halaman kontak resmi mencantumkan Layanan Aman (telepon 8002626, aman@adpolice.gov.ae) untuk laporan keamanan dan kejahatan siber. Ini adalah saluran pelaporan insiden, bukan program pengujian kerentanan resmi.
 
   </details>
-- [Dubai Electronic Security Center (DESC) - Incident Reporting](https://www.desc.gov.ae/incident-reporting/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Dubai Electronic Security Center (DESC) - Incident Reporting](https://www.desc.gov.ae/incident-reporting/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -117,7 +125,7 @@
 
 ## Perusahaan & platform (10)
 
-- [ALAbrish Technologies](https://www.alabrishtechnologies.ae/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [ALAbrish Technologies](https://www.alabrishtechnologies.ae/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -131,7 +139,7 @@
 
   </details>
 
-- [Careem](https://security.careem.com/guidelines) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pengungkapan publik memerlukan persetujuan tertulis sebelumnya dari Careem, dan informasi yang dilaporkan harus tetap rahasia selama lima tahun.
+- [Careem](https://security.careem.com/guidelines) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengungkapan publik memerlukan persetujuan tertulis sebelumnya dari Careem, dan informasi yang dilaporkan harus tetap rahasia selama lima tahun.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -159,7 +167,7 @@
 
   </details>
 
-- [Emirates NBD](https://www.emiratesnbd.com/en/security-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Peneliti keamanan dilarang mengungkapkan kerentanan secara publik tanpa persetujuan tertulis sebelumnya dari tim Keamanan Emirates NBD.
+- [Emirates NBD](https://www.emiratesnbd.com/en/security-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Peneliti keamanan dilarang mengungkapkan kerentanan secara publik tanpa persetujuan tertulis sebelumnya dari tim Keamanan Emirates NBD.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -175,7 +183,7 @@
 
   </details>
 
-- [Majid Al Futtaim](https://www.majidalfuttaim.com/en/responsible-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Majid Al Futtaim](https://www.majidalfuttaim.com/en/responsible-disclosure-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -186,7 +194,7 @@
 
   </details>
 
-- [Mowazaf](https://mowazaf.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Mowazaf](https://mowazaf.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -200,7 +208,7 @@
 
   </details>
 
-- [noon](https://www.noon.com/uae-en/security/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Temuan harus tetap rahasia sampai noon memiliki waktu untuk menyelesaikannya, dan pengakuan publik hanya dilakukan dengan izin peneliti.
+- [noon](https://www.noon.com/uae-en/security/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Temuan harus tetap rahasia sampai noon memiliki waktu untuk menyelesaikannya, dan pengakuan publik hanya dilakukan dengan izin peneliti.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -215,7 +223,7 @@
 
   </details>
 
-- [NovaLink](https://novalink.technology) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
+- [NovaLink](https://novalink.technology) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -227,7 +235,7 @@
 
   </details>
 
-- [Wio Bank](https://wio.io/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Tidak ada pengungkapan publik sampai perbaikan tersedia dan dikomunikasikan kepada pelanggan yang terdampak.
+- [Wio Bank](https://wio.io/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Tidak ada pengungkapan publik sampai perbaikan tersedia dan dikomunikasikan kepada pelanggan yang terdampak.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -241,7 +249,7 @@
 
   </details>
 
-- [Zand Bank](https://www.zand.ae/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Tidak ada pengungkapan publik tanpa otorisasi tertulis eksplisit dari ZAND Bank dan jadwal pengungkapan terkoordinasi yang disepakati.
+- [Zand Bank](https://www.zand.ae/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Tidak ada pengungkapan publik tanpa otorisasi tertulis eksplisit dari ZAND Bank dan jadwal pengungkapan terkoordinasi yang disepakati.
   <details>
   <summary>Informasi tambahan</summary>
 

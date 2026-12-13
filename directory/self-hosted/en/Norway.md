@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NSM / NorCERT (Norwegian National Security Authority)](https://nsm.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [NSM / NorCERT (Norwegian National Security Authority)](https://nsm.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -34,7 +42,7 @@
 
 ## Subnational governments (10)
 
-- [Oslo](https://www.oslo.kommune.no/security-policy/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Oslo](https://www.oslo.kommune.no/security-policy/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -47,7 +55,7 @@
 
   </details>
 
-- [University of Oslo](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
+- [University of Oslo](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -65,7 +73,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Askøy kommune](https://askoy.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Askøy kommune](https://askoy.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -77,7 +85,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Bergen kommune](https://www.bergen.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Bergen kommune](https://www.bergen.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -89,7 +97,7 @@
   - Open to international researchers. The official security.txt welcomes "friendly bug reports" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed.
 
   </details>
-- [Bærum kommune](https://www.baerum.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Bærum kommune](https://www.baerum.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -103,7 +111,7 @@
   - The security.txt welcomes friendly bug reports and asks researchers to make contact in advance before using methods that can trigger warnings or denial of service. No safe-harbor statement is published.
 
   </details>
-- [Innlandet fylkeskommune](https://www.innlandetfylke.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Innlandet fylkeskommune](https://www.innlandetfylke.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -116,7 +124,7 @@
   - The security.txt is past its Expires date (2025-01-06). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.
 
   </details>
-- [Porsgrunn kommune](https://www.porsgrunn.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Porsgrunn kommune](https://www.porsgrunn.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -129,7 +137,7 @@
   - The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service.
 
   </details>
-- [Stavanger kommune](https://www.stavanger.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Stavanger kommune](https://www.stavanger.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -141,7 +149,7 @@
   - The security.txt contents (collected 2026-10-23) welcome "friendly bug reports" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed.
 
   </details>
-- [Vestland fylkeskommune](https://www.vestlandfylke.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Vestland fylkeskommune](https://www.vestlandfylke.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -154,7 +162,7 @@
   - The security.txt is past its Expires date (2025-12-13). The linked policy page is a contact channel only and asks for advance contact before methods that can cause denial of service; no safe-harbor statement is published.
 
   </details>
-- [Voss herad](https://voss.herad.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Voss herad](https://voss.herad.no/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -172,7 +180,7 @@
 
 ## Companies & platforms (7)
 
-- [itslearning](https://itslearning.com/privacy-commitment/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
+- [itslearning](https://itslearning.com/privacy-commitment/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -186,7 +194,7 @@
 
   </details>
 
-- [Kahoot!](https://kahoot.com/disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Kahoot!](https://kahoot.com/disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -221,7 +229,7 @@
 
   </details>
 
-- [Qbee](https://docs.qbee.io/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Qbee](https://docs.qbee.io/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -236,7 +244,7 @@
 
   </details>
 
-- [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -252,7 +260,7 @@
 
   </details>
 
-- [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -269,7 +277,7 @@
 
 ## Universities & institutions (3)
 
-- [Kristiania University College](https://www.kristiania.no/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Kristiania University College](https://www.kristiania.no/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -292,7 +300,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NTNU (Norwegian University of Science and Technology)](https://www.ntnu.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [NTNU (Norwegian University of Science and Technology)](https://www.ntnu.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -303,7 +311,7 @@
   - Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only.
 
   </details>
-- [University of Bergen](https://www.uib.no/en/about-uib/organization/it-division) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [University of Bergen](https://www.uib.no/en/about-uib/organization/it-division) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (2)
 
-- [INCIBE-CERT CVD](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [INCIBE-CERT CVD](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -32,7 +40,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CCN-CERT](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [CCN-CERT](https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -46,7 +54,7 @@
 
 ## Pemerintah daerah (12)
 
-- [City of Madrid](https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [City of Madrid](https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -60,7 +68,7 @@
 
   </details>
 
-- [Cyberzaintza / Basque Country](https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
+- [Cyberzaintza / Basque Country](https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -74,7 +82,7 @@
 
   </details>
 
-- [EducaMadrid "007"](https://www.educa2.madrid.org/.well-known/halloffame.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
+- [EducaMadrid "007"](https://www.educa2.madrid.org/.well-known/halloffame.html) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -105,7 +113,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Andalucía SOC / AndalucíaCERT](https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Andalucía SOC / AndalucíaCERT](https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -116,7 +124,7 @@
   - SOC regional untuk sistem Junta.
 
   </details>
-- [Canarias CSIRT-CAN / CiberCentro](https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Canarias CSIRT-CAN / CiberCentro](https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -127,7 +135,7 @@
   - CSIRT bersama untuk 95 entitas lokal (cabildos/ayuntamientos), operasi 24/7.
 
   </details>
-- [CATALONIA-CERT](https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [CATALONIA-CERT](https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -138,7 +146,7 @@
   - CSIRT Generalitat (anggota FIRST); bug bounty akses terkontrol terpisah di PAID.
 
   </details>
-- [CSIRT de la Comunidad de Madrid - Agencia de Ciberseguridad de la Comunidad de Madrid](https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Layanan CSIRT dan koordinasi Agencia de Ciberseguridad de la Comunidad de Madrid ditujukan kepada administrasi publik dan entitas lokal di Comunidad de Madrid.
+- [CSIRT de la Comunidad de Madrid - Agencia de Ciberseguridad de la Comunidad de Madrid](https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Layanan CSIRT dan koordinasi Agencia de Ciberseguridad de la Comunidad de Madrid ditujukan kepada administrasi publik dan entitas lokal di Comunidad de Madrid.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -149,7 +157,7 @@
   - Agensi siber regional dan CSIRT Comunidad de Madrid, yang dibentuk oleh Ley 14/2023. Agencia de Ciberseguridad mengoordinasi keamanan siber regional dan menjalankan CSIRT untuk administrasi publik dan dukungan kepada entitas lokal. Kontak insiden dan keamanan siber: agencia@cibermad.com. Halaman publik tidak mempublikasikan aturan pengujian atau safe harbor.
 
   </details>
-- [CSIRT.gal / Amtega](https://amtega.xunta.gal/gl/tematica/ciberseguridade) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [CSIRT.gal / Amtega](https://amtega.xunta.gal/gl/tematica/ciberseguridade) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -160,7 +168,7 @@
   - CSIRT Galicia yang mencakup administrasi lokal; tidak ditemukan email peneliti langsung; gunakan 012@xunta.gal dengan subjek CSIRT.gal yang jelas.
 
   </details>
-- [Illes Balears - IB Digital / Consell de Mallorca](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Illes Balears - IB Digital / Consell de Mallorca](https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -169,7 +177,7 @@
   - Strategi keamanan siber Balearic baru (€20,5 jt, Jun 2026); tahap 2 memperluas layanan ke administrasi lokal; belum ada kontak peneliti, pantau 2027; Consell de Mallorca mengelola 37 situs municipio.
 
   </details>
-- [Navarra Cybersecurity Center (NavCC)](https://www.navcc.es) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Navarra Cybersecurity Center (NavCC)](https://www.navcc.es) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -181,7 +189,7 @@
   - Pusat keamanan siber Pemerintah Navarra, dijalankan layanan Telekomunikasi, Infrastruktur, dan Keamanan Siber. Halaman kontak mencantumkan info@navcc.es. Tidak ada kebijakan pengungkapan kerentanan, aturan pengujian, atau safe harbor.
 
   </details>
-- [Talaia / CSIRT-CV](https://talaia.gva.es/es/contacte-csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Talaia / CSIRT-CV](https://talaia.gva.es/es/contacte-csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -213,7 +221,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [esCERT-UPC (Universitat Politècnica de Catalunya)](https://escert.upc.edu/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Sasaran layanan adalah komunitas UPC, dengan dukungan sebagian untuk komunitas internet Spanyol; layanan penyelesaian hanya untuk sistem UPC di lokasi.
+- [esCERT-UPC (Universitat Politècnica de Catalunya)](https://escert.upc.edu/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Sasaran layanan adalah komunitas UPC, dengan dukungan sebagian untuk komunitas internet Spanyol; layanan penyelesaian hanya untuk sistem UPC di lokasi.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -226,7 +234,7 @@
   - Profil RFC 2350 mencantumkan cert@escert.upc.edu sebagai kontak, mendukung PGP, dan menyediakan formulir insiden di halaman kontak. Tidak ada pernyataan izin pengujian.
 
   </details>
-- [Universitat Politècnica de València (UPV)](https://www.upv.es) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pengujian kerentanan pada sistem UPV memerlukan otorisasi tertulis sebelumnya; hanya temuan insidental, tanpa pengujian keamanan, yang diterima.
+- [Universitat Politècnica de València (UPV)](https://www.upv.es) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengujian kerentanan pada sistem UPV memerlukan otorisasi tertulis sebelumnya; hanya temuan insidental, tanpa pengujian keamanan, yang diterima.
   <details>
   <summary>Informasi tambahan</summary>
 

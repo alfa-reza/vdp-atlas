@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (7)
 
-- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
+- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -28,7 +36,7 @@
 
   </details>
 
-- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
+- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -73,7 +81,7 @@
 
   </details>
 
-- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -91,7 +99,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -105,7 +113,7 @@
 
 ## Pemerintah daerah (55)
 
-- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik
+- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pengujian keamanan atau penetrasi aktif memerlukan izin tertulis terlebih dahulu; kebijakan ini mencakup pelaporan kerentanan yang ditemukan dengan itikad baik
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -119,7 +127,7 @@
 
   </details>
 
-- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -180,7 +188,7 @@
 
   </details>
 
-- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -216,7 +224,7 @@
 
   </details>
 
-- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -228,7 +236,7 @@
 
   </details>
 
-- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -252,7 +260,7 @@
 
   </details>
 
-- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -266,7 +274,7 @@
 
   </details>
 
-- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -301,7 +309,7 @@
 
   </details>
 
-- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -324,7 +332,7 @@
 
   </details>
 
-- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -337,7 +345,7 @@
 
   </details>
 
-- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -372,7 +380,7 @@
 
   </details>
 
-- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -385,7 +393,7 @@
 
   </details>
 
-- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -400,7 +408,7 @@
 
   </details>
 
-- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
+- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -413,7 +421,7 @@
 
   </details>
 
-- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -431,7 +439,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -441,7 +449,7 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt tersegar saat pengecekan (diperbarui 2026-12-04, kedaluwarsa 2027-03-04) via BigBlueDoor; council Skotlandia kepulauan/pesisir barat.
 
   </details>
-- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -451,7 +459,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC; ⚠️ data kesehatan.
 
   </details>
-- [Camden Council](https://www.camden.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Camden Council](https://www.camden.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -463,7 +471,7 @@
   - Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -473,7 +481,7 @@
   - Kontak security.txt hanya untuk temuan insidental.
 
   </details>
-- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -483,7 +491,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [City of York Council](https://www.york.gov.uk/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [City of York Council](https://www.york.gov.uk/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -493,7 +501,7 @@
   - Saluran pelaporan pasif tanpa izin pengujian aktif.
 
   </details>
-- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -504,7 +512,7 @@
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -514,7 +522,7 @@
   - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
 
   </details>
-- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -525,7 +533,7 @@
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -535,7 +543,7 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); security.txt via BigBlueDoor, berlaku s.d. 2027-02-21; county besar; perhatian relatif lebih tinggi, tetap tanpa reward.
 
   </details>
-- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -546,7 +554,7 @@
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -557,7 +565,7 @@
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [Lancashire County Council](https://www.lancashire.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Lancashire County Council](https://www.lancashire.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -570,7 +578,7 @@
   - Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.
 
   </details>
-- [Leicester City Council](https://www.leicester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Leicester City Council](https://www.leicester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -583,7 +591,7 @@
   - Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.
 
   </details>
-- [Manchester City Council](https://www.manchester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Manchester City Council](https://www.manchester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -597,7 +605,7 @@
   - Kebijakan pengungkapan kerentanan resmi dibaca langsung pada jalur security.txt; laporan meminta website, IP atau halaman terdampak, deskripsi dan langkah reproduksi yang jinak dan tidak destruktif; respons dalam 5 hari kerja, target triase 10 hari kerja; imbalan uang tidak ditawarkan; pengiriman menggunakan formulir tertanam HackerOne yang ditautkan dari kebijakan mandiri, sehingga contact_url diisi null; tanpa ruang lingkup pengujian yang ditentukan atau undangan pengujian eksplisit, kanal temuan pasif.
 
   </details>
-- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -607,7 +615,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -617,7 +625,7 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); agensi arsip/registrasi devolusi, permukaan web publik kecil; security.txt di root /security.txt, kontak relay Teams; jaga pesan pertama non-sensitif.
 
   </details>
-- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -627,7 +635,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -638,7 +646,7 @@
   - Terbuka untuk peneliti internasional. Website via Big Blue Door; sistem lain security@sheffield.gov.uk; baseline NCSC.
 
   </details>
-- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -649,7 +657,7 @@
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -659,7 +667,7 @@
   - Terbuka untuk peneliti internasional. Via Big Blue Door; baseline NCSC.
 
   </details>
-- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -669,7 +677,7 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); district council kecil via BigBlueDoor, berlaku s.d. 2027-02-18; profil kompetisi rendah.
 
   </details>
-- [Southwark Council](https://www.southwark.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Southwark Council](https://www.southwark.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -681,7 +689,7 @@
   - Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -691,7 +699,7 @@
   - Terbuka untuk peneliti internasional. Formulir HackerOne di seluruh *.parliament.uk; syarat di formulir; baca sebelum menguji.
 
   </details>
-- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -701,7 +709,7 @@
   - Terbuka untuk peneliti internasional. Via CivicUK; tanpa SLA tertulis.
 
   </details>
-- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -712,7 +720,7 @@
   - Terbuka untuk peneliti internasional. Baseline NCSC.
 
   </details>
-- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -722,7 +730,7 @@
   - Terbuka untuk peneliti internasional. Tidak dinyatakan (baseline NCSC); layanan pemadam kebakaran terverifikasi (via BigBlueDoor); security.txt tanpa field Expires/Last-Updated.
 
   </details>
-- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -732,7 +740,7 @@
   - Terbuka untuk peneliti internasional. Via agensi web Big Blue Door; baseline NCSC.
 
   </details>
-- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -746,7 +754,7 @@
 
 ## Perusahaan & platform (58)
 
-- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -790,7 +798,7 @@
 
   </details>
 
-- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -803,7 +811,7 @@
 
   </details>
 
-- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -821,7 +829,7 @@
 
   </details>
 
-- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -899,7 +907,7 @@
 
   </details>
 
-- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -972,7 +980,7 @@
 
   </details>
 
-- [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
+- [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -986,7 +994,7 @@
 
   </details>
 
-- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1000,7 +1008,7 @@
 
   </details>
 
-- [Global](https://global.com/bug-bounty-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Global](https://global.com/bug-bounty-policy/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1034,7 +1042,7 @@
 
   </details>
 
-- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1068,7 +1076,7 @@
 
   </details>
 
-- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1092,7 +1100,7 @@
 
   </details>
 
-- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1177,7 +1185,7 @@
 
   </details>
 
-- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
+- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1225,7 +1233,7 @@
 
   </details>
 
-- [Quarterwise](https://quarterwise.co.uk/security/disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Quarterwise](https://quarterwise.co.uk/security/disclosure) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1286,7 +1294,7 @@
 
   </details>
 
-- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1333,7 +1341,7 @@
 
   </details>
 
-- [swiftRMS](https://swiftrms.co.uk/security-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [swiftRMS](https://swiftrms.co.uk/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1348,7 +1356,7 @@
 
   </details>
 
-- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1374,7 +1382,7 @@
 
   </details>
 
-- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1398,7 +1406,7 @@
 
   </details>
 
-- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
+- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1416,7 +1424,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1428,7 +1436,7 @@
   - Kebijakan menyatakan Co-op tidak menjalankan bug bounty atau program reward dan tidak dapat memberi pengakuan atau hadiah; laporan dikirim ke vulnerability.disclosure@coop.co.uk (juga ada di security.txt)
 
   </details>
-- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1441,7 +1449,7 @@
   - Deliveroo menerbitkan security.txt yang live (dibaca 2026-12-09) dengan reports.vulnerability@deliveroo.com dan kunci PGP di security-report.deliveroo.net; tidak ada halaman kebijakan publik yang bisa diakses, jadi safe harbor dan reward tidak diketahui.
 
   </details>
-- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1455,7 +1463,7 @@
 
 ## Universitas & institusi (6)
 
-- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1482,7 +1490,7 @@
 
   </details>
 
-- [London Metropolitan University](https://www.londonmet.ac.uk/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
+- [London Metropolitan University](https://www.londonmet.ac.uk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1498,7 +1506,7 @@
 
   </details>
 
-- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1517,7 +1525,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1528,7 +1536,7 @@
   - Halaman pengungkapan bertanggung jawab yang singkat dengan saluran email; tidak menyebut safe harbor atau izin pengujian.
 
   </details>
-- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1548,7 +1556,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Jamieweb](https://www.jamieweb.net/contact/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Jamieweb](https://www.jamieweb.net/contact/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 

@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT.at](https://cert.at/de/ueber-uns/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT.at](https://cert.at/de/ueber-uns/rfc2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -50,7 +58,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Land Niederösterreich](https://noel.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Land Niederösterreich](https://noel.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -60,7 +68,7 @@
   - Contact-only; ⚠️ "low-effort reports such as AI slop might be ignored"; manual verification + visual PoC required.
 
   </details>
-- [Land Oberösterreich](https://ooe.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Land Oberösterreich](https://ooe.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -71,7 +79,7 @@
   - Contact-only; passive findings.
 
   </details>
-- [Land Tirol](https://tirol.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Land Tirol](https://tirol.gv.at/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -82,7 +90,7 @@
   - Via DVT; contact-only; passive findings.
 
   </details>
-- [Stadt Wels](https://www.wels.gv.at) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Stadt Wels](https://www.wels.gv.at) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -95,7 +103,7 @@
   - security.txt read directly on the official domain; dedicated security mailbox security@wels.gv.at, file valid until 2027-11-30; no policy page, testing invitation or safe harbor promise in the file.
 
   </details>
-- [Vienna / WienCERT](https://digitales.wien.gv.at/en/wiencert/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Vienna / WienCERT](https://digitales.wien.gv.at/en/wiencert/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -118,7 +126,7 @@
 
   </details>
 
-- [OeSD - Österreichische Staatsdruckerei](https://www.staatsdruckerei.at/responsible-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
+- [OeSD - Österreichische Staatsdruckerei](https://www.staatsdruckerei.at/responsible-vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -134,7 +142,7 @@
 
   </details>
 
-- [Sparkasse Austria](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Sparkasse Austria](https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -148,7 +156,7 @@
 
   </details>
 
-- [Studo](https://studo.com/at/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Studo](https://studo.com/at/security) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -165,7 +173,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ÖBB Group](https://konzern.oebb.at/en/contact/informationssicherheit) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [ÖBB Group](https://konzern.oebb.at/en/contact/informationssicherheit) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -184,7 +192,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [TU Graz (Graz University of Technology)](https://security.tugraz.at/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TU Graz (Graz University of Technology)](https://security.tugraz.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -197,7 +205,7 @@
   - The tugraz.at security.txt (Expires 2028) lists cert@tugraz.at, a CERT phone number and an encryption certificate. The ZID IT-Security page was read; it gives general security-policy guidance and links to CERT.at but publishes no vulnerability disclosure program.
 
   </details>
-- [TU Wien](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [TU Wien](https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -209,7 +217,7 @@
   - The Information Security page lists the ISMS policies and the CISO, and a live security.txt publishes security@tuwien.ac.at. A staff mailing list named bugbounty exists but is a staff list, not a public program.
 
   </details>
-- [University of Vienna](https://www.univie.ac.at/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [University of Vienna](https://www.univie.ac.at/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)](https://cbu.uz/en/cert/about/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)](https://cbu.uz/en/cert/about/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -31,7 +39,7 @@
   - CERT-CBU was founded in July 2021 under the Central Bank of Uzbekistan to handle cybersecurity for payment system operators, credit and payment organizations. UZCERT's official Q&A lists its report form at cert.cbu.uz/report and phone +998 (71) 232-10-13; the report form could not be opened from this network (connection reset), so safe harbor is unknown. The Central Bank page gives the CERT phone 71-212-60-88.
 
   </details>
-- [UZCERT](https://uzcert.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [UZCERT](https://uzcert.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -44,7 +52,7 @@
 
 ## Companies & platforms (10)
 
-- [Birinchi Shop](https://birinchishop.uz/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Birinchi Shop](https://birinchishop.uz/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -57,7 +65,7 @@
 
   </details>
 
-- [cdCTF.uz](https://www.cdctf.uz/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [cdCTF.uz](https://www.cdctf.uz/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -70,7 +78,7 @@
 
   </details>
 
-- [EYWA Responsible Disclosure Policy (Alcyone Technologies)](https://eywa.uz/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [EYWA Responsible Disclosure Policy (Alcyone Technologies)](https://eywa.uz/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -112,7 +120,7 @@
 
   </details>
 
-- [Turan Security (TuranSec) CNA Vulnerability Disclosure Policy](https://cve.turansec.uz/disclosure) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Turan Security (TuranSec) CNA Vulnerability Disclosure Policy](https://cve.turansec.uz/disclosure) <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -130,7 +138,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Beeline Uzbekistan (LLC Unitel)](https://beeline.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Beeline Uzbekistan (LLC Unitel)](https://beeline.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -142,7 +150,7 @@
   - LLC Unitel publishes an RFC 9116 security.txt for beeline.uz with the contact cybersecurity@beeline.uz and preferred languages ru, uz and en. No separate policy page, reward or recognition scheme is published.
 
   </details>
-- [Clary](https://clary.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
+- [Clary](https://clary.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -155,7 +163,7 @@
   - Short notice only: security reports to clarysupport@gmail.com or Telegram. No scope, rules or safe-harbor wording are published.
 
   </details>
-- [Cybernode LLC](https://cybernode.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Cybernode LLC](https://cybernode.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -171,7 +179,7 @@
   - Policy page renders only with JavaScript and could not be read; security.txt itself lists policy, PGP key and hall of fame.
 
   </details>
-- [Payme](https://payme.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Payme](https://payme.uz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

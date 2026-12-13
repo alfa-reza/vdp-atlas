@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NCSC-FI Vulnerability Coordination](https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [NCSC-FI Vulnerability Coordination](https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -32,7 +40,7 @@
   - Open to international researchers. Formal vulnerability-coordination service (Traficom/NCSC-FI): report here when the service owner has no channel, does not respond, or you want anonymity; NCSC-FI helps find the right contacts and coordinates handling; free e-service "Report vulnerabilities"; no safe harbor; stop testing once a vulnerability is confirmed and follow the target organisation's own program.
 
   </details>
-- [Traficom (Finnish Transport and Communications Agency)](https://www.traficom.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Traficom (Finnish Transport and Communications Agency)](https://www.traficom.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -51,7 +59,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- **Helsinki** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- **Helsinki** <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -61,7 +69,7 @@
   - Open to international researchers. Contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found.
 
   </details>
-- [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [HUS-yhtymä (Helsinki University Hospital)](https://www.hus.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -75,7 +83,7 @@
 
 ## Companies & platforms (3)
 
-- [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [Aktia Bank](https://www.aktia.fi/security.txt) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -98,7 +106,7 @@
 
   </details>
 
-- [Verisure](https://www.verisure.fi/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Verisure](https://www.verisure.fi/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -118,7 +126,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Tampere University](https://www.tuni.fi/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Tampere University](https://www.tuni.fi/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -129,7 +137,7 @@
   - Contact sec-report@tuni.fi with PGP key; the file's Expires date has passed, so the contact may be stale. No policy or testing permission in the file.
 
   </details>
-- [University of Helsinki](https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [University of Helsinki](https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -140,7 +148,7 @@
   - Open to international researchers. Outsiders explicitly expected to report security deviations (tietoturva@helsinki.fi)
 
   </details>
-- [University of Oulu](https://www.oulu.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [University of Oulu](https://www.oulu.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -151,7 +159,7 @@
   - Channels: email, security_txt
 
   </details>
-- [University of Turku](https://security.utu.fi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [University of Turku](https://security.utu.fi/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

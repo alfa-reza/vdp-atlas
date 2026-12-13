@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -33,7 +41,7 @@
 
 ## Companies & platforms (6)
 
-- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -46,7 +54,7 @@
 
   </details>
 
-- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -60,7 +68,7 @@
 
   </details>
 
-- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
+- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -73,7 +81,7 @@
 
   </details>
 
-- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -92,7 +100,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT Antel](https://antel.com.uy/web/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The CSIRT serves Antel and its customers as its target community.
+- [CSIRT Antel](https://antel.com.uy/web/csirt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> The CSIRT serves Antel and its customers as its target community.
   <details>
   <summary>Additional information</summary>
 
@@ -103,7 +111,7 @@
   - CSIRT Antel is the state telecom's incident response team, a FIRST member founded in 2005. It accepts security event reports by email at csirt@antel.com.uy, supports PGP-encrypted mail, and treats reports as confidential under Uruguayan law 18.381.
 
   </details>
-- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

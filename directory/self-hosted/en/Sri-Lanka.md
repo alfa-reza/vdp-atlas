@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Icon legend</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Monetary bounty
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> Safe harbor (as stated)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Certificate
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Public credit
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Appreciation letter
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Swag
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Restricted / invite-only
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Passive only
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
 
@@ -20,7 +28,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [PDASL](https://pdasl.gov.lk/contact) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [PDASL](https://pdasl.gov.lk/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -29,7 +37,7 @@
   - Channels: email
 
   </details>
-- [President's Fund / President's Office](https://www.presidentsfund.gov.lk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [President's Fund / President's Office](https://www.presidentsfund.gov.lk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -39,7 +47,7 @@
   - security.txt contact security@presidentfund.gov.lk.
 
   </details>
-- [President's Media Division (PMD)](https://pmd.gov.lk) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [President's Media Division (PMD)](https://pmd.gov.lk) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -49,7 +57,7 @@
   - pmd.gov.lk; no public security page found; the previously listed info@pmd.gov.lk is unconfirmed.
 
   </details>
-- [Prime Minister's Office](https://www.pmoffice.gov.lk/divisions/8) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Prime Minister's Office](https://www.pmoffice.gov.lk/divisions/8) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -59,7 +67,7 @@
   - Passive-findings channel (also secpm@pmoffice.gov.lk). Identity correction: pmd.gov.lk is the President's Media Division, not the Prime Minister's Division; this entry previously conflated the two; the PM Office is pmoffice.gov.lk.
 
   </details>
-- [Sri Lanka CERT](https://www.cert.gov.lk/faqs) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Sri Lanka CERT](https://www.cert.gov.lk/faqs) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -73,7 +81,7 @@
 
 ## Companies & platforms (13)
 
-- [AnyBanQ](https://anybanq.lk/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [AnyBanQ](https://anybanq.lk/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -88,7 +96,7 @@
 
   </details>
 
-- [Arimac Vulnerability Disclosure Policy](https://arimac.digital/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
+- [Arimac Vulnerability Disclosure Policy](https://arimac.digital/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -102,7 +110,7 @@
 
   </details>
 
-- [Asyntax](https://www.asyntax.com/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Asyntax](https://www.asyntax.com/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -117,7 +125,7 @@
 
   </details>
 
-- [Digital Trust Alliance (DigiT Portal) Responsible Disclosure](https://portal.digitaltrust.lk/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
+- [Digital Trust Alliance (DigiT Portal) Responsible Disclosure](https://portal.digitaltrust.lk/policies/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -132,7 +140,7 @@
 
   </details>
 
-- [SriLankan Airlines](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
+- [SriLankan Airlines](https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -158,7 +166,7 @@
 
   </details>
 
-- [Tryso](https://tryso.lk/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Testing is limited to your own account and organization, or a test organization you create.
+- [Tryso](https://tryso.lk/) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> (partial) <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Testing is limited to your own account and organization, or a test organization you create.
   <details>
   <summary>Additional information</summary>
 
@@ -192,7 +200,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Aitken Spence](https://www.aitkenspence.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Aitken Spence](https://www.aitkenspence.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -204,7 +212,7 @@
   - Sri Lankan group whose businesses include hotel operations. Its security.txt lists itmanager@aitkenspence.lk as the security contact and expires in 2030; no policy page, reward or safe-harbor statement is published.
 
   </details>
-- [Cozy Hub Digital](https://cozyhub.lk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Cozy Hub Digital](https://cozyhub.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -216,7 +224,7 @@
   - Short responsible-disclosure section on the security page; no scope, rules or safe-harbor wording.
 
   </details>
-- [INVORG](https://websitesdemo.invorg.com/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [INVORG](https://websitesdemo.invorg.com/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -227,7 +235,7 @@
   - Demo subdomain; verify legitimacy as a production page first.
 
   </details>
-- [Kapruka](https://www.kapruka.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Kapruka](https://www.kapruka.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -239,7 +247,7 @@
   - Sri Lankan e-commerce retailer. Its security.txt lists two named contacts (gayathri@kapruka.com and madushanka@kapruka.com) and asks for private disclosure until the issue is remediated; no policy page, reward or safe harbor is mentioned.
 
   </details>
-- [Moneta (FinTech Hive)](https://moneta.lk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
+- [Moneta (FinTech Hive)](https://moneta.lk/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 
@@ -254,7 +262,7 @@
 
 ## Universities & institutions (1)
 
-- [Lyceum International School](https://www.lyceum.lk/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
+- [Lyceum International School](https://www.lyceum.lk/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="">
   <details>
   <summary>Additional information</summary>
 

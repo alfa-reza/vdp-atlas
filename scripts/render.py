@@ -12,28 +12,13 @@ import re
 
 from dataset import clean_display_name, clean_note_prose, is_uninformative, present_list, present_str
 
-# Lucide icon name -> localized alt text. Icons are local SVG files under
-# assets/icons/ (ISC license, see notice/README.md), referenced as
-# <img> tags because GitHub strips inline <svg> from Markdown.
-ICON_ALT = {
-    "banknote": ("monetary bounty", "bounty berbayar"),
-    "shield": ("safe harbor", "safe harbor"),
-    "shield-check": ("safe harbor", "safe harbor"),
-    "trophy": ("Hall of Fame", "Hall of Fame"),
-    "certificate": ("certificate", "sertifikat"),
-    "mail": ("appreciation letter", "surat apresiasi"),
-    "gift": ("swag", "suvenir"),
-    "medal": ("public credit", "kredit publik"),
-    "file-badge": ("CVE credit", "kredit CVE"),
-    "chart-column": ("leaderboard", "papan peringkat"),
-    "lock": ("restricted", "terbatas"),
-    "inbox": ("passive reporting only", "pelaporan pasif saja"),
-}
-
-
+# Icons are local thesvg UI SVG files under assets/icons/ (CC BY 4.0, see
+# notice/README.md), referenced as <img> tags because GitHub strips inline
+# <svg> from Markdown. Alt text stays empty: every icon sits next to either
+# a text label (legend) or a details section that spells the same facts out,
+# so alt text would only duplicate nearby words.
 def icon(name: str, lang: str = "en", base: str = "") -> str:
-    alt = ICON_ALT.get(name, ("", ""))[1 if lang == "id" else 0]
-    return f'<img src="{base}assets/icons/{name}.svg" width="14" height="14" alt="{alt}">'
+    return f'<img src="{base}assets/icons/{name}.svg" width="16" height="16" alt="">'
 
 
 RECOGNITION_ICONS = {
@@ -41,8 +26,8 @@ RECOGNITION_ICONS = {
     "certificate": "certificate",
     "letter": "mail",
     "swag": "gift",
-    "thanks": "medal",
-    "cve": "file-badge",
+    "thanks": "award",
+    "cve": "badge-check",
     "leaderboard": "chart-column",
 }
 RECOGNITION_LABEL = {
@@ -84,9 +69,9 @@ def legend(lang: str = "en", icon_base: str = "") -> str:
     if lang == "id":
         title = "Legenda ikon"
         items = [
-            ("banknote", "Bounty berbayar"), ("shield", "*Safe harbor* tertulis"),
+            ("coins", "Bounty berbayar"), ("shield", "*Safe harbor* tertulis"),
             ("trophy", "Hall of Fame"), ("certificate", "Sertifikat"),
-            ("medal", "Kredit publik"), ("mail", "Surat apresiasi"),
+            ("award", "Kredit publik"), ("mail", "Surat apresiasi"),
             ("gift", "Suvenir"), ("lock", "Terbatas/khusus undangan"),
             ("inbox", "Pasif saja"),
         ]
@@ -94,19 +79,19 @@ def legend(lang: str = "en", icon_base: str = "") -> str:
     else:
         title = "Icon legend"
         items = [
-            ("banknote", "Monetary bounty"), ("shield", "Safe harbor (as stated)"),
+            ("coins", "Monetary bounty"), ("shield", "Safe harbor (as stated)"),
             ("trophy", "Hall of Fame"), ("certificate", "Certificate"),
-            ("medal", "Public credit"), ("mail", "Appreciation letter"),
+            ("award", "Public credit"), ("mail", "Appreciation letter"),
             ("gift", "Swag"), ("lock", "Restricted / invite-only"),
             ("inbox", "Passive only"),
         ]
         note = "*Absence of an icon does not prove a feature is unavailable; always check the official policy.*"
-    row = " · ".join(f"{icon(name, lang, icon_base)} {label}" for name, label in items)
+    rows = [f"- {icon(name, lang, icon_base)} {label}" for name, label in items]
     return "\n".join([
         "<details>",
         f"<summary><strong>{title}</strong></summary>",
         "",
-        row,
+        *rows,
         "",
         note,
         "",
@@ -156,7 +141,7 @@ def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon
     if p.get("program_type") == "passive":
         icons.append("inbox")
     if p.get("reward") == "paid":
-        icons.append("banknote")
+        icons.append("coins")
     sh = present_str(p.get("safe_harbor"))
     if sh == "explicit":
         icons.append("shield-check")
@@ -249,7 +234,7 @@ def render_hosted_entry(e: dict, icon_base: str = "") -> str:
     headline = link(e.get("name", ""), e.get("program_url"))
     icons: list[str] = []
     if e.get("offers_bounties") is True:
-        icons.append("banknote")
+        icons.append("coins")
     sh = present_str(e.get("safe_harbor"))
     suffix: list[str] = []
     if sh in ("stated", "partial"):

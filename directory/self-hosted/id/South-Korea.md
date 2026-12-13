@@ -7,7 +7,15 @@
 <details>
 <summary><strong>Legenda ikon</strong></summary>
 
-<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt=""> *Safe harbor* tertulis
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> Hall of Fame
+- <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt=""> Sertifikat
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt=""> Kredit publik
+- <img src="../../../assets/icons/mail.svg" width="16" height="16" alt=""> Surat apresiasi
+- <img src="../../../assets/icons/gift.svg" width="16" height="16" alt=""> Suvenir
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Terbatas/khusus undangan
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt=""> Pasif saja
 
 *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
 
@@ -15,7 +23,7 @@
 
 ## Pemerintah pusat (1)
 
-- [KISA programs](http://www.kisa.or.kr/1020901) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> khusus warga negara
+- [KISA programs](http://www.kisa.or.kr/1020901) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> khusus warga negara
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -30,7 +38,7 @@
 
 ## Perusahaan & platform (6)
 
-- [LG U+ Bug Bounty](https://bugbounty.lguplus.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pembayaran hadiah dapat dibatasi bagi penduduk yurisdiksi tertentu sesuai hukum yang berlaku; jalur HackerOne hanya melalui undangan privat, sedangkan portal KISA terbuka untuk umum.
+- [LG U+ Bug Bounty](https://bugbounty.lguplus.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Pembayaran hadiah dapat dibatasi bagi penduduk yurisdiksi tertentu sesuai hukum yang berlaku; jalur HackerOne hanya melalui undangan privat, sedangkan portal KISA terbuka untuk umum.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -44,7 +52,7 @@
 
   </details>
 
-- [NAVER Bug Bounty](https://bugbounty.naver.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Peserta harus berusia 18 tahun ke atas, mampu berkomunikasi dalam bahasa Korea atau Inggris, dan tidak berdomisili di negara yang dikenai sanksi; karyawan serta mantan karyawan yang belum 2 tahun keluar tidak diperbolehkan.
+- [NAVER Bug Bounty](https://bugbounty.naver.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> Peserta harus berusia 18 tahun ke atas, mampu berkomunikasi dalam bahasa Korea atau Inggris, dan tidak berdomisili di negara yang dikenai sanksi; karyawan serta mantan karyawan yang belum 2 tahun keluar tidak diperbolehkan.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -60,7 +68,7 @@
 
   </details>
 
-- [Naver Whale](http://bugbounty.whale.naver.com) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Naver Whale](http://bugbounty.whale.naver.com) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -83,7 +91,7 @@
 
   </details>
 
-- [Samsung SmartTV](https://samsungtvbounty.com/reportVulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
+- [Samsung SmartTV](https://samsungtvbounty.com/reportVulnerability) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -100,7 +108,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [SK Telecom Security Center](https://security.sktelecom.com/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [SK Telecom Security Center](https://security.sktelecom.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -114,7 +122,7 @@
 
 ## Universitas & institusi (4)
 
-- [SKKU (Sungkyunkwan University) program](https://bugbounty.skku.edu/bugbounty/intro.do) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> khusus mahasiswa dan staf SKKU
+- [SKKU (Sungkyunkwan University) program](https://bugbounty.skku.edu/bugbounty/intro.do) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt=""> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt=""> khusus mahasiswa dan staf SKKU
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -132,7 +140,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Pohang University of Science and Technology (POSTECH) - POSTECH-CERT](https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Pohang University of Science and Technology (POSTECH) - POSTECH-CERT](https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -143,7 +151,7 @@
   - Tim dukungan TI POSTECH menjalankan POSTECH-CERT dan halaman publik untuk melaporkan insiden keamanan. Dinyatakan bahwa data pribadi dan sistem yang dikumpulkan hanya dipakai untuk analisis insiden dan tidak dibagikan ke pihak ketiga. Kontak: hemos@postech.ac.kr, telepon 054-279-2513. Tidak ada safe harbour atau imbalan yang dinyatakan.
 
   </details>
-- [SNUCERT (Seoul National University)](https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [SNUCERT (Seoul National University)](https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -154,7 +162,7 @@
   - Halaman Pusat Teknologi Informasi Universitas Nasional Seoul mencantumkan snucert@snu.ac.kr sebagai kontak keamanan, dan alamat yang sama muncul di subdomain SNUCERT. Tidak ditemukan kebijakan VDP publik maupun pernyataan safe harbor.
 
   </details>
-- [Yonsei University Information Security Team](https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
+- [Yonsei University Information Security Team](https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="">
   <details>
   <summary>Informasi tambahan</summary>
 
