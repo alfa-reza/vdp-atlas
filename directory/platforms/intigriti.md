@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **136 public programs** synced from Intigriti (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **135 public programs** synced from Intigriti (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | In-scope | State |
 |---|---|---|---|---:|---|
@@ -11,6 +11,7 @@
 | [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 4 | open |
 | [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) | GLOBAL | unknown | up to 3,000 EUR | 1 | open |
 | [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) | NL | unknown | up to 2,200 EUR | 4 | open |
+| [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) | PL | unknown | up to 4,000 EUR | 3 | open |
 | [Altera](https://www.intigriti.com/programs/altera/altera/detail) | GLOBAL | unknown | up to 4,000 USD | 5 | open |
 | [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail) | DE | unknown | VDP | 8 | open |
 | [Arm](https://www.intigriti.com/programs/arm/arm/detail) | GLOBAL | unknown | up to 20,000 USD | 2 | open |
@@ -53,7 +54,6 @@
 | [European Space Agency (ESA) VDP](https://www.intigriti.com/programs/europeanspaceagency/europeanspaceagencyvdp/detail) | GLOBAL | unknown | VDP | 58 | open |
 | [Exact Vulnerability Disclosure Program](https://www.intigriti.com/programs/exact/exactvulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 16 | open |
 | [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) | GLOBAL | unknown | up to 5,000 EUR | 7 | open |
-| [Fing Bug Bounty Program](https://www.intigriti.com/programs/lansweeper/fing/detail) | GLOBAL | unknown | up to 3,500 EUR | 4 | open |
 | [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) | BE | unknown | up to 5,500 EUR | 3 | open |
 | [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail) | GLOBAL | unknown | VDP | 32 | open |
 | [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) | GLOBAL | unknown | VDP | 2 | open |
@@ -130,7 +130,6 @@
 | [Ubisoft Responsible Disclosure Program](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail) | GLOBAL | unknown | VDP | 2 | open |
 | [University of Basel VDP](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) | CH | unknown | VDP | 2 | open |
 | [Universitätsspital Zürich VDP](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail) | CH | unknown | VDP | 2 | open |
-| [Uphold](https://www.intigriti.com/programs/Uphold/upholdcom/detail) | GLOBAL | unknown | up to 6,000 EUR | 27 | open |
 | [UZ Leuven](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail) | BE | unknown | up to 5,000 EUR | 34 | open |
 | [VDP](https://www.intigriti.com/programs/showpad/vdp/detail) | GLOBAL | unknown | VDP | 1 | open |
 | [Visma Responsible Disclosure](https://www.intigriti.com/programs/visma/VismaResponsibleDisclosure/detail) | GLOBAL | unknown | VDP | 1 | open |

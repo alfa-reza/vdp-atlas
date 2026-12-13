@@ -500,7 +500,7 @@
 | [StopTheHacker](https://hackerone.com/stopthehacker) | GLOBAL | unknown | VDP | 0 | paused |
 | [Streak](https://hackerone.com/streak_com) | GLOBAL | unknown | VDP | 4 | open |
 | [Stripchat](https://hackerone.com/stripchat) | GLOBAL | unknown | up to 5,000 USD | 2 | open |
-| [Stripe](https://hackerone.com/stripe) | GLOBAL | unknown | up to 15,000 USD | 55 | open |
+| [Stripe](https://hackerone.com/stripe) | GLOBAL | unknown | up to 15,000 USD | 54 | open |
 | [Stripo Inc](https://hackerone.com/stripo) | GLOBAL | unknown | VDP | 2 | open |
 | [Supabase](https://hackerone.com/supabase) | GLOBAL | unknown | VDP | 8 | open |
 | [Superbet](https://hackerone.com/superbet) | RO | unknown | up to 10,000 USD | 27 | open |
