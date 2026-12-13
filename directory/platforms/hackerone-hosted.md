@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | In-scope | State |
 |---|---|---|---|---:|---|
@@ -241,7 +241,7 @@
 | [HCL Software Inc.](https://hackerone.com/hcl_software) | GLOBAL | unknown | VDP | 48 | open |
 | [Helium](https://hackerone.com/helium) | GLOBAL | unknown | up to 1,000 USD | 1 | paused |
 | [Hemi VDP](https://hackerone.com/hemi_labs_vdp) | GLOBAL | unknown | VDP | 6 | paused |
-| [Henkel](https://hackerone.com/henkel_vdp) | GLOBAL | unknown | VDP | 275 | open |
+| [Henkel](https://hackerone.com/henkel_vdp) | GLOBAL | unknown | VDP | 279 | open |
 | [Hertz VDP](https://hackerone.com/hertz) | GLOBAL | unknown | VDP | 5 | open |
 | [Hex](https://hackerone.com/hex) | GLOBAL | unknown | VDP | 3 | paused |
 | [Hexagon-VDP](https://hackerone.com/hexagon_vdp) | GLOBAL | unknown | VDP | 1 | open |

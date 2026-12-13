@@ -3,11 +3,10 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **28 public programs** synced from GoBugFree (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **27 public programs** synced from GoBugFree (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | In-scope | State |
 |---|---|---|---|---:|---|
-| [Abacus Research](https://app.gobugfree.com/public/engagements/abacus/abacus-research) | CH | unknown | up to 5,000 CHF | 19 | open |
 | [Aequivalent (Vulnerability Disclosure Program)](https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia) | CH | unknown | VDP | 8 | open |
 | [Banque Cantonale Neuchâtel (Vulnerability Disclosure Program)](https://app.gobugfree.com/public/engagements/bcn/bcn-vdp) | CH | unknown | VDP | 5 | open |
 | [BDO Switzerland](https://app.gobugfree.com/public/engagements/bdo/bdo) | CH | unknown | up to 3,000 CHF | 10 | open |

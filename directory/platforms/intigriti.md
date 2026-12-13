@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **143 public programs** synced from Intigriti (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **136 public programs** synced from Intigriti (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | In-scope | State |
 |---|---|---|---|---:|---|
@@ -11,7 +11,6 @@
 | [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 4 | open |
 | [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) | GLOBAL | unknown | up to 3,000 EUR | 1 | open |
 | [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) | NL | unknown | up to 2,200 EUR | 4 | open |
-| [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) | PL | unknown | up to 4,000 EUR | 3 | open |
 | [Altera](https://www.intigriti.com/programs/altera/altera/detail) | GLOBAL | unknown | up to 4,000 USD | 5 | open |
 | [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail) | DE | unknown | VDP | 8 | open |
 | [Arm](https://www.intigriti.com/programs/arm/arm/detail) | GLOBAL | unknown | up to 20,000 USD | 2 | open |
@@ -58,8 +57,6 @@
 | [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) | BE | unknown | up to 5,500 EUR | 3 | open |
 | [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail) | GLOBAL | unknown | VDP | 32 | open |
 | [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) | GLOBAL | unknown | VDP | 2 | open |
-| [GULP](https://www.intigriti.com/programs/randstad/gulp/detail) | DE | unknown | VDP | 4 | open |
-| [Here Technologies](https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail) | GLOBAL | unknown | up to 2,000 EUR | 25 | open |
 | [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) | BE | unknown | up to 2,200 EUR | 7 | open |
 | [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) | NL | unknown | up to 2,200 EUR | 6 | open |
 | [Hex Vulnerability Disclosure Program](https://www.intigriti.com/programs/hex/hex/detail) | GLOBAL | unknown | VDP | 2 | open |
@@ -90,7 +87,6 @@
 | [Nexuzhealth](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail) | GLOBAL | unknown | up to 2,500 EUR | 8 | open |
 | [Nexuzhealth VDP](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail) | GLOBAL | unknown | VDP | 1 | open |
 | [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) | BE | unknown | up to 1,000 EUR | 3 | open |
-| [Ninja Kiwi Games Bug Bounty program](https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail) | GLOBAL | unknown | up to 4,125 EUR | 15 | open |
 | [NVIDIA Public Bug Bounty](https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail) | GLOBAL | unknown | up to 15,000 USD | 11 | open |
 | [NVIDIA Vulnerability Disclosure Program](https://www.intigriti.com/programs/nvidia/nvidiavdp/detail) | GLOBAL | unknown | VDP | 1 | open |
 | [NxtPort VDP](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail) | GLOBAL | unknown | VDP | 3 | open |
@@ -98,7 +94,6 @@
 | [Orbia Responsible Disclosure](https://www.intigriti.com/programs/orbia/orbiavdp/detail) | GLOBAL | unknown | VDP | 31 | open |
 | [OURA Vulnerability Disclosure Program](https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 6 | open |
 | [PeopleCert VDP](https://www.intigriti.com/programs/peoplecert/peoplecert/detail) | GLOBAL | unknown | VDP | 5 | open |
-| [Personio](https://www.intigriti.com/programs/personio/personio/detail) | GLOBAL | unknown | up to 5,000 EUR | 14 | open |
 | [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) | GLOBAL | unknown | up to 4,500 EUR | 49 | open |
 | [Posten Bring Responsible Disclosure](https://www.intigriti.com/programs/postenbringas/vdp/detail) | NO | unknown | VDP | 7 | open |
 | [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) | FI | unknown | up to 2,000 EUR | 50 | open |
@@ -123,7 +118,6 @@
 | [Storebrand Responsible Disclosure](https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail) | SE | unknown | VDP | 40 | open |
 | [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) | GLOBAL | unknown | up to 8,500 USD | 28 | open |
 | [Tekion VDP](https://www.intigriti.com/programs/tekion/tekionvdp/detail) | GLOBAL | unknown | VDP | 17 | open |
-| [Tempo-Team](https://www.intigriti.com/programs/randstad/tempo-team/detail) | GLOBAL | unknown | VDP | 5 | open |
 | [The Coca-Cola Company Vulnerability Disclosure Program](https://www.intigriti.com/programs/tccc/coca-cola/detail) | GLOBAL | unknown | VDP | 153 | open |
 | [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) | GLOBAL | unknown | up to 8,500 USD | 10 | open |
 | [The Telegraph VDP](https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail) | GB | unknown | VDP | 3 | open |
@@ -148,7 +142,6 @@
 | [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) | HK | unknown | up to 8,500 USD | 123 | open |
 | [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail) | GLOBAL | unknown | VDP | 15 | open |
 | [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail) | GLOBAL | unknown | VDP | 2 | open |
-| [Yacht](https://www.intigriti.com/programs/randstad/yacht/detail) | NL | unknown | VDP | 1 | open |
 | [Zabka Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail) | PL | unknown | VDP | 10 | open |
 
 ---
