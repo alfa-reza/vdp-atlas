@@ -4,8 +4,14 @@
 
 **322 active VDPs/bounties** · **72 passive channels** · [National government (72)](#national-government-72) · [Subnational governments (105)](#subnational-governments-105) · [Companies & platforms (193)](#companies--platforms-193) · [Universities & institutions (23)](#universities--institutions-23) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (72)
 
@@ -52,7 +58,7 @@
 
   </details>
 
-- [CISA CVD Program](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) 📌
+- [CISA CVD Program](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit">
   <details>
   <summary>Additional information</summary>
 
@@ -539,7 +545,7 @@
 
   </details>
 
-- [National Transportation Safety Board (NTSB)](https://www.ntsb.gov/Pages/vulnerability-disclosure-policy.aspx) 🛡️
+- [National Transportation Safety Board (NTSB)](https://www.ntsb.gov/Pages/vulnerability-disclosure-policy.aspx) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -640,7 +646,7 @@
 
   </details>
 
-- [Presidio Trust](https://presidio.gov/about/presidio-trust/vulnerability-disclosure-policy) 🛡️
+- [Presidio Trust](https://presidio.gov/about/presidio-trust/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -719,7 +725,7 @@
 
   </details>
 
-- [U.S. General Services Administration (GSA)](https://www.gsa.gov/vulnerability-disclosure-policy) 🛡️
+- [U.S. General Services Administration (GSA)](https://www.gsa.gov/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -733,7 +739,7 @@
 
   </details>
 
-- [U.S. National Park Service / NPS](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) 🛡️
+- [U.S. National Park Service / NPS](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -801,7 +807,7 @@
 
 ## Subnational governments (105)
 
-- [Anne Arundel County](https://www.aacounty.org/oit/vulnerability-disclosure-program) 🛡️ 🏅
+- [Anne Arundel County](https://www.aacounty.org/oit/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -815,7 +821,7 @@
 
   </details>
 
-- [California Lottery](https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1) 🛡️
+- [California Lottery](https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -828,7 +834,7 @@
 
   </details>
 
-- [City of Broussard, Louisiana](https://cityofbroussard.com/security-policy) 🛡️ 🏅
+- [City of Broussard, Louisiana](https://cityofbroussard.com/security-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -843,7 +849,7 @@
 
   </details>
 
-- [City of O'Fallon](https://www.ofallon.org/665/Computer-System-Vulnerability-Disclosure) 🛡️ ✉️
+- [City of O'Fallon](https://www.ofallon.org/665/Computer-System-Vulnerability-Disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -857,7 +863,7 @@
 
   </details>
 
-- [Cuyahoga County Vulnerability Disclosure Policy](https://cuyahogacounty.gov/information-technology/security/disclosure) 🛡️ ✉️
+- [Cuyahoga County Vulnerability Disclosure Policy](https://cuyahogacounty.gov/information-technology/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -871,7 +877,7 @@
 
   </details>
 
-- [DC OCTO](https://octo.dc.gov/publication/responsible-disclosure-policy) 🛡️ ✉️
+- [DC OCTO](https://octo.dc.gov/publication/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -896,7 +902,7 @@
 
   </details>
 
-- [Fairfax County Public Schools Vulnerability Disclosure Program](https://www.fcps.edu/vulnerability-disclosure-program) 🛡️
+- [Fairfax County Public Schools Vulnerability Disclosure Program](https://www.fcps.edu/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -909,7 +915,7 @@
 
   </details>
 
-- [Guernsey County Board of Elections (Ohio)](https://boe.guernseycounty.gov/documents/guernsey-county-vulnerability-disclosure-policy-july-31-2024/) 🛡️
+- [Guernsey County Board of Elections (Ohio)](https://boe.guernseycounty.gov/documents/guernsey-county-vulnerability-disclosure-policy-july-31-2024/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -935,7 +941,7 @@
 
   </details>
 
-- [Iowa Secretary of State](https://sos.iowa.gov/vulnerabilitydisclosureprogram.html) 🛡️ 🏅
+- [Iowa Secretary of State](https://sos.iowa.gov/vulnerabilitydisclosureprogram.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -949,7 +955,7 @@
 
   </details>
 
-- [Kenton County Fiscal Court (Kentucky)](https://www.kentoncountyky.gov/705/Vulnerability-Disclosure-Policy) 🛡️
+- [Kenton County Fiscal Court (Kentucky)](https://www.kentoncountyky.gov/705/Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -963,7 +969,7 @@
 
   </details>
 
-- [Maryland](https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx) 🛡️ 🏅
+- [Maryland](https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -977,7 +983,7 @@
 
   </details>
 
-- [MBTA - Massachusetts Bay Transportation Authority](https://www.mbta.com/policies/vulnerability-disclosure-policy) 🛡️ 🏅
+- [MBTA - Massachusetts Bay Transportation Authority](https://www.mbta.com/policies/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -991,7 +997,7 @@
 
   </details>
 
-- [Medina County Board of Elections](https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf) 🛡️ 🏅
+- [Medina County Board of Elections](https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1028,7 +1034,7 @@
 
   </details>
 
-- [Monroe County Board of Elections (Ohio)](https://www.boe.ohio.gov/monroe/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) 🛡️
+- [Monroe County Board of Elections (Ohio)](https://www.boe.ohio.gov/monroe/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1041,7 +1047,7 @@
 
   </details>
 
-- [Morgan County Board of Elections (Ohio)](https://www.boe.ohio.gov/morgan/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) 🛡️
+- [Morgan County Board of Elections (Ohio)](https://www.boe.ohio.gov/morgan/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1055,7 +1061,7 @@
 
   </details>
 
-- [MUSL Powerball](https://www.powerball.com/vulnerability-disclosure-policy) 🛡️
+- [MUSL Powerball](https://www.powerball.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1068,7 +1074,7 @@
 
   </details>
 
-- [Nashville-Davidson Metro Government](https://www.nashville.gov/sites/default/files/2021-11/ISM-19-Vulnerability-Disclosure-Policy.pdf?ct=1636139300) 🛡️
+- [Nashville-Davidson Metro Government](https://www.nashville.gov/sites/default/files/2021-11/ISM-19-Vulnerability-Disclosure-Policy.pdf?ct=1636139300) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1082,7 +1088,7 @@
 
   </details>
 
-- [New Hampshire Secretary of State VDP](https://www.sos.nh.gov/vulnerability-disclosure-program) 🛡️
+- [New Hampshire Secretary of State VDP](https://www.sos.nh.gov/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1096,7 +1102,7 @@
 
   </details>
 
-- [New York City](https://nyc.responsibledisclosure.com/hc/en-us) 🛡️ 🏆 (partial)
+- [New York City](https://nyc.responsibledisclosure.com/hc/en-us) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1110,7 +1116,7 @@
 
   </details>
 
-- [New York State ITS VDP](https://its.ny.gov/vulnerability-disclosure) 🛡️
+- [New York State ITS VDP](https://its.ny.gov/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1123,7 +1129,7 @@
 
   </details>
 
-- [Newcastle Municipal Services Commission](https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/) 🛡️ ✉️
+- [Newcastle Municipal Services Commission](https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -1137,7 +1143,7 @@
 
   </details>
 
-- [NJCCIC VDP - New Jersey](https://www.cyber.nj.gov/report/vulnerability-disclosure) 🏆
+- [NJCCIC VDP - New Jersey](https://www.cyber.nj.gov/report/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -1149,7 +1155,7 @@
 
   </details>
 
-- [Ohio Secretary of State](https://www.ohiosos.gov/vulnerability-disclosure) 🛡️
+- [Ohio Secretary of State](https://www.ohiosos.gov/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1173,7 +1179,7 @@
 
   </details>
 
-- [Polk County, Oregon](https://www.polkcountyor.gov/704/Vulnerability-Disclosure-Policy) 🛡️
+- [Polk County, Oregon](https://www.polkcountyor.gov/704/Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1187,7 +1193,7 @@
 
   </details>
 
-- [Port Lavaca Police Department (Texas)](https://www.portlavaca.gov/365/Vulnerability-Disclosure-Program) 🛡️
+- [Port Lavaca Police Department (Texas)](https://www.portlavaca.gov/365/Vulnerability-Disclosure-Program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1236,7 +1242,7 @@
 
   </details>
 
-- [South Carolina Election Commission](https://scvotes.gov/resources/vulnerability-disclosure-program/) 🛡️
+- [South Carolina Election Commission](https://scvotes.gov/resources/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1249,7 +1255,7 @@
 
   </details>
 
-- [State of Georgia Vulnerability Disclosure Program (SOG VDP)](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) 🛡️ (partial) 🔒 Researcher membership is invitation only; participants must be registered with the Office of Information Security's approved vendor and have a signed Memorandum of Understanding on file.
+- [State of Georgia Vulnerability Disclosure Program (SOG VDP)](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Researcher membership is invitation only; participants must be registered with the Office of Information Security's approved vendor and have a signed Memorandum of Understanding on file.
   <details>
   <summary>Additional information</summary>
 
@@ -1263,7 +1269,7 @@
 
   </details>
 
-- [Texas A&M System](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) 🛡️
+- [Texas A&M System](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1288,7 +1294,7 @@
 
   </details>
 
-- [Town of Chemung, New York](https://townofchemung.gov/post.php?pid=376) 🛡️
+- [Town of Chemung, New York](https://townofchemung.gov/post.php?pid=376) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1302,7 +1308,7 @@
 
   </details>
 
-- [Town of Erin, New York](https://townoferinny.gov/post.php?pid=42) 🛡️
+- [Town of Erin, New York](https://townoferinny.gov/post.php?pid=42) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1316,7 +1322,7 @@
 
   </details>
 
-- [Town of Hampden, Maine](https://www.hampdenmaine.gov/security) 🛡️
+- [Town of Hampden, Maine](https://www.hampdenmaine.gov/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1329,7 +1335,7 @@
 
   </details>
 
-- [Trumbull County Board of Elections](https://boe.co.trumbull.oh.gov/pdfs/Trumbull%20Board%20of%20Elections%20VDP%20policy.pdf) 🛡️
+- [Trumbull County Board of Elections](https://boe.co.trumbull.oh.gov/pdfs/Trumbull%20Board%20of%20Elections%20VDP%20policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1353,7 +1359,7 @@
 
   </details>
 
-- [UMMC](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) 🏅
+- [UMMC](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1366,7 +1372,7 @@
 
   </details>
 
-- [Union County Board of Elections (Ohio)](https://www.unioncountyohio.gov/media/Agencies/Board%20of%20Elections/VDP%20participant%20policy%20final%20082022.pdf) 🛡️
+- [Union County Board of Elections (Ohio)](https://www.unioncountyohio.gov/media/Agencies/Board%20of%20Elections/VDP%20participant%20policy%20final%20082022.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1379,7 +1385,7 @@
 
   </details>
 
-- [Village of Wheeling, Illinois](https://www.wheelingil.gov/2367/Report-a-Vulnerability-VDP) 🛡️
+- [Village of Wheeling, Illinois](https://www.wheelingil.gov/2367/Report-a-Vulnerability-VDP) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1392,7 +1398,7 @@
 
   </details>
 
-- [Wayne County Board of Elections](https://www.waynecountyoh.gov/vulnerability/) 🛡️ 🏅
+- [Wayne County Board of Elections](https://www.waynecountyoh.gov/vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1411,7 +1417,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Arizona Cyber Command (AZDOHS)](https://azdohs.gov/cyber-command) 📩
+- [Arizona Cyber Command (AZDOHS)](https://azdohs.gov/cyber-command) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1421,7 +1427,7 @@
   - Arizona Cyber Command operates the state security operations center for central detection, reporting and response for security incidents and breaches. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Brevard County Supervisor of Elections](https://votebrevard.gov/.well-known/security.txt) 📩
+- [Brevard County Supervisor of Elections](https://votebrevard.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1431,7 +1437,7 @@
   - Open to international researchers. votebrevard.gov security.txt; election systems, passive findings only.
 
   </details>
-- [Champaign County](https://champaigncountyil.gov/.well-known/security.txt) 📩
+- [Champaign County](https://champaigncountyil.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1441,7 +1447,7 @@
   - Open to international researchers. champaigncountyil.gov security.txt; read live before use.
 
   </details>
-- [City of Burton, Michigan](https://burtonmi.gov/.well-known/security.txt) 📩
+- [City of Burton, Michigan](https://burtonmi.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1452,7 +1458,7 @@
   - security.txt lists the city website webmaster as contact; a second Contact line is malformed. No policy page.
 
   </details>
-- [City of Canton, Ohio](https://www.cantonohio.gov/.well-known/security.txt) 📩 🏆
+- [City of Canton, Ohio](https://www.cantonohio.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -1464,7 +1470,7 @@
   - Channels: email, security_txt
 
   </details>
-- [City of Cape Coral, Florida](https://www.capecoral.gov/departments/information_technology_services/security.php) 📩
+- [City of Cape Coral, Florida](https://www.capecoral.gov/departments/information_technology_services/security.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1475,7 +1481,7 @@
   - The page gives reporting guidelines and asks reporters not to publicize issues before remediation, but does not state a testing scope or safe harbor.
 
   </details>
-- [City of Carey, Ohio](https://careyohio.gov/.well-known/security.txt) 📩
+- [City of Carey, Ohio](https://careyohio.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1486,7 +1492,7 @@
   - PGP-signed security.txt lists the security contact of the city's website provider, Muni-Link; no public policy page.
 
   </details>
-- [City of El Paso, Texas](https://www.elpasotexas.gov/.well-known/security.txt) 📩
+- [City of El Paso, Texas](https://www.elpasotexas.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1498,7 +1504,7 @@
   - The security.txt file lists a security email, a PGP key and a policy URL (https://www.elpasotexas.gov/disclosure) that.
 
   </details>
-- [City of Kingman, Arizona](https://www.cityofkingman.gov/.well-known/security.txt) 📩
+- [City of Kingman, Arizona](https://www.cityofkingman.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1509,7 +1515,7 @@
   - security.txt lists the city IT mailbox (it@cityofkingman.gov) expiring 2035-07-01; no public policy page and no testing authorization, so this is a passive-findings channel only.
 
   </details>
-- [City of Ojai, California](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) 📩
+- [City of Ojai, California](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1520,7 +1526,7 @@
   - The page provides an email reporting channel but does not publish a testing scope or authorization statement.
 
   </details>
-- [City of Orange City, Florida](https://www.orangecityfl.gov/.well-known/security.txt) 📩
+- [City of Orange City, Florida](https://www.orangecityfl.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1531,7 +1537,7 @@
   - security.txt lists two city staff contacts (mplace@orangecityfl.gov and djohnson@orangecityfl.gov) expiring 2035-01-01; no public policy page and no testing authorization, so this is a passive-findings channel only.
 
   </details>
-- [City of Redlands, California](https://www.redlands.gov/.well-known/security.txt) 📩
+- [City of Redlands, California](https://www.redlands.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1542,7 +1548,7 @@
   - security.txt lists a dedicated security mailbox (security@redlands.gov) expiring 2027-08-01; no public policy page and no testing authorization, so this is a passive-findings channel only.
 
   </details>
-- [City of Santa Ana, California](https://santa-ana.org/.well-known/security.txt) 📩
+- [City of Santa Ana, California](https://santa-ana.org/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1552,7 +1558,7 @@
   - The security.txt file lists a contact URL on the City's website vendor (proudcity.com/report-vulnerability) rather than a City-hosted policy; no policy page is published on santa-ana.org.
 
   </details>
-- [Clackamas County, Oregon](https://clackamas.us/.well-known/security.txt) 📩
+- [Clackamas County, Oregon](https://clackamas.us/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1563,7 +1569,7 @@
   - The security.txt file lists a vulnerability management contact and no policy page.
 
   </details>
-- [Colorado Governor's Office of Information Technology (OIT)](https://oit.colorado.gov/security) 📩
+- [Colorado Governor's Office of Information Technology (OIT)](https://oit.colorado.gov/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1574,7 +1580,7 @@
   - Colorado OIT publishes cybersecurity guidance and an incident reporting route (OIT Service Desk, infosec@state.co.us). No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Douglas County](https://douglascountyor.gov/.well-known/security.txt) 📩
+- [Douglas County](https://douglascountyor.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1584,7 +1590,7 @@
   - Open to international researchers. douglascountyor.gov security.txt; read live before use.
 
   </details>
-- [Emergency Medical Services Authority (EMSA), Oklahoma](https://emsaok.gov/.well-known/security.txt) 📩
+- [Emergency Medical Services Authority (EMSA), Oklahoma](https://emsaok.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1594,7 +1600,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Florida Digital Service Cybersecurity Operations Center (CSOC)](https://ir.digital.fl.gov/) 📩
+- [Florida Digital Service Cybersecurity Operations Center (CSOC)](https://ir.digital.fl.gov/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1605,7 +1611,7 @@
   - The Florida Digital Service runs a cybersecurity incident reporting page for state and local governments. Reports go to the Cybersecurity Operations Center by email (CSOC@digital.fl.gov), phone, or web form, and FLDS passes the information to the Florida Department of Law Enforcement. Under Florida Statutes 282.318 and 282.3185, state and local governments must report ransomware incidents and level 3 to 5 cybersecurity incidents within 12 hours of discovery, with an after-action report within one week of remediation. The page is an incident-reporting channel for governments; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.
 
   </details>
-- [Gwinnett County, Georgia](https://www.gwinnettcounty.com/.well-known/security.txt) 📩
+- [Gwinnett County, Georgia](https://www.gwinnettcounty.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1616,7 +1622,7 @@
   - The security.txt file states Testing-Consent: None and says its existence does not imply consent to perform security tests against www.gwinnettcounty.com.
 
   </details>
-- [Hawaii Department of Transportation](https://hidot.hawaii.gov/security-txt/) 📩
+- [Hawaii Department of Transportation](https://hidot.hawaii.gov/security-txt/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1627,7 +1633,7 @@
   - The published security.txt expired on 2024-12-31 and lists only an email contact.
 
   </details>
-- [Hocking County, Ohio](https://hocking.oh.gov/.well-known/security.txt) 📩
+- [Hocking County, Ohio](https://hocking.oh.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1638,7 +1644,7 @@
   - The security.txt expired on 2025-05-31 and lists only an email contact.
 
   </details>
-- [Humble, Texas](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) 📩
+- [Humble, Texas](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1648,7 +1654,7 @@
   - Open to international researchers. Passive reporting channel without explicit testing authorization.
 
   </details>
-- [Indiana Office of Technology (IOT) / IN-ISAC](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) 📩
+- [Indiana Office of Technology (IOT) / IN-ISAC](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1658,7 +1664,7 @@
   - Indiana law requires public-sector entities to report cybersecurity incidents, including vulnerability exploitation, to the Indiana Office of Technology through its incident reporting form. The state guidance also directs counties, municipalities, townships, school corporations and other local entities to report incidents such as ransomware or exploited vulnerabilities to IN-ISAC within 48 hours of discovery. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Iowa Courts](https://www.iowacourts.gov/.well-known/security.txt) 📩
+- [Iowa Courts](https://www.iowacourts.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1669,7 +1675,7 @@
   - security.txt for the Iowa judicial branch site lists it.security@iowacourts.gov expiring 2040-12-31; no public policy page and no testing authorization, so this is a passive-findings channel only.
 
   </details>
-- [Ironwood](https://ironwoodmi.gov/.well-known/security.txt) 📩
+- [Ironwood](https://ironwoodmi.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1680,7 +1686,7 @@
   - Open to international researchers. ironwoodmi.gov security.txt; read live before use.
 
   </details>
-- [Kansas Information Security Office (KISO)](https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting) 📩
+- [Kansas Information Security Office (KISO)](https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1690,7 +1696,7 @@
   - The Kansas Information Security Office publishes an incident reporting page with a report form and a 24/7 phone line (785-296-6069). Under KSA 75-7244, Kansas public entities must report significant cybersecurity incidents within 12 hours of discovery and government contractors within 72 hours (12 hours when state systems are directly impacted). The page is an incident-reporting channel for public entities and contractors; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.
 
   </details>
-- [Kent County, Delaware](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) 📩
+- [Kent County, Delaware](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1700,7 +1706,7 @@
   - The page hosts a digital content vulnerability reporting form.
 
   </details>
-- [Michigan Cyber Command Center (MC3)](https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3) 📩
+- [Michigan Cyber Command Center (MC3)](https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1711,7 +1717,7 @@
   - MC3 coordinates cyber emergency response in Michigan and accepts incident reports from businesses, non-profits, public entities and critical infrastructure at mc3@michigan.gov. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Mississippi Department of Information Technology Services (ITS)](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) 📩
+- [Mississippi Department of Information Technology Services (ITS)](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1721,7 +1727,7 @@
   - Enterprise cybersecurity incident report form; state agencies must report by the close of the next business day. Governing authorities may voluntarily participate.
 
   </details>
-- [New Mexico Department of Information Technology, Office of Cybersecurity](https://www.doit.nm.gov/programs/cybersecurity) 📩
+- [New Mexico Department of Information Technology, Office of Cybersecurity](https://www.doit.nm.gov/programs/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1732,7 +1738,7 @@
   - Statewide Office of Cybersecurity publishes an incident hotline (833-42-CYBER) and email for incident reporting under CISO Order 2025-01; agencies and political subdivisions must report incidents.
 
   </details>
-- [North Carolina statewide VDP standard](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) 📩 🛡️ (partial)
+- [North Carolina statewide VDP standard](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1743,7 +1749,7 @@
   - Open to international researchers. 2025 standard requires every state agency to run a VDP that will not pursue legal action for good-faith compliance; find and confirm the target agency's own disclosure first (permission-first)
 
   </details>
-- [North Dakota Information Technology (NDIT) Cybersecurity](https://www.ndit.nd.gov/support/report-cybersecurity-incident) 📩
+- [North Dakota Information Technology (NDIT) Cybersecurity](https://www.ndit.nd.gov/support/report-cybersecurity-incident) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1753,7 +1759,7 @@
   - NDIT publishes a cybersecurity incident reporting page for potential issues compromising state systems, data or services. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [North Riverside Police Department (Illinois)](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) 📩 🛡️ (partial)
+- [North Riverside Police Department (Illinois)](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1766,7 +1772,7 @@
   - The Department welcomes good-faith research and authorizes reporting through its channel, but does not state a legal safe harbor.
 
   </details>
-- [Ocean County Board of Social Services](https://ocbssnj.gov/.well-known/security.txt) 📩
+- [Ocean County Board of Social Services](https://ocbssnj.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1777,7 +1783,7 @@
   - Open to international researchers. ocbssnj.gov security.txt; sensitive social-services data, passive findings only.
 
   </details>
-- [Ohio Department of Job and Family Services](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) 📩
+- [Ohio Department of Job and Family Services](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1787,7 +1793,7 @@
   - Public vulnerability report form; no sign-in required and email contact is optional. No published scope or safe-harbor statement.
 
   </details>
-- [Oregon Enterprise Information Services, Cyber Security Services SOC](https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx) 📩
+- [Oregon Enterprise Information Services, Cyber Security Services SOC](https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1797,7 +1803,7 @@
   - Oregon CSS SOC runs the statewide incident response program and publishes incident notification guidance (SOC hotline 503-378-5930). Agency-focused reporting channel; no public testing invitation or safe harbor statement is published.
 
   </details>
-- [Palos Heights Police Department (Illinois)](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) 📩
+- [Palos Heights Police Department (Illinois)](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1807,7 +1813,7 @@
   - The Police Department offers a vulnerability reporting form but the page does not state a testing scope or safe harbor.
 
   </details>
-- [Pennsylvania CyberCom (PA CyberCom)](https://www.pa.gov/agencies/psp/programs/pa-cybercom) 📩
+- [Pennsylvania CyberCom (PA CyberCom)](https://www.pa.gov/agencies/psp/programs/pa-cybercom) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1817,7 +1823,7 @@
   - PA CyberCom encourages Pennsylvania businesses and government agencies to voluntarily report cyber incidents and coordinates incident response on request. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Pierce](https://piercecolo.gov/.well-known/security.txt) 📩
+- [Pierce](https://piercecolo.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1827,7 +1833,7 @@
   - Open to international researchers. piercecolo.gov security.txt; read live before use.
 
   </details>
-- [Sonoma County, California](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) 📩
+- [Sonoma County, California](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1837,7 +1843,7 @@
   - Open to international researchers. security.txt channel (partially verified; confirm live)
 
   </details>
-- [State of California, Department of Technology](https://www.ca.gov/.well-known/security.txt) 📩
+- [State of California, Department of Technology](https://www.ca.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1849,7 +1855,7 @@
   - security.txt on the state portal lists the CA.gov website contact and points to the SIMM 5300 policy index; the state's active VDP is hosted on Bugcrowd, so only this official contact channel is listed.
 
   </details>
-- [State of Iowa](https://iowa.gov/.well-known/security.txt) 📩
+- [State of Iowa](https://iowa.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1861,7 +1867,7 @@
   - The security.txt expired on 2025-12-10. It lists a SOC email and a web form as contacts.
 
   </details>
-- [State of Rhode Island (RI.gov security.txt)](https://health.ri.gov/.well-known/security.txt) 📩
+- [State of Rhode Island (RI.gov security.txt)](https://health.ri.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1873,7 +1879,7 @@
   - The security.txt on the Rhode Island Department of Health site points to the statewide ETSS contact page and a RI.gov policy search.
 
   </details>
-- [Stutsman County](https://stutsmancounty.gov/.well-known/security.txt) 📩
+- [Stutsman County](https://stutsmancounty.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1883,7 +1889,7 @@
   - Open to international researchers. stutsmancounty.gov security.txt; read Contact/Expires/Policy live before use.
 
   </details>
-- [Texas Comptroller of Public Accounts](https://comptroller.texas.gov/about/policies/security.php) 📩
+- [Texas Comptroller of Public Accounts](https://comptroller.texas.gov/about/policies/security.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1894,7 +1900,7 @@
   - The page provides an email channel for vulnerability reports but does not publish a testing scope or authorization statement.
 
   </details>
-- [Texas Department of Information Resources (DIR)](https://dir.texas.gov/information-security/cybersecurity-incident-management-and-reporting) 📩
+- [Texas Department of Information Resources (DIR)](https://dir.texas.gov/information-security/cybersecurity-incident-management-and-reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1904,7 +1910,7 @@
   - The Texas Department of Information Resources publishes cybersecurity incident management and reporting guidance for Texas state agencies, higher education institutions, local governments and school districts. State agencies report urgent incidents through the SPECTRIM portal, preferably within 24 hours; since 1 September 2023 local governments must report security incidents to DIR within 48 hours of discovery through the Archer Engage secure webform, and school districts report under Education Code section 11.175. The page is an incident-reporting channel for Texas public entities; it does not invite public vulnerability testing and publishes no safe-harbour or legal-action promise. Page read on 2026-12-10.
 
   </details>
-- [Town of Apex, North Carolina](https://apexnc.gov/.well-known/security.txt) 📩
+- [Town of Apex, North Carolina](https://apexnc.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1915,7 +1921,7 @@
   - security.txt lists a Town staff email as the security contact; no public policy or testing rules are linked.
 
   </details>
-- [Town of Coosada, Alabama](https://coosadaal.gov/.well-known/security.txt) 📩
+- [Town of Coosada, Alabama](https://coosadaal.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1926,7 +1932,7 @@
   - security.txt carries a short security policy: report vulnerabilities to technical@coosadaal.gov and allow up to 7 business days for an initial response; no testing authorization or safe harbor promise, so this is a passive-findings channel only.
 
   </details>
-- [Town of Dagsboro, Delaware](https://dagsboro.delaware.gov/.well-known/security.txt) 📩
+- [Town of Dagsboro, Delaware](https://dagsboro.delaware.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1937,7 +1943,7 @@
   - The security.txt points to the State of Delaware responsible disclosure form.
 
   </details>
-- [Town of Georgetown, Delaware](https://www.georgetowndel.com/vulnerability-disclosure-reporting.htm) 📩
+- [Town of Georgetown, Delaware](https://www.georgetowndel.com/vulnerability-disclosure-reporting.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1948,7 +1954,7 @@
   - The town asks reporters not to share or publicize vulnerabilities they find.
 
   </details>
-- [Town of Islip](https://islipny.gov/.well-known/security.txt) 📩
+- [Town of Islip](https://islipny.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1958,7 +1964,7 @@
   - Open to international researchers. islipny.gov security.txt; read live before use.
 
   </details>
-- [Town of Ledyard, Connecticut](https://www.ledyardct.gov/.well-known/security.txt) 📩
+- [Town of Ledyard, Connecticut](https://www.ledyardct.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1969,7 +1975,7 @@
   - security.txt lists two town staff contacts (justind@ledyardct.gov and kirkl@ledyardct.gov) expiring 2029-03-31; no public policy page and no testing authorization, so this is a passive-findings channel only.
 
   </details>
-- [TxDMV](https://www.txdmv.gov/about-us) 📩
+- [TxDMV](https://www.txdmv.gov/about-us) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1979,7 +1985,7 @@
   - Open to international researchers. Open the live page in a browser to obtain the Security Office email.
 
   </details>
-- [Utah Cyber Center](https://cybercenter.utah.gov/Report-a-Breach) 📩
+- [Utah Cyber Center](https://cybercenter.utah.gov/Report-a-Breach) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1989,7 +1995,7 @@
   - Breach-notification form for Utah government entities, local education agencies and non-government entities; completing it satisfies statutory notification to the Attorney General and Cyber Center.
 
   </details>
-- [Village of Ada, Ohio](https://adaoh.gov/.well-known/security.txt) 📩
+- [Village of Ada, Ohio](https://adaoh.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -2000,7 +2006,7 @@
   - PGP-signed security.txt lists the security contact of the village's website provider, Muni-Link; no public policy page.
 
   </details>
-- [Washington Secretary of State](https://sos.wa.gov/.well-known/security.txt) 📩
+- [Washington Secretary of State](https://sos.wa.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -2011,7 +2017,7 @@
   - The security.txt file lists a security contact and an expiry date but no policy page.
 
   </details>
-- [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) 📩
+- [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -2022,7 +2028,7 @@
   - WaTech Office of Cybersecurity publishes state agency cyber incident reporting contacts (SOC@watech.wa.gov, security@watech.wa.gov). No public testing invitation or safe harbor statement is published.
 
   </details>
-- [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) 📩
+- [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -2034,7 +2040,7 @@
   - The security.txt file gives a development contact and the Lottery contact page; no disclosure policy is referenced.
 
   </details>
-- [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) 📩
+- [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -2047,7 +2053,7 @@
 
 ## Companies & platforms (193)
 
-- [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) 🛡️ 🏆
+- [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2072,7 +2078,7 @@
 
   </details>
 
-- [Achieva Credit Union](https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf) 🛡️
+- [Achieva Credit Union](https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2127,7 +2133,7 @@
 
   </details>
 
-- [ALSCO](https://alscotoday.com/go/bug) 💰
+- [ALSCO](https://alscotoday.com/go/bug) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2149,7 +2155,7 @@
 
   </details>
 
-- [AmTrust Financial Services](https://www.amtrustfinancial.com/CMSPages/GetFile.aspx?guid=959245bc-4e7b-8403-79f6468ec672) 🛡️ 🏆
+- [AmTrust Financial Services](https://www.amtrustfinancial.com/CMSPages/GetFile.aspx?guid=959245bc-4e7b-8403-79f6468ec672) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2209,7 +2215,7 @@
 
   </details>
 
-- [Artsy](https://www.artsy.net/security) 💰
+- [Artsy](https://www.artsy.net/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2243,7 +2249,7 @@
 
   </details>
 
-- [Automox](https://www.automox.com/security/responsible-disclosure) 💰
+- [Automox](https://www.automox.com/security/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2300,7 +2306,7 @@
 
   </details>
 
-- [Backblaze](https://www.backblaze.com/security.html) 💰
+- [Backblaze](https://www.backblaze.com/security.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2397,7 +2403,7 @@
 
   </details>
 
-- [Bentley](https://www.bentley.com/legal/bug-bounty-report/) 💰
+- [Bentley](https://www.bentley.com/legal/bug-bounty-report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2440,7 +2446,7 @@
 
   </details>
 
-- [Bitgo](https://www.bitgo.com/bug-bounty) 💰
+- [Bitgo](https://www.bitgo.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2452,7 +2458,7 @@
 
   </details>
 
-- [Bitpay](https://support.bitpay.com/hc/en-us/articles/204229369-Does-BitPay-have-a-bug-bounty-program-) 💰
+- [Bitpay](https://support.bitpay.com/hc/en-us/articles/204229369-Does-BitPay-have-a-bug-bounty-program-) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2475,7 +2481,7 @@
 
   </details>
 
-- [Blackboard](https://www.blackboard.com/trust-center/submit-a-vulnerability) 🛡️ 🏆
+- [Blackboard](https://www.blackboard.com/trust-center/submit-a-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2577,7 +2583,7 @@
 
   </details>
 
-- [Boeing](https://www.boeing.com/vulnerabilitydisclosure) 🛡️ 🏆
+- [Boeing](https://www.boeing.com/vulnerabilitydisclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2591,7 +2597,7 @@
 
   </details>
 
-- [Booksy](https://booksy.com/es-gb/p/security) 🛡️ 🏆 (partial)
+- [Booksy](https://booksy.com/es-gb/p/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2605,7 +2611,7 @@
 
   </details>
 
-- [Bose](https://www.bose.com/legal/product-security-vulnerability-response) 💰
+- [Bose](https://www.bose.com/legal/product-security-vulnerability-response) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2639,7 +2645,7 @@
 
   </details>
 
-- [CareEvolution](https://careevolution.com/trust/security-research/) 💰
+- [CareEvolution](https://careevolution.com/trust/security-research/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2730,7 +2736,7 @@
 
   </details>
 
-- [City-Data.com](http://www.city-data.com/bug-bounty.html) 💰
+- [City-Data.com](http://www.city-data.com/bug-bounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2829,7 +2835,7 @@
 
   </details>
 
-- [CourseWise](https://coursewise.pages.dev/legal/responsible-disclosure/) 🛡️ 🏆 ✉️ 🎁
+- [CourseWise](https://coursewise.pages.dev/legal/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -2888,7 +2894,7 @@
 
   </details>
 
-- [CVS Health](https://www.cvshealth.com/vulnerability-disclosure-program) 🛡️ (partial)
+- [CVS Health](https://www.cvshealth.com/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2923,7 +2929,7 @@
 
   </details>
 
-- [Definity Inc.](https://definityinc.com/bug-bounty-program/) 💰 🏆
+- [Definity Inc.](https://definityinc.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -2961,7 +2967,7 @@
 
   </details>
 
-- [Dentrix](https://www.dentrix.com/security.txt) 💰
+- [Dentrix](https://www.dentrix.com/security.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3071,7 +3077,7 @@
 
   </details>
 
-- [Electronic Frontier Foundation](https://www.eff.org/security) 🎁
+- [Electronic Frontier Foundation](https://www.eff.org/security) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -3093,7 +3099,7 @@
 
   </details>
 
-- [Eligible](https://eligible.com/responsible_disclosure_program) 💰
+- [Eligible](https://eligible.com/responsible_disclosure_program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3116,7 +3122,7 @@
 
   </details>
 
-- [Fair](https://www.fair.com/bug-bounty) 💰
+- [Fair](https://www.fair.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3269,7 +3275,7 @@
 
   </details>
 
-- [GIVE→ALIGN](https://www.givealign.com/security/vdp) 🛡️ 🏆
+- [GIVE→ALIGN](https://www.givealign.com/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -3284,7 +3290,7 @@
 
   </details>
 
-- [Guardian Life](https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt) 🛡️ 🏅
+- [Guardian Life](https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -3408,7 +3414,7 @@
 
   </details>
 
-- [Instructure / Canvas](https://www.instructure.com/trust-center/vulnerability-disclosure) 💰
+- [Instructure / Canvas](https://www.instructure.com/trust-center/vulnerability-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3520,7 +3526,7 @@
 
   </details>
 
-- [LMCU - Lake Michigan Credit Union](https://www.lmcu.org/learn/security-center/responsible-disclosure/) 🛡️ 📊 (partial)
+- [LMCU - Lake Michigan Credit Union](https://www.lmcu.org/learn/security-center/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="leaderboard"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3533,7 +3539,7 @@
 
   </details>
 
-- [Lyft](https://www.lyft.com/security) 💰
+- [Lyft](https://www.lyft.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3544,7 +3550,7 @@
 
   </details>
 
-- [Mayo Clinic](https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure) 🛡️ (partial)
+- [Mayo Clinic](https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3700,7 +3706,7 @@
 
   </details>
 
-- [Offensive Security](https://www.offensive-security.com/bug-bounty-program/) 💰
+- [Offensive Security](https://www.offensive-security.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3779,7 +3785,7 @@
 
   </details>
 
-- [PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy](https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html) 🛡️
+- [PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy](https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3792,7 +3798,7 @@
 
   </details>
 
-- [PJM Interconnection Vulnerability Disclosure Policy](https://www.pjm.com/VDP/securityVDP-policy.pdf) 🛡️
+- [PJM Interconnection Vulnerability Disclosure Policy](https://www.pjm.com/VDP/securityVDP-policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3816,7 +3822,7 @@
 
   </details>
 
-- [Qualcomm](https://www.qualcomm.com/company/product-security/report-a-bug) 💰 🏆
+- [Qualcomm](https://www.qualcomm.com/company/product-security/report-a-bug) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -3874,7 +3880,7 @@
 
   </details>
 
-- [Rogue Credit Union](https://www.roguecu.org/.well-known/security.txt) 🛡️ 🏆
+- [Rogue Credit Union](https://www.roguecu.org/.well-known/security.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -3899,7 +3905,7 @@
 
   </details>
 
-- [Seenra](https://seenra.com/trust) 🛡️ 🏆 🎁
+- [Seenra](https://seenra.com/trust) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -3936,7 +3942,7 @@
 
   </details>
 
-- [SkillMonster](https://skillmonster.us/security) 🏆
+- [SkillMonster](https://skillmonster.us/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -3971,7 +3977,7 @@
 
   </details>
 
-- [Spokeo](https://www.spokeo.com/bug-bounty) 💰
+- [Spokeo](https://www.spokeo.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3983,7 +3989,7 @@
 
   </details>
 
-- [SproutReady](https://www.sproutready.org/trust/vulnerability-disclosure) 🛡️ (partial)
+- [SproutReady](https://www.sproutready.org/trust/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4129,7 +4135,7 @@
 
   </details>
 
-- [Ubiquiti](https://ui.com/security/) 💰
+- [Ubiquiti](https://ui.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4163,7 +4169,7 @@
 
   </details>
 
-- [Wagwalking](https://wagwalking.com/responsible-disclosure) 💰 🎁
+- [Wagwalking](https://wagwalking.com/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -4224,7 +4230,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CAVA](https://cava.com/.well-known/security.txt) 📩
+- [CAVA](https://cava.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4234,7 +4240,7 @@
   - CAVA publishes only a security.txt naming cybersecurity@cava.com as its security contact in English, with no disclosure policy text or reward offer.
 
   </details>
-- [ElementK12](https://www.elementk12.com/security) 📩
+- [ElementK12](https://www.elementk12.com/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4248,7 +4254,7 @@
 
 ## Universities & institutions (23)
 
-- [CHRR at The Ohio State University](https://chrr.osu.edu/software/vulnerability-disclosure-policy) 🛡️ (partial)
+- [CHRR at The Ohio State University](https://chrr.osu.edu/software/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4262,7 +4268,7 @@
 
   </details>
 
-- [Drexel University](https://drexel.edu/it/security/services-processes/bug-bounty/) 🏆 ✉️
+- [Drexel University](https://drexel.edu/it/security/services-processes/bug-bounty/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -4275,7 +4281,7 @@
 
   </details>
 
-- [Harvard University](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) ✉️
+- [Harvard University](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -4287,7 +4293,7 @@
 
   </details>
 
-- [Indiana University](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) 🛡️ 🏅
+- [Indiana University](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -4302,7 +4308,7 @@
 
   </details>
 
-- [Library of Congress](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) 🛡️
+- [Library of Congress](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4315,7 +4321,7 @@
 
   </details>
 
-- [Massachusetts Institute of Technology](https://bounty.mit.edu/) 💰
+- [Massachusetts Institute of Technology](https://bounty.mit.edu/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4337,7 +4343,7 @@
 
   </details>
 
-- [Smithsonian Institution](https://www.si.edu/vulnerability-disclosure-policy) 🛡️
+- [Smithsonian Institution](https://www.si.edu/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4363,7 +4369,7 @@
 
   </details>
 
-- [University of Illinois](https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/) 🏅
+- [University of Illinois](https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -4376,7 +4382,7 @@
 
   </details>
 
-- [University of Nebraska Vulnerability Disclosure Program](https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/) 🛡️ 🏆 🎁
+- [University of Nebraska Vulnerability Disclosure Program](https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -4390,7 +4396,7 @@
 
   </details>
 
-- [University of Virginia](https://security.virginia.edu/responsible-disclosure) 🔒 Testing requires prior email notice and written approval from UVA Information Security; unilateral testing is treated as non-responsible disclosure.
+- [University of Virginia](https://security.virginia.edu/responsible-disclosure) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Testing requires prior email notice and written approval from UVA Information Security; unilateral testing is treated as non-responsible disclosure.
   <details>
   <summary>Additional information</summary>
 
@@ -4407,7 +4413,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Duke University](https://security.duke.edu/policies/responsible-disclosure/) 📩
+- [Duke University](https://security.duke.edu/policies/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4416,7 +4422,7 @@
   - Written permission required for scanning.
 
   </details>
-- [Eastern Illinois University](https://www.eiu.edu/.well-known/security.txt) 📩
+- [Eastern Illinois University](https://www.eiu.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4427,7 +4433,7 @@
   - The security.txt file lists a security contact address and no policy page.
 
   </details>
-- [Georgia Tech](https://policylibrary.gatech.edu/book/export/html/1939) 📩
+- [Georgia Tech](https://policylibrary.gatech.edu/book/export/html/1939) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4436,7 +4442,7 @@
   - Permission first.
 
   </details>
-- [Sam Houston State University](https://www.shsu.edu/.well-known/security.txt) 📩
+- [Sam Houston State University](https://www.shsu.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4448,7 +4454,7 @@
   - The security.txt file points to the IT security incident-reporting page.
 
   </details>
-- [Stanford University](https://uit.stanford.edu/security/vulnerability-disclosure) 📩 🛡️ (partial) 🔒 Written permission from the system and network owners is required before actively scanning Stanford systems.
+- [Stanford University](https://uit.stanford.edu/security/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Written permission from the system and network owners is required before actively scanning Stanford systems.
   <details>
   <summary>Additional information</summary>
 
@@ -4462,7 +4468,7 @@
   - The page states the Vulnerability Disclosure Program is not an invitation to scan Stanford's network or systems. Safe harbor applies to research conducted within the terms of the program.
 
   </details>
-- [Texas State University](https://www.txstate.edu/.well-known/security.txt) 📩
+- [Texas State University](https://www.txstate.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4474,7 +4480,7 @@
   - The security.txt file points to the university information security incident page.
 
   </details>
-- [University of California, Santa Cruz](https://www.ucsc.edu/.well-known/security.txt) 📩
+- [University of California, Santa Cruz](https://www.ucsc.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4485,7 +4491,7 @@
   - The security.txt file lists three UCSC contact addresses (raknight@ucsc.edu, jchafin@ucsc.edu, ttran34@ucsc.edu) without a policy page.
 
   </details>
-- [University of Minnesota](https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities) 📩 🔒 The reporting responsibility applies to University community members only; the page states it "does not apply to external parties." Automated scanning is not authorized.
+- [University of Minnesota](https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The reporting responsibility applies to University community members only; the page states it "does not apply to external parties." Automated scanning is not authorized.
   <details>
   <summary>Additional information</summary>
 
@@ -4496,7 +4502,7 @@
   - UMN asks community members to report vulnerabilities to University Information Security and not to disclose them publicly or access data beyond what is needed to demonstrate the issue. It warns: "does not authorize automated scans of the University network. If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action." No safe-harbor assurance is given.
 
   </details>
-- [University of Pennsylvania](https://isc.upenn.edu/security/bounties) 📩
+- [University of Pennsylvania](https://isc.upenn.edu/security/bounties) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4507,7 +4513,7 @@
   - Penn explicitly prohibits testing: "The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities." Third-party reports are still accepted by email at security@isc.upenn.edu. Also listed in dnt.json.
 
   </details>
-- [UNLV](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) 📩
+- [UNLV](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -4516,7 +4522,7 @@
   - ⚠️ Testing prohibited; passive/incidental findings only; active scanning or pentesting banned.
 
   </details>
-- [UT Austin](https://security.utexas.edu/hall-of-fame) 📩 🏆
+- [UT Austin](https://security.utexas.edu/hall-of-fame) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 

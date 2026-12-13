@@ -19,3 +19,11 @@ The following third-party datasets have been incorporated (in whole or in filter
 - **License Compatibility:** The MIT License is permissive and permits use, modification, and redistribution provided the copyright and permission notice are retained, making it compatible with incorporation into this CC BY-SA 4.0 directory. The full notice is preserved in [public-bugbounty-programs-MIT.txt](./public-bugbounty-programs-MIT.txt).
 - **Full License Copy:** [public-bugbounty-programs-MIT.txt](./public-bugbounty-programs-MIT.txt)
 - **Usage Notes:** Entries imported from `public-bugbounty-programs` are marked with `"source": "public-bugbounty-programs"`, filtered to exclude third-party bug bounty platforms, duplicates already present in this directory, and pages that are not official vulnerability disclosure or security reporting pages. Every imported entry is checked against its live official page.
+
+## 3. Lucide Icons
+- **Source Repository:** <https://github.com/lucide-icons/lucide>
+- **Files Used:** [`assets/icons/`](../assets/icons/) (SVG icons referenced from generated directory pages)
+- **Original License:** ISC License (with MIT for the Feather-derived icons listed in the license file)
+- **License Compatibility:** ISC/MIT are permissive licenses; the copyright and permission notices below must be retained with copies, making them compatible with this CC BY-SA 4.0 directory.
+- **Full License Copy:** [lucide-ISC.txt](./lucide-ISC.txt)
+- **Usage Notes:** Icons are used unmodified except for stroke color; each SVG file also carries its license header.

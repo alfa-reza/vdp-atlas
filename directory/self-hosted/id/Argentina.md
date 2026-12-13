@@ -4,8 +4,14 @@
 
 **6 VDP & bounty aktif** · **16 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (5)](#universitas--institusi-5)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form](https://servicioscf.arca.gob.ar/vdp/) 📩
+- [ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form](https://servicioscf.arca.gob.ar/vdp/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -24,7 +30,7 @@
   - Intake minimal. Halaman hanya menyediakan formulir laporan kerentanan untuk layanan ARCA; laporan anonim dimungkinkan dengan alias dan email. Tidak ada cakupan, safe harbor, tenggat pengungkapan, atau pengakuan yang dipublikasikan. Anggap kanal notifikasi, bukan program pengujian resmi.
 
   </details>
-- [CERT.ar](https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente) 📩
+- [CERT.ar](https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -37,7 +43,7 @@
 
 ## Pemerintah daerah (6)
 
-- [OsTigerLab](https://ostigerlab.com/seguridad.php) 📜 🏆 ✉️ 🏅
+- [OsTigerLab](https://ostigerlab.com/seguridad.php) <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -55,7 +61,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [BA-CSIRT CABA](https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos) 📩
+- [BA-CSIRT CABA](https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -66,7 +72,7 @@
   - Kanal izin-dulu; temuan pasif saja.
 
   </details>
-- [CSIRT-NQN Neuquén](https://csirt-nqn.neuquen.gov.ar/) 📩
+- [CSIRT-NQN Neuquén](https://csirt-nqn.neuquen.gov.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -76,7 +82,7 @@
   - Formulir insiden berorientasi instansi provinsi; kanal izin-dulu.
 
   </details>
-- [CSIRT-PBA Buenos Aires Province](https://www.ciberseguridad.gba.gob.ar/) 📩
+- [CSIRT-PBA Buenos Aires Province](https://www.ciberseguridad.gba.gob.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -86,7 +92,7 @@
   - Isi portal belum terverifikasi (429); kanal izin-dulu.
 
   </details>
-- [Entre Ríos - Dirección General de Informática](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) 📩
+- [Entre Ríos - Dirección General de Informática](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -96,7 +102,7 @@
   - Tanpa pengakuan dijanjikan; provinsi, berorientasi internal; permission-first.
 
   </details>
-- [Mendoza Province](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) 📩
+- [Mendoza Province](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -108,7 +114,7 @@
 
 ## Perusahaan & platform (9)
 
-- [Cobratia](https://cobratia.com/seguridad/) 🛡️ ✉️
+- [Cobratia](https://cobratia.com/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -122,7 +128,7 @@
 
   </details>
 
-- [InvGate](https://www.invgate.com/vulnerability-disclosure) 🛡️ 🏅
+- [InvGate](https://www.invgate.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -136,7 +142,7 @@
 
   </details>
 
-- [RENOVA SA (Grupo Viterra)](https://renova.com.ar/) 🛡️ 🏅
+- [RENOVA SA (Grupo Viterra)](https://renova.com.ar/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -151,7 +157,7 @@
 
   </details>
 
-- [Tech del Fuego](https://www.techdelfuego.com/legal/divulgacion/) 🏅
+- [Tech del Fuego](https://www.techdelfuego.com/legal/divulgacion/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -181,7 +187,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Boldt / B-Gaming](https://www.boldt.com.ar/category/uncategorised/) 📩
+- [Boldt / B-Gaming](https://www.boldt.com.ar/category/uncategorised/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -190,7 +196,7 @@
   - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental. Tanpa pengakuan dijanjikan; temuan pasif saja: pemindaian kerentanan eksplisit di luar scope, eksplisit tanpa reward ekonomi; operator sistem lotere provinsi; jangan uji aktif.
 
   </details>
-- [CSIRT Córdoba](https://csirtcordoba.ar/) 📩
+- [CSIRT Córdoba](https://csirtcordoba.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -200,7 +206,7 @@
   - Email publik belum ditemukan; kanal izin-dulu.
 
   </details>
-- [Flybondi](https://flybondi.com) 📩
+- [Flybondi](https://flybondi.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -212,7 +218,7 @@
   - Berkas RFC 9116 institusional di /.well-known/security.txt dengan kontak keamanan engineering yang nyata dan bahasa pilihan es, en. Tidak ditemukan halaman kebijakan publik. Kolom Expires (2025-12-02) sudah lewat sehingga berkasnya kedaluwarsa, tetapi masih disajikan secara langsung.
 
   </details>
-- [Lemon Cash](https://lemon.me) 📩
+- [Lemon Cash](https://lemon.me) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -232,7 +238,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERTUNLP (Universidad Nacional de La Plata): CSIRT](https://www.cert.unlp.edu.ar/) 📩
+- [CERTUNLP (Universidad Nacional de La Plata): CSIRT](https://www.cert.unlp.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -242,7 +248,7 @@
   - CSIRT universitas untuk unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). Menerima laporan kerentanan perangkat lunak dan protokol dari siapa pun yang merasa menemukan insiden. Tidak ada ketentuan VDP, otorisasi cakupan, atau safe harbor yang dipublikasikan; ini kanal insiden pasif.
 
   </details>
-- [Ciberseguridad UNCo (Universidad Nacional del Comahue)](https://ciberseguridad.uncoma.edu.ar/) 📩
+- [Ciberseguridad UNCo (Universidad Nacional del Comahue)](https://ciberseguridad.uncoma.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -254,7 +260,7 @@
   - Bidang keamanan siber Universidad Nacional del Comahue. Situs ini menerbitkan peringatan keamanan dan meminta insiden komputer dilaporkan ke ciberseguridad@central.uncoma.edu.ar atau melalui telepon +54 9299 4490317. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
 
   </details>
-- [CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)](https://riu.edu.ar/csirt-ciberseguridad/) 📩
+- [CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)](https://riu.edu.ar/csirt-ciberseguridad/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -265,7 +271,7 @@
   - CSIRT milik ARIU, asosiasi yang mengelola domain EDU.AR dan menghubungkan universitas nasional Argentina. Halaman CSIRT menyatakan komunitas sasarannya adalah sistem pendidikan pengguna domain EDU.AR, universitas nasional, dan organisasi pada AS4270; laporan insiden diajukan melalui formulir permintaan akses di halaman reporte-incidente. Profil RFC 2350 tersedia lewat tautan. Tidak ada safe harbor atau hadiah yang dinyatakan.
 
   </details>
-- [CSIRT UNC (Universidad Nacional de Córdoba)](https://csirt.unc.edu.ar/) 📩
+- [CSIRT UNC (Universidad Nacional de Córdoba)](https://csirt.unc.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -276,7 +282,7 @@
   - CSIRT Universitas Nasional Córdoba. Halaman pelaporannya menyatakan siapa pun yang menduga menemukan insiden keamanan siber pada layanan TI UNC dapat melaporkannya melalui email incidentes@csirt.unc.edu.ar. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
 
   </details>
-- [Universidad de San Andrés](https://www.udesa.edu.ar/) 📩
+- [Universidad de San Andrés](https://www.udesa.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

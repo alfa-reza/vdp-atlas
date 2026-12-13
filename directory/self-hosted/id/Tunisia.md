@@ -4,8 +4,14 @@
 
 **6 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (1)](#universitas--institusi-1)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) 📩
+- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -25,7 +31,7 @@
   - incident@ancs.tn / assistance@ancs.tn; temuan pasif saja.
 
   </details>
-- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) 📩
+- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -40,7 +46,7 @@
 
 ## Perusahaan & platform (11)
 
-- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) 🛡️
+- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -53,7 +59,7 @@
 
   </details>
 
-- [ITBerg](https://itberg.tn/) 🛡️ 🏅
+- [ITBerg](https://itberg.tn/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -70,7 +76,7 @@
 
   </details>
 
-- [MYNTHISM](https://mynthism.vercel.app/security) 🛡️ 🏅
+- [MYNTHISM](https://mynthism.vercel.app/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -95,7 +101,7 @@
 
   </details>
 
-- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) 🛡️ 🏅
+- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,7 +115,7 @@
 
   </details>
 
-- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) 🛡️ 🏅
+- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -128,7 +134,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) 📩
+- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -141,7 +147,7 @@
   - Tim tanggap insiden keamanan komputer Bursa Efek Tunis (BVMT). Tim ini mempublikasikan kontak koordinasi insiden, kunci PGP, dan deskripsi RFC 2350; email yang ditampilkan adalah cert@bvmt.com.tn dengan alias cert@bourse.tn. Tidak ada ketentuan safe harbor atau imbalan yang dipublikasikan.
 
   </details>
-- [go2.tn](https://www.go2.tn/security) 📩
+- [go2.tn](https://www.go2.tn/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -151,7 +157,7 @@
   - Hanya form kontak, email keamanan langsung tidak ditemukan; permukaan pemendek URL (open-redirect abuse, IDOR link, SSRF preview)
 
   </details>
-- [IID (International Information Developments)](https://www.iid.tn/) 📩
+- [IID (International Information Developments)](https://www.iid.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -163,7 +169,7 @@
   - Anak perusahaan teknologi asal Tunisia dari Euro-Information (grup Crédit Mutuel). Perusahaan ini menerbitkan kebijakan pengungkapan kerentanan dengan formulir deklarasi khusus yang ditangani oleh CERT CM-EI. Kebijakan menyebutkan tidak ada imbalan dan kerentanan tidak akan dipublikasikan.
 
   </details>
-- [JORTIA](https://jortia.tn/cgu) 📩
+- [JORTIA](https://jortia.tn/cgu) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -173,7 +179,7 @@
   - Pengakuan belum terverifikasi; konfirmasi 72 jam per cuplikan indeks; halaman kebijakan dirender JS; verifikasi langsung sebelum pengujian apa pun.
 
   </details>
-- [Keystone (CSIRT.TN)](https://csirt.tn/) 📩
+- [Keystone (CSIRT.TN)](https://csirt.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -192,7 +198,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) 📩
+- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

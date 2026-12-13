@@ -4,8 +4,14 @@
 
 **10 active VDPs/bounties** · **23 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (20)](#subnational-governments-20) · [Companies & platforms (7)](#companies--platforms-7) · [Universities & institutions (5)](#universities--institutions-5)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT Italia / ACN](https://www.csirt.gov.it) 📩
+- [CSIRT Italia / ACN](https://www.csirt.gov.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -28,7 +34,7 @@
 
 ## Subnational governments (20)
 
-- [Preganziol](https://www.comune.preganziol.tv.it/responsible-disclosure-policy/) 🛡️ 🏆
+- [Preganziol](https://www.comune.preganziol.tv.it/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -42,7 +48,7 @@
 
   </details>
 
-- [Provincia di Benevento](https://www.provincia.benevento.it/responsible-disclosure-policy) 🛡️
+- [Provincia di Benevento](https://www.provincia.benevento.it/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -60,7 +66,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-RAFVG (Regione Autonoma Friuli Venezia Giulia)](https://cert-rafvg.regione.fvg.it/) 📩
+- [CERT-RAFVG (Regione Autonoma Friuli Venezia Giulia)](https://cert-rafvg.regione.fvg.it/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -72,7 +78,7 @@
   - Regional CERT of Friuli Venezia Giulia, active since 2005 and delivered with Insiel S.p.A. The official contact page gives cert-rafvg@regione.fvg.it and the site lists reactive services (alerts, incident handling), proactive services (technology watch, audits, intrusion detection) and security consulting. No testing rules or safe harbor are published.
 
   </details>
-- [Città di Torino - Servizio infrastrutture e cybersecurity](https://www.comune.torino.it/amministrazione/servizio-infrastrutture-cybersecurity) 📩
+- [Città di Torino - Servizio infrastrutture e cybersecurity](https://www.comune.torino.it/amministrazione/servizio-infrastrutture-cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -84,7 +90,7 @@
   - The City of Turin's infrastructure and cybersecurity service within the IT systems division is responsible for protecting municipal digital infrastructure. The page publishes the office's email and phone (011 011 30501) plus the municipal assistance portal. It states no disclosure policy, testing rules or safe harbor.
 
   </details>
-- [CSIRT Abruzzo](https://www.regione.abruzzo.it/argomenti/digitale/sicurezza-informatica/csirt-regione-abruzzo) 📩
+- [CSIRT Abruzzo](https://www.regione.abruzzo.it/argomenti/digitale/sicurezza-informatica/csirt-regione-abruzzo) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -95,7 +101,7 @@
   - RFC 2350 dated Jun 2026 (freshest in Italy), supports local public administrations.
 
   </details>
-- [CSIRT Provincia autonoma di Trento](https://www.provincia.tn.it/en/Administration/Projects/Cybersecurity-The-CSIRT-of-the-Autonomous-Province-of-Trento) 📩
+- [CSIRT Provincia autonoma di Trento](https://www.provincia.tn.it/en/Administration/Projects/Cybersecurity-The-CSIRT-of-the-Autonomous-Province-of-Trento) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -106,7 +112,7 @@
   - Provincial CSIRT of the Autonomous Province of Trento, funded under NRRP M1C1 investment 1.5 and delivered with Trentino Digitale. Its services (event and incident management, vulnerability management, situational awareness) are being extended to the whole Trentino public system. Contact for the ICT and digital transformation office: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). No testing rules or safe harbor are published.
 
   </details>
-- [CSIRT Puglia](https://www.csirt.puglia.it) 📩
+- [CSIRT Puglia](https://www.csirt.puglia.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -117,7 +123,7 @@
   - Regional CSIRT for 200+ RUPAR local administrations, incl. vulnerability-assessment services.
 
   </details>
-- [CSIRT Regione Calabria](https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt) 📩
+- [CSIRT Regione Calabria](https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -128,7 +134,7 @@
   - Regional CSIRT affiliated with CSIRT Italia.
 
   </details>
-- [CSIRT Regione Campania](https://csirt.regione.campania.it) 📩
+- [CSIRT Regione Campania](https://csirt.regione.campania.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -139,7 +145,7 @@
   - Open to international researchers. Young regional CSIRT (2024) with fresh RFC 2350.
 
   </details>
-- [CSIRT Regione Emilia-Romagna / Lepida](https://www.regione.emilia-romagna.it/csirt) 📩
+- [CSIRT Regione Emilia-Romagna / Lepida](https://www.regione.emilia-romagna.it/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -148,7 +154,7 @@
   - Oldest regional CSIRT at check time (2022); no public researcher email on the landing page; escalate via CSIRT Italia if no direct contact is found.
 
   </details>
-- [CSIRT Regione Lazio](https://csirt.regione.lazio.it) 📩
+- [CSIRT Regione Lazio](https://csirt.regione.lazio.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -160,7 +166,7 @@
   - Regional CSIRT of Regione Lazio serving entities and organisations of the Sistema Regionale Laziale. The page publishes an email contact and a PGP public key for reports; it does not describe testing rules or safe harbor.
 
   </details>
-- [CSIRT Regione Liguria](https://www.regione.liguria.it/homepage-attivita-istituzionale/agenda-digitale/csirt.html) 📩
+- [CSIRT Regione Liguria](https://www.regione.liguria.it/homepage-attivita-istituzionale/agenda-digitale/csirt.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -172,7 +178,7 @@
   - CSIRT of Regione Liguria, established by decree n. 7835 of 30 October 2025 and run with Liguria Digitale and the entities of the regional SIIR community network. Reports go to csirt@regione.liguria.it or the PEC CSIRT.liguria@cert.regione.liguria.it; an RFC 2350 profile and PGP key are linked. No testing rules or safe harbor are published.
 
   </details>
-- [CSIRT Regione Lombardia](https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt) 📩
+- [CSIRT Regione Lombardia](https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -183,7 +189,7 @@
   - Regional CSIRT via Aria S.p.A.
 
   </details>
-- [CSIRT Regione Marche](https://www.regione.marche.it/Regione-Utile/Digitalizzazione/Cybersecurity/CSIRT) 📩
+- [CSIRT Regione Marche](https://www.regione.marche.it/Regione-Utile/Digitalizzazione/Cybersecurity/CSIRT) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -194,7 +200,7 @@
   - Regional CSIRT of Regione Marche, being activated under PNRR Investment 1.5 and the ACN guidelines (DGR 1637 of 28 October 2024). It serves regional structures, associated municipalities, regional health bodies and entities hosted in regional data centres. The page publishes the digital transition sector contacts segreteria.sisinf@regione.marche.it and PEC regione.marche.informatica@emarche.it; it describes vulnerability management activities but no testing rules or safe harbor.
 
   </details>
-- [CSIRT Regione Veneto](https://cert.regione.veneto.it) 📩
+- [CSIRT Regione Veneto](https://cert.regione.veneto.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -206,7 +212,7 @@
   - Regional CSIRT of the Veneto Region, run by the ICT and Digital Agenda directorate. The contact page lists info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it and phone 041 279.2202-2204. It describes no testing rules or safe harbor.
 
   </details>
-- [CSIRT territoriale Alto Adige (CSIRT-AA)](https://csirt-aa.provincia.bz.it/it) 📩
+- [CSIRT territoriale Alto Adige (CSIRT-AA)](https://csirt-aa.provincia.bz.it/it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -219,7 +225,7 @@
   - Regional CSIRT of the Autonomous Province of Bolzano/Alto Adige, set up under provincial resolution n. 370 of 9 May and operated with Informatica Alto Adige. The RFC 2350 profile gives CSIRT-aa@siag.it as the relay mailbox (24/7 operations, monitored in working hours) and PGP fingerprint B60ED78199DAA36F52353550F982668E0536C704. It describes no testing rules or safe harbor.
 
   </details>
-- [CSIRT Toscana](https://csirt.regione.toscana.it/contatti/) 📩
+- [CSIRT Toscana](https://csirt.regione.toscana.it/contatti/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -229,7 +235,7 @@
   - Third-party contact form sits behind account registration; foreign registration eligibility unverified; escalate via CSIRT Italia if registration fails.
 
   </details>
-- [CSIRT Umbria](https://csirt.regione.umbria.it) 📩
+- [CSIRT Umbria](https://csirt.regione.umbria.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -240,7 +246,7 @@
   - Regional CSIRT supporting local administrations; csirt@regione.umbria.it + "Segnalazioni" module.
 
   </details>
-- [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) 📩
+- [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -251,7 +257,7 @@
   - Contact page of the Roma Capitale cybersecurity department's threat and vulnerability management office. It lists segreteria.cybersecurity@comune.roma.it and the PEC protocollo.cybersecurity@pec.comune.roma.it, but publishes no public disclosure policy, testing rules or safe harbor.
 
   </details>
-- [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) 📩
+- [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -287,7 +293,7 @@
 
   </details>
 
-- [CSI Piemonte](https://www.csipiemonte.it/it/responsible-disclosure-policy) 🛡️ 🏆
+- [CSI Piemonte](https://www.csipiemonte.it/it/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -302,7 +308,7 @@
 
   </details>
 
-- [Doctorsa](https://doctorsa.com/.well-known/security.txt) 🛡️ 🏅 (partial)
+- [Doctorsa](https://doctorsa.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -326,7 +332,7 @@
 
   </details>
 
-- [OpenContent - Stanza del Cittadino](https://www.opencontent.it/responsible-disclosure-policy.html) 🛡️ 🏆
+- [OpenContent - Stanza del Cittadino](https://www.opencontent.it/responsible-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -341,7 +347,7 @@
 
   </details>
 
-- [PagoPA S.p.A. - pagoPA & IO](https://www.pagopa.gov.it/security.html) 🛡️
+- [PagoPA S.p.A. - pagoPA & IO](https://www.pagopa.gov.it/security.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -377,7 +383,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-UniBo - Università di Bologna](https://site.unibo.it/cert-unibo/en/contact/) 📩
+- [CERT-UniBo - Università di Bologna](https://site.unibo.it/cert-unibo/en/contact/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -388,7 +394,7 @@
   - Campus CSIRT cert@unibo.it (named staff, PGP published); permission-first.
 
   </details>
-- [Università Ca' Foscari Venezia](https://www.unive.it/.well-known/security.txt) 📩
+- [Università Ca' Foscari Venezia](https://www.unive.it/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -399,7 +405,7 @@
   - Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file.
 
   </details>
-- [Università degli Studi di Milano (Settore Cybersecurity)](https://work.unimi.it/servizi/security_gdpr/135078.htm) 📩
+- [Università degli Studi di Milano (Settore Cybersecurity)](https://work.unimi.it/servizi/security_gdpr/135078.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -410,7 +416,7 @@
   - NIS2 page: the academic community must report vulnerabilities in its systems to sicurezza@unimi.it or via a SPOC ticket; the full vulnerability management plan is restricted to university staff. No public testing authorization.
 
   </details>
-- [Università di Genova](https://unige.it) 📩
+- [Università di Genova](https://unige.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

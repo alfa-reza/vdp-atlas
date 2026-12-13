@@ -4,12 +4,18 @@
 
 **9 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (5)
 
-- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) 🛡️ 🏆 📊
+- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="papan peringkat">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -23,7 +29,7 @@
 
   </details>
 
-- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) 🛡️
+- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -44,7 +50,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) 📩
+- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,7 +60,7 @@
   - helpdesk@nagarikapp.gov.np via security.txt; kontak bantuan, bukan VDP.
 
   </details>
-- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) 📩
+- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -65,7 +71,7 @@
   - NCSC pemerintah (Singha Durbar, Kathmandu) mencantumkan info@ncsc.gov.np dan +977-01-4211130. Tidak ditemukan VDP publik, safe harbor, Hall of Fame, atau hadiah di situs; ini kanal kontak umum untuk urusan keamanan siber dan advisory.
 
   </details>
-- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) 📩
+- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -85,7 +91,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) 📩
+- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -98,7 +104,7 @@
 
 ## Perusahaan & platform (8)
 
-- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) 🛡️ 📊 🎁
+- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="papan peringkat"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -115,7 +121,7 @@
 
   </details>
 
-- [Khepee](https://khepee.com) 🛡️ 🏅
+- [Khepee](https://khepee.com) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -131,7 +137,7 @@
 
   </details>
 
-- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) 🛡️
+- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -145,7 +151,7 @@
 
   </details>
 
-- [Tech Integrators](https://techintegrators.com.np/) 🏅
+- [Tech Integrators](https://techintegrators.com.np/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -159,7 +165,7 @@
 
   </details>
 
-- [TechPSC](https://techpsc.com/hall-of-fame/) 🛡️ 🏆 (parsial)
+- [TechPSC](https://techpsc.com/hall-of-fame/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -173,7 +179,7 @@
 
   </details>
 
-- [Trinity Technology](https://trinitytech.com.np/) 🛡️ 🏅
+- [Trinity Technology](https://trinitytech.com.np/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -190,7 +196,7 @@
 
   </details>
 
-- [Yatra For Fun](https://yatraforfun.com/security) 🛡️
+- [Yatra For Fun](https://yatraforfun.com/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -209,7 +215,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [IP Sewa](https://ipsewa.com/security) 📩
+- [IP Sewa](https://ipsewa.com/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

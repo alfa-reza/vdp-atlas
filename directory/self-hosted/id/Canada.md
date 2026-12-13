@@ -4,12 +4,18 @@
 
 **18 VDP & bounty aktif** · **8 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (7)](#pemerintah-daerah-7) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (5)](#universitas--institusi-5) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
-- [Canadian Digital Service](https://articles.alpha.canada.ca/security-notice/) 🛡️ 🏅 (parsial)
+- [Canadian Digital Service](https://articles.alpha.canada.ca/security-notice/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -28,7 +34,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CCCS - Canadian Centre for Cyber Security](https://www.cyber.gc.ca/en/contact-cyber-centre) 📩
+- [CCCS - Canadian Centre for Cyber Security](https://www.cyber.gc.ca/en/contact-cyber-centre) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -40,7 +46,7 @@
 
 ## Pemerintah daerah (7)
 
-- [Alberta](https://www.alberta.ca/vulnerability-reporting-program) 🛡️
+- [Alberta](https://www.alberta.ca/vulnerability-reporting-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -53,7 +59,7 @@
 
   </details>
 
-- [Québec](https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform) 🛡️
+- [Québec](https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -66,7 +72,7 @@
 
   </details>
 
-- [UBC Physics & Astronomy](https://phas.ubc.ca/.well-known/security-policy.html) 🛡️
+- [UBC Physics & Astronomy](https://phas.ubc.ca/.well-known/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -79,7 +85,7 @@
 
   </details>
 
-- [University of Victoria](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) 🏅
+- [University of Victoria](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -111,7 +117,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [British Columbia Vulnerability and Risk Management (VRM)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security) 📩
+- [British Columbia Vulnerability and Risk Management (VRM)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -122,7 +128,7 @@
   - Information Security Branch pemerintah B.C. Menerbitkan VulnerabilityandRiskManagement@gov.bc.ca sebagai kontak untuk melaporkan atau membahas kerentanan keamanan IM/IT. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [City of Mississauga, Ontario](https://mississauga.ca/.well-known/security.txt) 📩
+- [City of Mississauga, Ontario](https://mississauga.ca/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -136,7 +142,7 @@
 
 ## Perusahaan & platform (11)
 
-- [AIOrouter](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) 🛡️ 🏆
+- [AIOrouter](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -150,7 +156,7 @@
 
   </details>
 
-- [ATB Financial](https://www.atb.com/company/privacy-and-security/report-vulnerability) 🛡️ (parsial)
+- [ATB Financial](https://www.atb.com/company/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -173,7 +179,7 @@
 
   </details>
 
-- [Clinical Support Systems - cab.md/mend.md](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) 🛡️ 🏆
+- [Clinical Support Systems - cab.md/mend.md](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -188,7 +194,7 @@
 
   </details>
 
-- [D2L Brightspace](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) 🛡️
+- [D2L Brightspace](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -202,7 +208,7 @@
 
   </details>
 
-- [Shakepay](https://legal.shakepay.com/bug-bounty-program) 💰
+- [Shakepay](https://legal.shakepay.com/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -214,7 +220,7 @@
 
   </details>
 
-- [Silvergoldbull](https://silvergoldbull.com/bug-bounty/) 💰
+- [Silvergoldbull](https://silvergoldbull.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -247,7 +253,7 @@
 
   </details>
 
-- [Vidéotron](https://corpo.videotron.com/securite/vulnerabilite-web) 🛡️ 🏅
+- [Vidéotron](https://corpo.videotron.com/securite/vulnerabilite-web) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -262,7 +268,7 @@
 
   </details>
 
-- [Whatbox](https://whatbox.ca/policies/security) 🏆
+- [Whatbox](https://whatbox.ca/policies/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -284,7 +290,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [MacEwan University: security.txt](https://www.macewan.ca/.well-known/security.txt) 📩
+- [MacEwan University: security.txt](https://www.macewan.ca/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -294,7 +300,7 @@
   - Berkas RFC 9116 bertanda tangan, berlaku hingga 2027-03-01, dengan kunci PGP. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. Tidak ada safe harbor atau pengakuan yang dinyatakan di security.txt.
 
   </details>
-- [UFV (University of the Fraser Valley): Report a Cybersecurity Concern](https://www.ufv.ca/cybersecurity/report-incident/) 📩
+- [UFV (University of the Fraser Valley): Report a Cybersecurity Concern](https://www.ufv.ca/cybersecurity/report-incident/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -304,7 +310,7 @@
   - Menerima laporan dari siapa pun yang menemukan bug atau kerentanan di sistem/situs UFV; formulir diteruskan ke tim keamanan siber. Tidak ada ketentuan VDP, pernyataan otorisasi, hadiah, atau pengakuan yang dipublikasikan. Pertanyaan umum: 604-864-4650.
 
   </details>
-- [University of Guelph](https://ithelp.uoguelph.ca/policy/responsible-disclosure-process) 📩
+- [University of Guelph](https://ithelp.uoguelph.ca/policy/responsible-disclosure-process) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -313,7 +319,7 @@
   - Kanal pelaporan (tanpa kredit publik)
 
   </details>
-- [University of Waterloo](https://soc.uwaterloo.ca) 📩
+- [University of Waterloo](https://soc.uwaterloo.ca) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -323,7 +329,7 @@
   - Kanal pelaporan (tanpa kredit publik)
 
   </details>
-- [Vancouver Island University: security.txt](https://www.viu.ca/.well-known/security.txt) 📩
+- [Vancouver Island University: security.txt](https://www.viu.ca/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

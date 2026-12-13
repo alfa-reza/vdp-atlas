@@ -4,8 +4,14 @@
 
 **322 VDP & bounty aktif** · **72 kontak pasif** · [Pemerintah pusat (72)](#pemerintah-pusat-72) · [Pemerintah daerah (105)](#pemerintah-daerah-105) · [Perusahaan & platform (193)](#perusahaan--platform-193) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (72)
 
@@ -52,7 +58,7 @@
 
   </details>
 
-- [CISA CVD Program](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) 📌
+- [CISA CVD Program](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -539,7 +545,7 @@
 
   </details>
 
-- [National Transportation Safety Board (NTSB)](https://www.ntsb.gov/Pages/vulnerability-disclosure-policy.aspx) 🛡️
+- [National Transportation Safety Board (NTSB)](https://www.ntsb.gov/Pages/vulnerability-disclosure-policy.aspx) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -640,7 +646,7 @@
 
   </details>
 
-- [Presidio Trust](https://presidio.gov/about/presidio-trust/vulnerability-disclosure-policy) 🛡️
+- [Presidio Trust](https://presidio.gov/about/presidio-trust/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -719,7 +725,7 @@
 
   </details>
 
-- [U.S. General Services Administration (GSA)](https://www.gsa.gov/vulnerability-disclosure-policy) 🛡️
+- [U.S. General Services Administration (GSA)](https://www.gsa.gov/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -733,7 +739,7 @@
 
   </details>
 
-- [U.S. National Park Service / NPS](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) 🛡️
+- [U.S. National Park Service / NPS](https://www.nps.gov/aboutus/vulnerability-disclosure-policy.htm) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -801,7 +807,7 @@
 
 ## Pemerintah daerah (105)
 
-- [Anne Arundel County](https://www.aacounty.org/oit/vulnerability-disclosure-program) 🛡️ 🏅
+- [Anne Arundel County](https://www.aacounty.org/oit/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -815,7 +821,7 @@
 
   </details>
 
-- [California Lottery](https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1) 🛡️
+- [California Lottery](https://static.www.calottery.com/-/media/project/calottery/pws/pdfs/responsible-disclosure-policy/responsible-disclosure-policy.pdf?rev=-1) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -828,7 +834,7 @@
 
   </details>
 
-- [City of Broussard, Louisiana](https://cityofbroussard.com/security-policy) 🛡️ 🏅
+- [City of Broussard, Louisiana](https://cityofbroussard.com/security-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -843,7 +849,7 @@
 
   </details>
 
-- [City of O'Fallon](https://www.ofallon.org/665/Computer-System-Vulnerability-Disclosure) 🛡️ ✉️
+- [City of O'Fallon](https://www.ofallon.org/665/Computer-System-Vulnerability-Disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -857,7 +863,7 @@
 
   </details>
 
-- [Cuyahoga County Vulnerability Disclosure Policy](https://cuyahogacounty.gov/information-technology/security/disclosure) 🛡️ ✉️
+- [Cuyahoga County Vulnerability Disclosure Policy](https://cuyahogacounty.gov/information-technology/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -871,7 +877,7 @@
 
   </details>
 
-- [DC OCTO](https://octo.dc.gov/publication/responsible-disclosure-policy) 🛡️ ✉️
+- [DC OCTO](https://octo.dc.gov/publication/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -896,7 +902,7 @@
 
   </details>
 
-- [Fairfax County Public Schools Vulnerability Disclosure Program](https://www.fcps.edu/vulnerability-disclosure-program) 🛡️
+- [Fairfax County Public Schools Vulnerability Disclosure Program](https://www.fcps.edu/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -909,7 +915,7 @@
 
   </details>
 
-- [Guernsey County Board of Elections (Ohio)](https://boe.guernseycounty.gov/documents/guernsey-county-vulnerability-disclosure-policy-july-31-2024/) 🛡️
+- [Guernsey County Board of Elections (Ohio)](https://boe.guernseycounty.gov/documents/guernsey-county-vulnerability-disclosure-policy-july-31-2024/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -935,7 +941,7 @@
 
   </details>
 
-- [Iowa Secretary of State](https://sos.iowa.gov/vulnerabilitydisclosureprogram.html) 🛡️ 🏅
+- [Iowa Secretary of State](https://sos.iowa.gov/vulnerabilitydisclosureprogram.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -949,7 +955,7 @@
 
   </details>
 
-- [Kenton County Fiscal Court (Kentucky)](https://www.kentoncountyky.gov/705/Vulnerability-Disclosure-Policy) 🛡️
+- [Kenton County Fiscal Court (Kentucky)](https://www.kentoncountyky.gov/705/Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -963,7 +969,7 @@
 
   </details>
 
-- [Maryland](https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx) 🛡️ 🏅
+- [Maryland](https://doit.maryland.gov/services/cybersecurity/vulnerability_disclosure_program/Pages/default.aspx) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -977,7 +983,7 @@
 
   </details>
 
-- [MBTA - Massachusetts Bay Transportation Authority](https://www.mbta.com/policies/vulnerability-disclosure-policy) 🛡️ 🏅
+- [MBTA - Massachusetts Bay Transportation Authority](https://www.mbta.com/policies/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -991,7 +997,7 @@
 
   </details>
 
-- [Medina County Board of Elections](https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf) 🛡️ 🏅
+- [Medina County Board of Elections](https://www.boe.ohio.gov/medina/c/pdfs/VulnerabilityDisclosurePolicy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1028,7 +1034,7 @@
 
   </details>
 
-- [Monroe County Board of Elections (Ohio)](https://www.boe.ohio.gov/monroe/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) 🛡️
+- [Monroe County Board of Elections (Ohio)](https://www.boe.ohio.gov/monroe/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1041,7 +1047,7 @@
 
   </details>
 
-- [Morgan County Board of Elections (Ohio)](https://www.boe.ohio.gov/morgan/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) 🛡️
+- [Morgan County Board of Elections (Ohio)](https://www.boe.ohio.gov/morgan/c/upload/Info_VulnerabilityDisclosurePolicy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1055,7 +1061,7 @@
 
   </details>
 
-- [MUSL Powerball](https://www.powerball.com/vulnerability-disclosure-policy) 🛡️
+- [MUSL Powerball](https://www.powerball.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1068,7 +1074,7 @@
 
   </details>
 
-- [Nashville-Davidson Metro Government](https://www.nashville.gov/sites/default/files/2021-11/ISM-19-Vulnerability-Disclosure-Policy.pdf?ct=1636139300) 🛡️
+- [Nashville-Davidson Metro Government](https://www.nashville.gov/sites/default/files/2021-11/ISM-19-Vulnerability-Disclosure-Policy.pdf?ct=1636139300) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1082,7 +1088,7 @@
 
   </details>
 
-- [New Hampshire Secretary of State VDP](https://www.sos.nh.gov/vulnerability-disclosure-program) 🛡️
+- [New Hampshire Secretary of State VDP](https://www.sos.nh.gov/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1096,7 +1102,7 @@
 
   </details>
 
-- [New York City](https://nyc.responsibledisclosure.com/hc/en-us) 🛡️ 🏆 (parsial)
+- [New York City](https://nyc.responsibledisclosure.com/hc/en-us) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1110,7 +1116,7 @@
 
   </details>
 
-- [New York State ITS VDP](https://its.ny.gov/vulnerability-disclosure) 🛡️
+- [New York State ITS VDP](https://its.ny.gov/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1123,7 +1129,7 @@
 
   </details>
 
-- [Newcastle Municipal Services Commission](https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/) 🛡️ ✉️
+- [Newcastle Municipal Services Commission](https://newcastlemsc.delaware.gov/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1137,7 +1143,7 @@
 
   </details>
 
-- [NJCCIC VDP - New Jersey](https://www.cyber.nj.gov/report/vulnerability-disclosure) 🏆
+- [NJCCIC VDP - New Jersey](https://www.cyber.nj.gov/report/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1149,7 +1155,7 @@
 
   </details>
 
-- [Ohio Secretary of State](https://www.ohiosos.gov/vulnerability-disclosure) 🛡️
+- [Ohio Secretary of State](https://www.ohiosos.gov/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1173,7 +1179,7 @@
 
   </details>
 
-- [Polk County, Oregon](https://www.polkcountyor.gov/704/Vulnerability-Disclosure-Policy) 🛡️
+- [Polk County, Oregon](https://www.polkcountyor.gov/704/Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1187,7 +1193,7 @@
 
   </details>
 
-- [Port Lavaca Police Department (Texas)](https://www.portlavaca.gov/365/Vulnerability-Disclosure-Program) 🛡️
+- [Port Lavaca Police Department (Texas)](https://www.portlavaca.gov/365/Vulnerability-Disclosure-Program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1236,7 +1242,7 @@
 
   </details>
 
-- [South Carolina Election Commission](https://scvotes.gov/resources/vulnerability-disclosure-program/) 🛡️
+- [South Carolina Election Commission](https://scvotes.gov/resources/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1249,7 +1255,7 @@
 
   </details>
 
-- [State of Georgia Vulnerability Disclosure Program (SOG VDP)](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) 🛡️ (parsial) 🔒 Keanggotaan peneliti hanya dengan undangan; peserta harus terdaftar pada vendor yang disetujui Office of Information Security dan memiliki Memorandum of Understanding yang ditandatangani.
+- [State of Georgia Vulnerability Disclosure Program (SOG VDP)](https://gta.georgia.gov/cybersecurity-1/governance-risk-and-compliance/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Keanggotaan peneliti hanya dengan undangan; peserta harus terdaftar pada vendor yang disetujui Office of Information Security dan memiliki Memorandum of Understanding yang ditandatangani.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1263,7 +1269,7 @@
 
   </details>
 
-- [Texas A&M System](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) 🛡️
+- [Texas A&M System](https://www.cyber.tamus.edu/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1288,7 +1294,7 @@
 
   </details>
 
-- [Town of Chemung, New York](https://townofchemung.gov/post.php?pid=376) 🛡️
+- [Town of Chemung, New York](https://townofchemung.gov/post.php?pid=376) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1302,7 +1308,7 @@
 
   </details>
 
-- [Town of Erin, New York](https://townoferinny.gov/post.php?pid=42) 🛡️
+- [Town of Erin, New York](https://townoferinny.gov/post.php?pid=42) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1316,7 +1322,7 @@
 
   </details>
 
-- [Town of Hampden, Maine](https://www.hampdenmaine.gov/security) 🛡️
+- [Town of Hampden, Maine](https://www.hampdenmaine.gov/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1329,7 +1335,7 @@
 
   </details>
 
-- [Trumbull County Board of Elections](https://boe.co.trumbull.oh.gov/pdfs/Trumbull%20Board%20of%20Elections%20VDP%20policy.pdf) 🛡️
+- [Trumbull County Board of Elections](https://boe.co.trumbull.oh.gov/pdfs/Trumbull%20Board%20of%20Elections%20VDP%20policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1353,7 +1359,7 @@
 
   </details>
 
-- [UMMC](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) 🏅
+- [UMMC](https://umc.edu/Information-Security-Privacy/Vulnerability-Disclosure.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1366,7 +1372,7 @@
 
   </details>
 
-- [Union County Board of Elections (Ohio)](https://www.unioncountyohio.gov/media/Agencies/Board%20of%20Elections/VDP%20participant%20policy%20final%20082022.pdf) 🛡️
+- [Union County Board of Elections (Ohio)](https://www.unioncountyohio.gov/media/Agencies/Board%20of%20Elections/VDP%20participant%20policy%20final%20082022.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1379,7 +1385,7 @@
 
   </details>
 
-- [Village of Wheeling, Illinois](https://www.wheelingil.gov/2367/Report-a-Vulnerability-VDP) 🛡️
+- [Village of Wheeling, Illinois](https://www.wheelingil.gov/2367/Report-a-Vulnerability-VDP) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1392,7 +1398,7 @@
 
   </details>
 
-- [Wayne County Board of Elections](https://www.waynecountyoh.gov/vulnerability/) 🛡️ 🏅
+- [Wayne County Board of Elections](https://www.waynecountyoh.gov/vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1411,7 +1417,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Arizona Cyber Command (AZDOHS)](https://azdohs.gov/cyber-command) 📩
+- [Arizona Cyber Command (AZDOHS)](https://azdohs.gov/cyber-command) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1421,7 +1427,7 @@
   - Arizona Cyber Command mengoperasikan pusat operasi keamanan negara bagian untuk deteksi, pelaporan, dan respons terpusat atas insiden dan pelanggaran keamanan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [Brevard County Supervisor of Elections](https://votebrevard.gov/.well-known/security.txt) 📩
+- [Brevard County Supervisor of Elections](https://votebrevard.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1431,7 +1437,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt votebrevard.gov; sistem pemilu, temuan pasif saja.
 
   </details>
-- [Champaign County](https://champaigncountyil.gov/.well-known/security.txt) 📩
+- [Champaign County](https://champaigncountyil.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1441,7 +1447,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt champaigncountyil.gov; baca live sebelum memakai.
 
   </details>
-- [City of Burton, Michigan](https://burtonmi.gov/.well-known/security.txt) 📩
+- [City of Burton, Michigan](https://burtonmi.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1452,7 +1458,7 @@
   - security.txt mencantumkan webmaster situs kota sebagai kontak; baris Contact kedua tidak valid. Tidak ada halaman kebijakan.
 
   </details>
-- [City of Canton, Ohio](https://www.cantonohio.gov/.well-known/security.txt) 📩 🏆
+- [City of Canton, Ohio](https://www.cantonohio.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1464,7 +1470,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [City of Cape Coral, Florida](https://www.capecoral.gov/departments/information_technology_services/security.php) 📩
+- [City of Cape Coral, Florida](https://www.capecoral.gov/departments/information_technology_services/security.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1475,7 +1481,7 @@
   - Halaman ini memberikan panduan pelaporan dan meminta pelapor tidak mempublikasikan masalah sebelum perbaikan, tetapi tidak menyatakan ruang lingkup pengujian atau safe harbor.
 
   </details>
-- [City of Carey, Ohio](https://careyohio.gov/.well-known/security.txt) 📩
+- [City of Carey, Ohio](https://careyohio.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1486,7 +1492,7 @@
   - security.txt bertanda tangan PGP mencantumkan kontak keamanan penyedia situs kota, Muni-Link; tidak ada halaman kebijakan publik.
 
   </details>
-- [City of El Paso, Texas](https://www.elpasotexas.gov/.well-known/security.txt) 📩
+- [City of El Paso, Texas](https://www.elpasotexas.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1498,7 +1504,7 @@
   - Berkas security.txt mencantumkan email keamanan, kunci PGP, dan URL kebijakan (https://www.elpasotexas.gov/disclosure) yang mengembalikan HTTP 404 saat diperiksa pada 2026-12-10.
 
   </details>
-- [City of Kingman, Arizona](https://www.cityofkingman.gov/.well-known/security.txt) 📩
+- [City of Kingman, Arizona](https://www.cityofkingman.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1509,7 +1515,7 @@
   - security.txt mencantumkan kotak surat TI kota (it@cityofkingman.gov) yang kedaluwarsa 2035-07-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif.
 
   </details>
-- [City of Ojai, California](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) 📩
+- [City of Ojai, California](https://www.ojai.ca.gov/630/Report-a-Security-Vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1520,7 +1526,7 @@
   - Halaman ini menyediakan saluran pelaporan email tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi.
 
   </details>
-- [City of Orange City, Florida](https://www.orangecityfl.gov/.well-known/security.txt) 📩
+- [City of Orange City, Florida](https://www.orangecityfl.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1531,7 +1537,7 @@
   - security.txt mencantumkan dua kontak staf kota (mplace@orangecityfl.gov dan djohnson@orangecityfl.gov) yang kedaluwarsa 2035-01-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif.
 
   </details>
-- [City of Redlands, California](https://www.redlands.gov/.well-known/security.txt) 📩
+- [City of Redlands, California](https://www.redlands.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1542,7 +1548,7 @@
   - security.txt mencantumkan kotak surat keamanan khusus (security@redlands.gov) yang kedaluwarsa 2027-08-01; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif.
 
   </details>
-- [City of Santa Ana, California](https://santa-ana.org/.well-known/security.txt) 📩
+- [City of Santa Ana, California](https://santa-ana.org/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1552,7 +1558,7 @@
   - Berkas security.txt mencantumkan URL kontak pada vendor situs Kota (proudcity.com/report-vulnerability) bukan kebijakan yang dihosting Kota; tidak ada halaman kebijakan di santa-ana.org.
 
   </details>
-- [Clackamas County, Oregon](https://clackamas.us/.well-known/security.txt) 📩
+- [Clackamas County, Oregon](https://clackamas.us/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1563,7 +1569,7 @@
   - Berkas security.txt mencantumkan kontak manajemen kerentanan tanpa halaman kebijakan.
 
   </details>
-- [Colorado Governor's Office of Information Technology (OIT)](https://oit.colorado.gov/security) 📩
+- [Colorado Governor's Office of Information Technology (OIT)](https://oit.colorado.gov/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1574,7 +1580,7 @@
   - OIT Colorado menerbitkan panduan keamanan siber dan jalur pelaporan insiden (OIT Service Desk, infosec@state.co.us). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [Douglas County](https://douglascountyor.gov/.well-known/security.txt) 📩
+- [Douglas County](https://douglascountyor.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1584,7 +1590,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt douglascountyor.gov; baca live sebelum memakai.
 
   </details>
-- [Emergency Medical Services Authority (EMSA), Oklahoma](https://emsaok.gov/.well-known/security.txt) 📩
+- [Emergency Medical Services Authority (EMSA), Oklahoma](https://emsaok.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1594,7 +1600,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Florida Digital Service Cybersecurity Operations Center (CSOC)](https://ir.digital.fl.gov/) 📩
+- [Florida Digital Service Cybersecurity Operations Center (CSOC)](https://ir.digital.fl.gov/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1605,7 +1611,7 @@
   - Florida Digital Service menjalankan halaman pelaporan insiden keamanan siber untuk pemerintah negara bagian dan pemerintah lokal. Laporan dikirim ke Cybersecurity Operations Center melalui surel (CSOC@digital.fl.gov), telepon, atau formulir web, dan FLDS meneruskan informasi tersebut ke Florida Department of Law Enforcement. Berdasarkan Florida Statutes 282.318 dan 282.3185, pemerintah negara bagian dan lokal wajib melaporkan insiden ransomware dan insiden keamanan siber level 3 sampai 5 dalam 12 jam sejak ditemukan, dengan laporan tindak lanjut dalam satu minggu setelah remediasi. Halaman ini adalah kanal pelaporan insiden untuk pemerintah; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10.
 
   </details>
-- [Gwinnett County, Georgia](https://www.gwinnettcounty.com/.well-known/security.txt) 📩
+- [Gwinnett County, Georgia](https://www.gwinnettcounty.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1616,7 +1622,7 @@
   - Berkas security.txt menyatakan Testing-Consent: None dan bahwa keberadaannya tidak berarti persetujuan untuk melakukan pengujian keamanan terhadap www.gwinnettcounty.com.
 
   </details>
-- [Hawaii Department of Transportation](https://hidot.hawaii.gov/security-txt/) 📩
+- [Hawaii Department of Transportation](https://hidot.hawaii.gov/security-txt/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1627,7 +1633,7 @@
   - security.txt yang diterbitkan kedaluwarsa pada 2024-12-31 dan hanya mencantumkan kontak email.
 
   </details>
-- [Hocking County, Ohio](https://hocking.oh.gov/.well-known/security.txt) 📩
+- [Hocking County, Ohio](https://hocking.oh.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1638,7 +1644,7 @@
   - security.txt kedaluwarsa pada 2025-05-31 dan hanya mencantumkan kontak email.
 
   </details>
-- [Humble, Texas](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) 📩
+- [Humble, Texas](https://www.cityofhumbletx.gov/report-a-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1648,7 +1654,7 @@
   - Terbuka untuk peneliti internasional. Saluran pelaporan pasif tanpa izin pengujian eksplisit.
 
   </details>
-- [Indiana Office of Technology (IOT) / IN-ISAC](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) 📩
+- [Indiana Office of Technology (IOT) / IN-ISAC](https://www.in.gov/cybersecurity/in-isac/cyber-incident-reporting-law/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1658,7 +1664,7 @@
   - Hukum Indiana mewajibkan entitas sektor publik melaporkan insiden keamanan siber, termasuk eksploitasi kerentanan, ke Indiana Office of Technology melalui formulir pelaporan insidennya. Panduan negara bagian juga mengarahkan county, kotamadya, township, korporasi sekolah dan entitas lokal lain untuk melaporkan insiden seperti ransomware atau kerentanan yang dieksploitasi ke IN-ISAC dalam 48 jam sejak ditemukan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [Iowa Courts](https://www.iowacourts.gov/.well-known/security.txt) 📩
+- [Iowa Courts](https://www.iowacourts.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1669,7 +1675,7 @@
   - security.txt situs cabang yudikatif Iowa mencantumkan it.security@iowacourts.gov yang kedaluwarsa 2040-12-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif.
 
   </details>
-- [Ironwood](https://ironwoodmi.gov/.well-known/security.txt) 📩
+- [Ironwood](https://ironwoodmi.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1680,7 +1686,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ironwoodmi.gov; baca live sebelum memakai.
 
   </details>
-- [Kansas Information Security Office (KISO)](https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting) 📩
+- [Kansas Information Security Office (KISO)](https://www.ebit.ks.gov/divisions/information-security-office-kiso/resources/incident-reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1690,7 +1696,7 @@
   - Kansas Information Security Office menerbitkan halaman pelaporan insiden dengan formulir laporan dan jalur telepon 24/7 (785-296-6069). Berdasarkan KSA 75-7244, entitas publik Kansas wajib melaporkan insiden keamanan siber signifikan dalam 12 jam sejak ditemukan dan kontraktor pemerintah dalam 72 jam (12 jam bila sistem negara bagian terdampak langsung). Halaman ini adalah kanal pelaporan insiden untuk entitas publik dan kontraktor; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10.
 
   </details>
-- [Kent County, Delaware](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) 📩
+- [Kent County, Delaware](https://www.kentcountyde.gov/Site-Footer/Sub-Footer-Links/Responsible-Disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1700,7 +1706,7 @@
   - Halaman ini menyediakan formulir pelaporan kerentanan konten digital.
 
   </details>
-- [Michigan Cyber Command Center (MC3)](https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3) 📩
+- [Michigan Cyber Command Center (MC3)](https://www.michigan.gov/msp/divisions/intel-ops/cyber/mc3) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1711,7 +1717,7 @@
   - MC3 mengoordinasikan respons darurat siber di Michigan dan menerima laporan insiden dari bisnis, organisasi nirlaba, entitas publik, dan infrastruktur kritis di mc3@michigan.gov. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [Mississippi Department of Information Technology Services (ITS)](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) 📩
+- [Mississippi Department of Information Technology Services (ITS)](https://www.its.ms.gov/services/security/Enterprise-Cybersecurity-Incident-Reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1721,7 +1727,7 @@
   - Formulir laporan insiden keamanan siber enterprise; badan negara bagian wajib melapor paling lambat akhir hari kerja berikutnya. Otoritas pemerintahan lokal dapat berpartisipasi secara sukarela.
 
   </details>
-- [New Mexico Department of Information Technology, Office of Cybersecurity](https://www.doit.nm.gov/programs/cybersecurity) 📩
+- [New Mexico Department of Information Technology, Office of Cybersecurity](https://www.doit.nm.gov/programs/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1732,7 +1738,7 @@
   - Kantor Keamanan Siber tingkat negara bagian menyediakan hotline insiden (833-42-CYBER) dan email untuk pelaporan insiden berdasarkan CISO Order 2025-01; badan dan subdivisi politik wajib melaporkan insiden.
 
   </details>
-- [North Carolina statewide VDP standard](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) 📩 🛡️ (parsial)
+- [North Carolina statewide VDP standard](https://it.nc.gov/documents/digital-accessibility-usability-standard/open) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1743,7 +1749,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; standar 2025 mewajibkan tiap agensi negara bagian menjalankan VDP yang tidak menuntut iktikad baik; temukan dan konfirmasi kebijakan pengungkapan agensi target dulu (permission-first)
 
   </details>
-- [North Dakota Information Technology (NDIT) Cybersecurity](https://www.ndit.nd.gov/support/report-cybersecurity-incident) 📩
+- [North Dakota Information Technology (NDIT) Cybersecurity](https://www.ndit.nd.gov/support/report-cybersecurity-incident) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1753,7 +1759,7 @@
   - NDIT menerbitkan halaman pelaporan insiden keamanan siber untuk potensi masalah yang membahayakan sistem, data, atau layanan negara bagian. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [North Riverside Police Department (Illinois)](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) 📩 🛡️ (parsial)
+- [North Riverside Police Department (Illinois)](https://www.northriverside-il.org/932/Security-Vulnerability-Reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1766,7 +1772,7 @@
   - Departemen menyambut penelitian dengan itikad baik dan mengotorisasi pelaporan melalui salurannya, tetapi tidak menyatakan safe harbor hukum.
 
   </details>
-- [Ocean County Board of Social Services](https://ocbssnj.gov/.well-known/security.txt) 📩
+- [Ocean County Board of Social Services](https://ocbssnj.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1777,7 +1783,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt ocbssnj.gov; data layanan sosial sensitif, temuan pasif saja.
 
   </details>
-- [Ohio Department of Job and Family Services](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) 📩
+- [Ohio Department of Job and Family Services](https://sf.jfs.ohio.gov/SecurityVulnerability/s/security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1787,7 +1793,7 @@
   - Formulir laporan kerentanan publik; tidak perlu masuk dan email bersifat opsional. Tidak ada cakupan atau pernyataan safe harbor yang dipublikasikan.
 
   </details>
-- [Oregon Enterprise Information Services, Cyber Security Services SOC](https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx) 📩
+- [Oregon Enterprise Information Services, Cyber Security Services SOC](https://www.oregon.gov/eis/cyber-security-services/Pages/security-operations-center.aspx) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1797,7 +1803,7 @@
   - CSS SOC Oregon menjalankan program respons insiden se-negara bagian dan menerbitkan panduan notifikasi insiden (hotline SOC 503-378-5930). Kanal pelaporan berfokus instansi; tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [Palos Heights Police Department (Illinois)](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) 📩
+- [Palos Heights Police Department (Illinois)](https://palosheights.org/FormCenter/Police-Department-9/Security-Vulnerability-Reporting-103) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1807,7 +1813,7 @@
   - Departemen Kepolisian menyediakan formulir pelaporan kerentanan tetapi halaman tersebut tidak menyatakan ruang lingkup pengujian atau safe harbor.
 
   </details>
-- [Pennsylvania CyberCom (PA CyberCom)](https://www.pa.gov/agencies/psp/programs/pa-cybercom) 📩
+- [Pennsylvania CyberCom (PA CyberCom)](https://www.pa.gov/agencies/psp/programs/pa-cybercom) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1817,7 +1823,7 @@
   - PA CyberCom mendorong bisnis dan instansi pemerintah Pennsylvania untuk melaporkan insiden siber secara sukarela dan mengoordinasikan respons insiden atas permintaan. Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [Pierce](https://piercecolo.gov/.well-known/security.txt) 📩
+- [Pierce](https://piercecolo.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1827,7 +1833,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt piercecolo.gov; baca live sebelum memakai.
 
   </details>
-- [Sonoma County, California](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) 📩
+- [Sonoma County, California](https://sonomacounty.gov/administrative-support-and-fiscal-services/information-systems/divisions/innovation-services-and-special-project/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1837,7 +1843,7 @@
   - Terbuka untuk peneliti internasional. Kanal security.txt (terverifikasi sebagian; konfirmasi live)
 
   </details>
-- [State of California, Department of Technology](https://www.ca.gov/.well-known/security.txt) 📩
+- [State of California, Department of Technology](https://www.ca.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1849,7 +1855,7 @@
   - security.txt di portal negara bagian mencantumkan kontak situs CA.gov dan mengarah ke indeks kebijakan SIMM 5300; VDP aktif negara bagian dihosting di Bugcrowd, jadi hanya kanal kontak resmi ini yang dicatat.
 
   </details>
-- [State of Iowa](https://iowa.gov/.well-known/security.txt) 📩
+- [State of Iowa](https://iowa.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1861,7 +1867,7 @@
   - security.txt kedaluwarsa pada 2025-12-10. Berkas ini mencantumkan email SOC dan formulir web sebagai kontak.
 
   </details>
-- [State of Rhode Island (RI.gov security.txt)](https://health.ri.gov/.well-known/security.txt) 📩
+- [State of Rhode Island (RI.gov security.txt)](https://health.ri.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1873,7 +1879,7 @@
   - security.txt di situs Departemen Kesehatan Rhode Island mengarah ke halaman kontak ETSS tingkat negara bagian dan pencarian kebijakan RI.gov.
 
   </details>
-- [Stutsman County](https://stutsmancounty.gov/.well-known/security.txt) 📩
+- [Stutsman County](https://stutsmancounty.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1883,7 +1889,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt stutsmancounty.gov; baca Contact/Expires/Policy live sebelum memakai.
 
   </details>
-- [Texas Comptroller of Public Accounts](https://comptroller.texas.gov/about/policies/security.php) 📩
+- [Texas Comptroller of Public Accounts](https://comptroller.texas.gov/about/policies/security.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1894,7 +1900,7 @@
   - Halaman ini menyediakan saluran email untuk laporan kerentanan tetapi tidak menerbitkan ruang lingkup pengujian atau pernyataan otorisasi.
 
   </details>
-- [Texas Department of Information Resources (DIR)](https://dir.texas.gov/information-security/cybersecurity-incident-management-and-reporting) 📩
+- [Texas Department of Information Resources (DIR)](https://dir.texas.gov/information-security/cybersecurity-incident-management-and-reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1904,7 +1910,7 @@
   - Texas Department of Information Resources menerbitkan panduan manajemen dan pelaporan insiden keamanan siber untuk lembaga negara bagian Texas, institusi pendidikan tinggi, pemerintah lokal, dan distrik sekolah. Lembaga negara bagian melaporkan insiden mendesak melalui portal SPECTRIM, sebaiknya dalam 24 jam; sejak 1 September 2023 pemerintah lokal wajib melaporkan insiden keamanan ke DIR dalam 48 jam sejak ditemukan melalui formulir web aman Archer Engage, dan distrik sekolah melaporkan berdasarkan Education Code section 11.175. Halaman ini adalah kanal pelaporan insiden untuk entitas publik Texas; halaman ini tidak mengundang pengujian kerentanan publik dan tidak menerbitkan janji safe harbor atau janji untuk tidak menempuh tindakan hukum. Halaman dibaca pada 2026-12-10.
 
   </details>
-- [Town of Apex, North Carolina](https://apexnc.gov/.well-known/security.txt) 📩
+- [Town of Apex, North Carolina](https://apexnc.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1915,7 +1921,7 @@
   - security.txt mencantumkan email staf Town sebagai kontak keamanan; tidak ada kebijakan publik atau aturan pengujian yang tertaut.
 
   </details>
-- [Town of Coosada, Alabama](https://coosadaal.gov/.well-known/security.txt) 📩
+- [Town of Coosada, Alabama](https://coosadaal.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1926,7 +1932,7 @@
   - security.txt memuat kebijakan keamanan singkat: laporkan kerentanan ke technical@coosadaal.gov dan beri waktu hingga 7 hari kerja untuk respons awal; tidak ada izin pengujian atau janji safe harbor, jadi ini hanya kanal temuan pasif.
 
   </details>
-- [Town of Dagsboro, Delaware](https://dagsboro.delaware.gov/.well-known/security.txt) 📩
+- [Town of Dagsboro, Delaware](https://dagsboro.delaware.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1937,7 +1943,7 @@
   - security.txt mengarah ke formulir pengungkapan bertanggung jawab Negara Bagian Delaware.
 
   </details>
-- [Town of Georgetown, Delaware](https://www.georgetowndel.com/vulnerability-disclosure-reporting.htm) 📩
+- [Town of Georgetown, Delaware](https://www.georgetowndel.com/vulnerability-disclosure-reporting.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1948,7 +1954,7 @@
   - Kota meminta pelapor untuk tidak membagikan atau mempublikasikan kerentanan yang ditemukan.
 
   </details>
-- [Town of Islip](https://islipny.gov/.well-known/security.txt) 📩
+- [Town of Islip](https://islipny.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1958,7 +1964,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; security.txt islipny.gov; baca live sebelum memakai.
 
   </details>
-- [Town of Ledyard, Connecticut](https://www.ledyardct.gov/.well-known/security.txt) 📩
+- [Town of Ledyard, Connecticut](https://www.ledyardct.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1969,7 +1975,7 @@
   - security.txt mencantumkan dua kontak staf kota kecil (justind@ledyardct.gov dan kirkl@ledyardct.gov) yang kedaluwarsa 2029-03-31; tidak ada halaman kebijakan publik dan tidak ada izin pengujian, jadi ini hanya kanal temuan pasif.
 
   </details>
-- [TxDMV](https://www.txdmv.gov/about-us) 📩
+- [TxDMV](https://www.txdmv.gov/about-us) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1979,7 +1985,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; buka halaman resmi di browser untuk mendapatkan email Security Office.
 
   </details>
-- [Utah Cyber Center](https://cybercenter.utah.gov/Report-a-Breach) 📩
+- [Utah Cyber Center](https://cybercenter.utah.gov/Report-a-Breach) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1989,7 +1995,7 @@
   - Formulir notifikasi pelanggaran data untuk entitas pemerintah Utah, lembaga pendidikan lokal dan entitas non-pemerintah; penyelesaian formulir memenuhi kewajiban notifikasi ke Jaksa Agung dan Cyber Center.
 
   </details>
-- [Village of Ada, Ohio](https://adaoh.gov/.well-known/security.txt) 📩
+- [Village of Ada, Ohio](https://adaoh.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2000,7 +2006,7 @@
   - security.txt bertanda tangan PGP mencantumkan kontak keamanan penyedia situs desa, Muni-Link; tidak ada halaman kebijakan publik.
 
   </details>
-- [Washington Secretary of State](https://sos.wa.gov/.well-known/security.txt) 📩
+- [Washington Secretary of State](https://sos.wa.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2011,7 +2017,7 @@
   - Berkas security.txt mencantumkan kontak keamanan dan tanggal kedaluwarsa tanpa halaman kebijakan.
 
   </details>
-- [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) 📩
+- [Washington Technology Solutions (WaTech) Office of Cybersecurity](https://watech.wa.gov/ocs-state-agency-resources) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2022,7 +2028,7 @@
   - Office of Cybersecurity WaTech menerbitkan kontak pelaporan insiden siber instansi negara bagian (SOC@watech.wa.gov, security@watech.wa.gov). Tidak ada undangan pengujian publik atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) 📩
+- [Wisconsin Lottery](https://wilottery.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2034,7 +2040,7 @@
   - Berkas security.txt memberikan kontak pengembangan dan halaman kontak Lotere; tidak ada kebijakan pengungkapan yang dirujuk.
 
   </details>
-- [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) 📩
+- [Zero Waste Sonoma](https://zerowastesonoma.gov/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2047,7 +2053,7 @@
 
 ## Perusahaan & platform (193)
 
-- [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) 🛡️ 🏆
+- [4leggedIT](https://www.4leggedit.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2072,7 +2078,7 @@
 
   </details>
 
-- [Achieva Credit Union](https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf) 🛡️
+- [Achieva Credit Union](https://www.achievacu.com/PDFs/AchievaCU-Vulnerability-Disclosure-Policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2127,7 +2133,7 @@
 
   </details>
 
-- [ALSCO](https://alscotoday.com/go/bug) 💰
+- [ALSCO](https://alscotoday.com/go/bug) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2149,7 +2155,7 @@
 
   </details>
 
-- [AmTrust Financial Services](https://www.amtrustfinancial.com/CMSPages/GetFile.aspx?guid=959245bc-4e7b-8403-79f6468ec672) 🛡️ 🏆
+- [AmTrust Financial Services](https://www.amtrustfinancial.com/CMSPages/GetFile.aspx?guid=959245bc-4e7b-8403-79f6468ec672) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2209,7 +2215,7 @@
 
   </details>
 
-- [Artsy](https://www.artsy.net/security) 💰
+- [Artsy](https://www.artsy.net/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2243,7 +2249,7 @@
 
   </details>
 
-- [Automox](https://www.automox.com/security/responsible-disclosure) 💰
+- [Automox](https://www.automox.com/security/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2300,7 +2306,7 @@
 
   </details>
 
-- [Backblaze](https://www.backblaze.com/security.html) 💰
+- [Backblaze](https://www.backblaze.com/security.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2397,7 +2403,7 @@
 
   </details>
 
-- [Bentley](https://www.bentley.com/legal/bug-bounty-report/) 💰
+- [Bentley](https://www.bentley.com/legal/bug-bounty-report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2440,7 +2446,7 @@
 
   </details>
 
-- [Bitgo](https://www.bitgo.com/bug-bounty) 💰
+- [Bitgo](https://www.bitgo.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2452,7 +2458,7 @@
 
   </details>
 
-- [Bitpay](https://support.bitpay.com/hc/en-us/articles/204229369-Does-BitPay-have-a-bug-bounty-program-) 💰
+- [Bitpay](https://support.bitpay.com/hc/en-us/articles/204229369-Does-BitPay-have-a-bug-bounty-program-) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2475,7 +2481,7 @@
 
   </details>
 
-- [Blackboard](https://www.blackboard.com/trust-center/submit-a-vulnerability) 🛡️ 🏆
+- [Blackboard](https://www.blackboard.com/trust-center/submit-a-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2577,7 +2583,7 @@
 
   </details>
 
-- [Boeing](https://www.boeing.com/vulnerabilitydisclosure) 🛡️ 🏆
+- [Boeing](https://www.boeing.com/vulnerabilitydisclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2591,7 +2597,7 @@
 
   </details>
 
-- [Booksy](https://booksy.com/es-gb/p/security) 🛡️ 🏆 (parsial)
+- [Booksy](https://booksy.com/es-gb/p/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2605,7 +2611,7 @@
 
   </details>
 
-- [Bose](https://www.bose.com/legal/product-security-vulnerability-response) 💰
+- [Bose](https://www.bose.com/legal/product-security-vulnerability-response) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2639,7 +2645,7 @@
 
   </details>
 
-- [CareEvolution](https://careevolution.com/trust/security-research/) 💰
+- [CareEvolution](https://careevolution.com/trust/security-research/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2730,7 +2736,7 @@
 
   </details>
 
-- [City-Data.com](http://www.city-data.com/bug-bounty.html) 💰
+- [City-Data.com](http://www.city-data.com/bug-bounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2829,7 +2835,7 @@
 
   </details>
 
-- [CourseWise](https://coursewise.pages.dev/legal/responsible-disclosure/) 🛡️ 🏆 ✉️ 🎁
+- [CourseWise](https://coursewise.pages.dev/legal/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2888,7 +2894,7 @@
 
   </details>
 
-- [CVS Health](https://www.cvshealth.com/vulnerability-disclosure-program) 🛡️ (parsial)
+- [CVS Health](https://www.cvshealth.com/vulnerability-disclosure-program) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2923,7 +2929,7 @@
 
   </details>
 
-- [Definity Inc.](https://definityinc.com/bug-bounty-program/) 💰 🏆
+- [Definity Inc.](https://definityinc.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2961,7 +2967,7 @@
 
   </details>
 
-- [Dentrix](https://www.dentrix.com/security.txt) 💰
+- [Dentrix](https://www.dentrix.com/security.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3071,7 +3077,7 @@
 
   </details>
 
-- [Electronic Frontier Foundation](https://www.eff.org/security) 🎁
+- [Electronic Frontier Foundation](https://www.eff.org/security) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3093,7 +3099,7 @@
 
   </details>
 
-- [Eligible](https://eligible.com/responsible_disclosure_program) 💰
+- [Eligible](https://eligible.com/responsible_disclosure_program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3116,7 +3122,7 @@
 
   </details>
 
-- [Fair](https://www.fair.com/bug-bounty) 💰
+- [Fair](https://www.fair.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3269,7 +3275,7 @@
 
   </details>
 
-- [GIVE→ALIGN](https://www.givealign.com/security/vdp) 🛡️ 🏆
+- [GIVE→ALIGN](https://www.givealign.com/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3284,7 +3290,7 @@
 
   </details>
 
-- [Guardian Life](https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt) 🛡️ 🏅
+- [Guardian Life](https://www.guardianlife.com/.well-known/security-vulnerability-reporting-process.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3408,7 +3414,7 @@
 
   </details>
 
-- [Instructure / Canvas](https://www.instructure.com/trust-center/vulnerability-disclosure) 💰
+- [Instructure / Canvas](https://www.instructure.com/trust-center/vulnerability-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3520,7 +3526,7 @@
 
   </details>
 
-- [LMCU - Lake Michigan Credit Union](https://www.lmcu.org/learn/security-center/responsible-disclosure/) 🛡️ 📊 (parsial)
+- [LMCU - Lake Michigan Credit Union](https://www.lmcu.org/learn/security-center/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="papan peringkat"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3533,7 +3539,7 @@
 
   </details>
 
-- [Lyft](https://www.lyft.com/security) 💰
+- [Lyft](https://www.lyft.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3544,7 +3550,7 @@
 
   </details>
 
-- [Mayo Clinic](https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure) 🛡️ (parsial)
+- [Mayo Clinic](https://www.mayoclinic.org/about-this-site/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3700,7 +3706,7 @@
 
   </details>
 
-- [Offensive Security](https://www.offensive-security.com/bug-bounty-program/) 💰
+- [Offensive Security](https://www.offensive-security.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3779,7 +3785,7 @@
 
   </details>
 
-- [PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy](https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html) 🛡️
+- [PG&E (Pacific Gas and Electric Company) Vulnerability Disclosure Policy](https://www.pge.com/en/about/company-information/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3792,7 +3798,7 @@
 
   </details>
 
-- [PJM Interconnection Vulnerability Disclosure Policy](https://www.pjm.com/VDP/securityVDP-policy.pdf) 🛡️
+- [PJM Interconnection Vulnerability Disclosure Policy](https://www.pjm.com/VDP/securityVDP-policy.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3816,7 +3822,7 @@
 
   </details>
 
-- [Qualcomm](https://www.qualcomm.com/company/product-security/report-a-bug) 💰 🏆
+- [Qualcomm](https://www.qualcomm.com/company/product-security/report-a-bug) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3874,7 +3880,7 @@
 
   </details>
 
-- [Rogue Credit Union](https://www.roguecu.org/.well-known/security.txt) 🛡️ 🏆
+- [Rogue Credit Union](https://www.roguecu.org/.well-known/security.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3899,7 +3905,7 @@
 
   </details>
 
-- [Seenra](https://seenra.com/trust) 🛡️ 🏆 🎁
+- [Seenra](https://seenra.com/trust) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3936,7 +3942,7 @@
 
   </details>
 
-- [SkillMonster](https://skillmonster.us/security) 🏆
+- [SkillMonster](https://skillmonster.us/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3971,7 +3977,7 @@
 
   </details>
 
-- [Spokeo](https://www.spokeo.com/bug-bounty) 💰
+- [Spokeo](https://www.spokeo.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3983,7 +3989,7 @@
 
   </details>
 
-- [SproutReady](https://www.sproutready.org/trust/vulnerability-disclosure) 🛡️ (parsial)
+- [SproutReady](https://www.sproutready.org/trust/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4129,7 +4135,7 @@
 
   </details>
 
-- [Ubiquiti](https://ui.com/security/) 💰
+- [Ubiquiti](https://ui.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4163,7 +4169,7 @@
 
   </details>
 
-- [Wagwalking](https://wagwalking.com/responsible-disclosure) 💰 🎁
+- [Wagwalking](https://wagwalking.com/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4224,7 +4230,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CAVA](https://cava.com/.well-known/security.txt) 📩
+- [CAVA](https://cava.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4234,7 +4240,7 @@
   - CAVA hanya menerbitkan security.txt yang mencantumkan cybersecurity@cava.com sebagai kontak keamanannya dalam bahasa Inggris, tanpa teks kebijakan pengungkapan atau tawaran imbalan.
 
   </details>
-- [ElementK12](https://www.elementk12.com/security) 📩
+- [ElementK12](https://www.elementk12.com/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4248,7 +4254,7 @@
 
 ## Universitas & institusi (23)
 
-- [CHRR at The Ohio State University](https://chrr.osu.edu/software/vulnerability-disclosure-policy) 🛡️ (parsial)
+- [CHRR at The Ohio State University](https://chrr.osu.edu/software/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4262,7 +4268,7 @@
 
   </details>
 
-- [Drexel University](https://drexel.edu/it/security/services-processes/bug-bounty/) 🏆 ✉️
+- [Drexel University](https://drexel.edu/it/security/services-processes/bug-bounty/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4275,7 +4281,7 @@
 
   </details>
 
-- [Harvard University](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) ✉️
+- [Harvard University](https://huit.harvard.edu/responsible-vulnerability-reporting-standards#inscope) <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4287,7 +4293,7 @@
 
   </details>
 
-- [Indiana University](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) 🛡️ 🏅
+- [Indiana University](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4302,7 +4308,7 @@
 
   </details>
 
-- [Library of Congress](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) 🛡️
+- [Library of Congress](https://www.loc.gov/legal/security-copyright-and-privacy/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4315,7 +4321,7 @@
 
   </details>
 
-- [Massachusetts Institute of Technology](https://bounty.mit.edu/) 💰
+- [Massachusetts Institute of Technology](https://bounty.mit.edu/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4337,7 +4343,7 @@
 
   </details>
 
-- [Smithsonian Institution](https://www.si.edu/vulnerability-disclosure-policy) 🛡️
+- [Smithsonian Institution](https://www.si.edu/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4363,7 +4369,7 @@
 
   </details>
 
-- [University of Illinois](https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/) 🏅
+- [University of Illinois](https://www.techservices.illinois.edu/cybersecurity/cybersecurity-vulnerability-disclosure/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4376,7 +4382,7 @@
 
   </details>
 
-- [University of Nebraska Vulnerability Disclosure Program](https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/) 🛡️ 🏆 🎁
+- [University of Nebraska Vulnerability Disclosure Program](https://nebraska.edu/offices/information-technology-services/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4390,7 +4396,7 @@
 
   </details>
 
-- [University of Virginia](https://security.virginia.edu/responsible-disclosure) 🔒 Pengujian memerlukan pemberitahuan email sebelumnya dan persetujuan tertulis dari Keamanan Informasi UVA; pengujian tanpa izin dianggap pengungkapan yang tidak bertanggung jawab.
+- [University of Virginia](https://security.virginia.edu/responsible-disclosure) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pengujian memerlukan pemberitahuan email sebelumnya dan persetujuan tertulis dari Keamanan Informasi UVA; pengujian tanpa izin dianggap pengungkapan yang tidak bertanggung jawab.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4407,7 +4413,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Duke University](https://security.duke.edu/policies/responsible-disclosure/) 📩
+- [Duke University](https://security.duke.edu/policies/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4416,7 +4422,7 @@
   - Izin tertulis wajib untuk scanning.
 
   </details>
-- [Eastern Illinois University](https://www.eiu.edu/.well-known/security.txt) 📩
+- [Eastern Illinois University](https://www.eiu.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4427,7 +4433,7 @@
   - Berkas security.txt mencantumkan alamat kontak keamanan tanpa halaman kebijakan.
 
   </details>
-- [Georgia Tech](https://policylibrary.gatech.edu/book/export/html/1939) 📩
+- [Georgia Tech](https://policylibrary.gatech.edu/book/export/html/1939) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4436,7 +4442,7 @@
   - Izin dulu; tanpa pengakuan dijanjikan.
 
   </details>
-- [Sam Houston State University](https://www.shsu.edu/.well-known/security.txt) 📩
+- [Sam Houston State University](https://www.shsu.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4448,7 +4454,7 @@
   - Berkas security.txt mengarah ke halaman pelaporan insiden keamanan TI.
 
   </details>
-- [Stanford University](https://uit.stanford.edu/security/vulnerability-disclosure) 📩 🛡️ (parsial) 🔒 Izin tertulis dari pemilik sistem dan jaringan diperlukan sebelum memindai sistem Stanford secara aktif.
+- [Stanford University](https://uit.stanford.edu/security/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Izin tertulis dari pemilik sistem dan jaringan diperlukan sebelum memindai sistem Stanford secara aktif.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4462,7 +4468,7 @@
   - Halaman menyatakan Program Pengungkapan Kerentanan bukan undangan untuk memindai jaringan atau sistem Stanford. Safe harbor berlaku untuk riset yang dilakukan sesuai ketentuan program.
 
   </details>
-- [Texas State University](https://www.txstate.edu/.well-known/security.txt) 📩
+- [Texas State University](https://www.txstate.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4474,7 +4480,7 @@
   - Berkas security.txt mengarah ke halaman insiden keamanan informasi universitas.
 
   </details>
-- [University of California, Santa Cruz](https://www.ucsc.edu/.well-known/security.txt) 📩
+- [University of California, Santa Cruz](https://www.ucsc.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4485,7 +4491,7 @@
   - Berkas security.txt mencantumkan tiga alamat kontak UCSC (raknight@ucsc.edu, jchafin@ucsc.edu, ttran34@ucsc.edu) tanpa halaman kebijakan.
 
   </details>
-- [University of Minnesota](https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities) 📩 🔒 Kewajiban pelaporan hanya berlaku bagi anggota komunitas Universitas; halaman menyatakan "does not apply to external parties." Pemindaian otomatis tidak diizinkan.
+- [University of Minnesota](https://it.umn.edu/services-technologies/resources/report-system-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Kewajiban pelaporan hanya berlaku bagi anggota komunitas Universitas; halaman menyatakan "does not apply to external parties." Pemindaian otomatis tidak diizinkan.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4496,7 +4502,7 @@
   - UMN meminta anggota komunitas melaporkan kerentanan ke Keamanan Informasi Universitas dan tidak mengungkapkannya secara publik atau mengakses data melebihi yang diperlukan untuk menunjukkan masalah. Peringatannya: "does not authorize automated scans of the University network. If unsanctioned scans are detected, they will be investigated and may be subject to limitation or termination of user privileges, appropriate disciplinary action, and/or legal action." Tidak ada jaminan safe harbor.
 
   </details>
-- [University of Pennsylvania](https://isc.upenn.edu/security/bounties) 📩
+- [University of Pennsylvania](https://isc.upenn.edu/security/bounties) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4507,7 +4513,7 @@
   - Penn secara eksplisit melarang pengujian: "The University of Pennsylvania does not permit unauthorized analysis or testing of its systems for security vulnerabilities." Laporan pihak ketiga tetap diterima melalui email di security@isc.upenn.edu. Juga tercatat di dnt.json.
 
   </details>
-- [UNLV](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) 📩
+- [UNLV](http://it.unlv.edu/cybersecurity/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4516,7 +4522,7 @@
   - ⚠️ Pengujian dilarang; hanya temuan pasif/insidental; pemindaian aktif atau pentest dilarang.
 
   </details>
-- [UT Austin](https://security.utexas.edu/hall-of-fame) 📩 🏆
+- [UT Austin](https://security.utexas.edu/hall-of-fame) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 

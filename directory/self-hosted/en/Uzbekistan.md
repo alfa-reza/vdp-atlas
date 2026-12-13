@@ -4,8 +4,14 @@
 
 **6 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (10)](#companies--platforms-10)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)](https://cbu.uz/en/cert/about/) 📩
+- [CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)](https://cbu.uz/en/cert/about/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -25,7 +31,7 @@
   - CERT-CBU was founded in July 2021 under the Central Bank of Uzbekistan to handle cybersecurity for payment system operators, credit and payment organizations. UZCERT's official Q&A lists its report form at cert.cbu.uz/report and phone +998 (71) 232-10-13; the report form could not be opened from this network (connection reset), so safe harbor is unknown. The Central Bank page gives the CERT phone 71-212-60-88.
 
   </details>
-- [UZCERT](https://uzcert.uz/) 📩
+- [UZCERT](https://uzcert.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -38,7 +44,7 @@
 
 ## Companies & platforms (10)
 
-- [Birinchi Shop](https://birinchishop.uz/en/vulnerability-disclosure) 🛡️
+- [Birinchi Shop](https://birinchishop.uz/en/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -51,7 +57,7 @@
 
   </details>
 
-- [cdCTF.uz](https://www.cdctf.uz/security) 🛡️
+- [cdCTF.uz](https://www.cdctf.uz/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -64,7 +70,7 @@
 
   </details>
 
-- [EYWA Responsible Disclosure Policy (Alcyone Technologies)](https://eywa.uz/legal/responsible-disclosure) 🛡️ ✉️ 🏅
+- [EYWA Responsible Disclosure Policy (Alcyone Technologies)](https://eywa.uz/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -106,7 +112,7 @@
 
   </details>
 
-- [Turan Security (TuranSec) CNA Vulnerability Disclosure Policy](https://cve.turansec.uz/disclosure) 📌 🏅
+- [Turan Security (TuranSec) CNA Vulnerability Disclosure Policy](https://cve.turansec.uz/disclosure) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -124,7 +130,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Beeline Uzbekistan (LLC Unitel)](https://beeline.uz/) 📩
+- [Beeline Uzbekistan (LLC Unitel)](https://beeline.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -136,7 +142,7 @@
   - LLC Unitel publishes an RFC 9116 security.txt for beeline.uz with the contact cybersecurity@beeline.uz and preferred languages ru, uz and en. No separate policy page, reward or recognition scheme is published.
 
   </details>
-- [Clary](https://clary.uz/) 📩 💰
+- [Clary](https://clary.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -149,7 +155,7 @@
   - Short notice only: security reports to clarysupport@gmail.com or Telegram. No scope, rules or safe-harbor wording are published.
 
   </details>
-- [Cybernode LLC](https://cybernode.uz/) 📩 🏆
+- [Cybernode LLC](https://cybernode.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -165,7 +171,7 @@
   - Policy page renders only with JavaScript and could not be read; security.txt itself lists policy, PGP key and hall of fame.
 
   </details>
-- [Payme](https://payme.uz/) 📩
+- [Payme](https://payme.uz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

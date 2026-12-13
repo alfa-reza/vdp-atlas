@@ -4,12 +4,18 @@
 
 **3 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (4)](#perusahaan--platform-4)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
-- [Azercosmos](https://azercosmos.az/) 🛡️
+- [Azercosmos](https://azercosmos.az/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -30,7 +36,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT.GOV.AZ](https://cert.gov.az) 📩
+- [CERT.GOV.AZ](https://cert.gov.az) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -43,7 +49,7 @@
 
 ## Perusahaan & platform (4)
 
-- [CyberStar](https://cyberstar.az/) 🛡️ 🏅
+- [CyberStar](https://cyberstar.az/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -59,7 +65,7 @@
 
   </details>
 
-- [Təndir](https://tendir.fun/) 🛡️
+- [Təndir](https://tendir.fun/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -80,7 +86,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Azercell CSIRT (Telecom CERT)](https://www.azercell.com/en/about-us/rfc2350.html) 📩
+- [Azercell CSIRT (Telecom CERT)](https://www.azercell.com/en/about-us/rfc2350.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -91,7 +97,7 @@
   - Telecom CERT Azercell, anggota FIRST sejak 2026, menerbitkan deskripsi RFC 2350. Laporan insiden dikirim ke incident@azercell.com; cert@azercell.com adalah alamat kolaborasi umum, dengan dukungan PGP.
 
   </details>
-- [Azərlotereya (Misli.az)](https://www.misli.az/) 📩
+- [Azərlotereya (Misli.az)](https://www.misli.az/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

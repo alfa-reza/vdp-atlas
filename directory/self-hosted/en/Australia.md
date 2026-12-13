@@ -4,12 +4,18 @@
 
 **39 active VDPs/bounties** · **23 passive channels** · [National government (6)](#national-government-6) · [Subnational governments (16)](#subnational-governments-16) · [Companies & platforms (34)](#companies--platforms-34) · [Universities & institutions (6)](#universities--institutions-6)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (6)
 
-- [Department of Health, Disability and Ageing](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) 🛡️ 🏅 (partial)
+- [Department of Health, Disability and Ageing](https://www.health.gov.au/using-our-websites/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -22,7 +28,7 @@
 
   </details>
 
-- [Department of Home Affairs (Australia)](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/vulnerability-disclosure-program) 🏅
+- [Department of Home Affairs (Australia)](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/vulnerability-disclosure-program) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -41,7 +47,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ASD/ACSC](https://www.cyber.gov.au/report-a-vulnerability) 📩
+- [ASD/ACSC](https://www.cyber.gov.au/report-a-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -52,7 +58,7 @@
   - Formal CVD intake: ASD's ACSC accepts reports of not-yet-public vulnerabilities (high-impact, critical-infrastructure, and major business/government systems) through a secure reporting process and coordinates disclosure with vendors; no safe harbor, testing scope, or public credit promised on the program page.
 
   </details>
-- [Australian Securities and Investments Commission (ASIC)](https://www.asic.gov.au/about-asic/dealing-with-asic/vulnerability-disclosure-program) 📩 🏅
+- [Australian Securities and Investments Commission (ASIC)](https://www.asic.gov.au/about-asic/dealing-with-asic/vulnerability-disclosure-program) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -65,7 +71,7 @@
   - ASIC's Vulnerability Disclosure Program accepts reports by email at vulnerability.disclosures@asic.gov.au. No compensation is offered; ASIC publishes reporter names or aliases on request. Scope includes asic.gov.au, moneysmart.gov.au and other ASIC services.
 
   </details>
-- [Department of the Treasury (Australia)](https://treasury.gov.au/.well-known/security.txt) 📩
+- [Department of the Treasury (Australia)](https://treasury.gov.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -76,7 +82,7 @@
   - Australian Government Treasury security.txt gives itsecurity@treasury.gov.au as the contact. The Expires date (2026-06-30) had passed at the time of research, so the contact may be stale.
 
   </details>
-- [Services Australia (myGov, Centrelink, Medicare, Child Support)](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) 📩 🏅 🔒 The policy does not allow testing of Services Australia systems. Potential risks are to be reported by email without testing or trying to access systems.
+- [Services Australia (myGov, Centrelink, Medicare, Child Support)](https://www.servicesaustralia.gov.au/report-cyber-security-system-risk?context=64107) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The policy does not allow testing of Services Australia systems. Potential risks are to be reported by email without testing or trying to access systems.
   <details>
   <summary>Additional information</summary>
 
@@ -91,7 +97,7 @@
 
 ## Subnational governments (16)
 
-- [ACT Government VDP](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) 🏆
+- [ACT Government VDP](https://www.act.gov.au/directorates-and-agencies/digital-canberra/report-a-system-security-vulnerability) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -103,7 +109,7 @@
 
   </details>
 
-- [CEnet Limited](https://cenet.catholic.edu.au/vulnerabilitydisclosure) 🏆
+- [CEnet Limited](https://cenet.catholic.edu.au/vulnerabilitydisclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -115,7 +121,7 @@
 
   </details>
 
-- [City of Stirling](https://www.stirling.wa.gov.au/privacy) 🏅
+- [City of Stirling](https://www.stirling.wa.gov.au/privacy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -141,7 +147,7 @@
 
   </details>
 
-- [NSW Department of Customer Service Vulnerability Disclosure Program Pilot](https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program) 🏆 🔒 Pilot scope limited to DCS domains listed in the submission form target section; do not access, change or delete data that is not yours; avoid testing that could impact services or users such as spamming or DDoS
+- [NSW Department of Customer Service Vulnerability Disclosure Program Pilot](https://www.nsw.gov.au/departments-and-agencies/customer-service/vulnerability-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Pilot scope limited to DCS domains listed in the submission form target section; do not access, change or delete data that is not yours; avoid testing that could impact services or users such as spamming or DDoS
   <details>
   <summary>Additional information</summary>
 
@@ -165,7 +171,7 @@
 
   </details>
 
-- [QUT - Queensland University of Technology](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) 🛡️ 🏆
+- [QUT - Queensland University of Technology](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -180,7 +186,7 @@
 
   </details>
 
-- [Service NSW](https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures) 🏅
+- [Service NSW](https://www.service.nsw.gov.au/about-us/contact-us/vulnerability-disclosures) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -205,7 +211,7 @@
 
   </details>
 
-- [Tasmania Department of Education](https://tracshelp.tasc.tas.gov.au/security/) 🛡️
+- [Tasmania Department of Education](https://tracshelp.tasc.tas.gov.au/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -218,7 +224,7 @@
 
   </details>
 
-- [University of Melbourne](https://www.unimelb.edu.au/cybersecurity/report/vdp) 🏆
+- [University of Melbourne](https://www.unimelb.edu.au/cybersecurity/report/vdp) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -230,7 +236,7 @@
 
   </details>
 
-- [Victoria API Platform](https://www.developer.vic.gov.au/policy) 🏅
+- [Victoria API Platform](https://www.developer.vic.gov.au/policy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -242,7 +248,7 @@
 
   </details>
 
-- [Western Australia - CITS](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) 🏅
+- [Western Australia - CITS](https://www.cits.wa.gov.au/department/publications/publication/cits-vulnerability-disclosure-policy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -254,7 +260,7 @@
 
   </details>
 
-- [Western Australia - DTMI Transport](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) 🏅
+- [Western Australia - DTMI Transport](https://www.transport.wa.gov.au/about-us/legal-information/vulnerability-disclosure-statement) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -271,7 +277,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [City of Bendigo (Greater Bendigo City Council)](https://www.bendigo.vic.gov.au) 📩
+- [City of Bendigo (Greater Bendigo City Council)](https://www.bendigo.vic.gov.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -283,7 +289,7 @@
   - security.txt publishes a vulnerability-reporting email address for the council. No policy page, scope or safe-harbour statement is published.
 
   </details>
-- [Lake Macquarie City Council](https://security.lakemac.com.au) 📩
+- [Lake Macquarie City Council](https://security.lakemac.com.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -322,7 +328,7 @@
 
   </details>
 
-- [Aussie Broadband](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) 🛡️ 🏆
+- [Aussie Broadband](https://www.aussiebroadband.com.au/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -336,7 +342,7 @@
 
   </details>
 
-- [Australia Post](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) 🛡️ 🏆
+- [Australia Post](https://auspost.com.au/about-us/about-our-site/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -362,7 +368,7 @@
 
   </details>
 
-- [Bendigo Bank](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) 🛡️ 🏆 (partial)
+- [Bendigo Bank](https://www.bendigobank.com.au/security/ben-protect/responsible-disclosure/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -376,7 +382,7 @@
 
   </details>
 
-- [Bupa Australia](https://www.bupa.com.au/help/privacy-and-security-trust-centre) 🏆
+- [Bupa Australia](https://www.bupa.com.au/help/privacy-and-security-trust-centre) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -388,7 +394,7 @@
 
   </details>
 
-- [Commonwealth Bank of Australia (CommBank)](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) 🏅
+- [Commonwealth Bank of Australia (CommBank)](https://www.commbank.com.au/support/security/vulnerability-disclosure-program.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -402,7 +408,7 @@
 
   </details>
 
-- [Digital Surge](https://www.digitalsurge.com.au/bug-bounty/) 💰 🛡️ 🏅
+- [Digital Surge](https://www.digitalsurge.com.au/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -443,7 +449,7 @@
 
   </details>
 
-- [Frollo](https://frollo.com.au/vulnerability-disclosures/) 🏆
+- [Frollo](https://frollo.com.au/vulnerability-disclosures/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -466,7 +472,7 @@
 
   </details>
 
-- [Heidi Health](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) 🛡️
+- [Heidi Health](https://www.heidihealth.com/en-my/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -491,7 +497,7 @@
 
   </details>
 
-- [OpenBook Clinical](https://www.openbookclinical.com.au/security/vulnerability-disclosure) 🛡️ 🏆
+- [OpenBook Clinical](https://www.openbookclinical.com.au/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -516,7 +522,7 @@
 
   </details>
 
-- [Shell Energy Powershop](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) 🏅
+- [Shell Energy Powershop](https://www.powershop.com.au/privacy-policy/powershop-responsible-disclosure-policy) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -540,7 +546,7 @@
 
   </details>
 
-- [Victorian Chamber of Commerce and Industry / VCCI](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) 🏆
+- [Victorian Chamber of Commerce and Industry / VCCI](https://www.victorianchamber.com.au/legal/trust/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -552,7 +558,7 @@
 
   </details>
 
-- [Volkis](https://www.volkis.com.au/vulnerability-disclosure/) 💰 🏆 🎁
+- [Volkis](https://www.volkis.com.au/vulnerability-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -575,7 +581,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Airtasker](https://www.airtasker.com) 📩
+- [Airtasker](https://www.airtasker.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -587,7 +593,7 @@
   - security.txt publishes a security contact address. Its Expires field is in the past, so the file may be stale.
 
   </details>
-- [Athena Home Loans](https://www.athena.com.au) 📩
+- [Athena Home Loans](https://www.athena.com.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -600,7 +606,7 @@
   - security.txt lists a security email address and PGP key; no policy page is published.
 
   </details>
-- [Australian Broadcasting Corporation (ABC)](https://www.abc.net.au) 📩
+- [Australian Broadcasting Corporation (ABC)](https://www.abc.net.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -612,7 +618,7 @@
   - security.txt names a security contact and a Responsible Disclosure Guideline. The guideline page was behind a bot challenge when checked, so its terms could not be read.
 
   </details>
-- [Cricket Australia](https://www.cricket.com.au/vulnerability-disclosure-program) 📩 🏆
+- [Cricket Australia](https://www.cricket.com.au/vulnerability-disclosure-program) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -622,7 +628,7 @@
   - ⚠️ Testing prohibited; passive/incidental findings only. Public acknowledgement register (38 names, international researchers proven); program does not authorize active testing; report incidental findings only, or get written permission first; ack ≤5 workdays.
 
   </details>
-- [Education Services Australia](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) 📩
+- [Education Services Australia](https://www.mathematicshub.edu.au/vulnerability-disclosure-policy/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -631,7 +637,7 @@
   - Non-invasive findings only; no formal safe harbor.
 
   </details>
-- [Halaxy](https://www.halaxy.com) 📩
+- [Halaxy](https://www.halaxy.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -643,7 +649,7 @@
   - security.txt publishes a security contact email only.
 
   </details>
-- [HealthEngine](https://www.healthengine.com.au) 📩
+- [HealthEngine](https://www.healthengine.com.au) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -655,7 +661,7 @@
   - Signed security.txt with a security contact address and PGP key reference.
 
   </details>
-- [Megaport](https://www.megaport.com) 📩
+- [Megaport](https://www.megaport.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -668,7 +674,7 @@
   - security.txt provides a vulnerability disclosure email address and PGP key.
 
   </details>
-- [Prospa](https://www.prospa.com) 📩
+- [Prospa](https://www.prospa.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -680,7 +686,7 @@
   - security.txt publishes a vulnerability disclosure email address only.
 
   </details>
-- [ServiceM8](https://www.servicem8.com) 📩
+- [ServiceM8](https://www.servicem8.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -692,7 +698,7 @@
   - security.txt publishes a security contact email only.
 
   </details>
-- [TPG Telecom](https://www.tpgtelecom.com.au/) 📩
+- [TPG Telecom](https://www.tpgtelecom.com.au/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -704,7 +710,7 @@
   - Passive channel: TPG Telecom publishes an RFC 9116 security.txt at tpgtelecom.com.au/.well-known/security.txt (verified live, expires 2027-01-01) with the security contact vulnerability@tpgtelecom.com.au. No public policy or safe-harbor text is linked from it.
 
   </details>
-- [Westpac](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) 📩
+- [Westpac](https://www.westpac.com.au/security/how-to-report/responsible-disclosure/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -715,7 +721,7 @@
   - Responsible disclosure page on Westpac's own site. Technical issues can be sent to VulnDisclosure@westpac.com.au or through the linked vulnerability disclosure form (hosted on Bugcrowd). The page gives no safe-harbor statement and does not mention rewards.
 
   </details>
-- [WiseTech Global](https://www.wisetechglobal.com) 📩
+- [WiseTech Global](https://www.wisetechglobal.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -730,7 +736,7 @@
 
 ## Universities & institutions (6)
 
-- [Monash University (MON-CSIRT)](https://www.monash.edu/cybersecurity/about/mon-csirt) 💰 🛡️
+- [Monash University (MON-CSIRT)](https://www.monash.edu/cybersecurity/about/mon-csirt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -746,7 +752,7 @@
 
   </details>
 
-- [Museum of Australian Democracy](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) 🏅
+- [Museum of Australian Democracy](https://loadb.live.moadoph.gov.au/index%2Ephp/about/reports-policies-and-plans/policies-and-plans/vulnerability-disclosure-program) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -763,7 +769,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Macquarie University](https://policies.mq.edu.au/document/view.php?id=414) 📩
+- [Macquarie University](https://policies.mq.edu.au/document/view.php?id=414) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -772,7 +778,7 @@
   - Permission first.
 
   </details>
-- [Southern Cross University](https://scu.edu.au/.well-known/security.txt) 📩
+- [Southern Cross University](https://scu.edu.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -783,7 +789,7 @@
   - Southern Cross University publishes an RFC 9116 security.txt signed with PGP, directing reports to csec-reports+bugbounty@scu.edu.au. No public policy page is referenced in the file.
 
   </details>
-- [The University of Western Australia (UWA)](https://www.uwa.edu.au/.well-known/security.txt) 📩
+- [The University of Western Australia (UWA)](https://www.uwa.edu.au/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -796,7 +802,7 @@
   - UWA's security.txt lists hostmaster@uwa.edu.au, a phone number and a cyber security page as contacts. Its Policy link points to the university's generic policy library, not a dedicated VDP.
 
   </details>
-- [University of Sydney](https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html) 📩
+- [University of Sydney](https://www.sydney.edu.au/about-us/vision-and-values/safety-and-respect/cybersecurity.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

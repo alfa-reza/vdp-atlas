@@ -4,12 +4,18 @@
 
 **9 active VDPs/bounties** · **2 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (3)](#subnational-governments-3) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (2)](#universities--institutions-2)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
-- [CERT.LV CVD Platform](https://cvd.cert.lv/registration) 🛡️ 📌 ✉️ 🎁 (partial)
+- [CERT.LV CVD Platform](https://cvd.cert.lv/registration) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -23,7 +29,7 @@
 
   </details>
 
-- [Latvijas Banka](https://www.bank.lv/en/vulnerability-disclosure-policy) 🛡️ 🏅
+- [Latvijas Banka](https://www.bank.lv/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -40,7 +46,7 @@
 
 ## Subnational governments (3)
 
-- [Jūrmala City Administration (JKARTE)](https://cvd.cert.lv/programs/view/11) 🛡️ (partial)
+- [Jūrmala City Administration (JKARTE)](https://cvd.cert.lv/programs/view/11) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -52,7 +58,7 @@
 
   </details>
 
-- [Liepāja City Municipality](https://cvd.cert.lv/programs/view/18) 🛡️ (partial)
+- [Liepāja City Municipality](https://cvd.cert.lv/programs/view/18) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -65,7 +71,7 @@
 
   </details>
 
-- [Ropaži Municipality](https://cvd.cert.lv/programs/view/23) 🛡️ ✉️ (partial)
+- [Ropaži Municipality](https://cvd.cert.lv/programs/view/23) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -80,7 +86,7 @@
 
 ## Companies & platforms (4)
 
-- [airBaltic](https://www.airbaltic.com/) 🛡️ 🏅
+- [airBaltic](https://www.airbaltic.com/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -98,7 +104,7 @@
 
   </details>
 
-- [NIC.LV - .lv registry](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) 🛡️ 🏅 (partial)
+- [NIC.LV - .lv registry](https://www.nic.lv/en/nic-vulnerability-reporting-procedure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -117,7 +123,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [mikrotik.com](https://mikrotik.com/supportsec) 📩
+- [mikrotik.com](https://mikrotik.com/supportsec) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -127,7 +133,7 @@
   - MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker.
 
   </details>
-- [SEB banka](https://www.seb.lv/en/vulnerability-reporting) 📩
+- [SEB banka](https://www.seb.lv/en/vulnerability-reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -142,7 +148,7 @@
 
 ## Universities & institutions (2)
 
-- [Latvijas Universitāte (University of Latvia)](https://cvd.cert.lv/programs/view/117) 🛡️ ✉️ 🔒 Participation requires prior registration on the CERT.LV CVD platform and compliance with the program rules
+- [Latvijas Universitāte (University of Latvia)](https://cvd.cert.lv/programs/view/117) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Participation requires prior registration on the CERT.LV CVD platform and compliance with the program rules
   <details>
   <summary>Additional information</summary>
 
@@ -156,7 +162,7 @@
 
   </details>
 
-- [LUMII (Latvian University Institute of Mathematics and Computer Science)](https://cvd.cert.lv/programs/view/113) 🛡️ (partial)
+- [LUMII (Latvian University Institute of Mathematics and Computer Science)](https://cvd.cert.lv/programs/view/113) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 

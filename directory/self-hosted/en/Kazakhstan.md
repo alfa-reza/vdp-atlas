@@ -4,8 +4,14 @@
 
 **4 active VDPs/bounties** · **4 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (5)](#companies--platforms-5)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (3)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [KZ-CERT](https://www.cert.gov.kz/) 📩
+- [KZ-CERT](https://www.cert.gov.kz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -24,7 +30,7 @@
   - Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID)
 
   </details>
-- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) 📩
+- [KZ-FinCERT (Agency for Regulation and Development of the Financial Market)](https://www.gov.kz/org/ardfm/activities/15506?lang=en) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -35,7 +41,7 @@
   - The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.
 
   </details>
-- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) 📩
+- [Medical Center of the Presidential Affairs Administration (bmcudp.kz)](https://bmcudp.kz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -50,7 +56,7 @@
 
 ## Companies & platforms (5)
 
-- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) 🛡️ 🏅
+- [Beeline Kazakhstan (KaR-Tel LLP)](https://beeline.kz/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -67,7 +73,7 @@
 
   </details>
 
-- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) 🛡️
+- [Freedom Bank Kazakhstan Vulnerability Reporting Policy](https://bankffin.kz/en/vulnerability-reporting-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -80,7 +86,7 @@
 
   </details>
 
-- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) 🏅
+- [Gamechanger (ТОО «Gamechanger»)](https://gamechanger.kz/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -94,7 +100,7 @@
 
   </details>
 
-- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) 💰 🛡️ 🏆 (partial)
+- [Tumar.One Bug Bounty Platform (bugbounty.kz / bugbounty.kg)](https://tumar.one/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -113,7 +119,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) 📩
+- [Kazakhstan invest.gov.kz cluster](https://invest.gov.kz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

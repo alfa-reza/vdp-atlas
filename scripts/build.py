@@ -19,7 +19,7 @@ from dataset import (  # noqa: E402,F401  (re-exported for backwards compat)
     load_platform_docs,
     load_self_hosted,
 )
-from render import esc_text, format_active_card, format_passive_line, legend, render_self_entry  # noqa: E402,F401
+from render import esc_text, format_active_card, format_passive_line, icon, legend, render_self_entry  # noqa: E402,F401
 from stats import compute_stats, fmt_num  # noqa: E402
 
 CATEGORIES_EN = [
@@ -148,7 +148,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             out.append(stat_lbl + (" · " + " · ".join(jumps) if jumps else ""))
             out.append("")
             if progs:
-                out.extend([legend(lang), ""])
+                out.extend([legend(lang, "../../../"), ""])
 
             if not progs:
                 out.append(empty_msg)
@@ -163,7 +163,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     out.append(f"## {clbl} ({len(items)})")
                     out.append("")
                     for p in active_items:
-                        out.append(render_self_entry(p, c["name_en"], is_global, lang))
+                        out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
                         out.append("")
                     if passive_items:
                         sub = (f"### Passive reporting channels ({len(passive_items)})" if lang == "en"
@@ -173,7 +173,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                         out.append(passive_warn)
                         out.append("")
                         for p in passive_items:
-                            out.append(render_self_entry(p, c["name_en"], is_global, lang))
+                            out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
                         out.append("")
 
             (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text("\n".join(out).rstrip() + notice, encoding="utf-8")
@@ -264,9 +264,9 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             T(f"Browse by Country ({len(country_lines)})", f"Jelajahi per Negara ({len(country_lines)})"),
             country_lines,
         ))
-        passive_note_en = f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are marked with 📩 on country pages: reporting only, no testing authorization."
-        passive_note_id = f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) ditandai 📩 di halaman negara: hanya pelaporan, tanpa izin pengujian."
-        self_body.append(f"📩 {T(passive_note_en, passive_note_id)}")
+        passive_note_en = f"Passive reporting channels ({n(stats['self_passive'])} of the self-hosted total) are marked with {icon('inbox')} on country pages: reporting only, no testing authorization."
+        passive_note_id = f"Kontak pelaporan pasif ({n(stats['self_passive'])} dari total self-hosted) ditandai {icon('inbox', 'id')} di halaman negara: hanya pelaporan, tanpa izin pengujian."
+        self_body.append(f"{icon('inbox')} {T(passive_note_en, passive_note_id)}")
         lines.extend(_details(
             T(f"Self-hosted Programs ({n(stats['self_total'])})", f"Program Self-hosted ({n(stats['self_total'])})"),
             self_body,
@@ -291,8 +291,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
         if stats["hosted_safe_harbor_stated"] or stats["hosted_safe_harbor_partial"]:
             plat_body.append("")
             plat_body.append(T(
-                f"🛡️ on platform pages means safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) or *partial* ({n(stats['hosted_safe_harbor_partial'])}) by the platform listing; never upgraded here to verified “explicit”.",
-                f"🛡️ di halaman platform berarti safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) atau *partial* ({n(stats['hosted_safe_harbor_partial'])}) menurut listing platform; tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.",
+                f"{icon('shield')} on platform pages means safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) or *partial* ({n(stats['hosted_safe_harbor_partial'])}) by the platform listing; never upgraded here to verified “explicit”.",
+                f"{icon('shield', 'id')} di halaman platform berarti safe harbor *stated* ({n(stats['hosted_safe_harbor_stated'])}) atau *partial* ({n(stats['hosted_safe_harbor_partial'])}) menurut listing platform; tidak pernah dinaikkan di sini menjadi “explicit” terverifikasi.",
             ))
         lines.extend(_details(
             T(f"Platform-hosted Programs ({n(stats['hosted_total'])})", f"Program Platform-hosted ({n(stats['hosted_total'])})"),
@@ -382,8 +382,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "",
             "> [!CAUTION]",
             "> " + T(
-                "Listed here does not mean authorized to test. Read the live official policy, stay in scope, and stop if in doubt. Passive channels (📩) and external references are reporting/discovery aids only.",
-                "Tercantum di sini bukan berarti diizinkan untuk menguji. Baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu. Kanal pasif (📩) dan referensi eksternal hanya alat pelaporan/penemuan.",
+                f"Listed here does not mean authorized to test. Read the live official policy, stay in scope, and stop if in doubt. Passive channels ({icon('inbox')}) and external references are reporting/discovery aids only.",
+                f"Tercantum di sini bukan berarti diizinkan untuk menguji. Baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu. Kanal pasif ({icon('inbox', 'id')}) dan referensi eksternal hanya alat pelaporan/penemuan.",
             ),
             "",
             "## " + T("License", "Lisensi"),

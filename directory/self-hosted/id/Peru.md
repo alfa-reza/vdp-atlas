@@ -4,8 +4,14 @@
 
 **5 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (7)](#perusahaan--platform-7)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CNSD](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) 📩
+- [CNSD](https://www.gob.pe/14084-reportar-incidentes-de-seguridad-digital) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -28,7 +34,7 @@
 
 ## Perusahaan & platform (7)
 
-- [ELOT / LotoBola](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) 🏅
+- [ELOT / LotoBola](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -40,7 +46,7 @@
 
   </details>
 
-- [Koana](https://www.koana.fit/security) 🛡️ ✉️
+- [Koana](https://www.koana.fit/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -55,7 +61,7 @@
 
   </details>
 
-- [LOTOWOW.COM (MOHIO LATAM S.A.C.)](https://lotowow.com) 🛡️ (parsial) 🔒 Pengujian aktif memerlukan otorisasi sebelumnya yang tegas, spesifik, dan terdokumentasi dari LOTOWOW.COM.
+- [LOTOWOW.COM (MOHIO LATAM S.A.C.)](https://lotowow.com) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pengujian aktif memerlukan otorisasi sebelumnya yang tegas, spesifik, dan terdokumentasi dari LOTOWOW.COM.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -71,7 +77,7 @@
 
   </details>
 
-- [Piloto](https://www.piloto.pe/seguridad) 🏆
+- [Piloto](https://www.piloto.pe/seguridad) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -83,7 +89,7 @@
 
   </details>
 
-- [Verisure Perú](https://www.verisure.pe/responsible-disclosure-policy) 🛡️
+- [Verisure Perú](https://www.verisure.pe/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -101,7 +107,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Axus Advisory Group - CyberSOC CSIRT](https://www.axusadvisorygroup.com/reportar-un-incidente/) 📩
+- [Axus Advisory Group - CyberSOC CSIRT](https://www.axusadvisorygroup.com/reportar-un-incidente/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -113,7 +119,7 @@
   - Konsultan keamanan siber Peru di Miraflores, Lima, yang mengoperasikan CyberSOC CSIRT. Menyediakan formulir pelaporan insiden publik dan kotak surat CSIRT 24x7, dengan kunci PGP (KeyID 0x0ab2485b) dan menerima surel terenkripsi di support@axus.tech. Tidak ada otorisasi pengujian atau hadiah yang dinyatakan di halaman resmi.
 
   </details>
-- [La Tinka](https://blog.latinka.com.pe/politica-de-divulgacion/) 📩
+- [La Tinka](https://blog.latinka.com.pe/politica-de-divulgacion/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

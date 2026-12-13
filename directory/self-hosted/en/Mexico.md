@@ -4,8 +4,14 @@
 
 **2 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (4)](#universities--institutions-4)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-MX](https://www.gob.mx/gncertmx) 📩
+- [CERT-MX](https://www.gob.mx/gncertmx) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -39,7 +45,7 @@
 
   </details>
 
-- [Primero Seguros](https://portal.primeroseguros.com/politicas_vdp.php) 🛡️ 🏆
+- [Primero Seguros](https://portal.primeroseguros.com/politicas_vdp.php) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -58,7 +64,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Kueski](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) 📩
+- [Kueski](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -76,7 +82,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) 📩
+- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -89,7 +95,7 @@
   - Sectoral CSIRT of Mexico's national research and education network (RNIE), serving CUDI member higher-education and research institutions. The RFC 2350 profile and contact page give csirt@cudi.edu.mx for vulnerability and incident reports. No safe harbor, reward or recognition is stated.
 
   </details>
-- [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) 📩
+- [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -100,7 +106,7 @@
   - CSIRT-UADY is the cybersecurity incident response team of the Universidad Autónoma de Yucatán. Its RFC 2350 profile gives csirt@correo.uady.mx for incident reports and seguridad@correo.uady.mx for general information, with a PGP key published. No safe harbor, reward or recognition is stated.
 
   </details>
-- [UNAM-CERT](https://www.cert.unam.mx/incidentes) 📩
+- [UNAM-CERT](https://www.cert.unam.mx/incidentes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -110,7 +116,7 @@
   - "all reports handled"; permission first.
 
   </details>
-- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) 📩 🔒 The incident reporting service is described as available to users of the Universidad Veracruzana community, and the CSIRT serves Universidad Veracruzana academic entities.
+- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The incident reporting service is described as available to users of the Universidad Veracruzana community, and the CSIRT serves Universidad Veracruzana academic entities.
   <details>
   <summary>Additional information</summary>
 

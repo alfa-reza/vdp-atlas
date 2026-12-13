@@ -203,7 +203,7 @@
 
 </details>
 
-📩 Passive reporting channels (1,169 of the self-hosted total) are marked with 📩 on country pages: reporting only, no testing authorization.
+<img src="assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive reporting channels (1,169 of the self-hosted total) are marked with <img src="assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> on country pages: reporting only, no testing authorization.
 
 </details>
 
@@ -230,7 +230,7 @@
 - [Secuna](directory/platforms/secuna.md) · 4
 - [RedStorm](directory/platforms/redstorm.md) · 2
 
-🛡️ on platform pages means safe harbor *stated* (382) or *partial* (89) by the platform listing; never upgraded here to verified “explicit”.
+<img src="assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> on platform pages means safe harbor *stated* (382) or *partial* (89) by the platform listing; never upgraded here to verified “explicit”.
 
 </details>
 
@@ -249,37 +249,37 @@
 
 Programs with explicit written safe harbor, live-reviewed terms, and verified public recognition (31).
 
-- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) 🛡️ 🏅 · [New Zealand](directory/self-hosted/en/New-Zealand.md)
-- [airBaltic](https://www.airbaltic.com/) 🛡️ 🏅 · [Latvia](directory/self-hosted/en/Latvia.md)
-- [Astrum Company](https://www.astrum.company/legal/seguridad/) 🛡️ 🏅 · [Chile](directory/self-hosted/en/Chile.md)
-- [Banda Aceh-CSIRT](https://csirt.bandaacehkota.go.id/persyaratan-sertifikat-apresiasi.html) 🛡️ 📜 · [Indonesia](directory/self-hosted/en/Indonesia.md)
-- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/) 🛡️ 🏅 · [Andorra](directory/self-hosted/en/Andorra.md)
-- [Bookify Malta](https://bookify.mt/legal/vulnerability-disclosure/) 🛡️ 🏅 · [Malta](directory/self-hosted/en/Malta.md)
-- [Canton of Jura / RCJU](https://www.jura.ch/scripts/index.aspx?idn=12853) 🛡️ 📌 🏅 · [Switzerland](directory/self-hosted/en/Switzerland.md)
-- [Cyprus Connect (Topify Consulting Ltd)](https://cyprusconnect.net/legal/vulnerability-disclosure) 🛡️ 🏅 · [Cyprus](directory/self-hosted/en/Cyprus.md)
-- [Five Digital Solutions](https://five.sa/bug-bounty) 💰 🛡️ 🏆 🔒 Employees, contractors and their families cannot receive rewards. · [Saudi Arabia](directory/self-hosted/en/Saudi-Arabia.md)
-- [Global IT Firm](https://www.globalitfirm.net/security.html) 🛡️ 🏅 · [Liberia](directory/self-hosted/en/Liberia.md)
-- [GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)](https://govhunter.madiunkab.go.id/) 🛡️ 🏆 🔒 Safe harbor applies only to researchers with an active GovHunter account; testing without registration voids the protection · [Indonesia](directory/self-hosted/en/Indonesia.md)
-- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) 🛡️ 🏆 · [Germany](directory/self-hosted/en/Germany.md)
-- [Indiana University](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) 🛡️ 🏅 · [United States](directory/self-hosted/en/United-States.md)
-- [KaperX (Kaper Group SARL)](https://kaperx.ma/) 🛡️ 🏅 · [Morocco](directory/self-hosted/en/Morocco.md)
-- [Khepee](https://khepee.com) 🛡️ 🏅 · [Nepal](directory/self-hosted/en/Nepal.md)
-- [Lexxen](https://www.lexxen.com/pt-br/security) 🛡️ ✉️ · [Brazil](directory/self-hosted/en/Brazil.md)
-- [MC (MCretail, SGPS, S.A. / Sonae MC)](https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/) 🛡️ · [Portugal](directory/self-hosted/en/Portugal.md)
-- [Neural Technology Solutions, SRL](https://www.neural.com.do/vulnerability-disclosure/) 🛡️ 🏅 · [Dominican Republic](directory/self-hosted/en/Dominican-Republic.md)
-- [ONGSEC](https://www.ongsec.com/en/security.html) 🛡️ 📌 ✉️ 🏅 · [Turkey](directory/self-hosted/en/Turkey.md)
-- [Prendy (VENDLY S.A.S.)](https://prendy.ec/es/security) 🛡️ · [Ecuador](directory/self-hosted/en/Ecuador.md)
-- [QUT - Queensland University of Technology](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) 🛡️ 🏆 · [Australia](directory/self-hosted/en/Australia.md)
-- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) 🛡️ ✉️ · [New Zealand](directory/self-hosted/en/New-Zealand.md)
-- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) 🛡️ 🏅 · [Tunisia](directory/self-hosted/en/Tunisia.md)
-- [Sekolah.mu](https://vdp.sekolah.mu/) 🛡️ 🏆 · [Indonesia](directory/self-hosted/en/Indonesia.md)
-- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) 🛡️ 🏆 · [Belgium](directory/self-hosted/en/Belgium.md)
-- [Súdwest-Fryslân](https://sudwestfryslan.nl/responsible-disclosure/) 🛡️ 🏆 · [Netherlands](directory/self-hosted/en/Netherlands.md)
-- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) 🛡️ 🏆 · [United Kingdom](directory/self-hosted/en/United-Kingdom.md)
-- [TicketDaddy](https://ticketdaddy.io/security/disclosure) 🛡️ 🏆 ✉️ · [Global & Multi-Country Programs](directory/self-hosted/en/global.md)
-- [Treebo Hotels](https://www.treebo.com) 🛡️ 🏅 · [India](directory/self-hosted/en/India.md)
-- [Verisure Perú](https://www.verisure.pe/responsible-disclosure-policy) 🛡️ · [Peru](directory/self-hosted/en/Peru.md)
-- [VF Empire Corp Ltd](https://vfempire.com/legal/security-policy) 🛡️ 🏅 · [Malta](directory/self-hosted/en/Malta.md)
+- [2degrees Coordinated Vulnerability Disclosure](https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [New Zealand](directory/self-hosted/en/New-Zealand.md)
+- [airBaltic](https://www.airbaltic.com/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Latvia](directory/self-hosted/en/Latvia.md)
+- [Astrum Company](https://www.astrum.company/legal/seguridad/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Chile](directory/self-hosted/en/Chile.md)
+- [Banda Aceh-CSIRT](https://csirt.bandaacehkota.go.id/persyaratan-sertifikat-apresiasi.html) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/certificate.svg" width="14" height="14" alt="certificate"> · [Indonesia](directory/self-hosted/en/Indonesia.md)
+- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Andorra](directory/self-hosted/en/Andorra.md)
+- [Bookify Malta](https://bookify.mt/legal/vulnerability-disclosure/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Malta](directory/self-hosted/en/Malta.md)
+- [Canton of Jura / RCJU](https://www.jura.ch/scripts/index.aspx?idn=12853) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Switzerland](directory/self-hosted/en/Switzerland.md)
+- [Cyprus Connect (Topify Consulting Ltd)](https://cyprusconnect.net/legal/vulnerability-disclosure) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Cyprus](directory/self-hosted/en/Cyprus.md)
+- [Five Digital Solutions](https://five.sa/bug-bounty) <img src="assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="assets/icons/lock.svg" width="14" height="14" alt="restricted"> Employees, contractors and their families cannot receive rewards. · [Saudi Arabia](directory/self-hosted/en/Saudi-Arabia.md)
+- [Global IT Firm](https://www.globalitfirm.net/security.html) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Liberia](directory/self-hosted/en/Liberia.md)
+- [GovHunter VDP (CSIRT Diskominfo Kabupaten Madiun)](https://govhunter.madiunkab.go.id/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="assets/icons/lock.svg" width="14" height="14" alt="restricted"> Safe harbor applies only to researchers with an active GovHunter account; testing without registration voids the protection · [Indonesia](directory/self-hosted/en/Indonesia.md)
+- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> · [Germany](directory/self-hosted/en/Germany.md)
+- [Indiana University](https://informationsecurity.iu.edu/personal-preparedness/disclosure-guidance.html) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [United States](directory/self-hosted/en/United-States.md)
+- [KaperX (Kaper Group SARL)](https://kaperx.ma/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Morocco](directory/self-hosted/en/Morocco.md)
+- [Khepee](https://khepee.com) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Nepal](directory/self-hosted/en/Nepal.md)
+- [Lexxen](https://www.lexxen.com/pt-br/security) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> · [Brazil](directory/self-hosted/en/Brazil.md)
+- [MC (MCretail, SGPS, S.A. / Sonae MC)](https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> · [Portugal](directory/self-hosted/en/Portugal.md)
+- [Neural Technology Solutions, SRL](https://www.neural.com.do/vulnerability-disclosure/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Dominican Republic](directory/self-hosted/en/Dominican-Republic.md)
+- [ONGSEC](https://www.ongsec.com/en/security.html) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Turkey](directory/self-hosted/en/Turkey.md)
+- [Prendy (VENDLY S.A.S.)](https://prendy.ec/es/security) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> · [Ecuador](directory/self-hosted/en/Ecuador.md)
+- [QUT - Queensland University of Technology](https://cms.qut.edu.au/__data/assets/pdf_file/0018/1351323/vulnerability-disclosure-statement-2024.pdf) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> · [Australia](directory/self-hosted/en/Australia.md)
+- [Reserve Bank of New Zealand (RBNZ) Responsible Disclosure](https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> · [New Zealand](directory/self-hosted/en/New-Zealand.md)
+- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Tunisia](directory/self-hosted/en/Tunisia.md)
+- [Sekolah.mu](https://vdp.sekolah.mu/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> · [Indonesia](directory/self-hosted/en/Indonesia.md)
+- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> · [Belgium](directory/self-hosted/en/Belgium.md)
+- [Súdwest-Fryslân](https://sudwestfryslan.nl/responsible-disclosure/) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> · [Netherlands](directory/self-hosted/en/Netherlands.md)
+- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> · [United Kingdom](directory/self-hosted/en/United-Kingdom.md)
+- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> · [Global & Multi-Country Programs](directory/self-hosted/en/global.md)
+- [Treebo Hotels](https://www.treebo.com) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [India](directory/self-hosted/en/India.md)
+- [Verisure Perú](https://www.verisure.pe/responsible-disclosure-policy) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> · [Peru](directory/self-hosted/en/Peru.md)
+- [VF Empire Corp Ltd](https://vfempire.com/legal/security-policy) <img src="assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="assets/icons/medal.svg" width="14" height="14" alt="public credit"> · [Malta](directory/self-hosted/en/Malta.md)
 
 </details>
 
@@ -325,7 +325,7 @@ python3 scripts/export.py --source all                  # self-hosted + hosted +
 ## Safety Notice
 
 > [!CAUTION]
-> Listed here does not mean authorized to test. Read the live official policy, stay in scope, and stop if in doubt. Passive channels (📩) and external references are reporting/discovery aids only.
+> Listed here does not mean authorized to test. Read the live official policy, stay in scope, and stop if in doubt. Passive channels (<img src="assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">) and external references are reporting/discovery aids only.
 
 ## License
 

@@ -4,8 +4,14 @@
 
 **10 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (4)](#universitas--institusi-4)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-SE (Swedish national CERT)](https://www.cert.se/) 📩
+- [CERT-SE (Swedish national CERT)](https://www.cert.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -29,7 +35,7 @@
 
 ## Pemerintah daerah (21)
 
-- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) 🛡️
+- [City of Stockholm](https://start.stockholm/om-webbplatsen/rapportera-sakerhetsbrister/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -43,7 +49,7 @@
 
   </details>
 
-- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) 🛡️
+- [Sotenäs kommun](https://www.sotenas.se/sidor/ovriga/information-om-webbplatsen/sakerhetsrapportering) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -56,7 +62,7 @@
 
   </details>
 
-- [Täby kommun](https://www.taby.se/sakerhetsbrist) 🛡️
+- [Täby kommun](https://www.taby.se/sakerhetsbrist) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -75,7 +81,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Alingsås kommun](https://www.alingsas.se/) 📩
+- [Alingsås kommun](https://www.alingsas.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -87,7 +93,7 @@
   - security.txt sudah melewati tanggal Expires (2026-09-30) tetapi masih dipublikasikan di alingsas.se/security.txt.
 
   </details>
-- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) 📩
+- [Göteborgs Stad](https://goteborg.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -98,7 +104,7 @@
   - Kontak it-sak-soc@intraservice.goteborg.se; berlaku hingga 2027-02-09. Hanya saluran kontak; tanpa kebijakan, izin pengujian, atau pernyataan safe harbor di file tersebut.
 
   </details>
-- [Helsingborgs stad](https://helsingborg.se/) 📩
+- [Helsingborgs stad](https://helsingborg.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,7 +115,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Karlskrona kommun](https://www.karlskrona.se/) 📩
+- [Karlskrona kommun](https://www.karlskrona.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -120,7 +126,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Partille kommun](https://www.partille.se/) 📩
+- [Partille kommun](https://www.partille.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -131,7 +137,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Gävleborg](https://regiongavleborg.se/) 📩 🏅
+- [Region Gävleborg](https://regiongavleborg.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -144,7 +150,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Jämtland Härjedalen](https://regionjh.se/) 📩
+- [Region Jämtland Härjedalen](https://regionjh.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -156,7 +162,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Kalmar län](https://regionkalmar.se/) 📩
+- [Region Kalmar län](https://regionkalmar.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -167,7 +173,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Kronoberg](https://regionkronoberg.se/) 📩
+- [Region Kronoberg](https://regionkronoberg.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -178,7 +184,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Stockholm](https://regionstockholm.se/) 📩
+- [Region Stockholm](https://regionstockholm.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -189,7 +195,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Sörmland](https://regionsormland.se/) 📩
+- [Region Sörmland](https://regionsormland.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -200,7 +206,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Uppsala](https://regionuppsala.se/) 📩
+- [Region Uppsala](https://regionuppsala.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -212,7 +218,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Region Västerbotten](https://regionvasterbotten.se/) 📩
+- [Region Västerbotten](https://regionvasterbotten.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -225,7 +231,7 @@
   - Baris Contact di security.txt ditulis tanpa awalan mailto:. Berkas ini ditandatangani dengan PGP.
 
   </details>
-- [Region Östergötland](https://regionostergotland.se/) 📩
+- [Region Östergötland](https://regionostergotland.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -236,7 +242,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Skövde kommun](https://www.skovde.se/) 📩
+- [Skövde kommun](https://www.skovde.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -247,7 +253,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Sunne kommun](https://sunne.se/) 📩
+- [Sunne kommun](https://sunne.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -258,7 +264,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Södertälje kommun](https://www.sodertalje.se/) 📩
+- [Södertälje kommun](https://www.sodertalje.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -269,7 +275,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Trollhättans stad](https://www.trollhattan.se/) 📩
+- [Trollhättans stad](https://www.trollhattan.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -338,7 +344,7 @@
 
   </details>
 
-- [Trustly](https://www.trustly.com/security/disclosure) 🛡️ 🏆 (parsial)
+- [Trustly](https://www.trustly.com/security/disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -352,7 +358,7 @@
 
   </details>
 
-- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) 🛡️ 🏅 (parsial)
+- [Vattenfall](https://group.vattenfall.com/site-assets/privacy-policy---general) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -372,7 +378,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Karlstads universitet](https://kau.se/) 📩
+- [Karlstads universitet](https://kau.se/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -384,7 +390,7 @@
   - security.txt sudah melewati tanggal Expires (2026-06-04) tetapi masih dipublikasikan.
 
   </details>
-- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) 📩
+- [KTH Royal Institute of Technology](https://www.kth.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -395,7 +401,7 @@
   - Tanpa pengakuan terjanji; kontak security.txt abuse@kth.se (kedaluwarsa 31 Des 2026)
 
   </details>
-- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) 📩
+- [Lund University](https://www.lunduniversity.lu.se/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -406,7 +412,7 @@
   - Tanpa pengakuan terjanji; kontak security.txt abuse@lu.se / security@lu.se (kedaluwarsa 31 Des 2027)
 
   </details>
-- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) 📩
+- [UU-CSIRT (Uppsala University)](https://www.uu.se/en/staff/service-and-tools/security-and-safety/report-incidents) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

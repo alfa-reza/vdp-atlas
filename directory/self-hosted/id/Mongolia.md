@@ -4,8 +4,14 @@
 
 **0 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (3)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [MNCERT/CC (Mongolia)](https://www.mncert.org) 📩
+- [MNCERT/CC (Mongolia)](https://www.mncert.org) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -24,7 +30,7 @@
   - CERT komunitas non-pemerintah (anggota operasional APCERT/FIRST), pemantauan phishing dan statistik ancaman; kanal koordinasi, bukan VDP;. Mongolia punya tiga CERT: National CSIRT (ncsirt.gov.mn), MNCERT/CC NGO ini, dan Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, berdiri 2023 di bawah Kementerian Pengembangan Digital) yang tercantum terpisah di halaman Mongolia.
 
   </details>
-- [National CSIRT of Mongolia (Mongolia)](https://ncsirt.gov.mn/) 📩
+- [National CSIRT of Mongolia (Mongolia)](https://ncsirt.gov.mn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -35,7 +41,7 @@
   - Mencakup situs pemerintah termasuk Kota Ulaanbaatar.
 
   </details>
-- [Public CSIRT of Mongolia (Pubcert) incident & vulnerability reporting](https://pubcert.mn/en/rfc2350) 📩
+- [Public CSIRT of Mongolia (Pubcert) incident & vulnerability reporting](https://pubcert.mn/en/rfc2350) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,7 +60,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [DreamOn](https://dreamon.mn/) 📩
+- [DreamOn](https://dreamon.mn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

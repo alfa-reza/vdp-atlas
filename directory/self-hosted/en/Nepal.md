@@ -4,12 +4,18 @@
 
 **9 active VDPs/bounties** · **5 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (8)](#companies--platforms-8)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (5)
 
-- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) 🛡️ 🏆 📊
+- [Devs Nepal / Gurkha SDOC Security Hall of Fame](https://gurkha.sdoc.online/security/hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="leaderboard">
   <details>
   <summary>Additional information</summary>
 
@@ -23,7 +29,7 @@
 
   </details>
 
-- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) 🛡️
+- [National Vigilance Centre (NVC) Asset Declaration Portal](https://bibaran.nvc.gov.np/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -44,7 +50,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) 📩
+- [Nagarik App helpdesk](https://nagarikapp.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -54,7 +60,7 @@
   - helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP.
 
   </details>
-- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) 📩
+- [National Cyber Security Center (NCSC) contact channel](https://ncsc.gov.np/contact-us/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -65,7 +71,7 @@
   - Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories.
 
   </details>
-- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) 📩
+- [NPCERT (Information Security Response Team Nepal)](https://npcert.org/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -85,7 +91,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) 📩
+- [Madhesh Province](https://p2.gov.np/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -98,7 +104,7 @@
 
 ## Companies & platforms (8)
 
-- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) 🛡️ 📊 🎁
+- [GANGA Offensive Ops](https://www.gangaoffensiveops.com.np/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="leaderboard"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -115,7 +121,7 @@
 
   </details>
 
-- [Khepee](https://khepee.com) 🛡️ 🏅
+- [Khepee](https://khepee.com) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -131,7 +137,7 @@
 
   </details>
 
-- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) 🛡️
+- [StockYatra](https://www.stockyatra.com/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -145,7 +151,7 @@
 
   </details>
 
-- [Tech Integrators](https://techintegrators.com.np/) 🏅
+- [Tech Integrators](https://techintegrators.com.np/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -159,7 +165,7 @@
 
   </details>
 
-- [TechPSC](https://techpsc.com/hall-of-fame/) 🛡️ 🏆 (partial)
+- [TechPSC](https://techpsc.com/hall-of-fame/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +179,7 @@
 
   </details>
 
-- [Trinity Technology](https://trinitytech.com.np/) 🛡️ 🏅
+- [Trinity Technology](https://trinitytech.com.np/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -190,7 +196,7 @@
 
   </details>
 
-- [Yatra For Fun](https://yatraforfun.com/security) 🛡️
+- [Yatra For Fun](https://yatraforfun.com/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -209,7 +215,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [IP Sewa](https://ipsewa.com/security) 📩
+- [IP Sewa](https://ipsewa.com/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

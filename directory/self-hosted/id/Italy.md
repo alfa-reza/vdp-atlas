@@ -4,8 +4,14 @@
 
 **10 VDP & bounty aktif** · **23 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (20)](#pemerintah-daerah-20) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (5)](#universitas--institusi-5)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT Italia / ACN](https://www.csirt.gov.it) 📩
+- [CSIRT Italia / ACN](https://www.csirt.gov.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -28,7 +34,7 @@
 
 ## Pemerintah daerah (20)
 
-- [Preganziol](https://www.comune.preganziol.tv.it/responsible-disclosure-policy/) 🛡️ 🏆
+- [Preganziol](https://www.comune.preganziol.tv.it/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -42,7 +48,7 @@
 
   </details>
 
-- [Provincia di Benevento](https://www.provincia.benevento.it/responsible-disclosure-policy) 🛡️
+- [Provincia di Benevento](https://www.provincia.benevento.it/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -60,7 +66,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-RAFVG (Regione Autonoma Friuli Venezia Giulia)](https://cert-rafvg.regione.fvg.it/) 📩
+- [CERT-RAFVG (Regione Autonoma Friuli Venezia Giulia)](https://cert-rafvg.regione.fvg.it/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -72,7 +78,7 @@
   - CERT regional Friuli Venezia Giulia, aktif sejak 2005 dan dijalankan bersama Insiel S.p.A. Halaman kontak resmi mencantumkan cert-rafvg@regione.fvg.it dan situs berisi layanan reaktif (peringatan, penanganan insiden), proaktif (pemantauan teknologi, audit, deteksi intrusi), serta konsultasi keamanan. Tidak ada aturan pengujian atau safe harbor.
 
   </details>
-- [Città di Torino - Servizio infrastrutture e cybersecurity](https://www.comune.torino.it/amministrazione/servizio-infrastrutture-cybersecurity) 📩
+- [Città di Torino - Servizio infrastrutture e cybersecurity](https://www.comune.torino.it/amministrazione/servizio-infrastrutture-cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -84,7 +90,7 @@
   - Layanan infrastruktur dan keamanan siber Kota Turin di divisi sistem informasi bertanggung jawab melindungi infrastruktur digital kota. Halaman mencantumkan email dan telepon kantor (011 011 30501) serta portal bantuan kota. Tidak ada kebijakan pengungkapan, aturan pengujian, atau safe harbor.
 
   </details>
-- [CSIRT Abruzzo](https://www.regione.abruzzo.it/argomenti/digitale/sicurezza-informatica/csirt-regione-abruzzo) 📩
+- [CSIRT Abruzzo](https://www.regione.abruzzo.it/argomenti/digitale/sicurezza-informatica/csirt-regione-abruzzo) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -95,7 +101,7 @@
   - RFC 2350 bertanggal Jun 2026 (tersegar di Italia), mendukung administrasi publik lokal.
 
   </details>
-- [CSIRT Provincia autonoma di Trento](https://www.provincia.tn.it/en/Administration/Projects/Cybersecurity-The-CSIRT-of-the-Autonomous-Province-of-Trento) 📩
+- [CSIRT Provincia autonoma di Trento](https://www.provincia.tn.it/en/Administration/Projects/Cybersecurity-The-CSIRT-of-the-Autonomous-Province-of-Trento) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -106,7 +112,7 @@
   - CSIRT provinsi Provinsi Otonom Trento, didanai melalui PNRR M1C1 investasi 1.5 dan dijalankan bersama Trentino Digitale. Layanannya (manajemen peristiwa dan insiden, manajemen kerentanan, kesadaran situasional) diperluas ke seluruh sistem publik Trentino. Kontak kantor ICT dan transformasi digital: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). Tidak ada aturan pengujian atau safe harbor.
 
   </details>
-- [CSIRT Puglia](https://www.csirt.puglia.it) 📩
+- [CSIRT Puglia](https://www.csirt.puglia.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -117,7 +123,7 @@
   - CSIRT regional untuk 200+ administrasi lokal RUPAR, termasuk layanan penilaian kerentanan.
 
   </details>
-- [CSIRT Regione Calabria](https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt) 📩
+- [CSIRT Regione Calabria](https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -128,7 +134,7 @@
   - CSIRT regional terafiliasi CSIRT Italia.
 
   </details>
-- [CSIRT Regione Campania](https://csirt.regione.campania.it) 📩
+- [CSIRT Regione Campania](https://csirt.regione.campania.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -139,7 +145,7 @@
   - Terbuka untuk peneliti internasional. CSIRT regional muda (2024) dengan RFC 2350 segar.
 
   </details>
-- [CSIRT Regione Emilia-Romagna / Lepida](https://www.regione.emilia-romagna.it/csirt) 📩
+- [CSIRT Regione Emilia-Romagna / Lepida](https://www.regione.emilia-romagna.it/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -148,7 +154,7 @@
   - CSIRT regional tertua saat pengecekan (2022); tidak ada email peneliti publik di halaman landing; eskalasi via CSIRT Italia bila kontak langsung tidak ditemukan.
 
   </details>
-- [CSIRT Regione Lazio](https://csirt.regione.lazio.it) 📩
+- [CSIRT Regione Lazio](https://csirt.regione.lazio.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -160,7 +166,7 @@
   - CSIRT regional Lazio yang melayani entitas dan organisasi Sistema Regionale Laziale. Halaman ini mencantumkan kontak email dan kunci publik PGP untuk laporan; tidak menjelaskan aturan pengujian atau safe harbor.
 
   </details>
-- [CSIRT Regione Liguria](https://www.regione.liguria.it/homepage-attivita-istituzionale/agenda-digitale/csirt.html) 📩
+- [CSIRT Regione Liguria](https://www.regione.liguria.it/homepage-attivita-istituzionale/agenda-digitale/csirt.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -172,7 +178,7 @@
   - CSIRT Regione Liguria, dibentuk dengan dekret n. 7835 tanggal 30 Oktober 2025 dan dijalankan bersama Liguria Digitale serta entitas jaringan komunitas SIIR regional. Laporan dikirim ke csirt@regione.liguria.it atau PEC CSIRT.liguria@cert.regione.liguria.it; tersedia tautan profil RFC 2350 dan kunci PGP. Tidak ada aturan pengujian atau safe harbor yang dipublikasikan.
 
   </details>
-- [CSIRT Regione Lombardia](https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt) 📩
+- [CSIRT Regione Lombardia](https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -183,7 +189,7 @@
   - CSIRT regional via Aria S.p.A.
 
   </details>
-- [CSIRT Regione Marche](https://www.regione.marche.it/Regione-Utile/Digitalizzazione/Cybersecurity/CSIRT) 📩
+- [CSIRT Regione Marche](https://www.regione.marche.it/Regione-Utile/Digitalizzazione/Cybersecurity/CSIRT) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -194,7 +200,7 @@
   - CSIRT regional Regione Marche, sedang diaktifkan di bawah Investasi PNRR 1.5 dan pedoman ACN (DGR 1637 tanggal 28 Oktober 2024). Melayani struktur regional, kota yang berkonvensi, badan kesehatan regional, dan entitas yang dihosting di pusat data regional. Halaman mencantumkan kontak sektor transisi digital segreteria.sisinf@regione.marche.it dan PEC regione.marche.informatica@emarche.it; menjelaskan kegiatan manajemen kerentanan tetapi tidak memuat aturan pengujian atau safe harbor.
 
   </details>
-- [CSIRT Regione Veneto](https://cert.regione.veneto.it) 📩
+- [CSIRT Regione Veneto](https://cert.regione.veneto.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -206,7 +212,7 @@
   - CSIRT regional Veneto, dijalankan direktorat ICT dan Agenda Digital. Halaman kontak mencantumkan info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it, dan telepon 041 279.2202-2204. Tidak dijelaskan aturan pengujian atau safe harbor.
 
   </details>
-- [CSIRT territoriale Alto Adige (CSIRT-AA)](https://csirt-aa.provincia.bz.it/it) 📩
+- [CSIRT territoriale Alto Adige (CSIRT-AA)](https://csirt-aa.provincia.bz.it/it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -219,7 +225,7 @@
   - CSIRT regional Provinsi Otonom Bolzano/Alto Adige, dibentuk dengan resolusi provinsi n. 370 tanggal 9 Mei dan dioperasikan bersama Informatica Alto Adige. Profil RFC 2350 mencantumkan CSIRT-aa@siag.it sebagai kotak surat relay (operasi 24/7, dipantau pada jam kerja) dan fingerprint PGP B60ED78199DAA36F52353550F982668E0536C704. Tidak dijelaskan aturan pengujian atau safe harbor.
 
   </details>
-- [CSIRT Toscana](https://csirt.regione.toscana.it/contatti/) 📩
+- [CSIRT Toscana](https://csirt.regione.toscana.it/contatti/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -229,7 +235,7 @@
   - Formulir kontak pihak ketiga di balik registrasi akun; kelayakan pendaftar asing belum terverifikasi; eskalasi via CSIRT Italia bila registrasi gagal.
 
   </details>
-- [CSIRT Umbria](https://csirt.regione.umbria.it) 📩
+- [CSIRT Umbria](https://csirt.regione.umbria.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -240,7 +246,7 @@
   - CSIRT regional pendukung administrasi lokal; csirt@regione.umbria.it + modul "Segnalazioni"
 
   </details>
-- [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) 📩
+- [Roma Capitale - Ufficio Gestione delle Minacce e della Vulnerabilità](https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -251,7 +257,7 @@
   - Halaman kontak kantor pengelolaan ancaman dan kerentanan departemen keamanan siber Roma Capitale. Tercantum segreteria.cybersecurity@comune.roma.it dan PEC protocollo.cybersecurity@pec.comune.roma.it, tetapi tidak ada kebijakan pengungkapan publik, aturan pengujian, atau safe harbor.
 
   </details>
-- [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) 📩
+- [Sardegna Servizio SicurezzaIT / Settore CERT](https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -287,7 +293,7 @@
 
   </details>
 
-- [CSI Piemonte](https://www.csipiemonte.it/it/responsible-disclosure-policy) 🛡️ 🏆
+- [CSI Piemonte](https://www.csipiemonte.it/it/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -302,7 +308,7 @@
 
   </details>
 
-- [Doctorsa](https://doctorsa.com/.well-known/security.txt) 🛡️ 🏅 (parsial)
+- [Doctorsa](https://doctorsa.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -326,7 +332,7 @@
 
   </details>
 
-- [OpenContent - Stanza del Cittadino](https://www.opencontent.it/responsible-disclosure-policy.html) 🛡️ 🏆
+- [OpenContent - Stanza del Cittadino](https://www.opencontent.it/responsible-disclosure-policy.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -341,7 +347,7 @@
 
   </details>
 
-- [PagoPA S.p.A. - pagoPA & IO](https://www.pagopa.gov.it/security.html) 🛡️
+- [PagoPA S.p.A. - pagoPA & IO](https://www.pagopa.gov.it/security.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -377,7 +383,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-UniBo - Università di Bologna](https://site.unibo.it/cert-unibo/en/contact/) 📩
+- [CERT-UniBo - Università di Bologna](https://site.unibo.it/cert-unibo/en/contact/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -388,7 +394,7 @@
   - Tanpa pengakuan terjanji; CSIRT kampus cert@unibo.it (staf bernama, PGP terbit); izin-dulu.
 
   </details>
-- [Università Ca' Foscari Venezia](https://www.unive.it/.well-known/security.txt) 📩
+- [Università Ca' Foscari Venezia](https://www.unive.it/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -399,7 +405,7 @@
   - Kontak security@unive.it; berlaku hingga 2026-12-31. Tidak ada kebijakan atau aturan pengujian di file tersebut.
 
   </details>
-- [Università degli Studi di Milano (Settore Cybersecurity)](https://work.unimi.it/servizi/security_gdpr/135078.htm) 📩
+- [Università degli Studi di Milano (Settore Cybersecurity)](https://work.unimi.it/servizi/security_gdpr/135078.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -410,7 +416,7 @@
   - Halaman NIS2: komunitas akademik wajib melaporkan kerentanan pada sistem ke sicurezza@unimi.it atau lewat tiket SPOC; rencana pengelolaan kerentanan lengkap hanya untuk staf universitas. Tidak ada izin pengujian publik.
 
   </details>
-- [Università di Genova](https://unige.it) 📩
+- [Università di Genova](https://unige.it) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

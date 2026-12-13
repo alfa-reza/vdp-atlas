@@ -5,10 +5,16 @@
 > [!NOTE]
 > **28 public programs** synced from GoBugFree (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
 
-- [Abacus Research](https://app.gobugfree.com/public/engagements/abacus/abacus-research) 💰
+<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
+
+- [Abacus Research](https://app.gobugfree.com/public/engagements/abacus/abacus-research) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -45,7 +51,7 @@
   - Platform-managed program
 
   </details>
-- [BDO Switzerland](https://app.gobugfree.com/public/engagements/bdo/bdo) 💰
+- [BDO Switzerland](https://app.gobugfree.com/public/engagements/bdo/bdo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -93,7 +99,7 @@
   - Platform-managed program
 
   </details>
-- [fidentity](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity) 💰
+- [fidentity](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -118,7 +124,7 @@
   - Platform-managed program
 
   </details>
-- [GObugfree](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh) 💰
+- [GObugfree](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -166,7 +172,7 @@
   - Platform-managed program
 
   </details>
-- [Liechtenstein National Administration (LLV) - Public](https://app.gobugfree.com/public/engagements/llv/llv-pub) 💰
+- [Liechtenstein National Administration (LLV) - Public](https://app.gobugfree.com/public/engagements/llv/llv-pub) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -202,7 +208,7 @@
   - Platform-managed program
 
   </details>
-- [netplus.ch SA](https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus) 💰
+- [netplus.ch SA](https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -262,7 +268,7 @@
   - Platform-managed program
 
   </details>
-- [Swiss Bankers](https://app.gobugfree.com/public/engagements/swissb-org/swissb) 💰
+- [Swiss Bankers](https://app.gobugfree.com/public/engagements/swissb-org/swissb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -286,7 +292,7 @@
   - Platform-managed program
 
   </details>
-- [Threema](https://app.gobugfree.com/public/engagements/threema-org/threema) 💰
+- [Threema](https://app.gobugfree.com/public/engagements/threema-org/threema) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 

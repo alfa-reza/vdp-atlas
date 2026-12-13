@@ -4,8 +4,14 @@
 
 **10 VDP & bounty aktif** · **11 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (7)](#perusahaan--platform-7) · [Universitas & institusi (3)](#universitas--institusi-3)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NSM / NorCERT (Norwegian National Security Authority)](https://nsm.no/) 📩
+- [NSM / NorCERT (Norwegian National Security Authority)](https://nsm.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -28,7 +34,7 @@
 
 ## Pemerintah daerah (10)
 
-- [Oslo](https://www.oslo.kommune.no/security-policy/) 🏅
+- [Oslo](https://www.oslo.kommune.no/security-policy/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -41,7 +47,7 @@
 
   </details>
 
-- [University of Oslo](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) 🏆 ✉️
+- [University of Oslo](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -59,7 +65,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Askøy kommune](https://askoy.kommune.no/) 📩
+- [Askøy kommune](https://askoy.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -71,7 +77,7 @@
   - Kanal: email, security_txt
 
   </details>
-- [Bergen kommune](https://www.bergen.kommune.no/.well-known/security.txt) 📩 🏅
+- [Bergen kommune](https://www.bergen.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -83,7 +89,7 @@
   - Terbuka untuk peneliti internasional. Security.txt resmi menyambut "friendly bug report" (kontak dulu untuk metode pemicu alarm/DoS) dan menjanjikan pengakuan publik untuk laporan severity tinggi, tetapi berkas kedaluwarsa 2024-10-24; minta izin/konfirmasi sebelum pengujian apa pun; cek apakah berkas diperbarui.
 
   </details>
-- [Bærum kommune](https://www.baerum.kommune.no/) 📩 🏅
+- [Bærum kommune](https://www.baerum.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -97,7 +103,7 @@
   - security.txt menyambut laporan bug yang baik dan meminta peneliti menghubungi terlebih dahulu sebelum menggunakan metode yang dapat memicu peringatan atau denial of service. Tidak ada pernyataan safe harbor yang dipublikasikan.
 
   </details>
-- [Innlandet fylkeskommune](https://www.innlandetfylke.no/) 📩 🏅
+- [Innlandet fylkeskommune](https://www.innlandetfylke.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -110,7 +116,7 @@
   - security.txt sudah melewati tanggal Expires (2025-01-06). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.
 
   </details>
-- [Porsgrunn kommune](https://www.porsgrunn.kommune.no/) 📩 🏅
+- [Porsgrunn kommune](https://www.porsgrunn.kommune.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -123,7 +129,7 @@
   - security.txt sudah melewati tanggal Expires (2025-12-31). Berkas ini menyambut laporan bug yang baik dan meminta kontak lebih dahulu sebelum metode yang dapat memicu peringatan atau denial of service.
 
   </details>
-- [Stavanger kommune](https://www.stavanger.kommune.no/.well-known/security.txt) 📩 🏅
+- [Stavanger kommune](https://www.stavanger.kommune.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -135,7 +141,7 @@
   - Isi security.txt (dikoleksi 2026-10-23) menyambut "friendly bug report" dengan pengakuan publik untuk temuan severity tinggi, tetapi berkas kedaluwarsa 2024-01-01; tanya dulu dan cek apakah berkas diperbarui.
 
   </details>
-- [Vestland fylkeskommune](https://www.vestlandfylke.no/) 📩
+- [Vestland fylkeskommune](https://www.vestlandfylke.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -148,7 +154,7 @@
   - security.txt sudah melewati tanggal Expires (2025-12-13). Halaman kebijakan yang tertaut hanya merupakan saluran kontak dan meminta kontak lebih dahulu sebelum metode yang dapat menyebabkan denial of service; tidak ada pernyataan safe harbor yang dipublikasikan.
 
   </details>
-- [Voss herad](https://voss.herad.no/) 📩 🏅
+- [Voss herad](https://voss.herad.no/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -166,7 +172,7 @@
 
 ## Perusahaan & platform (7)
 
-- [itslearning](https://itslearning.com/privacy-commitment/responsible-disclosure) 🛡️ 🏆 (parsial)
+- [itslearning](https://itslearning.com/privacy-commitment/responsible-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -180,7 +186,7 @@
 
   </details>
 
-- [Kahoot!](https://kahoot.com/disclosure-policy.txt) 🛡️
+- [Kahoot!](https://kahoot.com/disclosure-policy.txt) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -215,7 +221,7 @@
 
   </details>
 
-- [Qbee](https://docs.qbee.io/security/vulnerability-disclosure-policy) 🛡️ 📌 🏆 🏅 🎁
+- [Qbee](https://docs.qbee.io/security/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -230,7 +236,7 @@
 
   </details>
 
-- [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) 🏆 🎁
+- [Vipps AS](https://www.vipps.no/sikkerhet/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -246,7 +252,7 @@
 
   </details>
 
-- [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) 🛡️
+- [Vy](https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -263,7 +269,7 @@
 
 ## Universitas & institusi (3)
 
-- [Kristiania University College](https://www.kristiania.no/) 🛡️ 🏆
+- [Kristiania University College](https://www.kristiania.no/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -286,7 +292,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [NTNU (Norwegian University of Science and Technology)](https://www.ntnu.no/.well-known/security.txt) 📩
+- [NTNU (Norwegian University of Science and Technology)](https://www.ntnu.no/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -297,7 +303,7 @@
   - File ditandatangani; Kontak soc@ntnu.no; berlaku hingga 2026-12-31. Halaman NTNU SOC menjelaskan pemantauan dan respons insiden, bukan VDP eksternal. Hanya saluran kontak.
 
   </details>
-- [University of Bergen](https://www.uib.no/en/about-uib/organization/it-division) 📩
+- [University of Bergen](https://www.uib.no/en/about-uib/organization/it-division) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

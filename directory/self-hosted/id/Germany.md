@@ -4,12 +4,18 @@
 
 **44 VDP & bounty aktif** · **28 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (30)](#pemerintah-daerah-30) · [Perusahaan & platform (30)](#perusahaan--platform-30) · [Universitas & institusi (10)](#universitas--institusi-10)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
-- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) 🛡️ (parsial)
+- [BAMF - Federal Office for Migration and Refugees](https://www.BAMF.de/DE/Service/CVD/cvd-richtlinie_node.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -21,7 +27,7 @@
 
   </details>
 
-- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) 🛡️ 🏆
+- [BSI/CERT-Bund CVD](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,7 +44,7 @@
 
 ## Pemerintah daerah (30)
 
-- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) 🏅
+- [Berlin](https://www.berlin.de/wir-ueber-uns/7470309-4219174-vulnerability-disclosure-policy.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -51,7 +57,7 @@
 
   </details>
 
-- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) 🛡️ 🏆 ✉️
+- [FH Münster](https://www.fh-muenster.de/en/informationssicherheit/fhms-cert/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -66,7 +72,7 @@
 
   </details>
 
-- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) ✉️
+- [Fulda UAS](https://it-sicherheit.hs-fulda.de/en/vorfall_melden/schwachstelle/index.html) <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -79,7 +85,7 @@
 
   </details>
 
-- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) 🛡️ 🏆
+- [Landkreis Miltenberg](https://www.landkreis-miltenberg.de/vdp.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -93,7 +99,7 @@
 
   </details>
 
-- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) 🛡️ 🏅 (parsial)
+- [Main-Kinzig-Kreis](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -107,7 +113,7 @@
 
   </details>
 
-- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) 🛡️ 🏆
+- [Mainz](https://mainz.de/cvd-meldung-von-schwachstellen) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -133,7 +139,7 @@
 
   </details>
 
-- [Oberhausen](https://www.oberhausen.de/vdp) 🛡️ 🏆
+- [Oberhausen](https://www.oberhausen.de/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -147,7 +153,7 @@
 
   </details>
 
-- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) 🏆
+- [Ravensburg](https://www.ravensburg.de/rv/security-policy.php) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -159,7 +165,7 @@
 
   </details>
 
-- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) 🛡️
+- [Sächsische Staatskanzlei](https://www.sachsen.de/richtlinie-zur-meldung-von-schwachstellen-cvd-policy-6491.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -172,7 +178,7 @@
 
   </details>
 
-- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) 🛡️ 🏆
+- [THWS](https://itsc.thws.de/en/itsc/white-hat-heroes/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -187,7 +193,7 @@
 
   </details>
 
-- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) 🏆
+- [TU Braunschweig](https://www.tu-braunschweig.de/en/ciso/security-operations-center/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -199,7 +205,7 @@
 
   </details>
 
-- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) 🛡️ ✉️
+- [Wuppertal](https://digital.wuppertal.de/medien_digitalisierung/10_ISMS_Stadt_Wuppertal_Richtlinie_zur_Offenlegung_von_Sicherheitsluecken_V2.0.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -218,7 +224,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) 📩
+- [Bayern-CERT / LSI Bayern](https://www.cert.bayern.de/mam/aktuelles/rfc2350_bayern-cert.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -229,7 +235,7 @@
   - Konstituensi otoritas Bayern; temuan pasif/koordinasi saja.
 
   </details>
-- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) 📩
+- [CERT Mecklenburg-Vorpommern](https://www.regierung-mv.de/Landesregierung/im/Digitalisierung/informationssicherheit/informationssicherheit-in-der-verwaltung/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -240,7 +246,7 @@
   - Tim tanggap darurat komputer untuk badan kota dan negara bagian di Mecklenburg-Vorpommern. Kunci PGP dan deskripsi RFC2350 diterbitkan.
 
   </details>
-- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) 📩
+- [CERT Nord (Schleswig-Holstein, Hamburg, Bremen, Sachsen-Anhalt)](https://www.certnord.de) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -251,7 +257,7 @@
   - CERT untuk administrasi negara bagian Schleswig-Holstein, Hamburg, Bremen dan Sachsen-Anhalt, dioperasikan di Dataport. Laporan insiden via email atau telepon; formulir pelaporan tersedia dalam PDF.
 
   </details>
-- [CERT NRW](https://cert.nrw.de/disclosure.html) 📩
+- [CERT NRW](https://cert.nrw.de/disclosure.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -263,7 +269,7 @@
   - CERT administrasi negara bagian Nordrhein-Westfalen. Menerbitkan kebijakan pengungkapan terkoordinasi dan dapat dihubungi di cert@it.nrw.de.
 
   </details>
-- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) 📩
+- [CERT Rheinland-Pfalz (CERT-rlp)](https://cert.rlp.de/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -277,7 +283,7 @@
   - CERT administrasi negara bagian Rheinland-Pfalz. RFC2350 mencantumkan soc@cert.rlp.de; security.txt rlp.de mencantumkan security@cert.rlp.de sebagai kontak.
 
   </details>
-- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) 📩
+- [CERT-Brandenburg / ZIT-BB](https://zit-bb.brandenburg.de/zit-bb/de/leistungen/cert-brandenburg/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -287,7 +293,7 @@
   - Halaman layanan CERT-Brandenburg yang menerima laporan kerentanan pasif tanpa safe harbor.
 
   </details>
-- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) 📩
+- [Landeshauptstadt Wiesbaden](https://www.wiesbaden.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -299,7 +305,7 @@
   - security.txt ibu kota negara bagian Hessen, Wiesbaden, dengan kontak keamanan TI kota.
 
   </details>
-- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) 📩
+- [SachsenCERT / Freistaat Sachsen](https://www.sachsen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -310,7 +316,7 @@
   - security.txt Negara Bagian Sachsen untuk kontak respons insiden, termasuk nomor telepon.
 
   </details>
-- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) 📩
+- [Stadt Aachen](https://www.aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -322,7 +328,7 @@
   - security.txt Kota Aachen. Penerimaan laporan ditangani KomCERT dari regio iT, penyedia TI pemerintah daerah, dengan kunci PGP yang diterbitkan.
 
   </details>
-- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) 📩
+- [Stadt Augsburg](https://www.augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -333,7 +339,7 @@
   - security.txt Kota Augsburg dengan alamat kontak keamanan TI sendiri.
 
   </details>
-- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) 📩
+- [Stadt Freiburg im Breisgau](https://www.freiburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -344,7 +350,7 @@
   - security.txt Kota Freiburg. Penerimaan laporan ditangani tim respons insiden komm.one, penyedia TI pemerintah kota Baden-Wuerttemberg.
 
   </details>
-- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) 📩
+- [Stadt Köln](https://www.koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -355,7 +361,7 @@
   - security.txt Kota Köln dengan kontak teknis untuk laporan keamanan.
 
   </details>
-- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) 📩
+- [Stadt Leipzig](https://www.leipzig.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -366,7 +372,7 @@
   - security.txt Kota Leipzig yang menunjuk ke kontak keamanan informasinya.
 
   </details>
-- [Stuttgart](https://stuttgart.de/.well-known/security.txt) 📩
+- [Stuttgart](https://stuttgart.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -376,7 +382,7 @@
   - Terbuka untuk peneliti internasional. Kontak security.txt saja; temuan pasif.
 
   </details>
-- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) 📩
+- [ThüringenCERT](https://landesrechenzentrum.thueringen.de/cert) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -387,7 +393,7 @@
   - CERT administrasi negara bagian Thüringen di Thüringer Landesrechenzentrum. Laporan eksternal dapat dikirim ke cert@tlrz.thueringen.de.
 
   </details>
-- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) 📩 🏆
+- [University of Münster](https://www.uni-muenster.de/CERT/en/incidents/acknowledgments.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -399,7 +405,7 @@
   - Daftar acknowledgments bertanggal; entri terbaru 23 Nov 2026.
 
   </details>
-- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) 📩
+- [Wissenschaftsstadt Darmstadt](https://www.darmstadt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -424,7 +430,7 @@
 
   </details>
 
-- [Avira](https://www.avira.com/en/support-vulnerability) 💰
+- [Avira](https://www.avira.com/en/support-vulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -436,7 +442,7 @@
 
   </details>
 
-- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) 🏆
+- [AVM](https://avm.de/service/sicherheitsinfos-zu-updates/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -449,7 +455,7 @@
 
   </details>
 
-- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) 🎁
+- [BASF](https://www.basf.com/global/en/legal/responsible-disclosure-statement.html) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -548,7 +554,7 @@
 
   </details>
 
-- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) 🛡️ 🏆
+- [Elevatry](https://www.elevatry.ai/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -562,7 +568,7 @@
 
   </details>
 
-- [Forgejo](https://forgejo.org/faq/) 🛡️ 📌 (parsial)
+- [Forgejo](https://forgejo.org/faq/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -687,7 +693,7 @@
 
   </details>
 
-- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) 🛡️
+- [Stadtwerke Bielefeld-Gruppe](https://www.stadtwerke-bielefeld.de/fileadmin/Dokumente/Disclosure_Policy_ext_DE.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -700,7 +706,7 @@
 
   </details>
 
-- [WEB.DE](https://bugbounty.web.de/english.html) 💰
+- [WEB.DE](https://bugbounty.web.de/english.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -728,7 +734,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) 📩
+- [AKDB](https://www.akdb.de/service/schwachstelle-melden/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -738,7 +744,7 @@
   - Portal pelaporan kerentanan AKDB untuk temuan pasif tanpa safe harbor atau pengakuan.
 
   </details>
-- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) 📩
+- [Dataport / CERT Nord](https://www.dataport.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -748,7 +754,7 @@
   - Security.txt Dataport yang menyediakan kontak pelaporan pasif tanpa ketentuan safe harbor.
 
   </details>
-- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) 📩
+- [Stadtwerke München (SWM)](https://www.swm.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -762,7 +768,7 @@
 
 ## Universitas & institusi (10)
 
-- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) 🛡️ 🏆
+- [Hochschule Bremen (HSB)](https://www.hs-bremen.de/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -781,7 +787,7 @@
 
   </details>
 
-- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) ✉️
+- [Universität Stuttgart (RUS-CERT)](https://cert.uni-stuttgart.de/responsible-disclosure) <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -799,7 +805,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) 📩
+- [FH Aachen](https://www.fh-aachen.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -810,7 +816,7 @@
   - Izin dulu.
 
   </details>
-- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) 📩
+- [Goethe-Universität Frankfurt](https://assets.uni-frankfurt.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -821,7 +827,7 @@
   - Kontak it-sicherheit@uni-frankfurt.de; file ditandatangani. Tidak ada kebijakan atau izin pengujian di file itu sendiri.
 
   </details>
-- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) 📩
+- [Humboldt-Universität zu Berlin](https://informationssicherheit.hu-berlin.de/de/schwachstellenmeldung) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -833,7 +839,7 @@
   - Kebijakan keamanan informasi HU dibaca lengkap: menerima laporan kerentanan di vulnerability@hu-berlin.de (dukungan S/MIME), meminta URL, dampak, dan langkah reproduksi yang konkret, menerima laporan anonim, serta melarang penyalahgunaan, DoS, social engineering, spam, dan kiriman hasil pemindaian otomatis tanpa dokumentasi. Tidak ada pernyataan perlindungan hukum (safe harbor)
 
   </details>
-- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) 📩 ✉️ 🔒 Sasaran layanan adalah komunitas KIT (mahasiswa, pegawai, profesor) ditambah tamu dan mitra.
+- [KIT-CERT (Karlsruhe Institute of Technology)](https://cert.kit.edu/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Sasaran layanan adalah komunitas KIT (mahasiswa, pegawai, profesor) ditambah tamu dan mitra.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -847,7 +853,7 @@
   - KIT-CERT menerima laporan kerentanan lewat email dan menyediakan security.txt; PDF kebijakannya hanya kerangka singkat, rincian penerimaan ada di dokumen organisasi.
 
   </details>
-- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) 📩
+- [Ludwig Maximilian University of Munich (LMU)](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/it-sicherheit/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -859,7 +865,7 @@
   - security.txt di lmu.de (kedaluwarsa 2026-12-16, Preferred-Languages de,en,be,uk) mencantumkan it.security@verwaltung.uni-muenchen.de dan abuse@lrz.de. Halaman IT-Sicherheit LMU telah dibaca; isinya panduan kata sandi, phishing, dan perlindungan data bagi pengguna, tanpa VDP atau izin pengujian.
 
   </details>
-- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) 📩
+- [Technical University of Munich (TUM)](https://www.it.tum.de/en/it/it-security/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -871,7 +877,7 @@
   - security.txt di tum.de (kedaluwarsa 2026-12-31) mencantumkan it-sicherheit@tum.de sebagai kontak. Halaman keamanan IT TUM (it.tum.de) telah dibaca dan berisi panduan keamanan umum; tidak ditemukan kebijakan pengungkapan kerentanan publik atau aturan pengujian.
 
   </details>
-- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) 📩
+- [Universität Augsburg](https://www.uni-augsburg.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -882,7 +888,7 @@
   - Kontak abuse@uni-augsburg.de; merujuk halaman keamanan universitas (https://www.uni-augsburg.de/sicherheit) dan kebijakan privasi. Tidak ada izin pengujian di file tersebut.
 
   </details>
-- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) 📩
+- [Universität zu Köln](https://uni-koeln.de/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

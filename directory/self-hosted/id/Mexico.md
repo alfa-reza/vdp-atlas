@@ -4,8 +4,14 @@
 
 **2 VDP & bounty aktif** · **6 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (4)](#universitas--institusi-4)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-MX](https://www.gob.mx/gncertmx) 📩
+- [CERT-MX](https://www.gob.mx/gncertmx) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -39,7 +45,7 @@
 
   </details>
 
-- [Primero Seguros](https://portal.primeroseguros.com/politicas_vdp.php) 🛡️ 🏆
+- [Primero Seguros](https://portal.primeroseguros.com/politicas_vdp.php) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -58,7 +64,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Kueski](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) 📩
+- [Kueski](https://preguntas.frecuentes.kueski.com/hc/es/articles/12325021431323-Programa-de-Divulgaci%C3%B3n-Coordinada-de-Vulnerabilidades) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -76,7 +82,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) 📩
+- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -89,7 +95,7 @@
   - CSIRT sektoral jaringan riset dan pendidikan nasional Meksiko (RNIE) yang melayani institusi pendidikan tinggi dan riset anggota CUDI. Profil RFC 2350 dan halaman kontak mencantumkan csirt@cudi.edu.mx untuk laporan kerentanan dan insiden. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
 
   </details>
-- [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) 📩
+- [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -100,7 +106,7 @@
   - CSIRT-UADY adalah tim tanggap insiden keamanan siber Universitas Autónoma de Yucatán. Profil RFC 2350 mereka mencantumkan csirt@correo.uady.mx untuk laporan insiden dan seguridad@correo.uady.mx untuk informasi umum, disertai kunci PGP. Tidak ada safe harbor, hadiah, atau pengakuan yang dinyatakan.
 
   </details>
-- [UNAM-CERT](https://www.cert.unam.mx/incidentes) 📩
+- [UNAM-CERT](https://www.cert.unam.mx/incidentes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -110,7 +116,7 @@
   - "semua laporan ditangani"; izin dulu.
 
   </details>
-- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) 📩 🔒 Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut.
+- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut.
   <details>
   <summary>Informasi tambahan</summary>
 

@@ -4,12 +4,18 @@
 
 **3 active VDPs/bounties** · **3 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (4)](#companies--platforms-4)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
-- [Azercosmos](https://azercosmos.az/) 🛡️
+- [Azercosmos](https://azercosmos.az/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -30,7 +36,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT.GOV.AZ](https://cert.gov.az) 📩
+- [CERT.GOV.AZ](https://cert.gov.az) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -43,7 +49,7 @@
 
 ## Companies & platforms (4)
 
-- [CyberStar](https://cyberstar.az/) 🛡️ 🏅
+- [CyberStar](https://cyberstar.az/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -59,7 +65,7 @@
 
   </details>
 
-- [Təndir](https://tendir.fun/) 🛡️
+- [Təndir](https://tendir.fun/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -80,7 +86,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Azercell CSIRT (Telecom CERT)](https://www.azercell.com/en/about-us/rfc2350.html) 📩
+- [Azercell CSIRT (Telecom CERT)](https://www.azercell.com/en/about-us/rfc2350.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -91,7 +97,7 @@
   - Azercell's Telecom CERT, a FIRST member since 2026, publishes an RFC 2350 description. Incident reports go to incident@azercell.com; cert@azercell.com is the general collaboration address, with PGP available.
 
   </details>
-- [Azərlotereya (Misli.az)](https://www.misli.az/) 📩
+- [Azərlotereya (Misli.az)](https://www.misli.az/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

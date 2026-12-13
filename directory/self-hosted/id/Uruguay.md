@@ -4,8 +4,14 @@
 
 **4 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (6)](#perusahaan--platform-6)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) 📩
+- [CERTuy](https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -27,7 +33,7 @@
 
 ## Perusahaan & platform (6)
 
-- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) 🛡️
+- [AFAP Itaú](https://www.afapitau.com.uy/ciberseguridad) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -40,7 +46,7 @@
 
   </details>
 
-- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) 🛡️
+- [Banco Itaú Uruguay](https://www.itau.com.uy/inst/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -54,7 +60,7 @@
 
   </details>
 
-- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) 🛡️ 🏅 (parsial)
+- [La Banca de Quinielas](https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -67,7 +73,7 @@
 
   </details>
 
-- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) 🛡️
+- [OCA](https://oca.uy/ciber-seguridad/divulgacion-responsable.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -86,7 +92,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT Antel](https://antel.com.uy/web/csirt) 📩 🔒 CSIRT melayani Antel dan pelanggannya sebagai komunitas sasaran.
+- [CSIRT Antel](https://antel.com.uy/web/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> CSIRT melayani Antel dan pelanggannya sebagai komunitas sasaran.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -97,7 +103,7 @@
   - CSIRT Antel adalah tim respons insiden milik perusahaan telekomunikasi negara, anggota FIRST yang didirikan pada 2005. Tim ini menerima laporan peristiwa keamanan lewat email csirt@antel.com.uy, mendukung surat terenkripsi PGP, dan memperlakukan laporan sebagai rahasia menurut hukum Uruguay 18.381.
 
   </details>
-- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) 📩
+- [GNS Software](https://www.gns.com.uy/legal/gestion-de-incidentes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

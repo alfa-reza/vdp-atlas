@@ -5,10 +5,16 @@
 > [!NOTE]
 > **48 public programs** synced from YesWeHack (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
 
-- [3DS OUTSCALE](https://yeswehack.com/programs/outscale) 💰
+<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
+
+- [3DS OUTSCALE](https://yeswehack.com/programs/outscale) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -18,7 +24,7 @@
   - Out-of-scope assets: 11
 
   </details>
-- [ATG Public Bug Bounty Program](https://yeswehack.com/programs/atg-public-bug-bounty-program) 💰
+- [ATG Public Bug Bounty Program](https://yeswehack.com/programs/atg-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -29,7 +35,7 @@
   - Country: SE (inferred by scraper, unverified)
 
   </details>
-- [BookBeat](https://yeswehack.com/programs/bookbeat) 💰
+- [BookBeat](https://yeswehack.com/programs/bookbeat) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -39,7 +45,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [BoursoBank Bug Bounty Program](https://yeswehack.com/programs/boursobank-bug-bounty-program) 💰
+- [BoursoBank Bug Bounty Program](https://yeswehack.com/programs/boursobank-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -49,7 +55,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Bug Bounty Program - BlaBlaCar](https://yeswehack.com/programs/bug-bounty-program-blablacar) 💰
+- [Bug Bounty Program - BlaBlaCar](https://yeswehack.com/programs/bug-bounty-program-blablacar) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -59,7 +65,7 @@
   - Out-of-scope assets: 3
 
   </details>
-- [CyberGhost - Bug Bounty Program](https://yeswehack.com/programs/cyberghost-bug-bounty-program) 💰
+- [CyberGhost - Bug Bounty Program](https://yeswehack.com/programs/cyberghost-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -69,7 +75,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [DANA Bug Bounty Program](https://yeswehack.com/programs/dana-bug-bounty-program) 💰
+- [DANA Bug Bounty Program](https://yeswehack.com/programs/dana-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -80,7 +86,7 @@
   - Country: ID (inferred by scraper, unverified)
 
   </details>
-- [DataDome Bot Bounty](https://yeswehack.com/programs/datadome-bot-bounty) 💰
+- [DataDome Bot Bounty](https://yeswehack.com/programs/datadome-bot-bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -90,7 +96,7 @@
   - Out-of-scope assets: 4
 
   </details>
-- [DataDome Bug Bounty](https://yeswehack.com/programs/datadome-bug-bounty) 💰
+- [DataDome Bug Bounty](https://yeswehack.com/programs/datadome-bug-bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -100,7 +106,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [DECATHLON](https://yeswehack.com/programs/decathlon) 💰
+- [DECATHLON](https://yeswehack.com/programs/decathlon) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -110,7 +116,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Doctolib](https://yeswehack.com/programs/doctolib-public-bug-bounty-program) 💰
+- [Doctolib](https://yeswehack.com/programs/doctolib-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -120,7 +126,7 @@
   - Out-of-scope assets: 26
 
   </details>
-- [Dossier Medical Partagé Bug Bounty Program](https://yeswehack.com/programs/dossier-medical-partage-program) 💰
+- [Dossier Medical Partagé Bug Bounty Program](https://yeswehack.com/programs/dossier-medical-partage-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -132,7 +138,7 @@
   - Organisation type: government
 
   </details>
-- [ExpressVPN - Bug Bounty Program](https://yeswehack.com/programs/expressvpn-bug-bounty-program) 💰
+- [ExpressVPN - Bug Bounty Program](https://yeswehack.com/programs/expressvpn-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -142,7 +148,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Ezviz - Bug Bounty Program](https://yeswehack.com/programs/ezviz-bug-bounty-program) 💰
+- [Ezviz - Bug Bounty Program](https://yeswehack.com/programs/ezviz-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -164,7 +170,7 @@
   - Organisation type: government
 
   </details>
-- [GRW Trading FZE - Open Bug Bounty Program](https://yeswehack.com/programs/grw-trading-fze-bug-bounty-program) 💰
+- [GRW Trading FZE - Open Bug Bounty Program](https://yeswehack.com/programs/grw-trading-fze-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -174,7 +180,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [HARMAN International - Web Applications](https://yeswehack.com/programs/harman-international-web-applications) 💰
+- [HARMAN International - Web Applications](https://yeswehack.com/programs/harman-international-web-applications) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -184,7 +190,7 @@
   - Out-of-scope assets: 7
 
   </details>
-- [Harman International Lifestyle Products & Services](https://yeswehack.com/programs/harman-international-public-bug-bounty) 💰
+- [Harman International Lifestyle Products & Services](https://yeswehack.com/programs/harman-international-public-bug-bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -194,7 +200,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [IMOU Public Bug Bounty Program](https://yeswehack.com/programs/imou-public-bug-bounty-program) 💰
+- [IMOU Public Bug Bounty Program](https://yeswehack.com/programs/imou-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -204,7 +210,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Infomaniak Bug Bounty program](https://yeswehack.com/programs/infomaniak-bug-bounty-program) 💰
+- [Infomaniak Bug Bounty program](https://yeswehack.com/programs/infomaniak-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -214,7 +220,7 @@
   - Out-of-scope assets: 18
 
   </details>
-- [Kiteworks Public Bug Bounty Program](https://yeswehack.com/programs/kiteworks-public-bug-bounty-program-1) 💰
+- [Kiteworks Public Bug Bounty Program](https://yeswehack.com/programs/kiteworks-public-bug-bounty-program-1) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -224,7 +230,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Louis Vuitton Malletier - Public Bug Bounty Program](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program) 💰
+- [Louis Vuitton Malletier - Public Bug Bounty Program](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -234,7 +240,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [Maya - Public Bug Bounty Program](https://yeswehack.com/programs/maya-public-bug-bounty-program) 💰
+- [Maya - Public Bug Bounty Program](https://yeswehack.com/programs/maya-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -244,7 +250,7 @@
   - Out-of-scope assets: 3
 
   </details>
-- [MediaMarktSaturn Bug Bounty Program](https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program) 💰
+- [MediaMarktSaturn Bug Bounty Program](https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -255,7 +261,7 @@
   - Country: DE (inferred by scraper, unverified)
 
   </details>
-- [Mon Espace Santé (MES)](https://yeswehack.com/programs/mon-espace-sante-mes) 💰
+- [Mon Espace Santé (MES)](https://yeswehack.com/programs/mon-espace-sante-mes) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -266,7 +272,7 @@
   - Country: FR (inferred by scraper, unverified)
 
   </details>
-- [Moneybox Bug Bounty](https://yeswehack.com/programs/moneybox-bug-bounty) 💰
+- [Moneybox Bug Bounty](https://yeswehack.com/programs/moneybox-bug-bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -276,7 +282,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [OneDoc](https://yeswehack.com/programs/onedoc-sa-bug-bounty-program) 💰
+- [OneDoc](https://yeswehack.com/programs/onedoc-sa-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -287,7 +293,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [Ooredoo QPSC - Customer Portal Bug Bounty Program](https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program) 💰
+- [Ooredoo QPSC - Customer Portal Bug Bounty Program](https://yeswehack.com/programs/ooredoo-qpsc-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -298,7 +304,7 @@
   - Country: QA (inferred by scraper, unverified)
 
   </details>
-- [OTTO.DE Bug Bounty](https://yeswehack.com/programs/otto-de-bug-bounty) 💰
+- [OTTO.DE Bug Bounty](https://yeswehack.com/programs/otto-de-bug-bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -309,7 +315,7 @@
   - Country: DE (inferred by scraper, unverified)
 
   </details>
-- [OVHcloud](https://yeswehack.com/programs/ovh) 💰
+- [OVHcloud](https://yeswehack.com/programs/ovh) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -319,7 +325,7 @@
   - Out-of-scope assets: 3
 
   </details>
-- [Paddle.com Public Bug Bounty Program](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program) 💰
+- [Paddle.com Public Bug Bounty Program](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -329,7 +335,7 @@
   - Out-of-scope assets: 3
 
   </details>
-- [Pine Labs Bug Bounty Program](https://yeswehack.com/programs/pine-labs-bug-bounty-program) 💰
+- [Pine Labs Bug Bounty Program](https://yeswehack.com/programs/pine-labs-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -339,7 +345,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Private Internet Access - Bug Bounty Program](https://yeswehack.com/programs/private-internet-access-bug-bounty-program) 💰
+- [Private Internet Access - Bug Bounty Program](https://yeswehack.com/programs/private-internet-access-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -349,7 +355,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Programme de prime aux bogues du Gouvernement du Québec](https://yeswehack.com/programs/programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd) 💰
+- [Programme de prime aux bogues du Gouvernement du Québec](https://yeswehack.com/programs/programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -360,7 +366,7 @@
   - Country: CA (inferred by scraper, unverified)
 
   </details>
-- [Santé Publique France Bug Bounty Program](https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program) 💰
+- [Santé Publique France Bug Bounty Program](https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -371,7 +377,7 @@
   - Country: FR (inferred by scraper, unverified)
 
   </details>
-- [Swapcard](https://yeswehack.com/programs/swapcard) 💰
+- [Swapcard](https://yeswehack.com/programs/swapcard) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -381,7 +387,7 @@
   - Out-of-scope assets: 12
 
   </details>
-- [Swiss Post](https://yeswehack.com/programs/swiss-post) 💰
+- [Swiss Post](https://yeswehack.com/programs/swiss-post) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -392,7 +398,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [Swiss Post - E-Voting](https://yeswehack.com/programs/swiss-post-evoting) 💰
+- [Swiss Post - E-Voting](https://yeswehack.com/programs/swiss-post-evoting) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -402,7 +408,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [TeamViewer - Bounty Program](https://yeswehack.com/programs/teamviewer-bounty-program) 💰
+- [TeamViewer - Bounty Program](https://yeswehack.com/programs/teamviewer-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -412,7 +418,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Telenor Sweden Public Bug Bounty Program](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program) 💰
+- [Telenor Sweden Public Bug Bounty Program](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -423,7 +429,7 @@
   - Country: SE (inferred by scraper, unverified)
 
   </details>
-- [Tencent Bug Bounty Program](https://yeswehack.com/programs/tencent-bug-bounty-program) 💰
+- [Tencent Bug Bounty Program](https://yeswehack.com/programs/tencent-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -433,7 +439,7 @@
   - Out-of-scope assets: 6
 
   </details>
-- [toom Baumarkt GmbH - Webshop](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program) 💰
+- [toom Baumarkt GmbH - Webshop](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -444,7 +450,7 @@
   - Country: DE (inferred by scraper, unverified)
 
   </details>
-- [VFS Global Bug Bounty Program](https://yeswehack.com/programs/vfs-global-bug-bounty-program) 💰
+- [VFS Global Bug Bounty Program](https://yeswehack.com/programs/vfs-global-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -454,7 +460,7 @@
   - Out-of-scope assets: 18
 
   </details>
-- [vidaXL Services - Open Bug Bounty Program](https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program) 💰
+- [vidaXL Services - Open Bug Bounty Program](https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -464,7 +470,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [VINCI SA - Public program](https://yeswehack.com/programs/vincisa-public-program) 💰
+- [VINCI SA - Public program](https://yeswehack.com/programs/vincisa-public-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -474,7 +480,7 @@
   - Out-of-scope assets: 7
 
   </details>
-- [YesWeHack](https://yeswehack.com/programs/yes-we-hack) 💰
+- [YesWeHack](https://yeswehack.com/programs/yes-we-hack) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -494,7 +500,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [ZECIBLE PUBLIC BUG BOUNTY PROGRAM](https://yeswehack.com/programs/zecible-public-bug-bounty-program) 💰
+- [ZECIBLE PUBLIC BUG BOUNTY PROGRAM](https://yeswehack.com/programs/zecible-public-bug-bounty-program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 

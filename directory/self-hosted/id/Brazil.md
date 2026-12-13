@@ -4,8 +4,14 @@
 
 **6 VDP & bounty aktif** · **39 kontak pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (12)](#perusahaan--platform-12) · [Universitas & institusi (15)](#universitas--institusi-15)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (9)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Banco Central do Brasil](https://www.bcb.gov.br/) 📩
+- [Banco Central do Brasil](https://www.bcb.gov.br/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -26,7 +32,7 @@
   - security.txt RFC 9116 institusional milik bank sentral Brasil, mencantumkan security@bcb.gov.br sebagai kontak laporan kerentanan; berkas itu juga menautkan profil OpenBugBounty. Tidak ada teks kebijakan atau safe harbor di dalamnya.
 
   </details>
-- [CNJ / ETIR-CNJ](https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/) 📩
+- [CNJ / ETIR-CNJ](https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -37,7 +43,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; ETIR-CNJ juga menerima laporan "qualquer pessoa" via abuse@cnj.jus.br per FAQ resmi.
 
   </details>
-- [CTIR Gov](https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes) 📩
+- [CTIR Gov](https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -48,7 +54,7 @@
   - Tanpa pengakuan dijanjikan; laporkan ke ETIR pemilik aset dulu, CTIR sebagai koordinator/fallback.
 
   </details>
-- [MAPA ETIR](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes) 📩
+- [MAPA ETIR](https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -59,7 +65,7 @@
   - Tanpa pengakuan dijanjikan; format laporan email terstruktur.
 
   </details>
-- [MIDR ETIR](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) 📩
+- [MIDR ETIR](https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -70,7 +76,7 @@
   - Tanpa pengakuan dijanjikan; etir@mdr.gov.br + PGP.
 
   </details>
-- **TRF1** 📩
+- **TRF1** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -80,7 +86,7 @@
   - Tanpa pengakuan dijanjikan.
 
   </details>
-- [TRF3 CLRI](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) 📩
+- [TRF3 CLRI](https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -91,7 +97,7 @@
   - Tanpa pengakuan dijanjikan; terdaftar CERT.br.
 
   </details>
-- [TRT16](https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744) 📩
+- [TRT16](https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -102,7 +108,7 @@
   - Tanpa pengakuan dijanjikan.
 
   </details>
-- **TST** 📩
+- **TST** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -115,7 +121,7 @@
 
 ## Pemerintah daerah (9)
 
-- [Afya](https://security.afya.com.br/vdp/) 🛡️ 🏅
+- [Afya](https://security.afya.com.br/vdp/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -129,7 +135,7 @@
 
   </details>
 
-- [Network Education](https://network.education/seguranca) 🛡️ 🏅
+- [Network Education](https://network.education/seguranca) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -143,7 +149,7 @@
 
   </details>
 
-- [Santana de Parnaíba: Anna-IA Responsible Disclosure](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) 🛡️ (parsial)
+- [Santana de Parnaíba: Anna-IA Responsible Disclosure](https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -160,7 +166,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ATI-PE](https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov) 📩
+- [ATI-PE](https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -171,7 +177,7 @@
   - "warga mana pun boleh memberi tahu"; kanal izin-dulu.
 
   </details>
-- [CSIRT Sefaz-SP](https://www.sfp.sp.gov.br/sefaz/servicos/csirt) 📩
+- [CSIRT Sefaz-SP](https://www.sfp.sp.gov.br/sefaz/servicos/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -182,7 +188,7 @@
   - Balasan email ≤2 hari kerja; kanal izin-dulu.
 
   </details>
-- **Itanhaém** 📩
+- **Itanhaém** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -192,7 +198,7 @@
   - Tanpa pengakuan dijanjikan; temuan tingkat kota.
 
   </details>
-- [TJDFT ETIR](https://www.tjdft.jus.br/.well-known/security.txt) 📩
+- [TJDFT ETIR](https://www.tjdft.jus.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -203,7 +209,7 @@
   - Tanpa pengakuan dijanjikan; klaster security.txt yudisial federal; baca security.txt live sebelum memakai.
 
   </details>
-- [TJGO](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) 📩
+- [TJGO](https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -213,7 +219,7 @@
   - Tanpa pengakuan dijanjikan; security.txt/ETIR yudisial negara bagian; verifikasi email publik ETIR langsung di halaman resmi.
 
   </details>
-- [TJRJ DESEG](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) 📩
+- [TJRJ DESEG](https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -227,7 +233,7 @@
 
 ## Perusahaan & platform (12)
 
-- [Lexxen](https://www.lexxen.com/pt-br/security) 🛡️ ✉️
+- [Lexxen](https://www.lexxen.com/pt-br/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -241,7 +247,7 @@
 
   </details>
 
-- [Planton / Planton Genius](https://planton.eco.br/es/seguridad) 🛡️
+- [Planton / Planton Genius](https://planton.eco.br/es/seguridad) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -254,7 +260,7 @@
 
   </details>
 
-- [SentinelHub](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) 🛡️ 🏅 (parsial)
+- [SentinelHub](https://sentinelhub.com.br/pt-br/divulgacao-responsavel) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -273,7 +279,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CAIS/RNP](https://plataforma.rnp.br/cais/rfc2350) 📩
+- [CAIS/RNP](https://plataforma.rnp.br/cais/rfc2350) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -284,7 +290,7 @@
   - Tanpa pengakuan dijanjikan; koordinator jaringan akademik nasional; jalur rujukan untuk universitas Brasil tanpa kanal sendiri.
 
   </details>
-- [Claro Brasil CSIRT](https://www.claro.com.br/seguranca) 📩
+- [Claro Brasil CSIRT](https://www.claro.com.br/seguranca) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -295,7 +301,7 @@
   - Halaman keamanan Claro menyediakan formulir CSIRT untuk melaporkan komunikasi mencurigakan atas nama Claro atau perangkat yang terkompromi, dan kebijakan privasi serta aturan keamanan pemasoknya mencantumkan csirt@claro.com.br sebagai kontak insiden. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- [CSIRT CAIXA (Caixa Econômica Federal)](https://ri.caixa.gov.br/aviso-de-privacidade/) 📩
+- [CSIRT CAIXA (Caixa Econômica Federal)](https://ri.caixa.gov.br/aviso-de-privacidade/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -306,7 +312,7 @@
   - Pemberitahuan privasi resmi Caixa mengarahkan siapa pun yang mencurigai email, pesan, atau panggilan palsu atas nama Caixa ke abuse@caixa.gov.br; tim CSIRT CAIXA juga terdaftar di CERT.br dengan alamat yang sama. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor yang diterbitkan.
 
   </details>
-- **CSIRT PRODESP** 📩
+- **CSIRT PRODESP** <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -316,7 +322,7 @@
   - Kanal izin-dulu.
 
   </details>
-- [CSIRT Vivo (Telefônica Brasil)](https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca) 📩
+- [CSIRT Vivo (Telefônica Brasil)](https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -327,7 +333,7 @@
   - Telefônica Brasil (Vivo) mencantumkan csirt.br@telefonica.com untuk laporan kerentanan atau ancaman yang memengaruhi infrastruktur Vivo. Tim CSIRT Telefônica/Vivo juga terdaftar di registri CSIRT Brasil CERT.br, dengan abuse.br@telefonica.com untuk kontak 24x7. Halaman resmi mengembalikan HTTP 403 ke pengambil konten kami, sehingga status safe harbor tidak dapat diverifikasi.
 
   </details>
-- [Nubank](https://nubank.com.br/) 📩
+- [Nubank](https://nubank.com.br/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -340,7 +346,7 @@
   - Nubank menerbitkan security.txt bertanda tangan PGP di domainnya sendiri dengan security@nubank.com.br sebagai kontak; berkas yang sama menunjuk ke kotak masuk VDP dan bug bounty yang dijalankan Bugcrowd. Berkas yang dihosting sendiri ini tidak memuat teks safe harbor.
 
   </details>
-- [Procempa TRI Porto Alegre](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) 📩
+- [Procempa TRI Porto Alegre](https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -351,7 +357,7 @@
   - Kanal izin-dulu.
 
   </details>
-- [Prodam-AM](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) 📩
+- [Prodam-AM](https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -362,7 +368,7 @@
   - Kanal izin-dulu.
 
   </details>
-- [VTEX](https://www.vtex.com/.well-known/security-disclosure-policy.txt) 📩 📌 🏅
+- [VTEX](https://www.vtex.com/.well-known/security-disclosure-policy.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -381,7 +387,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CEFET-RJ](https://chamados.cefet-rj.br/open.php) 📩
+- [CEFET-RJ](https://chamados.cefet-rj.br/open.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -391,7 +397,7 @@
   - Sistem tiket ETIR; izin dulu.
 
   </details>
-- [CSIRT Unicamp (Universidade Estadual de Campinas)](https://www.security.unicamp.br/contato/) 📩
+- [CSIRT Unicamp (Universidade Estadual de Campinas)](https://www.security.unicamp.br/contato/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -403,7 +409,7 @@
   - CSIRT Unicamp menangani insiden keamanan di jaringan universitas. Laporan dikirim lewat email ke security@unicamp.br atau abuse@unicamp.br, telepon (19) 3521-2289 atau 3521-2290, atau melalui kunci PGP yang diterbitkan di halaman kontak. Layanan insiden terbuka bagi komunitas internal maupun eksternal pada hari kerja.
 
   </details>
-- [ETIR-UFGD (Universidade Federal da Grande Dourados)](https://portal.ufgd.edu.br/coordenadoria/coin/etir) 📩
+- [ETIR-UFGD (Universidade Federal da Grande Dourados)](https://portal.ufgd.edu.br/coordenadoria/coin/etir) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -413,7 +419,7 @@
   - Tim insiden universitas yang dibentuk lewat Resolusi 12/2023. Tugasnya mencakup "tratamento de vulnerabilidades". Agen internal dan eksternal dapat melapor melalui email, halaman, telepon (67) 3410-2505, atau meja layanan COIN. Tidak ada ketentuan VDP, safe harbor, atau pengakuan yang dipublikasikan.
 
   </details>
-- [ETIR-UFMG (Universidade Federal de Minas Gerais)](https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/) 📩
+- [ETIR-UFMG (Universidade Federal de Minas Gerais)](https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -424,7 +430,7 @@
   - ETIR-UFMG adalah tim pencegahan, penanganan, dan respons insiden siber universitas. Insiden keamanan di jaringan UFMG dilaporkan lewat email ke etir@ufmg.br; layanan berjalan pada hari kerja pukul 8.00-18.00 dengan tenggat respons dua hari kerja.
 
   </details>
-- [IFAP](https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) 📩
+- [IFAP](https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -433,7 +439,7 @@
   - Izin dulu.
 
   </details>
-- [IFRN](https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) 📩
+- [IFRN](https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -442,7 +448,7 @@
   - Izin dulu.
 
   </details>
-- [UFCA](https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/) 📩
+- [UFCA](https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -451,7 +457,7 @@
   - Halaman respons insiden ETIR UFCA yang mendukung pelaporan pasif tanpa izin pengujian atau safe harbor.
 
   </details>
-- [UFG](https://protic.ufg.br/p/etir) 📩
+- [UFG](https://protic.ufg.br/p/etir) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -460,7 +466,7 @@
   - Kanal ETIR; izin dulu.
 
   </details>
-- [UFOB](https://ufob.edu.br) 📩
+- [UFOB](https://ufob.edu.br) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -469,7 +475,7 @@
   - Portal institusional UFOB dengan saluran pelaporan pasif dan tanpa kebijakan safe harbor atau pengakuan.
 
   </details>
-- [UFRGS TRI](https://www.ufrgs.br/tri/reportar-incidente/) 📩
+- [UFRGS TRI](https://www.ufrgs.br/tri/reportar-incidente/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -480,7 +486,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; layanan notifikasi insiden eksplisit terbuka untuk publik umum.
 
   </details>
-- [UFRJ SegTIC / TROTI (Universidade Federal do Rio de Janeiro)](https://seguranca.tic.ufrj.br/denuncie-um-incidente/) 📩
+- [UFRJ SegTIC / TROTI (Universidade Federal do Rio de Janeiro)](https://seguranca.tic.ufrj.br/denuncie-um-incidente/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -492,7 +498,7 @@
   - Tim respons insiden DivSEG/TROTI UFRJ menerima laporan insiden keamanan informasi melalui formulir daring atau email ke incidentes@tic.ufrj.br. Katalog layanan universitas menyatakan layanan ini terbuka bagi warga mana pun, dapat dilakukan secara anonim lewat formulir, dan memiliki tenggat 7 hari kerja.
 
   </details>
-- [UFSCar security.txt (Universidade Federal de São Carlos)](https://www.ufscar.br/.well-known/security.txt) 📩
+- [UFSCar security.txt (Universidade Federal de São Carlos)](https://www.ufscar.br/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -502,7 +508,7 @@
   - Berkas RFC 9116 di domain resmi universitas, ditandatangani PGP dan berlaku hingga 2027-06-26. Policy menunjuk https://www.sin.ufscar.br/governanca/politicas-e-normas; kunci PGP di https://www.sin.ufscar.br/chave-pgp.asc. Tidak ada safe harbor, hadiah, atau pengakuan dalam berkas.
 
   </details>
-- [UnB - Universidade de Brasília](https://etir.unb.br/quem-somos/) 📩
+- [UnB - Universidade de Brasília](https://etir.unb.br/quem-somos/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -511,7 +517,7 @@
   - Titik kontak sentral ETIR; izin dulu.
 
   </details>
-- [Unifor](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) 📩
+- [Unifor](https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -521,7 +527,7 @@
   - Terbuka untuk peneliti internasional. Tanpa pengakuan dijanjikan; formulir insiden keamanan/data terbuka untuk siapa pun.
 
   </details>
-- [USP CSIRT](https://CERT.br/csirts/brazil/) 📩
+- [USP CSIRT](https://CERT.br/csirts/brazil/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

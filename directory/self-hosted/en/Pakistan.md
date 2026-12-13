@@ -4,12 +4,18 @@
 
 **8 active VDPs/bounties** · **2 passive channels** · [National government (3)](#national-government-3) · [Companies & platforms (7)](#companies--platforms-7)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (3)
 
-- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) 📜 🏅
+- [PKCERT Cyber Patriot VDP](https://pkcert.gov.pk/cyber-patriot-program) <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -26,7 +32,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) 📩
+- [NCCIA](https://nccia.gov.pk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -36,7 +42,7 @@
   - security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test.
 
   </details>
-- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) 📩
+- [Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)](https://ntcert.pta.gov.pk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -51,7 +57,7 @@
 
 ## Companies & platforms (7)
 
-- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) 🛡️ 🏆
+- [Malkiyat Responsible Disclosure Policy](https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -65,7 +71,7 @@
 
   </details>
 
-- [Meri Pharmacy](https://meripharmacy.pk/) 🛡️
+- [Meri Pharmacy](https://meripharmacy.pk/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -80,7 +86,7 @@
 
   </details>
 
-- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) 🏆
+- [NayaPay Responsible Disclosure Program](https://www.nayapay.com/responsible-disclosure-program) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -96,7 +102,7 @@
 
   </details>
 
-- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) 🛡️ 🏆 ✉️ 🏅
+- [OTS Pakistan](https://otspk.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -111,7 +117,7 @@
 
   </details>
 
-- [Pak-LLM Coder](https://coder.pak-llm.com/security) 🏆
+- [Pak-LLM Coder](https://coder.pak-llm.com/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -124,7 +130,7 @@
 
   </details>
 
-- [ROZEE.PK](https://www.rozee.pk/) 💰 🛡️ (partial)
+- [ROZEE.PK](https://www.rozee.pk/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -140,7 +146,7 @@
 
   </details>
 
-- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) 🛡️ 🏆
+- [Scatter Instruments](https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 

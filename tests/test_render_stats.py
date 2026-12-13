@@ -47,14 +47,14 @@ class TestSelfRender(unittest.TestCase):
         p = self_prog(safe_harbor="explicit", reward="paid", recognition=["hall_of_fame"],
                       restriction={"type": "permission_first", "en": "Ask permission first.", "id": "x"})
         out = render_self_entry(p, "Xland", False, "en")
-        self.assertIn("💰", out.splitlines()[0])
-        self.assertIn("🛡️", out.splitlines()[0])
-        self.assertIn("🏆", out.splitlines()[0])
+        self.assertIn("banknote.svg", out.splitlines()[0])
+        self.assertIn("shield-check.svg", out.splitlines()[0])
+        self.assertIn("trophy.svg", out.splitlines()[0])
         self.assertIn("Ask permission first.", out.splitlines()[0])
 
     def test_passive_marked(self):
         out = render_self_entry(self_prog(program_type="passive"), "Xland", False, "en")
-        self.assertIn("📩", out.splitlines()[0])
+        self.assertIn("inbox.svg", out.splitlines()[0])
 
 
 class TestHostedRender(unittest.TestCase):
@@ -78,7 +78,7 @@ class TestHostedRender(unittest.TestCase):
         self.assertIn("(closed)", render_hosted_entry(self.base(submission_state="closed")).splitlines()[0])
         out = render_hosted_entry(self.base(submission_state="invite_only"))
         self.assertIn("invite-only", out.splitlines()[0])
-        self.assertIn("🔒", out.splitlines()[0])
+        self.assertIn("lock.svg", out.splitlines()[0])
 
     def test_zero_scope_is_shown(self):
         self.assertIn("Out-of-scope assets: 0", render_hosted_entry(self.base()))

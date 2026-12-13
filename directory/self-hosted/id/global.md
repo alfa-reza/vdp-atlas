@@ -4,12 +4,18 @@
 
 **641 VDP & bounty aktif** · **26 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (597)](#perusahaan--platform-597) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (68)](#open-source--infrastruktur-68)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
-- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) 🛡️ 🏅
+- [European Commission VDP](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -26,7 +32,7 @@
 
 ## Perusahaan & platform (597)
 
-- [0x](https://docs.0x.org/docs/developer-resources/bounties) 💰
+- [0x](https://docs.0x.org/docs/developer-resources/bounties) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -38,7 +44,7 @@
 
   </details>
 
-- [123FormBuilder](https://security.123formbuilder.com) 🎁
+- [123FormBuilder](https://security.123formbuilder.com) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -52,7 +58,7 @@
 
   </details>
 
-- [23andme](https://www.23andme.com/security-report/) 💰
+- [23andme](https://www.23andme.com/security-report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -63,7 +69,7 @@
 
   </details>
 
-- [4chan](https://www.4chan.org/security) 🎁
+- [4chan](https://www.4chan.org/security) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -109,7 +115,7 @@
 
   </details>
 
-- [Ably](https://ably.com/disclosure) 💰 🛡️ 🏆
+- [Ably](https://ably.com/disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -137,7 +143,7 @@
 
   </details>
 
-- [Accredible](https://www.accredible.com/whitehat) 💰
+- [Accredible](https://www.accredible.com/whitehat) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -160,7 +166,7 @@
 
   </details>
 
-- [Across Protocol](https://docs.across.to/introduction/bug-bounty) 💰
+- [Across Protocol](https://docs.across.to/introduction/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -197,7 +203,7 @@
 
   </details>
 
-- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) 💰 🛡️ 🏆 (parsial)
+- [Adobe](https://www.adobe.com/trust/security/bug-bounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -234,7 +240,7 @@
 
   </details>
 
-- [Agicap](https://agicap.com/en/bug-bounty/) 💰
+- [Agicap](https://agicap.com/en/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -257,7 +263,7 @@
 
   </details>
 
-- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) 💰
+- [AirSwap](https://blog.airswap.io/airswap-bug-bounty-4d7ec41f3ea7) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -269,7 +275,7 @@
 
   </details>
 
-- [AirVPN](https://airvpn.org/security_policy/) 💰
+- [AirVPN](https://airvpn.org/security_policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -292,7 +298,7 @@
 
   </details>
 
-- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) 🛡️ 🏆 (parsial)
+- [Alibaba Security Response Center (ASRC)](https://asrc.alibaba.com/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -318,7 +324,7 @@
 
   </details>
 
-- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) 🛡️ 📌 🏆 🏅 (parsial)
+- [Amazon Web Services (AWS VDP)](https://aws.amazon.com/security/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -332,7 +338,7 @@
 
   </details>
 
-- [Amp](https://ampcode.com/security/) 💰 🏆
+- [Amp](https://ampcode.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -358,7 +364,7 @@
 
   </details>
 
-- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) 🛡️ 🏅
+- [APNIC](https://www.apnic.net/community/security/apnic-vulnerability-reporting-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -372,7 +378,7 @@
 
   </details>
 
-- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) 💰 🛡️ 📌 🏆 🏅 (parsial)
+- [Apple (Apple Security Bounty)](https://security.apple.com/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -387,7 +393,7 @@
 
   </details>
 
-- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) 💰
+- [Aqua Security](https://www.aquasec.com/trust/security/responsible-disclosure-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -399,7 +405,7 @@
 
   </details>
 
-- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) 💰 🛡️ 🏅 🔒 Peneliti tidak boleh mengungkapkan secara publik tanpa persetujuan tertulis; pengungkapan terkoordinasi dilakukan setelah 90 hari atau setelah perbaikan diterapkan.
+- [Aramex](https://dotcomaramexprod.blob.core.windows.net/default/docs/default-source/legal-documents/aramex_responsible_disclosure_policy-_v-final.pdf) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Peneliti tidak boleh mengungkapkan secara publik tanpa persetujuan tertulis; pengungkapan terkoordinasi dilakukan setelah 90 hari atau setelah perbaikan diterapkan.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -415,7 +421,7 @@
 
   </details>
 
-- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) 🛡️ 🏆
+- [Arctic Wolf](https://arcticwolf.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -429,7 +435,7 @@
 
   </details>
 
-- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) 💰
+- [Ark](https://ark.dev/docs/program-incentives/security-vulnerability-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -463,7 +469,7 @@
 
   </details>
 
-- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) 💰
+- [Automata Network](https://blog.ata.network/automata-bug-bounty-program-23e974505d91) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -487,7 +493,7 @@
 
   </details>
 
-- [Avast!](https://www.avast.com/bug-bounty) 💰
+- [Avast!](https://www.avast.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -510,7 +516,7 @@
 
   </details>
 
-- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) 🛡️ 🏆 (parsial)
+- [Baidu Security Response Center (BSRC)](https://bsrc.baidu.com/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -546,7 +552,7 @@
 
   </details>
 
-- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) 💰
+- [Birdview PSA](https://www.easyprojects.net/company/vulnerability-reward-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -570,7 +576,7 @@
 
   </details>
 
-- [Bitfinex](https://www.bitfinex.com/bug-bounty/) 💰 🛡️
+- [Bitfinex](https://www.bitfinex.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -584,7 +590,7 @@
 
   </details>
 
-- [BitMEX](https://www.bitmex.com/app/security) 💰
+- [BitMEX](https://www.bitmex.com/app/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -607,7 +613,7 @@
 
   </details>
 
-- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) 💰
+- [bluesnap](https://www.bluesnap.com/legal/security-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -652,7 +658,7 @@
 
   </details>
 
-- [BringYour](https://bringyour.com/vdp) 🎁
+- [BringYour](https://bringyour.com/vdp) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -676,7 +682,7 @@
 
   </details>
 
-- [Buffer](https://buffer.com/legal#security) 💰 🏆 🎁
+- [Buffer](https://buffer.com/legal#security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -689,7 +695,7 @@
 
   </details>
 
-- [Bug Circuit](http://bugcircuit.com/legal/disclosure) 🛡️ 🏅
+- [Bug Circuit](http://bugcircuit.com/legal/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -758,7 +764,7 @@
 
   </details>
 
-- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) 💰 🛡️ 🏆 (parsial)
+- [ByteDance Security Response Center (ByteSRC)](https://src.bytedance.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -772,7 +778,7 @@
 
   </details>
 
-- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) 💰
+- [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -784,7 +790,7 @@
 
   </details>
 
-- [Canva](https://www.canva.com/security/bug-bounty/) 💰
+- [Canva](https://www.canva.com/security/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -807,7 +813,7 @@
 
   </details>
 
-- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) 🛡️ 🏆
+- [CCV Group](https://www.ccv.eu/en/over-ccv/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -823,7 +829,7 @@
 
   </details>
 
-- [Chameleon](https://www.trychameleon.com/security/disclosure) 💰
+- [Chameleon](https://www.trychameleon.com/security/disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -845,7 +851,7 @@
 
   </details>
 
-- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) 🏆
+- [Check Point Software Technologies](https://www.checkpoint.com/white-hat/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -857,7 +863,7 @@
 
   </details>
 
-- [CircleCi](https://circleci.com/security/) 🎁
+- [CircleCi](https://circleci.com/security/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -869,7 +875,7 @@
 
   </details>
 
-- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) 🛡️ 📌 🏅 (parsial)
+- [Cisco](https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -894,7 +900,7 @@
 
   </details>
 
-- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) 💰
+- [Classdojo](https://www.classdojo.com/securitydisclosureprogram/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -928,7 +934,7 @@
 
   </details>
 
-- [ClickUp](https://clickup.com/bug-bounty) 🛡️
+- [ClickUp](https://clickup.com/bug-bounty) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -941,7 +947,7 @@
 
   </details>
 
-- [Clio](https://www.clio.com/security/responsible-disclosure/) 💰
+- [Clio](https://www.clio.com/security/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -975,7 +981,7 @@
 
   </details>
 
-- [CloudCannon](https://cloudcannon.com/bug-bounty/) 💰
+- [CloudCannon](https://cloudcannon.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1020,7 +1026,7 @@
 
   </details>
 
-- [CodeChef](https://www.codechef.com/bug-bounty-program) 💰 🏅
+- [CodeChef](https://www.codechef.com/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1033,7 +1039,7 @@
 
   </details>
 
-- [Coder](https://www.coder.com/security/policy) 🏆 🎁
+- [Coder](https://www.coder.com/security/policy) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1048,7 +1054,7 @@
 
   </details>
 
-- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) 💰
+- [Coin Wallet](https://coinapp.zendesk.com/hc/en-us/articles/115001730468-Does-CoinSpace-have-a-bug-bounty-program-) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1060,7 +1066,7 @@
 
   </details>
 
-- [CoinJar](https://www.coinjar.com/bounty) 💰
+- [CoinJar](https://www.coinjar.com/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1072,7 +1078,7 @@
 
   </details>
 
-- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) 💰
+- [Coinpayments](https://www.coinpayments.net/help-bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1084,7 +1090,7 @@
 
   </details>
 
-- [Cointracker](https://www.cointracker.io/security) 💰
+- [Cointracker](https://www.cointracker.io/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1096,7 +1102,7 @@
 
   </details>
 
-- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) 🛡️ 🏆 (parsial)
+- [Commerzbank](https://www.commerzbank.de/konzern/sec/security.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1169,7 +1175,7 @@
 
   </details>
 
-- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) 💰
+- [cPanel](https://support.cpanel.net/hc/en-us/articles/1500003739801-cPanel-Security-Bounty-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1238,7 +1244,7 @@
 
   </details>
 
-- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) 🏆
+- [Custellence](https://www.custellence.com/responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1294,7 +1300,7 @@
 
   </details>
 
-- [Deedster](https://deedster.com/security/) 🛡️
+- [Deedster](https://deedster.com/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1308,7 +1314,7 @@
 
   </details>
 
-- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) 💰
+- [Defibox](https://defibox-team.gitbook.io/defibox/security/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1320,7 +1326,7 @@
 
   </details>
 
-- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) 💰
+- [Dell Technologies](https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/security-antivirus/alerts-vulnerabilities/dell-vulnerability-response-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1335,7 +1341,7 @@
 
   </details>
 
-- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) 🛡️ (parsial)
+- [Delta Air Lines Vulnerability Disclosure Guidelines](https://www.delta.com/us/en/legal/vulnerability-disclosure-guidelines) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1369,7 +1375,7 @@
 
   </details>
 
-- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) 💰
+- [DeskPro](https://www.deskpro.com/security/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1392,7 +1398,7 @@
 
   </details>
 
-- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) 💰 🛡️ (parsial)
+- [Deutsche Telekom Bug Bounty](https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1416,7 +1422,7 @@
 
   </details>
 
-- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) 🛡️ 🏆 (parsial)
+- [DHIS2](https://dhis2.org/trust/vulnerability-policy/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1429,7 +1435,7 @@
 
   </details>
 
-- [DiDi Chuxing](https://sec.didichuxing.com) 💰 🏆 📊 🎁
+- [DiDi Chuxing](https://sec.didichuxing.com) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="papan peringkat"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1453,7 +1459,7 @@
 
   </details>
 
-- [Discord](https://discord.com/security) 💰 🛡️
+- [Discord](https://discord.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1468,7 +1474,7 @@
 
   </details>
 
-- [DJI](https://security.dji.com/en/guidelines) 💰
+- [DJI](https://security.dji.com/en/guidelines) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1502,7 +1508,7 @@
 
   </details>
 
-- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) 🛡️ 🎁
+- [Docker](https://www.docker.com/trust/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1528,7 +1534,7 @@
 
   </details>
 
-- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) 🛡️
+- [Dokobit](https://www.dokobit.com/compliance/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1542,7 +1548,7 @@
 
   </details>
 
-- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) 🛡️ 📌 (parsial)
+- [Dolibarr ERP CRM](https://raw.githubusercontent.com/frederic34/dolibarr/develop/SECURITY.md) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1567,7 +1573,7 @@
 
   </details>
 
-- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) 🔒 Laporan dan fakta bahwa laporan telah dikirim tidak boleh diungkapkan kepada pihak ketiga; pemindaian otomatis dan pengujian DoS dilarang.
+- [DP World](https://vdp.dpworld.com/p/vulnerability-disclosure-policy) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Laporan dan fakta bahwa laporan telah dikirim tidak boleh diungkapkan kepada pihak ketiga; pemindaian otomatis dan pengujian DoS dilarang.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1579,7 +1585,7 @@
 
   </details>
 
-- [DPD](https://getdpd.com/security/) 💰
+- [DPD](https://getdpd.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1635,7 +1641,7 @@
 
   </details>
 
-- [Efficy](https://www.apsis.com/bug-bounty) 🏆
+- [Efficy](https://www.apsis.com/bug-bounty) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1647,7 +1653,7 @@
 
   </details>
 
-- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) 🏆
+- [Einride](https://www.einride.tech/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1673,7 +1679,7 @@
 
   </details>
 
-- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) 💰 🎁
+- [elmah.io](https://docs.elmah.io/vulnerability-disclosure-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1686,7 +1692,7 @@
 
   </details>
 
-- [Emma](https://myemma.com/trust/report-a-vulnerability/) 💰
+- [Emma](https://myemma.com/trust/report-a-vulnerability/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1710,7 +1716,7 @@
 
   </details>
 
-- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) 💰
+- [Entrust IDV (Onfido)](https://documentation.onfido.com/guide/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1733,7 +1739,7 @@
 
   </details>
 
-- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) 💰 🎁
+- [Eset](https://www.eset.com/int/security-vulnerability-reporting/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1748,7 +1754,7 @@
 
   </details>
 
-- [Etherscan](https://etherscan.io/bugbounty) 💰
+- [Etherscan](https://etherscan.io/bugbounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1771,7 +1777,7 @@
 
   </details>
 
-- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) 💰
+- [Eurid](https://eurid.eu/en/eurid-responsible-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1783,7 +1789,7 @@
 
   </details>
 
-- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) 🛡️ 🏆
+- [European Broadcasting Union / EBU (Europe)](https://www.ebu.ch/files/live/sites/ebu/files/About/EBU-Responsible_Vulnerability_Disclosure.pdf) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1845,7 +1851,7 @@
 
   </details>
 
-- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) 💰
+- [F Secure](https://www.f-secure.com/en/support/vulnerability-reward-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1868,7 +1874,7 @@
 
   </details>
 
-- [Facebook](https://www.facebook.com/whitehat) 💰
+- [Facebook](https://www.facebook.com/whitehat) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1880,7 +1886,7 @@
 
   </details>
 
-- [Fastly](https://www.fastly.com/security/report-security-issue) 🎁
+- [Fastly](https://www.fastly.com/security/report-security-issue) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1892,7 +1898,7 @@
 
   </details>
 
-- [Fastmail](https://www.fastmail.com/bug-bounty/) 💰 🏆
+- [Fastmail](https://www.fastmail.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1917,7 +1923,7 @@
 
   </details>
 
-- [Five9](https://www.five9.com/trust/vdp) 🛡️ 🏅
+- [Five9](https://www.five9.com/trust/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1945,7 +1951,7 @@
 
   </details>
 
-- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) 🛡️ 🏅
+- [Flock Safety](https://www.flocksafety.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -1960,7 +1966,7 @@
 
   </details>
 
-- [Flow](https://developers.flow.com/ecosystem/bug-bounty) 💰
+- [Flow](https://developers.flow.com/ecosystem/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2017,7 +2023,7 @@
 
   </details>
 
-- [Frappe / ERPNext](https://frappe.io/security) 🛡️ 🏅 (parsial)
+- [Frappe / ERPNext](https://frappe.io/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2031,7 +2037,7 @@
 
   </details>
 
-- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) 💰
+- [Frax Finance](https://docs.frax.finance/smart-contracts/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2087,7 +2093,7 @@
 
   </details>
 
-- [Fuga](https://cyso.com/responsible-disclosure-policy) 🎁
+- [Fuga](https://cyso.com/responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2120,7 +2126,7 @@
 
   </details>
 
-- [Gcore](https://gcore.com/bug-bounty-program/) 💰
+- [Gcore](https://gcore.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2156,7 +2162,7 @@
 
   </details>
 
-- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) 💰 🛡️ 📌
+- [Genetec](https://www.genetec.com/trust-cybersecurity/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2171,7 +2177,7 @@
 
   </details>
 
-- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) 🎁
+- [Geniebelt](https://www.letsbuild.com/responsible-disclosure) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2227,7 +2233,7 @@
 
   </details>
 
-- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) 📌 🏅
+- [Gitea](https://github.com/go-gitea/gitea/blob/main/SECURITY.md) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2238,7 +2244,7 @@
 
   </details>
 
-- [Gitpod](https://www.gitpod.io/security/report) 🏆
+- [Gitpod](https://www.gitpod.io/security/report) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2252,7 +2258,7 @@
 
   </details>
 
-- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) 🛡️
+- [Glencore Vulnerability Disclosure Programme](https://www.glencore.com/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2267,7 +2273,7 @@
 
   </details>
 
-- [Globant](https://www.globant.com/vulnerability-disclosure-policy) 🛡️
+- [Globant](https://www.globant.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2292,7 +2298,7 @@
 
   </details>
 
-- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) 💰 📌 🏆 🏅
+- [Google (Bug Hunters / VRP)](https://bughunters.google.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2338,7 +2344,7 @@
 
   </details>
 
-- [HackerRank](https://www.hackerrank.com/trust/security/) 🏅
+- [HackerRank](https://www.hackerrank.com/trust/security/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2350,7 +2356,7 @@
 
   </details>
 
-- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) 🛡️ 🏆
+- [Hanseong Revival Press](https://www.hanseongrevival.org/p/hall-of-fame.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2375,7 +2381,7 @@
 
   </details>
 
-- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) 🏆
+- [HealthUnlocked](https://support.healthunlocked.com/article/151-security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2388,7 +2394,7 @@
 
   </details>
 
-- [Hellosign](https://www.hellosign.com/trust/security) 💰
+- [Hellosign](https://www.hellosign.com/trust/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2400,7 +2406,7 @@
 
   </details>
 
-- [Heroku](https://www.heroku.com/policy/security) 💰 🎁
+- [Heroku](https://www.heroku.com/policy/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2424,7 +2430,7 @@
 
   </details>
 
-- [HitBTC](https://hitbtc.com/bug-report) 💰
+- [HitBTC](https://hitbtc.com/bug-report) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2479,7 +2485,7 @@
 
   </details>
 
-- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) 💰
+- [Hostinger](https://www.hostinger.com/legal/responsible-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2491,7 +2497,7 @@
 
   </details>
 
-- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) 🛡️ (parsial)
+- [HP (Coordinated Vulnerability Disclosure)](https://enable.hp.com/potentialsecurityvulnerability-report) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2525,7 +2531,7 @@
 
   </details>
 
-- [Hunter.io](https://hunter.io/security-bounty-program) 💰
+- [Hunter.io](https://hunter.io/security-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2537,7 +2543,7 @@
 
   </details>
 
-- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) 🛡️ 🏅
+- [IDCDC - Iranian Diaspora Cooperation & Development Council (Iranian diaspora)](https://iranians.global/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2573,7 +2579,7 @@
 
   </details>
 
-- [Immich](https://github.com/immich-app/immich/security/advisories/new) 🛡️ 🏅 (parsial)
+- [Immich](https://github.com/immich-app/immich/security/advisories/new) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2629,7 +2635,7 @@
 
   </details>
 
-- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) 💰
+- [InfStones](https://infstones.com/blog/education/introducing-the-blocguardians-bug-bounty-program-654e723bd9afaf003e44fdea) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2695,7 +2701,7 @@
 
   </details>
 
-- [Ivanti](https://www.ivanti.com/support/contact-security) 🎁
+- [Ivanti](https://www.ivanti.com/support/contact-security) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2707,7 +2713,7 @@
 
   </details>
 
-- [Jackal Protocol](https://www.jackalprotocol.com/bounties) 💰
+- [Jackal Protocol](https://www.jackalprotocol.com/bounties) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2728,7 +2734,7 @@
 
   </details>
 
-- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) 🛡️ 📌 (parsial)
+- [Jellyfin](https://github.com/jellyfin/jellyfin-desktop/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2740,7 +2746,7 @@
 
   </details>
 
-- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) 💰
+- [JetBrains](https://www.jetbrains.com/legal/terms/coordinated-disclosure.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2752,7 +2758,7 @@
 
   </details>
 
-- [JivoChat](https://jivochat.com/bugbounty/) 💰 🏅
+- [JivoChat](https://jivochat.com/bugbounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2765,7 +2771,7 @@
 
   </details>
 
-- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) 🏅
+- [Johnson Controls](https://www.johnsoncontrols.com/trust-center/cybersecurity/response) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2813,7 +2819,7 @@
 
   </details>
 
-- [Kaspersky](https://support.kaspersky.com/vulnerability) 💰
+- [Kaspersky](https://support.kaspersky.com/vulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2836,7 +2842,7 @@
 
   </details>
 
-- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) 🛡️ 🏅
+- [KDCDC - Kurdish Diaspora Cooperation & Development Council (Kurdish diaspora)](https://kurds.global/legal/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2862,7 +2868,7 @@
 
   </details>
 
-- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) 🏆 🎁
+- [Kinde](https://kinde.com/docs/important-information/vulnerability-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2877,7 +2883,7 @@
 
   </details>
 
-- [Kissflow](https://kissflow.com/responsible-disclosure/) 💰 🎁
+- [Kissflow](https://kissflow.com/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2934,7 +2940,7 @@
 
   </details>
 
-- [Kraken](https://www.kraken.com/security/bug-bounty) 💰
+- [Kraken](https://www.kraken.com/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2979,7 +2985,7 @@
 
   </details>
 
-- [Latent Patterns](https://latentpatterns.com/security) 💰 🏆 🎁
+- [Latent Patterns](https://latentpatterns.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -2995,7 +3001,7 @@
 
   </details>
 
-- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) 💰
+- [LayerZero](https://docs.layerzero.network/community/bug-bounty-support) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3039,7 +3045,7 @@
 
   </details>
 
-- [Leetcode](https://leetcode.com/bugbounty/) 💰
+- [Leetcode](https://leetcode.com/bugbounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3062,7 +3068,7 @@
 
   </details>
 
-- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) 🛡️
+- [Lenovo (PSIRT Vulnerability Disclosure Policy)](https://support.lenovo.com/us/en/product_security/ps500354-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3108,7 +3114,7 @@
 
   </details>
 
-- [LimeSurvey](https://bugs.limesurvey.org) 🛡️ 📌 (parsial)
+- [LimeSurvey](https://bugs.limesurvey.org) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3121,7 +3127,7 @@
 
   </details>
 
-- [LINE](https://bugbounty.linecorp.com/en/) 💰
+- [LINE](https://bugbounty.linecorp.com/en/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3132,7 +3138,7 @@
 
   </details>
 
-- [Linear](https://linear.app/security/vulnerability) 💰 🛡️
+- [Linear](https://linear.app/security/vulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3147,7 +3153,7 @@
 
   </details>
 
-- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) 💰
+- [Liquid Web](https://www.liquidweb.com/about-us/policies/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3159,7 +3165,7 @@
 
   </details>
 
-- [Lisk](https://lisk.com/security/) 💰
+- [Lisk](https://lisk.com/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3171,7 +3177,7 @@
 
   </details>
 
-- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) 💰
+- [Livesport](https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3183,7 +3189,7 @@
 
   </details>
 
-- [LoginRadius](https://www.loginradius.com/bug-bounty/) 💰
+- [LoginRadius](https://www.loginradius.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3206,7 +3212,7 @@
 
   </details>
 
-- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) 💰 🛡️ (parsial)
+- [LogMeOnce](https://www.logmeonce.com/vulnerability-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3318,7 +3324,7 @@
 
   </details>
 
-- [Make](https://www.make.com/en/bounty) 💰
+- [Make](https://www.make.com/en/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3330,7 +3336,7 @@
 
   </details>
 
-- [Malwarebytes](https://www.malwarebytes.org/secure/) 💰
+- [Malwarebytes](https://www.malwarebytes.org/secure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3342,7 +3348,7 @@
 
   </details>
 
-- [MarketMind AI](https://marketmindai.cloud/security/vdp) 🛡️ 🏆 🎁
+- [MarketMind AI](https://marketmindai.cloud/security/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3459,7 +3465,7 @@
 
   </details>
 
-- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) 💰
+- [Medium](https://help.medium.com/hc/en-us/articles/213481308-Bug-Bounty-Disclosure-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3471,7 +3477,7 @@
 
   </details>
 
-- [Mega.co.nz](https://mega.io/bug-bounty) 💰
+- [Mega.co.nz](https://mega.io/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3497,7 +3503,7 @@
 
   </details>
 
-- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) 💰 🛡️ 📌 🏆 🏅
+- [Meta (Meta Bug Bounty)](https://bugbounty.meta.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3524,7 +3530,7 @@
 
   </details>
 
-- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) 💰 🛡️ 📌 🏆 🏅
+- [Microsoft (MSRC Bounty)](https://www.microsoft.com/en-us/msrc/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3539,7 +3545,7 @@
 
   </details>
 
-- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) 💰
+- [MicroStrategy](https://share.microstrategy.com/filedrop/vulnerabilityreporting) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3627,7 +3633,7 @@
 
   </details>
 
-- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) 🛡️ 📌
+- [Moodle HQ](https://moodle.org/mod/page/view.php?id=8722&lang=br) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3641,7 +3647,7 @@
 
   </details>
 
-- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) 💰 🛡️ 📌 🏅 (parsial)
+- [Mozilla](https://www.mozilla.org/en-US/security/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3655,7 +3661,7 @@
 
   </details>
 
-- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) 🛡️ 🏅
+- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3671,7 +3677,7 @@
 
   </details>
 
-- [Mural](https://www.mural.co/security/vdp) 💰
+- [Mural](https://www.mural.co/security/vdp) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3705,7 +3711,7 @@
 
   </details>
 
-- [N26](https://n26.com/en-eu/bug-bounty-program) 💰 🛡️ (parsial)
+- [N26](https://n26.com/en-eu/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3741,7 +3747,7 @@
 
   </details>
 
-- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) 🛡️
+- [Nexthink](https://www.nexthink.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3755,7 +3761,7 @@
 
   </details>
 
-- [Nextiva](https://www.nextiva.com/security-policy.html) 💰
+- [Nextiva](https://www.nextiva.com/security-policy.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3800,7 +3806,7 @@
 
   </details>
 
-- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) 🛡️
+- [North Sea Port](https://www.northseaport.com/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3813,7 +3819,7 @@
 
   </details>
 
-- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) 💰
+- [Notion](https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3836,7 +3842,7 @@
 
   </details>
 
-- [NOWPayments](https://nowpayments.io/help/security) 💰
+- [NOWPayments](https://nowpayments.io/help/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3860,7 +3866,7 @@
 
   </details>
 
-- [Nozbe](https://nozbe.com/bug-bounty/) 💰 🛡️
+- [Nozbe](https://nozbe.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3874,7 +3880,7 @@
 
   </details>
 
-- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) 🛡️ 📌 🏆 🎁
+- [Nutro Cloud](https://www.nutro.cloud/security-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3901,7 +3907,7 @@
 
   </details>
 
-- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) 🛡️ 📌 🏅 (parsial)
+- [NVIDIA](https://www.nvidia.com/en-us/product-security/report-vulnerability/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3915,7 +3921,7 @@
 
   </details>
 
-- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) 🛡️ 🏅
+- [OBS Studio / OBS Project](https://github.com/obsproject/obs-studio/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3939,7 +3945,7 @@
 
   </details>
 
-- [Octopus Deploy](https://octopus.com/security/disclosure) 🛡️
+- [Octopus Deploy](https://octopus.com/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3974,7 +3980,7 @@
 
   </details>
 
-- [Olark](https://www.olark.com/help/security/) 💰 🎁
+- [Olark](https://www.olark.com/help/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -3998,7 +4004,7 @@
 
   </details>
 
-- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) 🛡️
+- [One Acre Fund](https://oneacrefund.org/security/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4022,7 +4028,7 @@
 
   </details>
 
-- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) 💰 🎁
+- [One Plus](https://security.oneplus.com/noticedetails.html?noticeId=20191565338585128) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4057,7 +4063,7 @@
 
   </details>
 
-- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) 💰
+- [Onfo](https://onfo.zendesk.com/hc/en-us/articles/360025769031-Bug-Bounty-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4069,7 +4075,7 @@
 
   </details>
 
-- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) 📌
+- [Open Source POS](https://raw.githubusercontent.com/opensourcepos/opensourcepos/master/SECURITY.md) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4113,7 +4119,7 @@
 
   </details>
 
-- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) 🛡️ 📌 🏅 (parsial)
+- [Oracle](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4126,7 +4132,7 @@
 
   </details>
 
-- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) 🛡️ 🏅
+- [Orange Cyberdefense Vulnerability Disclosure Policy](https://www.orangecyberdefense.com/be/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4152,7 +4158,7 @@
 
   </details>
 
-- [Oro Inc.](https://oroinc.com/bug-bounty/) 💰
+- [Oro Inc.](https://oroinc.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4186,7 +4192,7 @@
 
   </details>
 
-- [Palantir](https://www.palantir.com/responsible-disclosure/) 💰
+- [Palantir](https://www.palantir.com/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4198,7 +4204,7 @@
 
   </details>
 
-- [Panic Inc.](https://help.panic.com/general/disclosure/) 🛡️
+- [Panic Inc.](https://help.panic.com/general/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4212,7 +4218,7 @@
 
   </details>
 
-- [Parabol](https://www.parabol.co/security-disclosure) 💰
+- [Parabol](https://www.parabol.co/security-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4224,7 +4230,7 @@
 
   </details>
 
-- [Parity Technologies](https://www.parity.io/bug-bounty/) 💰
+- [Parity Technologies](https://www.parity.io/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4304,7 +4310,7 @@
 
   </details>
 
-- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) 💰 🏆
+- [Picky Assist](https://pickyassist.com/blog/bug-bounty-program-bug-beacon/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4317,7 +4323,7 @@
 
   </details>
 
-- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) 💰
+- [Ping](https://www.pingidentity.com/en/company/security-at-ping-identity.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4340,7 +4346,7 @@
 
   </details>
 
-- [Plausible Analytics](https://plausible.io) 🛡️
+- [Plausible Analytics](https://plausible.io) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4354,7 +4360,7 @@
 
   </details>
 
-- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) 🛡️
+- [Pleo](https://www.pleo.io/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4380,7 +4386,7 @@
 
   </details>
 
-- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) 🛡️
+- [Poki](https://poki.com/en/c/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4395,7 +4401,7 @@
 
   </details>
 
-- [Porkbun](https://porkbun.com/products/bug_bounty) 💰
+- [Porkbun](https://porkbun.com/products/bug_bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4419,7 +4425,7 @@
 
   </details>
 
-- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) 🎁
+- [Postmark](https://postmarkapp.com/support/article/779-responsible-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4442,7 +4448,7 @@
 
   </details>
 
-- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) 🛡️
+- [Precisely](https://support.precisely.com/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4456,7 +4462,7 @@
 
   </details>
 
-- [Prezi](https://bugbounty.prezi.com/) 💰
+- [Prezi](https://bugbounty.prezi.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4468,7 +4474,7 @@
 
   </details>
 
-- [Privacy.com](https://www.privacy.com/legal/security) 🛡️
+- [Privacy.com](https://www.privacy.com/legal/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4482,7 +4488,7 @@
 
   </details>
 
-- [Procter & Gamble (P&G)](https://vdp.pg.com) 🛡️
+- [Procter & Gamble (P&G)](https://vdp.pg.com) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4497,7 +4503,7 @@
 
   </details>
 
-- [Productboard](https://www.productboard.com/product/security/#application-security) 💰
+- [Productboard](https://www.productboard.com/product/security/#application-security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4521,7 +4527,7 @@
 
   </details>
 
-- [Protectstar](https://www.protectstar.com/en/security) 🛡️ 📌 🏆
+- [Protectstar](https://www.protectstar.com/en/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4536,7 +4542,7 @@
 
   </details>
 
-- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) 💰
+- [Proton VPN](https://protonvpn.com/blog/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4548,7 +4554,7 @@
 
   </details>
 
-- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) 💰
+- [ProtonMail](https://protonmail.com/blog/responsible-vulnerability-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4582,7 +4588,7 @@
 
   </details>
 
-- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) 💰
+- [PureVPN](https://www.purevpn.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4638,7 +4644,7 @@
 
   </details>
 
-- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) 🛡️ (parsial)
+- [Qantas Group VDP](https://www.qantas.com/.well-known/security.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4685,7 +4691,7 @@
 
   </details>
 
-- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) 💰
+- [QuantStamp](https://quantstamp.com/legal/responsible-disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4739,7 +4745,7 @@
 
   </details>
 
-- [Range](https://www.range.co/security/bounty) 💰
+- [Range](https://www.range.co/security/bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4773,7 +4779,7 @@
 
   </details>
 
-- [Razer](https://www.razer.com/security/bug-bounty-program) 💰 🏅
+- [Razer](https://www.razer.com/security/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4786,7 +4792,7 @@
 
   </details>
 
-- [Razorpay](https://razorpay.com/responsible-disclosure/) 🎁
+- [Razorpay](https://razorpay.com/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4820,7 +4826,7 @@
 
   </details>
 
-- [Recorded Future](https://www.recordedfuture.com/security/) 🎁
+- [Recorded Future](https://www.recordedfuture.com/security/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4896,7 +4902,7 @@
 
   </details>
 
-- [Reedsy](https://reedsy.com/security) 💰 🛡️
+- [Reedsy](https://reedsy.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4922,7 +4928,7 @@
 
   </details>
 
-- [Remitano](https://security.remitano.com/) 💰
+- [Remitano](https://security.remitano.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4956,7 +4962,7 @@
 
   </details>
 
-- [reportgarden](https://reportgarden.com/security) 💰
+- [reportgarden](https://reportgarden.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -4968,7 +4974,7 @@
 
   </details>
 
-- [Research Gate](https://www.researchgate.net/security) 💰
+- [Research Gate](https://www.researchgate.net/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5000,7 +5006,7 @@
 
   </details>
 
-- [Ribose](https://www.ribose.com/cve-policy/) 🎁
+- [Ribose](https://www.ribose.com/cve-policy/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5012,7 +5018,7 @@
 
   </details>
 
-- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) 💰
+- [Ricoh](https://www.ricoh.com/sustainability/governance/security/products) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5035,7 +5041,7 @@
 
   </details>
 
-- [Ripple](https://ripple.com/bug-bounty/) 💰
+- [Ripple](https://ripple.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5058,7 +5064,7 @@
 
   </details>
 
-- [Roadie](https://roadie.io/security/responsible-disclosure/) 🎁
+- [Roadie](https://roadie.io/security/responsible-disclosure/) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5071,7 +5077,7 @@
 
   </details>
 
-- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) 🛡️ 🏆 🎁 (parsial)
+- [Rocket.Chat](https://developer.rocket.chat/docs/responsible-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5086,7 +5092,7 @@
 
   </details>
 
-- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) 💰
+- [rockset](https://rockset.com/legal/responsible-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5109,7 +5115,7 @@
 
   </details>
 
-- [Rynoh](https://rynoh.com/responsible-disclosure/) 🛡️ 🏆
+- [Rynoh](https://rynoh.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5135,7 +5141,7 @@
 
   </details>
 
-- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) 🛡️ 🏅
+- [Salesforce](https://security.salesforce.com/responsible-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5181,7 +5187,7 @@
 
   </details>
 
-- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) 💰 🛡️ 🏆 (parsial)
+- [Samsung Mobile Security Rewards Program](https://security.samsungmobile.com/rewardsProgram.smsb) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5206,7 +5212,7 @@
 
   </details>
 
-- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) 🛡️ (parsial)
+- [SAP (Security Issue Management)](https://www.sap.com/about/trust-center/security/incident-management.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5218,7 +5224,7 @@
 
   </details>
 
-- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) 🛡️ 🏅
+- [SAS - Scandinavian Airlines](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5254,7 +5260,7 @@
 
   </details>
 
-- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) 💰
+- [Scraping Hub](https://scrapinghub.com/responsible-disclosure-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5266,7 +5272,7 @@
 
   </details>
 
-- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) 🛡️
+- [Screenly](https://www.screenly.io/security/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5335,7 +5341,7 @@
 
   </details>
 
-- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) 💰 🛡️
+- [Sendcloud](https://www.sendcloud.com/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5349,7 +5355,7 @@
 
   </details>
 
-- [SendSafely](https://www.sendsafely.com/security/bug-bounty) 💰
+- [SendSafely](https://www.sendsafely.com/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5361,7 +5367,7 @@
 
   </details>
 
-- [SendX](https://www.sendx.io/security) 🛡️ 🏅
+- [SendX](https://www.sendx.io/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5419,7 +5425,7 @@
 
   </details>
 
-- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) 🏆
+- [Shout Me Crunch (country to verify)](https://www.shoutmecrunch.com/security-hall-of-fame/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5486,7 +5492,7 @@
 
   </details>
 
-- [Sketch](https://www.sketch.com/security/disclosure/) 🛡️ 🏅
+- [Sketch](https://www.sketch.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5511,7 +5517,7 @@
 
   </details>
 
-- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) 💰
+- [Smartling](https://help.smartling.com/hc/en-us/articles/360008147833-Bug-Bounty-Policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5523,7 +5529,7 @@
 
   </details>
 
-- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) 🏅
+- [Smokescreen](https://www.smokescreen.io/responsible-disclosure-policy/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5535,7 +5541,7 @@
 
   </details>
 
-- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) 💰
+- [Snyk](https://docs.snyk.io/more-info/disclosing-vulnerabilities/disclose-a-vulnerability-in-snyk-services) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5570,7 +5576,7 @@
 
   </details>
 
-- [Soldera](https://www.soldera.org/terms/vdp) 🛡️ 🏅 🏆
+- [Soldera](https://www.soldera.org/terms/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5638,7 +5644,7 @@
 
   </details>
 
-- [Spreaker](https://www.spreaker.com/security) 💰
+- [Spreaker](https://www.spreaker.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5660,7 +5666,7 @@
 
   </details>
 
-- [Staked](https://staked.us/bug-bounty/) 💰
+- [Staked](https://staked.us/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5682,7 +5688,7 @@
 
   </details>
 
-- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) 💰
+- [StarLeaf](https://www.starleaf.com/c/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5705,7 +5711,7 @@
 
   </details>
 
-- [Substack](https://substack.com/vulnerability-disclosure) 🏆
+- [Substack](https://substack.com/vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5740,7 +5746,7 @@
 
   </details>
 
-- [SUSE](https://www.suse.com/support/security/cvd-policy/) 🛡️ 🏅
+- [SUSE](https://www.suse.com/support/security/cvd-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5789,7 +5795,7 @@
 
   </details>
 
-- [szns](https://docs.szns.io/smart-contracts/bug-bounty) 💰
+- [szns](https://docs.szns.io/smart-contracts/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5801,7 +5807,7 @@
 
   </details>
 
-- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) 💰 🛡️ 🏆 (parsial)
+- [T-Mobile US Bug Bounty](https://www.t-mobile.com/privacy-center/education/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5826,7 +5832,7 @@
 
   </details>
 
-- [Tarsnap](https://www.tarsnap.com/bugbounty.html) 💰
+- [Tarsnap](https://www.tarsnap.com/bugbounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5850,7 +5856,7 @@
 
   </details>
 
-- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) 🛡️ (parsial)
+- [TD Bank Group](https://www.td.com/ca/en/about-td/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5884,7 +5890,7 @@
 
   </details>
 
-- [TECNO](https://security.tecno.com/dashboard) 💰 📌 📜 🏅
+- [TECNO](https://security.tecno.com/dashboard) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5897,7 +5903,7 @@
 
   </details>
 
-- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) 🛡️ (parsial)
+- [Telefónica](https://www.telefonica.com/en/global-transparency-center/security/cybersecurity/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5920,7 +5926,7 @@
 
   </details>
 
-- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) 🛡️ 🏆 (parsial)
+- [Tencent Security Response Center (TSRC)](https://security.tencent.com/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -5967,7 +5973,7 @@
 
   </details>
 
-- [TicketDaddy](https://ticketdaddy.io/security/disclosure) 🛡️ 🏆 ✉️
+- [TicketDaddy](https://ticketdaddy.io/security/disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6014,7 +6020,7 @@
 
   </details>
 
-- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) 🛡️
+- [Tiqets](https://www.tiqets.com/en/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6050,7 +6056,7 @@
 
   </details>
 
-- [TopX](https://topx.one/security/policy) 💰 🛡️ 🏆
+- [TopX](https://topx.one/security/policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6065,7 +6071,7 @@
 
   </details>
 
-- [TradingView](https://www.tradingview.com/bounty/) 💰
+- [TradingView](https://www.tradingview.com/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6088,7 +6094,7 @@
 
   </details>
 
-- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) 💰
+- [Traveloka VDP](https://www.traveloka.com/en-en/vulnerability-disclosure-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6111,7 +6117,7 @@
 
   </details>
 
-- [Trezor](https://trezor.io/security/) 💰
+- [Trezor](https://trezor.io/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6147,7 +6153,7 @@
 
   </details>
 
-- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) 💰 🏅
+- [TryHackMe](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6160,7 +6166,7 @@
 
   </details>
 
-- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) 💰
+- [Tumblr](https://tumblr.zendesk.com/hc/en-us/articles/234583348-Bug-Bounty-Program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6183,7 +6189,7 @@
 
   </details>
 
-- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) 🛡️ 🏅
+- [Twin Health](https://usa.twinhealth.com/legal/twin-health-responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6230,7 +6236,7 @@
 
   </details>
 
-- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) 🛡️ 🏆
+- [UNDP Myanmar MSME eLearning (NGO)](https://msmelearning.mm.undp.org/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6244,7 +6250,7 @@
 
   </details>
 
-- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) 🛡️ 🏆
+- [UNICEF Information Security Hall of Fame (NGO)](https://www.unicef.org/digitalimpact/unicef-information-security-hall-fame) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6258,7 +6264,7 @@
 
   </details>
 
-- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) 🛡️ 🏅 (parsial)
+- [United Airlines VDP](https://www.united.com/en/us/fly/united-airlines-vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6272,7 +6278,7 @@
 
   </details>
 
-- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) 🛡️ 🏅 (parsial)
+- [United Nations OICT](https://unite.un.org/en/united-nations-responsible-disclosure-reporter-acknowledgment-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6318,7 +6324,7 @@
 
   </details>
 
-- [UsabilityHub](https://app.lyssna.com/security) 💰
+- [UsabilityHub](https://app.lyssna.com/security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6330,7 +6336,7 @@
 
   </details>
 
-- [Ushahidi](https://www.ushahidi.com/security/) 🛡️ 🔒 Jangan mencari kerentanan di ushahidi.com atau properti Ushahidi lainnya; uji salinan yang Anda instal sendiri atau atur akses server staging dengan Ushahidi terlebih dahulu
+- [Ushahidi](https://www.ushahidi.com/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Jangan mencari kerentanan di ushahidi.com atau properti Ushahidi lainnya; uji salinan yang Anda instal sendiri atau atur akses server staging dengan Ushahidi terlebih dahulu
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6343,7 +6349,7 @@
 
   </details>
 
-- [UXCam](https://uxcam.com/bug-bounty) 💰 🛡️ 🏆
+- [UXCam](https://uxcam.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6390,7 +6396,7 @@
 
   </details>
 
-- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) 🛡️
+- [Visa Vulnerability Disclosure Program](https://www.visa.com/en-us/company/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6414,7 +6420,7 @@
 
   </details>
 
-- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) 💰
+- [Visma](https://www.visma.com/trust-centre/smb/security-and-privacy/operational/responsible-disclosure/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6472,7 +6478,7 @@
 
   </details>
 
-- [VPNArea](https://vpnarea.com/front/home/bugbounty) 💰
+- [VPNArea](https://vpnarea.com/front/home/bugbounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6484,7 +6490,7 @@
 
   </details>
 
-- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) 🎁
+- [VulnCheck](https://www.vulncheck.com/vulnerability-disclosure-policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6498,7 +6504,7 @@
 
   </details>
 
-- [Vultr](https://www.vultr.com/bug-bounty/) 💰
+- [Vultr](https://www.vultr.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6521,7 +6527,7 @@
 
   </details>
 
-- [WalletConnect](https://walletconnect.com/.well-known/security.txt) 💰
+- [WalletConnect](https://walletconnect.com/.well-known/security.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6533,7 +6539,7 @@
 
   </details>
 
-- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) 💰 🛡️
+- [Walmart](https://corporate.walmart.com/article/responsible-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6558,7 +6564,7 @@
 
   </details>
 
-- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) 📌 🏆 🏅
+- [WeKan](https://github.com/wekan/wekan/blob/main/SECURITY.md) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6570,7 +6576,7 @@
 
   </details>
 
-- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) 🏆
+- [WHO](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6582,7 +6588,7 @@
 
   </details>
 
-- [Wickr](https://wickr.com/security/bug-bounty/) 💰
+- [Wickr](https://wickr.com/security/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6594,7 +6600,7 @@
 
   </details>
 
-- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) 📌 🏆
+- [Wikimedia Foundation](https://security.wikimedia.org/hall-of-fame/) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6639,7 +6645,7 @@
 
   </details>
 
-- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) 💰
+- [Wordfence Intelligence](https://www.wordfence.com/threat-intel/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6661,7 +6667,7 @@
 
   </details>
 
-- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) 🏆
+- [Worldline](https://worldline.com/en/home/responsible-disclosure-program.html) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6674,7 +6680,7 @@
 
   </details>
 
-- [Xoxoday](https://www.empuls.io/bug-bounty) 💰 🛡️
+- [Xoxoday](https://www.empuls.io/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6689,7 +6695,7 @@
 
   </details>
 
-- [Yandex](https://yandex.com/bugbounty/report/) 💰
+- [Yandex](https://yandex.com/bugbounty/report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6711,7 +6717,7 @@
 
   </details>
 
-- [Zaful](https://www.zaful.com/report-security-issues) 💰
+- [Zaful](https://www.zaful.com/report-security-issues) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6723,7 +6729,7 @@
 
   </details>
 
-- [Zapier](https://zapier.com/engineering/bug-bounty-program/) 💰
+- [Zapier](https://zapier.com/engineering/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6757,7 +6763,7 @@
 
   </details>
 
-- [Zivver](https://security.zivver.com/p/Policy) 🎁
+- [Zivver](https://security.zivver.com/p/Policy) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6771,7 +6777,7 @@
 
   </details>
 
-- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) 💰
+- [zkSync](https://docs.zksync.io/zksync-protocol/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6784,7 +6790,7 @@
 
   </details>
 
-- [Zoho](https://bugbounty.zoho.com/bb/info#guide) 💰
+- [Zoho](https://bugbounty.zoho.com/bb/info#guide) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6796,7 +6802,7 @@
 
   </details>
 
-- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) 💰
+- [Zoom](https://zoom.us/docs/en-us/vulnerability-disclosure-policy.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6830,7 +6836,7 @@
 
   </details>
 
-- [Zulip](https://github.com/zulip/zulip/security) 🛡️ 🏅 (parsial)
+- [Zulip](https://github.com/zulip/zulip/security) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6859,7 +6865,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) 📩
+- [Airtel Africa (pan-African)](https://www.airtel.co.tz/tz/personal/online-safety) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6870,7 +6876,7 @@
   - Responsible disclosure ke security@africa.airtel.com.
 
   </details>
-- [Arrival](https://arrival.com/legal/security) 📩
+- [Arrival](https://arrival.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6879,7 +6885,7 @@
   - Pasif: halaman keamanan lama (arrival.com/legal/security) tidak lagi mengarah ke kebijakan disclosure (error origin, lalu halaman utama generik, dicek 2026-12-10). Tidak ada kanal pelaporan aktif atau undangan pengujian yang dapat diverifikasi; jangan melakukan pengujian.
 
   </details>
-- [ASML](https://asml.com/.well-known/security.txt) 📩
+- [ASML](https://asml.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6890,7 +6896,7 @@
   - security.txt mencantumkan kontak keamanan informasi ASML; tidak ada halaman kebijakan publik terpisah yang dipublikasikan di sana.
 
   </details>
-- [Barclays](https://www.barclays.com/.well-known/security.txt) 📩
+- [Barclays](https://www.barclays.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6901,7 +6907,7 @@
   - security.txt mencantumkan portal pengungkapan bertanggung jawab Barclays dan alamat email keamanan internet.
 
   </details>
-- [BookStack](https://codeberg.org/bookstack/bookstack/releases) 📩 🏅
+- [BookStack](https://codeberg.org/bookstack/bookstack/releases) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6914,7 +6920,7 @@
   - Kontak pelaporan pasif: SECURITY.md proyek hanya meminta penemu menghubungi pengembang utama lewat email dengan detail reproduksi. Tidak ada undangan pengujian, ruang lingkup, atau safe harbor yang diterbitkan; uji hanya instalasi Anda sendiri.
 
   </details>
-- [Databricks](https://www.databricks.com/.well-known/security.txt) 📩
+- [Databricks](https://www.databricks.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6926,7 +6932,7 @@
   - Kontak di security.txt adalah email keamanan Databricks; kebijakan yang tercantum adalah trust center umum.
 
   </details>
-- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) 📩 🛡️ (parsial)
+- [Emirates Group](https://www.emirates.com/english/information/cybersecurity/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6937,7 +6943,7 @@
   - Peneliti keamanan/privacy mengirim email; konfirmasi otomatis; HQ UEA (Dubai)
 
   </details>
-- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) 📩 🛡️
+- [Equinor CSIRT](https://www.equinor.com/about-us/csirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6952,7 +6958,7 @@
   - Pelapor tidak boleh memanfaatkan kerentanan atau mengungkapkannya kepada pihak lain sebelum diperbaiki.
 
   </details>
-- [Expedia Group](https://www.expedia.com/.well-known/security.txt) 📩
+- [Expedia Group](https://www.expedia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6963,7 +6969,7 @@
   - security.txt memberikan email pengungkapan bertanggung jawab; baris Policy mengarah ke halaman privasi, bukan kebijakan keamanan.
 
   </details>
-- [Hetzner](https://www.hetzner.com/.well-known/security.txt) 📩
+- [Hetzner](https://www.hetzner.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6975,7 +6981,7 @@
   - security.txt mencantumkan alamat email keamanan dan kunci PGP untuk laporan terenkripsi.
 
   </details>
-- [HSBC](https://www.hsbc.com/.well-known/security.txt) 📩
+- [HSBC](https://www.hsbc.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6986,7 +6992,7 @@
   - Hanya security.txt yang dipublikasikan di domain HSBC; isinya tautan engagement VDP Bugcrowd dan email responsible-disclosure. Kebijakan platform tidak dibaca.
 
   </details>
-- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) 📩
+- [Infineon PSIRT](https://infineon.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -6997,7 +7003,7 @@
   - Menangani masalah produk; CERT@infineon.com menangani sistem yang terpapar internet, sistem TI, perangkat jaringan dan endpoint HTTP.
 
   </details>
-- [Kia](https://kia.com/.well-known/security.txt) 📩
+- [Kia](https://kia.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7008,7 +7014,7 @@
   - Kontak security.txt dioperasikan oleh Hyundai AutoEver Europe.
 
   </details>
-- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) 📩
+- [Lufthansa Group CERT](https://www.lufthansa.com/de/en/common/privacy-statement/cybersecurity) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7020,7 +7026,7 @@
   - Halaman keamanan siber Lufthansa Group adalah saluran kontak untuk kekhawatiran phishing dan integritas akun melalui cert@dlh.de; otorisasi pengujian tidak dinyatakan.
 
   </details>
-- [Maersk](https://www.maersk.com/.well-known/security.txt) 📩
+- [Maersk](https://www.maersk.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7031,7 +7037,7 @@
   - security.txt mengarahkan laporan keamanan ke pusat operasi keamanan Maersk melalui email.
 
   </details>
-- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) 📩 🏅
+- [Mitsubishi Electric PSIRT](https://www.mitsubishielectric.com/psirt/disclosurepolicy/index.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7044,7 +7050,7 @@
   - Laporan diterima melalui formulir web dan dijawab dalam lima hari kerja. Mitsubishi Electric adalah CNA dan memberikan ID CVE; kontributor diakui dalam advisory setelah kesepakatan.
 
   </details>
-- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) 📩
+- [Morgan Stanley](https://www.morganstanley.com/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7054,7 +7060,7 @@
   - Program pengungkapan bertanggung jawab dikelola oleh vendor pihak ketiga. Morgan Stanley tidak melepaskan hak atau klaim apa pun atas aktivitas yang melanggar hukum atau dapat ditafsirkan demikian.
 
   </details>
-- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) 📩
+- [Orange CERT-CC (pan-African)](https://www.orange.com/en/cert-orange) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7065,7 +7071,7 @@
   - Umpan balik dalam waktu wajar; verifikasi detail kontak langsung di browser (proteksi bot menghalangi pemeriksaan otomatis)
 
   </details>
-- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) 📩
+- [SentinelOne](https://www.sentinelone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7076,7 +7082,7 @@
   - security.txt memberikan email keamanan dan mengarah ke halaman bug bounty, yang tidak dapat dibaca saat diperiksa.
 
   </details>
-- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) 📩 🛡️ (parsial)
+- [Singapore Airlines](https://www.singaporeair.com/feedback-form/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7087,7 +7093,7 @@
   - Halaman keamanan menunjuk formulir umpan balik untuk laporan kerentanan; HQ Singapura.
 
   </details>
-- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) 📩
+- [Texas Instruments PSIRT](https://www.ti.com/en-us/quality-reliability/quality/ti-psirt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7100,7 +7106,7 @@
   - Laporan melalui portal advisory keamanan produk yang memerlukan login, dengan psirt@ti.com sebagai cadangan. TI PSIRT mengikuti kebijakan penanganan bertanggung jawab berdasarkan panduan CVD CERT.
 
   </details>
-- [TotalEnergies CERT](https://vdp.totalenergies.com/) 📩 🛡️
+- [TotalEnergies CERT](https://vdp.totalenergies.com/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7115,7 +7121,7 @@
   - Ini bukan bug bounty dan publik tidak didorong atau diizinkan untuk secara aktif mencari kerentanan; laporan untuk temuan yang tidak sengaja dan harus dalam bahasa Inggris atau Prancis.
 
   </details>
-- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) 📩
+- [Verizon](https://www.verizon.com/solutions-and-services/report-security-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7125,7 +7131,7 @@
   - Kanal pasif: laporan diterima tetapi pengujian tidak diizinkan; ada halaman CVE; HQ AS (New York/Basking Ridge)
 
   </details>
-- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) 📩
+- [Volkswagen Group](https://www.volkswagen-group.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7136,7 +7142,7 @@
   - Laporan terkait mobil dikirim ke vulnerability@volkswagen.de; laporan lain ke cert-vw@volkswagen.de. Sidik jari PGP dipublikasikan di security.txt.
 
   </details>
-- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) 📩
+- [WACREN CSIRT (West Africa)](https://wacren.net/en/news/wacren-ocf-sign-mou-develop-csirt-community-west-and-central-african-region/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7153,7 +7159,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) 📩
+- [UWI Cave Hill (Caribbean)](https://www.cavehill.uwi.edu/cits/information-security/home/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7200,7 +7206,7 @@
 
   </details>
 
-- [Apache](https://www.apache.org/security/) 💰
+- [Apache](https://www.apache.org/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7223,7 +7229,7 @@
 
   </details>
 
-- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) 💰
+- [Aragon](https://blog.aragon.org/aragon-network-bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7235,7 +7241,7 @@
 
   </details>
 
-- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) 💰
+- [Asterisk](https://wiki.asterisk.org/wiki/display/AST/Asterisk+Bug+Bounties) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7247,7 +7253,7 @@
 
   </details>
 
-- [Augur](https://www.augur.net/bounty/) 💰
+- [Augur](https://www.augur.net/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7270,7 +7276,7 @@
 
   </details>
 
-- [Commonsware](https://commonsware.com/bounty.html) 🎁
+- [Commonsware](https://commonsware.com/bounty.html) <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7361,7 +7367,7 @@
 
   </details>
 
-- [ENS](https://docs.ens.domains/bug-bounty-program) 💰
+- [ENS](https://docs.ens.domains/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7373,7 +7379,7 @@
 
   </details>
 
-- [Ethereum Foundation](https://bounty.ethereum.org/) 💰 🏆
+- [Ethereum Foundation](https://bounty.ethereum.org/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7400,7 +7406,7 @@
 
   </details>
 
-- [Filecoin](https://security.filecoin.io/bug-bounty/) 💰
+- [Filecoin](https://security.filecoin.io/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7434,7 +7440,7 @@
 
   </details>
 
-- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) 💰
+- [Ghostscript](https://artifex.com/developers-bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7446,7 +7452,7 @@
 
   </details>
 
-- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) 💰
+- [Gitcoin](https://support.gitcoin.co/gitcoin-knowledge-base/misc/gitcoin-security-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7458,7 +7464,7 @@
 
   </details>
 
-- [Idena](https://www.idena.io/contribute#contribute-3-1) 💰
+- [Idena](https://www.idena.io/contribute#contribute-3-1) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7547,7 +7553,7 @@
 
   </details>
 
-- [MuJS](https://mujs.com/security.html) 💰
+- [MuJS](https://mujs.com/security.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7559,7 +7565,7 @@
 
   </details>
 
-- [Multichain](https://docs.multichain.org/security/bug-bounty) 💰
+- [Multichain](https://docs.multichain.org/security/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7604,7 +7610,7 @@
 
   </details>
 
-- [Nginx](https://nginx.org/en/security_advisories.html) 💰
+- [Nginx](https://nginx.org/en/security_advisories.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7649,7 +7655,7 @@
 
   </details>
 
-- [OpenSSL](https://www.openssl.org/community/#securityreports) 💰
+- [OpenSSL](https://www.openssl.org/community/#securityreports) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7671,7 +7677,7 @@
 
   </details>
 
-- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) 💰
+- [Perl](http://perldoc.perl.org/perlsec.html#SECURITY-VULNERABILITY-CONTACT-INFORMATION) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7683,7 +7689,7 @@
 
   </details>
 
-- [PHP](https://bugs.php.net/report.php?bug_type=Security) 💰
+- [PHP](https://bugs.php.net/report.php?bug_type=Security) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7728,7 +7734,7 @@
 
   </details>
 
-- [Python](https://www.python.org/dev/security/) 💰
+- [Python](https://www.python.org/dev/security/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7740,7 +7746,7 @@
 
   </details>
 
-- [Qmail](https://cr.yp.to/qmail/guarantee.html) 💰
+- [Qmail](https://cr.yp.to/qmail/guarantee.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7751,7 +7757,7 @@
 
   </details>
 
-- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) 💰
+- [RSK](https://developers.rsk.co/contribute/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7785,7 +7791,7 @@
 
   </details>
 
-- [SerenityOS](https://www.serenityos.org/bounty/) 💰
+- [SerenityOS](https://www.serenityos.org/bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7808,7 +7814,7 @@
 
   </details>
 
-- [Stellar](https://www.stellar.org/bug-bounty-program/) 💰
+- [Stellar](https://www.stellar.org/bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7887,7 +7893,7 @@
 
   </details>
 
-- [web3 foundation](https://web3.foundation/security-report/) 💰
+- [web3 foundation](https://web3.foundation/security-report/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -7920,7 +7926,7 @@
 
   </details>
 
-- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) 💰
+- [Zilliqa](https://www.zilliqa.com/.well-known/security.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 

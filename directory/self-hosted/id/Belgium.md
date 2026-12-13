@@ -4,12 +4,18 @@
 
 **13 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (4)](#universitas--institusi-4)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah daerah (4)
 
-- [Antwerp city group / Digipolis](https://www.antwerpen.be/info/responsible-disclosure-policy) 🛡️
+- [Antwerp city group / Digipolis](https://www.antwerpen.be/info/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -35,7 +41,7 @@
 
   </details>
 
-- [Stad Gent / District09](https://stad.gent/nl/responsible-disclosure) 🛡️ 🏆
+- [Stad Gent / District09](https://stad.gent/nl/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -50,7 +56,7 @@
 
   </details>
 
-- [Vivalis / Iriscare Brussels](https://www.vivalis.brussels/fr/form/responsible-disclosure) 🛡️
+- [Vivalis / Iriscare Brussels](https://www.vivalis.brussels/fr/form/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -88,7 +94,7 @@
 
   </details>
 
-- [Hex-Rays](https://hex-rays.com/bug-bounty) 💰
+- [Hex-Rays](https://hex-rays.com/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -100,7 +106,7 @@
 
   </details>
 
-- [Port of Antwerp-Bruges](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) 🛡️
+- [Port of Antwerp-Bruges](https://www.portofantwerpbruges.com/en/responsible-disclosure-cvd) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -113,7 +119,7 @@
 
   </details>
 
-- [PSA Antwerp / PSA Zeebrugge](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) 🛡️ (parsial)
+- [PSA Antwerp / PSA Zeebrugge](https://www.psa-antwerp.be/sites/psa-antwerp/files/2026-09/psa---responsible-disclosure.pdf) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (parsial)
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -125,7 +131,7 @@
 
   </details>
 
-- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) 🛡️ 🏆
+- [SNCB-NMBS](https://www.belgiantrain.be/en/support/customer-service/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -155,7 +161,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Brussels Airlines](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) 📩
+- [Brussels Airlines](https://www.brusselsairlines.com/xx/en/legal-notices/brussels-airlines-responsible-disclosure-statement) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -168,7 +174,7 @@
 
 ## Universitas & institusi (4)
 
-- [KU Leuven (Coordinated Vulnerability Disclosure)](https://admin.kuleuven.be/icts/english/responsible-disclosure) 🛡️ 🏅 📊
+- [KU Leuven (Coordinated Vulnerability Disclosure)](https://admin.kuleuven.be/icts/english/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="papan peringkat">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -185,7 +191,7 @@
 
   </details>
 
-- [VUB Bug Hunt](https://ivp.vub.be/en/bug-hunt/) 🏅 🔒 khusus mahasiswa VUB
+- [VUB Bug Hunt](https://ivp.vub.be/en/bug-hunt/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> khusus mahasiswa VUB
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -203,7 +209,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UCLouvain (Université catholique de Louvain)](https://uclouvain.be/) 📩
+- [UCLouvain (Université catholique de Louvain)](https://uclouvain.be/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -215,7 +221,7 @@
   - security.txt di uclouvain.be mencantumkan abuse@uclouvain.be dengan Preferred-Languages fr,en dan Expires yang sangat panjang (2039). Tidak ditemukan kebijakan pengungkapan publik atau aturan pengujian yang tertaut.
 
   </details>
-- [University of Liège (Coordinated Vulnerability Disclosure)](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) 📩 🛡️ 🏅
+- [University of Liège (Coordinated Vulnerability Disclosure)](https://www.uliege.be/cms/c_20744184/fr/coordinated-vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 

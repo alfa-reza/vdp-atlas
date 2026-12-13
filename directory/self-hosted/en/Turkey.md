@@ -4,8 +4,14 @@
 
 **8 active VDPs/bounties** · **5 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (10)](#companies--platforms-10)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Turkey](https://www.usom.gov.tr/) 📩
+- [Turkey](https://www.usom.gov.tr/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -25,7 +31,7 @@
   - Report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances.
 
   </details>
-- [Yerebatan Sarnıcı / Basilica Cistern](https://yerebatansarnici.gov.tr/.well-known/security.txt) 📩
+- [Yerebatan Sarnıcı / Basilica Cistern](https://yerebatansarnici.gov.tr/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -43,7 +49,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [İstanbul Büyükşehir Belediyesi (İBB)](https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/) 📩
+- [İstanbul Büyükşehir Belediyesi (İBB)](https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -56,7 +62,7 @@
 
 ## Companies & platforms (10)
 
-- [Akçansa](https://www.akcansa.com.tr/security-policy/) 🛡️ 🏆 🏅
+- [Akçansa](https://www.akcansa.com.tr/security-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -70,7 +76,7 @@
 
   </details>
 
-- [Bildirim.io](https://bildirim.io/en/guvenlik) 🛡️ 🏅
+- [Bildirim.io](https://bildirim.io/en/guvenlik) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -84,7 +90,7 @@
 
   </details>
 
-- [BtcTurk](https://www.btcturk.com/odul-avciligi) 💰
+- [BtcTurk](https://www.btcturk.com/odul-avciligi) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -96,7 +102,7 @@
 
   </details>
 
-- [DenizBank](https://www.denizbank.com/hakkimizda/guvenlik-bildirimi) 🛡️
+- [DenizBank](https://www.denizbank.com/hakkimizda/guvenlik-bildirimi) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -109,7 +115,7 @@
 
   </details>
 
-- [EMKO Elektronik](https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru) 🛡️ 🏅 (partial)
+- [EMKO Elektronik](https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -122,7 +128,7 @@
 
   </details>
 
-- [ONGSEC](https://www.ongsec.com/en/security.html) 🛡️ 📌 ✉️ 🏅
+- [ONGSEC](https://www.ongsec.com/en/security.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -136,7 +142,7 @@
 
   </details>
 
-- [PONA Teknoloji](https://www.pona.com.tr/en/psirt/acknowledgments/) 🏆 ✉️
+- [PONA Teknoloji](https://www.pona.com.tr/en/psirt/acknowledgments/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -148,7 +154,7 @@
 
   </details>
 
-- [Tekno Borsa](https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi) 🛡️ 📜 🏆
+- [Tekno Borsa](https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -167,7 +173,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Dream Games](https://www.dreamgames.com) 📩
+- [Dream Games](https://www.dreamgames.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -179,7 +185,7 @@
   - security.txt publishes a cybersecurity contact email only; no policy, scope or safe-harbour statement is published.
 
   </details>
-- [Milli Piyango / Sisal Şans](https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi) 📩
+- [Milli Piyango / Sisal Şans](https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

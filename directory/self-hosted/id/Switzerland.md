@@ -4,8 +4,14 @@
 
 **17 VDP & bounty aktif** · **13 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (18)](#pemerintah-daerah-18) · [Perusahaan & platform (6)](#perusahaan--platform-6) · [Universitas & institusi (5)](#universitas--institusi-5)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -23,7 +29,7 @@
 
 ## Pemerintah daerah (18)
 
-- [Canton of Aargau](https://www.ag.ch/en/vdp) 🛡️ 🏅
+- [Canton of Aargau](https://www.ag.ch/en/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -37,7 +43,7 @@
 
   </details>
 
-- [Canton of Bern KAIO](https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html) 🛡️
+- [Canton of Bern KAIO](https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -50,7 +56,7 @@
 
   </details>
 
-- [Canton of Geneva](https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability) 🏅
+- [Canton of Geneva](https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -62,7 +68,7 @@
 
   </details>
 
-- [Canton of Jura / RCJU](https://www.jura.ch/scripts/index.aspx?idn=12853) 🛡️ 📌 🏅
+- [Canton of Jura / RCJU](https://www.jura.ch/scripts/index.aspx?idn=12853) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="kredit CVE"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -89,7 +95,7 @@
 
   </details>
 
-- [City of Zürich](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) 🛡️ 🏅
+- [City of Zürich](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -103,7 +109,7 @@
 
   </details>
 
-- [Kanton Luzern](https://informatik.lu.ch/vdp) 🛡️
+- [Kanton Luzern](https://informatik.lu.ch/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -118,7 +124,7 @@
 
   </details>
 
-- [Stadt Thun](https://www.thun.ch) 🛡️ 🏆
+- [Stadt Thun](https://www.thun.ch) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -140,7 +146,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Kanton Freiburg / Canton de Fribourg](https://www.fr.ch/.well-known/security.txt) 📩
+- [Kanton Freiburg / Canton de Fribourg](https://www.fr.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -152,7 +158,7 @@
   - security.txt diterbitkan oleh kanton dengan kontak keamanan dan halaman kontak.
 
   </details>
-- [Kanton Graubünden](https://www.gr.ch/.well-known/security.txt) 📩
+- [Kanton Graubünden](https://www.gr.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -163,7 +169,7 @@
   - security.txt diterbitkan oleh kanton dengan alamat kontak keamanan sendiri.
 
   </details>
-- [Kanton Neuenburg / Canton de Neuchâtel](https://www.ne.ch/.well-known/security.txt) 📩 🏆
+- [Kanton Neuenburg / Canton de Neuchâtel](https://www.ne.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -177,7 +183,7 @@
   - security.txt menunjuk kunci PGP publik dan hall of fame.
 
   </details>
-- [Kanton Schwyz](https://www.sz.ch/.well-known/security.txt) 📩
+- [Kanton Schwyz](https://www.sz.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -188,7 +194,7 @@
   - Terbuka untuk peneliti internasional. security.txt kanton resmi (incidents.afi@sz.ch), kedaluwarsa 2026-12-31; periksa ulang sebelum memakai.
 
   </details>
-- [Kanton St. Gallen](https://www.sg.ch/.well-known/security.txt) 📩 🏅
+- [Kanton St. Gallen](https://www.sg.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -200,7 +206,7 @@
   - Terbuka untuk peneliti internasional. Apresiasi saja, eksplisit tanpa kompensasi moneter; security.txt kanton resmi (cms.sk@sg.ch), berlaku s.d. 2027-11-01; jalur security.txt ini tidak memberi izin pengujian dan tanpa safe harbor. Terpisah, kanton menjalankan program bug bounty berbayar untuk aplikasi kritis (mis. E-Login, suite VOTING via Abraxas) dengan ketentuan safe harbor: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
 
   </details>
-- [Kanton Waadt / Canton de Vaud](https://www.vd.ch/.well-known/security.txt) 📩
+- [Kanton Waadt / Canton de Vaud](https://www.vd.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -213,7 +219,7 @@
   - security.txt menunjuk VDP di vd.ch/vdp dan securite.ssi@vd.ch; halaman kebijakan tidak dapat dibaca oleh crawler.
 
   </details>
-- [Kanton Zug](https://www.zg.ch/.well-known/security.txt) 📩
+- [Kanton Zug](https://www.zg.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -225,7 +231,7 @@
   - security.txt meminta peneliti melaporkan kerentanan teknis ke organisasi keamanan TI kanton.
 
   </details>
-- [Stadt Luzern](https://www.stadtluzern.ch) 📩
+- [Stadt Luzern](https://www.stadtluzern.ch) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -237,7 +243,7 @@
   - Halaman imprint resmi dibaca langsung; siapa pun yang menemukan kerentanan pada sistem TI kota diminta melaporkannya melalui formulir kontak ke Fachstelle Digitale Sicherheit und Privatsphäre; hanya kanal pelaporan, tanpa undangan pengujian, scope atau janji safe harbor; entri pemerintah kota, berbeda dari program Kanton Luzern yang sudah tercatat.
 
   </details>
-- [Ville de Genève](https://www.ville-geneve.ch/.well-known/security.txt) 📩
+- [Ville de Genève](https://www.ville-geneve.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -248,7 +254,7 @@
   - security.txt diterbitkan oleh kota dengan kontak petugas keamanan informasinya.
 
   </details>
-- [Ville de Lausanne](https://www.lausanne.ch/.well-known/security.txt) 📩
+- [Ville de Lausanne](https://www.lausanne.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -262,7 +268,7 @@
 
 ## Perusahaan & platform (6)
 
-- [Aargau Verkehr AG](https://www.aargauverkehr.ch/vdp) 🛡️ 🏅
+- [Aargau Verkehr AG](https://www.aargauverkehr.ch/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -309,7 +315,7 @@
 
   </details>
 
-- [Swisscom](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html) 💰
+- [Swisscom](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -334,7 +340,7 @@
 
 ## Universitas & institusi (5)
 
-- [Berner Fachhochschule (BFH)](https://www.bfh.ch/) 🛡️
+- [Berner Fachhochschule (BFH)](https://www.bfh.ch/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -367,7 +373,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [EPFL (École polytechnique fédérale de Lausanne)](https://www.epfl.ch/campus/services/en/it-services/security-it/) 📩
+- [EPFL (École polytechnique fédérale de Lausanne)](https://www.epfl.ch/campus/services/en/it-services/security-it/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -379,7 +385,7 @@
   - Halaman keamanan IT ditandai 'For community members only' dan security.txt EPFL mencantumkan security@epfl.ch (kedaluwarsa 2026-01-02). Berita EPFL 2016 menyebut kemungkinan imbalan diskresioner untuk laporan pertama mahasiswa EPFL. Tidak ditemukan pernyataan safe harbor.
 
   </details>
-- [Fernfachhochschule Schweiz (FFHS)](https://www.ffhs.ch/) 📩
+- [Fernfachhochschule Schweiz (FFHS)](https://www.ffhs.ch/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -392,7 +398,7 @@
   - security.txt bertanda tangan dari Swiss Distance University of Applied Sciences yang menunjuk ke kebijakan CVD miliknya sendiri. Kebijakan menyatakan tidak memberi izin melakukan pengujian keamanan terhadap sistem FFHS dan bahwa FFHS tidak memiliki bug bounty serta tidak membayar imbalan uang.
 
   </details>
-- [Universität Bern](https://www.unibe.ch/) 📩
+- [Universität Bern](https://www.unibe.ch/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

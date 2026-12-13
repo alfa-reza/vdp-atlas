@@ -4,8 +4,14 @@
 
 **5 active VDPs/bounties** · **7 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (8)](#companies--platforms-8)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)](https://canhbao.ncsc.gov.vn/) 📩
+- [NCSC Vietnam vulnerability warning portal (canhbao.ncsc.gov.vn)](https://canhbao.ncsc.gov.vn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -24,7 +30,7 @@
   - National Cyber Security Monitoring Centre (NCSC, Authority of Information Security) portal. Accepts vulnerability alerts for any .vn website whose owner does not respond, plus phishing, attack-incident and other reports. No safe harbor, HoF or reward are stated.
 
   </details>
-- [Vietnam Authority of Information Security (AIS) incident reporting](https://ais.gov.vn/) 📩
+- [Vietnam Authority of Information Security (AIS) incident reporting](https://ais.gov.vn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -42,7 +48,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)](https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man) 📩
+- [Ha Tinh Province cyber security incident hotline (Công an tỉnh Hà Tĩnh)](https://hatinh.gov.vn/vi/chuyen-muc/duong-day-nong-tiep-nhan-su-co-man) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -53,7 +59,7 @@
   - Provincial hotline for reporting network safety and security incidents in Ha Tinh, operated by the Cyber Security and High-Tech Crime Prevention Division of the provincial police. Contacts: phone 069.292.6555, email anm.cat@hatinh.gov.vn, mobile/Zalo/Telegram 099.338.6777.
 
   </details>
-- [Hung Yen Province](https://hungyen.gov.vn/.well-known/security.txt) 📩
+- [Hung Yen Province](https://hungyen.gov.vn/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -67,7 +73,7 @@
 
 ## Companies & platforms (8)
 
-- [AgileTech](https://agiletech.vn/security/) 🛡️ 🏅
+- [AgileTech](https://agiletech.vn/security/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -94,7 +100,7 @@
 
   </details>
 
-- [Vingroup (VinSOC Vulnerability Disclosure Program)](https://vinsoc.ai/en/vdp) 🛡️ 🏆 🏅 ✉️ 🔒 Only High or Critical severity reports (CVSS 7.0 or above) are accepted.
+- [Vingroup (VinSOC Vulnerability Disclosure Program)](https://vinsoc.ai/en/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Only High or Critical severity reports (CVSS 7.0 or above) are accepted.
   <details>
   <summary>Additional information</summary>
 
@@ -110,7 +116,7 @@
 
   </details>
 
-- [VNG Security Response Center / Zalo](https://vsrc.vng.com.vn/responsible-disclosure/) 🛡️ 🏆
+- [VNG Security Response Center / Zalo](https://vsrc.vng.com.vn/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -125,7 +131,7 @@
 
   </details>
 
-- [Z-SOFT](https://z-soft.com.vn/en/security) 🛡️ 🏅
+- [Z-SOFT](https://z-soft.com.vn/en/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -145,7 +151,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Be Group](https://be.com.vn/en/responsible-disclosure) 📩
+- [Be Group](https://be.com.vn/en/responsible-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -156,7 +162,7 @@
   - Be Group (BE GROUP JSC, Ho Chi Minh City), a Vietnamese ride-hailing and delivery company, publishes a responsible disclosure page. Reports go to bsrc@be.com.vn with a 48-hour response target and a list of out-of-scope issues. No safe harbor, reward or recognition statement.
 
   </details>
-- [FPT Software](https://fptsoftware.com/en/vulnerability-disclosure) 📩 🏅
+- [FPT Software](https://fptsoftware.com/en/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -168,7 +174,7 @@
   - FPT Software, the software arm of FPT Corporation (Hanoi), runs this vulnerability disclosure page. Reports go by email to security_report@fpt.com; FPT says it publishes advisories and uses a security-announce mailing list to credit reporters. The page states no safe harbor and offers no reward.
 
   </details>
-- [NST Group (National Security Technology JSC)](https://nstgroup.vn/en/support/vulnerability-disclosure) 📩
+- [NST Group (National Security Technology JSC)](https://nstgroup.vn/en/support/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

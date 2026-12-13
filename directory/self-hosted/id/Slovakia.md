@@ -4,8 +4,14 @@
 
 **1 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT.SK](https://csirt.sk/) 📩 🔒 Pelaporan ditujukan untuk sistem TI administrasi publik (ITVS) dan layanan CSIRT.SK.
+- [CSIRT.SK](https://csirt.sk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Pelaporan ditujukan untuk sistem TI administrasi publik (ITVS) dan layanan CSIRT.SK.
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -28,7 +34,7 @@
   - CSIRT pemerintah untuk administrasi publik Slovakia. Kerentanan dilaporkan lewat email ke incident@csirt.sk dengan subjek 'Nahlásenie zraniteľnosti v systéme ITVS' berdasarkan UU 95/2019 (Pasal 23a). Enkripsi PGP didukung.
 
   </details>
-- [SK-CERT (National Cyber Security Centre of the Slovak Republic)](https://www.sk-cert.sk/en/vulnerability-reporting-guideline/index.html) 📩
+- [SK-CERT (National Cyber Security Centre of the Slovak Republic)](https://www.sk-cert.sk/en/vulnerability-reporting-guideline/index.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -42,7 +48,7 @@
 
 ## Perusahaan & platform (1)
 
-- [Slovak Telekom Bug Bounty](https://www.telekom.sk/wiki/ostatne/program-bug-bounty) 💰 🛡️ 🏆 (parsial) 🔒 Terbuka untuk siapa saja berusia 18 tahun ke atas kecuali karyawan Deutsche Telekom Group saat ini atau mantan karyawan dan kerabat mereka; cakupan adalah portal www.telekom.sk.
+- [Slovak Telekom Bug Bounty](https://www.telekom.sk/wiki/ostatne/program-bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (parsial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbuka untuk siapa saja berusia 18 tahun ke atas kecuali karyawan Deutsche Telekom Group saat ini atau mantan karyawan dan kerabat mereka; cakupan adalah portal www.telekom.sk.
   <details>
   <summary>Informasi tambahan</summary>
 

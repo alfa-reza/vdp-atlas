@@ -4,8 +4,14 @@
 
 **8 VDP & bounty aktif** · **12 kontak pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (6)
 
@@ -26,7 +32,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Bank Negara Malaysia security.txt cluster](https://aces.bnm.gov.my/.well-known/security.txt) 📩
+- [Bank Negara Malaysia security.txt cluster](https://aces.bnm.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -36,7 +42,7 @@
   - Puluhan subdomain bnm.gov.my, csdstu@bnm.gov.my (URL representatif, sumber agregator; verifikasi live); bank sentral = infrastruktur keuangan kritis, temuan pasif saja.
 
   </details>
-- [Department of Fisheries](https://dof.gov.my/.well-known/security.txt) 📩
+- [Department of Fisheries](https://dof.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -46,7 +52,7 @@
   - Kontak security.txt webmaster@dof.gov.my.
 
   </details>
-- [JAKOA](https://jakoa.gov.my/.well-known/security.txt) 📩
+- [JAKOA](https://jakoa.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -56,7 +62,7 @@
   - Kontak security.txt webmaster@jakoa.gov.my.
 
   </details>
-- [JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting](https://www.jmg.gov.my/en/csirt.html) 📩
+- [JMG CSIRT (Department of Mineral and Geoscience Malaysia) incident reporting](https://www.jmg.gov.my/en/csirt.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -67,7 +73,7 @@
   - Insiden pada sistem, akun, situs, dan aplikasi JMG dilaporkan ke helpdesk@jmg.gov.my. Tidak ada ketentuan pengungkapan kerentanan, safe harbor, Hall of Fame, atau hadiah; ini kanal respons insiden.
 
   </details>
-- [NACSA (National Cyber Security Agency) cyber security incident reporting](https://www.nacsa.gov.my/incident_report_csirt.php) 📩
+- [NACSA (National Cyber Security Agency) cyber security incident reporting](https://www.nacsa.gov.my/incident_report_csirt.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -85,7 +91,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)](https://www.pahang.gov.my/sukpahang.php/pages/view/398) 📩
+- [CSIRT Pahang (Pejabat Setiausaha Kerajaan Negeri Pahang)](https://www.pahang.gov.my/sukpahang.php/pages/view/398) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -96,7 +102,7 @@
   - Tim Tanggap Insiden Keamanan Siber pemerintah negara bagian Pahang. Laporan insiden dikirim ke csirt@pahang.gov.my dan dicatat di sistem keamanan ICT negara bagian cert.pahang.gov.my. Tidak ada kebijakan pengungkapan kerentanan atau pernyataan safe harbor.
 
   </details>
-- [CyberSarawak Helpdesk incident reporting](https://www.cybersarawak.gov.my/web/subpage/online_form/1) 📩
+- [CyberSarawak Helpdesk incident reporting](https://www.cybersarawak.gov.my/web/subpage/online_form/1) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -107,7 +113,7 @@
   - Formulir pelaporan insiden Helpdesk CyberSarawak yang dikelola Unit Keamanan Siber Sarawak Multimedia Authority (SMA) di bawah pemerintah negara bagian Sarawak; formulir mencantumkan 'Vulnerabilities Report' sebagai salah satu jenis insiden. Tidak ada pernyataan safe harbour atau izin pengujian.
 
   </details>
-- [Sabah DAVETSA](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) 📩
+- [Sabah DAVETSA](https://exim.davetsa.sabah.gov.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -118,7 +124,7 @@
   - Temuan pasif saja.
 
   </details>
-- [sgCSIRT (Sabah Government Cyber Security Incident Response Team)](https://sgcsirt.org/?view=about) 📩
+- [sgCSIRT (Sabah Government Cyber Security Incident Response Team)](https://sgcsirt.org/?view=about) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -132,7 +138,7 @@
 
 ## Perusahaan & platform (8)
 
-- [Funding Societies Malaysia](https://fundingsocieties.com.my/vdp) 🏆
+- [Funding Societies Malaysia](https://fundingsocieties.com.my/vdp) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -144,7 +150,7 @@
 
   </details>
 
-- [idataraya](https://idataraya.com/responsible-disclosure/) 🛡️ 🏅
+- [idataraya](https://idataraya.com/responsible-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -158,7 +164,7 @@
 
   </details>
 
-- [IntegraXor (SCADA)](https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/) 💰 🎁
+- [IntegraXor (SCADA)](https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -171,7 +177,7 @@
 
   </details>
 
-- [Lumos / SRKK](https://www.prismlumos.com/responsible-disclosure.html) 🛡️ 🏅
+- [Lumos / SRKK](https://www.prismlumos.com/responsible-disclosure.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -197,7 +203,7 @@
 
   </details>
 
-- [Peripamo](https://www.peripamo.com/vulnerability-disclosure/) 🛡️ 🏆
+- [Peripamo](https://www.peripamo.com/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -211,7 +217,7 @@
 
   </details>
 
-- [TVH Malaysia Responsible Disclosure](https://www.tvh.com/en-my/responsible-disclosure) 🛡️ 🏆
+- [TVH Malaysia Responsible Disclosure](https://www.tvh.com/en-my/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -229,7 +235,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [U Mobile](https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1) 📩
+- [U Mobile](https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -248,7 +254,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [UMCert (University of Malaya) ICT security incident reporting](https://it.um.edu.my/how-to-report) 📩
+- [UMCert (University of Malaya) ICT security incident reporting](https://it.um.edu.my/how-to-report) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -259,7 +265,7 @@
   - Saluran pelaporan UMCert dari Departemen Teknologi Digital University of Malaya: insiden keamanan ICT harus dilaporkan melalui email ke ictsecurity@um.edu.my dengan rincian insiden. Tidak ada VDP, imbalan, atau pernyataan safe harbour.
 
   </details>
-- [Universiti Teknologi Malaysia security.txt](https://www.utm.my) 📩
+- [Universiti Teknologi Malaysia security.txt](https://www.utm.my) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

@@ -4,12 +4,18 @@
 
 **91 active VDPs/bounties** · **36 passive channels** · [National government (7)](#national-government-7) · [Subnational governments (55)](#subnational-governments-55) · [Companies & platforms (58)](#companies--platforms-58) · [Universities & institutions (6)](#universities--institutions-6) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (7)
 
-- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) 🛡️ 🏅 (partial)
+- [GC3 / NCSC Government Vulnerability Reporting Service](https://vulnerability-reporting.service.security.gov.uk/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -22,7 +28,7 @@
 
   </details>
 
-- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) 🛡️ 🏅 (partial)
+- [GOV.UK vulnerability reporting](https://www.gov.uk/help/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -67,7 +73,7 @@
 
   </details>
 
-- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) 🛡️
+- [UK Ministry of Defence](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -85,7 +91,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) 📩 🏅
+- [NHS England VDP](https://www.england.nhs.uk/security-vulnerability-disclosure/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -99,7 +105,7 @@
 
 ## Subnational governments (55)
 
-- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) 🛡️ 🏅 (partial) 🔒 Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities
+- [ACE Learning - multi-academy trust](https://www.ace-learning.org.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities
   <details>
   <summary>Additional information</summary>
 
@@ -113,7 +119,7 @@
 
   </details>
 
-- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) 🏆
+- [Brunel University London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -174,7 +180,7 @@
 
   </details>
 
-- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) 🛡️ (partial)
+- [Department of Finance Northern Ireland](https://www.finance-ni.gov.uk/vulnerability-disclosure) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -210,7 +216,7 @@
 
   </details>
 
-- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) 🛡️ (partial)
+- [Midlothian Council](https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -222,7 +228,7 @@
 
   </details>
 
-- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) 🛡️ (partial)
+- [New Forest National Park Authority](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -246,7 +252,7 @@
 
   </details>
 
-- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) 🛡️ 🏅
+- [NHS National Services Scotland](https://www.scot.nhs.uk/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -260,7 +266,7 @@
 
   </details>
 
-- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) 🛡️ (partial)
+- [North Lincolnshire Council](https://www.northlincs.gov.uk/site/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -295,7 +301,7 @@
 
   </details>
 
-- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) 🛡️ (partial)
+- [Scottish Government](https://www.gov.scot/publications/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -318,7 +324,7 @@
 
   </details>
 
-- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) 🛡️
+- [Scottish Public Pensions Agency](https://pensions.gov.scot/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -331,7 +337,7 @@
 
   </details>
 
-- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) 🛡️ (partial)
+- [Senedd / Welsh Parliament](https://senedd.wales/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -366,7 +372,7 @@
 
   </details>
 
-- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) 🏆
+- [University of Sheffield](https://sheffield.ac.uk/it-services/security-vulnerability-disclosure) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -379,7 +385,7 @@
 
   </details>
 
-- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) 🛡️ 🏆
+- [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -394,7 +400,7 @@
 
   </details>
 
-- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) 🛡️ 🏅 (partial)
+- [Welsh Government](https://www.gov.wales/report-vulnerability-welsh-government-system) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -407,7 +413,7 @@
 
   </details>
 
-- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) 🛡️ (partial)
+- [West Suffolk Council](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -425,7 +431,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) 📩
+- [Argyll and Bute Council](https://argyll-bute.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -435,7 +441,7 @@
   - Open to international researchers. None stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council.
 
   </details>
-- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) 📩
+- [Barnsley Hospital NHS Foundation Trust](https://www.barnsleyhospital.nhs.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -445,7 +451,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline; ⚠️ health data.
 
   </details>
-- [Camden Council](https://www.camden.gov.uk/) 📩
+- [Camden Council](https://www.camden.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -457,7 +463,7 @@
   - Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) 📩
+- [Causeway Coast and Glens Borough Council](https://causewaycoastandglens.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -467,7 +473,7 @@
   - Security.txt contact for incidental findings only.
 
   </details>
-- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) 📩
+- [City of Wolverhampton Council](https://www.wolverhampton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -477,7 +483,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [City of York Council](https://www.york.gov.uk/security) 📩
+- [City of York Council](https://www.york.gov.uk/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -487,7 +493,7 @@
   - Passive reporting channel without active testing permission.
 
   </details>
-- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) 📩
+- [Derby City Council](https://www.derby.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -498,7 +504,7 @@
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) 📩
+- [Epping Forest District Council](https://www.eppingforestdc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -508,7 +514,7 @@
   - Open to international researchers. Via CivicUK; no written SLA.
 
   </details>
-- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) 📩
+- [Erewash Borough Council](https://www.erewash.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -519,7 +525,7 @@
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) 📩
+- [Essex County Council](https://www.essex.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -529,7 +535,7 @@
   - Open to international researchers. None stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid.
 
   </details>
-- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) 📩
+- [Harlow District Council](https://www.harlow.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -540,7 +546,7 @@
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) 📩
+- [Islington Council](https://www.islington.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -551,7 +557,7 @@
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [Lancashire County Council](https://www.lancashire.gov.uk/) 📩
+- [Lancashire County Council](https://www.lancashire.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -564,7 +570,7 @@
   - Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none.
 
   </details>
-- [Leicester City Council](https://www.leicester.gov.uk/) 📩
+- [Leicester City Council](https://www.leicester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -577,7 +583,7 @@
   - Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template.
 
   </details>
-- [Manchester City Council](https://www.manchester.gov.uk/) 📩 🛡️ (partial)
+- [Manchester City Council](https://www.manchester.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -591,7 +597,7 @@
   - Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel.
 
   </details>
-- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) 📩
+- [Merton Council](https://www.merton.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -601,7 +607,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) 📩
+- [National Records of Scotland](https://nrscotland.gov.uk/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -611,7 +617,7 @@
   - Open to international researchers. None stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive.
 
   </details>
-- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) 📩
+- [Reading Borough Council](https://www.reading.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -621,7 +627,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) 📩
+- [Sheffield City Council](https://www.sheffield.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -632,7 +638,7 @@
   - Open to international researchers. Website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline.
 
   </details>
-- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) 📩
+- [Somerset Council](https://www.somerset.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -643,7 +649,7 @@
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) 📩
+- [South Kesteven District Council](https://www.southkesteven.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -653,7 +659,7 @@
   - Open to international researchers. Via Big Blue Door; NCSC baseline.
 
   </details>
-- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) 📩
+- [South Staffordshire Council](https://www.sstaffs.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -663,7 +669,7 @@
   - Open to international researchers. None stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile.
 
   </details>
-- [Southwark Council](https://www.southwark.gov.uk/) 📩
+- [Southwark Council](https://www.southwark.gov.uk/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -675,7 +681,7 @@
   - Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries.
 
   </details>
-- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) 📩
+- [UK Parliament](https://www.parliament.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -685,7 +691,7 @@
   - Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing.
 
   </details>
-- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) 📩
+- [Vale of White Horse District Council](https://www.whitehorsedc.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -695,7 +701,7 @@
   - Open to international researchers. Via CivicUK; no written SLA.
 
   </details>
-- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) 📩
+- [Wealden District Council](https://wealden.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -706,7 +712,7 @@
   - Open to international researchers. NCSC baseline.
 
   </details>
-- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) 📩
+- [West Yorkshire Fire & Rescue Service](https://www.westyorksfire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -716,7 +722,7 @@
   - Open to international researchers. None stated (NCSC baseline); verified fire service (via BigBlueDoor); security.txt lacks Expires/Last-Updated fields.
 
   </details>
-- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) 📩
+- [Westminster City Council](https://www.westminster.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -726,7 +732,7 @@
   - Open to international researchers. Via web agency Big Blue Door; NCSC baseline.
 
   </details>
-- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) 📩
+- [Worcestershire County Council](https://www.worcestershire.gov.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -740,7 +746,7 @@
 
 ## Companies & platforms (58)
 
-- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) 🛡️ (partial)
+- [AGS Airports](https://www.agsairports.co.uk/report-a-vulnerability/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -784,7 +790,7 @@
 
   </details>
 
-- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) 🛡️ (partial)
+- [British Library](https://www.bl.uk/.well-known/VDP-Policy.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -797,7 +803,7 @@
 
   </details>
 
-- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) 🛡️ 🏆
+- [BT Group (incl. EE)](https://www.bt.com/about/contact-bt/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -815,7 +821,7 @@
 
   </details>
 
-- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) 🛡️ (partial)
+- [CCW - Consumer Council for Water](https://www.ccw.org.uk/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -893,7 +899,7 @@
 
   </details>
 
-- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) 🛡️ 🏅
+- [Darktrace](https://www.darktrace.com/legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -966,7 +972,7 @@
 
   </details>
 
-- [EMBL-EBI](https://www.ebi.ac.uk/security/) 🛡️ 🏆 (partial)
+- [EMBL-EBI](https://www.ebi.ac.uk/security/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -980,7 +986,7 @@
 
   </details>
 
-- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) 🛡️
+- [GameChanger360](https://gamechanger360.co.uk/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -994,7 +1000,7 @@
 
   </details>
 
-- [Global](https://global.com/bug-bounty-policy/) 💰
+- [Global](https://global.com/bug-bounty-policy/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1028,7 +1034,7 @@
 
   </details>
 
-- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) 🛡️
+- [Historic Environment Scotland](https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1062,7 +1068,7 @@
 
   </details>
 
-- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) 🛡️ (partial)
+- [Imperial War Museums / IWM](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1086,7 +1092,7 @@
 
   </details>
 
-- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) 🛡️
+- [IoT Technologies](https://iottechnologies.co.uk/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1171,7 +1177,7 @@
 
   </details>
 
-- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) 💰 🎁
+- [Nothing](https://intl.nothing.tech/pages/vulnerability-report) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -1219,7 +1225,7 @@
 
   </details>
 
-- [Quarterwise](https://quarterwise.co.uk/security/disclosure) 💰 🛡️ 🏅
+- [Quarterwise](https://quarterwise.co.uk/security/disclosure) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1280,7 +1286,7 @@
 
   </details>
 
-- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) 🏅
+- [Smart Communications (SmartComms SC Limited)](https://www.smartcommunications.com/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1327,7 +1333,7 @@
 
   </details>
 
-- [swiftRMS](https://swiftrms.co.uk/security-policy) 🛡️ 🏅
+- [swiftRMS](https://swiftrms.co.uk/security-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1342,7 +1348,7 @@
 
   </details>
 
-- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) 🛡️
+- [Tesco Insurance](https://www.tescoinsurance.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1368,7 +1374,7 @@
 
   </details>
 
-- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) 🛡️ (partial)
+- [The National Archives](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1392,7 +1398,7 @@
 
   </details>
 
-- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) 🛡️ (partial)
+- [The Wallace Collection](https://www.wallacecollection.org/vulnerability-reporting/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1410,7 +1416,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) 📩
+- [Co-op Group](https://www.coop.co.uk/terms/vulnerability-disclosure) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1422,7 +1428,7 @@
   - Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt)
 
   </details>
-- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) 📩
+- [Deliveroo](https://deliveroo.co.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1435,7 +1441,7 @@
   - Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.
 
   </details>
-- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) 📩 🏅
+- [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1449,7 +1455,7 @@
 
 ## Universities & institutions (6)
 
-- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) 🏆
+- [Bournemouth University BU-CERT](https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -1476,7 +1482,7 @@
 
   </details>
 
-- [London Metropolitan University](https://www.londonmet.ac.uk/) 🏅
+- [London Metropolitan University](https://www.londonmet.ac.uk/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -1492,7 +1498,7 @@
 
   </details>
 
-- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) 🛡️ 🏆
+- [The Alan Turing Institute](https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -1511,7 +1517,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) 📩
+- [University of Edinburgh](https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1522,7 +1528,7 @@
   - Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization.
 
   </details>
-- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) 📩
+- [University of Warwick](https://warwick.ac.uk/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -1542,7 +1548,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Jamieweb](https://www.jamieweb.net/contact/) 📩
+- [Jamieweb](https://www.jamieweb.net/contact/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

@@ -5,10 +5,16 @@
 > [!NOTE]
 > **505 public programs** synced from Bugcrowd (last synced `2026-12-11`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
 
-- [Comcast Xfinity Vulnerability Disclosure Program](https://bugcrowd.com/engagements/comcastvdp) 🛡️
+<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
+
+- [Comcast Xfinity Vulnerability Disclosure Program](https://bugcrowd.com/engagements/comcastvdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -20,7 +26,7 @@
   - Platform-managed program
 
   </details>
-- [20 Minuten](https://bugcrowd.com/engagements/twentyminuten) 💰 🛡️
+- [20 Minuten](https://bugcrowd.com/engagements/twentyminuten) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -33,7 +39,7 @@
   - Platform-managed program
 
   </details>
-- [55 Degrees](https://bugcrowd.com/engagements/fiftyfivedegrees) 💰 🛡️ (partial)
+- [55 Degrees](https://bugcrowd.com/engagements/fiftyfivedegrees) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -45,7 +51,7 @@
   - Platform-managed program
 
   </details>
-- [AB InBev Vulnerability Disclosure Program](https://bugcrowd.com/engagements/abinbev-vdp) 🛡️
+- [AB InBev Vulnerability Disclosure Program](https://bugcrowd.com/engagements/abinbev-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -57,7 +63,7 @@
   - Platform-managed program
 
   </details>
-- [Absolute Software Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/absolutesoftware-vdp-pro2) 🛡️
+- [Absolute Software Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/absolutesoftware-vdp-pro2) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -69,7 +75,7 @@
   - Platform-managed program
 
   </details>
-- [Accxia Marketplace Bug Bounty](https://bugcrowd.com/engagements/accxia-gmbh) 💰 🛡️
+- [Accxia Marketplace Bug Bounty](https://bugcrowd.com/engagements/accxia-gmbh) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -81,7 +87,7 @@
   - Platform-managed program
 
   </details>
-- [Acorns Grow, Inc.](https://bugcrowd.com/engagements/acorns) 💰 🛡️
+- [Acorns Grow, Inc.](https://bugcrowd.com/engagements/acorns) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -93,7 +99,7 @@
   - Platform-managed program
 
   </details>
-- [Adore Me Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/adoreme-vdp) 🛡️
+- [Adore Me Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/adoreme-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -105,7 +111,7 @@
   - Platform-managed program
 
   </details>
-- [Aelbox Marketplace Bug Bounty](https://bugcrowd.com/engagements/aelbox) 💰 🛡️
+- [Aelbox Marketplace Bug Bounty](https://bugcrowd.com/engagements/aelbox) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -117,7 +123,7 @@
   - Platform-managed program
 
   </details>
-- [Afterpay Bug Bounty Program](https://bugcrowd.com/engagements/afterpay) 💰 🛡️
+- [Afterpay Bug Bounty Program](https://bugcrowd.com/engagements/afterpay) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -129,7 +135,7 @@
   - Platform-managed program
 
   </details>
-- [agile doyens](https://bugcrowd.com/engagements/agiledoyens-market) 💰 🛡️
+- [agile doyens](https://bugcrowd.com/engagements/agiledoyens-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -141,7 +147,7 @@
   - Platform-managed program
 
   </details>
-- [AgilePulse Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/agile-pulse) 💰 🛡️
+- [AgilePulse Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/agile-pulse) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -153,7 +159,7 @@
   - Platform-managed program
 
   </details>
-- [Agilis LT Bug Bounty](https://bugcrowd.com/engagements/agilislt) 💰 🛡️
+- [Agilis LT Bug Bounty](https://bugcrowd.com/engagements/agilislt) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -165,7 +171,7 @@
   - Platform-managed program
 
   </details>
-- [AI \| Apps+ Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/apps-plus2) 💰 🛡️
+- [AI \| Apps+ Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/apps-plus2) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -177,7 +183,7 @@
   - Platform-managed program
 
   </details>
-- [Aiven Managed Bug Bounty](https://bugcrowd.com/engagements/aiven-mbb-og) 💰 🛡️
+- [Aiven Managed Bug Bounty](https://bugcrowd.com/engagements/aiven-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -189,7 +195,7 @@
   - Platform-managed program
 
   </details>
-- [Akeles Marketplace Bug Bounty](https://bugcrowd.com/engagements/akeles) 💰
+- [Akeles Marketplace Bug Bounty](https://bugcrowd.com/engagements/akeles) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -200,7 +206,7 @@
   - Platform-managed program
 
   </details>
-- [Allstate Vulnerability Disclosure Program](https://bugcrowd.com/engagements/allstate-vdp-pro) 🛡️
+- [Allstate Vulnerability Disclosure Program](https://bugcrowd.com/engagements/allstate-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -212,7 +218,7 @@
   - Platform-managed program
 
   </details>
-- [Almarise Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/almarise-market) 💰 🛡️ (partial)
+- [Almarise Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/almarise-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -224,7 +230,7 @@
   - Platform-managed program
 
   </details>
-- [Amoeboids](https://bugcrowd.com/engagements/amoeboids) 💰 🛡️
+- [Amoeboids](https://bugcrowd.com/engagements/amoeboids) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -236,7 +242,7 @@
   - Platform-managed program
 
   </details>
-- [Anecdotes Vulnerability Disclosure Program](https://bugcrowd.com/engagements/anecdotes-vdp-pro) 🛡️
+- [Anecdotes Vulnerability Disclosure Program](https://bugcrowd.com/engagements/anecdotes-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -248,7 +254,7 @@
   - Platform-managed program
 
   </details>
-- [ANZ Responsible Disclosure Program](https://bugcrowd.com/engagements/anz-vdp) 🛡️ (partial)
+- [ANZ Responsible Disclosure Program](https://bugcrowd.com/engagements/anz-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -261,7 +267,7 @@
   - Platform-managed program
 
   </details>
-- [AppFox](https://bugcrowd.com/engagements/automationconsultants) 💰 🛡️
+- [AppFox](https://bugcrowd.com/engagements/automationconsultants) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -273,7 +279,7 @@
   - Platform-managed program
 
   </details>
-- [Appliances - Barracuda Networks, Inc.](https://bugcrowd.com/engagements/barracuda) 🛡️ (partial)
+- [Appliances - Barracuda Networks, Inc.](https://bugcrowd.com/engagements/barracuda) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -285,7 +291,7 @@
   - Platform-managed program
 
   </details>
-- [AppLiger](https://bugcrowd.com/engagements/appliger) 💰 🛡️
+- [AppLiger](https://bugcrowd.com/engagements/appliger) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -297,7 +303,7 @@
   - Platform-managed program
 
   </details>
-- [Appsvio Marketplace Bug Bounty](https://bugcrowd.com/engagements/appsvio) 💰 🛡️
+- [Appsvio Marketplace Bug Bounty](https://bugcrowd.com/engagements/appsvio) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -309,7 +315,7 @@
   - Platform-managed program
 
   </details>
-- [APRA Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/apra-vdp-pro) 🛡️
+- [APRA Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/apra-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -321,7 +327,7 @@
   - Platform-managed program
 
   </details>
-- [APTIS](https://bugcrowd.com/engagements/epicsumup) 💰 🛡️
+- [APTIS](https://bugcrowd.com/engagements/epicsumup) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -333,7 +339,7 @@
   - Platform-managed program
 
   </details>
-- [Arlo Cash Rewards](https://bugcrowd.com/engagements/arlo) 💰 🛡️ (partial)
+- [Arlo Cash Rewards](https://bugcrowd.com/engagements/arlo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -345,7 +351,7 @@
   - Platform-managed program
 
   </details>
-- [Arlo Kudos Rewards](https://bugcrowd.com/engagements/arlokudos) 🛡️ (partial)
+- [Arlo Kudos Rewards](https://bugcrowd.com/engagements/arlokudos) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -357,7 +363,7 @@
   - Platform-managed program
 
   </details>
-- [Arrow Electronics VDP](https://bugcrowd.com/engagements/arrow-electronics-vdp) 🛡️
+- [Arrow Electronics VDP](https://bugcrowd.com/engagements/arrow-electronics-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -369,7 +375,7 @@
   - Platform-managed program
 
   </details>
-- [Asana](https://bugcrowd.com/engagements/asana) 💰 🛡️ (partial)
+- [Asana](https://bugcrowd.com/engagements/asana) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -381,7 +387,7 @@
   - Platform-managed program
 
   </details>
-- [Assa Abloy America's](https://bugcrowd.com/engagements/assaabloy-americas-vdp) 🛡️
+- [Assa Abloy America's](https://bugcrowd.com/engagements/assaabloy-americas-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -393,7 +399,7 @@
   - Platform-managed program
 
   </details>
-- [Atlassian](https://bugcrowd.com/engagements/atlassian) 💰 🛡️
+- [Atlassian](https://bugcrowd.com/engagements/atlassian) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -405,7 +411,7 @@
   - Platform-managed program
 
   </details>
-- [Atlassian-Built Apps](https://bugcrowd.com/engagements/atlassianapps) 💰
+- [Atlassian-Built Apps](https://bugcrowd.com/engagements/atlassianapps) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -416,7 +422,7 @@
   - Platform-managed program
 
   </details>
-- [Aurory Managed Bug Bounty Engagement (Public)](https://bugcrowd.com/engagements/aurory-mbb-og2) 💰 🛡️ (partial)
+- [Aurory Managed Bug Bounty Engagement (Public)](https://bugcrowd.com/engagements/aurory-mbb-og2) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -428,7 +434,7 @@
   - Platform-managed program
 
   </details>
-- [Auth0 by Okta](https://bugcrowd.com/engagements/auth0-okta) 💰 🛡️
+- [Auth0 by Okta](https://bugcrowd.com/engagements/auth0-okta) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -440,7 +446,7 @@
   - Platform-managed program
 
   </details>
-- [Avisi Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/avisi) 💰 🛡️
+- [Avisi Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/avisi) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -452,7 +458,7 @@
   - Platform-managed program
 
   </details>
-- [AXIS OS](https://bugcrowd.com/engagements/axis-os-public) 💰 🛡️
+- [AXIS OS](https://bugcrowd.com/engagements/axis-os-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -464,7 +470,7 @@
   - Platform-managed program
 
   </details>
-- [Backblaze](https://bugcrowd.com/engagements/backblaze) 💰
+- [Backblaze](https://bugcrowd.com/engagements/backblaze) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -475,7 +481,7 @@
   - Platform-managed program
 
   </details>
-- [Balsamiq for Atlassian Products](https://bugcrowd.com/engagements/balsamiq) 💰 🛡️ (partial)
+- [Balsamiq for Atlassian Products](https://bugcrowd.com/engagements/balsamiq) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -487,7 +493,7 @@
   - Platform-managed program
 
   </details>
-- [Bath & Body Works Vulnerability Disclosure Program](https://bugcrowd.com/engagements/bbw-vdp-pro) 🛡️
+- [Bath & Body Works Vulnerability Disclosure Program](https://bugcrowd.com/engagements/bbw-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -499,7 +505,7 @@
   - Platform-managed program
 
   </details>
-- [Bed Bath and Beyond, Inc. \| Vulnerability Disclosure Program](https://bugcrowd.com/engagements/overstockvdp) 🛡️ (partial)
+- [Bed Bath and Beyond, Inc. \| Vulnerability Disclosure Program](https://bugcrowd.com/engagements/overstockvdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -511,7 +517,7 @@
   - Platform-managed program
 
   </details>
-- [Belong Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/belong-vdp-pro) 🛡️ (partial)
+- [Belong Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/belong-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -536,7 +542,7 @@
   - Platform-managed program
 
   </details>
-- [Binance](https://bugcrowd.com/engagements/binance) 💰 🛡️ (partial)
+- [Binance](https://bugcrowd.com/engagements/binance) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -548,7 +554,7 @@
   - Platform-managed program
 
   </details>
-- [Bitdefender](https://bugcrowd.com/engagements/bitdefender) 💰 🛡️
+- [Bitdefender](https://bugcrowd.com/engagements/bitdefender) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -560,7 +566,7 @@
   - Platform-managed program
 
   </details>
-- [Bitdefender Box v2](https://bugcrowd.com/engagements/bitdefenderbox2) 💰 🛡️
+- [Bitdefender Box v2](https://bugcrowd.com/engagements/bitdefenderbox2) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -572,7 +578,7 @@
   - Platform-managed program
 
   </details>
-- [BitDiscovery](https://bugcrowd.com/engagements/bitdiscovery) 🛡️
+- [BitDiscovery](https://bugcrowd.com/engagements/bitdiscovery) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -584,7 +590,7 @@
   - Platform-managed program
 
   </details>
-- [BitGo Managed Public Bug Bounty Engagement](https://bugcrowd.com/engagements/bitgo-mbb-og-public) 💰 🛡️
+- [BitGo Managed Public Bug Bounty Engagement](https://bugcrowd.com/engagements/bitgo-mbb-og-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -596,7 +602,7 @@
   - Platform-managed program
 
   </details>
-- [BitGo Mobile Apps Bug Bounty Engagement](https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og) 💰 🛡️
+- [BitGo Mobile Apps Bug Bounty Engagement](https://bugcrowd.com/engagements/bitgo-mobileapps-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -608,7 +614,7 @@
   - Platform-managed program
 
   </details>
-- [Bitpanda Ongoing Bug Bounty](https://bugcrowd.com/engagements/bitpanda-og-bb) 💰 🛡️
+- [Bitpanda Ongoing Bug Bounty](https://bugcrowd.com/engagements/bitpanda-og-bb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -620,7 +626,7 @@
   - Platform-managed program
 
   </details>
-- [Bitso Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/bitso-mbb-og) 💰 🛡️
+- [Bitso Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/bitso-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -632,7 +638,7 @@
   - Platform-managed program
 
   </details>
-- [Blackbaud Vulnerability Disclosure Program](https://bugcrowd.com/engagements/blackbaud-vdp) 🛡️
+- [Blackbaud Vulnerability Disclosure Program](https://bugcrowd.com/engagements/blackbaud-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -644,7 +650,7 @@
   - Platform-managed program
 
   </details>
-- [Block Open Source](https://bugcrowd.com/engagements/blockopensource) 💰 🛡️
+- [Block Open Source](https://bugcrowd.com/engagements/blockopensource) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -656,7 +662,7 @@
   - Platform-managed program
 
   </details>
-- [Blockchain.com Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/blockchain-dot-com) 💰 🛡️
+- [Blockchain.com Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/blockchain-dot-com) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -668,7 +674,7 @@
   - Platform-managed program
 
   </details>
-- [Blofin Crypto Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/blofin-crypto-mbb-og) 💰 🛡️
+- [Blofin Crypto Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/blofin-crypto-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -680,7 +686,7 @@
   - Platform-managed program
 
   </details>
-- [Bloompeak's Bug Bounty](https://bugcrowd.com/engagements/bloompeak) 💰 🛡️
+- [Bloompeak's Bug Bounty](https://bugcrowd.com/engagements/bloompeak) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -692,7 +698,7 @@
   - Platform-managed program
 
   </details>
-- [BNZ Responsible Disclosure Program](https://bugcrowd.com/engagements/bnz) 🛡️
+- [BNZ Responsible Disclosure Program](https://bugcrowd.com/engagements/bnz) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -705,7 +711,7 @@
   - Platform-managed program
 
   </details>
-- [BOJA Consulting Bug Bounty](https://bugcrowd.com/engagements/boja) 💰
+- [BOJA Consulting Bug Bounty](https://bugcrowd.com/engagements/boja) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -716,7 +722,7 @@
   - Platform-managed program
 
   </details>
-- [Bolt Technology OÜ](https://bugcrowd.com/engagements/bolt-og) 💰 🛡️
+- [Bolt Technology OÜ](https://bugcrowd.com/engagements/bolt-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -728,7 +734,7 @@
   - Platform-managed program
 
   </details>
-- [Bord Gais Energy VDP](https://bugcrowd.com/engagements/bordgaisenergy) 🛡️
+- [Bord Gais Energy VDP](https://bugcrowd.com/engagements/bordgaisenergy) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -741,7 +747,7 @@
   - Platform-managed program
 
   </details>
-- [BrizoIT](https://bugcrowd.com/engagements/brizoit) 💰
+- [BrizoIT](https://bugcrowd.com/engagements/brizoit) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -752,7 +758,7 @@
   - Platform-managed program
 
   </details>
-- [Broken Build Bug Bounty](https://bugcrowd.com/engagements/brokenbuild) 💰 🛡️
+- [Broken Build Bug Bounty](https://bugcrowd.com/engagements/brokenbuild) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -764,7 +770,7 @@
   - Platform-managed program
 
   </details>
-- [BrowserStack Inc. Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/browserstack-market) 💰 🛡️
+- [BrowserStack Inc. Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/browserstack-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -776,7 +782,7 @@
   - Platform-managed program
 
   </details>
-- [Bugcrowd](https://bugcrowd.com/engagements/bugcrowd) 💰 🛡️
+- [Bugcrowd](https://bugcrowd.com/engagements/bugcrowd) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -788,7 +794,7 @@
   - Platform-managed program
 
   </details>
-- [Bullish Exchange](https://bugcrowd.com/engagements/bullish-exchange) 💰 🛡️
+- [Bullish Exchange](https://bugcrowd.com/engagements/bullish-exchange) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -800,7 +806,7 @@
   - Platform-managed program
 
   </details>
-- [Bullish.com](https://bugcrowd.com/engagements/bullish) 💰 🛡️
+- [Bullish.com](https://bugcrowd.com/engagements/bullish) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -812,7 +818,7 @@
   - Platform-managed program
 
   </details>
-- [Bupa Australia Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/bupa-aus-vdp-pro) 🛡️
+- [Bupa Australia Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/bupa-aus-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -825,7 +831,7 @@
   - Platform-managed program
 
   </details>
-- [Bureau of Indian Affairs](https://bugcrowd.com/engagements/bia-vdp) 🛡️
+- [Bureau of Indian Affairs](https://bugcrowd.com/engagements/bia-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -838,7 +844,7 @@
   - Platform-managed program
 
   </details>
-- [Bureau of Land Management](https://bugcrowd.com/engagements/blm-vdp) 🛡️
+- [Bureau of Land Management](https://bugcrowd.com/engagements/blm-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -863,7 +869,7 @@
   - Platform-managed program
 
   </details>
-- [Bytera Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/bytera-market) 💰 🛡️
+- [Bytera Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/bytera-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -875,7 +881,7 @@
   - Platform-managed program
 
   </details>
-- [Caelor Group](https://bugcrowd.com/engagements/caelor-group-market) 💰 🛡️
+- [Caelor Group](https://bugcrowd.com/engagements/caelor-group-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -887,7 +893,7 @@
   - Platform-managed program
 
   </details>
-- [Candid VDP Pro Engagement](https://bugcrowd.com/engagements/candid-vdppro) 🛡️
+- [Candid VDP Pro Engagement](https://bugcrowd.com/engagements/candid-vdppro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -899,7 +905,7 @@
   - Platform-managed program
 
   </details>
-- [Canva](https://bugcrowd.com/engagements/canva) 💰 🛡️ (partial)
+- [Canva](https://bugcrowd.com/engagements/canva) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -911,7 +917,7 @@
   - Platform-managed program
 
   </details>
-- [Cappsule Sarl - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/cappsule-sarl) 💰 🛡️
+- [Cappsule Sarl - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/cappsule-sarl) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -923,7 +929,7 @@
   - Platform-managed program
 
   </details>
-- [Cash App](https://bugcrowd.com/engagements/cashapp) 💰 🛡️
+- [Cash App](https://bugcrowd.com/engagements/cashapp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -935,7 +941,7 @@
   - Platform-managed program
 
   </details>
-- [Catapult Labs Bug Bounty](https://bugcrowd.com/engagements/catapultlabs) 💰 🛡️
+- [Catapult Labs Bug Bounty](https://bugcrowd.com/engagements/catapultlabs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -947,7 +953,7 @@
   - Platform-managed program
 
   </details>
-- [celix Solutions GmbH Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/celix-solutions-market) 💰 🛡️
+- [celix Solutions GmbH Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/celix-solutions-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -959,7 +965,7 @@
   - Platform-managed program
 
   </details>
-- [Cengage VDP](https://bugcrowd.com/engagements/cengage-vdp) 🛡️
+- [Cengage VDP](https://bugcrowd.com/engagements/cengage-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -971,7 +977,7 @@
   - Platform-managed program
 
   </details>
-- [Centers for Medicare & Medicaid Services (CMS) - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/cms-vdp) 🛡️
+- [Centers for Medicare & Medicaid Services (CMS) - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/cms-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -984,7 +990,7 @@
   - Platform-managed program
 
   </details>
-- [Centers for Medicare & Medicaid Services - Public Bug Bounty Program 2026](https://bugcrowd.com/engagements/cms-bbpublic) 💰 🛡️
+- [Centers for Medicare & Medicaid Services - Public Bug Bounty Program 2026](https://bugcrowd.com/engagements/cms-bbpublic) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -996,7 +1002,7 @@
   - Platform-managed program
 
   </details>
-- [Certinia (formerly FinancialForce)](https://bugcrowd.com/engagements/financialforce) 💰 🛡️
+- [Certinia (formerly FinancialForce)](https://bugcrowd.com/engagements/financialforce) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1008,7 +1014,7 @@
   - Platform-managed program
 
   </details>
-- [Chemist Warehouse Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/chemistwarehouse-vdp-pro) 🛡️
+- [Chemist Warehouse Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/chemistwarehouse-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1020,7 +1026,7 @@
   - Platform-managed program
 
   </details>
-- [Chime Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/chime) 💰 🛡️
+- [Chime Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/chime) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1032,7 +1038,7 @@
   - Platform-managed program
 
   </details>
-- [Chipotle Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/chipotle-mbb-og) 💰 🛡️
+- [Chipotle Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/chipotle-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1055,7 +1061,7 @@
   - Platform-managed program
 
   </details>
-- [Cisco AppDynamics Vulnerability Disclosure Program](https://bugcrowd.com/engagements/appdynamics-vdp) 🛡️
+- [Cisco AppDynamics Vulnerability Disclosure Program](https://bugcrowd.com/engagements/appdynamics-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1067,7 +1073,7 @@
   - Platform-managed program
 
   </details>
-- [Cisco Customer and Partner Experience Cloud](https://bugcrowd.com/engagements/cisco-cpx-vdp) 🛡️
+- [Cisco Customer and Partner Experience Cloud](https://bugcrowd.com/engagements/cisco-cpx-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1079,7 +1085,7 @@
   - Platform-managed program
 
   </details>
-- [Cisco Meraki Responsible Disclosure](https://bugcrowd.com/engagements/cisco-meraki-vdp-pro) 🛡️ (partial)
+- [Cisco Meraki Responsible Disclosure](https://bugcrowd.com/engagements/cisco-meraki-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1091,7 +1097,7 @@
   - Platform-managed program
 
   </details>
-- [Cisco Networking](https://bugcrowd.com/engagements/cisconetworking) 💰 🛡️ (partial)
+- [Cisco Networking](https://bugcrowd.com/engagements/cisconetworking) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1103,7 +1109,7 @@
   - Platform-managed program
 
   </details>
-- [Cisco ThousandEyes Vulnerability Disclosure Program (VDP)](https://bugcrowd.com/engagements/thousandeyes-vdp) 🛡️
+- [Cisco ThousandEyes Vulnerability Disclosure Program (VDP)](https://bugcrowd.com/engagements/thousandeyes-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1115,7 +1121,7 @@
   - Platform-managed program
 
   </details>
-- [Cisco ThousandEyes Vulnerability Hunting aka Bug Bounty](https://bugcrowd.com/engagements/thousandeyes-og) 💰 🛡️ (partial)
+- [Cisco ThousandEyes Vulnerability Hunting aka Bug Bounty](https://bugcrowd.com/engagements/thousandeyes-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1127,7 +1133,7 @@
   - Platform-managed program
 
   </details>
-- [City of Vienna Managed Bug Bounty](https://bugcrowd.com/engagements/city-of-vienna-mbb-og) 💰 🛡️
+- [City of Vienna Managed Bug Bounty](https://bugcrowd.com/engagements/city-of-vienna-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1140,7 +1146,7 @@
   - Platform-managed program
 
   </details>
-- [ClassDojo](https://bugcrowd.com/engagements/classdojo) 💰 🛡️
+- [ClassDojo](https://bugcrowd.com/engagements/classdojo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1152,7 +1158,7 @@
   - Platform-managed program
 
   </details>
-- [ClickHouse](https://bugcrowd.com/engagements/clickhouse) 💰 🛡️
+- [ClickHouse](https://bugcrowd.com/engagements/clickhouse) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1165,7 +1171,7 @@
   - Platform-managed program
 
   </details>
-- [Cloudinary](https://bugcrowd.com/engagements/cloudinary) 💰 🛡️
+- [Cloudinary](https://bugcrowd.com/engagements/cloudinary) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1177,7 +1183,7 @@
   - Platform-managed program
 
   </details>
-- [CodeAI](https://bugcrowd.com/engagements/codeorg) 🛡️
+- [CodeAI](https://bugcrowd.com/engagements/codeorg) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1189,7 +1195,7 @@
   - Platform-managed program
 
   </details>
-- [codecentric AG - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/codecentric) 💰 🛡️
+- [codecentric AG - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/codecentric) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1201,7 +1207,7 @@
   - Platform-managed program
 
   </details>
-- [codeclou GmbH](https://bugcrowd.com/engagements/codeclou) 💰 🛡️
+- [codeclou GmbH](https://bugcrowd.com/engagements/codeclou) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1213,7 +1219,7 @@
   - Platform-managed program
 
   </details>
-- [codefortynine](https://bugcrowd.com/engagements/codefortynine) 💰 🛡️ (partial)
+- [codefortynine](https://bugcrowd.com/engagements/codefortynine) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1225,7 +1231,7 @@
   - Platform-managed program
 
   </details>
-- [CoinDesk Data - Data API](https://bugcrowd.com/engagements/CCData-mbb-og) 💰 🛡️
+- [CoinDesk Data - Data API](https://bugcrowd.com/engagements/CCData-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1237,7 +1243,7 @@
   - Platform-managed program
 
   </details>
-- [CoinDesk Mobile](https://bugcrowd.com/engagements/coindesk-mobile-mbb-og) 💰 🛡️
+- [CoinDesk Mobile](https://bugcrowd.com/engagements/coindesk-mobile-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1249,7 +1255,7 @@
   - Platform-managed program
 
   </details>
-- [CoinDesk.com](https://bugcrowd.com/engagements/coindesk-mbb-og) 💰 🛡️
+- [CoinDesk.com](https://bugcrowd.com/engagements/coindesk-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1261,7 +1267,7 @@
   - Platform-managed program
 
   </details>
-- [Coles Group Limited Vulnerability Disclosure Program](https://bugcrowd.com/engagements/coles-vdp-pro) 🛡️
+- [Coles Group Limited Vulnerability Disclosure Program](https://bugcrowd.com/engagements/coles-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1273,7 +1279,7 @@
   - Platform-managed program
 
   </details>
-- [Colined](https://bugcrowd.com/engagements/colined) 💰 🛡️ (partial)
+- [Colined](https://bugcrowd.com/engagements/colined) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1285,7 +1291,7 @@
   - Platform-managed program
 
   </details>
-- [Comcast Xfinity Bug Bounty](https://bugcrowd.com/engagements/comcast-mbb) 💰 🛡️
+- [Comcast Xfinity Bug Bounty](https://bugcrowd.com/engagements/comcast-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1297,7 +1303,7 @@
   - Platform-managed program
 
   </details>
-- [Connecteam Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/connecteam-vdp-pro) 🛡️
+- [Connecteam Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/connecteam-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1309,7 +1315,7 @@
   - Platform-managed program
 
   </details>
-- [Consensus by CoinDesk](https://bugcrowd.com/engagements/consensus-mbb-og) 💰 🛡️
+- [Consensus by CoinDesk](https://bugcrowd.com/engagements/consensus-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1321,7 +1327,7 @@
   - Platform-managed program
 
   </details>
-- [CoStar Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/costar-vdp-pro) 🛡️ (partial)
+- [CoStar Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/costar-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1333,7 +1339,7 @@
   - Platform-managed program
 
   </details>
-- [Council of the Inspectors General on Integrity and Efficiency Vulnerability Disclosure Program](https://bugcrowd.com/engagements/cigie-vdp) 🛡️
+- [Council of the Inspectors General on Integrity and Efficiency Vulnerability Disclosure Program](https://bugcrowd.com/engagements/cigie-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1346,7 +1352,7 @@
   - Platform-managed program
 
   </details>
-- [Council on Foreign Relations](https://bugcrowd.com/engagements/cfr) 💰
+- [Council on Foreign Relations](https://bugcrowd.com/engagements/cfr) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1357,7 +1363,7 @@
   - Platform-managed program
 
   </details>
-- [Court Services and Offender Supervision Agency: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/csosa-vdp) 🛡️
+- [Court Services and Offender Supervision Agency: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/csosa-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1370,7 +1376,7 @@
   - Platform-managed program
 
   </details>
-- [Craft Coders Marketplace Bug Bounty](https://bugcrowd.com/engagements/craftcoders) 💰 🛡️
+- [Craft Coders Marketplace Bug Bounty](https://bugcrowd.com/engagements/craftcoders) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1382,7 +1388,7 @@
   - Platform-managed program
 
   </details>
-- [Creativas](https://bugcrowd.com/engagements/creativas) 💰 🛡️
+- [Creativas](https://bugcrowd.com/engagements/creativas) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1394,7 +1400,7 @@
   - Platform-managed program
 
   </details>
-- [Cvent Bug Bounty](https://bugcrowd.com/engagements/cvent-bb-og) 💰
+- [Cvent Bug Bounty](https://bugcrowd.com/engagements/cvent-bb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1405,7 +1411,7 @@
   - Platform-managed program
 
   </details>
-- [Decadis AG](https://bugcrowd.com/engagements/decadisag) 💰
+- [Decadis AG](https://bugcrowd.com/engagements/decadisag) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1416,7 +1422,7 @@
   - Platform-managed program
 
   </details>
-- [Defense Nuclear Facilities Safety Board - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/dnfsb-vdp) 🛡️
+- [Defense Nuclear Facilities Safety Board - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/dnfsb-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1429,7 +1435,7 @@
   - Platform-managed program
 
   </details>
-- [Dell Technologies Application Bug Bounty](https://bugcrowd.com/engagements/dell-com) 💰
+- [Dell Technologies Application Bug Bounty](https://bugcrowd.com/engagements/dell-com) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1440,7 +1446,7 @@
   - Platform-managed program
 
   </details>
-- [Dell Technologies' Products Bug Bounty Program](https://bugcrowd.com/engagements/dell-product) 💰 🛡️ (partial)
+- [Dell Technologies' Products Bug Bounty Program](https://bugcrowd.com/engagements/dell-product) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1452,7 +1458,7 @@
   - Platform-managed program
 
   </details>
-- [Department of Homeland Security: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/dhs-vdp) 🛡️
+- [Department of Homeland Security: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/dhs-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1465,7 +1471,7 @@
   - Platform-managed program
 
   </details>
-- [Department of Interior: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/doi-vdp) 🛡️
+- [Department of Interior: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/doi-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1514,7 +1520,7 @@
   - Platform-managed program
 
   </details>
-- [Despegar Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/despegar-vdp-pro) 🛡️ (partial)
+- [Despegar Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/despegar-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1527,7 +1533,7 @@
   - Platform-managed program
 
   </details>
-- [Deutsche Bank Vulnerability Disclosure Program](https://bugcrowd.com/engagements/deutschebank-vdp) 🛡️ (partial)
+- [Deutsche Bank Vulnerability Disclosure Program](https://bugcrowd.com/engagements/deutschebank-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1539,7 +1545,7 @@
   - Platform-managed program
 
   </details>
-- [DevAcrobats](https://bugcrowd.com/engagements/devacrobats-market) 💰 🛡️
+- [DevAcrobats](https://bugcrowd.com/engagements/devacrobats-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1551,7 +1557,7 @@
   - Platform-managed program
 
   </details>
-- [Deview Studios Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/deviewstudios-market) 💰 🛡️
+- [Deview Studios Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/deviewstudios-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1563,7 +1569,7 @@
   - Platform-managed program
 
   </details>
-- [Deviniti](https://bugcrowd.com/engagements/deviniti) 💰 🛡️
+- [Deviniti](https://bugcrowd.com/engagements/deviniti) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1575,7 +1581,7 @@
   - Platform-managed program
 
   </details>
-- [DevSamurai](https://bugcrowd.com/engagements/devsamurai) 💰 🛡️
+- [DevSamurai](https://bugcrowd.com/engagements/devsamurai) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1587,7 +1593,7 @@
   - Platform-managed program
 
   </details>
-- [DICK'S Sporting Goods](https://bugcrowd.com/engagements/dickssportinggoods) 🛡️
+- [DICK'S Sporting Goods](https://bugcrowd.com/engagements/dickssportinggoods) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1599,7 +1605,7 @@
   - Platform-managed program
 
   </details>
-- [Digital Rose's Marketplace Bug Bounty](https://bugcrowd.com/engagements/digitalrose) 💰 🛡️
+- [Digital Rose's Marketplace Bug Bounty](https://bugcrowd.com/engagements/digitalrose) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1611,7 +1617,7 @@
   - Platform-managed program
 
   </details>
-- [Directly](https://bugcrowd.com/engagements/directly) 💰 🛡️
+- [Directly](https://bugcrowd.com/engagements/directly) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1623,7 +1629,7 @@
   - Platform-managed program
 
   </details>
-- [Domain Vulnerability Disclosure Program](https://bugcrowd.com/engagements/domain-vdp-pro) 🛡️
+- [Domain Vulnerability Disclosure Program](https://bugcrowd.com/engagements/domain-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1635,7 +1641,7 @@
   - Platform-managed program
 
   </details>
-- [Dutch Beginners ZZP Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/dutch-beginners-market) 💰 🛡️
+- [Dutch Beginners ZZP Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/dutch-beginners-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1647,7 +1653,7 @@
   - Platform-managed program
 
   </details>
-- [Dyson Demo VDP Engagement](https://bugcrowd.com/engagements/dyson-demo-vdp-engagement) 🛡️
+- [Dyson Demo VDP Engagement](https://bugcrowd.com/engagements/dyson-demo-vdp-engagement) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1659,7 +1665,7 @@
   - Platform-managed program
 
   </details>
-- [Easy Agile](https://bugcrowd.com/engagements/easyagile) 💰 🛡️
+- [Easy Agile](https://bugcrowd.com/engagements/easyagile) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1671,7 +1677,7 @@
   - Platform-managed program
 
   </details>
-- [eazyBI](https://bugcrowd.com/engagements/eazybi) 💰 🛡️ (partial)
+- [eazyBI](https://bugcrowd.com/engagements/eazybi) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1683,7 +1689,7 @@
   - Platform-managed program
 
   </details>
-- [EchoStar Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/dish-network-vdp-pro) 🛡️
+- [EchoStar Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/dish-network-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1695,7 +1701,7 @@
   - Platform-managed program
 
   </details>
-- [Electroneum Legacy Blockchain: EOL](https://bugcrowd.com/engagements/legacy-blockchain-mbb-og) 💰 🛡️
+- [Electroneum Legacy Blockchain: EOL](https://bugcrowd.com/engagements/legacy-blockchain-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1707,7 +1713,7 @@
   - Platform-managed program
 
   </details>
-- [Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain](https://bugcrowd.com/engagements/smartchain-mbb-og) 💰 🛡️
+- [Electroneum Smart Chain (ETN-SC) — EVM-Compatible Blockchain](https://bugcrowd.com/engagements/smartchain-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1719,7 +1725,7 @@
   - Platform-managed program
 
   </details>
-- [Elementor: Bug Bounty Program](https://bugcrowd.com/engagements/elementor) 💰 🛡️
+- [Elementor: Bug Bounty Program](https://bugcrowd.com/engagements/elementor) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1731,7 +1737,7 @@
   - Platform-managed program
 
   </details>
-- [Elements](https://bugcrowd.com/engagements/elements) 💰 🛡️
+- [Elements](https://bugcrowd.com/engagements/elements) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1743,7 +1749,7 @@
   - Platform-managed program
 
   </details>
-- [eMAG Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/emag-vdp-pro) 🛡️
+- [eMAG Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/emag-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1755,7 +1761,7 @@
   - Platform-managed program
 
   </details>
-- [Empower Personal Wealth](https://bugcrowd.com/engagements/personalcapital) 💰 🛡️
+- [Empower Personal Wealth](https://bugcrowd.com/engagements/personalcapital) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1767,7 +1773,7 @@
   - Platform-managed program
 
   </details>
-- [Entain Game Logic Flaws Bug Bounty Program](https://bugcrowd.com/engagements/entain-glf-mbb-og) 💰 🛡️
+- [Entain Game Logic Flaws Bug Bounty Program](https://bugcrowd.com/engagements/entain-glf-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1779,7 +1785,7 @@
   - Platform-managed program
 
   </details>
-- [Entain Public Managed Bug Bounty Engagement 2024](https://bugcrowd.com/engagements/entain-public-mbb-og) 💰 🛡️
+- [Entain Public Managed Bug Bounty Engagement 2024](https://bugcrowd.com/engagements/entain-public-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1791,7 +1797,7 @@
   - Platform-managed program
 
   </details>
-- [EPAM Systems Managed Bug Bounty Program](https://bugcrowd.com/engagements/epam-mbb-og) 💰 🛡️
+- [EPAM Systems Managed Bug Bounty Program](https://bugcrowd.com/engagements/epam-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1803,7 +1809,7 @@
   - Platform-managed program
 
   </details>
-- [Equal Employment Opportunity Commission: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/eeoc-vdp) 🛡️
+- [Equal Employment Opportunity Commission: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/eeoc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1816,7 +1822,7 @@
   - Platform-managed program
 
   </details>
-- [eToro Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/etoro-mbb-og) 💰 🛡️
+- [eToro Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/etoro-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1828,7 +1834,7 @@
   - Platform-managed program
 
   </details>
-- [Etsy](https://bugcrowd.com/engagements/etsy) 💰 🛡️ (partial)
+- [Etsy](https://bugcrowd.com/engagements/etsy) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -1840,7 +1846,7 @@
   - Platform-managed program
 
   </details>
-- [Eurofins Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/eurofins-vdp-pro) 🛡️
+- [Eurofins Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/eurofins-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1852,7 +1858,7 @@
   - Platform-managed program
 
   </details>
-- [Excentia Bug Bounty](https://bugcrowd.com/engagements/excentia) 💰 🛡️
+- [Excentia Bug Bounty](https://bugcrowd.com/engagements/excentia) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1864,7 +1870,7 @@
   - Platform-managed program
 
   </details>
-- [EXIM - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/exim-vdp) 🛡️
+- [EXIM - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/exim-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1889,7 +1895,7 @@
   - Platform-managed program
 
   </details>
-- [Federal Deposit Insurance Corporation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/fdic-vdp) 🛡️
+- [Federal Deposit Insurance Corporation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/fdic-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1902,7 +1908,7 @@
   - Platform-managed program
 
   </details>
-- [Federal Housing Finance Agency Vulnerability Disclosure Program](https://bugcrowd.com/engagements/fhfa-vdp) 🛡️
+- [Federal Housing Finance Agency Vulnerability Disclosure Program](https://bugcrowd.com/engagements/fhfa-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1915,7 +1921,7 @@
   - Platform-managed program
 
   </details>
-- [Federal Trade Commission: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ftc-vdp) 🛡️
+- [Federal Trade Commission: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ftc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1928,7 +1934,7 @@
   - Platform-managed program
 
   </details>
-- [Felix Health Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/felix-health-mbb-og) 💰 🛡️
+- [Felix Health Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/felix-health-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1941,7 +1947,7 @@
   - Platform-managed program
 
   </details>
-- [Figment Vulnerability Disclosure Program](https://bugcrowd.com/engagements/figment-vdp) 🛡️
+- [Figment Vulnerability Disclosure Program](https://bugcrowd.com/engagements/figment-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1953,7 +1959,7 @@
   - Platform-managed program
 
   </details>
-- [FindOut InfoVis AB - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/FindOut-infovis) 💰 🛡️
+- [FindOut InfoVis AB - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/FindOut-infovis) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1965,7 +1971,7 @@
   - Platform-managed program
 
   </details>
-- [Fireblocks MPC Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/fireblocks-mbb-og2) 💰 🛡️
+- [Fireblocks MPC Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/fireblocks-mbb-og2) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1977,7 +1983,7 @@
   - Platform-managed program
 
   </details>
-- [Fireblocks Web Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/fireblocks-mbb-og) 💰 🛡️
+- [Fireblocks Web Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/fireblocks-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -1989,7 +1995,7 @@
   - Platform-managed program
 
   </details>
-- [FIS](https://bugcrowd.com/engagements/fis) 💰 🛡️
+- [FIS](https://bugcrowd.com/engagements/fis) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2001,7 +2007,7 @@
   - Platform-managed program
 
   </details>
-- [Fivetran](https://bugcrowd.com/engagements/fivetran-mbb-og) 💰 🛡️
+- [Fivetran](https://bugcrowd.com/engagements/fivetran-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2013,7 +2019,7 @@
   - Platform-managed program
 
   </details>
-- [Flight Centre Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/flight-centre-vdp-pro) 🛡️
+- [Flight Centre Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/flight-centre-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2025,7 +2031,7 @@
   - Platform-managed program
 
   </details>
-- [Flourish](https://bugcrowd.com/engagements/flourish) 💰
+- [Flourish](https://bugcrowd.com/engagements/flourish) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2036,7 +2042,7 @@
   - Platform-managed program
 
   </details>
-- [Flybuys Australia Vulnerability Disclosure Program](https://bugcrowd.com/engagements/flybuys-vdp-pro) 🛡️
+- [Flybuys Australia Vulnerability Disclosure Program](https://bugcrowd.com/engagements/flybuys-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2049,7 +2055,7 @@
   - Platform-managed program
 
   </details>
-- [Gaming Corps Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/gamingcorps-vdp-pro) 🛡️
+- [Gaming Corps Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/gamingcorps-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2061,7 +2067,7 @@
   - Platform-managed program
 
   </details>
-- [Gap Inc.](https://bugcrowd.com/engagements/gapinc) 🛡️ (partial)
+- [Gap Inc.](https://bugcrowd.com/engagements/gapinc) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2073,7 +2079,7 @@
   - Platform-managed program
 
   </details>
-- [Gartner Responsible Vulnerability Disclosure Program](https://bugcrowd.com/engagements/gartner-disclosure) 🛡️
+- [Gartner Responsible Vulnerability Disclosure Program](https://bugcrowd.com/engagements/gartner-disclosure) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2085,7 +2091,7 @@
   - Platform-managed program
 
   </details>
-- [Gearset: Managed Bug Bounty](https://bugcrowd.com/engagements/gearset-mbb) 💰 🛡️
+- [Gearset: Managed Bug Bounty](https://bugcrowd.com/engagements/gearset-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2097,7 +2103,7 @@
   - Platform-managed program
 
   </details>
-- [Genius](https://bugcrowd.com/engagements/Genius-VDP) 🛡️
+- [Genius](https://bugcrowd.com/engagements/Genius-VDP) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2109,7 +2115,7 @@
   - Platform-managed program
 
   </details>
-- [Geotab: VDP](https://bugcrowd.com/engagements/geotab-vdp) 🛡️
+- [Geotab: VDP](https://bugcrowd.com/engagements/geotab-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2121,7 +2127,7 @@
   - Platform-managed program
 
   </details>
-- [Glassdoor Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/glassdoor-ogbb) 💰 🛡️
+- [Glassdoor Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/glassdoor-ogbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2133,7 +2139,7 @@
   - Platform-managed program
 
   </details>
-- [Glean Technologies Public Engagement](https://bugcrowd.com/engagements/glean-technologies-public) 💰 🛡️ (partial)
+- [Glean Technologies Public Engagement](https://bugcrowd.com/engagements/glean-technologies-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2145,7 +2151,7 @@
   - Platform-managed program
 
   </details>
-- [Gliffy](https://bugcrowd.com/engagements/gliffy) 💰 🛡️
+- [Gliffy](https://bugcrowd.com/engagements/gliffy) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2157,7 +2163,7 @@
   - Platform-managed program
 
   </details>
-- [Gusto VDP](https://bugcrowd.com/engagements/gusto-vdp) 🛡️
+- [Gusto VDP](https://bugcrowd.com/engagements/gusto-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2169,7 +2175,7 @@
   - Platform-managed program
 
   </details>
-- [Hack Me!](https://bugcrowd.com/engagements/hackme) 🛡️
+- [Hack Me!](https://bugcrowd.com/engagements/hackme) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2181,7 +2187,7 @@
   - Platform-managed program
 
   </details>
-- [Hack Me! (Copy) -QA test](https://bugcrowd.com/engagements/hackme-QA) 🛡️ (partial)
+- [Hack Me! (Copy) -QA test](https://bugcrowd.com/engagements/hackme-QA) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2193,7 +2199,7 @@
   - Platform-managed program
 
   </details>
-- [HealthifyMe's Vulnerability Disclosure Program](https://bugcrowd.com/engagements/healthifyme) 🛡️ (partial)
+- [HealthifyMe's Vulnerability Disclosure Program](https://bugcrowd.com/engagements/healthifyme) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2205,7 +2211,7 @@
   - Platform-managed program
 
   </details>
-- [Hemi Labs VDP](https://bugcrowd.com/engagements/hemi) 🛡️
+- [Hemi Labs VDP](https://bugcrowd.com/engagements/hemi) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2217,7 +2223,7 @@
   - Platform-managed program
 
   </details>
-- [HeroCoders Apps](https://bugcrowd.com/engagements/herocoders) 💰 🛡️ (partial)
+- [HeroCoders Apps](https://bugcrowd.com/engagements/herocoders) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2229,7 +2235,7 @@
   - Platform-managed program
 
   </details>
-- [Higgsfield AI Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/higgsfield-ai-vdp-pro) 🛡️
+- [Higgsfield AI Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/higgsfield-ai-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2241,7 +2247,7 @@
   - Platform-managed program
 
   </details>
-- [Home Depot Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/home-depot-vdp-pro) 🛡️
+- [Home Depot Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/home-depot-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2253,7 +2259,7 @@
   - Platform-managed program
 
   </details>
-- [HostGator LATAM Bug Bounty](https://bugcrowd.com/engagements/hostgator-latam-bb) 💰 🛡️
+- [HostGator LATAM Bug Bounty](https://bugcrowd.com/engagements/hostgator-latam-bb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2266,7 +2272,7 @@
   - Platform-managed program
 
   </details>
-- [HSBC Vulnerability Disclosure Program](https://bugcrowd.com/engagements/hsbc-vdp-pro) 🛡️ (partial)
+- [HSBC Vulnerability Disclosure Program](https://bugcrowd.com/engagements/hsbc-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2278,7 +2284,7 @@
   - Platform-managed program
 
   </details>
-- [Hypixel Studios Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/hypixel-studios-mbb-og) 💰 🛡️
+- [Hypixel Studios Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/hypixel-studios-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2290,7 +2296,7 @@
   - Platform-managed program
 
   </details>
-- [IAG Loyalty (Avios) Vulnerability Disclosure Program](https://bugcrowd.com/engagements/iagloyalty-vdp-pro) 🛡️
+- [IAG Loyalty (Avios) Vulnerability Disclosure Program](https://bugcrowd.com/engagements/iagloyalty-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2302,7 +2308,7 @@
   - Platform-managed program
 
   </details>
-- [IAG Transform Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/iag-transform-vdp-pro) 🛡️
+- [IAG Transform Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/iag-transform-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2314,7 +2320,7 @@
   - Platform-managed program
 
   </details>
-- [Ibotta](https://bugcrowd.com/engagements/ibotta) 💰 🛡️
+- [Ibotta](https://bugcrowd.com/engagements/ibotta) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2326,7 +2332,7 @@
   - Platform-managed program
 
   </details>
-- [iFood: Bug Bounty Program](https://bugcrowd.com/engagements/ifood-og) 💰 🛡️
+- [iFood: Bug Bounty Program](https://bugcrowd.com/engagements/ifood-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2339,7 +2345,7 @@
   - Platform-managed program
 
   </details>
-- [Immutable Bug Bounty](https://bugcrowd.com/engagements/immutable) 💰 🛡️
+- [Immutable Bug Bounty](https://bugcrowd.com/engagements/immutable) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2351,7 +2357,7 @@
   - Platform-managed program
 
   </details>
-- [Indeed](https://bugcrowd.com/engagements/indeed) 💰 🛡️
+- [Indeed](https://bugcrowd.com/engagements/indeed) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2363,7 +2369,7 @@
   - Platform-managed program
 
   </details>
-- [Infinite Athlete](https://bugcrowd.com/engagements/tempusex-public-mbb-og) 💰 🛡️
+- [Infinite Athlete](https://bugcrowd.com/engagements/tempusex-public-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2375,7 +2381,7 @@
   - Platform-managed program
 
   </details>
-- [Inprowiser Bug Bounty](https://bugcrowd.com/engagements/inprowiser) 💰 🛡️
+- [Inprowiser Bug Bounty](https://bugcrowd.com/engagements/inprowiser) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2387,7 +2393,7 @@
   - Platform-managed program
 
   </details>
-- [Insignia Financial Vulnerability Disclosure Program](https://bugcrowd.com/engagements/insigniafinancial) 🛡️
+- [Insignia Financial Vulnerability Disclosure Program](https://bugcrowd.com/engagements/insigniafinancial) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2400,7 +2406,7 @@
   - Platform-managed program
 
   </details>
-- [Inter-American Foundation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/iaf-vdp) 🛡️
+- [Inter-American Foundation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/iaf-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2413,7 +2419,7 @@
   - Platform-managed program
 
   </details>
-- [Intercom](https://bugcrowd.com/engagements/intercom) 💰 🛡️ (partial)
+- [Intercom](https://bugcrowd.com/engagements/intercom) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2425,7 +2431,7 @@
   - Platform-managed program
 
   </details>
-- [Internet Brands Public](https://bugcrowd.com/engagements/internetbrands-public) 💰 🛡️
+- [Internet Brands Public](https://bugcrowd.com/engagements/internetbrands-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2437,7 +2443,7 @@
   - Platform-managed program
 
   </details>
-- [InterWell Health Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/interwell-health-vdp-pro) 🛡️
+- [InterWell Health Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/interwell-health-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2449,7 +2455,7 @@
   - Platform-managed program
 
   </details>
-- [iRobot](https://bugcrowd.com/engagements/irobot) 💰 🛡️
+- [iRobot](https://bugcrowd.com/engagements/irobot) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2461,7 +2467,7 @@
   - Platform-managed program
 
   </details>
-- [Izymes](https://bugcrowd.com/engagements/izymes) 💰 🛡️
+- [Izymes](https://bugcrowd.com/engagements/izymes) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2473,7 +2479,7 @@
   - Platform-managed program
 
   </details>
-- [J-Tricks - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/j-tricks) 💰 🛡️
+- [J-Tricks - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/j-tricks) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2485,7 +2491,7 @@
   - Platform-managed program
 
   </details>
-- [Jaanga Marketplace Bug Bounty](https://bugcrowd.com/engagements/JaangaInc-mbb-market) 💰 🛡️ (partial)
+- [Jaanga Marketplace Bug Bounty](https://bugcrowd.com/engagements/JaangaInc-mbb-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2497,7 +2503,7 @@
   - Platform-managed program
 
   </details>
-- [JLL Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/jll-vdp-pro) 🛡️
+- [JLL Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/jll-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2509,7 +2515,7 @@
   - Platform-managed program
 
   </details>
-- [Jora](https://bugcrowd.com/engagements/jora) 💰 🛡️
+- [Jora](https://bugcrowd.com/engagements/jora) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2521,7 +2527,7 @@
   - Platform-managed program
 
   </details>
-- [Just Eat Takeaway.com](https://bugcrowd.com/engagements/justeattakeaway) 💰 🛡️
+- [Just Eat Takeaway.com](https://bugcrowd.com/engagements/justeattakeaway) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2533,7 +2539,7 @@
   - Platform-managed program
 
   </details>
-- [K15t](https://bugcrowd.com/engagements/k15t) 💰
+- [K15t](https://bugcrowd.com/engagements/k15t) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2544,7 +2550,7 @@
   - Platform-managed program
 
   </details>
-- [Kaleido](https://bugcrowd.com/engagements/kaleido) 💰
+- [Kaleido](https://bugcrowd.com/engagements/kaleido) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2555,7 +2561,7 @@
   - Platform-managed program
 
   </details>
-- [Kantega SSO](https://bugcrowd.com/engagements/kantega) 💰 🛡️
+- [Kantega SSO](https://bugcrowd.com/engagements/kantega) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2567,7 +2573,7 @@
   - Platform-managed program
 
   </details>
-- [Keeper Security Public Bounty Program](https://bugcrowd.com/engagements/keepersecurity) 💰 🛡️ (partial)
+- [Keeper Security Public Bounty Program](https://bugcrowd.com/engagements/keepersecurity) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2579,7 +2585,7 @@
   - Platform-managed program
 
   </details>
-- [Keurig Dr Pepper Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/keurigdrpepper-vdp-pro) 🛡️
+- [Keurig Dr Pepper Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/keurigdrpepper-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2591,7 +2597,7 @@
   - Platform-managed program
 
   </details>
-- [Kick Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/kick-vdp-pro) 🛡️
+- [Kick Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/kick-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2603,7 +2609,7 @@
   - Platform-managed program
 
   </details>
-- [Kinaxis Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/kinaxis-vdp-pro) 🛡️
+- [Kinaxis Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/kinaxis-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2615,7 +2621,7 @@
   - Platform-managed program
 
   </details>
-- [Kiteworks](https://bugcrowd.com/engagements/kiteworks-public) 💰 🛡️ (partial)
+- [Kiteworks](https://bugcrowd.com/engagements/kiteworks-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2627,7 +2633,7 @@
   - Platform-managed program
 
   </details>
-- [Klaviyo Managed Bug Bounty](https://bugcrowd.com/engagements/klaviyo-og) 💰 🛡️
+- [Klaviyo Managed Bug Bounty](https://bugcrowd.com/engagements/klaviyo-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2639,7 +2645,7 @@
   - Platform-managed program
 
   </details>
-- [Kmart Group (Kmart, Target) Vulnerability Disclosure Program](https://bugcrowd.com/engagements/kmartaustralia-vdp-pro) 🛡️
+- [Kmart Group (Kmart, Target) Vulnerability Disclosure Program](https://bugcrowd.com/engagements/kmartaustralia-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2652,7 +2658,7 @@
   - Platform-managed program
 
   </details>
-- [Kohl's](https://bugcrowd.com/engagements/kohls) 💰 🛡️ (partial)
+- [Kohl's](https://bugcrowd.com/engagements/kohls) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2664,7 +2670,7 @@
   - Platform-managed program
 
   </details>
-- [KuCoin Managed Bug Bounty Program](https://bugcrowd.com/engagements/kucoin) 💰 🛡️ (partial)
+- [KuCoin Managed Bug Bounty Program](https://bugcrowd.com/engagements/kucoin) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2676,7 +2682,7 @@
   - Platform-managed program
 
   </details>
-- [Labcorp's Vulnerability Disclosure Program](https://bugcrowd.com/engagements/labcorp-vdp1) 🛡️ (partial)
+- [Labcorp's Vulnerability Disclosure Program](https://bugcrowd.com/engagements/labcorp-vdp1) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2688,7 +2694,7 @@
   - Platform-managed program
 
   </details>
-- [LastPass](https://bugcrowd.com/engagements/lastpass) 💰 🛡️ (partial)
+- [LastPass](https://bugcrowd.com/engagements/lastpass) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2700,7 +2706,7 @@
   - Platform-managed program
 
   </details>
-- [Latitude Financial Services Bug Bounty](https://bugcrowd.com/engagements/latitude-financial-service-bugbounty) 💰 🛡️
+- [Latitude Financial Services Bug Bounty](https://bugcrowd.com/engagements/latitude-financial-service-bugbounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2712,7 +2718,7 @@
   - Platform-managed program
 
   </details>
-- [Latitude Financial Services Vulnerability Disclosure Program](https://bugcrowd.com/engagements/latitudefinancial-vdp) 🛡️
+- [Latitude Financial Services Vulnerability Disclosure Program](https://bugcrowd.com/engagements/latitudefinancial-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2724,7 +2730,7 @@
   - Platform-managed program
 
   </details>
-- [LaunchDarkly Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/launchdarkly-mbb-og) 💰 🛡️
+- [LaunchDarkly Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/launchdarkly-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2736,7 +2742,7 @@
   - Platform-managed program
 
   </details>
-- [Ledn Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/ledn-vdp-pro) 🛡️
+- [Ledn Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/ledn-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2748,7 +2754,7 @@
   - Platform-managed program
 
   </details>
-- [LegalZoom VDP](https://bugcrowd.com/engagements/legalzoom-vdp) 🛡️
+- [LegalZoom VDP](https://bugcrowd.com/engagements/legalzoom-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2760,7 +2766,7 @@
   - Platform-managed program
 
   </details>
-- [Lenovo Responsible Disclosure](https://bugcrowd.com/engagements/lenovoresponsibledisclosure) 🛡️ (partial)
+- [Lenovo Responsible Disclosure](https://bugcrowd.com/engagements/lenovoresponsibledisclosure) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -2772,7 +2778,7 @@
   - Platform-managed program
 
   </details>
-- [Lightspeed Hospitality](https://bugcrowd.com/engagements/lightspeed-hospitality) 💰 🛡️
+- [Lightspeed Hospitality](https://bugcrowd.com/engagements/lightspeed-hospitality) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2784,7 +2790,7 @@
   - Platform-managed program
 
   </details>
-- [Lightspeed Retail](https://bugcrowd.com/engagements/lightspeed-retail) 💰 🛡️
+- [Lightspeed Retail](https://bugcrowd.com/engagements/lightspeed-retail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2796,7 +2802,7 @@
   - Platform-managed program
 
   </details>
-- [Lime](https://bugcrowd.com/engagements/lime) 💰 🛡️
+- [Lime](https://bugcrowd.com/engagements/lime) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2808,7 +2814,7 @@
   - Platform-managed program
 
   </details>
-- [Linktree](https://bugcrowd.com/engagements/linktree-mbb-og) 💰 🛡️
+- [Linktree](https://bugcrowd.com/engagements/linktree-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2820,7 +2826,7 @@
   - Platform-managed program
 
   </details>
-- [Litew8 GmbH - Marketplace Bug Bounty](https://bugcrowd.com/engagements/litew8) 💰 🛡️
+- [Litew8 GmbH - Marketplace Bug Bounty](https://bugcrowd.com/engagements/litew8) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2832,7 +2838,7 @@
   - Platform-managed program
 
   </details>
-- [Lively Apps GmbH - marketplace Bug Bounty Program](https://bugcrowd.com/engagements/lively-apps) 💰 🛡️
+- [Lively Apps GmbH - marketplace Bug Bounty Program](https://bugcrowd.com/engagements/lively-apps) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2844,7 +2850,7 @@
   - Platform-managed program
 
   </details>
-- [LTK Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/ltk-vdp-pro) 🛡️
+- [LTK Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/ltk-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2856,7 +2862,7 @@
   - Platform-managed program
 
   </details>
-- [Lucid Motors Vulnerability Disclosure Program](https://bugcrowd.com/engagements/lucidmotors-vdp) 🛡️
+- [Lucid Motors Vulnerability Disclosure Program](https://bugcrowd.com/engagements/lucidmotors-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2868,7 +2874,7 @@
   - Platform-managed program
 
   </details>
-- [lululemon](https://bugcrowd.com/engagements/lululemon) 💰
+- [lululemon](https://bugcrowd.com/engagements/lululemon) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2879,7 +2885,7 @@
   - Platform-managed program
 
   </details>
-- [Lumen VDP](https://bugcrowd.com/engagements/lumenvdp) 🛡️
+- [Lumen VDP](https://bugcrowd.com/engagements/lumenvdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2891,7 +2897,7 @@
   - Platform-managed program
 
   </details>
-- [Macquarie Group Vulnerability Disclosure Program](https://bugcrowd.com/engagements/macquarie-group-vdp) 🛡️
+- [Macquarie Group Vulnerability Disclosure Program](https://bugcrowd.com/engagements/macquarie-group-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2903,7 +2909,7 @@
   - Platform-managed program
 
   </details>
-- [Magic Apps Marketplace Bug Bounty](https://bugcrowd.com/engagements/magic-apps) 💰 🛡️
+- [Magic Apps Marketplace Bug Bounty](https://bugcrowd.com/engagements/magic-apps) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2915,7 +2921,7 @@
   - Platform-managed program
 
   </details>
-- [Magic Labs Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/magiclabs-mbb-og) 💰 🛡️
+- [Magic Labs Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/magiclabs-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2927,7 +2933,7 @@
   - Platform-managed program
 
   </details>
-- [Majid Al Futtaim Customer Solutions](https://bugcrowd.com/engagements/majidalfuttaim-loyalty) 💰 🛡️
+- [Majid Al Futtaim Customer Solutions](https://bugcrowd.com/engagements/majidalfuttaim-loyalty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2939,7 +2945,7 @@
   - Platform-managed program
 
   </details>
-- [Majid Al Futtaim Entertainment](https://bugcrowd.com/engagements/vox) 💰 🛡️
+- [Majid Al Futtaim Entertainment](https://bugcrowd.com/engagements/vox) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2951,7 +2957,7 @@
   - Platform-managed program
 
   </details>
-- [Majid Al Futtaim Lifestyle](https://bugcrowd.com/engagements/maffashion) 💰 🛡️
+- [Majid Al Futtaim Lifestyle](https://bugcrowd.com/engagements/maffashion) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2963,7 +2969,7 @@
   - Platform-managed program
 
   </details>
-- [Majid Al Futtaim Properties](https://bugcrowd.com/engagements/mallofemirates) 💰 🛡️
+- [Majid Al Futtaim Properties](https://bugcrowd.com/engagements/mallofemirates) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2975,7 +2981,7 @@
   - Platform-managed program
 
   </details>
-- [Majid Al Futtaim Retail](https://bugcrowd.com/engagements/carrefour) 💰 🛡️
+- [Majid Al Futtaim Retail](https://bugcrowd.com/engagements/carrefour) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2987,7 +2993,7 @@
   - Platform-managed program
 
   </details>
-- [Marketplace Expert SL](https://bugcrowd.com/engagements/marketplaceexpert) 💰 🛡️
+- [Marketplace Expert SL](https://bugcrowd.com/engagements/marketplaceexpert) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -2999,7 +3005,7 @@
   - Platform-managed program
 
   </details>
-- [Marqeta Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/marqeta-vdp-public) 🛡️ (partial)
+- [Marqeta Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/marqeta-vdp-public) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3011,7 +3017,7 @@
   - Platform-managed program
 
   </details>
-- [Marvelution](https://bugcrowd.com/engagements/marvelutionbv) 💰 🛡️
+- [Marvelution](https://bugcrowd.com/engagements/marvelutionbv) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3023,7 +3029,7 @@
   - Platform-managed program
 
   </details>
-- [Mastercard Public Bug Bounty](https://bugcrowd.com/engagements/mastercard) 💰 🛡️ (partial)
+- [Mastercard Public Bug Bounty](https://bugcrowd.com/engagements/mastercard) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3035,7 +3041,7 @@
   - Platform-managed program
 
   </details>
-- [MATLAB Online - Ongoing Bug Bounty Engagement](https://bugcrowd.com/engagements/matlab-online) 💰 🛡️
+- [MATLAB Online - Ongoing Bug Bounty Engagement](https://bugcrowd.com/engagements/matlab-online) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3047,7 +3053,7 @@
   - Platform-managed program
 
   </details>
-- [Mattermost Public Bug Bounty Engagement](https://bugcrowd.com/engagements/mattermost-mbb-public) 💰 🛡️
+- [Mattermost Public Bug Bounty Engagement](https://bugcrowd.com/engagements/mattermost-mbb-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3070,7 +3076,7 @@
   - Platform-managed program
 
   </details>
-- [McKesson Vulnerability Disclosure Program (VDP) Engagement](https://bugcrowd.com/engagements/mckesson-vdp-pro) 🛡️
+- [McKesson Vulnerability Disclosure Program (VDP) Engagement](https://bugcrowd.com/engagements/mckesson-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3082,7 +3088,7 @@
   - Platform-managed program
 
   </details>
-- [Meetical](https://bugcrowd.com/engagements/meetical) 💰 🛡️
+- [Meetical](https://bugcrowd.com/engagements/meetical) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3094,7 +3100,7 @@
   - Platform-managed program
 
   </details>
-- [META-INF](https://bugcrowd.com/engagements/metainfkft) 💰 🛡️
+- [META-INF](https://bugcrowd.com/engagements/metainfkft) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3106,7 +3112,7 @@
   - Platform-managed program
 
   </details>
-- [MGM China Holdings Limited Managed Bug Bounty Program](https://bugcrowd.com/engagements/mgmmacau-mbb-og) 💰 🛡️
+- [MGM China Holdings Limited Managed Bug Bounty Program](https://bugcrowd.com/engagements/mgmmacau-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3119,7 +3125,7 @@
   - Platform-managed program
 
   </details>
-- [Millennium Challenge Corporation: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/mcc-vdp) 🛡️
+- [Millennium Challenge Corporation: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/mcc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3132,7 +3138,7 @@
   - Platform-managed program
 
   </details>
-- [Minnesota Secretary of State VDP](https://bugcrowd.com/engagements/mn-secretary-of-state-vdp) 🛡️
+- [Minnesota Secretary of State VDP](https://bugcrowd.com/engagements/mn-secretary-of-state-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3146,7 +3152,7 @@
   - Platform-managed program
 
   </details>
-- [MobilityStream Bug Bounty](https://bugcrowd.com/engagements/mobilitystream) 💰 🛡️
+- [MobilityStream Bug Bounty](https://bugcrowd.com/engagements/mobilitystream) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3158,7 +3164,7 @@
   - Platform-managed program
 
   </details>
-- [Monash University Bug Bounty](https://bugcrowd.com/engagements/monash-mbb) 💰 🛡️
+- [Monash University Bug Bounty](https://bugcrowd.com/engagements/monash-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3171,7 +3177,7 @@
   - Platform-managed program
 
   </details>
-- [Monash University Vulnerability Disclosure Program](https://bugcrowd.com/engagements/monash-esf) 🛡️
+- [Monash University Vulnerability Disclosure Program](https://bugcrowd.com/engagements/monash-esf) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3185,7 +3191,7 @@
   - Platform-managed program
 
   </details>
-- [Moneytree KK](https://bugcrowd.com/engagements/moneytreekkog) 💰 🛡️ (partial)
+- [Moneytree KK](https://bugcrowd.com/engagements/moneytreekkog) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3197,7 +3203,7 @@
   - Platform-managed program
 
   </details>
-- [Moovit Managed Bug Bounty Program](https://bugcrowd.com/engagements/moovit-mbb-og) 💰 🛡️
+- [Moovit Managed Bug Bounty Program](https://bugcrowd.com/engagements/moovit-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3209,7 +3215,7 @@
   - Platform-managed program
 
   </details>
-- [Motorola Mobility Hardware Engagement](https://bugcrowd.com/engagements/motorolamobility-iot) 💰 🛡️ (partial)
+- [Motorola Mobility Hardware Engagement](https://bugcrowd.com/engagements/motorolamobility-iot) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3221,7 +3227,7 @@
   - Platform-managed program
 
   </details>
-- [Move Work Forward](https://bugcrowd.com/engagements/moveworkforward) 💰 🛡️
+- [Move Work Forward](https://bugcrowd.com/engagements/moveworkforward) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3233,7 +3239,7 @@
   - Platform-managed program
 
   </details>
-- [MyFitnessPal Managed Bug Bounty](https://bugcrowd.com/engagements/myfitnesspal-mbb) 💰 🛡️
+- [MyFitnessPal Managed Bug Bounty](https://bugcrowd.com/engagements/myfitnesspal-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3245,7 +3251,7 @@
   - Platform-managed program
 
   </details>
-- [NAB's Responsible Disclosure Program](https://bugcrowd.com/engagements/nationalaustraliabankog) 🛡️ (partial)
+- [NAB's Responsible Disclosure Program](https://bugcrowd.com/engagements/nationalaustraliabankog) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3258,7 +3264,7 @@
   - Platform-managed program
 
   </details>
-- [National Aeronautics and Space Administration (NASA) - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nasa-vdp) 🛡️
+- [National Aeronautics and Space Administration (NASA) - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nasa-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3271,7 +3277,7 @@
   - Platform-managed program
 
   </details>
-- [National Football League (NFL) Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/nfl-vdp-pro) 🛡️
+- [National Football League (NFL) Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/nfl-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3283,7 +3289,7 @@
   - Platform-managed program
 
   </details>
-- [National Indian Gaming Commission](https://bugcrowd.com/engagements/nigc-vdp) 🛡️
+- [National Indian Gaming Commission](https://bugcrowd.com/engagements/nigc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3296,7 +3302,7 @@
   - Platform-managed program
 
   </details>
-- [National Labor Relations Board: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nlrb-vdp) 🛡️
+- [National Labor Relations Board: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nlrb-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3309,7 +3315,7 @@
   - Platform-managed program
 
   </details>
-- [National Park Service](https://bugcrowd.com/engagements/nps-vdp) 🛡️
+- [National Park Service](https://bugcrowd.com/engagements/nps-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3322,7 +3328,7 @@
   - Platform-managed program
 
   </details>
-- [National Science Foundation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nsf-vdp) 🛡️
+- [National Science Foundation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nsf-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3335,7 +3341,7 @@
   - Platform-managed program
 
   </details>
-- [National Transportation Safety Board: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ntsb-vdp) 🛡️
+- [National Transportation Safety Board: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ntsb-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3348,7 +3354,7 @@
   - Platform-managed program
 
   </details>
-- [Navan](https://bugcrowd.com/engagements/navan) 💰 🛡️
+- [Navan](https://bugcrowd.com/engagements/navan) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3360,7 +3366,7 @@
   - Platform-managed program
 
   </details>
-- [Navarambh](https://bugcrowd.com/engagements/navarambh) 💰 🛡️
+- [Navarambh](https://bugcrowd.com/engagements/navarambh) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3372,7 +3378,7 @@
   - Platform-managed program
 
   </details>
-- [NBN Co Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nbn-vdp) 🛡️
+- [NBN Co Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nbn-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3385,7 +3391,7 @@
   - Platform-managed program
 
   </details>
-- [Nemetschek](https://bugcrowd.com/engagements/nemetschek) 💰 🛡️
+- [Nemetschek](https://bugcrowd.com/engagements/nemetschek) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3397,7 +3403,7 @@
   - Platform-managed program
 
   </details>
-- [NEOGOV Public Assets](https://bugcrowd.com/engagements/neohrms) 💰 🛡️
+- [NEOGOV Public Assets](https://bugcrowd.com/engagements/neohrms) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3409,7 +3415,7 @@
   - Platform-managed program
 
   </details>
-- [New Balance VDP](https://bugcrowd.com/engagements/newbalance-vdppro) 🛡️
+- [New Balance VDP](https://bugcrowd.com/engagements/newbalance-vdppro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3421,7 +3427,7 @@
   - Platform-managed program
 
   </details>
-- [New Blue Website (NBW) - VWFS Bug Bounty Program](https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og) 💰 🛡️
+- [New Blue Website (NBW) - VWFS Bug Bounty Program](https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3433,7 +3439,7 @@
   - Platform-managed program
 
   </details>
-- [New Relic Public Bug Bounty Program](https://bugcrowd.com/engagements/newrelic-mbb-og-public) 💰 🛡️ (partial)
+- [New Relic Public Bug Bounty Program](https://bugcrowd.com/engagements/newrelic-mbb-og-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3445,7 +3451,7 @@
   - Platform-managed program
 
   </details>
-- [Nextup.ai](https://bugcrowd.com/engagements/nextupai) 💰
+- [Nextup.ai](https://bugcrowd.com/engagements/nextupai) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3456,7 +3462,7 @@
   - Platform-managed program
 
   </details>
-- [Nine Entertainment Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nine-entertainment-vdp-pro) 🛡️
+- [Nine Entertainment Vulnerability Disclosure Program](https://bugcrowd.com/engagements/nine-entertainment-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3469,7 +3475,7 @@
   - Platform-managed program
 
   </details>
-- [Nord Security Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/nord-security-mbb) 💰 🛡️
+- [Nord Security Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/nord-security-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3481,7 +3487,7 @@
   - Platform-managed program
 
   </details>
-- [Northwestern Mutual - Public Bug Bounty](https://bugcrowd.com/engagements/northwestern-mutual-mbb-og) 💰 🛡️ (partial)
+- [Northwestern Mutual - Public Bug Bounty](https://bugcrowd.com/engagements/northwestern-mutual-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3504,7 +3510,7 @@
   - Platform-managed program
 
   </details>
-- [Nubank Brasil Managed Bug Bounty Program](https://bugcrowd.com/engagements/nubank) 💰 🛡️
+- [Nubank Brasil Managed Bug Bounty Program](https://bugcrowd.com/engagements/nubank) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3517,7 +3523,7 @@
   - Platform-managed program
 
   </details>
-- [Octopus](https://bugcrowd.com/engagements/octopus-og) 💰 🛡️
+- [Octopus](https://bugcrowd.com/engagements/octopus-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3529,7 +3535,7 @@
   - Platform-managed program
 
   </details>
-- [Octopus Deploy](https://bugcrowd.com/engagements/octopus-deploy) 💰 🛡️
+- [Octopus Deploy](https://bugcrowd.com/engagements/octopus-deploy) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3541,7 +3547,7 @@
   - Platform-managed program
 
   </details>
-- [oDesk](https://bugcrowd.com/engagements/odesk) 🛡️ (partial)
+- [oDesk](https://bugcrowd.com/engagements/odesk) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3553,7 +3559,7 @@
   - Platform-managed program
 
   </details>
-- [Office of Natural Resources Revenue](https://bugcrowd.com/engagements/onrr-vdp) 🛡️
+- [Office of Natural Resources Revenue](https://bugcrowd.com/engagements/onrr-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3566,7 +3572,7 @@
   - Platform-managed program
 
   </details>
-- [Office of Personnel Management - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/opm-vdp) 🛡️
+- [Office of Personnel Management - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/opm-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3578,7 +3584,7 @@
   - Platform-managed program
 
   </details>
-- [Office of Surface Mining Reclamation and Enforcement: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/osmre-vdp) 🛡️ (partial)
+- [Office of Surface Mining Reclamation and Enforcement: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/osmre-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3590,7 +3596,7 @@
   - Platform-managed program
 
   </details>
-- [Ohio Attorney General's Office Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/ohio-ago-vdp-pro) 🛡️
+- [Ohio Attorney General's Office Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/ohio-ago-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3603,7 +3609,7 @@
   - Platform-managed program
 
   </details>
-- [Okta](https://bugcrowd.com/engagements/okta) 💰 🛡️
+- [Okta](https://bugcrowd.com/engagements/okta) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3615,7 +3621,7 @@
   - Platform-managed program
 
   </details>
-- [OLX Group VDP](https://bugcrowd.com/engagements/olx-eu) 🛡️
+- [OLX Group VDP](https://bugcrowd.com/engagements/olx-eu) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3628,7 +3634,7 @@
   - Platform-managed program
 
   </details>
-- [OneTrust](https://bugcrowd.com/engagements/onetrust) 💰 🛡️
+- [OneTrust](https://bugcrowd.com/engagements/onetrust) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3640,7 +3646,7 @@
   - Platform-managed program
 
   </details>
-- [Onward Software Solutions Inc. - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/onward-software-solutions-inc) 💰 🛡️
+- [Onward Software Solutions Inc. - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/onward-software-solutions-inc) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3652,7 +3658,7 @@
   - Platform-managed program
 
   </details>
-- [OpenAI](https://bugcrowd.com/engagements/openai) 💰 🛡️ (partial)
+- [OpenAI](https://bugcrowd.com/engagements/openai) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3664,7 +3670,7 @@
   - Platform-managed program
 
   </details>
-- [OpenSea Managed Bug Bounty Program](https://bugcrowd.com/engagements/opensea) 💰 🛡️
+- [OpenSea Managed Bug Bounty Program](https://bugcrowd.com/engagements/opensea) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3676,7 +3682,7 @@
   - Platform-managed program
 
   </details>
-- [Opera Public Bug Bounty](https://bugcrowd.com/engagements/opera) 💰 🛡️
+- [Opera Public Bug Bounty](https://bugcrowd.com/engagements/opera) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3688,7 +3694,7 @@
   - Platform-managed program
 
   </details>
-- [Opsgenie](https://bugcrowd.com/engagements/opsgenie) 💰 🛡️
+- [Opsgenie](https://bugcrowd.com/engagements/opsgenie) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3700,7 +3706,7 @@
   - Platform-managed program
 
   </details>
-- [Optimizely](https://bugcrowd.com/engagements/optimizely) 💰 🛡️ (partial)
+- [Optimizely](https://bugcrowd.com/engagements/optimizely) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3712,7 +3718,7 @@
   - Platform-managed program
 
   </details>
-- [Optus Managed Bug Bounty](https://bugcrowd.com/engagements/optus-mbb-og) 💰 🛡️
+- [Optus Managed Bug Bounty](https://bugcrowd.com/engagements/optus-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3725,7 +3731,7 @@
   - Platform-managed program
 
   </details>
-- [Optus Vulnerability Disclosure Program](https://bugcrowd.com/engagements/optus-vdp-pro) 🛡️
+- [Optus Vulnerability Disclosure Program](https://bugcrowd.com/engagements/optus-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3738,7 +3744,7 @@
   - Platform-managed program
 
   </details>
-- [Opus Guard Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/opus-guard-market) 💰 🛡️
+- [Opus Guard Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/opus-guard-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3750,7 +3756,7 @@
   - Platform-managed program
 
   </details>
-- [Orderly Network Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/orderlynetwork-mbb-og2) 💰 🛡️ (partial)
+- [Orderly Network Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/orderlynetwork-mbb-og2) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3762,7 +3768,7 @@
   - Platform-managed program
 
   </details>
-- [Orderly Network: Bug Bounty Program](https://bugcrowd.com/engagements/orderlynetwork-mbb-og) 💰 🛡️
+- [Orderly Network: Bug Bounty Program](https://bugcrowd.com/engagements/orderlynetwork-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3774,7 +3780,7 @@
   - Platform-managed program
 
   </details>
-- [Origin Energy](https://bugcrowd.com/engagements/originenergy-og1) 💰 🛡️
+- [Origin Energy](https://bugcrowd.com/engagements/originenergy-og1) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3787,7 +3793,7 @@
   - Platform-managed program
 
   </details>
-- [OSL Managed Public Bug Bounty Engagement](https://bugcrowd.com/engagements/osl-mbb-og1) 💰 🛡️
+- [OSL Managed Public Bug Bounty Engagement](https://bugcrowd.com/engagements/osl-mbb-og1) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3799,7 +3805,7 @@
   - Platform-managed program
 
   </details>
-- [OST Consulting SRL Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/ost-consulting-market) 💰 🛡️
+- [OST Consulting SRL Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/ost-consulting-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3812,7 +3818,7 @@
   - Platform-managed program
 
   </details>
-- [OWASP CSRFGuard](https://bugcrowd.com/engagements/owaspcrsfguard) 🛡️ (partial)
+- [OWASP CSRFGuard](https://bugcrowd.com/engagements/owaspcrsfguard) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3824,7 +3830,7 @@
   - Platform-managed program
 
   </details>
-- [OWASP Java Encoder](https://bugcrowd.com/engagements/owaspjavaencoder) 🛡️ (partial)
+- [OWASP Java Encoder](https://bugcrowd.com/engagements/owaspjavaencoder) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3836,7 +3842,7 @@
   - Platform-managed program
 
   </details>
-- [OWASP Java HTML Sanitizer](https://bugcrowd.com/engagements/owaspjavasanitizer) 🛡️ (partial)
+- [OWASP Java HTML Sanitizer](https://bugcrowd.com/engagements/owaspjavasanitizer) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3848,7 +3854,7 @@
   - Platform-managed program
 
   </details>
-- [OWASP Vulnerability Disclosure Program Engagement](https://bugcrowd.com/engagements/owasp-vdp-pro) 🛡️
+- [OWASP Vulnerability Disclosure Program Engagement](https://bugcrowd.com/engagements/owasp-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3860,7 +3866,7 @@
   - Platform-managed program
 
   </details>
-- [Pantheon](https://bugcrowd.com/engagements/pantheon) 💰 🛡️ (partial)
+- [Pantheon](https://bugcrowd.com/engagements/pantheon) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3872,7 +3878,7 @@
   - Platform-managed program
 
   </details>
-- [Pension Benefit Guaranty Corporation VDP](https://bugcrowd.com/engagements/pbgc-vdp) 🛡️
+- [Pension Benefit Guaranty Corporation VDP](https://bugcrowd.com/engagements/pbgc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3885,7 +3891,7 @@
   - Platform-managed program
 
   </details>
-- [Petpooja Vulnerability Disclosure Program](https://bugcrowd.com/engagements/petpooja-vdp-pro) 🛡️
+- [Petpooja Vulnerability Disclosure Program](https://bugcrowd.com/engagements/petpooja-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3897,7 +3903,7 @@
   - Platform-managed program
 
   </details>
-- [Pexels](https://bugcrowd.com/engagements/pexels) 💰 🛡️ (partial)
+- [Pexels](https://bugcrowd.com/engagements/pexels) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3909,7 +3915,7 @@
   - Platform-managed program
 
   </details>
-- [Phyn - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/phyn-belkin-vdp-pro) 🛡️ (partial)
+- [Phyn - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/phyn-belkin-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3921,7 +3927,7 @@
   - Platform-managed program
 
   </details>
-- [Pinterest](https://bugcrowd.com/engagements/pinterest) 💰 🛡️
+- [Pinterest](https://bugcrowd.com/engagements/pinterest) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3933,7 +3939,7 @@
   - Platform-managed program
 
   </details>
-- [Pixabay](https://bugcrowd.com/engagements/pixabay) 💰
+- [Pixabay](https://bugcrowd.com/engagements/pixabay) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3944,7 +3950,7 @@
   - Platform-managed program
 
   </details>
-- [PlanetHoster Bug Bounty](https://bugcrowd.com/engagements/planethosterinc) 💰 🛡️ (partial)
+- [PlanetHoster Bug Bounty](https://bugcrowd.com/engagements/planethosterinc) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -3956,7 +3962,7 @@
   - Platform-managed program
 
   </details>
-- [Plusgrade Loyalty Public Program](https://bugcrowd.com/engagements/plusgrade-mbb-public) 💰 🛡️
+- [Plusgrade Loyalty Public Program](https://bugcrowd.com/engagements/plusgrade-mbb-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3968,7 +3974,7 @@
   - Platform-managed program
 
   </details>
-- [Plusgrade Vulnerability Disclosure Program](https://bugcrowd.com/engagements/plusgrade-vdp-pro) 🛡️
+- [Plusgrade Vulnerability Disclosure Program](https://bugcrowd.com/engagements/plusgrade-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3980,7 +3986,7 @@
   - Platform-managed program
 
   </details>
-- [PNI Media - Bug Bounty](https://bugcrowd.com/engagements/pnimedia-bb) 💰 🛡️
+- [PNI Media - Bug Bounty](https://bugcrowd.com/engagements/pnimedia-bb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -3992,7 +3998,7 @@
   - Platform-managed program
 
   </details>
-- [Postal Regulatory Commission Vulnerability Disclosure Program](https://bugcrowd.com/engagements/prc-vdp1) 🛡️ (partial)
+- [Postal Regulatory Commission Vulnerability Disclosure Program](https://bugcrowd.com/engagements/prc-vdp1) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4005,7 +4011,7 @@
   - Platform-managed program
 
   </details>
-- [PostHog Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/posthog-vdp-pro) 🛡️
+- [PostHog Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/posthog-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4017,7 +4023,7 @@
   - Platform-managed program
 
   </details>
-- [Presago Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/presago) 💰 🛡️
+- [Presago Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/presago) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4041,7 +4047,7 @@
   - Platform-managed program
 
   </details>
-- [Privacy and Civil Liberties Oversight Board: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/pclob-vdp) 🛡️
+- [Privacy and Civil Liberties Oversight Board: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/pclob-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4054,7 +4060,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - Chef](https://bugcrowd.com/engagements/chef-vdp) 🛡️
+- [Progress Software - Chef](https://bugcrowd.com/engagements/chef-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4066,7 +4072,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - Corporate Websites](https://bugcrowd.com/engagements/corporatewebsites-vdp) 🛡️
+- [Progress Software - Corporate Websites](https://bugcrowd.com/engagements/corporatewebsites-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4078,7 +4084,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - Corticon](https://bugcrowd.com/engagements/corticon-vdp) 🛡️
+- [Progress Software - Corticon](https://bugcrowd.com/engagements/corticon-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4090,7 +4096,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - DataDirect](https://bugcrowd.com/engagements/datadirect-vdp) 🛡️
+- [Progress Software - DataDirect](https://bugcrowd.com/engagements/datadirect-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4102,7 +4108,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - DevTools](https://bugcrowd.com/engagements/devtools-vdp) 🛡️
+- [Progress Software - DevTools](https://bugcrowd.com/engagements/devtools-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4114,7 +4120,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - Flowmon](https://bugcrowd.com/engagements/flowmon-vdp) 🛡️
+- [Progress Software - Flowmon](https://bugcrowd.com/engagements/flowmon-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4126,7 +4132,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - LoadMaster](https://bugcrowd.com/engagements/loadmaster-vdp) 🛡️
+- [Progress Software - LoadMaster](https://bugcrowd.com/engagements/loadmaster-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4138,7 +4144,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - MarkLogic VDP](https://bugcrowd.com/engagements/marklogic-vdp) 🛡️
+- [Progress Software - MarkLogic VDP](https://bugcrowd.com/engagements/marklogic-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4150,7 +4156,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - MOVEit - VDP](https://bugcrowd.com/engagements/moveit-vdp) 🛡️
+- [Progress Software - MOVEit - VDP](https://bugcrowd.com/engagements/moveit-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4162,7 +4168,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - OpenEdge](https://bugcrowd.com/engagements/openedge-vdp) 🛡️
+- [Progress Software - OpenEdge](https://bugcrowd.com/engagements/openedge-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4174,7 +4180,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - ShareFile](https://bugcrowd.com/engagements/sharefile-vdp-pro) 🛡️
+- [Progress Software - ShareFile](https://bugcrowd.com/engagements/sharefile-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4186,7 +4192,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - Sitefinity](https://bugcrowd.com/engagements/sitefinity-vdp) 🛡️
+- [Progress Software - Sitefinity](https://bugcrowd.com/engagements/sitefinity-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4198,7 +4204,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - WhatsUp Gold](https://bugcrowd.com/engagements/whatsupgold-vdp) 🛡️
+- [Progress Software - WhatsUp Gold](https://bugcrowd.com/engagements/whatsupgold-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4210,7 +4216,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software - WS_FTP](https://bugcrowd.com/engagements/wsftp-vdp) 🛡️
+- [Progress Software - WS_FTP](https://bugcrowd.com/engagements/wsftp-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4222,7 +4228,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software RAG](https://bugcrowd.com/engagements/progresssoftware-rag) 🛡️
+- [Progress Software RAG](https://bugcrowd.com/engagements/progresssoftware-rag) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4234,7 +4240,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software – Podio](https://bugcrowd.com/engagements/progress-podio-vdp) 🛡️
+- [Progress Software – Podio](https://bugcrowd.com/engagements/progress-podio-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4246,7 +4252,7 @@
   - Platform-managed program
 
   </details>
-- [Progress Software – Progress Data Cloud](https://bugcrowd.com/engagements/progressdatacloud-vdp-pro) 🛡️
+- [Progress Software – Progress Data Cloud](https://bugcrowd.com/engagements/progressdatacloud-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4258,7 +4264,7 @@
   - Platform-managed program
 
   </details>
-- [ProjectBalm](https://bugcrowd.com/engagements/projectbalm) 💰 🛡️ (partial)
+- [ProjectBalm](https://bugcrowd.com/engagements/projectbalm) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4270,7 +4276,7 @@
   - Platform-managed program
 
   </details>
-- [Prosus](https://bugcrowd.com/engagements/prosus-og) 💰 🛡️
+- [Prosus](https://bugcrowd.com/engagements/prosus-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4282,7 +4288,7 @@
   - Platform-managed program
 
   </details>
-- [QuintoAndar Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/quintoandar) 💰 🛡️
+- [QuintoAndar Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/quintoandar) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4295,7 +4301,7 @@
   - Platform-managed program
 
   </details>
-- [Quirk Consulting Marketplace Bug Bounty](https://bugcrowd.com/engagements/quirk-consulting) 💰 🛡️
+- [Quirk Consulting Marketplace Bug Bounty](https://bugcrowd.com/engagements/quirk-consulting) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4307,7 +4313,7 @@
   - Platform-managed program
 
   </details>
-- [Quitelike Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/quitelike-vdp-pro) 🛡️
+- [Quitelike Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/quitelike-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4319,7 +4325,7 @@
   - Platform-managed program
 
   </details>
-- [Quizlet](https://bugcrowd.com/engagements/quizlet) 💰 🛡️ (partial)
+- [Quizlet](https://bugcrowd.com/engagements/quizlet) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4331,7 +4337,7 @@
   - Platform-managed program
 
   </details>
-- [RadBee Ltd.](https://bugcrowd.com/engagements/radbee) 💰 🛡️
+- [RadBee Ltd.](https://bugcrowd.com/engagements/radbee) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4343,7 +4349,7 @@
   - Platform-managed program
 
   </details>
-- [Railsware](https://bugcrowd.com/engagements/railsware) 💰 🛡️
+- [Railsware](https://bugcrowd.com/engagements/railsware) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4355,7 +4361,7 @@
   - Platform-managed program
 
   </details>
-- [Rakuten Group, Inc. Vulnerability Disclosure Program](https://bugcrowd.com/engagements/rakuten-vdp-pro) 🛡️
+- [Rakuten Group, Inc. Vulnerability Disclosure Program](https://bugcrowd.com/engagements/rakuten-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4368,7 +4374,7 @@
   - Platform-managed program
 
   </details>
-- [Raley Apps](https://bugcrowd.com/engagements/raleyapps) 💰 🛡️
+- [Raley Apps](https://bugcrowd.com/engagements/raleyapps) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4380,7 +4386,7 @@
   - Platform-managed program
 
   </details>
-- [Rapyd](https://bugcrowd.com/engagements/rapyd) 💰 🛡️
+- [Rapyd](https://bugcrowd.com/engagements/rapyd) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4392,7 +4398,7 @@
   - Platform-managed program
 
   </details>
-- [REA Group \| realestate.com.au, realcommercial.com.au, property.com.au](https://bugcrowd.com/engagements/rea-mbb-og) 💰 🛡️
+- [REA Group \| realestate.com.au, realcommercial.com.au, property.com.au](https://bugcrowd.com/engagements/rea-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4405,7 +4411,7 @@
   - Platform-managed program
 
   </details>
-- [Rec Room Video Games](https://bugcrowd.com/engagements/recroom-og) 💰
+- [Rec Room Video Games](https://bugcrowd.com/engagements/recroom-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4416,7 +4422,7 @@
   - Platform-managed program
 
   </details>
-- [Recorded Future Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/recorded-future-mbb-og) 💰 🛡️
+- [Recorded Future Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/recorded-future-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4428,7 +4434,7 @@
   - Platform-managed program
 
   </details>
-- [Redmoon](https://bugcrowd.com/engagements/redmoon) 💰 🛡️
+- [Redmoon](https://bugcrowd.com/engagements/redmoon) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4440,7 +4446,7 @@
   - Platform-managed program
 
   </details>
-- [Refined](https://bugcrowd.com/engagements/refined2) 💰 🛡️ (partial)
+- [Refined](https://bugcrowd.com/engagements/refined2) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4452,7 +4458,7 @@
   - Platform-managed program
 
   </details>
-- [Release Management (by Y2 ENGR)](https://bugcrowd.com/engagements/releasemanagement) 💰
+- [Release Management (by Y2 ENGR)](https://bugcrowd.com/engagements/releasemanagement) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4463,7 +4469,7 @@
   - Platform-managed program
 
   </details>
-- [Requirement Yogi (Bug bounty)](https://bugcrowd.com/engagements/requirement-yogi) 💰 🛡️ (partial)
+- [Requirement Yogi (Bug bounty)](https://bugcrowd.com/engagements/requirement-yogi) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4475,7 +4481,7 @@
   - Platform-managed program
 
   </details>
-- [Resolution](https://bugcrowd.com/engagements/resolutionde) 💰 🛡️
+- [Resolution](https://bugcrowd.com/engagements/resolutionde) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4487,7 +4493,7 @@
   - Platform-managed program
 
   </details>
-- [Retool Vulnerability Disclosure Program](https://bugcrowd.com/engagements/retool-vdp) 🛡️
+- [Retool Vulnerability Disclosure Program](https://bugcrowd.com/engagements/retool-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4499,7 +4505,7 @@
   - Platform-managed program
 
   </details>
-- [Revyz - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/revyz) 💰 🛡️
+- [Revyz - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/revyz) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4511,7 +4517,7 @@
   - Platform-managed program
 
   </details>
-- [RMIT University Vulnerability Disclosure Program](https://bugcrowd.com/engagements/rmit-university-vdp-pro) 🛡️ (partial)
+- [RMIT University Vulnerability Disclosure Program](https://bugcrowd.com/engagements/rmit-university-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4525,7 +4531,7 @@
   - Platform-managed program
 
   </details>
-- [ROKT Vulnerability Disclosure](https://bugcrowd.com/engagements/rokt-pte-vdp-pro) 🛡️
+- [ROKT Vulnerability Disclosure](https://bugcrowd.com/engagements/rokt-pte-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4537,7 +4543,7 @@
   - Platform-managed program
 
   </details>
-- [Roobet Vulnerability Disclosure Program](https://bugcrowd.com/engagements/roobet-vdp) 🛡️
+- [Roobet Vulnerability Disclosure Program](https://bugcrowd.com/engagements/roobet-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4549,7 +4555,7 @@
   - Platform-managed program
 
   </details>
-- [Royal Automotive Club of Victoria (RACV) Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/racv-vdp-pro) 🛡️
+- [Royal Automotive Club of Victoria (RACV) Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/racv-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4562,7 +4568,7 @@
   - Platform-managed program
 
   </details>
-- [RSAC Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/rsac-vdp-pro) 🛡️
+- [RSAC Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/rsac-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4574,7 +4580,7 @@
   - Platform-managed program
 
   </details>
-- [RV Softwares Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/rv-softwares) 💰 🛡️
+- [RV Softwares Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/rv-softwares) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4586,7 +4592,7 @@
   - Platform-managed program
 
   </details>
-- [SaaSJet](https://bugcrowd.com/engagements/saasjet) 💰
+- [SaaSJet](https://bugcrowd.com/engagements/saasjet) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4597,7 +4603,7 @@
   - Platform-managed program
 
   </details>
-- [Safety Bug Bounty](https://bugcrowd.com/engagements/openai-safety) 💰 🛡️
+- [Safety Bug Bounty](https://bugcrowd.com/engagements/openai-safety) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4609,7 +4615,7 @@
   - Platform-managed program
 
   </details>
-- [Samsonite Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/samsonite-vdp-pro) 🛡️
+- [Samsonite Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/samsonite-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4621,7 +4627,7 @@
   - Platform-managed program
 
   </details>
-- [Santos Vulnerability Disclosure Program](https://bugcrowd.com/engagements/santos-vdp) 🛡️
+- [Santos Vulnerability Disclosure Program](https://bugcrowd.com/engagements/santos-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4633,7 +4639,7 @@
   - Platform-managed program
 
   </details>
-- [SAP Invitational Bug Bounty Program](https://bugcrowd.com/engagements/sap-private-invite) 💰 🛡️
+- [SAP Invitational Bug Bounty Program](https://bugcrowd.com/engagements/sap-private-invite) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4645,7 +4651,7 @@
   - Platform-managed program
 
   </details>
-- [Savignano Software Solutions Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/savignano) 💰 🛡️
+- [Savignano Software Solutions Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/savignano) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4657,7 +4663,7 @@
   - Platform-managed program
 
   </details>
-- [Seagate VDP](https://bugcrowd.com/engagements/seagate-vdp) 🛡️
+- [Seagate VDP](https://bugcrowd.com/engagements/seagate-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4669,7 +4675,7 @@
   - Platform-managed program
 
   </details>
-- [SeatGeek Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/seatgeek-vdp-pro) 🛡️
+- [SeatGeek Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/seatgeek-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4681,7 +4687,7 @@
   - Platform-managed program
 
   </details>
-- [SecureDrop](https://bugcrowd.com/engagements/freedomofpress) 💰 🛡️ (partial)
+- [SecureDrop](https://bugcrowd.com/engagements/freedomofpress) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4693,7 +4699,7 @@
   - Platform-managed program
 
   </details>
-- [SecureFlag Marketplace Bug Bounty](https://bugcrowd.com/engagements/secureflag-mbb-market) 💰 🛡️ (partial)
+- [SecureFlag Marketplace Bug Bounty](https://bugcrowd.com/engagements/secureflag-mbb-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4705,7 +4711,7 @@
   - Platform-managed program
 
   </details>
-- [SEEK](https://bugcrowd.com/engagements/seek) 💰 🛡️
+- [SEEK](https://bugcrowd.com/engagements/seek) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4717,7 +4723,7 @@
   - Platform-managed program
 
   </details>
-- [Seek.com](https://bugcrowd.com/engagements/seek-com) 💰 🛡️
+- [Seek.com](https://bugcrowd.com/engagements/seek-com) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4729,7 +4735,7 @@
   - Platform-managed program
 
   </details>
-- [Service NSW Vulnerability Disclosure Program](https://bugcrowd.com/engagements/service-nsw-vdp) 🛡️
+- [Service NSW Vulnerability Disclosure Program](https://bugcrowd.com/engagements/service-nsw-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4743,7 +4749,7 @@
   - Platform-managed program
 
   </details>
-- [Shinetech Software Inc Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/shinetech-software-market) 💰 🛡️
+- [Shinetech Software Inc Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/shinetech-software-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4755,7 +4761,7 @@
   - Platform-managed program
 
   </details>
-- [Shipwire](https://bugcrowd.com/engagements/shipwire) 🛡️ (partial)
+- [Shipwire](https://bugcrowd.com/engagements/shipwire) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4767,7 +4773,7 @@
   - Platform-managed program
 
   </details>
-- [Shuffle Vulnerability Disclosure Program](https://bugcrowd.com/engagements/shuffle-vdp-pro) 🛡️ (partial)
+- [Shuffle Vulnerability Disclosure Program](https://bugcrowd.com/engagements/shuffle-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4780,7 +4786,7 @@
   - Platform-managed program
 
   </details>
-- [SimpliSafe Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/simplisafe) 💰 🛡️
+- [SimpliSafe Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/simplisafe) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4792,7 +4798,7 @@
   - Platform-managed program
 
   </details>
-- [Skroutz Public Managed Bug Bounty](https://bugcrowd.com/engagements/skroutz) 💰 🛡️
+- [Skroutz Public Managed Bug Bounty](https://bugcrowd.com/engagements/skroutz) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4805,7 +4811,7 @@
   - Platform-managed program
 
   </details>
-- [Sky DACH Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sky-plc-mbb-og2) 💰 🛡️
+- [Sky DACH Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sky-plc-mbb-og2) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4817,7 +4823,7 @@
   - Platform-managed program
 
   </details>
-- [Sky Disclosure Program](https://bugcrowd.com/engagements/sky-vdp) 🛡️
+- [Sky Disclosure Program](https://bugcrowd.com/engagements/sky-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4829,7 +4835,7 @@
   - Platform-managed program
 
   </details>
-- [Sky Italy Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sky-plc-mbb-og1) 💰 🛡️
+- [Sky Italy Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sky-plc-mbb-og1) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4841,7 +4847,7 @@
   - Platform-managed program
 
   </details>
-- [Sky UK/ROI Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sky-plc-mbb-og) 💰 🛡️
+- [Sky UK/ROI Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sky-plc-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4853,7 +4859,7 @@
   - Platform-managed program
 
   </details>
-- [Skyscanner](https://bugcrowd.com/engagements/skyscanner) 💰 🛡️
+- [Skyscanner](https://bugcrowd.com/engagements/skyscanner) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4865,7 +4871,7 @@
   - Platform-managed program
 
   </details>
-- [Smart Guess ehf. - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/envision-ehf) 💰 🛡️
+- [Smart Guess ehf. - Marketplace Bug Bounty Program](https://bugcrowd.com/engagements/envision-ehf) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4888,7 +4894,7 @@
   - Platform-managed program
 
   </details>
-- [SnapNames Bug Bounty](https://bugcrowd.com/engagements/snapnames) 💰 🛡️
+- [SnapNames Bug Bounty](https://bugcrowd.com/engagements/snapnames) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4900,7 +4906,7 @@
   - Platform-managed program
 
   </details>
-- [Social Security Administration: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ssa-vdp) 🛡️ (partial)
+- [Social Security Administration: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ssa-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -4913,7 +4919,7 @@
   - Platform-managed program
 
   </details>
-- [SolDevelo](https://bugcrowd.com/engagements/soldevelo) 💰 🛡️
+- [SolDevelo](https://bugcrowd.com/engagements/soldevelo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4925,7 +4931,7 @@
   - Platform-managed program
 
   </details>
-- [Sonic Healthcare Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/sonic-vdp-pro) 🛡️
+- [Sonic Healthcare Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/sonic-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4937,7 +4943,7 @@
   - Platform-managed program
 
   </details>
-- [Sophos](https://bugcrowd.com/engagements/sophos) 💰 🛡️
+- [Sophos](https://bugcrowd.com/engagements/sophos) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4949,7 +4955,7 @@
   - Platform-managed program
 
   </details>
-- [Soteri Marketplace Bug Bounty](https://bugcrowd.com/engagements/soteri) 💰
+- [Soteri Marketplace Bug Bounty](https://bugcrowd.com/engagements/soteri) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4960,7 +4966,7 @@
   - Platform-managed program
 
   </details>
-- [SoundCloud](https://bugcrowd.com/engagements/soundcloud) 💰 🛡️
+- [SoundCloud](https://bugcrowd.com/engagements/soundcloud) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4972,7 +4978,7 @@
   - Platform-managed program
 
   </details>
-- [SpaceX/Starlink](https://bugcrowd.com/engagements/spacex) 💰
+- [SpaceX/Starlink](https://bugcrowd.com/engagements/spacex) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4983,7 +4989,7 @@
   - Platform-managed program
 
   </details>
-- [Sprout Social](https://bugcrowd.com/engagements/sproutsocial) 🛡️
+- [Sprout Social](https://bugcrowd.com/engagements/sproutsocial) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -4995,7 +5001,7 @@
   - Platform-managed program
 
   </details>
-- [Square](https://bugcrowd.com/engagements/square) 💰 🛡️
+- [Square](https://bugcrowd.com/engagements/square) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5007,7 +5013,7 @@
   - Platform-managed program
 
   </details>
-- [Stability AI US Services Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/stability-ai-vdp-pro) 🛡️
+- [Stability AI US Services Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/stability-ai-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5019,7 +5025,7 @@
   - Platform-managed program
 
   </details>
-- [STAGIL Marketplace Bug Bounty](https://bugcrowd.com/engagements/stagil) 💰 🛡️
+- [STAGIL Marketplace Bug Bounty](https://bugcrowd.com/engagements/stagil) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5031,7 +5037,7 @@
   - Platform-managed program
 
   </details>
-- [Stake Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/stake-vdp-pro) 🛡️
+- [Stake Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/stake-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5043,7 +5049,7 @@
   - Platform-managed program
 
   </details>
-- [State Farm VDP](https://bugcrowd.com/engagements/statefarm-esf) 🛡️ (partial)
+- [State Farm VDP](https://bugcrowd.com/engagements/statefarm-esf) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5055,7 +5061,7 @@
   - Platform-managed program
 
   </details>
-- [State of California VDP](https://bugcrowd.com/engagements/cdt-vdp-pro) 🛡️
+- [State of California VDP](https://bugcrowd.com/engagements/cdt-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5068,7 +5074,7 @@
   - Platform-managed program
 
   </details>
-- [State of Maryland Vulnerability Disclosure Program](https://bugcrowd.com/engagements/maryland-vdp-pro) 🛡️
+- [State of Maryland Vulnerability Disclosure Program](https://bugcrowd.com/engagements/maryland-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5081,7 +5087,7 @@
   - Platform-managed program
 
   </details>
-- [Statuspage](https://bugcrowd.com/engagements/statuspage) 💰 🛡️
+- [Statuspage](https://bugcrowd.com/engagements/statuspage) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5093,7 +5099,7 @@
   - Platform-managed program
 
   </details>
-- [Stickman 2](https://bugcrowd.com/engagements/stickman2) 🛡️ (partial)
+- [Stickman 2](https://bugcrowd.com/engagements/stickman2) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5105,7 +5111,7 @@
   - Platform-managed program
 
   </details>
-- [Stiltsoft](https://bugcrowd.com/engagements/stiltsoft) 💰 🛡️
+- [Stiltsoft](https://bugcrowd.com/engagements/stiltsoft) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5117,7 +5123,7 @@
   - Platform-managed program
 
   </details>
-- [StonikByte](https://bugcrowd.com/engagements/stonikbyte) 💰 🛡️
+- [StonikByte](https://bugcrowd.com/engagements/stonikbyte) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5129,7 +5135,7 @@
   - Platform-managed program
 
   </details>
-- [StrongDM Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/strongdm) 🛡️
+- [StrongDM Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/strongdm) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5141,7 +5147,7 @@
   - Platform-managed program
 
   </details>
-- [Stryker](https://bugcrowd.com/engagements/stryker-vdp) 🛡️ (partial)
+- [Stryker](https://bugcrowd.com/engagements/stryker-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5153,7 +5159,7 @@
   - Platform-managed program
 
   </details>
-- [Sunrun Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/sunrun-vdp-pro) 🛡️
+- [Sunrun Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/sunrun-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5165,7 +5171,7 @@
   - Platform-managed program
 
   </details>
-- [Sykora IT Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/sykora-it-market) 💰 🛡️
+- [Sykora IT Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/sykora-it-market) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5177,7 +5183,7 @@
   - Platform-managed program
 
   </details>
-- [T-Mobile](https://bugcrowd.com/engagements/t-mobile) 💰 🛡️
+- [T-Mobile](https://bugcrowd.com/engagements/t-mobile) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5189,7 +5195,7 @@
   - Platform-managed program
 
   </details>
-- [Tamedia](https://bugcrowd.com/engagements/tamedia) 💰 🛡️
+- [Tamedia](https://bugcrowd.com/engagements/tamedia) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5202,7 +5208,7 @@
   - Platform-managed program
 
   </details>
-- [Telefónica Germany](https://bugcrowd.com/engagements/telefonicavdp) 🛡️ (partial)
+- [Telefónica Germany](https://bugcrowd.com/engagements/telefonicavdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5215,7 +5221,7 @@
   - Platform-managed program
 
   </details>
-- [Telstra Health VDP](https://bugcrowd.com/engagements/telstra-health) 🛡️ (partial)
+- [Telstra Health VDP](https://bugcrowd.com/engagements/telstra-health) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5228,7 +5234,7 @@
   - Platform-managed program
 
   </details>
-- [Telstra VDP](https://bugcrowd.com/engagements/telstra-vdp) 🛡️ (partial)
+- [Telstra VDP](https://bugcrowd.com/engagements/telstra-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5240,7 +5246,7 @@
   - Platform-managed program
 
   </details>
-- [Tesla](https://bugcrowd.com/engagements/tesla) 💰 🛡️ (partial)
+- [Tesla](https://bugcrowd.com/engagements/tesla) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5252,7 +5258,7 @@
   - Platform-managed program
 
   </details>
-- [test engagement](https://bugcrowd.com/engagements/testing-vdp-pro) 🛡️ (partial)
+- [test engagement](https://bugcrowd.com/engagements/testing-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5264,7 +5270,7 @@
   - Platform-managed program
 
   </details>
-- [Thales Cyber Security Products Bug Bounty](https://bugcrowd.com/engagements/imperva-mbb) 💰 🛡️
+- [Thales Cyber Security Products Bug Bounty](https://bugcrowd.com/engagements/imperva-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5276,7 +5282,7 @@
   - Platform-managed program
 
   </details>
-- [The Bureau of Indian Education Vulnerability Disclosure Program](https://bugcrowd.com/engagements/bie-vdp) 🛡️
+- [The Bureau of Indian Education Vulnerability Disclosure Program](https://bugcrowd.com/engagements/bie-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5289,7 +5295,7 @@
   - Platform-managed program
 
   </details>
-- [The Hut Group: Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/hutgroup-public) 💰 🛡️
+- [The Hut Group: Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/hutgroup-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5301,7 +5307,7 @@
   - Platform-managed program
 
   </details>
-- [The Kroger Co - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/kroger-vdp) 🛡️
+- [The Kroger Co - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/kroger-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5313,7 +5319,7 @@
   - Platform-managed program
 
   </details>
-- [The NatWest Group Vulnerability Disclosure Program](https://bugcrowd.com/engagements/natwest-vdp) 🛡️
+- [The NatWest Group Vulnerability Disclosure Program](https://bugcrowd.com/engagements/natwest-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5325,7 +5331,7 @@
   - Platform-managed program
 
   </details>
-- [The Plugin People](https://bugcrowd.com/engagements/plugin-people) 💰 🛡️
+- [The Plugin People](https://bugcrowd.com/engagements/plugin-people) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5337,7 +5343,7 @@
   - Platform-managed program
 
   </details>
-- [The Trade Desk](https://bugcrowd.com/engagements/thetradedesk-mbb) 💰 🛡️
+- [The Trade Desk](https://bugcrowd.com/engagements/thetradedesk-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5349,7 +5355,7 @@
   - Platform-managed program
 
   </details>
-- [TheFork Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/thefork-mbb-og) 💰 🛡️
+- [TheFork Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/thefork-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5361,7 +5367,7 @@
   - Platform-managed program
 
   </details>
-- [TIDAL](https://bugcrowd.com/engagements/tidal-bugbounty) 💰 🛡️
+- [TIDAL](https://bugcrowd.com/engagements/tidal-bugbounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5373,7 +5379,7 @@
   - Platform-managed program
 
   </details>
-- [TNS Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/tns-vdp-pro) 🛡️
+- [TNS Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/tns-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5385,7 +5391,7 @@
   - Platform-managed program
 
   </details>
-- [ToolsPlus](https://bugcrowd.com/engagements/toolsplus) 💰 🛡️ (partial)
+- [ToolsPlus](https://bugcrowd.com/engagements/toolsplus) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5397,7 +5403,7 @@
   - Platform-managed program
 
   </details>
-- [Trello](https://bugcrowd.com/engagements/trello) 💰
+- [Trello](https://bugcrowd.com/engagements/trello) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5408,7 +5414,7 @@
   - Platform-managed program
 
   </details>
-- [Trimble Vulnerability Disclosure Program](https://bugcrowd.com/engagements/trimble-vdp-pro) 🛡️
+- [Trimble Vulnerability Disclosure Program](https://bugcrowd.com/engagements/trimble-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5420,7 +5426,7 @@
   - Platform-managed program
 
   </details>
-- [Tripadvisor](https://bugcrowd.com/engagements/tripadvisor-bb-og) 💰 🛡️
+- [Tripadvisor](https://bugcrowd.com/engagements/tripadvisor-bb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5432,7 +5438,7 @@
   - Platform-managed program
 
   </details>
-- [TRM Labs Public Bug Bounty Engagement](https://bugcrowd.com/engagements/trm-labs-public-mbb) 💰 🛡️ (partial)
+- [TRM Labs Public Bug Bounty Engagement](https://bugcrowd.com/engagements/trm-labs-public-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5444,7 +5450,7 @@
   - Platform-managed program
 
   </details>
-- [Tyler Technologies Data & Insights – Tyler Data Platform, powered by Socrata](https://bugcrowd.com/engagements/tyler-tech-data-insights) 💰 🛡️
+- [Tyler Technologies Data & Insights – Tyler Data Platform, powered by Socrata](https://bugcrowd.com/engagements/tyler-tech-data-insights) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5456,7 +5462,7 @@
   - Platform-managed program
 
   </details>
-- [U. S. Wildland Fire Service - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/owf-vdp) 🛡️
+- [U. S. Wildland Fire Service - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/owf-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5469,7 +5475,7 @@
   - Platform-managed program
 
   </details>
-- [U.S International Development Finance Corporation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/dfc-vdp) 🛡️
+- [U.S International Development Finance Corporation - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/dfc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5482,7 +5488,7 @@
   - Platform-managed program
 
   </details>
-- [U.S. Chemical Safety and Hazard Investigation Board - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/csb-vdp) 🛡️
+- [U.S. Chemical Safety and Hazard Investigation Board - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/csb-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5495,7 +5501,7 @@
   - Platform-managed program
 
   </details>
-- [U.S. Department of Commerce - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usdoc-vdp) 🛡️
+- [U.S. Department of Commerce - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usdoc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5520,7 +5526,7 @@
   - Platform-managed program
 
   </details>
-- [U.S. Geological Survey](https://bugcrowd.com/engagements/usgs-vdp) 🛡️
+- [U.S. Geological Survey](https://bugcrowd.com/engagements/usgs-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5533,7 +5539,7 @@
   - Platform-managed program
 
   </details>
-- [U.S. Small Business Administration (SBA) Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sba-vdp) 🛡️ (partial)
+- [U.S. Small Business Administration (SBA) Vulnerability Disclosure Program](https://bugcrowd.com/engagements/sba-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5546,7 +5552,7 @@
   - Platform-managed program
 
   </details>
-- [Ulta Beauty Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ultabeauty-vdp) 🛡️
+- [Ulta Beauty Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ultabeauty-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5558,7 +5564,7 @@
   - Platform-managed program
 
   </details>
-- [Ultra Mobile Mobile Apps Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-mobile-apps) 💰 🛡️
+- [Ultra Mobile Mobile Apps Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-mobile-apps) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5570,7 +5576,7 @@
   - Platform-managed program
 
   </details>
-- [Ultra Mobile Public Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-public) 💰 🛡️
+- [Ultra Mobile Public Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5582,7 +5588,7 @@
   - Platform-managed program
 
   </details>
-- [Ultra Mobile Public ECOMM 2025 Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-ecomm) 💰 🛡️
+- [Ultra Mobile Public ECOMM 2025 Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-ecomm) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5594,7 +5600,7 @@
   - Platform-managed program
 
   </details>
-- [Ultra Mobile Retailer Portal Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-retailer-portal) 💰 🛡️ (partial)
+- [Ultra Mobile Retailer Portal Bug Bounty Engagement](https://bugcrowd.com/engagements/ultramobile-retailer-portal) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5606,7 +5612,7 @@
   - Platform-managed program
 
   </details>
-- [Umbrella Corporation Demo VDP](https://bugcrowd.com/engagements/umbrella-demo-vdp-pro) 🛡️ (partial)
+- [Umbrella Corporation Demo VDP](https://bugcrowd.com/engagements/umbrella-demo-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5618,7 +5624,7 @@
   - Platform-managed program
 
   </details>
-- [Under Armour Corporate](https://bugcrowd.com/engagements/underarmour-corp) 💰 🛡️
+- [Under Armour Corporate](https://bugcrowd.com/engagements/underarmour-corp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5630,7 +5636,7 @@
   - Platform-managed program
 
   </details>
-- [Under Armour Product Security](https://bugcrowd.com/engagements/underarmour) 💰 🛡️
+- [Under Armour Product Security](https://bugcrowd.com/engagements/underarmour) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5642,7 +5648,7 @@
   - Platform-managed program
 
   </details>
-- [Unilever Vulnerability Disclosure Program](https://bugcrowd.com/engagements/unilever-vdp) 🛡️
+- [Unilever Vulnerability Disclosure Program](https://bugcrowd.com/engagements/unilever-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5654,7 +5660,7 @@
   - Platform-managed program
 
   </details>
-- [Unisys Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/unisys-mbb-og) 💰 🛡️
+- [Unisys Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/unisys-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5666,7 +5672,7 @@
   - Platform-managed program
 
   </details>
-- [Unisys Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/unisys-vdp-pro) 🛡️
+- [Unisys Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/unisys-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5678,7 +5684,7 @@
   - Platform-managed program
 
   </details>
-- [United Airlines](https://bugcrowd.com/engagements/united-vdp) 🛡️
+- [United Airlines](https://bugcrowd.com/engagements/united-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5690,7 +5696,7 @@
   - Platform-managed program
 
   </details>
-- [United States Agency for Global Media Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usagm-vdp) 🛡️
+- [United States Agency for Global Media Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usagm-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5702,7 +5708,7 @@
   - Platform-managed program
 
   </details>
-- [United States Department of Agriculture: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usda-vdp) 🛡️
+- [United States Department of Agriculture: Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usda-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5715,7 +5721,7 @@
   - Platform-managed program
 
   </details>
-- [United States International Trade Commission - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usitc-vdp) 🛡️
+- [United States International Trade Commission - Vulnerability Disclosure Program](https://bugcrowd.com/engagements/usitc-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5728,7 +5734,7 @@
   - Platform-managed program
 
   </details>
-- [Unity Technologies](https://bugcrowd.com/engagements/unity) 💰 🛡️
+- [Unity Technologies](https://bugcrowd.com/engagements/unity) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5740,7 +5746,7 @@
   - Platform-managed program
 
   </details>
-- [Universal Service Administrative Co Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/usac-vdp-pro) 🛡️
+- [Universal Service Administrative Co Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/usac-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5752,7 +5758,7 @@
   - Platform-managed program
 
   </details>
-- [University of Canterbury Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/university-canterbury-vdp-pro) 🛡️ (partial)
+- [University of Canterbury Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/university-canterbury-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5765,7 +5771,7 @@
   - Platform-managed program
 
   </details>
-- [University of Melbourne Vulnerability Disclosure Program](https://bugcrowd.com/engagements/uni-melbourne-vdp) 🛡️
+- [University of Melbourne Vulnerability Disclosure Program](https://bugcrowd.com/engagements/uni-melbourne-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5779,7 +5785,7 @@
   - Platform-managed program
 
   </details>
-- [Upwork](https://bugcrowd.com/engagements/upwork) 💰
+- [Upwork](https://bugcrowd.com/engagements/upwork) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5790,7 +5796,7 @@
   - Platform-managed program
 
   </details>
-- [US Environmental Protection Agency Vulnerability Disclosure](https://bugcrowd.com/engagements/epa-vdp) 🛡️
+- [US Environmental Protection Agency Vulnerability Disclosure](https://bugcrowd.com/engagements/epa-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5803,7 +5809,7 @@
   - Platform-managed program
 
   </details>
-- [USAA](https://bugcrowd.com/engagements/usaa) 💰 🛡️ (partial)
+- [USAA](https://bugcrowd.com/engagements/usaa) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5815,7 +5821,7 @@
   - Platform-managed program
 
   </details>
-- [Vectors Bug Bounty](https://bugcrowd.com/engagements/vectors-marketplace) 💰 🛡️
+- [Vectors Bug Bounty](https://bugcrowd.com/engagements/vectors-marketplace) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5827,7 +5833,7 @@
   - Platform-managed program
 
   </details>
-- [Verisign Bug Bounty](https://bugcrowd.com/engagements/verisign) 💰 🛡️ (partial)
+- [Verisign Bug Bounty](https://bugcrowd.com/engagements/verisign) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5839,7 +5845,7 @@
   - Platform-managed program
 
   </details>
-- [Viator](https://bugcrowd.com/engagements/viator) 💰 🛡️ (partial)
+- [Viator](https://bugcrowd.com/engagements/viator) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5851,7 +5857,7 @@
   - Platform-managed program
 
   </details>
-- [Vico Marketplace Bug Bounty](https://bugcrowd.com/engagements/vicosoft) 💰
+- [Vico Marketplace Bug Bounty](https://bugcrowd.com/engagements/vicosoft) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5862,7 +5868,7 @@
   - Platform-managed program
 
   </details>
-- [Victoria's Secret Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/victoriassecret-vdp) 🛡️
+- [Victoria's Secret Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/victoriassecret-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5874,7 +5880,7 @@
   - Platform-managed program
 
   </details>
-- [Village Roadshow Vulnerability Disclosure Program](https://bugcrowd.com/engagements/village-roadshow-vdp-pro) 🛡️
+- [Village Roadshow Vulnerability Disclosure Program](https://bugcrowd.com/engagements/village-roadshow-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5887,7 +5893,7 @@
   - Platform-managed program
 
   </details>
-- [Vinted Bug Bounty](https://bugcrowd.com/engagements/vinted-uab-mbb) 💰 🛡️
+- [Vinted Bug Bounty](https://bugcrowd.com/engagements/vinted-uab-mbb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5899,7 +5905,7 @@
   - Platform-managed program
 
   </details>
-- [Virtru Vulnerability Disclosure Program](https://bugcrowd.com/engagements/virtru-vdp-pro) 🛡️ (partial)
+- [Virtru Vulnerability Disclosure Program](https://bugcrowd.com/engagements/virtru-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -5911,7 +5917,7 @@
   - Platform-managed program
 
   </details>
-- [Volkswagen](https://bugcrowd.com/engagements/volkswagen-og) 💰 🛡️
+- [Volkswagen](https://bugcrowd.com/engagements/volkswagen-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5924,7 +5930,7 @@
   - Platform-managed program
 
   </details>
-- [VR Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/vr-group-mbb-og1) 💰 🛡️
+- [VR Public Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/vr-group-mbb-og1) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5937,7 +5943,7 @@
   - Platform-managed program
 
   </details>
-- [Web.com Bug Bounty](https://bugcrowd.com/engagements/webdotcom) 💰 🛡️
+- [Web.com Bug Bounty](https://bugcrowd.com/engagements/webdotcom) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5949,7 +5955,7 @@
   - Platform-managed program
 
   </details>
-- [Webflow Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/webflow-vdp-pro) 🛡️
+- [Webflow Vulnerability Disclosure Pro Engagement](https://bugcrowd.com/engagements/webflow-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5961,7 +5967,7 @@
   - Platform-managed program
 
   </details>
-- [WestJet's Vulnerability Disclosure Program](https://bugcrowd.com/engagements/westjet-disclose) 🛡️
+- [WestJet's Vulnerability Disclosure Program](https://bugcrowd.com/engagements/westjet-disclose) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5973,7 +5979,7 @@
   - Platform-managed program
 
   </details>
-- [Westpac Banking Corporation Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/westpac-vdp-pro) 🛡️
+- [Westpac Banking Corporation Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/westpac-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5986,7 +5992,7 @@
   - Platform-managed program
 
   </details>
-- [weweave GmbH Marketplace Bug Bounty](https://bugcrowd.com/engagements/we-weave) 💰 🛡️
+- [weweave GmbH Marketplace Bug Bounty](https://bugcrowd.com/engagements/we-weave) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -5998,7 +6004,7 @@
   - Platform-managed program
 
   </details>
-- [Wise (ex-TransferWise)](https://bugcrowd.com/engagements/wise) 💰 🛡️
+- [Wise (ex-TransferWise)](https://bugcrowd.com/engagements/wise) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6010,7 +6016,7 @@
   - Platform-managed program
 
   </details>
-- [Wyze Bug Bounty](https://bugcrowd.com/engagements/wyze) 💰
+- [Wyze Bug Bounty](https://bugcrowd.com/engagements/wyze) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6021,7 +6027,7 @@
   - Platform-managed program
 
   </details>
-- [Xero Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/xero-vdp-pro) 🛡️ (partial)
+- [Xero Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/xero-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -6033,7 +6039,7 @@
   - Platform-managed program
 
   </details>
-- [Xfinity Home & xFi](https://bugcrowd.com/engagements/xfinity-home) 💰 🛡️
+- [Xfinity Home & xFi](https://bugcrowd.com/engagements/xfinity-home) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6045,7 +6051,7 @@
   - Platform-managed program
 
   </details>
-- [Xopero Software S.A. Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/xopero-software-marketplace) 💰 🛡️
+- [Xopero Software S.A. Marketplace Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/xopero-software-marketplace) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6057,7 +6063,7 @@
   - Platform-managed program
 
   </details>
-- [YNAB](https://bugcrowd.com/engagements/ynab) 💰 🛡️
+- [YNAB](https://bugcrowd.com/engagements/ynab) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6069,7 +6075,7 @@
   - Platform-managed program
 
   </details>
-- [Zaxbys Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/zaxbys-vdp-pro) 🛡️
+- [Zaxbys Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/zaxbys-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6081,7 +6087,7 @@
   - Platform-managed program
 
   </details>
-- [Zendesk Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/zendesk) 💰 🛡️
+- [Zendesk Managed Bug Bounty Engagement](https://bugcrowd.com/engagements/zendesk) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6093,7 +6099,7 @@
   - Platform-managed program
 
   </details>
-- [Ziff Davis Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ziffdavis-vdp-pro) 🛡️
+- [Ziff Davis Vulnerability Disclosure Program](https://bugcrowd.com/engagements/ziffdavis-vdp-pro) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6105,7 +6111,7 @@
   - Platform-managed program
 
   </details>
-- [Zola Managed Bug Bounty](https://bugcrowd.com/engagements/zola-mbb-og) 💰 🛡️
+- [Zola Managed Bug Bounty](https://bugcrowd.com/engagements/zola-mbb-og) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -6117,7 +6123,7 @@
   - Platform-managed program
 
   </details>
-- [Zoopla Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/houseful-zoopla-vdp) 🛡️ (partial)
+- [Zoopla Vulnerability Disclosure Engagement](https://bugcrowd.com/engagements/houseful-zoopla-vdp) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 

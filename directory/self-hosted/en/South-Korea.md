@@ -4,12 +4,18 @@
 
 **7 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (4)](#universities--institutions-4)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (1)
 
-- [KISA programs](http://www.kisa.or.kr/1020901) 💰 🔒 citizens only
+- [KISA programs](http://www.kisa.or.kr/1020901) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> citizens only
   <details>
   <summary>Additional information</summary>
 
@@ -24,7 +30,7 @@
 
 ## Companies & platforms (6)
 
-- [LG U+ Bug Bounty](https://bugbounty.lguplus.com/) 💰 🔒 Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public.
+- [LG U+ Bug Bounty](https://bugbounty.lguplus.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public.
   <details>
   <summary>Additional information</summary>
 
@@ -38,7 +44,7 @@
 
   </details>
 
-- [NAVER Bug Bounty](https://bugbounty.naver.com/) 💰 🏆 🔒 Participants must be 18 or older, be able to communicate in Korean or English, and not reside in sanctioned countries; employees and former employees with less than 2 years since departure are excluded.
+- [NAVER Bug Bounty](https://bugbounty.naver.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Participants must be 18 or older, be able to communicate in Korean or English, and not reside in sanctioned countries; employees and former employees with less than 2 years since departure are excluded.
   <details>
   <summary>Additional information</summary>
 
@@ -54,7 +60,7 @@
 
   </details>
 
-- [Naver Whale](http://bugbounty.whale.naver.com) 💰
+- [Naver Whale](http://bugbounty.whale.naver.com) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -77,7 +83,7 @@
 
   </details>
 
-- [Samsung SmartTV](https://samsungtvbounty.com/reportVulnerability) 💰
+- [Samsung SmartTV](https://samsungtvbounty.com/reportVulnerability) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -94,7 +100,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [SK Telecom Security Center](https://security.sktelecom.com/) 📩
+- [SK Telecom Security Center](https://security.sktelecom.com/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -108,7 +114,7 @@
 
 ## Universities & institutions (4)
 
-- [SKKU (Sungkyunkwan University) program](https://bugbounty.skku.edu/bugbounty/intro.do) 💰 🔒 SKKU students & staff only
+- [SKKU (Sungkyunkwan University) program](https://bugbounty.skku.edu/bugbounty/intro.do) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> SKKU students & staff only
   <details>
   <summary>Additional information</summary>
 
@@ -126,7 +132,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Pohang University of Science and Technology (POSTECH) - POSTECH-CERT](https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches) 📩
+- [Pohang University of Science and Technology (POSTECH) - POSTECH-CERT](https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -137,7 +143,7 @@
   - POSTECH's IT support team runs POSTECH-CERT and a public security-breach report page. It states that personal and system information collected in a report is used only for incident analysis and is not shared with third parties. Contact: hemos@postech.ac.kr, phone 054-279-2513. No safe harbour or reward is stated.
 
   </details>
-- [SNUCERT (Seoul National University)](https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/) 📩
+- [SNUCERT (Seoul National University)](https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -148,7 +154,7 @@
   - Seoul National University's Information Technology Center page lists snucert@snu.ac.kr as a security contact, and the same address appears on the SNUCERT subdomain. No public VDP policy or safe harbor statement was found.
 
   </details>
-- [Yonsei University Information Security Team](https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do) 📩
+- [Yonsei University Information Security Team](https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

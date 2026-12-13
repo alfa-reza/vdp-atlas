@@ -4,12 +4,18 @@
 
 **13 active VDPs/bounties** · **9 passive channels** · [National government (6)](#national-government-6) · [Companies & platforms (13)](#companies--platforms-13) · [Universities & institutions (3)](#universities--institutions-3)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (6)
 
-- [NVDP - National Vulnerability Disclosure Program (BCSI)](https://bcsi.gov.bd/nvdp/) 💰 🔒 invite-only
+- [NVDP - National Vulnerability Disclosure Program (BCSI)](https://bcsi.gov.bd/nvdp/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> invite-only
   <details>
   <summary>Additional information</summary>
 
@@ -26,7 +32,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [BGD e-GOV CIRT incident reporting](https://cirt.gov.bd/report-incident) 📩
+- [BGD e-GOV CIRT incident reporting](https://cirt.gov.bd/report-incident) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -36,7 +42,7 @@
   - Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published.
 
   </details>
-- [gems.gov.bd](https://gems.gov.bd/.well-known/security.txt) 📩
+- [gems.gov.bd](https://gems.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -45,7 +51,7 @@
   - Government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT.
 
   </details>
-- [land.gov.bd](https://land.gov.bd/.well-known/security.txt) 📩
+- [land.gov.bd](https://land.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -55,7 +61,7 @@
   - security.txt expired; ask first.
 
   </details>
-- [ldtax](https://ldtax.gov.bd/.well-known/security.txt) 📩
+- [ldtax](https://ldtax.gov.bd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -65,7 +71,7 @@
   - Land-tax service; developer Gmail contact; passive findings only; citizen data; extra care.
 
   </details>
-- [National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)](https://ncsa.gov.bd/) 📩
+- [National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)](https://ncsa.gov.bd/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -79,7 +85,7 @@
 
 ## Companies & platforms (13)
 
-- [AIHR BD](https://aihrbd.com/vulnerability-disclosure) 🛡️ 🏆 🏅
+- [AIHR BD](https://aihrbd.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -93,7 +99,7 @@
 
   </details>
 
-- [BangladeshExport.com](https://bangladeshexport.com/vdp) 🛡️ 🏆
+- [BangladeshExport.com](https://bangladeshexport.com/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -107,7 +113,7 @@
 
   </details>
 
-- [civic.bd Vulnerability Disclosure Policy](https://civic.bd/legal/vdp) 🛡️
+- [civic.bd Vulnerability Disclosure Policy](https://civic.bd/legal/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -121,7 +127,7 @@
 
   </details>
 
-- [GSMTEL Bangladesh](https://gsmtel.com.bd/) 🛡️
+- [GSMTEL Bangladesh](https://gsmtel.com.bd/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -136,7 +142,7 @@
 
   </details>
 
-- [MeetPure Bangladesh](https://meetpure.com.bd/security) 🛡️ 🏅
+- [MeetPure Bangladesh](https://meetpure.com.bd/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -152,7 +158,7 @@
 
   </details>
 
-- [Oi Technologies](https://oitech.com.bd/vulnerability-disclosure-program/) 🛡️ 🏆 🎁 📜 ✉️
+- [Oi Technologies](https://oitech.com.bd/vulnerability-disclosure-program/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -169,7 +175,7 @@
 
   </details>
 
-- [Pathao](https://pathao.com/np/bug-bounty/) 💰
+- [Pathao](https://pathao.com/np/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -181,7 +187,7 @@
 
   </details>
 
-- [ShopUp](https://shopup.com.bd/web/vulnerability-disclosure-policy) 🏆 🎁
+- [ShopUp](https://shopup.com.bd/web/vulnerability-disclosure-policy) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -195,7 +201,7 @@
 
   </details>
 
-- [SOHUB Connect (Solution Hub Technologies)](https://connect.sohub.com.bd/security) 🛡️ 🏅
+- [SOHUB Connect (Solution Hub Technologies)](https://connect.sohub.com.bd/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -211,7 +217,7 @@
 
   </details>
 
-- [Ucare](https://ucare.com.bd/) 📜
+- [Ucare](https://ucare.com.bd/) <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate">
   <details>
   <summary>Additional information</summary>
 
@@ -225,7 +231,7 @@
 
   </details>
 
-- [ZeroDay Test](https://www.zerodaytest.com/contact) 🛡️ 🏆
+- [ZeroDay Test](https://www.zerodaytest.com/contact) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -244,7 +250,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Grameenphone](https://www.grameenphone.com/.well-known/security.txt) 📩
+- [Grameenphone](https://www.grameenphone.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -255,7 +261,7 @@
   - RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.
 
   </details>
-- [SYSSOLUTION](https://syssolution.com.bd/) 📩
+- [SYSSOLUTION](https://syssolution.com.bd/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -270,7 +276,7 @@
 
 ## Universities & institutions (3)
 
-- [NUSAIFA IT](https://nusaifait.edu.bd/) 🛡️ 🏅
+- [NUSAIFA IT](https://nusaifait.edu.bd/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -291,7 +297,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bangladesh University](https://bu.edu.bd/) 📩
+- [Bangladesh University](https://bu.edu.bd/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -303,7 +309,7 @@
   - Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published.
 
   </details>
-- [North South University](https://northsouth.edu/.well-known/security.txt) 📩
+- [North South University](https://northsouth.edu/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

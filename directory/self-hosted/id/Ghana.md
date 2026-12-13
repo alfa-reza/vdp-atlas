@@ -4,8 +4,14 @@
 
 **0 VDP & bounty aktif** · **5 kontak pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Universitas & institusi (2)](#universitas--institusi-2)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (3)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CERT-GH Incident Reporting](https://www.csa.gov.gh/report) 📩
+- [CERT-GH Incident Reporting](https://www.csa.gov.gh/report) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -24,7 +30,7 @@
   - National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated.
 
   </details>
-- [National Information Technology Agency (NITA)](https://nita.gov.gh/) 📩
+- [National Information Technology Agency (NITA)](https://nita.gov.gh/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -37,7 +43,7 @@
   - Badan TIK pemerintah Ghana. security.txt (RFC 9116) miliknya mencantumkan info@nita.gov.gh sebagai kontak dan menunjuk ke Kebijakan Keamanan Informasi (ISMS yang selaras dengan ISO/IEC 27001). Halaman kebijakan tersebut tidak memuat pernyataan safe harbor.
 
   </details>
-- [NCA-CERT (National Communications Authority Computer Emergency Response Team)](https://nca-cert.org.gh/) 📩
+- [NCA-CERT (National Communications Authority Computer Emergency Response Team)](https://nca-cert.org.gh/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -55,7 +61,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [GARNET CSIRT (Ghanaian Academic and Research Network)](https://csirt.garnet.edu.gh/) 📩
+- [GARNET CSIRT (Ghanaian Academic and Research Network)](https://csirt.garnet.edu.gh/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -68,7 +74,7 @@
   - CSIRT jaringan riset dan pendidikan Ghana yang mengoordinasikan insiden keamanan di institusi anggota dan menerbitkan peringatan bertanda tangan. Laporan dikirim ke csirt@garnet.edu.gh; halaman kontak mencantumkan nomor telepon dan sidik jari PGP. Untuk cacat pada sistem GARNET sendiri, peneliti diminta tidak melangkah lebih jauh dari yang diperlukan untuk menunjukkan masalah. Tidak ada safe harbor atau hadiah yang dinyatakan.
 
   </details>
-- [KNUST CSIRT](https://istad.knust.edu.gh/csirt/) 📩
+- [KNUST CSIRT](https://istad.knust.edu.gh/csirt/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

@@ -12,14 +12,38 @@ import re
 
 from dataset import clean_display_name, clean_note_prose, is_uninformative, present_list, present_str
 
+# Lucide icon name -> localized alt text. Icons are local SVG files under
+# assets/icons/ (ISC license, see notice/README.md), referenced as
+# <img> tags because GitHub strips inline <svg> from Markdown.
+ICON_ALT = {
+    "banknote": ("monetary bounty", "bounty berbayar"),
+    "shield": ("safe harbor", "safe harbor"),
+    "shield-check": ("safe harbor", "safe harbor"),
+    "trophy": ("Hall of Fame", "Hall of Fame"),
+    "certificate": ("certificate", "sertifikat"),
+    "mail": ("appreciation letter", "surat apresiasi"),
+    "gift": ("swag", "suvenir"),
+    "medal": ("public credit", "kredit publik"),
+    "file-badge": ("CVE credit", "kredit CVE"),
+    "chart-column": ("leaderboard", "papan peringkat"),
+    "lock": ("restricted", "terbatas"),
+    "inbox": ("passive reporting only", "pelaporan pasif saja"),
+}
+
+
+def icon(name: str, lang: str = "en", base: str = "") -> str:
+    alt = ICON_ALT.get(name, ("", ""))[1 if lang == "id" else 0]
+    return f'<img src="{base}assets/icons/{name}.svg" width="14" height="14" alt="{alt}">'
+
+
 RECOGNITION_ICONS = {
-    "hall_of_fame": "🏆",
-    "certificate": "📜",
-    "letter": "✉️",
-    "swag": "🎁",
-    "thanks": "🏅",
-    "cve": "📌",
-    "leaderboard": "📊",
+    "hall_of_fame": "trophy",
+    "certificate": "certificate",
+    "letter": "mail",
+    "swag": "gift",
+    "thanks": "medal",
+    "cve": "file-badge",
+    "leaderboard": "chart-column",
 }
 RECOGNITION_LABEL = {
     "en": {"hall_of_fame": "Hall of Fame", "thanks": "Thank-you credit", "letter": "Appreciation letter",
@@ -56,14 +80,38 @@ def link(name, url) -> str:
     return f"[{label}]({safe_url(url)})" if url else f"**{label}**"
 
 
-def legend(lang: str = "en") -> str:
+def legend(lang: str = "en", icon_base: str = "") -> str:
     if lang == "id":
-        return ("> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · "
-                "🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja\n"
-                "> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*")
-    return ("> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · "
-            "🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only\n"
-            "> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*")
+        title = "Legenda ikon"
+        items = [
+            ("banknote", "Bounty berbayar"), ("shield", "*Safe harbor* tertulis"),
+            ("trophy", "Hall of Fame"), ("certificate", "Sertifikat"),
+            ("medal", "Kredit publik"), ("mail", "Surat apresiasi"),
+            ("gift", "Suvenir"), ("lock", "Terbatas/khusus undangan"),
+            ("inbox", "Pasif saja"),
+        ]
+        note = "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*"
+    else:
+        title = "Icon legend"
+        items = [
+            ("banknote", "Monetary bounty"), ("shield", "Safe harbor (as stated)"),
+            ("trophy", "Hall of Fame"), ("certificate", "Certificate"),
+            ("medal", "Public credit"), ("mail", "Appreciation letter"),
+            ("gift", "Swag"), ("lock", "Restricted / invite-only"),
+            ("inbox", "Passive only"),
+        ]
+        note = "*Absence of an icon does not prove a feature is unavailable; always check the official policy.*"
+    row = " · ".join(f"{icon(name, lang, icon_base)} {label}" for name, label in items)
+    return "\n".join([
+        "<details>",
+        f"<summary><strong>{title}</strong></summary>",
+        "",
+        row,
+        "",
+        note,
+        "",
+        "</details>",
+    ])
 
 
 def _details_block(detail_lines: list[str], lang: str, indent: str = "  ") -> list[str]:
@@ -97,7 +145,7 @@ def _reward_amount_text(e: dict) -> str:
     return ""
 
 
-def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str) -> str:
+def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
     is_id = lang == "id"
     dname = clean_display_name(p["name"], country_en, is_global)
     url = present_str(p.get("official_url"))
@@ -106,25 +154,25 @@ def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str) -> s
     icons: list[str] = []
     suffix_bits: list[str] = []
     if p.get("program_type") == "passive":
-        icons.append("📩")
+        icons.append("inbox")
     if p.get("reward") == "paid":
-        icons.append("💰")
+        icons.append("banknote")
     sh = present_str(p.get("safe_harbor"))
     if sh == "explicit":
-        icons.append("🛡️")
+        icons.append("shield-check")
     elif sh == "partial":
-        icons.append("🛡️")
+        icons.append("shield")
         suffix_bits.append("(partial)" if not is_id else "(parsial)")
     for rec in present_list(p.get("recognition")):
         if rec in RECOGNITION_ICONS:
             icons.append(RECOGNITION_ICONS[rec])
     if p.get("reward") == "token":
-        icons.append("🎁")
+        icons.append("gift")
 
     icons = _dedup_icons(icons)
     parts = [headline]
     if icons:
-        parts.append(" ".join(icons))
+        parts.append(" ".join(icon(name, lang, icon_base) for name in icons))
     if suffix_bits:
         parts.append(" ".join(suffix_bits))
 
@@ -134,7 +182,7 @@ def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str) -> s
     if isinstance(restr, dict):
         restr_text = present_str(restr.get(lang) or restr.get("en"))
     if restr_text:
-        parts.append(f"🔒 {esc_text(restr_text)}")
+        parts.append(f"{icon('lock', lang, icon_base)} {esc_text(restr_text)}")
 
     lines = ["- " + " ".join(parts)]
 
@@ -189,30 +237,30 @@ def render_self_entry(p: dict, country_en: str, is_global: bool, lang: str) -> s
 
 
 # Backwards-compatible names (older imports/tests may reference them).
-def format_active_card(p: dict, country_en: str, is_global: bool, lang: str) -> str:
-    return render_self_entry(p, country_en, is_global, lang)
+def format_active_card(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
+    return render_self_entry(p, country_en, is_global, lang, icon_base)
 
 
-def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str) -> str:
-    return render_self_entry(p, country_en, is_global, lang)
+def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
+    return render_self_entry(p, country_en, is_global, lang, icon_base)
 
 
-def render_hosted_entry(e: dict) -> str:
+def render_hosted_entry(e: dict, icon_base: str = "") -> str:
     headline = link(e.get("name", ""), e.get("program_url"))
     icons: list[str] = []
     if e.get("offers_bounties") is True:
-        icons.append("💰")
+        icons.append("banknote")
     sh = present_str(e.get("safe_harbor"))
     suffix: list[str] = []
     if sh in ("stated", "partial"):
-        icons.append("🛡️")
+        icons.append("shield")
     state = present_str(e.get("submission_state"))
     state_text = STATE_LABEL_EN.get(state, "")
     if state == "invite_only":
-        icons.append("🔒")
+        icons.append("lock")
     parts = [headline]
     if _dedup_icons(icons):
-        parts.append(" ".join(_dedup_icons(icons)))
+        parts.append(" ".join(icon(name, "en", icon_base) for name in _dedup_icons(icons)))
     if sh == "partial":
         parts.append("(partial)")
     if state_text:

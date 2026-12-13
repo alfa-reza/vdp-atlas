@@ -5,10 +5,16 @@
 > [!NOTE]
 > **4 public programs** synced from Secuna (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
 
-- [Coins.ph Bug Bounty](https://platform.secuna.io/programs/2e0268bb-33c6-4fca-968c-06eec165e372) 💰 🛡️
+<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
+
+- [Coins.ph Bug Bounty](https://platform.secuna.io/programs/2e0268bb-33c6-4fca-968c-06eec165e372) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -19,7 +25,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [FormAssembly](https://platform.secuna.io/programs/012de047-cf7b-4cea-8ba2-04bcd3e3139c) 🛡️
+- [FormAssembly](https://platform.secuna.io/programs/012de047-cf7b-4cea-8ba2-04bcd3e3139c) <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -30,7 +36,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [New WC Website VDP](https://platform.secuna.io/programs/58212c24-ad8f-4132-bb80-00a991df7537) 🔒 (invite-only)
+- [New WC Website VDP](https://platform.secuna.io/programs/58212c24-ad8f-4132-bb80-00a991df7537) <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> (invite-only)
   <details>
   <summary>Additional information</summary>
 
@@ -40,7 +46,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Secuna](https://platform.secuna.io/programs/12bb3f0e-4ab2-418e-873e-ea479ebf51f1) 💰 🔒 (invite-only)
+- [Secuna](https://platform.secuna.io/programs/12bb3f0e-4ab2-418e-873e-ea479ebf51f1) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> (invite-only)
   <details>
   <summary>Additional information</summary>
 

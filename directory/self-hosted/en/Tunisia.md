@@ -4,8 +4,14 @@
 
 **6 active VDPs/bounties** · **8 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (1)](#universities--institutions-1)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) 📩
+- [tunCERT / ANCS](https://www.ancs.tn/fr/tuncert) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -25,7 +31,7 @@
   - incident@ancs.tn / assistance@ancs.tn; passive findings only.
 
   </details>
-- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) 📩
+- [Tunisian FinancialCERT (CERT Bancaire)](https://www.financialcert.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -40,7 +46,7 @@
 
 ## Companies & platforms (11)
 
-- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) 🛡️
+- [Idaraty Vulnerability Disclosure Program](https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -53,7 +59,7 @@
 
   </details>
 
-- [ITBerg](https://itberg.tn/) 🛡️ 🏅
+- [ITBerg](https://itberg.tn/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -70,7 +76,7 @@
 
   </details>
 
-- [MYNTHISM](https://mynthism.vercel.app/security) 🛡️ 🏅
+- [MYNTHISM](https://mynthism.vercel.app/security) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -95,7 +101,7 @@
 
   </details>
 
-- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) 🛡️ 🏅
+- [Saraf.tn](https://www.saraf.tn/en/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -109,7 +115,7 @@
 
   </details>
 
-- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) 🛡️ 🏅
+- [TuniCyberLabs Responsible Disclosure](https://tunicyberlabs.com/ar/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -128,7 +134,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) 📩
+- [CERT-Bourse (Bourse de Tunis / BVMT)](https://www.cert-bourse.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -141,7 +147,7 @@
   - Computer security incident response team of the Tunis Stock Exchange (BVMT). It publishes incident coordination contacts, a PGP key and an RFC 2350 description; the displayed email is cert@bvmt.com.tn, with cert@bourse.tn as alias. No safe harbor or reward terms are published.
 
   </details>
-- [go2.tn](https://www.go2.tn/security) 📩
+- [go2.tn](https://www.go2.tn/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -151,7 +157,7 @@
   - Contact form only, no direct security email found; URL-shortener surface (open-redirect abuse, link IDOR, preview SSRF)
 
   </details>
-- [IID (International Information Developments)](https://www.iid.tn/) 📩
+- [IID (International Information Developments)](https://www.iid.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -163,7 +169,7 @@
   - Tunisian technology subsidiary of Euro-Information (Crédit Mutuel group). It publishes a vulnerability disclosure policy with a dedicated declaration form handled by the CERT CM-EI. The policy states that no remuneration is provided and that vulnerabilities will not be published.
 
   </details>
-- [JORTIA](https://jortia.tn/cgu) 📩
+- [JORTIA](https://jortia.tn/cgu) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +179,7 @@
   - Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing.
 
   </details>
-- [Keystone (CSIRT.TN)](https://csirt.tn/) 📩
+- [Keystone (CSIRT.TN)](https://csirt.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -192,7 +198,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) 📩
+- [Université Virtuelle de Tunis](https://www.uvt.rnu.tn/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

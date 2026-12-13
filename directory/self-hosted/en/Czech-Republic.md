@@ -4,12 +4,18 @@
 
 **8 active VDPs/bounties** · **11 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (12)](#companies--platforms-12) · [Universities & institutions (4)](#universities--institutions-4)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
-- [NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost](https://nukib.gov.cz/) 🛡️ 🔒 The CVD policy's testing authorization covers the nukib.gov.cz website; vulnerabilities in other systems can be reported to the national CVD coordinator.
+- [NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost](https://nukib.gov.cz/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The CVD policy's testing authorization covers the nukib.gov.cz website; vulnerabilities in other systems can be reported to the national CVD coordinator.
   <details>
   <summary>Additional information</summary>
 
@@ -30,7 +36,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NPI / mojeedu (National Pedagogical Institute of the Czech Republic)](https://www.npi.cz/.well-known/security.txt) 📩
+- [NPI / mojeedu (National Pedagogical Institute of the Czech Republic)](https://www.npi.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -49,7 +55,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Statutární město Brno](https://www.brno.cz/.well-known/security.txt) 📩
+- [Statutární město Brno](https://www.brno.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -85,7 +91,7 @@
 
   </details>
 
-- [Kiwi.com](https://www.kiwi.com/.well-known/security.txt) 💰
+- [Kiwi.com](https://www.kiwi.com/.well-known/security.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -97,7 +103,7 @@
 
   </details>
 
-- [Raiffeisenbank a.s. (Czech Republic)](https://www.rb.cz/) 🛡️ 🏅 🔒 Testing is limited to the bank's own mobile applications and their APIs; third-party and cloud systems are out of scope.
+- [Raiffeisenbank a.s. (Czech Republic)](https://www.rb.cz/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Testing is limited to the bank's own mobile applications and their APIs; third-party and cloud systems are out of scope.
   <details>
   <summary>Additional information</summary>
 
@@ -114,7 +120,7 @@
 
   </details>
 
-- [Seznam.cz](https://www.seznam.cz/.well-known/security-policy.html) 🛡️ 🏅 🏆
+- [Seznam.cz](https://www.seznam.cz/.well-known/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -132,7 +138,7 @@
 
   </details>
 
-- [T-Mobile Czech Republic](https://www.t-mobile.cz/bug-bounty) 💰 🏆
+- [T-Mobile Czech Republic](https://www.t-mobile.cz/bug-bounty) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -145,7 +151,7 @@
 
   </details>
 
-- [Václav Havel Airport Prague / Letiště Praha](https://www.prg.aero/en/vulnerability-disclosure-policy) 🛡️ 🏆 (partial)
+- [Václav Havel Airport Prague / Letiště Praha](https://www.prg.aero/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -163,7 +169,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CESNET](https://csirt.cesnet.cz/en/vulnerability_report) 📩
+- [CESNET](https://csirt.cesnet.cz/en/vulnerability_report) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +179,7 @@
   - CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure.
 
   </details>
-- [CSIRT.CZ / Národní CSIRT České republiky](https://csirt.cz/) 📩
+- [CSIRT.CZ / Národní CSIRT České republiky](https://csirt.cz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -186,7 +192,7 @@
   - National CSIRT of the Czech Republic, operated by CZ.NIC. It accepts incident reports from the public and unregulated entities through a public form and publishes a security.txt (contact abuse@nic.cz)
 
   </details>
-- [Komerční banka](https://www.kb.cz/) 📩
+- [Komerční banka](https://www.kb.cz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -198,7 +204,7 @@
   - security.txt only (Contact itsoc@kb.cz, Expires 2030-12-31) with no policy link; recorded as a passive channel to the bank's IT security operations centre.
 
   </details>
-- [O2 Czech Republic CERT](https://www.o2.cz/soukromi/cert) 📩
+- [O2 Czech Republic CERT](https://www.o2.cz/soukromi/cert) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -211,7 +217,7 @@
   - Telecom operator's CERT, accredited by Trusted Introducer since 2013. Incident reports go to abuse@o2.cz, routing issues to router@o2.cz and other security communication to cert@o2.cz (PGP supported); an RFC 2350 team description is published. The separate O2 bug bounty runs on HackerOne and is not listed here.
 
   </details>
-- [Česká spořitelna](https://www.csas.cz/) 📩
+- [Česká spořitelna](https://www.csas.cz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -231,7 +237,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Charles University Prague](https://cuni.cz/.well-known/security.txt) 📩 🏅
+- [Charles University Prague](https://cuni.cz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -243,7 +249,7 @@
   - Researcher recognition evidenced (security.txt program); ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; official policy page unverified.
 
   </details>
-- [Masaryk University](https://it.muni.cz/en/services/security-incidents-reporting) 📩
+- [Masaryk University](https://it.muni.cz/en/services/security-incidents-reporting) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -254,7 +260,7 @@
   - Practically community-limited; confirm foreign eligibility.
 
   </details>
-- [Technická univerzita v Liberci](https://www.tul.cz/) 📩
+- [Technická univerzita v Liberci](https://www.tul.cz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -265,7 +271,7 @@
   - Channels: email, security_txt
 
   </details>
-- [Západočeská univerzita v Plzni](https://zcu.cz/) 📩
+- [Západočeská univerzita v Plzni](https://zcu.cz/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

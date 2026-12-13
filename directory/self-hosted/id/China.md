@@ -4,8 +4,14 @@
 
 **5 VDP & bounty aktif** · **4 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (3)](#universitas--institusi-3)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)](https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm) 📩
+- [CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)](https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -33,7 +39,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CNCERT Guangdong Branch (广东分中心)](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) 📩
+- [CNCERT Guangdong Branch (广东分中心)](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -46,7 +52,7 @@
 
 ## Perusahaan & platform (4)
 
-- [Meituan](https://security.meituan.com/) 💰 🏆 📊
+- [Meituan](https://security.meituan.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="papan peringkat">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -59,7 +65,7 @@
 
   </details>
 
-- [OPPO](https://security.oppo.com/en/) 💰 🏆
+- [OPPO](https://security.oppo.com/en/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -72,7 +78,7 @@
 
   </details>
 
-- [UnionPay](https://security.unionpay.com/) 💰
+- [UnionPay](https://security.unionpay.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -84,7 +90,7 @@
 
   </details>
 
-- [vivo](https://security.vivo.com.cn/#/home) 💰
+- [vivo](https://security.vivo.com.cn/#/home) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -98,7 +104,7 @@
 
 ## Universitas & institusi (3)
 
-- [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/) 📊 🎁
+- [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/) <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="papan peringkat"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -119,7 +125,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Fudan University](https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm) 📩 🏅
+- [Fudan University](https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -131,7 +137,7 @@
   - Pemberitahuan kantor TI Fudan menerima laporan tentang sistem informasi Fudan dari dosen, mahasiswa, atau pihak mana pun melalui telepon (021-65643555) atau email. Pihaknya berjanji memverifikasi laporan, menindaklanjuti perbaikan, serta berterima kasih dan memberi penghargaan kepada pelapor yang valid. Tidak ada pernyataan otorisasi pengujian maupun safe harbour.
 
   </details>
-- [Xi'an University of Posts and Telecommunications (XUPT)](https://xxzx.xupt.edu.cn/info/1088/1827.htm) 📩 🔒 Layanan ini hanya menyasar unit kampus, dosen, dan mahasiswa: "服务对象：校内单位、教职工、学生".
+- [Xi'an University of Posts and Telecommunications (XUPT)](https://xxzx.xupt.edu.cn/info/1088/1827.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Layanan ini hanya menyasar unit kampus, dosen, dan mahasiswa: "服务对象：校内单位、教职工、学生".
   <details>
   <summary>Informasi tambahan</summary>
 

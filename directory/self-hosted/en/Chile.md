@@ -4,8 +4,14 @@
 
 **3 active VDPs/bounties** · **6 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (4)](#universities--institutions-4)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ANCI](https://anci.gob.cl/noticias/obligacion-de-reportar/) 📩 🔒 local eligibility restrictions (see notes)
+- [ANCI](https://anci.gob.cl/noticias/obligacion-de-reportar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> local eligibility restrictions (see notes)
   <details>
   <summary>Additional information</summary>
 
@@ -32,7 +38,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Ilustre Municipalidad de Rancagua: Ciberseguridad](https://munirancagua.gob.cl/ciberseguridad) 📩
+- [Ilustre Municipalidad de Rancagua: Ciberseguridad](https://munirancagua.gob.cl/ciberseguridad) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -46,7 +52,7 @@
 
 ## Companies & platforms (3)
 
-- [Astrum Company](https://www.astrum.company/legal/seguridad/) 🛡️ 🏅
+- [Astrum Company](https://www.astrum.company/legal/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -61,7 +67,7 @@
 
   </details>
 
-- [Fintual](https://fintual.com/security-policy.txt) 💰 🛡️
+- [Fintual](https://fintual.com/security-policy.txt) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -76,7 +82,7 @@
 
   </details>
 
-- [KeepTap / Sintelio](https://keeptap.cl/legal/seguridad) 🏅
+- [KeepTap / Sintelio](https://keeptap.cl/legal/seguridad) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -95,7 +101,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Pontificia Universidad Católica de Chile (UC)](https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/) 📩 🔒 Reports are filed through the UC service desk with a UC account and the channel is aimed at the university community (students, academics, staff and third parties).
+- [Pontificia Universidad Católica de Chile (UC)](https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Reports are filed through the UC service desk with a UC account and the channel is aimed at the university community (students, academics, staff and third parties).
   <details>
   <summary>Additional information</summary>
 
@@ -107,7 +113,7 @@
   - The Pontificia Universidad Católica de Chile documents how to report security incidents and vulnerabilities affecting its systems and information. Intake is the Mesa de Servicios portal, reachable by web or phone, and requires a UC account. No testing authorization or reward is stated.
 
   </details>
-- [Universidad Adolfo Ibáñez (IDE CIT): security.txt](https://ide.cit.uai.cl/.well-known/security.txt) 📩
+- [Universidad Adolfo Ibáñez (IDE CIT): security.txt](https://ide.cit.uai.cl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -117,7 +123,7 @@
   - Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel.
 
   </details>
-- [Universidad de Chile](https://vti.uchile.cl/incidentes/) 📩
+- [Universidad de Chile](https://vti.uchile.cl/incidentes/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -127,7 +133,7 @@
   - Open to international researchers. Report form open to anyone; permission first.
 
   </details>
-- [Universidad San Sebastián](https://www.uss.cl/) 📩
+- [Universidad San Sebastián](https://www.uss.cl/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

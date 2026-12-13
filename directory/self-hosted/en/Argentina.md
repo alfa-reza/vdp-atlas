@@ -4,8 +4,14 @@
 
 **6 active VDPs/bounties** · **16 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (6)](#subnational-governments-6) · [Companies & platforms (9)](#companies--platforms-9) · [Universities & institutions (5)](#universities--institutions-5)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form](https://servicioscf.arca.gob.ar/vdp/) 📩
+- [ARCA (Agencia de Recaudación y Control Aduanero): Vulnerability Disclosure Form](https://servicioscf.arca.gob.ar/vdp/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -24,7 +30,7 @@
   - Minimal intake. The page only offers a vulnerability report form for ARCA services; anonymous reports are possible with an alias and an email. No scope, safe harbor, disclosure timeline or recognition is published. Treat as a notification channel, not an authorized testing program.
 
   </details>
-- [CERT.ar](https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente) 📩
+- [CERT.ar](https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -37,7 +43,7 @@
 
 ## Subnational governments (6)
 
-- [OsTigerLab](https://ostigerlab.com/seguridad.php) 📜 🏆 ✉️ 🏅
+- [OsTigerLab](https://ostigerlab.com/seguridad.php) <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -55,7 +61,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [BA-CSIRT CABA](https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos) 📩
+- [BA-CSIRT CABA](https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -66,7 +72,7 @@
   - Permission-first channel; passive findings only.
 
   </details>
-- [CSIRT-NQN Neuquén](https://csirt-nqn.neuquen.gov.ar/) 📩
+- [CSIRT-NQN Neuquén](https://csirt-nqn.neuquen.gov.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -76,7 +82,7 @@
   - Incident form oriented to provincial agencies; permission-first channel.
 
   </details>
-- [CSIRT-PBA Buenos Aires Province](https://www.ciberseguridad.gba.gob.ar/) 📩
+- [CSIRT-PBA Buenos Aires Province](https://www.ciberseguridad.gba.gob.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -86,7 +92,7 @@
   - Portal content unverified (429); permission-first channel.
 
   </details>
-- [Entre Ríos - Dirección General de Informática](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) 📩
+- [Entre Ríos - Dirección General de Informática](https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -96,7 +102,7 @@
   - Provincial, internally oriented; permission-first.
 
   </details>
-- [Mendoza Province](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) 📩
+- [Mendoza Province](https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -108,7 +114,7 @@
 
 ## Companies & platforms (9)
 
-- [Cobratia](https://cobratia.com/seguridad/) 🛡️ ✉️
+- [Cobratia](https://cobratia.com/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -122,7 +128,7 @@
 
   </details>
 
-- [InvGate](https://www.invgate.com/vulnerability-disclosure) 🛡️ 🏅
+- [InvGate](https://www.invgate.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -136,7 +142,7 @@
 
   </details>
 
-- [RENOVA SA (Grupo Viterra)](https://renova.com.ar/) 🛡️ 🏅
+- [RENOVA SA (Grupo Viterra)](https://renova.com.ar/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -151,7 +157,7 @@
 
   </details>
 
-- [Tech del Fuego](https://www.techdelfuego.com/legal/divulgacion/) 🏅
+- [Tech del Fuego](https://www.techdelfuego.com/legal/divulgacion/) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -181,7 +187,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Boldt / B-Gaming](https://www.boldt.com.ar/category/uncategorised/) 📩
+- [Boldt / B-Gaming](https://www.boldt.com.ar/category/uncategorised/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -190,7 +196,7 @@
   - ⚠️ Testing prohibited; passive/incidental findings only. Passive findings only: vulnerability scanning explicitly out of scope, explicitly no economic reward; provincial lottery-systems operator; do not test actively.
 
   </details>
-- [CSIRT Córdoba](https://csirtcordoba.ar/) 📩
+- [CSIRT Córdoba](https://csirtcordoba.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -200,7 +206,7 @@
   - Public email not found; permission-first channel.
 
   </details>
-- [Flybondi](https://flybondi.com) 📩
+- [Flybondi](https://flybondi.com) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -212,7 +218,7 @@
   - Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live.
 
   </details>
-- [Lemon Cash](https://lemon.me) 📩
+- [Lemon Cash](https://lemon.me) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -232,7 +238,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERTUNLP (Universidad Nacional de La Plata): CSIRT](https://www.cert.unlp.edu.ar/) 📩
+- [CERTUNLP (Universidad Nacional de La Plata): CSIRT](https://www.cert.unlp.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -242,7 +248,7 @@
   - University CSIRT for unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). It accepts reports of vulnerabilities in software and protocols from anyone who believes they detected an incident. No VDP terms, scope authorization or safe harbor are published; this is a passive incident channel.
 
   </details>
-- [Ciberseguridad UNCo (Universidad Nacional del Comahue)](https://ciberseguridad.uncoma.edu.ar/) 📩
+- [Ciberseguridad UNCo (Universidad Nacional del Comahue)](https://ciberseguridad.uncoma.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -254,7 +260,7 @@
   - Cybersecurity area of the Universidad Nacional del Comahue. The site publishes security advisories and asks that computer incidents be reported to ciberseguridad@central.uncoma.edu.ar or by phone at +54 9299 4490317. No safe harbor, reward or recognition is stated.
 
   </details>
-- [CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)](https://riu.edu.ar/csirt-ciberseguridad/) 📩
+- [CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)](https://riu.edu.ar/csirt-ciberseguridad/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -265,7 +271,7 @@
   - CSIRT of ARIU, the association that runs the EDU.AR domain and interconnects Argentine national universities. The CSIRT page says its target community is the education system using EDU.AR domains, national universities and organisations on AS4270; incident reports are filed through an access-request form on the reporte-incidente page. An RFC 2350 profile is linked. No safe harbor or reward is stated.
 
   </details>
-- [CSIRT UNC (Universidad Nacional de Córdoba)](https://csirt.unc.edu.ar/) 📩
+- [CSIRT UNC (Universidad Nacional de Córdoba)](https://csirt.unc.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -276,7 +282,7 @@
   - CSIRT of the Universidad Nacional de Córdoba. Its reporting page says anyone who believes they detected a cybersecurity incident linked to a UNC IT service can report it by email to incidentes@csirt.unc.edu.ar. No safe harbor, reward or recognition is stated.
 
   </details>
-- [Universidad de San Andrés](https://www.udesa.edu.ar/) 📩
+- [Universidad de San Andrés](https://www.udesa.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

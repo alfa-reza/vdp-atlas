@@ -4,12 +4,18 @@
 
 **4 VDP & bounty aktif** · **50 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (42)](#pemerintah-daerah-42) · [Perusahaan & platform (5)](#perusahaan--platform-5) · [Universitas & institusi (5)](#universitas--institusi-5)
 
-> 💰 Bounty berbayar · 🛡️ *Safe harbor* tertulis · 🏆 Hall of Fame · 📜 Sertifikat · 🏅 Kredit publik · ✉️ Surat apresiasi · 🎁 Suvenir · 🔒 Terbatas/khusus undangan · 📩 Pasif saja
-> *Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="bounty berbayar"> Bounty berbayar · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> *Safe harbor* tertulis · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="sertifikat"> Sertifikat · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> Kredit publik · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="surat apresiasi"> Surat apresiasi · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir"> Suvenir · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Terbatas/khusus undangan · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> Pasif saja
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
-- [IPA/JPCERT/CC Early Warning Partnership](https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html) 🏅 🔒 scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp
+- [IPA/JPCERT/CC Early Warning Partnership](https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="kredit publik"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> scope terbatas pada produk/perangkat lunak yang dipakai luas di Jepang dan aplikasi web berbahasa Jepang/.jp
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -26,7 +32,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [JPCERT/CC Vulnerability Coordination](https://www.jpcert.or.jp/english/vh/guidelines.html) 📩
+- [JPCERT/CC Vulnerability Coordination](https://www.jpcert.or.jp/english/vh/guidelines.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -47,7 +53,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Atsugi City CSIRT](https://www.city.atsugi.kanagawa.jp/soshiki/johoseisakuka/14/35550.html) 📩
+- [Atsugi City CSIRT](https://www.city.atsugi.kanagawa.jp/soshiki/johoseisakuka/14/35550.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -57,7 +63,7 @@
   - PoC di Divisi Promosi DX Pemerintah Kota Atsugi; kontak melalui telepon, faks, atau formulir email.
 
   </details>
-- [Ayase City CSIRT](https://www.city.ayase.kanagawa.jp/soshiki/johoseisakuka/johoka/23847.html) 📩
+- [Ayase City CSIRT](https://www.city.ayase.kanagawa.jp/soshiki/johoseisakuka/johoka/23847.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -68,7 +74,7 @@
   - PoC yang dijalankan oleh CSIRT Pemerintah Kota Ayase; kontak melalui email, faks, atau telepon pada hari kerja.
 
   </details>
-- [Choshi City CSIRT](https://www.city.choshi.chiba.jp/kurashi/PoC.html) 📩
+- [Choshi City CSIRT](https://www.city.choshi.chiba.jp/kurashi/PoC.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -79,7 +85,7 @@
   - PoC di Kantor Kebijakan Informasi Pemerintah Kota Choshi; laporan melalui email, formulir online, atau telepon, dengan nomor darurat di luar jam kerja.
 
   </details>
-- [Fujimi City PoC](https://www.city.fujimi.saitama.jp/shisei/03sisaku/ictsuishin/FJM_PoC.html) 📩
+- [Fujimi City PoC](https://www.city.fujimi.saitama.jp/shisei/03sisaku/ictsuishin/FJM_PoC.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -89,7 +95,7 @@
   - PoC di Divisi Promosi TIK Pemerintah Kota Fujimi; kontak melalui telepon atau formulir email halaman pada hari kerja.
 
   </details>
-- [Fukagawa City CSIRT](https://www.city.fukagawa.lg.jp/cms/section/soumu/uo2pli0000017i6s.html) 📩
+- [Fukagawa City CSIRT](https://www.city.fukagawa.lg.jp/cms/section/soumu/uo2pli0000017i6s.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -99,7 +105,7 @@
   - PoC di Bagian Promosi Digital Pemerintah Kota Fukagawa; laporan melalui telepon atau faks pada hari kerja.
 
   </details>
-- [Funabashi City CSIRT](https://www.city.funabashi.lg.jp/shisei/jouhoukoukai/001/p075767.html) 📩
+- [Funabashi City CSIRT](https://www.city.funabashi.lg.jp/shisei/jouhoukoukai/001/p075767.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -110,7 +116,7 @@
   - PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Funabashi; laporan melalui email, formulir web, atau telepon pada jam kerja.
 
   </details>
-- [Hachinohe City PoC](https://www.city.hachinohe.aomori.jp/soshikikarasagasu/johosystemka/johokokai/1/2581.html) 📩
+- [Hachinohe City PoC](https://www.city.hachinohe.aomori.jp/soshikikarasagasu/johosystemka/johokokai/1/2581.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -120,7 +126,7 @@
   - PoC untuk insiden keamanan informasi pada sistem Pemerintah Kota Hachinohe; kontak melalui telepon, faks, atau formulir pertanyaan pada hari kerja.
 
   </details>
-- [Hakusan City CSIRT](https://www.city.hakusan.lg.jp/shisei/opendate/1010704.html) 📩
+- [Hakusan City CSIRT](https://www.city.hakusan.lg.jp/shisei/opendate/1010704.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -130,7 +136,7 @@
   - PoC untuk informasi insiden pada sistem Pemerintah Kota Hakusan; kontak melalui telepon atau formulir pertanyaan kota pada hari kerja.
 
   </details>
-- [Higashihiroshima City CSIRT](https://www.city.higashihiroshima.lg.jp/soshiki/somu/5_1/kanri/21966.html) 📩
+- [Higashihiroshima City CSIRT](https://www.city.higashihiroshima.lg.jp/soshiki/somu/5_1/kanri/21966.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -140,7 +146,7 @@
   - PoC yang dijalankan oleh CSIRT Pemerintah Kota Higashihiroshima untuk insiden pada sistem kota; kontak melalui telepon atau email pada hari kerja, dengan saluran darurat di luar jam kerja.
 
   </details>
-- [Hiratsuka City CSIRT](https://www.city.hiratsuka.kanagawa.jp/keikaku/page81_00014.html) 📩
+- [Hiratsuka City CSIRT](https://www.city.hiratsuka.kanagawa.jp/keikaku/page81_00014.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -151,7 +157,7 @@
   - PoC untuk informasi insiden pada sistem Pemerintah Kota Hiratsuka; laporan melalui email, faks, atau telepon pada hari kerja.
 
   </details>
-- [Hiroshima Kouiki Rengo](http://www.kouiki-hiroshima.jp/common/pdf/jyouhousekyurity-renrakusaki.pdf) 📩
+- [Hiroshima Kouiki Rengo](http://www.kouiki-hiroshima.jp/common/pdf/jyouhousekyurity-renrakusaki.pdf) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -160,7 +166,7 @@
   - Union municipal wilayah luas; temuan pasif saja.
 
   </details>
-- [Ichinoseki City CSIRT](https://www.city.ichinoseki.iwate.jp/archive/contents-190502) 📩
+- [Ichinoseki City CSIRT](https://www.city.ichinoseki.iwate.jp/archive/contents-190502) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -170,7 +176,7 @@
   - PoC di dalam CSIRT Pemerintah Kota Ichinoseki; laporan diterima melalui telepon, faks, atau formulir kota.
 
   </details>
-- [Kadoma City CSIRT](https://www.city.kadoma.osaka.jp/shisei/johoseisaku/29723.html) 📩
+- [Kadoma City CSIRT](https://www.city.kadoma.osaka.jp/shisei/johoseisaku/29723.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -180,7 +186,7 @@
   - Mengundang laporan publik dengan format laporan.
 
   </details>
-- [Kagoshima City CSIRT](https://www.city.kagoshima.lg.jp/soumu/soumu/jousys/poc.html) 📩
+- [Kagoshima City CSIRT](https://www.city.kagoshima.lg.jp/soumu/soumu/jousys/poc.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -190,7 +196,7 @@
   - Kanal PoC; temuan pasif saja.
 
   </details>
-- [Kagoshima Prefecture CSIRT](http://www.pref.kagoshima.jp/ac03/infra/info/security/policy.html) 📩
+- [Kagoshima Prefecture CSIRT](http://www.pref.kagoshima.jp/ac03/infra/info/security/policy.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -200,7 +206,7 @@
   - Kebijakan direvisi Mei 2026 + nomor darurat luar jam kerja.
 
   </details>
-- [Kakogawa City CSIRT](https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/jouhouseisakuka/jouhou_security/1469063200071.html) 📩
+- [Kakogawa City CSIRT](https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/jouhouseisakuka/jouhou_security/1469063200071.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -211,7 +217,7 @@
   - PoC untuk informasi insiden pada sistem Pemerintah Kota Kakogawa; laporan melalui formulir web kota, telepon, atau faks pada hari kerja.
 
   </details>
-- [Kasaoka City Digital Promotion Division](https://www.city.kasaoka.okayama.jp/soshiki/58/64862.html) 📩
+- [Kasaoka City Digital Promotion Division](https://www.city.kasaoka.okayama.jp/soshiki/58/64862.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -222,7 +228,7 @@
   - Titik kontak keamanan informasi Pemerintah Kota Kasaoka; laporan melalui email atau telepon pada hari kerja.
 
   </details>
-- [Kashiwa City](https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html) 📩
+- [Kashiwa City](https://www.city.kashiwa.lg.jp/shiseijoho/jouhoukoukai/security/index.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -232,7 +238,7 @@
   - Kebijakan keamanan + tautan PoC resmi; halaman detail PoC belum terverifikasi (429)
 
   </details>
-- [Kitami City CSIRT](https://www.city.kitami.lg.jp/administration/town/detail.php?content=11633) 📩
+- [Kitami City CSIRT](https://www.city.kitami.lg.jp/administration/town/detail.php?content=11633) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -242,7 +248,7 @@
   - PoC untuk informasi insiden pada sistem Pemerintah Kota Kitami; kontak melalui telepon atau formulir web pada hari kerja.
 
   </details>
-- [Kofu City CSIRT](https://www.city.kofu.yamanashi.jp/joho/shise/shisaku/shisekekaku/poc.html) 📩
+- [Kofu City CSIRT](https://www.city.kofu.yamanashi.jp/joho/shise/shisaku/shisekekaku/poc.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -253,7 +259,7 @@
   - PoC untuk informasi insiden pada sistem Pemerintah Kota Kofu; laporan melalui formulir kontak, telepon, atau faks pada hari kerja.
 
   </details>
-- [Memuro Town CSIRT](https://www.memuro.net/administration/soshiki/soumu/security_PoC.html) 📩
+- [Memuro Town CSIRT](https://www.memuro.net/administration/soshiki/soumu/security_PoC.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -263,7 +269,7 @@
   - PoC di Divisi Urusan Umum Kota Memuro; laporan melalui telepon atau faks, termasuk malam hari dan hari libur.
 
   </details>
-- [Mobara City CSIRT](https://www.city.mobara.chiba.jp/0000008873.html) 📩
+- [Mobara City CSIRT](https://www.city.mobara.chiba.jp/0000008873.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -274,7 +280,7 @@
   - PoC di Divisi Urusan Umum Pemerintah Kota Mobara; laporan melalui email atau telepon pada hari kerja.
 
   </details>
-- [Morimachi CSIRT](https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/systemkanrigakari/1/6435.html) 📩
+- [Morimachi CSIRT](https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/somuka/systemkanrigakari/1/6435.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -284,7 +290,7 @@
   - PoC di Bagian Manajemen Sistem Kota Morimachi untuk informasi insiden pada sistem kota; kontak melalui telepon atau formulir pertanyaan.
 
   </details>
-- [Nagano City CSIRT](https://www.city.nagano.nagano.jp/n023500/contents/p006316.html) 📩
+- [Nagano City CSIRT](https://www.city.nagano.nagano.jp/n023500/contents/p006316.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -294,7 +300,7 @@
   - PoC untuk informasi insiden pada sistem Pemerintah Kota Nagano; kontak melalui telepon atau formulir pertanyaan, dengan saluran telepon darurat di luar jam kerja.
 
   </details>
-- [Naganuma Town CSIRT](https://www.maoi-net.jp/gyosei/IT/renrakusaki.html) 📩
+- [Naganuma Town CSIRT](https://www.maoi-net.jp/gyosei/IT/renrakusaki.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -305,7 +311,7 @@
   - PoC di Bagian Humas dan Informasi Kota Naganuma; email internet dan alamat LGWAN dipublikasikan, ditambah telepon dan faks.
 
   </details>
-- [Nagareyama City CSIRT (Chiba Prefecture)](https://www.city.nagareyama.chiba.jp/information/1008256/1008305/1018906.html) 📩
+- [Nagareyama City CSIRT (Chiba Prefecture)](https://www.city.nagareyama.chiba.jp/information/1008256/1008305/1018906.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -315,7 +321,7 @@
   - PoC kota yang dijalankan Nagareyama City CSIRT (Divisi Kebijakan Informasi dan Reformasi). Formulir kontak; telepon 04-7150-6078 (hari kerja 8:30-17:15) atau 04-7158-1111 (malam/hari libur); penerimaan 24/7. Menerima laporan gangguan, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 
   </details>
-- [Nagasaki Prefecture CSIRT](https://www.pref.nagasaki.jp/bunrui/shigoto-sangyo/johoka-it/security/security_csirt/) 📩
+- [Nagasaki Prefecture CSIRT](https://www.pref.nagasaki.jp/bunrui/shigoto-sangyo/johoka-it/security/security_csirt/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -325,7 +331,7 @@
   - CSIRT prefektur sebagai PoC untuk laporan insiden dan triase. Dokumen pernyataan aktivitas CSIRT diterbitkan dalam bentuk PDF. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah. Belum ada entri Prefektur Nagasaki di direktori (hanya prefektur Kagoshima, Tottori, Tokushima, dan Saitama)
 
   </details>
-- [Nagoya City CSIRT](https://www.city.nagoya.jp/shisei/keikaku/1009809/1009817.html) 📩
+- [Nagoya City CSIRT](https://www.city.nagoya.jp/shisei/keikaku/1009809/1009817.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -336,7 +342,7 @@
   - Point of Contact publik untuk insiden keamanan informasi pada sistem Pemerintah Kota Nagoya; laporan diterima melalui telepon atau email pada hari kerja.
 
   </details>
-- [Obihiro City CSIRT](https://www.city.obihiro.hokkaido.jp/shisei/seisaku/toshi/1023233.html) 📩
+- [Obihiro City CSIRT](https://www.city.obihiro.hokkaido.jp/shisei/seisaku/toshi/1023233.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -347,7 +353,7 @@
   - PoC untuk informasi insiden pada sistem Pemerintah Kota Obihiro; laporan melalui email, faks, atau telepon pada hari kerja.
 
   </details>
-- [Oshu City CSIRT](https://www.city.oshu.iwate.jp/soshiki/1/1002/9/2/3009.html) 📩
+- [Oshu City CSIRT](https://www.city.oshu.iwate.jp/soshiki/1/1002/9/2/3009.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -357,7 +363,7 @@
   - PoC di dalam CSIRT Pemerintah Kota Oshu; kontak melalui telepon atau formulir pertanyaan kota.
 
   </details>
-- [Saitama Prefecture CSIRT](https://www.pref.saitama.lg.jp/a0105/poc.html) 📩
+- [Saitama Prefecture CSIRT](https://www.pref.saitama.lg.jp/a0105/poc.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -367,7 +373,7 @@
   - Kanal PoC; temuan pasif saja.
 
   </details>
-- [Shinshinotsu Village CSIRT](https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00000954.html) 📩
+- [Shinshinotsu Village CSIRT](https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00000954.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -378,7 +384,7 @@
   - PoC di Bagian Urusan Umum Desa Shinshinotsu; laporan melalui email, telepon, atau faks.
 
   </details>
-- [Shirakawa City CSIRT](https://www.city.shirakawa.fukushima.jp/sp/page/page010842.html) 📩
+- [Shirakawa City CSIRT](https://www.city.shirakawa.fukushima.jp/sp/page/page010842.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -388,7 +394,7 @@
   - PoC di Divisi Manajemen Administrasi Pemerintah Kota Shirakawa untuk insiden serius pada sistem dan data kota; kontak melalui telepon, faks, atau formulir pertanyaan.
 
   </details>
-- [Suwa City CSIRT (Nagano Prefecture)](https://www.city.suwa.lg.jp/soshiki/5/4420.html) 📩
+- [Suwa City CSIRT (Nagano Prefecture)](https://www.city.suwa.lg.jp/soshiki/5/4420.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -399,7 +405,7 @@
   - PoC kota yang dijalankan Suwa City CSIRT (Divisi Perencanaan dan Kebijakan, Seksi Promosi Cerdas). Email info2@city.suwa.lg.jp atau formulir kontak kota; telepon 0266-52-4141 (ext. 360/361), hari kerja 8:30-17:15 dengan penerimaan malam/hari libur. Menerima laporan gangguan sistem, serangan siber, dan kebocoran data. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 
   </details>
-- [Takeo City CSIRT (Saga Prefecture)](https://www.city.takeo.lg.jp/shisei/sesaku/informationsecurityPoC.html) 📩
+- [Takeo City CSIRT (Saga Prefecture)](https://www.city.takeo.lg.jp/shisei/sesaku/informationsecurityPoC.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -410,7 +416,7 @@
   - PoC kota yang dijalankan Takeo City CSIRT (Divisi Kebijakan Digital, Seksi Sistem Informasi). Email digital@city.takeo.lg.jp, telepon 0954-27-7107, hari kerja 8:30-17:15. Menerima laporan gangguan, serangan siber, kebocoran data, dan sejenisnya. Tidak ada ketentuan VDP, safe harbor, Hall of Fame, atau hadiah.
 
   </details>
-- [Takikawa City CSIRT](https://www.city.takikawa.lg.jp/page/1670.html) 📩
+- [Takikawa City CSIRT](https://www.city.takikawa.lg.jp/page/1670.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -420,7 +426,7 @@
   - PoC yang dijalankan oleh CSIRT Pemerintah Kota Takikawa; kontak melalui telepon atau formulir pertanyaan.
 
   </details>
-- [Tokushima Prefecture CSIRT](https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/) 📩
+- [Tokushima Prefecture CSIRT](https://www.pref.tokushima.lg.jp/ippannokata/sangyo/ict/7243071/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -430,7 +436,7 @@
   - Kanal PoC resmi; temuan pasif saja.
 
   </details>
-- [Tottori Prefecture CSIRT](https://www.pref.tottori.lg.jp/265496.htm) 📩
+- [Tottori Prefecture CSIRT](https://www.pref.tottori.lg.jp/265496.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -440,7 +446,7 @@
   - Kanal PoC resmi.
 
   </details>
-- [Toyonaka City CSIRT](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) 📩
+- [Toyonaka City CSIRT](https://www.city.toyonaka.osaka.jp/joho/keikaku/degital_government/security/poc.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -450,7 +456,7 @@
   - Terakhir diperbarui Apr 2023.
 
   </details>
-- [Urasoe City CSIRT](https://www.city.urasoe.lg.jp/doc/2025071500097) 📩
+- [Urasoe City CSIRT](https://www.city.urasoe.lg.jp/doc/2025071500097) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -461,7 +467,7 @@
   - PoC yang dioperasikan oleh CSIRT Pemerintah Kota Urasoe untuk informasi insiden pada sistem kota; kontak melalui email atau telepon pada hari kerja.
 
   </details>
-- [Yatsushiro City CSIRT](https://www.city.yatsushiro.lg.jp/kiji00320449/index.html) 📩
+- [Yatsushiro City CSIRT](https://www.city.yatsushiro.lg.jp/kiji00320449/index.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -471,7 +477,7 @@
   - PoC di Divisi Promosi Digital Pemerintah Kota Yatsushiro; formulir khusus menerima laporan 24 jam, dukungan telepon pada hari kerja.
 
   </details>
-- [Yokosuka City CSIRT](https://www.city.yokosuka.kanagawa.jp/0835/security/poc.html) 📩
+- [Yokosuka City CSIRT](https://www.city.yokosuka.kanagawa.jp/0835/security/poc.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -484,7 +490,7 @@
 
 ## Perusahaan & platform (5)
 
-- [Mercari Vulnerability Disclosure](https://about.mercari.com/en/security/vulnerability/) 🛡️ 🎁
+- [Mercari Vulnerability Disclosure](https://about.mercari.com/en/security/vulnerability/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="suvenir">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -527,7 +533,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [SoftBank CSIRT Vulnerability Reporting](https://www.softbank.jp/corp/aboutus/governance/security/cooperation/) 📩
+- [SoftBank CSIRT Vulnerability Reporting](https://www.softbank.jp/corp/aboutus/governance/security/cooperation/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -538,7 +544,7 @@
   - SoftBank CSIRT menerima laporan kerentanan situs dan layanan SoftBank melalui email. Alamatnya disamarkan dengan JavaScript di halaman; hasil dekodenya adalah GRP-PSIRT@g.softbank.co.jp, sama dengan ID pengguna kunci PGP yang diterbitkan di sana. Halaman menyatakan belum ada program bug bounty atau hadiah dan tidak memuat pernyataan perlindungan hukum (safe harbor)
 
   </details>
-- [Tokyo Kyosai](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) 📩
+- [Tokyo Kyosai](https://www.kyosai.metro.tokyo.jp/footer/information-security/post-164.php) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -556,7 +562,7 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [Keio CSIRT (Keio University)](https://www.csirt.keio.ac.jp/) 📩
+- [Keio CSIRT (Keio University)](https://www.csirt.keio.ac.jp/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -568,7 +574,7 @@
   - Keio CSIRT adalah tim tanggap insiden untuk sistem informasi dan jaringan Universitas Keio. Tim meminta siapa pun yang menemukan insiden keamanan pada layanan atau data Keio untuk melapor ke csirt@info.keio.ac.jp; tersedia pula formulir laporan internal yang memerlukan autentikasi keio.jp.
 
   </details>
-- [Kyoto University Information Security (IIMC)](https://www.iimc.kyoto-u.ac.jp/ja/services/ismo) 📩
+- [Kyoto University Information Security (IIMC)](https://www.iimc.kyoto-u.ac.jp/ja/services/ismo) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -580,7 +586,7 @@
   - Organisasi Lingkungan Informasi Universitas Kyoto menerbitkan security.txt (kedaluwarsa 2027-03-31, bahasa pilihan ja, en) yang Contact-nya berupa formulir pertanyaan untuk urusan keamanan informasi. Halaman keamanan dikelola Institut Manajemen dan Komunikasi Informasi (IIMC). Tidak ada pernyataan perlindungan hukum atau hadiah.
 
   </details>
-- [Osaka University Information Security Contact](https://www.osaka-u.ac.jp/ja/contact/info_security) 📩
+- [Osaka University Information Security Contact](https://www.osaka-u.ac.jp/ja/contact/info_security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -591,7 +597,7 @@
   - Kontak publik untuk gangguan atau insiden keamanan informasi di Universitas Osaka, dikelola Grup Keamanan Informasi dari Divisi Infrastruktur Informasi. Halaman mencantumkan telepon 06-6879-4482 dan memakai tanda @ lebar penuh yang harus diubah menjadi @ biasa. Alamat yang sama muncul di daftar kontak universitas.
 
   </details>
-- [Tokyo Metropolitan University CSIRT](https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html) 📩 🔒 Kontak CSIRT secara eksplisit ditujukan untuk dosen/staf dan mahasiswa ("東京都立大学CSIRT窓口（教職員、学生用）"), dan manual insiden terbatas untuk anggota universitas ("本学関係者限定").
+- [Tokyo Metropolitan University CSIRT](https://tmuner.cpark.tmu.ac.jp/ja/security/csirt.html) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="terbatas"> Kontak CSIRT secara eksplisit ditujukan untuk dosen/staf dan mahasiswa ("東京都立大学CSIRT窓口（教職員、学生用）"), dan manual insiden terbatas untuk anggota universitas ("本学関係者限定").
   <details>
   <summary>Informasi tambahan</summary>
 
@@ -602,7 +608,7 @@
   - Halaman ini mencantumkan telepon dan email CSIRT untuk melaporkan insiden keamanan informasi. Tidak ada VDP atau otorisasi pengujian yang dipublikasikan, dan baik saluran maupun manualnya terbatas untuk komunitas universitas.
 
   </details>
-- [UTokyo-CERT (University of Tokyo)](https://cert.u-tokyo.ac.jp/) 📩
+- [UTokyo-CERT (University of Tokyo)](https://cert.u-tokyo.ac.jp/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="pelaporan pasif saja">
   <details>
   <summary>Informasi tambahan</summary>
 

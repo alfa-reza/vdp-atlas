@@ -5,10 +5,16 @@
 > [!NOTE]
 > **594 public programs** synced from HackerOne (Hosted) (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
 
-- [1win](https://hackerone.com/1win_com) 💰
+<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
+
+- [1win](https://hackerone.com/1win_com) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -19,7 +25,7 @@
   - Website: https://1win.com
 
   </details>
-- [23andMe Bug Bounty](https://hackerone.com/23andme_bbp) 💰
+- [23andMe Bug Bounty](https://hackerone.com/23andme_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -31,7 +37,7 @@
   - Platform-managed program
 
   </details>
-- [3CX](https://hackerone.com/3cx) 💰
+- [3CX](https://hackerone.com/3cx) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -55,7 +61,7 @@
   - Platform-managed program
 
   </details>
-- [8x8](https://hackerone.com/8x8-bounty) 💰
+- [8x8](https://hackerone.com/8x8-bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -78,7 +84,7 @@
   - Platform-managed program
 
   </details>
-- [Abercrombie & Fitch Bug Bounty](https://hackerone.com/abercrombie_fitch_bbp) 💰
+- [Abercrombie & Fitch Bug Bounty](https://hackerone.com/abercrombie_fitch_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -114,7 +120,7 @@
   - Platform-managed program
 
   </details>
-- [Acronis](https://hackerone.com/acronis) 💰
+- [Acronis](https://hackerone.com/acronis) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -161,7 +167,7 @@
   - Platform-managed program
 
   </details>
-- [Affirm](https://hackerone.com/affirm) 💰
+- [Affirm](https://hackerone.com/affirm) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +179,7 @@
   - Platform-managed program
 
   </details>
-- [Agoda Public](https://hackerone.com/agoda-public) 💰
+- [Agoda Public](https://hackerone.com/agoda-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -185,7 +191,7 @@
   - Platform-managed program
 
   </details>
-- [Agoric](https://hackerone.com/agoric) 💰 (paused)
+- [Agoric](https://hackerone.com/agoric) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -208,7 +214,7 @@
   - Platform-managed program
 
   </details>
-- [Airbnb](https://hackerone.com/airbnb) 💰
+- [Airbnb](https://hackerone.com/airbnb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -219,7 +225,7 @@
   - Website: https://www.airbnb.com
 
   </details>
-- [Airtable](https://hackerone.com/airtable) 💰
+- [Airtable](https://hackerone.com/airtable) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -231,7 +237,7 @@
   - Platform-managed program
 
   </details>
-- [Aiven Ltd](https://hackerone.com/aiven_ltd) 💰 (paused)
+- [Aiven Ltd](https://hackerone.com/aiven_ltd) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -242,7 +248,7 @@
   - Website: https://aiven.io
 
   </details>
-- [Algolia](https://hackerone.com/algolia) 💰 (paused)
+- [Algolia](https://hackerone.com/algolia) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -253,7 +259,7 @@
   - Website: https://algolia.com
 
   </details>
-- [Alibaba BBP](https://hackerone.com/alibaba) 💰 (paused)
+- [Alibaba BBP](https://hackerone.com/alibaba) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -299,7 +305,7 @@
   - Website: https://www.alohi.com
 
   </details>
-- [ALSCO](https://hackerone.com/alsco) 💰
+- [ALSCO](https://hackerone.com/alsco) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -322,7 +328,7 @@
   - Platform-managed program
 
   </details>
-- [Alvosec](https://hackerone.com/alvosec) 💰 (paused)
+- [Alvosec](https://hackerone.com/alvosec) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -333,7 +339,7 @@
   - Website: https://alvosec.com
 
   </details>
-- [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) 💰
+- [Amazon Vulnerability Research Program](https://hackerone.com/amazonvrp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -355,7 +361,7 @@
   - Website: http://www.amitree.com
 
   </details>
-- [Anduril Industries](https://hackerone.com/anduril_industries) 💰
+- [Anduril Industries](https://hackerone.com/anduril_industries) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -367,7 +373,7 @@
   - Platform-managed program
 
   </details>
-- [Anker](https://hackerone.com/anker) 💰
+- [Anker](https://hackerone.com/anker) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -379,7 +385,7 @@
   - Platform-managed program
 
   </details>
-- [Anthropic](https://hackerone.com/anthropic) 💰
+- [Anthropic](https://hackerone.com/anthropic) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -437,7 +443,7 @@
   - Platform-managed program
 
   </details>
-- [Apache Kafka (European Commission - DIGIT)](https://hackerone.com/apache_kafka_h1c) 💰 (paused)
+- [Apache Kafka (European Commission - DIGIT)](https://hackerone.com/apache_kafka_h1c) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -460,7 +466,7 @@
   - Platform-managed program
 
   </details>
-- [Arc](https://hackerone.com/arc-bbp) 💰
+- [Arc](https://hackerone.com/arc-bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -483,7 +489,7 @@
   - Website: https://arkadiyt.com
 
   </details>
-- [Arkose Labs](https://hackerone.com/arkose_labs) 💰
+- [Arkose Labs](https://hackerone.com/arkose_labs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -518,7 +524,7 @@
   - Platform-managed program
 
   </details>
-- [AT&T](https://hackerone.com/att) 💰
+- [AT&T](https://hackerone.com/att) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -530,7 +536,7 @@
   - Platform-managed program
 
   </details>
-- [Audible](https://hackerone.com/audible) 💰
+- [Audible](https://hackerone.com/audible) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -553,7 +559,7 @@
   - Platform-managed program
 
   </details>
-- [Automattic](https://hackerone.com/automattic) 💰
+- [Automattic](https://hackerone.com/automattic) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -600,7 +606,7 @@
   - Platform-managed program
 
   </details>
-- [Badoo](https://hackerone.com/badoo) 💰 (paused)
+- [Badoo](https://hackerone.com/badoo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -635,7 +641,7 @@
   - Website: https://bancobmg.com.br
 
   </details>
-- [Banco Plata](https://hackerone.com/banco_plata) 💰
+- [Banco Plata](https://hackerone.com/banco_plata) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -660,7 +666,7 @@
   - Platform-managed program
 
   </details>
-- [Basecamp](https://hackerone.com/basecamp) 💰
+- [Basecamp](https://hackerone.com/basecamp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -707,7 +713,7 @@
   - Platform-managed program
 
   </details>
-- [Bime](https://hackerone.com/bime) 💰 (paused)
+- [Bime](https://hackerone.com/bime) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -718,7 +724,7 @@
   - Website: https://www.bimeanalytics.com
 
   </details>
-- [bitaccess](https://hackerone.com/bitaccess) 💰 (paused)
+- [bitaccess](https://hackerone.com/bitaccess) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -730,7 +736,7 @@
   - Website: http://bitaccess.ca
 
   </details>
-- [BitMEX](https://hackerone.com/bitmex) 💰
+- [BitMEX](https://hackerone.com/bitmex) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -765,7 +771,7 @@
   - Platform-managed program
 
   </details>
-- [Blend Labs](https://hackerone.com/blend-labs) 💰
+- [Blend Labs](https://hackerone.com/blend-labs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -777,7 +783,7 @@
   - Platform-managed program
 
   </details>
-- [Booking.com](https://hackerone.com/bookingcom) 💰
+- [Booking.com](https://hackerone.com/bookingcom) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -789,7 +795,7 @@
   - Platform-managed program
 
   </details>
-- [Boozt Fashion AB](https://hackerone.com/boozt) 💰
+- [Boozt Fashion AB](https://hackerone.com/boozt) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -813,7 +819,7 @@
   - Platform-managed program
 
   </details>
-- [Box BB](https://hackerone.com/box_private) 💰
+- [Box BB](https://hackerone.com/box_private) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -825,7 +831,7 @@
   - Platform-managed program
 
   </details>
-- [Brave Software](https://hackerone.com/brave) 💰 (paused)
+- [Brave Software](https://hackerone.com/brave) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -836,7 +842,7 @@
   - Website: https://brave.com
 
   </details>
-- [Braze, Inc.](https://hackerone.com/braze_inc) 💰
+- [Braze, Inc.](https://hackerone.com/braze_inc) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -872,7 +878,7 @@
   - Platform-managed program
 
   </details>
-- [BTFS](https://hackerone.com/btfs) 💰 (paused)
+- [BTFS](https://hackerone.com/btfs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -883,7 +889,7 @@
   - Website: https://www.bittorrent.com/btfs/
 
   </details>
-- [Bumba](https://hackerone.com/bumba_bbp) 💰
+- [Bumba](https://hackerone.com/bumba_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -895,7 +901,7 @@
   - Platform-managed program
 
   </details>
-- [Bumble](https://hackerone.com/bumble) 💰
+- [Bumble](https://hackerone.com/bumble) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -907,7 +913,7 @@
   - Platform-managed program
 
   </details>
-- [Bybit Fintech Ltd](https://hackerone.com/bybit_fintech) 💰
+- [Bybit Fintech Ltd](https://hackerone.com/bybit_fintech) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -919,7 +925,7 @@
   - Platform-managed program
 
   </details>
-- [Bykea](https://hackerone.com/bykea) 💰
+- [Bykea](https://hackerone.com/bykea) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -966,7 +972,7 @@
   - Platform-managed program
 
   </details>
-- [Capital One Bug Bounty](https://hackerone.com/capital-one-bounty) 💰
+- [Capital One Bug Bounty](https://hackerone.com/capital-one-bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1048,7 +1054,7 @@
   - Website: https://www.cfptime.org
 
   </details>
-- [Chainlink](https://hackerone.com/chainlink) 💰
+- [Chainlink](https://hackerone.com/chainlink) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1059,7 +1065,7 @@
   - Website: https://chain.link/
 
   </details>
-- [Chaturbate](https://hackerone.com/chaturbate) 💰
+- [Chaturbate](https://hackerone.com/chaturbate) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1071,7 +1077,7 @@
   - Platform-managed program
 
   </details>
-- [Chia Network](https://hackerone.com/chia_network) 💰
+- [Chia Network](https://hackerone.com/chia_network) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1093,7 +1099,7 @@
   - Website: http://www.chorus.ai
 
   </details>
-- [Circle](https://hackerone.com/circle-bbp) 💰
+- [Circle](https://hackerone.com/circle-bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1152,7 +1158,7 @@
   - Platform-managed program
 
   </details>
-- [CLEAR](https://hackerone.com/clear) 💰
+- [CLEAR](https://hackerone.com/clear) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1176,7 +1182,7 @@
   - Platform-managed program
 
   </details>
-- [Cloud Software Group](https://hackerone.com/csg-public) 💰
+- [Cloud Software Group](https://hackerone.com/csg-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1187,7 +1193,7 @@
   - Website: http://citrix.com
 
   </details>
-- [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) 💰
+- [Cloudflare Public Bug Bounty](https://hackerone.com/cloudflare) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1244,7 +1250,7 @@
   - Platform-managed program
 
   </details>
-- [Coinbase](https://hackerone.com/coinbase) 💰
+- [Coinbase](https://hackerone.com/coinbase) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1267,7 +1273,7 @@
   - Website: http://coindcx.com
 
   </details>
-- [CoinMate.io](https://hackerone.com/coinmate) 💰
+- [CoinMate.io](https://hackerone.com/coinmate) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1278,7 +1284,7 @@
   - Website: https://coinmate.io
 
   </details>
-- [CoinSpot](https://hackerone.com/coinspot) 💰
+- [CoinSpot](https://hackerone.com/coinspot) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1302,7 +1308,7 @@
   - Website: http://companyhub.com
 
   </details>
-- [Compass](https://hackerone.com/compass-bbp) 💰
+- [Compass](https://hackerone.com/compass-bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1348,7 +1354,7 @@
   - Platform-managed program
 
   </details>
-- [Cornershop](https://hackerone.com/cornershop) 💰 (paused)
+- [Cornershop](https://hackerone.com/cornershop) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1359,7 +1365,7 @@
   - Website: http://cornershopapp.com
 
   </details>
-- [Corporate Tools](https://hackerone.com/corporatetools) 💰
+- [Corporate Tools](https://hackerone.com/corporatetools) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1370,7 +1376,7 @@
   - Website: http://corporatetools.com
 
   </details>
-- [Cosmos](https://hackerone.com/cosmos) 💰 (paused)
+- [Cosmos](https://hackerone.com/cosmos) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1393,7 +1399,7 @@
   - Platform-managed program
 
   </details>
-- [Coupang](https://hackerone.com/coupang) 💰
+- [Coupang](https://hackerone.com/coupang) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1404,7 +1410,7 @@
   - Platform-managed program
 
   </details>
-- [Coupang Taiwan](https://hackerone.com/coupang_tw) 💰
+- [Coupang Taiwan](https://hackerone.com/coupang_tw) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1438,7 +1444,7 @@
   - Website: https://www.coursera.org
 
   </details>
-- [Credit Karma](https://hackerone.com/creditkarma) 💰
+- [Credit Karma](https://hackerone.com/creditkarma) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1450,7 +1456,7 @@
   - Platform-managed program
 
   </details>
-- [Crowdstrike](https://hackerone.com/crowdstrike) 💰
+- [Crowdstrike](https://hackerone.com/crowdstrike) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1461,7 +1467,7 @@
   - Website: https://www.crowdstrike.com/
 
   </details>
-- [Crypto.com](https://hackerone.com/crypto) 💰
+- [Crypto.com](https://hackerone.com/crypto) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1472,7 +1478,7 @@
   - Website: https://crypto.com
 
   </details>
-- [CS Money](https://hackerone.com/cs_money) 💰
+- [CS Money](https://hackerone.com/cs_money) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1495,7 +1501,7 @@
   - Website: https://curl.se
 
   </details>
-- [d-you App & German EUDI Wallet Ecosystem](https://hackerone.com/common_codes) 💰
+- [d-you App & German EUDI Wallet Ecosystem](https://hackerone.com/common_codes) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1532,7 +1538,7 @@
   - Platform-managed program
 
   </details>
-- [Databricks](https://hackerone.com/databricks) 💰
+- [Databricks](https://hackerone.com/databricks) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1577,7 +1583,7 @@
   - Website: https://www.delight.im/
 
   </details>
-- [Deribit](https://hackerone.com/deribit) 💰
+- [Deribit](https://hackerone.com/deribit) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1589,7 +1595,7 @@
   - Platform-managed program
 
   </details>
-- [Deriv.com](https://hackerone.com/deriv) 💰
+- [Deriv.com](https://hackerone.com/deriv) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1633,7 +1639,7 @@
   - Website: https://hackerone.com/disclosure-assistance
 
   </details>
-- [Discourse](https://hackerone.com/discourse) 💰
+- [Discourse](https://hackerone.com/discourse) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1667,7 +1673,7 @@
   - Website: http://divvyhomes.com
 
   </details>
-- [Django](https://hackerone.com/django) 💰 (paused)
+- [Django](https://hackerone.com/django) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1689,7 +1695,7 @@
   - Platform-managed program
 
   </details>
-- [DoorDash](https://hackerone.com/doordash) 💰
+- [DoorDash](https://hackerone.com/doordash) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1701,7 +1707,7 @@
   - Platform-managed program
 
   </details>
-- [Doppler](https://hackerone.com/doppler) 💰
+- [Doppler](https://hackerone.com/doppler) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1759,7 +1765,7 @@
   - Website: http://dust.tt
 
   </details>
-- [Dynatrace](https://hackerone.com/dynatrace) 💰 (paused)
+- [Dynatrace](https://hackerone.com/dynatrace) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -1771,7 +1777,7 @@
   - Platform-managed program
 
   </details>
-- [Dyson](https://hackerone.com/dyson) 💰
+- [Dyson](https://hackerone.com/dyson) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1783,7 +1789,7 @@
   - Platform-managed program
 
   </details>
-- [Early Warning](https://hackerone.com/early_warning) 💰
+- [Early Warning](https://hackerone.com/early_warning) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1817,7 +1823,7 @@
   - Website: https://edoverflow.com
 
   </details>
-- [eero](https://hackerone.com/eero) 💰
+- [eero](https://hackerone.com/eero) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1828,7 +1834,7 @@
   - Website: https://eero.com/
 
   </details>
-- [Elastic](https://hackerone.com/elastic) 💰
+- [Elastic](https://hackerone.com/elastic) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1863,7 +1869,7 @@
   - Website: https://endlessgroup.org
 
   </details>
-- [Enjin](https://hackerone.com/enjin) 💰
+- [Enjin](https://hackerone.com/enjin) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1874,7 +1880,7 @@
   - Website: https://enjin.io
 
   </details>
-- [Epic Games](https://hackerone.com/epicgames) 💰
+- [Epic Games](https://hackerone.com/epicgames) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1943,7 +1949,7 @@
   - Website: http://elcompanies.com
 
   </details>
-- [Eternal](https://hackerone.com/eternal) 💰
+- [Eternal](https://hackerone.com/eternal) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1954,7 +1960,7 @@
   - Website: https://www.eternal.com
 
   </details>
-- [Evernote](https://hackerone.com/evernote) 💰
+- [Evernote](https://hackerone.com/evernote) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1966,7 +1972,7 @@
   - Platform-managed program
 
   </details>
-- [EXNESS](https://hackerone.com/exness) 💰
+- [EXNESS](https://hackerone.com/exness) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1977,7 +1983,7 @@
   - Website: https://www.exness.com
 
   </details>
-- [Exodus](https://hackerone.com/exodus) 💰
+- [Exodus](https://hackerone.com/exodus) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1988,7 +1994,7 @@
   - Website: https://www.exodus.com
 
   </details>
-- [Expedia Group Bug Bounty](https://hackerone.com/expediagroup_bbp) 💰 (paused)
+- [Expedia Group Bug Bounty](https://hackerone.com/expediagroup_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2035,7 +2041,7 @@
   - Website: https://expressionengine.com/
 
   </details>
-- [FanDuel](https://hackerone.com/fanduel) 💰
+- [FanDuel](https://hackerone.com/fanduel) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2069,7 +2075,7 @@
   - Website: https://www.fantasytote.com/
 
   </details>
-- [Faraday, Inc.](https://hackerone.com/faraday_inc) 💰
+- [Faraday, Inc.](https://hackerone.com/faraday_inc) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2128,7 +2134,7 @@
   - Platform-managed program
 
   </details>
-- [FetLife](https://hackerone.com/fetlife) 💰
+- [FetLife](https://hackerone.com/fetlife) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2174,7 +2180,7 @@
   - Website: https://www.fig.co/
 
   </details>
-- [Figma](https://hackerone.com/figma) 💰
+- [Figma](https://hackerone.com/figma) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2186,7 +2192,7 @@
   - Platform-managed program
 
   </details>
-- [Files.com](https://hackerone.com/files) 💰
+- [Files.com](https://hackerone.com/files) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2197,7 +2203,7 @@
   - Website: https://www.files.com/
 
   </details>
-- [FileZilla](https://hackerone.com/filezilla) 💰 (paused)
+- [FileZilla](https://hackerone.com/filezilla) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2208,7 +2214,7 @@
   - Website: https://filezilla-project.org/
 
   </details>
-- [FileZilla (European Commission - DIGIT)](https://hackerone.com/filezilla_h1c) 💰 (paused)
+- [FileZilla (European Commission - DIGIT)](https://hackerone.com/filezilla_h1c) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2267,7 +2273,7 @@
   - Platform-managed program
 
   </details>
-- [Flickr](https://hackerone.com/flickr) 💰
+- [Flickr](https://hackerone.com/flickr) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2279,7 +2285,7 @@
   - Platform-managed program
 
   </details>
-- [Flipkart](https://hackerone.com/flipkart) 💰
+- [Flipkart](https://hackerone.com/flipkart) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2291,7 +2297,7 @@
   - Platform-managed program
 
   </details>
-- [FloQast](https://hackerone.com/floqast) 💰
+- [FloQast](https://hackerone.com/floqast) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2302,7 +2308,7 @@
   - Website: https://floqast.com
 
   </details>
-- [Flutter UK&I](https://hackerone.com/flutteruki) 💰
+- [Flutter UK&I](https://hackerone.com/flutteruki) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2326,7 +2332,7 @@
   - Platform-managed program
 
   </details>
-- [ForeScout Technologies](https://hackerone.com/forescout_technologies) 💰
+- [ForeScout Technologies](https://hackerone.com/forescout_technologies) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2361,7 +2367,7 @@
   - Platform-managed program
 
   </details>
-- [Freshworks](https://hackerone.com/freshworks) 💰
+- [Freshworks](https://hackerone.com/freshworks) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2372,7 +2378,7 @@
   - Website: https://www.freshworks.com/
 
   </details>
-- [Front](https://hackerone.com/fronthq) 💰
+- [Front](https://hackerone.com/fronthq) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2428,7 +2434,7 @@
   - Website: https://www.getyourguide.com
 
   </details>
-- [GitHub](https://hackerone.com/github) 💰
+- [GitHub](https://hackerone.com/github) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2439,7 +2445,7 @@
   - Website: https://bounty.github.com
 
   </details>
-- [GitLab](https://hackerone.com/gitlab) 💰
+- [GitLab](https://hackerone.com/gitlab) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2451,7 +2457,7 @@
   - Platform-managed program
 
   </details>
-- [GlassWire](https://hackerone.com/glasswire) 💰 (paused)
+- [GlassWire](https://hackerone.com/glasswire) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2496,7 +2502,7 @@
   - Website: https://gmelius.com
 
   </details>
-- [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) 💰
+- [GoCardless Bug Bounty Program](https://hackerone.com/gocardless_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2542,7 +2548,7 @@
   - Website: http://gogoair.com
 
   </details>
-- [Goldman Sachs](https://hackerone.com/goldmansachs) 💰
+- [Goldman Sachs](https://hackerone.com/goldmansachs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2554,7 +2560,7 @@
   - Platform-managed program
 
   </details>
-- [GoodRx](https://hackerone.com/goodrx) 💰
+- [GoodRx](https://hackerone.com/goodrx) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2566,7 +2572,7 @@
   - Platform-managed program
 
   </details>
-- [Grab](https://hackerone.com/grab) 💰
+- [Grab](https://hackerone.com/grab) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2589,7 +2595,7 @@
   - Website: https://www.greenfly.com/
 
   </details>
-- [Greenhouse.io](https://hackerone.com/greenhouse) 💰
+- [Greenhouse.io](https://hackerone.com/greenhouse) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2601,7 +2607,7 @@
   - Platform-managed program
 
   </details>
-- [Grindr](https://hackerone.com/grindr) 💰
+- [Grindr](https://hackerone.com/grindr) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2612,7 +2618,7 @@
   - Website: https://www.grindr.com
 
   </details>
-- [GSA Bounty](https://hackerone.com/gsa_bbp) 💰 (paused)
+- [GSA Bounty](https://hackerone.com/gsa_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2658,7 +2664,7 @@
   - Platform-managed program
 
   </details>
-- [HackerOne](https://hackerone.com/security) 💰
+- [HackerOne](https://hackerone.com/security) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2694,7 +2700,7 @@
   - Platform-managed program
 
   </details>
-- [Helium](https://hackerone.com/helium) 💰 (paused)
+- [Helium](https://hackerone.com/helium) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2763,7 +2769,7 @@
   - Platform-managed program
 
   </details>
-- [Hilton](https://hackerone.com/hilton) 💰
+- [Hilton](https://hackerone.com/hilton) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2775,7 +2781,7 @@
   - Platform-managed program
 
   </details>
-- [Hiro](https://hackerone.com/hiro) 💰 (paused)
+- [Hiro](https://hackerone.com/hiro) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2786,7 +2792,7 @@
   - Website: https://hiro.so
 
   </details>
-- [Home Bargains](https://hackerone.com/homebargains) 💰 (paused)
+- [Home Bargains](https://hackerone.com/homebargains) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2808,7 +2814,7 @@
   - Website: https://brew.sh
 
   </details>
-- [hostinger](https://hackerone.com/hostinger) 💰
+- [hostinger](https://hackerone.com/hostinger) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2843,7 +2849,7 @@
   - Platform-managed program
 
   </details>
-- [HubSpot](https://hackerone.com/hubspot) 💰
+- [HubSpot](https://hackerone.com/hubspot) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2878,7 +2884,7 @@
   - Platform-managed program
 
   </details>
-- [Hyatt Hotels](https://hackerone.com/hyatt) 💰
+- [Hyatt Hotels](https://hackerone.com/hyatt) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2902,7 +2908,7 @@
   - Platform-managed program
 
   </details>
-- [HYPR](https://hackerone.com/hypr-corp) 💰
+- [HYPR](https://hackerone.com/hypr-corp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2913,7 +2919,7 @@
   - Website: https://www.hypr.com
 
   </details>
-- [Ian Dunn](https://hackerone.com/iandunn-projects) 💰 (paused)
+- [Ian Dunn](https://hackerone.com/iandunn-projects) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2934,7 +2940,7 @@
   - Website: https://www.ibm.com
 
   </details>
-- [Imgur](https://hackerone.com/imgur) 💰 (paused)
+- [Imgur](https://hackerone.com/imgur) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -2956,7 +2962,7 @@
   - Website: https://www.impresscms.org
 
   </details>
-- [Inditex](https://hackerone.com/inditex) 💰
+- [Inditex](https://hackerone.com/inditex) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -2968,7 +2974,7 @@
   - Platform-managed program
 
   </details>
-- [inDrive](https://hackerone.com/indrive) 💰
+- [inDrive](https://hackerone.com/indrive) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3001,7 +3007,7 @@
   - Website: https://www.informatica.com/
 
   </details>
-- [Insightly](https://hackerone.com/insightly) 💰 (paused)
+- [Insightly](https://hackerone.com/insightly) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3013,7 +3019,7 @@
   - Platform-managed program
 
   </details>
-- [Inspectorio](https://hackerone.com/inspectorio) 💰
+- [Inspectorio](https://hackerone.com/inspectorio) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3025,7 +3031,7 @@
   - Platform-managed program
 
   </details>
-- [Instacart](https://hackerone.com/instacart) 💰
+- [Instacart](https://hackerone.com/instacart) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3061,7 +3067,7 @@
   - Platform-managed program
 
   </details>
-- [Internet Bug Bounty](https://hackerone.com/ibb) 💰 (paused)
+- [Internet Bug Bounty](https://hackerone.com/ibb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3118,7 +3124,7 @@
   - Platform-managed program
 
   </details>
-- [IRCCloud](https://hackerone.com/irccloud) 💰 (paused)
+- [IRCCloud](https://hackerone.com/irccloud) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3188,7 +3194,7 @@
   - Platform-managed program
 
   </details>
-- [Judge.me](https://hackerone.com/judgeme) 💰
+- [Judge.me](https://hackerone.com/judgeme) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3223,7 +3229,7 @@
   - Platform-managed program
 
   </details>
-- [KAYAK](https://hackerone.com/kayak) 💰
+- [KAYAK](https://hackerone.com/kayak) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3258,7 +3264,7 @@
   - Website: https://www.khanacademy.org/
 
   </details>
-- [KHealth](https://hackerone.com/khealth) 💰
+- [KHealth](https://hackerone.com/khealth) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3270,7 +3276,7 @@
   - Platform-managed program
 
   </details>
-- [Kiwi.com](https://hackerone.com/kiwicom) 💰
+- [Kiwi.com](https://hackerone.com/kiwicom) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3282,7 +3288,7 @@
   - Platform-managed program
 
   </details>
-- [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) 💰 (paused)
+- [KIWI.KI GmbH](https://hackerone.com/kiwi-ki) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3305,7 +3311,7 @@
   - Platform-managed program
 
   </details>
-- [Klarna](https://hackerone.com/klarna) 💰
+- [Klarna](https://hackerone.com/klarna) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3317,7 +3323,7 @@
   - Platform-managed program
 
   </details>
-- [KOHO](https://hackerone.com/koho) 💰
+- [KOHO](https://hackerone.com/koho) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3341,7 +3347,7 @@
   - Platform-managed program
 
   </details>
-- [Krisp](https://hackerone.com/krisp) 💰
+- [Krisp](https://hackerone.com/krisp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3352,7 +3358,7 @@
   - Website: https://krisp.ai
 
   </details>
-- [Kubernetes](https://hackerone.com/kubernetes) 💰
+- [Kubernetes](https://hackerone.com/kubernetes) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3364,7 +3370,7 @@
   - Platform-managed program
 
   </details>
-- [Lark Technologies](https://hackerone.com/lark_technologies) 💰
+- [Lark Technologies](https://hackerone.com/lark_technologies) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3388,7 +3394,7 @@
   - Platform-managed program
 
   </details>
-- [LaunchDarkly](https://hackerone.com/launchdarkly) 💰 (paused)
+- [LaunchDarkly](https://hackerone.com/launchdarkly) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3399,7 +3405,7 @@
   - Website: https://launchdarkly.com
 
   </details>
-- [Legal Robot](https://hackerone.com/legalrobot) 💰 (paused)
+- [Legal Robot](https://hackerone.com/legalrobot) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3421,7 +3427,7 @@
   - Website: https://lemlist.com
 
   </details>
-- [Liberapay](https://hackerone.com/liberapay) 💰 (paused)
+- [Liberapay](https://hackerone.com/liberapay) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3454,7 +3460,7 @@
   - Website: https://lichess.org
 
   </details>
-- [LinkedIn](https://hackerone.com/linkedin) 💰
+- [LinkedIn](https://hackerone.com/linkedin) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3466,7 +3472,7 @@
   - Platform-managed program
 
   </details>
-- [Linux Foundation Decentralized Trust](https://hackerone.com/hyperledger) 💰 (paused)
+- [Linux Foundation Decentralized Trust](https://hackerone.com/hyperledger) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3477,7 +3483,7 @@
   - Website: https://www.lfdecentralizedtrust.org/
 
   </details>
-- [Live Nation](https://hackerone.com/live_nation) 💰
+- [Live Nation](https://hackerone.com/live_nation) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3501,7 +3507,7 @@
   - Platform-managed program
 
   </details>
-- [Localize](https://hackerone.com/localizejs) 💰 (paused)
+- [Localize](https://hackerone.com/localizejs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3512,7 +3518,7 @@
   - Website: https://localizestaging.com
 
   </details>
-- [Logitech](https://hackerone.com/logitech) 💰
+- [Logitech](https://hackerone.com/logitech) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3583,7 +3589,7 @@
   - Website: http://www.luminor.lv
 
   </details>
-- [LY Corporation](https://hackerone.com/line) 💰 (paused)
+- [LY Corporation](https://hackerone.com/line) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3594,7 +3600,7 @@
   - Website: https://line.me
 
   </details>
-- [Lyst](https://hackerone.com/lyst) 💰
+- [Lyst](https://hackerone.com/lyst) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3618,7 +3624,7 @@
   - Platform-managed program
 
   </details>
-- [Magic Eden](https://hackerone.com/magic-eden) 💰
+- [Magic Eden](https://hackerone.com/magic-eden) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3641,7 +3647,7 @@
   - Website: https://mailtime.com
 
   </details>
-- [MainWP](https://hackerone.com/mainwp) 💰 (paused)
+- [MainWP](https://hackerone.com/mainwp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3652,7 +3658,7 @@
   - Website: https://mainwp.com
 
   </details>
-- [Malwarebytes](https://hackerone.com/malwarebytes) 💰 (paused)
+- [Malwarebytes](https://hackerone.com/malwarebytes) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3664,7 +3670,7 @@
   - Platform-managed program
 
   </details>
-- [Mapbox](https://hackerone.com/mapbox) 💰 (paused)
+- [Mapbox](https://hackerone.com/mapbox) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3698,7 +3704,7 @@
   - Website: https://mariadb.org
 
   </details>
-- [Marriott Bug Bounty Program](https://hackerone.com/marriott) 💰
+- [Marriott Bug Bounty Program](https://hackerone.com/marriott) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3722,7 +3728,7 @@
   - Platform-managed program
 
   </details>
-- [Matomo](https://hackerone.com/matomo) 💰
+- [Matomo](https://hackerone.com/matomo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3733,7 +3739,7 @@
   - Website: https://matomo.org
 
   </details>
-- [Mavenlink](https://hackerone.com/mavenlink) 💰 (paused)
+- [Mavenlink](https://hackerone.com/mavenlink) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3767,7 +3773,7 @@
   - Website: https://mcuboot.com
 
   </details>
-- [Meesho](https://hackerone.com/meesho_bbp) 💰
+- [Meesho](https://hackerone.com/meesho_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3790,7 +3796,7 @@
   - Platform-managed program
 
   </details>
-- [MercadoLibre](https://hackerone.com/mercadolibre) 💰
+- [MercadoLibre](https://hackerone.com/mercadolibre) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3813,7 +3819,7 @@
   - Platform-managed program
 
   </details>
-- [Mergify](https://hackerone.com/mergify) 💰
+- [Mergify](https://hackerone.com/mergify) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3824,7 +3830,7 @@
   - Website: http://mergify.com
 
   </details>
-- [MetaMask](https://hackerone.com/metamask) 💰 (paused)
+- [MetaMask](https://hackerone.com/metamask) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3836,7 +3842,7 @@
   - Platform-managed program
 
   </details>
-- [Midpoint (European Commission - DIGIT)](https://hackerone.com/midpoint_h1c) 💰 (paused)
+- [Midpoint (European Commission - DIGIT)](https://hackerone.com/midpoint_h1c) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -3892,7 +3898,7 @@
   - Out-of-scope assets: 19
 
   </details>
-- [Modern Treasury](https://hackerone.com/modern_treasury) 💰
+- [Modern Treasury](https://hackerone.com/modern_treasury) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3938,7 +3944,7 @@
   - Website: https://getmonero.org
 
   </details>
-- [Moneybird](https://hackerone.com/moneybird) 💰
+- [Moneybird](https://hackerone.com/moneybird) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3949,7 +3955,7 @@
   - Website: https://www.moneybird.com
 
   </details>
-- [MongoDB](https://hackerone.com/mongodb) 💰
+- [MongoDB](https://hackerone.com/mongodb) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3961,7 +3967,7 @@
   - Platform-managed program
 
   </details>
-- [MoonPay](https://hackerone.com/moonpay) 💰
+- [MoonPay](https://hackerone.com/moonpay) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -3984,7 +3990,7 @@
   - Platform-managed program
 
   </details>
-- [Mozilla](https://hackerone.com/mozilla) 💰 (paused)
+- [Mozilla](https://hackerone.com/mozilla) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4079,7 +4085,7 @@
   - Website: https://navient.com
 
   </details>
-- [NBA Public Bug Bounty](https://hackerone.com/nba-public) 💰
+- [NBA Public Bug Bounty](https://hackerone.com/nba-public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4103,7 +4109,7 @@
   - Platform-managed program
 
   </details>
-- [Neon](https://hackerone.com/neon_bbp) 💰
+- [Neon](https://hackerone.com/neon_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4115,7 +4121,7 @@
   - Platform-managed program
 
   </details>
-- [Netflix](https://hackerone.com/netflix) 💰
+- [Netflix](https://hackerone.com/netflix) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4127,7 +4133,7 @@
   - Platform-managed program
 
   </details>
-- [NetScaler Public Program](https://hackerone.com/netscaler_public_program) 💰
+- [NetScaler Public Program](https://hackerone.com/netscaler_public_program) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4137,7 +4143,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Newegg](https://hackerone.com/newegg) 💰
+- [Newegg](https://hackerone.com/newegg) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4149,7 +4155,7 @@
   - Platform-managed program
 
   </details>
-- [Nextcloud](https://hackerone.com/nextcloud) 💰
+- [Nextcloud](https://hackerone.com/nextcloud) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4160,7 +4166,7 @@
   - Website: https://nextcloud.com
 
   </details>
-- [Nimiq](https://hackerone.com/nimiq) 💰 (paused)
+- [Nimiq](https://hackerone.com/nimiq) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4171,7 +4177,7 @@
   - Website: http://nimiq.com
 
   </details>
-- [Nintendo](https://hackerone.com/nintendo) 💰
+- [Nintendo](https://hackerone.com/nintendo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4194,7 +4200,7 @@
   - Platform-managed program
 
   </details>
-- [Node.js](https://hackerone.com/nodejs) 💰
+- [Node.js](https://hackerone.com/nodejs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4229,7 +4235,7 @@
   - Platform-managed program
 
   </details>
-- [Northern.tech](https://hackerone.com/northerntechhq) 💰 (paused)
+- [Northern.tech](https://hackerone.com/northerntechhq) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4240,7 +4246,7 @@
   - Website: https://northern.tech
 
   </details>
-- [Notion Labs, Inc.](https://hackerone.com/notion) 💰
+- [Notion Labs, Inc.](https://hackerone.com/notion) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4300,7 +4306,7 @@
   - Platform-managed program
 
   </details>
-- [Oasis Protocol Foundation](https://hackerone.com/oasisprotocol) 💰 (paused)
+- [Oasis Protocol Foundation](https://hackerone.com/oasisprotocol) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4336,7 +4342,7 @@
   - Platform-managed program
 
   </details>
-- [OKG](https://hackerone.com/okg) 💰
+- [OKG](https://hackerone.com/okg) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4346,7 +4352,7 @@
   - Out-of-scope assets: 7
 
   </details>
-- [Omarchy](https://hackerone.com/omarchy) 💰
+- [Omarchy](https://hackerone.com/omarchy) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4357,7 +4363,7 @@
   - Website: http://omarchy.org
 
   </details>
-- [Omise](https://hackerone.com/omise) 💰
+- [Omise](https://hackerone.com/omise) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4414,7 +4420,7 @@
   - Platform-managed program
 
   </details>
-- [OPPO](https://hackerone.com/oppo_bbp) 💰
+- [OPPO](https://hackerone.com/oppo_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4437,7 +4443,7 @@
   - Website: https://overloop.com
 
   </details>
-- [ownCloud](https://hackerone.com/owncloud) 💰 (paused)
+- [ownCloud](https://hackerone.com/owncloud) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4471,7 +4477,7 @@
   - Platform-managed program
 
   </details>
-- [Palantir Public](https://hackerone.com/palantir_public) 💰
+- [Palantir Public](https://hackerone.com/palantir_public) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4493,7 +4499,7 @@
   - Website: https://paloalto.com
 
   </details>
-- [Panther Labs](https://hackerone.com/panther_labs) 💰 (paused)
+- [Panther Labs](https://hackerone.com/panther_labs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4504,7 +4510,7 @@
   - Website: https://www.panther.com
 
   </details>
-- [Paragon Initiative Enterprises](https://hackerone.com/paragonie) 💰 (paused)
+- [Paragon Initiative Enterprises](https://hackerone.com/paragonie) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4537,7 +4543,7 @@
   - Website: https://github.com/dhui/passhash
 
   </details>
-- [Payoneer](https://hackerone.com/payoneer) 💰
+- [Payoneer](https://hackerone.com/payoneer) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4549,7 +4555,7 @@
   - Platform-managed program
 
   </details>
-- [PayPal](https://hackerone.com/paypal) 💰
+- [PayPal](https://hackerone.com/paypal) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4631,7 +4637,7 @@
   - Platform-managed program
 
   </details>
-- [Phabricator](https://hackerone.com/phabricator) 💰
+- [Phabricator](https://hackerone.com/phabricator) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4676,7 +4682,7 @@
   - Platform-managed program
 
   </details>
-- [Ping Identity](https://hackerone.com/pingidentity) 💰
+- [Ping Identity](https://hackerone.com/pingidentity) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4688,7 +4694,7 @@
   - Platform-managed program
 
   </details>
-- [pixiv](https://hackerone.com/pixiv) 💰
+- [pixiv](https://hackerone.com/pixiv) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4700,7 +4706,7 @@
   - Platform-managed program
 
   </details>
-- [Plaid](https://hackerone.com/plaid) 💰
+- [Plaid](https://hackerone.com/plaid) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4724,7 +4730,7 @@
   - Platform-managed program
 
   </details>
-- [PlayStation](https://hackerone.com/playstation) 💰
+- [PlayStation](https://hackerone.com/playstation) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4736,7 +4742,7 @@
   - Platform-managed program
 
   </details>
-- [Playtika](https://hackerone.com/playtika) 💰
+- [Playtika](https://hackerone.com/playtika) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4748,7 +4754,7 @@
   - Platform-managed program
 
   </details>
-- [Polygon Technology](https://hackerone.com/polygon-technology) 💰
+- [Polygon Technology](https://hackerone.com/polygon-technology) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4760,7 +4766,7 @@
   - Platform-managed program
 
   </details>
-- [PornBox](https://hackerone.com/pornbox) 💰
+- [PornBox](https://hackerone.com/pornbox) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4772,7 +4778,7 @@
   - Platform-managed program
 
   </details>
-- [PortSwigger Web Security](https://hackerone.com/portswigger) 💰
+- [PortSwigger Web Security](https://hackerone.com/portswigger) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4783,7 +4789,7 @@
   - Website: https://portswigger.net
 
   </details>
-- [Priceline](https://hackerone.com/priceline) 💰
+- [Priceline](https://hackerone.com/priceline) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4807,7 +4813,7 @@
   - Platform-managed program
 
   </details>
-- [Privy (Bounty)](https://hackerone.com/privy-bbp) 💰
+- [Privy (Bounty)](https://hackerone.com/privy-bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4877,7 +4883,7 @@
   - Website: https://www.pushwoosh.com
 
   </details>
-- [PuTTY (European Commission - DIGIT)](https://hackerone.com/putty_h1c) 💰 (paused)
+- [PuTTY (European Commission - DIGIT)](https://hackerone.com/putty_h1c) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -4911,7 +4917,7 @@
   - Platform-managed program
 
   </details>
-- [Quora](https://hackerone.com/quora) 💰
+- [Quora](https://hackerone.com/quora) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -4955,7 +4961,7 @@
   - Website: https://ratelimited.me
 
   </details>
-- [Razorpay](https://hackerone.com/razorpay) 💰
+- [Razorpay](https://hackerone.com/razorpay) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5001,7 +5007,7 @@
   - Platform-managed program
 
   </details>
-- [Reddit](https://hackerone.com/reddit) 💰
+- [Reddit](https://hackerone.com/reddit) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5025,7 +5031,7 @@
   - Platform-managed program
 
   </details>
-- [Redox](https://hackerone.com/redox_bbp) 💰
+- [Redox](https://hackerone.com/redox_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5049,7 +5055,7 @@
   - Platform-managed program
 
   </details>
-- [REI BBP](https://hackerone.com/rei_bbp) 💰
+- [REI BBP](https://hackerone.com/rei_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5073,7 +5079,7 @@
   - Platform-managed program
 
   </details>
-- [Remitano](https://hackerone.com/remitano) 💰 (paused)
+- [Remitano](https://hackerone.com/remitano) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5084,7 +5090,7 @@
   - Website: http://remitano.com
 
   </details>
-- [Remitly](https://hackerone.com/remitly) 💰
+- [Remitly](https://hackerone.com/remitly) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5151,7 +5157,7 @@
   - Website: https://rghost.net
 
   </details>
-- [Ring](https://hackerone.com/ring) 💰
+- [Ring](https://hackerone.com/ring) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5162,7 +5168,7 @@
   - Website: http://ring.com
 
   </details>
-- [Ripio](https://hackerone.com/ripio) 💰
+- [Ripio](https://hackerone.com/ripio) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5197,7 +5203,7 @@
   - Platform-managed program
 
   </details>
-- [Robinhood Markets Bounty](https://hackerone.com/robinhood) 💰
+- [Robinhood Markets Bounty](https://hackerone.com/robinhood) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5209,7 +5215,7 @@
   - Platform-managed program
 
   </details>
-- [Roblox](https://hackerone.com/roblox) 💰
+- [Roblox](https://hackerone.com/roblox) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5232,7 +5238,7 @@
   - Website: https://rocket.chat
 
   </details>
-- [Rockstar Games](https://hackerone.com/rockstargames) 💰
+- [Rockstar Games](https://hackerone.com/rockstargames) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5244,7 +5250,7 @@
   - Platform-managed program
 
   </details>
-- [Ruby](https://hackerone.com/ruby) 💰
+- [Ruby](https://hackerone.com/ruby) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5277,7 +5283,7 @@
   - Website: https://rubygems.org
 
   </details>
-- [S-Pankki](https://hackerone.com/s-pankki) 💰
+- [S-Pankki](https://hackerone.com/s-pankki) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5290,7 +5296,7 @@
   - Platform-managed program
 
   </details>
-- [Scopely](https://hackerone.com/scopely) 💰
+- [Scopely](https://hackerone.com/scopely) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5302,7 +5308,7 @@
   - Platform-managed program
 
   </details>
-- [SecNews](https://hackerone.com/secnews) 💰 (paused)
+- [SecNews](https://hackerone.com/secnews) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5314,7 +5320,7 @@
   - Website: https://www.secnews.gr
 
   </details>
-- [Semrush](https://hackerone.com/semrush) 💰
+- [Semrush](https://hackerone.com/semrush) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5349,7 +5355,7 @@
   - Platform-managed program
 
   </details>
-- [Sheer](https://hackerone.com/sheer_bbp) 💰 (paused)
+- [Sheer](https://hackerone.com/sheer_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5360,7 +5366,7 @@
   - Website: https://www.sheer.com/
 
   </details>
-- [SHEIN](https://hackerone.com/shein) 💰
+- [SHEIN](https://hackerone.com/shein) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5372,7 +5378,7 @@
   - Platform-managed program
 
   </details>
-- [Shopify](https://hackerone.com/shopify) 💰
+- [Shopify](https://hackerone.com/shopify) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5383,7 +5389,7 @@
   - Website: https://www.shopify.com
 
   </details>
-- [shopify-scripts](https://hackerone.com/shopify-scripts) 💰 (paused)
+- [shopify-scripts](https://hackerone.com/shopify-scripts) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5405,7 +5411,7 @@
   - Platform-managed program
 
   </details>
-- [SideFX](https://hackerone.com/sidefx) 💰 (paused)
+- [SideFX](https://hackerone.com/sidefx) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5440,7 +5446,7 @@
   - Platform-managed program
 
   </details>
-- [SIX Group](https://hackerone.com/six-group) 💰
+- [SIX Group](https://hackerone.com/six-group) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5452,7 +5458,7 @@
   - Platform-managed program
 
   </details>
-- [SKALE Network](https://hackerone.com/skale_network) 💰 (paused)
+- [SKALE Network](https://hackerone.com/skale_network) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5463,7 +5469,7 @@
   - Website: https://skale.network
 
   </details>
-- [Slack](https://hackerone.com/slack) 💰
+- [Slack](https://hackerone.com/slack) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5486,7 +5492,7 @@
   - Platform-managed program
 
   </details>
-- [SMTP2GO BBP](https://hackerone.com/smtp2go) 💰
+- [SMTP2GO BBP](https://hackerone.com/smtp2go) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5509,7 +5515,7 @@
   - Website: https://www.smule.com
 
   </details>
-- [Snapchat](https://hackerone.com/snapchat) 💰
+- [Snapchat](https://hackerone.com/snapchat) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5543,7 +5549,7 @@
   - Platform-managed program
 
   </details>
-- [Sorare](https://hackerone.com/sorare) 💰
+- [Sorare](https://hackerone.com/sorare) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5555,7 +5561,7 @@
   - Platform-managed program
 
   </details>
-- [SpaceXSI](https://hackerone.com/spacexsi) 💰
+- [SpaceXSI](https://hackerone.com/spacexsi) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5577,7 +5583,7 @@
   - Website: https://spell.run
 
   </details>
-- [Spotify](https://hackerone.com/spotify) 💰
+- [Spotify](https://hackerone.com/spotify) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5611,7 +5617,7 @@
   - Website: https://standardnotes.com
 
   </details>
-- [Starbucks](https://hackerone.com/starbucks) 💰
+- [Starbucks](https://hackerone.com/starbucks) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5623,7 +5629,7 @@
   - Platform-managed program
 
   </details>
-- [Starbucks China](https://hackerone.com/starbucks_china) 💰
+- [Starbucks China](https://hackerone.com/starbucks_china) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5635,7 +5641,7 @@
   - Platform-managed program
 
   </details>
-- [Starbucks Japan](https://hackerone.com/starbucks_japan) 💰
+- [Starbucks Japan](https://hackerone.com/starbucks_japan) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5691,7 +5697,7 @@
   - Website: https://www.streak.com/
 
   </details>
-- [Stripchat](https://hackerone.com/stripchat) 💰
+- [Stripchat](https://hackerone.com/stripchat) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5702,7 +5708,7 @@
   - Website: https://stripchat.com
 
   </details>
-- [Stripe](https://hackerone.com/stripe) 💰
+- [Stripe](https://hackerone.com/stripe) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5736,7 +5742,7 @@
   - Website: https://supabase.com
 
   </details>
-- [Superbet](https://hackerone.com/superbet) 💰
+- [Superbet](https://hackerone.com/superbet) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5749,7 +5755,7 @@
   - Platform-managed program
 
   </details>
-- [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) 💰
+- [Superhuman (formerly Grammarly)](https://hackerone.com/superhuman) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5773,7 +5779,7 @@
   - Website: http://sweatco.in
 
   </details>
-- [Syfe](https://hackerone.com/syfe_bbp) 💰
+- [Syfe](https://hackerone.com/syfe_bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5809,7 +5815,7 @@
   - Platform-managed program
 
   </details>
-- [Temu](https://hackerone.com/temu) 💰
+- [Temu](https://hackerone.com/temu) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5833,7 +5839,7 @@
   - Platform-managed program
 
   </details>
-- [Teradici](https://hackerone.com/teradici) 💰 (paused)
+- [Teradici](https://hackerone.com/teradici) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -5856,7 +5862,7 @@
   - Platform-managed program
 
   </details>
-- [The Browser Company of NYC](https://hackerone.com/bcny) 💰
+- [The Browser Company of NYC](https://hackerone.com/bcny) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5903,7 +5909,7 @@
   - Platform-managed program
 
   </details>
-- [TikTok](https://hackerone.com/tiktok) 💰
+- [TikTok](https://hackerone.com/tiktok) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5915,7 +5921,7 @@
   - Platform-managed program
 
   </details>
-- [Tinder](https://hackerone.com/tinder) 💰
+- [Tinder](https://hackerone.com/tinder) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5951,7 +5957,7 @@
   - Platform-managed program
 
   </details>
-- [Tools for Humanity](https://hackerone.com/toolsforhumanity) 💰
+- [Tools for Humanity](https://hackerone.com/toolsforhumanity) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5974,7 +5980,7 @@
   - Website: https://www.topechelon.com
 
   </details>
-- [Tor](https://hackerone.com/torproject) 💰
+- [Tor](https://hackerone.com/torproject) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -5996,7 +6002,7 @@
   - Website: http://www.toyota.com
 
   </details>
-- [Traffic Factory](https://hackerone.com/trafficfactory) 💰 (paused)
+- [Traffic Factory](https://hackerone.com/trafficfactory) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6044,7 +6050,7 @@
   - Platform-managed program
 
   </details>
-- [Trendyol](https://hackerone.com/trendyol) 💰
+- [Trendyol](https://hackerone.com/trendyol) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6054,7 +6060,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Trip.com](https://hackerone.com/trip_com) 💰
+- [Trip.com](https://hackerone.com/trip_com) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6066,7 +6072,7 @@
   - Platform-managed program
 
   </details>
-- [TRON DAO](https://hackerone.com/tron_dao) 💰
+- [TRON DAO](https://hackerone.com/tron_dao) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6101,7 +6107,7 @@
   - Platform-managed program
 
   </details>
-- [Twilio](https://hackerone.com/twilio) 💰
+- [Twilio](https://hackerone.com/twilio) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6149,7 +6155,7 @@
   - Website: http://gsa.gov
 
   </details>
-- [Uber](https://hackerone.com/uber) 💰
+- [Uber](https://hackerone.com/uber) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6161,7 +6167,7 @@
   - Platform-managed program
 
   </details>
-- [Ubiquiti Inc.](https://hackerone.com/ui) 💰
+- [Ubiquiti Inc.](https://hackerone.com/ui) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6173,7 +6179,7 @@
   - Platform-managed program
 
   </details>
-- [Udemy](https://hackerone.com/udemy) 💰
+- [Udemy](https://hackerone.com/udemy) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6185,7 +6191,7 @@
   - Platform-managed program
 
   </details>
-- [Unico IDtech](https://hackerone.com/unico_idtech) 💰
+- [Unico IDtech](https://hackerone.com/unico_idtech) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6197,7 +6203,7 @@
   - Platform-managed program
 
   </details>
-- [Unikrn](https://hackerone.com/unikrn) 💰 (paused)
+- [Unikrn](https://hackerone.com/unikrn) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6254,7 +6260,7 @@
   - Platform-managed program
 
   </details>
-- [Upserve](https://hackerone.com/upserve) 💰 (paused)
+- [Upserve](https://hackerone.com/upserve) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6265,7 +6271,7 @@
   - Website: http://upserve.com
 
   </details>
-- [Urban Company](https://hackerone.com/urbancompany) 💰
+- [Urban Company](https://hackerone.com/urbancompany) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6276,7 +6282,7 @@
   - Website: https://www.urbancompany.com
 
   </details>
-- [Urban Dictionary](https://hackerone.com/urbandictionary) 💰 (paused)
+- [Urban Dictionary](https://hackerone.com/urbandictionary) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6299,7 +6305,7 @@
   - Platform-managed program
 
   </details>
-- [Valve](https://hackerone.com/valve) 💰
+- [Valve](https://hackerone.com/valve) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6323,7 +6329,7 @@
   - Platform-managed program
 
   </details>
-- [Varonis](https://hackerone.com/varonis) 💰
+- [Varonis](https://hackerone.com/varonis) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6371,7 +6377,7 @@
   - Platform-managed program
 
   </details>
-- [Vercel](https://hackerone.com/vercel) 💰
+- [Vercel](https://hackerone.com/vercel) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6383,7 +6389,7 @@
   - Platform-managed program
 
   </details>
-- [Vercel Open Source](https://hackerone.com/vercel-open-source) 💰 (paused)
+- [Vercel Open Source](https://hackerone.com/vercel-open-source) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6395,7 +6401,7 @@
   - Platform-managed program
 
   </details>
-- [Vercel Sandbox](https://hackerone.com/vercel_sandbox) 💰 (paused)
+- [Vercel Sandbox](https://hackerone.com/vercel_sandbox) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6406,7 +6412,7 @@
   - Website: https://vercel.com/
 
   </details>
-- [Verily Life Sciences](https://hackerone.com/verily_life_sciences) 💰
+- [Verily Life Sciences](https://hackerone.com/verily_life_sciences) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6453,7 +6459,7 @@
   - Platform-managed program
 
   </details>
-- [Via](https://hackerone.com/ridewithvia) 💰
+- [Via](https://hackerone.com/ridewithvia) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6464,7 +6470,7 @@
   - Website: https://ridewithvia.com
 
   </details>
-- [Vimeo](https://hackerone.com/vimeo) 💰
+- [Vimeo](https://hackerone.com/vimeo) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6476,7 +6482,7 @@
   - Platform-managed program
 
   </details>
-- [Visa](https://hackerone.com/visa) 💰
+- [Visa](https://hackerone.com/visa) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6488,7 +6494,7 @@
   - Platform-managed program
 
   </details>
-- [VLC (European Commission - DIGIT)](https://hackerone.com/vlc_h1c) 💰 (paused)
+- [VLC (European Commission - DIGIT)](https://hackerone.com/vlc_h1c) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6511,7 +6517,7 @@
   - Platform-managed program
 
   </details>
-- [Vodafone Oman](https://hackerone.com/vodafone_oman) 💰
+- [Vodafone Oman](https://hackerone.com/vodafone_oman) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6545,7 +6551,7 @@
   - Website: https://wakatime.com
 
   </details>
-- [Walt.io](https://hackerone.com/walt_io) 💰
+- [Walt.io](https://hackerone.com/walt_io) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6557,7 +6563,7 @@
   - Platform-managed program
 
   </details>
-- [Wealthsimple](https://hackerone.com/wealthsimple) 💰
+- [Wealthsimple](https://hackerone.com/wealthsimple) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6580,7 +6586,7 @@
   - Website: https://weblate.org/
 
   </details>
-- [WebSummit](https://hackerone.com/websummit) 💰 (paused)
+- [WebSummit](https://hackerone.com/websummit) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6602,7 +6608,7 @@
   - Platform-managed program
 
   </details>
-- [Wells Fargo Bounty](https://hackerone.com/wellsfargo-bbp) 💰
+- [Wells Fargo Bounty](https://hackerone.com/wellsfargo-bbp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6614,7 +6620,7 @@
   - Platform-managed program
 
   </details>
-- [Whatnot](https://hackerone.com/whatnot) 💰
+- [Whatnot](https://hackerone.com/whatnot) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6636,7 +6642,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [Whoop Bug Bounty](https://hackerone.com/whoop_bug_bounty) 💰
+- [Whoop Bug Bounty](https://hackerone.com/whoop_bug_bounty) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6648,7 +6654,7 @@
   - Platform-managed program
 
   </details>
-- [Wickr](https://hackerone.com/wickr) 💰
+- [Wickr](https://hackerone.com/wickr) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6660,7 +6666,7 @@
   - Platform-managed program
 
   </details>
-- [WINK](https://hackerone.com/wink_jq3al) 💰 (paused)
+- [WINK](https://hackerone.com/wink_jq3al) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6671,7 +6677,7 @@
   - Website: https://www.wink.com/
 
   </details>
-- [WisdomTree, Inc.](https://hackerone.com/wisdomtree) 💰
+- [WisdomTree, Inc.](https://hackerone.com/wisdomtree) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6683,7 +6689,7 @@
   - Platform-managed program
 
   </details>
-- [Wolt](https://hackerone.com/wolt) 💰
+- [Wolt](https://hackerone.com/wolt) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6695,7 +6701,7 @@
   - Platform-managed program
 
   </details>
-- [WordPoints](https://hackerone.com/wordpoints) 💰 (paused)
+- [WordPoints](https://hackerone.com/wordpoints) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6705,7 +6711,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [WordPress](https://hackerone.com/wordpress) 💰
+- [WordPress](https://hackerone.com/wordpress) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6739,7 +6745,7 @@
   - Platform-managed program
 
   </details>
-- [WP API](https://hackerone.com/wp-api) 💰 (paused)
+- [WP API](https://hackerone.com/wp-api) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6750,7 +6756,7 @@
   - Website: http://wp-api.org/
 
   </details>
-- [Xiaomi](https://hackerone.com/xiaomi) 💰
+- [Xiaomi](https://hackerone.com/xiaomi) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6774,7 +6780,7 @@
   - Platform-managed program
 
   </details>
-- [XVIDEOS](https://hackerone.com/xvideos) 💰
+- [XVIDEOS](https://hackerone.com/xvideos) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6797,7 +6803,7 @@
   - Website: http://www.ycombinator.com
 
   </details>
-- [Yelp](https://hackerone.com/yelp) 💰
+- [Yelp](https://hackerone.com/yelp) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6808,7 +6814,7 @@
   - Website: https://www.yelp.com
 
   </details>
-- [Yoti](https://hackerone.com/yoti) 💰
+- [Yoti](https://hackerone.com/yoti) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6819,7 +6825,7 @@
   - Website: http://www.yoti.com
 
   </details>
-- [Yuga Labs](https://hackerone.com/yuga_labs) 💰
+- [Yuga Labs](https://hackerone.com/yuga_labs) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -6831,7 +6837,7 @@
   - Platform-managed program
 
   </details>
-- [Zabbix](https://hackerone.com/zabbix) 💰 (paused)
+- [Zabbix](https://hackerone.com/zabbix) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> (paused)
   <details>
   <summary>Additional information</summary>
 
@@ -6855,7 +6861,7 @@
   - Platform-managed program
 
   </details>
-- [Zooplus](https://hackerone.com/zooplus) 💰
+- [Zooplus](https://hackerone.com/zooplus) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 

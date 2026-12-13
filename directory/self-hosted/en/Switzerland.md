@@ -4,8 +4,14 @@
 
 **17 active VDPs/bounties** · **13 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (18)](#subnational-governments-18) · [Companies & platforms (6)](#companies--platforms-6) · [Universities & institutions (5)](#universities--institutions-5)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (1)
 
@@ -23,7 +29,7 @@
 
 ## Subnational governments (18)
 
-- [Canton of Aargau](https://www.ag.ch/en/vdp) 🛡️ 🏅
+- [Canton of Aargau](https://www.ag.ch/en/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -37,7 +43,7 @@
 
   </details>
 
-- [Canton of Bern KAIO](https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html) 🛡️
+- [Canton of Bern KAIO](https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -50,7 +56,7 @@
 
   </details>
 
-- [Canton of Geneva](https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability) 🏅
+- [Canton of Geneva](https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -62,7 +68,7 @@
 
   </details>
 
-- [Canton of Jura / RCJU](https://www.jura.ch/scripts/index.aspx?idn=12853) 🛡️ 📌 🏅
+- [Canton of Jura / RCJU](https://www.jura.ch/scripts/index.aspx?idn=12853) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -89,7 +95,7 @@
 
   </details>
 
-- [City of Zürich](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) 🛡️ 🏅
+- [City of Zürich](https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -103,7 +109,7 @@
 
   </details>
 
-- [Kanton Luzern](https://informatik.lu.ch/vdp) 🛡️
+- [Kanton Luzern](https://informatik.lu.ch/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -118,7 +124,7 @@
 
   </details>
 
-- [Stadt Thun](https://www.thun.ch) 🛡️ 🏆
+- [Stadt Thun](https://www.thun.ch) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -140,7 +146,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Kanton Freiburg / Canton de Fribourg](https://www.fr.ch/.well-known/security.txt) 📩
+- [Kanton Freiburg / Canton de Fribourg](https://www.fr.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -152,7 +158,7 @@
   - security.txt published by the canton with a security contact and a contact page.
 
   </details>
-- [Kanton Graubünden](https://www.gr.ch/.well-known/security.txt) 📩
+- [Kanton Graubünden](https://www.gr.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -163,7 +169,7 @@
   - security.txt published by the canton with its own security contact address.
 
   </details>
-- [Kanton Neuenburg / Canton de Neuchâtel](https://www.ne.ch/.well-known/security.txt) 📩 🏆
+- [Kanton Neuenburg / Canton de Neuchâtel](https://www.ne.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -177,7 +183,7 @@
   - security.txt points to a public PGP key and a hall of fame.
 
   </details>
-- [Kanton Schwyz](https://www.sz.ch/.well-known/security.txt) 📩
+- [Kanton Schwyz](https://www.sz.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -188,7 +194,7 @@
   - Open to international researchers. Official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use.
 
   </details>
-- [Kanton St. Gallen](https://www.sg.ch/.well-known/security.txt) 📩 🏅
+- [Kanton St. Gallen](https://www.sg.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -200,7 +206,7 @@
   - Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html.
 
   </details>
-- [Kanton Waadt / Canton de Vaud](https://www.vd.ch/.well-known/security.txt) 📩
+- [Kanton Waadt / Canton de Vaud](https://www.vd.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -213,7 +219,7 @@
   - security.txt points to a VDP at vd.ch/vdp and to securite.ssi@vd.ch; the policy page could not be read by the crawler.
 
   </details>
-- [Kanton Zug](https://www.zg.ch/.well-known/security.txt) 📩
+- [Kanton Zug](https://www.zg.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -225,7 +231,7 @@
   - security.txt asks researchers to report technical vulnerabilities to the cantonal IT security organisation.
 
   </details>
-- [Stadt Luzern](https://www.stadtluzern.ch) 📩
+- [Stadt Luzern](https://www.stadtluzern.ch) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -237,7 +243,7 @@
   - Official imprint page read directly; anyone who finds a vulnerability in a city IT system is asked to report it via the contact form to the Fachstelle Digitale Sicherheit und Privatsphäre; reporting channel only, no testing invitation, scope or safe harbor promise; city entry, distinct from the catalogued Canton of Lucerne program.
 
   </details>
-- [Ville de Genève](https://www.ville-geneve.ch/.well-known/security.txt) 📩
+- [Ville de Genève](https://www.ville-geneve.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -248,7 +254,7 @@
   - security.txt published by the city with the contact of its information security officer.
 
   </details>
-- [Ville de Lausanne](https://www.lausanne.ch/.well-known/security.txt) 📩
+- [Ville de Lausanne](https://www.lausanne.ch/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -262,7 +268,7 @@
 
 ## Companies & platforms (6)
 
-- [Aargau Verkehr AG](https://www.aargauverkehr.ch/vdp) 🛡️ 🏅
+- [Aargau Verkehr AG](https://www.aargauverkehr.ch/vdp) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -309,7 +315,7 @@
 
   </details>
 
-- [Swisscom](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html) 💰
+- [Swisscom](https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -334,7 +340,7 @@
 
 ## Universities & institutions (5)
 
-- [Berner Fachhochschule (BFH)](https://www.bfh.ch/) 🛡️
+- [Berner Fachhochschule (BFH)](https://www.bfh.ch/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -367,7 +373,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [EPFL (École polytechnique fédérale de Lausanne)](https://www.epfl.ch/campus/services/en/it-services/security-it/) 📩
+- [EPFL (École polytechnique fédérale de Lausanne)](https://www.epfl.ch/campus/services/en/it-services/security-it/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -379,7 +385,7 @@
   - The IT security page is marked 'For community members only' and the EPFL security.txt publishes security@epfl.ch (Expires 2026-01-02). A 2016 EPFL news item mentioned a possible discretionary reward for first reports by EPFL students. No safe harbor statement found.
 
   </details>
-- [Fernfachhochschule Schweiz (FFHS)](https://www.ffhs.ch/) 📩
+- [Fernfachhochschule Schweiz (FFHS)](https://www.ffhs.ch/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -392,7 +398,7 @@
   - Signed security.txt from the Swiss Distance University of Applied Sciences pointing to its own CVD policy. The policy says it does not grant permission to conduct security testing against FFHS systems and that FFHS has no bug bounty and pays no financial reward.
 
   </details>
-- [Universität Bern](https://www.unibe.ch/) 📩
+- [Universität Bern](https://www.unibe.ch/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

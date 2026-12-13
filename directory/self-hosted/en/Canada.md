@@ -4,12 +4,18 @@
 
 **18 active VDPs/bounties** · **8 passive channels** · [National government (2)](#national-government-2) · [Subnational governments (7)](#subnational-governments-7) · [Companies & platforms (11)](#companies--platforms-11) · [Universities & institutions (5)](#universities--institutions-5) · [Open-source & infrastructure (1)](#open-source--infrastructure-1)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
-- [Canadian Digital Service](https://articles.alpha.canada.ca/security-notice/) 🛡️ 🏅 (partial)
+- [Canadian Digital Service](https://articles.alpha.canada.ca/security-notice/) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -28,7 +34,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CCCS - Canadian Centre for Cyber Security](https://www.cyber.gc.ca/en/contact-cyber-centre) 📩
+- [CCCS - Canadian Centre for Cyber Security](https://www.cyber.gc.ca/en/contact-cyber-centre) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -40,7 +46,7 @@
 
 ## Subnational governments (7)
 
-- [Alberta](https://www.alberta.ca/vulnerability-reporting-program) 🛡️
+- [Alberta](https://www.alberta.ca/vulnerability-reporting-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -53,7 +59,7 @@
 
   </details>
 
-- [Québec](https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform) 🛡️
+- [Québec](https://www.cyber.gouv.qc.ca/en/report/vulnerability-report-platform) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -66,7 +72,7 @@
 
   </details>
 
-- [UBC Physics & Astronomy](https://phas.ubc.ca/.well-known/security-policy.html) 🛡️
+- [UBC Physics & Astronomy](https://phas.ubc.ca/.well-known/security-policy.html) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -79,7 +85,7 @@
 
   </details>
 
-- [University of Victoria](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) 🏅
+- [University of Victoria](https://www.uvic.ca/systems/infosec/report-an-incident/report-a-vulnerability/index.php) <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -111,7 +117,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [British Columbia Vulnerability and Risk Management (VRM)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security) 📩
+- [British Columbia Vulnerability and Risk Management (VRM)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/information-security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -122,7 +128,7 @@
   - The B.C. Government Information Security Branch publishes VulnerabilityandRiskManagement@gov.bc.ca as the contact to report or discuss an IM/IT security vulnerability. No public testing invitation or safe harbor statement is published.
 
   </details>
-- [City of Mississauga, Ontario](https://mississauga.ca/.well-known/security.txt) 📩
+- [City of Mississauga, Ontario](https://mississauga.ca/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -136,7 +142,7 @@
 
 ## Companies & platforms (11)
 
-- [AIOrouter](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) 🛡️ 🏆
+- [AIOrouter](https://www.aiorouter.ca/docs/security/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -150,7 +156,7 @@
 
   </details>
 
-- [ATB Financial](https://www.atb.com/company/privacy-and-security/report-vulnerability) 🛡️ (partial)
+- [ATB Financial](https://www.atb.com/company/privacy-and-security/report-vulnerability) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> (partial)
   <details>
   <summary>Additional information</summary>
 
@@ -173,7 +179,7 @@
 
   </details>
 
-- [Clinical Support Systems - cab.md/mend.md](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) 🛡️ 🏆
+- [Clinical Support Systems - cab.md/mend.md](https://support.cab.md/en/articles/1836644-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -188,7 +194,7 @@
 
   </details>
 
-- [D2L Brightspace](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) 🛡️
+- [D2L Brightspace](https://community.d2l.com/brightspace/kb/articles/23533-d2l-vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -202,7 +208,7 @@
 
   </details>
 
-- [Shakepay](https://legal.shakepay.com/bug-bounty-program) 💰
+- [Shakepay](https://legal.shakepay.com/bug-bounty-program) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -214,7 +220,7 @@
 
   </details>
 
-- [Silvergoldbull](https://silvergoldbull.com/bug-bounty/) 💰
+- [Silvergoldbull](https://silvergoldbull.com/bug-bounty/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -247,7 +253,7 @@
 
   </details>
 
-- [Vidéotron](https://corpo.videotron.com/securite/vulnerabilite-web) 🛡️ 🏅
+- [Vidéotron](https://corpo.videotron.com/securite/vulnerabilite-web) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -262,7 +268,7 @@
 
   </details>
 
-- [Whatbox](https://whatbox.ca/policies/security) 🏆
+- [Whatbox](https://whatbox.ca/policies/security) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -284,7 +290,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [MacEwan University: security.txt](https://www.macewan.ca/.well-known/security.txt) 📩
+- [MacEwan University: security.txt](https://www.macewan.ca/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -294,7 +300,7 @@
   - Signed RFC 9116 file valid until 2027-03-01, with a PGP key. Policy: https://www.macewan.ca/c/policies/infosec_idm.pdf. No safe harbor or recognition is stated in the security.txt itself.
 
   </details>
-- [UFV (University of the Fraser Valley): Report a Cybersecurity Concern](https://www.ufv.ca/cybersecurity/report-incident/) 📩
+- [UFV (University of the Fraser Valley): Report a Cybersecurity Concern](https://www.ufv.ca/cybersecurity/report-incident/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -304,7 +310,7 @@
   - Accepts reports from anyone who finds a bug or vulnerability in a UFV system or website; the form is routed to the cybersecurity team. No VDP terms, authorization statement, reward or recognition are published. General inquiries: 604-864-4650.
 
   </details>
-- [University of Guelph](https://ithelp.uoguelph.ca/policy/responsible-disclosure-process) 📩
+- [University of Guelph](https://ithelp.uoguelph.ca/policy/responsible-disclosure-process) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -313,7 +319,7 @@
   - Reporting channel (no public credit)
 
   </details>
-- [University of Waterloo](https://soc.uwaterloo.ca) 📩
+- [University of Waterloo](https://soc.uwaterloo.ca) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -323,7 +329,7 @@
   - Reporting channel (no public credit)
 
   </details>
-- [Vancouver Island University: security.txt](https://www.viu.ca/.well-known/security.txt) 📩
+- [Vancouver Island University: security.txt](https://www.viu.ca/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

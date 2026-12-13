@@ -44,10 +44,10 @@ def _render_hosted_page(name: str, entries: list, synced_at: str) -> list[str]:
         "eligibility, and safe harbor directly on the platform before testing. Hosted listings are not "
         "counted as hand-verified self-hosted programs.",
         "",
-        legend("en"),
+        legend("en", "../../"),
         "",
     ]
-    lines.extend(render_hosted_entry(e) for e in entries)
+    lines.extend(render_hosted_entry(e, "../../") for e in entries)
     return lines
 
 
@@ -62,7 +62,7 @@ def _render_external_page(name: str, entries: list, synced_at: str, stem: str | 
         "**not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or "
         "other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.",
         "",
-        legend("en"),
+        legend("en", "../../"),
         "",
     ]
     lines.extend(render_external_entry(e) for e in entries)

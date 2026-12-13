@@ -4,8 +4,14 @@
 
 **5 active VDPs/bounties** · **4 passive channels** · [National government (1)](#national-government-1) · [Subnational governments (1)](#subnational-governments-1) · [Companies & platforms (4)](#companies--platforms-4) · [Universities & institutions (3)](#universities--institutions-3)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (1)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)](https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm) 📩
+- [CNCERT/CC (National Computer Network Emergency Response Technical Team/Coordination Center of China)](https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -33,7 +39,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CNCERT Guangdong Branch (广东分中心)](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) 📩
+- [CNCERT Guangdong Branch (广东分中心)](https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -46,7 +52,7 @@
 
 ## Companies & platforms (4)
 
-- [Meituan](https://security.meituan.com/) 💰 🏆 📊
+- [Meituan](https://security.meituan.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="leaderboard">
   <details>
   <summary>Additional information</summary>
 
@@ -59,7 +65,7 @@
 
   </details>
 
-- [OPPO](https://security.oppo.com/en/) 💰 🏆
+- [OPPO](https://security.oppo.com/en/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -72,7 +78,7 @@
 
   </details>
 
-- [UnionPay](https://security.unionpay.com/) 💰
+- [UnionPay](https://security.unionpay.com/) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -84,7 +90,7 @@
 
   </details>
 
-- [vivo](https://security.vivo.com.cn/#/home) 💰
+- [vivo](https://security.vivo.com.cn/#/home) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -98,7 +104,7 @@
 
 ## Universities & institutions (3)
 
-- [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/) 📊 🎁
+- [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/) <img src="../../../assets/icons/chart-column.svg" width="14" height="14" alt="leaderboard"> <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag">
   <details>
   <summary>Additional information</summary>
 
@@ -119,7 +125,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Fudan University](https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm) 📩 🏅
+- [Fudan University](https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -131,7 +137,7 @@
   - Fudan's IT office notice accepts reports about Fudan information systems from teachers, students, or any organization or individual by phone (021-65643555) or email. It promises to verify reports, follow up remediation and thank/commend valid reporters. No testing authorization or safe harbour is stated.
 
   </details>
-- [Xi'an University of Posts and Telecommunications (XUPT)](https://xxzx.xupt.edu.cn/info/1088/1827.htm) 📩 🔒 The service targets campus units, faculty and students only: "服务对象：校内单位、教职工、学生".
+- [Xi'an University of Posts and Telecommunications (XUPT)](https://xxzx.xupt.edu.cn/info/1088/1827.htm) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The service targets campus units, faculty and students only: "服务对象：校内单位、教职工、学生".
   <details>
   <summary>Additional information</summary>
 

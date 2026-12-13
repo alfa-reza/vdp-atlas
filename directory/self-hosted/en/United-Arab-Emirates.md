@@ -4,12 +4,18 @@
 
 **12 active VDPs/bounties** · **5 passive channels** · [National government (5)](#national-government-5) · [Subnational governments (2)](#subnational-governments-2) · [Companies & platforms (10)](#companies--platforms-10)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (5)
 
-- [Central Bank of the UAE (CBUAE)](https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/) 🛡️
+- [Central Bank of the UAE (CBUAE)](https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor">
   <details>
   <summary>Additional information</summary>
 
@@ -24,7 +30,7 @@
 
   </details>
 
-- [Cyber Security Council National Vulnerability Disclosure Program](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) 🛡️ 🏅 (partial) 🔒 Only qualified and approved testers registered on the CSC VDP platform may test enrolled UAE entities; testing outside the policy is illegal under UAE cybercrime law. Rewards are non-monetary recognition.
+- [Cyber Security Council National Vulnerability Disclosure Program](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy) <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> (partial) <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Only qualified and approved testers registered on the CSC VDP platform may test enrolled UAE entities; testing outside the policy is illegal under UAE cybercrime law. Rewards are non-monetary recognition.
   <details>
   <summary>Additional information</summary>
 
@@ -44,7 +50,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [aeCERT / TDRA](https://tdra.gov.ae/en/Services/report-a-cyber-incident) 📩 🔒 The cyber incident response service is for government entities only and requires a UAE Pass login.
+- [aeCERT / TDRA](https://tdra.gov.ae/en/Services/report-a-cyber-incident) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> The cyber incident response service is for government entities only and requires a UAE Pass login.
   <details>
   <summary>Additional information</summary>
 
@@ -55,7 +61,7 @@
   - AeCERT is the UAE national computer emergency response team, run by TDRA, and offers incident remediation, IoC analysis and takedown support for fraudulent or malicious websites. Incidents are reported through TDRA's digital portal with UAE Pass, or by calling 800 12. The online service is aimed at government entities, and no vulnerability disclosure policy, safe harbor or reward is published on the pages read.
 
   </details>
-- [General Commercial Gaming Regulatory Authority (GCGRA)](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) 📩
+- [General Commercial Gaming Regulatory Authority (GCGRA)](https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -67,7 +73,7 @@
   - The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated.
 
   </details>
-- [General Secretariat of the NAMLCFTPFC (UAE)](https://namlcftc.gov.ae/.well-known/security.txt) 📩
+- [General Secretariat of the NAMLCFTPFC (UAE)](https://namlcftc.gov.ae/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -86,7 +92,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Abu Dhabi Police - Aman Service](https://www.adpolice.gov.ae/en/ContactUs) 📩
+- [Abu Dhabi Police - Aman Service](https://www.adpolice.gov.ae/en/ContactUs) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -98,7 +104,7 @@
   - The official contact page lists the Aman Service (phone 8002626, aman@adpolice.gov.ae) for security and cybercrime reports. This is an incident-reporting channel, not an authorised vulnerability testing programme.
 
   </details>
-- [Dubai Electronic Security Center (DESC) - Incident Reporting](https://www.desc.gov.ae/incident-reporting/) 📩
+- [Dubai Electronic Security Center (DESC) - Incident Reporting](https://www.desc.gov.ae/incident-reporting/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -111,7 +117,7 @@
 
 ## Companies & platforms (10)
 
-- [ALAbrish Technologies](https://www.alabrishtechnologies.ae/responsible-disclosure) 🛡️ ✉️ 🏅
+- [ALAbrish Technologies](https://www.alabrishtechnologies.ae/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -125,7 +131,7 @@
 
   </details>
 
-- [Careem](https://security.careem.com/guidelines) 🏆 🔒 Public disclosure requires prior written consent from Careem, and reported information must stay confidential for five years.
+- [Careem](https://security.careem.com/guidelines) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Public disclosure requires prior written consent from Careem, and reported information must stay confidential for five years.
   <details>
   <summary>Additional information</summary>
 
@@ -153,7 +159,7 @@
 
   </details>
 
-- [Emirates NBD](https://www.emiratesnbd.com/en/security-disclosure-policy) 🛡️ 🔒 Security researchers are prohibited from publicly disclosing vulnerabilities without the prior written consent of the Emirates NBD Security team.
+- [Emirates NBD](https://www.emiratesnbd.com/en/security-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Security researchers are prohibited from publicly disclosing vulnerabilities without the prior written consent of the Emirates NBD Security team.
   <details>
   <summary>Additional information</summary>
 
@@ -169,7 +175,7 @@
 
   </details>
 
-- [Majid Al Futtaim](https://www.majidalfuttaim.com/en/responsible-disclosure-policy) 💰
+- [Majid Al Futtaim](https://www.majidalfuttaim.com/en/responsible-disclosure-policy) <img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -180,7 +186,7 @@
 
   </details>
 
-- [Mowazaf](https://mowazaf.com/security/disclosure/) 🛡️ 🏅
+- [Mowazaf](https://mowazaf.com/security/disclosure/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -194,7 +200,7 @@
 
   </details>
 
-- [noon](https://www.noon.com/uae-en/security/) 🏆 🔒 Findings must stay confidential until noon has had time to resolve them, and public acknowledgment happens only with the researcher's permission.
+- [noon](https://www.noon.com/uae-en/security/) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Findings must stay confidential until noon has had time to resolve them, and public acknowledgment happens only with the researcher's permission.
   <details>
   <summary>Additional information</summary>
 
@@ -209,7 +215,7 @@
 
   </details>
 
-- [NovaLink](https://novalink.technology) 📌 🏆 ✉️
+- [NovaLink](https://novalink.technology) <img src="../../../assets/icons/file-badge.svg" width="14" height="14" alt="CVE credit"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter">
   <details>
   <summary>Additional information</summary>
 
@@ -221,7 +227,7 @@
 
   </details>
 
-- [Wio Bank](https://wio.io/vulnerability-disclosure-program) 🛡️ 🔒 No public disclosure until a fix has been made available and communicated to affected customers.
+- [Wio Bank](https://wio.io/vulnerability-disclosure-program) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> No public disclosure until a fix has been made available and communicated to affected customers.
   <details>
   <summary>Additional information</summary>
 
@@ -235,7 +241,7 @@
 
   </details>
 
-- [Zand Bank](https://www.zand.ae/en/vulnerability-disclosure-policy) 🛡️ 🏅 🔒 No public disclosure without explicit written authorization from ZAND Bank and an agreed coordinated disclosure timeline.
+- [Zand Bank](https://www.zand.ae/en/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> No public disclosure without explicit written authorization from ZAND Bank and an agreed coordinated disclosure timeline.
   <details>
   <summary>Additional information</summary>
 

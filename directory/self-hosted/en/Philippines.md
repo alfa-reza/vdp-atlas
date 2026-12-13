@@ -4,12 +4,18 @@
 
 **3 active VDPs/bounties** · **11 passive channels** · [National government (4)](#national-government-4) · [Subnational governments (4)](#subnational-governments-4) · [Companies & platforms (2)](#companies--platforms-2) · [Universities & institutions (4)](#universities--institutions-4)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (4)
 
-- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://dict.gov.ph/) 🛡️ 📜 🏆 🔒 Cash rewards require DICT Know Your Contributor (KYC) verification: a valid government-issued ID, verified contact details, and a signed Researcher Participation Agreement (plus NBI Clearance for the private bug bounty program). Reports without KYC still receive non-monetary recognition.
+- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://dict.gov.ph/) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Cash rewards require DICT Know Your Contributor (KYC) verification: a valid government-issued ID, verified contact details, and a signed Researcher Participation Agreement (plus NBI Clearance for the private bug bounty program). Reports without KYC still receive non-monetary recognition.
   <details>
   <summary>Additional information</summary>
 
@@ -32,7 +38,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Department of Energy](https://doe.gov.ph/.well-known/security.txt) 📩
+- [Department of Energy](https://doe.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -42,7 +48,7 @@
   - Verified security.txt (expires 2027-07-01)
 
   </details>
-- [National Computer Emergency Response Team (NCERT / CERT-PH) incident submission](https://www.ncert.gov.ph/submit-an-incident/) 📩
+- [National Computer Emergency Response Team (NCERT / CERT-PH) incident submission](https://www.ncert.gov.ph/submit-an-incident/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -52,7 +58,7 @@
   - The national CERT under the DICT Cybersecurity Bureau accepts incident reports (check the live page for current email and phone contacts). NCERT also publishes advisories. No public VDP terms, safe harbor, HoF or bounty are stated.
 
   </details>
-- [PCSSD](https://pcssd.gov.ph/.well-known/security.txt) 📩
+- [PCSSD](https://pcssd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -70,7 +76,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Bago City Water District](https://bagocitywd.gov.ph/.well-known/security.txt) 📩
+- [Bago City Water District](https://bagocitywd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -80,7 +86,7 @@
   - Gmail contact (weak professionalism signal)
 
   </details>
-- [Davao City Water District](https://davao-water.gov.ph/.well-known/security.txt) 📩
+- [Davao City Water District](https://davao-water.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -90,7 +96,7 @@
   - Infosec contact.
 
   </details>
-- [Iligan City Cyber Incident Response System (CIRS)](https://ictc.iligan.gov.ph/iims/cirs/) 📩
+- [Iligan City Cyber Incident Response System (CIRS)](https://ictc.iligan.gov.ph/iims/cirs/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -101,7 +107,7 @@
   - Cyber incident reporting portal run by the Iligan City Information and Communications Technology Center. Citizens and city employees can report phishing, malware, ransomware, data breaches, unauthorised access and similar incidents without an account; reports are handled confidentially under the Data Privacy Act.
 
   </details>
-- [Valenzuela City security.txt](https://nocontact.valenzuela.gov.ph/security.txt) 📩
+- [Valenzuela City security.txt](https://nocontact.valenzuela.gov.ph/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -115,7 +121,7 @@
 
 ## Companies & platforms (2)
 
-- [Asian Development Bank](https://www.adb.org/who-we-are/cybersecurity) 🏆
+- [Asian Development Bank](https://www.adb.org/who-we-are/cybersecurity) <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame">
   <details>
   <summary>Additional information</summary>
 
@@ -127,7 +133,7 @@
 
   </details>
 
-- [GCash](https://gcash.com/vulnerability-disclosure-program-policy) 🛡️ 🏅
+- [GCash](https://gcash.com/vulnerability-disclosure-program-policy) <img src="../../../assets/icons/shield-check.svg" width="14" height="14" alt="safe harbor"> <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit">
   <details>
   <summary>Additional information</summary>
 
@@ -148,7 +154,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Ateneo de Manila University - University Data Protection Office](https://ateneo.edu/central/udpo/faqs/security-incidents) 📩
+- [Ateneo de Manila University - University Data Protection Office](https://ateneo.edu/central/udpo/faqs/security-incidents) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -159,7 +165,7 @@
   - The University Data Protection Office and its Security Incident Response Team accept reports of security incidents and data breaches through a public Contact Form and alert.udpo@ateneo.edu (complaints; info.udpo@ateneo.edu for inquiries). This is an incident-reporting channel, not an authorization to test systems; no vulnerability disclosure policy or bug bounty was found.
 
   </details>
-- [University of Nueva Caceres](https://unc.edu.ph/.well-known/security.txt) 📩
+- [University of Nueva Caceres](https://unc.edu.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -168,7 +174,7 @@
   - security.txt per aggregator only (unc.edu.ph); verify live before reporting.
 
   </details>
-- [UP Diliman](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) 📩
+- [UP Diliman](https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -179,7 +185,7 @@
   - Open to international researchers. Privacy-incident channel open to anyone (dpo.updiliman@up.edu.ph); incident reporting, not a vuln VDP.
 
   </details>
-- [UP Mindanao](https://upmin.edu.ph/.well-known/security.txt) 📩
+- [UP Mindanao](https://upmin.edu.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 

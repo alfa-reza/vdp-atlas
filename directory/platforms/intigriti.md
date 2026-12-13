@@ -5,10 +5,16 @@
 > [!NOTE]
 > **143 public programs** synced from Intigriti (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs.
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
 
-- [1Password Bug Bounty Program](https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail) 💰
+<img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
+
+- [1Password Bug Bounty Program](https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -28,7 +34,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) 💰
+- [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -38,7 +44,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) 💰
+- [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -49,7 +55,7 @@
   - Country: NL (inferred by scraper, unverified)
 
   </details>
-- [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) 💰
+- [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -60,7 +66,7 @@
   - Country: PL (inferred by scraper, unverified)
 
   </details>
-- [Altera](https://www.intigriti.com/programs/altera/altera/detail) 💰
+- [Altera](https://www.intigriti.com/programs/altera/altera/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -81,7 +87,7 @@
   - Country: DE (inferred by scraper, unverified)
 
   </details>
-- [Arm](https://www.intigriti.com/programs/arm/arm/detail) 💰
+- [Arm](https://www.intigriti.com/programs/arm/arm/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -122,7 +128,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) 💰
+- [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -153,7 +159,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [BMW Group](https://www.intigriti.com/programs/bmw/bmwgroup/detail) 💰
+- [BMW Group](https://www.intigriti.com/programs/bmw/bmwgroup/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -164,7 +170,7 @@
   - Country: DE (inferred by scraper, unverified)
 
   </details>
-- [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) 💰
+- [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -216,7 +222,7 @@
   - Country: CA (inferred by scraper, unverified)
 
   </details>
-- [Capital.com](https://www.intigriti.com/programs/capitalcom/capitalcom/detail) 💰
+- [Capital.com](https://www.intigriti.com/programs/capitalcom/capitalcom/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -236,7 +242,7 @@
   - Out-of-scope assets: 17
 
   </details>
-- [Cloudways by DigitalOcean](https://www.intigriti.com/programs/digitalocean/cloudways/detail) 💰
+- [Cloudways by DigitalOcean](https://www.intigriti.com/programs/digitalocean/cloudways/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -246,7 +252,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [CM.com](https://www.intigriti.com/programs/cmcom/cmcom/detail) 💰
+- [CM.com](https://www.intigriti.com/programs/cmcom/cmcom/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -298,7 +304,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) 💰
+- [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -309,7 +315,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) 💰
+- [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -320,7 +326,7 @@
   - Country: NL (inferred by scraper, unverified)
 
   </details>
-- [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) 💰
+- [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -352,7 +358,7 @@
   - Out-of-scope assets: 3
 
   </details>
-- [DigitalOcean](https://www.intigriti.com/programs/digitalocean/digitalocean/detail) 💰
+- [DigitalOcean](https://www.intigriti.com/programs/digitalocean/digitalocean/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -372,7 +378,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) 💰
+- [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -393,7 +399,7 @@
   - Country: NL (inferred by scraper, unverified)
 
   </details>
-- [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) 💰
+- [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -413,7 +419,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) 💰
+- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -444,7 +450,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [eHealth Hub VZN KUL](https://www.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul/detail) 💰
+- [eHealth Hub VZN KUL](https://www.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -455,7 +461,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [EURid](https://www.intigriti.com/programs/eurid/eurid/detail) 💰
+- [EURid](https://www.intigriti.com/programs/eurid/eurid/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -485,7 +491,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) 💰
+- [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -495,7 +501,7 @@
   - Out-of-scope assets: 6
 
   </details>
-- [Fing Bug Bounty Program](https://www.intigriti.com/programs/lansweeper/fing/detail) 💰
+- [Fing Bug Bounty Program](https://www.intigriti.com/programs/lansweeper/fing/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -505,7 +511,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) 💰
+- [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -547,7 +553,7 @@
   - Country: DE (inferred by scraper, unverified)
 
   </details>
-- [Here Technologies](https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail) 💰
+- [Here Technologies](https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -557,7 +563,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) 💰
+- [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -568,7 +574,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) 💰
+- [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -599,7 +605,7 @@
   - Out-of-scope assets: 4
 
   </details>
-- [Housing Application (huisvestingsapp) Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/huisvesting/detail) 💰
+- [Housing Application (huisvestingsapp) Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/huisvesting/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -620,7 +626,7 @@
   - Out-of-scope assets: 3
 
   </details>
-- [Humo](https://www.intigriti.com/programs/dpgm/humo/detail) 💰
+- [Humo](https://www.intigriti.com/programs/dpgm/humo/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -631,7 +637,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [ICI PARIS XL](https://www.intigriti.com/programs/aswatson/iciparisxl/detail) 💰
+- [ICI PARIS XL](https://www.intigriti.com/programs/aswatson/iciparisxl/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -652,7 +658,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [InnoGames](https://www.intigriti.com/programs/innogames/innogames/detail) 💰
+- [InnoGames](https://www.intigriti.com/programs/innogames/innogames/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -672,7 +678,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Intergamma](https://www.intigriti.com/programs/intergamma/intergamma/detail) 💰
+- [Intergamma](https://www.intigriti.com/programs/intergamma/intergamma/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -683,7 +689,7 @@
   - Country: NL (inferred by scraper, unverified)
 
   </details>
-- [intigriti](https://www.intigriti.com/programs/intigriti/intigriti/detail) 💰
+- [intigriti](https://www.intigriti.com/programs/intigriti/intigriti/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -723,7 +729,7 @@
   - Out-of-scope assets: 3
 
   </details>
-- [Kruidvat](https://www.intigriti.com/programs/aswatson/kruidvat/detail) 💰
+- [Kruidvat](https://www.intigriti.com/programs/aswatson/kruidvat/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -745,7 +751,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [Libelle](https://www.intigriti.com/programs/dpgm/libelle/detail) 💰
+- [Libelle](https://www.intigriti.com/programs/dpgm/libelle/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -766,7 +772,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [Lightspark Public Bug Bounty](https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail) 💰
+- [Lightspark Public Bug Bounty](https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -786,7 +792,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Marionnaud](https://www.intigriti.com/programs/aswatson/marionnaud/detail) 💰
+- [Marionnaud](https://www.intigriti.com/programs/aswatson/marionnaud/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -807,7 +813,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Mobile Vikings](https://www.intigriti.com/programs/mv/mobilevikings/detail) 💰
+- [Mobile Vikings](https://www.intigriti.com/programs/mv/mobilevikings/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -828,7 +834,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) 💰
+- [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -838,7 +844,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Nexuzhealth](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail) 💰
+- [Nexuzhealth](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -858,7 +864,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) 💰
+- [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -869,7 +875,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [Ninja Kiwi Games Bug Bounty program](https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail) 💰
+- [Ninja Kiwi Games Bug Bounty program](https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -879,7 +885,7 @@
   - Out-of-scope assets: 5
 
   </details>
-- [NVIDIA Public Bug Bounty](https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail) 💰
+- [NVIDIA Public Bug Bounty](https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -909,7 +915,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Online enrollment for students Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) 💰
+- [Online enrollment for students Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -950,7 +956,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Personio](https://www.intigriti.com/programs/personio/personio/detail) 💰
+- [Personio](https://www.intigriti.com/programs/personio/personio/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -960,7 +966,7 @@
   - Out-of-scope assets: 7
 
   </details>
-- [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) 💰
+- [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -981,7 +987,7 @@
   - Country: NO (inferred by scraper, unverified)
 
   </details>
-- [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) 💰
+- [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1053,7 +1059,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail) 💰
+- [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1063,7 +1069,7 @@
   - Out-of-scope assets: 13
 
   </details>
-- [Rivian Bug Bounty](https://www.intigriti.com/programs/rivian/rivianbugbounty/detail) 💰
+- [Rivian Bug Bounty](https://www.intigriti.com/programs/rivian/rivianbugbounty/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1093,7 +1099,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) 💰
+- [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1114,7 +1120,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [SimScale](https://www.intigriti.com/programs/simscale/simscale/detail) 💰
+- [SimScale](https://www.intigriti.com/programs/simscale/simscale/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1124,7 +1130,7 @@
   - Out-of-scope assets: 2
 
   </details>
-- [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) 💰
+- [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1165,7 +1171,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Sqills](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail) 💰
+- [Sqills](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1186,7 +1192,7 @@
   - Country: SE (inferred by scraper, unverified)
 
   </details>
-- [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) 💰
+- [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1226,7 +1232,7 @@
   - Out-of-scope assets: 8
 
   </details>
-- [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) 💰
+- [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1257,7 +1263,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Tomorrowland](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail) 💰
+- [Tomorrowland](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1267,7 +1273,7 @@
   - Out-of-scope assets: 0
 
   </details>
-- [Torfs](https://www.intigriti.com/programs/torfs/torfs/detail) 💰
+- [Torfs](https://www.intigriti.com/programs/torfs/torfs/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1278,7 +1284,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [Trouw](https://www.intigriti.com/programs/dpgm/trouw/detail) 💰
+- [Trouw](https://www.intigriti.com/programs/dpgm/trouw/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1299,7 +1305,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [Tweakers](https://www.intigriti.com/programs/dpgm/tweakers/detail) 💰
+- [Tweakers](https://www.intigriti.com/programs/dpgm/tweakers/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1341,7 +1347,7 @@
   - Country: CH (inferred by scraper, unverified)
 
   </details>
-- [Uphold](https://www.intigriti.com/programs/Uphold/upholdcom/detail) 💰
+- [Uphold](https://www.intigriti.com/programs/Uphold/upholdcom/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1351,7 +1357,7 @@
   - Out-of-scope assets: 22
 
   </details>
-- [UZ Leuven](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail) 💰
+- [UZ Leuven](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1402,7 +1408,7 @@
   - Out-of-scope assets: 1
 
   </details>
-- [VRT](https://www.intigriti.com/programs/vrtnv/vrtnv/detail) 💰
+- [VRT](https://www.intigriti.com/programs/vrtnv/vrtnv/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1413,7 +1419,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [VTM GO](https://www.intigriti.com/programs/dpgm/vtmgo/detail) 💰
+- [VTM GO](https://www.intigriti.com/programs/dpgm/vtmgo/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 
@@ -1435,7 +1441,7 @@
   - Country: BE (inferred by scraper, unverified)
 
   </details>
-- [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) 💰
+- [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) <img src="../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty">
   <details>
   <summary>Additional information</summary>
 

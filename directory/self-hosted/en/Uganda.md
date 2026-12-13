@@ -4,8 +4,14 @@
 
 **0 active VDPs/bounties** · **6 passive channels** · [National government (2)](#national-government-2) · [Companies & platforms (3)](#companies--platforms-3) · [Universities & institutions (1)](#universities--institutions-1)
 
-> 💰 Monetary bounty · 🛡️ Safe harbor (as stated) · 🏆 Hall of Fame · 📜 Certificate · 🏅 Public credit · ✉️ Appreciation letter · 🎁 Swag · 🔒 Restricted / invite-only · 📩 Passive only
-> *Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+<img src="../../../assets/icons/banknote.svg" width="14" height="14" alt="monetary bounty"> Monetary bounty · <img src="../../../assets/icons/shield.svg" width="14" height="14" alt="safe harbor"> Safe harbor (as stated) · <img src="../../../assets/icons/trophy.svg" width="14" height="14" alt="Hall of Fame"> Hall of Fame · <img src="../../../assets/icons/certificate.svg" width="14" height="14" alt="certificate"> Certificate · <img src="../../../assets/icons/medal.svg" width="14" height="14" alt="public credit"> Public credit · <img src="../../../assets/icons/mail.svg" width="14" height="14" alt="appreciation letter"> Appreciation letter · <img src="../../../assets/icons/gift.svg" width="14" height="14" alt="swag"> Swag · <img src="../../../assets/icons/lock.svg" width="14" height="14" alt="restricted"> Restricted / invite-only · <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only"> Passive only
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy.*
+
+</details>
 
 ## National government (2)
 
@@ -14,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT.UG/CC (NITA-U)](https://cert.ug/) 📩
+- [CERT.UG/CC (NITA-U)](https://cert.ug/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -25,7 +31,7 @@
   - National CERT under NITA-U (also info@nita.go.ug). Identity note: distinct from UCC CERT below; this entry previously merged the two.
 
   </details>
-- [UCC CERT](https://www.ug-cert.ug/) 📩
+- [UCC CERT](https://www.ug-cert.ug/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -44,7 +50,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [MTN Uganda security.txt](https://www.mtn.co.ug/.well-known/security.txt) 📩
+- [MTN Uganda security.txt](https://www.mtn.co.ug/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -55,7 +61,7 @@
   - Local RFC 9116 security.txt headed 'MTN Secure Vulnerability Disclosure'; contacts are cybersecurity@mtn.com (group) and ITSSSecurity.UG@mtn.com (Uganda). The MTN Group HackerOne program is already listed separately in GLOBAL; this entry records the Uganda subsidiary's own domain-level channel. No policy, safe harbor or reward is stated.
 
   </details>
-- [RENU-CERT (Uganda)](https://cert.renu.ac.ug/about/) 📩
+- [RENU-CERT (Uganda)](https://cert.renu.ac.ug/about/) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -66,7 +72,7 @@
   - Education-network coordination channel (not open testing); constituency = RENU member institutions; RFC 2350 at https://cert.renu.ac.ug/csirt-character/ (also info@renu.ac.ug); strongest track record of this group.
 
   </details>
-- [Wifii / Liky Corporation](https://www.likycorporation.com/legal/security) 📩
+- [Wifii / Liky Corporation](https://www.likycorporation.com/legal/security) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
@@ -84,7 +90,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Makerere University DICTS](https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university) 📩
+- [Makerere University DICTS](https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university) <img src="../../../assets/icons/inbox.svg" width="14" height="14" alt="passive reporting only">
   <details>
   <summary>Additional information</summary>
 
