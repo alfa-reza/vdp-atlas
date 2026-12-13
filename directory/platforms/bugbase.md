@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **20 public programs** synced from Bugbase (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **20 public programs** synced from Bugbase (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | In-scope | State |
 |---|---|---|---|---:|---|

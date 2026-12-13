@@ -1,6 +1,6 @@
 {
   "platform": "bugbop",
-  "synced_at": "2026-12-12",
+  "synced_at": "2026-12-13",
   "programs": [
     {
       "id": "bugbop-1a81a23b-23b2-4112-b37e-741ba53d5424",
@@ -38,6 +38,25 @@
       "scope_in_count": 5,
       "scope_out_count": 4,
       "submission_state": "open",
+      "managed": false
+    },
+    {
+      "id": "bugbop-419648da-8643-4f02-8c86-d63bc500867c",
+      "platform": "bugbop",
+      "name": "Gleam.io's Bugbop program",
+      "program_url": "https://bugbop.com/programs/419648da-8643-4f02-8c86-d63bc500867c",
+      "website": "https://gleam.io",
+      "country_code": "GLOBAL",
+      "country_basis": "domain",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 0,
+      "reward_max": 1200,
+      "reward_currency": "USD",
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "invite_only",
       "managed": false
     },
     {

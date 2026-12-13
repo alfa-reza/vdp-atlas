@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **87 public programs** synced from Standoff 365 (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **87 public programs** synced from Standoff 365 (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | In-scope | State |
 |---|---|---|---|---:|---|
@@ -27,7 +27,7 @@
 | [MaxPatrol O2](https://bugbounty.standoff365.com/en-US/programs/mx_o2) | GLOBAL | unknown | up to 500,000 RUB | 1 | open |
 | [MaxPatrol SIEM](https://bugbounty.standoff365.com/en-US/programs/pt_siem) | GLOBAL | unknown | up to 500,000 RUB | 1 | open |
 | [MaxPatrol VM](https://bugbounty.standoff365.com/en-US/programs/mx_vm) | GLOBAL | unknown | up to 500,000 RUB | 1 | open |
-| [METASCAN](https://bugbounty.standoff365.com/en-US/programs/metascan) | GLOBAL | unknown | up to 500,000 RUB | 0 | invite_only |
+| [METASCAN](https://bugbounty.standoff365.com/en-US/programs/metascan) | GLOBAL | unknown | up to 500,000 RUB | - | invite_only |
 | [MyReviews](https://bugbounty.standoff365.com/en-US/programs/MyReviews) | RU | unknown | up to 50,000 RUB | 3 | open |
 | [Odnoklassniki](https://bugbounty.standoff365.com/en-US/programs/odnoklassniki_vk) | GLOBAL | unknown | up to 1,000,000 RUB | 1 | open |
 | [Okko](https://bugbounty.standoff365.com/en-US/programs/okko) | GLOBAL | unknown | up to 500,000 RUB | 53 | open |

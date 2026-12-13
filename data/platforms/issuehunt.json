@@ -1,6 +1,6 @@
 {
   "platform": "issuehunt",
-  "synced_at": "2026-12-12",
+  "synced_at": "2026-12-13",
   "programs": [
     {
       "id": "issuehunt-0058d64d-f29d-419c-8dae-c8600a3a3d5b",
@@ -17,7 +17,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -36,7 +36,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 12,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -55,7 +55,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -74,7 +74,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -93,7 +93,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -112,7 +112,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -131,7 +131,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -150,7 +150,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 9,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -169,7 +169,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -188,7 +188,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -206,8 +206,8 @@
       "reward_max": 300000,
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 0,
+      "scope_in_count": null,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -226,7 +226,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -244,8 +244,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 0,
+      "scope_in_count": null,
+      "scope_out_count": null,
       "submission_state": "invite_only",
       "managed": false
     },
@@ -264,7 +264,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -283,7 +283,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 13,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -302,7 +302,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -321,7 +321,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -340,7 +340,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -359,7 +359,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -378,7 +378,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -396,8 +396,8 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 0,
+      "scope_in_count": null,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -416,7 +416,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -435,7 +435,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -454,7 +454,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -473,7 +473,7 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     },
@@ -492,7 +492,7 @@
       "reward_currency": "JPY",
       "safe_harbor": "unknown",
       "scope_in_count": 3,
-      "scope_out_count": 0,
+      "scope_out_count": null,
       "submission_state": "open",
       "managed": false
     }

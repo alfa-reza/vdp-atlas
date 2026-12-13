@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **155 public programs** synced from Immunefi (last synced `2026-12-12`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **154 public programs** synced from Immunefi (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
 
 | Program | Country | Type | Reward | In-scope | State |
 |---|---|---|---|---:|---|
@@ -17,7 +17,6 @@
 | [1inch - Web](https://immunefi.com/bug-bounty/1inch-web/information/) | GLOBAL | unknown | up to 50,000 USD | 3 | open |
 | [AAVE](https://immunefi.com/bug-bounty/aave/information/) | GLOBAL | unknown | up to 1,000,000 USD | 82 | open |
 | [Aera](https://immunefi.com/bug-bounty/aera/information/) | GLOBAL | unknown | up to 500,000 USD | 29 | open |
-| [Aevo](https://immunefi.com/bug-bounty/Aevo/information/) | GLOBAL | unknown | up to 300,000 USD | 2 | open |
 | [Alchemix](https://immunefi.com/bug-bounty/alchemix-1/information/) | FI | unknown | up to 150,000 USD | 2 | open |
 | [Aleo](https://immunefi.com/bug-bounty/aleo/information/) | GLOBAL | unknown | up to 30,000 USD | 3 | open |
 | [Ankr](https://immunefi.com/bug-bounty/ankr/information/) | GLOBAL | unknown | up to 500,000 USD | 7 | open |
@@ -42,7 +41,7 @@
 | [Boba Network](https://immunefi.com/bug-bounty/bobanetwork/information/) | GLOBAL | unknown | up to 3,000 USD | 3 | open |
 | [CapyFi](https://immunefi.com/bug-bounty/capyfi/information/) | GLOBAL | unknown | up to 1,000,000 USD | 12 | open |
 | [Celer](https://immunefi.com/bug-bounty/celer/information/) | GLOBAL | unknown | up to 200,000 USD | 16 | open |
-| [Chainlink](https://immunefi.com/bug-bounty/chainlink/information/) | GLOBAL | unknown | up to 3,000,000 USD | 25 | open |
+| [Chainlink](https://immunefi.com/bug-bounty/chainlink/information/) | GLOBAL | unknown | up to 3,000,000 USD | 26 | open |
 | [Charm](https://immunefi.com/bug-bounty/charm/information/) | GLOBAL | unknown | up to 6,000 USD | 3 | open |
 | [Compound Finance](https://immunefi.com/bug-bounty/compoundfinance/information/) | GLOBAL | unknown | up to 1,000,000 USD | 255 | open |
 | [Cosmos](https://immunefi.com/bug-bounty/cosmos/information/) | GLOBAL | unknown | up to 50,000 USD | 24 | open |
