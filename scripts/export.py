@@ -9,6 +9,12 @@ Exports canonical JSON under `data/` to `dist/` (gitignored):
   - domains : Active target domains only (domains.txt, excludes passive programs)
 
 Run with no arguments for a 3-step interactive prompt, or pass CLI flags.
+
+Use --source self-hosted (default, legacy behaviour), hosted (platform-hosted
+listings), external (external directory references), or all (self-hosted +
+hosted + external, distinguished by the dataset field). Platform/external
+records use program_type platform_hosted/external_reference (never `active`)
+and are never written to domains.txt active targets.
 """
 from __future__ import annotations
 
@@ -26,8 +32,11 @@ _SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
 if _SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, _SCRIPTS_DIR)
 
+from dataset import load_platform_docs  # noqa: E402
 from platforms import is_platform_host  # noqa: E402
 from validate import _ENUMS  # noqa: E402
+
+SOURCES = ("self-hosted", "hosted", "external", "all")
 
 FORMATS = ("json", "sqlite", "csv", "jsonl", "domains")
 VALID_CATEGORIES = _ENUMS["category"]
@@ -48,6 +57,11 @@ class Config:
     reward: list[str] = field(default_factory=list)
     search: str = ""
     compact: bool = False
+    # self-hosted (default, legacy behaviour) | hosted | external | all
+    # `all` = self-hosted + platform-hosted + external references, each record
+    # tagged with dataset/program_type so consumers can separate them.
+    # External references are never merged into `domains.txt` active targets.
+    source: str = "self-hosted"
 
 
 def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]]:
@@ -58,6 +72,67 @@ def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]
     countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
     return programs, countries, dnt
+
+
+def normalize_platform_entry(e: dict, kind: str) -> dict:
+    """Map a scraper listing onto the exporter's flat program shape.
+
+    Hosted/external listings are deliberately NOT program_type=active:
+    `active` is reserved for hand-verified self-hosted programs, so SQLite
+    views v_active_programs and domains.txt can never absorb them.
+    `stated` safe harbor is preserved as-is, never upgraded to `explicit`.
+    The untouched scraper record is kept under `platform_listing`.
+    """
+    org = e.get("org_type")
+    category = {"government": "national_government", "education": "university"}.get(org, "company")
+    offers = e.get("offers_bounties")
+    reward = "paid" if offers is True else ("none" if offers is False else "unknown")
+    is_external = kind == "external"
+    return {
+        "id": e.get("id", ""),
+        "name": e.get("name", ""),
+        "country_code": e.get("country_code") or "GLOBAL",
+        "category": category,
+        "program_type": "external_reference" if is_external else "platform_hosted",
+        "dataset": "external" if is_external else "platform_hosted",
+        "verified": False,
+        "submission_state": e.get("submission_state"),
+        "official_url": e.get("program_url") or "",
+        "policy_url": e.get("policy_url") or "",
+        "contact_url": e.get("disclosure_url") or "",
+        "contact_email": e.get("contact_email") or "",
+        "securitytxt_url": "",
+        "pgp_key_url": "",
+        "hall_of_fame_url": "",
+        "domains": [],
+        "channels": [],
+        "safe_harbor": e.get("safe_harbor") or "unknown",
+        "safe_harbor_evidence": "",
+        "recognition": [],
+        "reward": reward,
+        "reward_details": {"en": "", "id": ""},
+        "languages": ["unknown"],
+        "restriction": None,
+        "source": "platform_scraper",
+        "featured_beginner": False,
+        "notes": {"en": "", "id": ""},
+        "platform_listing": dict(e),
+    }
+
+
+def load_source_dataset(root: pathlib.Path, source: str) -> tuple[list[dict], list[dict], list[dict]]:
+    """Default (`self-hosted`) is byte-for-byte the legacy dataset."""
+    programs, countries, dnt = load_dataset(root)
+    if source == "self-hosted":
+        return programs, countries, dnt
+    docs = load_platform_docs(root)
+    kinds = {"hosted": {"hosted"}, "external": {"external"}, "all": {"hosted", "external"}}[source]
+    extra = [normalize_platform_entry(e, d["kind"]) for d in docs if d["kind"] in kinds for e in d["entries"]]
+    return (programs + extra) if source == "all" else extra, countries, dnt
+
+
+def _source_tag(cfg: Config) -> str:
+    return "" if cfg.source == "self-hosted" else f".{cfg.source}"
 
 
 def filter_programs(programs: list[dict], cfg: Config) -> list[dict]:
@@ -165,6 +240,7 @@ def export_json(
             "exported_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "lang": cfg.lang,
             "total_programs": len(programs),
+            "source": cfg.source,
             "total_countries": len(countries),
             "total_do_not_test": len(dnt),
         },
@@ -173,7 +249,7 @@ def export_json(
         "do_not_test": [localize_dnt(d, cfg.lang) for d in dnt],
     }
     ext = ".min.json" if cfg.compact else ".json"
-    out_path = out_dir / f"vdp-atlas{_suffix(cfg.lang)}{ext}"
+    out_path = out_dir / f"vdp-atlas{_suffix(cfg.lang)}{_source_tag(cfg)}{ext}"
     text = (
         json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
         if cfg.compact
@@ -186,7 +262,7 @@ def export_json(
 def export_jsonl(
     out_dir: pathlib.Path, programs: list[dict], cfg: Config
 ) -> tuple[pathlib.Path, str]:
-    out_path = out_dir / f"programs{_suffix(cfg.lang)}.jsonl"
+    out_path = out_dir / f"programs{_suffix(cfg.lang)}{_source_tag(cfg)}.jsonl"
     with out_path.open("w", encoding="utf-8", newline="\n") as fh:
         for p in programs:
             fh.write(json.dumps(localize_program(p, cfg.lang), ensure_ascii=False, separators=(",", ":")) + "\n")
@@ -204,9 +280,9 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
         return json.dumps(arr, ensure_ascii=False) if for_sqlite else "; ".join(str(x) for x in arr)
 
     row: dict[str, Any] = {
-        "id": p["id"],
-        "name": p["name"],
-        "country_code": p["country_code"],
+        "id": p.get("id", ""),
+        "name": p.get("name", ""),
+        "country_code": p.get("country_code", "GLOBAL"),
     }
     if not for_sqlite:
         if lang == "all":
@@ -216,8 +292,8 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
             row["country_name"] = c.get(f"name_{lang}") or c.get("name_en", "")
 
     row.update({
-        "category": p["category"],
-        "program_type": p["program_type"],
+        "category": p.get("category", "company"),
+        "program_type": p.get("program_type", ""),
         "official_url": p.get("official_url") or (None if for_sqlite else ""),
         "policy_url": p.get("policy_url") or (None if for_sqlite else ""),
         "contact_url": p.get("contact_url") or (None if for_sqlite else ""),
@@ -227,10 +303,10 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
         "hall_of_fame_url": p.get("hall_of_fame_url") or (None if for_sqlite else ""),
         "domains_json" if for_sqlite else "domains": fmt_arr(p.get("domains")),
         "channels_json" if for_sqlite else "channels": fmt_arr(p.get("channels")),
-        "safe_harbor": p["safe_harbor"],
+        "safe_harbor": p.get("safe_harbor", "unknown"),
         "safe_harbor_evidence": p.get("safe_harbor_evidence") or (None if for_sqlite else ""),
         "recognition_json" if for_sqlite else "recognition": fmt_arr(p.get("recognition")),
-        "reward": p["reward"],
+        "reward": p.get("reward", "unknown"),
     })
 
     if lang == "all":
@@ -247,7 +323,7 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
     else:
         row["restriction"] = _pick(restr, lang) or (None if for_sqlite else "")
 
-    row["source"] = p["source"]
+    row["source"] = p.get("source", "")
     row["featured_beginner"] = (1 if p.get("featured_beginner") else 0) if for_sqlite else ("true" if p.get("featured_beginner") else "false")
 
     if lang == "all":
@@ -261,7 +337,7 @@ def _program_flat_row(p: dict, cmap: dict[str, dict], lang: str, for_sqlite: boo
 def export_csv(
     out_dir: pathlib.Path, programs: list[dict], cmap: dict[str, dict], cfg: Config
 ) -> tuple[pathlib.Path, str]:
-    out_path = out_dir / f"programs{_suffix(cfg.lang)}.csv"
+    out_path = out_dir / f"programs{_suffix(cfg.lang)}{_source_tag(cfg)}.csv"
     rows = [_program_flat_row(p, cmap, cfg.lang, for_sqlite=False) for p in programs]
     with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
         if rows:
@@ -283,7 +359,7 @@ def _insert_dicts(cur: sqlite3.Cursor, table: str, rows: list[dict[str, Any]]) -
 def export_sqlite(
     out_dir: pathlib.Path, programs: list[dict], countries: list[dict], dnt: list[dict], cmap: dict[str, dict], cfg: Config
 ) -> tuple[pathlib.Path, str]:
-    out_path = out_dir / f"vdp-atlas{_suffix(cfg.lang)}.sqlite"
+    out_path = out_dir / f"vdp-atlas{_suffix(cfg.lang)}{_source_tag(cfg)}.sqlite"
     if out_path.exists():
         out_path.unlink()
 
@@ -348,10 +424,10 @@ def export_sqlite(
     return out_path, f"{len(programs)} programs (SQLite + views, lang={cfg.lang})"
 
 
-def export_domains(out_dir: pathlib.Path, programs: list[dict]) -> tuple[pathlib.Path, str]:
+def export_domains(out_dir: pathlib.Path, programs: list[dict], cfg: Config | None = None) -> tuple[pathlib.Path, str]:
     active = [p for p in programs if p["program_type"] == "active"]
     domains = sorted({d.strip().lower() for p in active for d in (p.get("domains") or []) if d.strip() and not is_platform_host(d.strip())})
-    out_path = out_dir / "domains.txt"
+    out_path = out_dir / (f"domains{_source_tag(cfg)}.txt" if cfg else "domains.txt")
     out_path.write_text("\n".join(domains) + ("\n" if domains else ""), encoding="utf-8")
     skipped = len(programs) - len(active)
     note = f"{len(domains)} active domains" + (f" (skipped {skipped} passive)" if skipped else "")
@@ -372,7 +448,18 @@ def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Conf
     passive_cnt = len(programs) - active_cnt
     print(f"\nVDP Atlas Exporter ({len(programs):,} entries: {active_cnt:,} active | {passive_cnt:,} passive | {len(countries)} countries)\n")
 
-    print("1/3 Format (comma-separated, e.g. 1,2 or 'all'):")
+    print("Source dataset:")
+    print("  1) self-hosted (default)  2) hosted (platform listings)  3) external (references)  4) all")
+    smap = {"1": "self-hosted", "2": "hosted", "3": "external", "4": "all",
+            "self-hosted": "self-hosted", "hosted": "hosted", "external": "external", "all": "all"}
+    while True:
+        ans = _ask("Source", "1").lower()
+        if ans in smap:
+            cfg.source = smap[ans]
+            break
+        print("  Enter 1, 2, 3, or 4.")
+
+    print("\n1/3 Format (comma-separated, e.g. 1,2 or 'all'):")
     print("  1) json    - Full JSON (countries + programs + do-not-test)")
     print("  2) sqlite  - SQLite database")
     print("  3) csv     - Excel-ready CSV")
@@ -439,6 +526,11 @@ def parse_args(argv: list[str]) -> tuple[argparse.Namespace, bool]:
     p.add_argument("--reward", default="", help="Filter reward: paid,token,discretionary,none,unknown")
     p.add_argument("--search", default="", help="Search text in name, domains, or notes")
     p.add_argument("--compact", action="store_true", help="Minify JSON output (.min.json)")
+    p.add_argument("--source", choices=SOURCES, default="self-hosted",
+                   help="Dataset source (default: self-hosted, legacy behaviour). "
+                        "hosted = platform-hosted listings, external = external references, "
+                        "all = self-hosted + hosted + external (tagged by dataset field; "
+                        "external/platform records are never exported as active domains)")
     p.add_argument("--out", default="dist", help="Output directory (default: dist)")
     p.add_argument("-i", "--interactive", action="store_true", help="Run interactive prompt")
     args = p.parse_args(argv)
@@ -471,11 +563,15 @@ def main(argv: list[str] | None = None) -> int:
     raw = sys.argv[1:] if argv is None else argv
     args, interactive = parse_args(raw)
     cfg = Config(out_dir=pathlib.Path(args.out))
-    programs, countries, dnt = load_dataset(cfg.root)
+    cfg.source = getattr(args, "source", "self-hosted") or "self-hosted"
 
     if interactive:
+        # Wizard counts reflect the self-hosted view; source is chosen inside.
+        programs, countries, dnt = load_dataset(cfg.root)
         cfg = run_wizard(programs, countries, cfg)
+        programs, countries, dnt = load_source_dataset(cfg.root, cfg.source)
     else:
+        programs, countries, dnt = load_source_dataset(cfg.root, cfg.source)
         if args.formats.strip().lower() == "all":
             cfg.formats = list(FORMATS)
         else:
@@ -517,7 +613,7 @@ def main(argv: list[str] | None = None) -> int:
         elif fmt == "jsonl":
             results.append(export_jsonl(out_dir, f_programs, cfg))
         elif fmt == "domains":
-            results.append(export_domains(out_dir, f_programs))
+            results.append(export_domains(out_dir, f_programs, cfg))
 
     print("Exported:")
     for path, desc in results:

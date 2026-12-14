@@ -1,11 +1,36 @@
 #!/usr/bin/env python3
-"""Deterministic builder for VDP Atlas: compiles human-scannable directory listings and READMEs."""
-import json
+"""Deterministic builder for VDP Atlas: directory listings and READMEs.
+
+Shared loading (dataset.py), counting (stats.py) and rendering (render.py)
+keep self-hosted, platform-hosted and external pages visually consistent.
+"""
 import pathlib
 import re
 import sys
 from collections import defaultdict
-from urllib.parse import urlparse
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
+from dataset import (  # noqa: E402,F401  (re-exported for backwards compat)
+    clean_display_name,
+    clean_note_prose,
+    load_countries,
+    load_do_not_test,
+    load_platform_docs,
+    load_self_hosted,
+)
+from render import (  # noqa: E402,F401
+    alpha_anchor,
+    alpha_nav,
+    esc_text,
+    format_active_card,
+    format_passive_line,
+    icon,
+    legend,
+    page_icons_self,
+    render_self_entry,
+)
+from stats import compute_stats, fmt_num  # noqa: E402
 
 CATEGORIES_EN = [
     ("national_government", "National government"),
@@ -14,7 +39,6 @@ CATEGORIES_EN = [
     ("university", "Universities & institutions"),
     ("open_source", "Open-source & infrastructure"),
 ]
-
 CATEGORIES_ID = [
     ("national_government", "Pemerintah pusat"),
     ("subnational_government", "Pemerintah daerah"),
@@ -22,14 +46,12 @@ CATEGORIES_ID = [
     ("university", "Universitas & institusi"),
     ("open_source", "Open-source & infrastruktur"),
 ]
-
 DNT_GROUPS_EN = [
     ("active_incident", "Active Incidents - Do Not Test"),
     ("testing_prohibited", "Testing Explicitly Prohibited"),
     ("no_safe_harbor", "No Safe Harbor / Restrictive Policy", {"no_safe_harbor", "policy_conflict"}),
     ("closed_channel", "Closed, Paused, Invite-Only, or Non-Institutional Channels", {"closed_channel", "invite_only", "vendor_default"}),
 ]
-
 DNT_GROUPS_ID = [
     ("active_incident", "Insiden Aktif - Dilarang Menguji"),
     ("testing_prohibited", "Pengujian Dilarang Secara Eksplisit"),
@@ -37,119 +59,8 @@ DNT_GROUPS_ID = [
     ("closed_channel", "Ditutup, Dijeda, Khusus Undangan, atau Kanal Bawaan Vendor", {"closed_channel", "invite_only", "vendor_default"}),
 ]
 
-SH_LABEL = {
-    "en": {"explicit": "Explicit", "partial": "Partial", "none": "None", "unknown": "Unknown"},
-    "id": {"explicit": "Eksplisit", "partial": "Parsial", "none": "Tidak ada", "unknown": "Belum diketahui"},
-}
-
-RECOG_LABEL = {
-    "en": {
-        "hall_of_fame": "Hall of Fame", "thanks": "Thank-you credit", "letter": "Letter",
-        "certificate": "Certificate", "cve": "CVE credit", "leaderboard": "Leaderboard",
-        "swag": "Swag", "discretionary": "Discretionary", "none": "None", "unknown": "Unknown",
-    },
-    "id": {
-        "hall_of_fame": "Hall of Fame", "thanks": "Ucapan terima kasih", "letter": "Surat apresiasi",
-        "certificate": "Sertifikat", "cve": "Kredit CVE", "leaderboard": "Papan peringkat",
-        "swag": "Suvenir", "discretionary": "Opsional", "none": "Tidak ada", "unknown": "Belum diketahui",
-    },
-}
-
-REWARD_LABEL = {
-    "en": {"paid": "Paid bounty", "token": "Swag / points", "discretionary": "Discretionary reward", "none": "None", "unknown": "Unknown"},
-    "id": {"paid": "Berbayar", "token": "Suvenir / poin", "discretionary": "Imbalan opsional", "none": "Tidak ada", "unknown": "Belum diketahui"},
-}
-
-
-def fmt_num(n: int, lang: str) -> str:
-    s = f"{n:,}"
-    return s.replace(",", ".") if lang == "id" else s
-
-
-def clean_display_name(name: str, country_en: str, is_global: bool) -> str:
-    n = name.strip()
-    if not is_global:
-        # Strip redundant country/region prefix when already inside that country's file
-        prefixes = [
-            f"{country_en}; ", f"{country_en}: ",
-            "USA; ", "UK; ", "UAE ", "Australia; ",
-        ]
-        for pref in prefixes:
-            if n.startswith(pref):
-                rest = n[len(pref):].strip()
-                if len(rest) >= 3:
-                    n = rest
-                    break
-    if "; " in n:
-        parts = [x.strip() for x in n.split(";", 1)]
-        if parts[1].lower() in ("platform vdp", "host programs", "security", "cvd"):
-            n = f"{parts[0]} ({parts[1]})"
-        else:
-            n = f"{parts[0]} - {parts[1]}"
-    return n
-
-
-def _starts_with_identifier(tail: str) -> bool:
-    """Return True if tail starts with a lowercase domain, filename, URL, or email."""
-    return bool(re.match(
-        r"^(?:https?://|[a-z0-9-]+(?:\.[a-z0-9-]+)+(?=$|[/\s,;.)])|[a-z0-9._+-]+@[a-z0-9.-]+)",
-        tail,
-    ))
-
-
-def clean_note_prose(note: str, contact_email: str | None, lang: str) -> str:
-    if not note:
-        return ""
-    s = note.strip()
-    # Remove duplicate standalone email already shown as contact
-    if contact_email and contact_email.lower() in s.lower():
-        em = re.escape(contact_email)
-        s = re.sub(rf"\s*[;,]\s*{em}(?:\s*\(PGP[^)]*\))?(?=$|[;,.])", "", s, flags=re.I)
-        s = re.sub(rf"^{em}[;,\s]*", "", s, flags=re.I)
-        s = re.sub(rf"(?<=\.\s){em}\s*[;,]\s*", "", s, flags=re.I)
-    # Strip internal scraper/debug artifacts cleanly without mangling mid-sentence phrases
-    noise_pats = [
-        r";?\s*platform URL verify-live \([^)]+\)",
-        r";?\s*URL platform verify-live \([^)]+\)",
-        r";?\s*official page returned HTTP \d+ during [^;]+",
-        r";?\s*returned \d+ to automated fetch[^;]*",
-        r";?\s*returned HTTP \d+[^;]*",
-        r";?\s*returned \d+[^;]*",
-        r";?\s*accordion text[^;]*",
-        r";?\s*Demoted to passive:[^;]*",
-        r";?\s*Diturunkan ke pasif:[^;]*",
-        r";?\s*lowest competition in the US wave[^;]*",
-        r"(?:^|(?<=[;.]))\s*(?:re-check live|check live|verify-live)(?=$|[;,.])",
-        r"(?:^|(?<=[;.]))\s*(?:passive-findings channel|passive findings channel|kanal temuan pasif|saluran temuan pasif)(?=$|[;,.])",
-        r"(?:^|(?<=[;.]))\s*(?:no recognition promised|tanpa pengakuan yang dijanjikan)(?=$|[;,.])",
-    ]
-    for pat in noise_pats:
-        s = re.sub(pat, "", s, flags=re.I)
-    s = re.sub(r"\.\s*[;,]+\s*", ". ", s)
-    s = re.sub(r"(?:\s*[;,]\s*){2,}", "; ", s)
-    s = re.sub(r"((?:Open to international researchers|Terbuka untuk peneliti internasional)\.)(?=[A-Za-z0-9])", r"\1 ", s)
-    s = re.sub(r"\s{2,}", " ", s).strip(" ;,.")
-
-    # Capitalize lowercase sentence starts after ". " without breaking domains, emails, or abbreviations
-    abbrev_before = {"incl", "e.g", "i.e", "etc", "vs", "art", "no", "approx", "al", "dr", "mr", "ms", "st", "fig", "sec"}
-
-    def cap_after_period(match: re.Match) -> str:
-        dot_pos = match.start(1)
-        before = s[:dot_pos]
-        prev_word = re.search(r"([A-Za-z.]+)$", before)
-        if prev_word and prev_word.group(1).lower() in abbrev_before:
-            return match.group(0)
-        if _starts_with_identifier(s[match.start(2):]):
-            return match.group(0)
-        return match.group(1) + match.group(2).upper()
-
-    s = re.sub(r"(\.\s+)([a-z])", cap_after_period, s)
-
-    if s and s[0].islower() and not _starts_with_identifier(s):
-        s = s[0].upper() + s[1:]
-    if s and not s.endswith((".", "!", "?", ")", '"')):
-        s += "."
-    return s
+CIRCLECI_BADGE = ("[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)]"
+                  "(https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)")
 
 
 def anchor_id(text: str) -> str:
@@ -158,101 +69,11 @@ def anchor_id(text: str) -> str:
     return re.sub(r"\s", "-", a)
 
 
-def format_human_recog(rec_list: list, lang: str) -> str:
-    r = [RECOG_LABEL[lang].get(x, x) for x in rec_list if x not in ("none", "unknown")]
-    return ", ".join(r)
-
-
-def format_active_card(p: dict, country_en: str, is_global: bool, lang: str) -> str:
-    is_id = (lang == "id")
-    dname = clean_display_name(p["name"], country_en, is_global)
-    url = p.get("official_url")
-    title = f"[**{dname}**]({url})" if url else f"**{dname}**"
-
-    pills = []
-    if p.get("contact_email"):
-        pills.append(f"`{p['contact_email']}`")
-    sh_str = SH_LABEL[lang].get(p["safe_harbor"], p["safe_harbor"])
-    pills.append(f"**Safe harbor:** {sh_str}")
-
-    rec_str = format_human_recog(p["recognition"], lang)
-    if rec_str:
-        lbl = "Pengakuan" if is_id else "Recognition"
-        pills.append(f"**{lbl}:** {rec_str}")
-
-    if p["reward"] not in ("none", "unknown"):
-        r_lbl = REWARD_LABEL[lang].get(p["reward"], p["reward"])
-        rdet = (p.get("reward_details") or {}).get(lang)
-        rew_prefix = "Imbalan" if is_id else "Reward"
-        pills.append(f"**{rew_prefix}:** {r_lbl}" + (f" ({rdet})" if rdet else ""))
-
-    langs = [x for x in p["languages"] if x != "unknown"]
-    if langs:
-        pills.append("/".join(langs))
-
-    line1 = "- " + " · ".join([title] + pills)
-    note = clean_note_prose(p["notes"][lang], p.get("contact_email"), lang)
-    restr_line = ""
-    if p.get("restriction"):
-        rl = "Batasan" if is_id else "Restriction"
-        if note and not note.endswith((".", "!", "?")):
-            note += "."
-        restr_line = f" **{rl}:** {p['restriction'][lang]}."
-
-    lines = [line1]
-    if note or restr_line:
-        lines.append(f"  {(note + restr_line).strip()}")
-
-    # Extra policy details fold (actual safe harbor quote, HoF URL, extra form URL)
-    extras = []
-    ev = p.get("safe_harbor_evidence") or ""
-    has_real_sh = ev and p["safe_harbor"] in ("explicit", "partial") and "without explicit" not in ev.lower()
-    if has_real_sh:
-        ql = "Kutipan safe harbor" if is_id else "Safe harbor quote"
-        extras.append(f"  - **{ql}:** \"{ev}\"")
-    if p.get("hall_of_fame_url"):
-        hl = "Tautan Hall of Fame" if is_id else "Hall of Fame link"
-        extras.append(f"  - **{hl}:** {p['hall_of_fame_url']}")
-    if p.get("contact_url") and p["contact_url"] != url:
-        cl = "Formulir laporan" if is_id else "Submission URL"
-        extras.append(f"  - **{cl}:** {p['contact_url']}")
-
-    if extras:
-        # Determine summary title accurately based on what's inside
-        if has_real_sh and not p.get("hall_of_fame_url") and not (p.get("contact_url") and p["contact_url"] != url):
-            sum_lbl = "Kutipan safe harbor" if is_id else "Safe harbor quote"
-        else:
-            sum_lbl = "Tautan kebijakan" if is_id else "Policy links"
-        lines.append(f"  <details><summary>{sum_lbl}</summary>")
-        lines.append("")
-        lines.extend(extras)
-        lines.append("")
-        lines.append("  </details>")
-
-    return "\n".join(lines)
-
-
-def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str) -> str:
-    is_id = (lang == "id")
-    dname = clean_display_name(p["name"], country_en, is_global)
-    url = p.get("official_url")
-    title = f"[**{dname}**]({url})" if url else f"**{dname}**"
-
-    meta = []
-    if p.get("contact_email"):
-        meta.append(f"`{p['contact_email']}`")
-    langs = [x for x in p["languages"] if x != "unknown"]
-    if langs:
-        meta.append("/".join(langs))
-
-    meta_str = f" ({', '.join(meta)})" if meta else ""
-    note = clean_note_prose(p["notes"][lang], p.get("contact_email"), lang)
-    if p.get("restriction"):
-        rl = "Batasan" if is_id else "Restriction"
-        if note and not note.endswith((".", "!", "?")):
-            note += "."
-        note = f"{note} **{rl}:** {p['restriction'][lang]}." if note else f"**{rl}:** {p['restriction'][lang]}."
-    return f"- {title}{meta_str}" + (f" - {note}" if note else "")
+def _details(title: str, body: list[str]) -> list[str]:
+    body = [b for b in body if b is not None]
+    if not any(b.strip() for b in body):
+        return []
+    return ["<details>", f"<summary><strong>{title}</strong></summary>", "", *body, "", "</details>", ""]
 
 
 def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: list) -> None:
@@ -265,40 +86,25 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
     for p in programs:
         by_country[p["country_code"]].append(p)
 
-    def esc_cell(s: str) -> str:
-        return s.replace("|", "\\|").replace("\n", " ").strip()
-
-    # Do-Not-Test pages (grouped, 3 compact columns)
     auto_notice_en = "\n\n---\n*Auto-generated from [`data/`](../data/) and validated against primary sources. See [CONTRIBUTING.md](../CONTRIBUTING.md) to suggest updates.*\n"
     auto_notice_id = "\n\n---\n*Dibuat otomatis dari [`data/`](../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n"
+    last_checked = max((d.get("last_checked", "") for d in dnt), default="")
 
-    for fname, title, home_link, guide_link, disclaimer, groups, headers, summary_key, cname_key, notice in (
+    for fname, title, home_link, guide_link, switch_link, disclaimer, groups, headers, summary_key, cname_key, notice in (
         (
-            "do-not-test.md",
-            "# Do-Not-Test & High-Risk Targets",
-            "[Back to Home (EN)](../README.md)",
-            "[Researcher Guide](../GUIDE.md)",
-            "> [!CAUTION]\n> **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources (last reviewed **2026-12-10**).",
-            DNT_GROUPS_EN,
-            "| Entity (Source) | Country | Reason |",
-            "summary_en",
-            "name_en",
-            auto_notice_en,
+            "do-not-test.md", "# Do-Not-Test & High-Risk Targets",
+            "[Back to Home (EN)](../README.md)", "[Researcher Guide](../GUIDE.md)", "[Bahasa Indonesia](do-not-test-id.md)",
+            f"> [!CAUTION]\n> **Do not perform active testing against any entity listed below.** Entries reflect explicit prohibitions, active security incidents, restrictive policies lacking safe harbor, or closed channels verified against public sources." + (f" (last reviewed **{last_checked}**)." if last_checked else "."),
+            DNT_GROUPS_EN, "| Entity (Source) | Country | Reason |", "summary_en", "name_en", auto_notice_en,
         ),
         (
-            "do-not-test-id.md",
-            "# Daftar Do-Not-Test & Kebijakan Berisiko Tinggi",
-            "[Kembali ke Beranda (ID)](../README-id.md)",
-            "[Panduan Peneliti](../GUIDE-id.md)",
-            "> [!CAUTION]\n> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik (peninjauan terakhir **2026-12-10**).",
-            DNT_GROUPS_ID,
-            "| Entitas (Sumber) | Negara | Alasan |",
-            "summary_id",
-            "name_id",
-            auto_notice_id,
+            "do-not-test-id.md", "# Daftar Do-Not-Test & Kebijakan Berisiko Tinggi",
+            "[Kembali ke Beranda (ID)](../README-id.md)", "[Panduan Peneliti](../GUIDE-id.md)", "[English](do-not-test.md)",
+            f"> [!CAUTION]\n> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik." + (f" (peninjauan terakhir **{last_checked}**)." if last_checked else "."),
+            DNT_GROUPS_ID, "| Entitas (Sumber) | Negara | Alasan |", "summary_id", "name_id", auto_notice_id,
         ),
     ):
-        lines = [title, "", f"{home_link} · {guide_link}", "", disclaimer, ""]
+        lines = [title, "", f"{home_link} · {guide_link} · {switch_link}", "", disclaimer, ""]
         for g in groups:
             cat_set = g[2] if len(g) == 3 else {g[0]}
             rows = [d for d in dnt if d["category"] in cat_set]
@@ -310,28 +116,26 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             lines.append("|---|---|---|")
             for d in rows:
                 cname = cmap.get(d["country_code"], {}).get(cname_key, d["country_code"])
-                lines.append(f"| [{esc_cell(d['entity'])}]({d['source_url']}) | {esc_cell(cname)} | {esc_cell(d[summary_key])} |")
+                lines.append(f"| [{esc_text(d['entity'])}]({d['source_url']}) | {esc_text(cname)} | {esc_text(d[summary_key])} |")
             lines.append("")
-        content_str = "\n".join(lines).rstrip() + notice
-        (dir_root / fname).write_text(content_str, encoding="utf-8")
+        (dir_root / fname).write_text("\n".join(lines).rstrip() + notice, encoding="utf-8")
 
-    # Country & Global pages
     for c in countries:
         cc = c["country_code"]
         progs = by_country.get(cc, [])
         is_global = (cc == "GLOBAL")
-        for lang, cats, back_lbl, back_path, guide_path, passive_warn, empty_msg, notice in (
+        for lang, cats, back_lbl, back_path, guide_path, other_lang, other_lbl, passive_warn, empty_msg, notice in (
             (
-                "en", CATEGORIES_EN, "Back to Home", "../../../README.md", "../../../GUIDE.md",
+                "en", CATEGORIES_EN, "Back to Home", "../../../README.md#browse-directory", "../../../GUIDE.md", "id", "Bahasa Indonesia",
                 "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
                 "No programs or reporting channels currently listed.",
-                "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n",
+                "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n",
             ),
             (
-                "id", CATEGORIES_ID, "Kembali ke Beranda", "../../../README-id.md", "../../../GUIDE-id.md",
+                "id", CATEGORIES_ID, "Kembali ke Beranda", "../../../README-id.md#browse-directory", "../../../GUIDE-id.md", "en", "English",
                 "> [!WARNING]\n> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.",
                 "Belum ada program atau kontak pelaporan yang tercatat.",
-                "\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
+                "\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n",
             ),
         ):
             title = c[f"name_{lang}"]
@@ -342,21 +146,29 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             n_active = len(progs) - n_passive
 
             out = [f"# {title}", ""]
-            nav_parts = [f"[{back_lbl}]({back_path})", f"[{'Guide' if lang=='en' else 'Panduan'}]({guide_path})"]
-            out.append(" · ".join(nav_parts))
+            out.append(" · ".join([
+                f"[{back_lbl}]({back_path})",
+                f"[{'Guide' if lang=='en' else 'Panduan'}]({guide_path})",
+                f"[{other_lbl}](../{other_lang}/{c['slug']}.md)",
+            ]))
             out.append("")
-
-            # Summary + quick jump links
-            stat_lbl = f"**{n_active} {'active VDPs/bounties' if lang=='en' else 'VDP & bounty aktif'}** · **{n_passive} {'passive channels' if lang=='en' else 'kontak pasif'}**"
+            stat_lbl = (
+                f"**{fmt_num(n_active, lang)} {'active VDPs/bounties' if lang=='en' else 'VDP & bounty aktif'}** · "
+                f"**{fmt_num(n_passive, lang)} {'passive reporting channels' if lang=='en' else 'kontak pelaporan pasif'}**"
+            )
             jumps = []
             for ck, clbl in cats:
                 cnt = len(by_cat.get(ck, []))
                 if cnt:
                     hdr = f"{clbl} ({cnt})"
-                    jumps.append(f"[{clbl} ({cnt})](#{anchor_id(hdr)})")
+                    jumps.append(f"[{clbl} ({fmt_num(cnt, lang)})](#{anchor_id(hdr)})")
             out.append(stat_lbl + (" · " + " · ".join(jumps) if jumps else ""))
             out.append("")
-
+            if progs:
+                # Legend lists only icons this page's entries actually use.
+                lg = legend(lang, "../../../", page_icons_self(progs))
+                if lg:
+                    out.extend([lg, ""])
             if not progs:
                 out.append(empty_msg)
             else:
@@ -367,300 +179,209 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     items.sort(key=lambda x: clean_display_name(x["name"], c["name_en"], is_global).lower())
                     active_items = [p for p in items if p["program_type"] == "active"]
                     passive_items = [p for p in items if p["program_type"] == "passive"]
-                    out.append(f"## {clbl} ({len(items)})")
+                    out.append(f"## {clbl} ({fmt_num(len(items), lang)})")
                     out.append("")
                     for p in active_items:
-                        out.append(format_active_card(p, c["name_en"], is_global, lang))
-                        out.append("")
+                        out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
                     if passive_items:
-                        sub = (
-                            f"### Passive reporting channels ({len(passive_items)})"
-                            if lang == "en"
-                            else f"### Kontak pelaporan pasif ({len(passive_items)})"
-                        )
+                        sub = (f"### Passive reporting channels ({fmt_num(len(passive_items), lang)})" if lang == "en"
+                               else f"### Kontak pelaporan pasif ({fmt_num(len(passive_items), lang)})")
                         out.append(sub)
                         out.append("")
                         out.append(passive_warn)
                         out.append("")
                         for p in passive_items:
-                            out.append(format_passive_line(p, c["name_en"], is_global, lang))
-                        out.append("")
+                            out.append(render_self_entry(p, c["name_en"], is_global, lang, "../../../"))
 
-            content_str = "\n".join(out).rstrip() + notice
-            (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text(content_str, encoding="utf-8")
+            rendered_notice = notice.replace("{cc}", cc.lower())
+            (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text("\n".join(out).rstrip() + rendered_notice, encoding="utf-8")
+
+    build_country_indexes(dir_root, programs, countries)
 
 
-def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list) -> None:
-    by_country_vdp = defaultdict(int)
-    by_country_passive = defaultdict(int)
-    featured = []
+def build_country_indexes(dir_root: pathlib.Path, programs: list, countries: list) -> None:
+    """Per-language country index pages (tables: counts are compared here).
+
+    Countries with at least one active program and passive-only countries
+    are listed separately, each sorted by the localized country name.
+    """
+    active_counts: defaultdict = defaultdict(int)
+    passive_counts: defaultdict = defaultdict(int)
     for p in programs:
         if p["program_type"] == "passive":
-            by_country_passive[p["country_code"]] += 1
+            passive_counts[p["country_code"]] += 1
         else:
-            by_country_vdp[p["country_code"]] += 1
-        if p.get("featured_beginner"):
-            featured.append(p)
+            active_counts[p["country_code"]] += 1
 
-    cmap = {c["country_code"]: c for c in countries}
-    featured.sort(key=lambda x: clean_display_name(x["name"], cmap[x["country_code"]]["name_en"], x["country_code"] == "GLOBAL").lower())
+    for lang, other in (("en", "id"), ("id", "en")):
+        is_id = lang == "id"
+        name_key = "name_id" if is_id else "name_en"
+        active_cs = sorted(
+            (c for c in countries if c["country_code"] != "GLOBAL" and active_counts[c["country_code"]] > 0),
+            key=lambda c: c[name_key].lower(),
+        )
+        passive_cs = sorted(
+            (c for c in countries if c["country_code"] != "GLOBAL"
+             and active_counts[c["country_code"]] == 0 and passive_counts[c["country_code"]] > 0),
+            key=lambda c: c[name_key].lower(),
+        )
+        home = "../../../README-id.md#browse-directory" if is_id else "../../../README.md#browse-directory"
+        guide = "../../../GUIDE-id.md" if is_id else "../../../GUIDE.md"
+        other_lbl = "English" if is_id else "Bahasa Indonesia"
+        lines = [
+            "# " + ("Program self-hosted per negara" if is_id else "Self-hosted programs by country"),
+            "",
+            f"[{'Kembali ke Beranda' if is_id else 'Back to Home'}]({home}) · "
+            f"[{'Panduan' if is_id else 'Guide'}]({guide}) · [{other_lbl}](../{other}/README.md)",
+            "",
+            f"- [{('Program Global & Lintas Negara' if is_id else 'Global & Multi-Country Programs')}](global.md)"
+            f" · {fmt_num(active_counts['GLOBAL'], lang)} {'aktif' if is_id else 'active'}"
+            f" · {fmt_num(passive_counts['GLOBAL'], lang)} {'pasif' if is_id else 'passive'}",
+            "",
+            "## " + (f"Negara dengan program aktif ({fmt_num(len(active_cs), lang)})" if is_id
+                      else f"Countries with active programs ({fmt_num(len(active_cs), lang)})"),
+            "",
+            "| " + ("Negara" if is_id else "Country") + " | " + ("Aktif" if is_id else "Active") + " | " + ("Pasif" if is_id else "Passive") + " |",
+            "|---|---:|---:|",
+        ]
+        for c in active_cs:
+            lines.append(
+                f"| [{esc_text(c[name_key])}]({c['slug']}.md) | {fmt_num(active_counts[c['country_code']], lang)} | {fmt_num(passive_counts[c['country_code']], lang)} |"
+            )
+        lines.extend([
+            "",
+            "## " + (f"Negara hanya kontak pasif ({fmt_num(len(passive_cs), lang)}): hanya kontak pelaporan"
+                     if is_id else f"Passive-only countries ({fmt_num(len(passive_cs), lang)}): reporting contacts only"),
+            "",
+            ("*Kontak ini hanya untuk pelaporan temuan yang terlihat secara pasif; bukan izin pengujian aktif.*"
+             if is_id else
+             "*Contact details for reporting passively observed issues only; never authorization for active testing.*"),
+            "",
+            "| " + ("Negara" if is_id else "Country") + " | " + ("Kontak pasif" if is_id else "Passive reporting") + " |",
+            "|---|---:|",
+        ])
+        for c in passive_cs:
+            lines.append(
+                f"| [{esc_text(c[name_key])}]({c['slug']}.md) | {fmt_num(passive_counts[c['country_code']], lang)} |"
+            )
+        notice = ("\n\n---\n*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*\n"
+                  if is_id else
+                  "\n\n---\n*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*\n")
+        (dir_root / "self-hosted" / lang / "README.md").write_text("\n".join(lines).rstrip() + notice, encoding="utf-8")
 
-    total = len(programs)
-    total_vdp = sum(by_country_vdp.values())
-    total_passive = sum(by_country_passive.values())
-    num_countries = sum(1 for c in countries if c["country_code"] != "GLOBAL")
-    cnt_explicit = sum(1 for p in programs if p["safe_harbor"] == "explicit")
 
-    active_countries = [c for c in countries if c["country_code"] != "GLOBAL" and by_country_vdp[c["country_code"]] > 0]
-    passive_countries = [c for c in countries if c["country_code"] != "GLOBAL" and by_country_vdp[c["country_code"]] == 0 and by_country_passive[c["country_code"]] > 0]
-    top_hubs = sorted(active_countries, key=lambda c: (-by_country_vdp[c["country_code"]], c["name_en"].lower()))[:10]
+def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list, platform_docs: list | None = None) -> None:
+    if platform_docs is None:
+        platform_docs = load_platform_docs(root)
+    stats = compute_stats(programs, platform_docs, countries)
+    latest_sync = stats["latest_platform_sync"]
 
-    # English README
-    en = [
-        '<div align="center">',
-        "",
-        "# VDP Atlas",
-        "",
-        f"**Curated directory of Vulnerability Disclosure Programs (VDPs), public bug bounties, and official security contacts across {num_countries} countries and global platforms.**",
-        "",
-        "**English** · [Bahasa Indonesia](README-id.md)",
-        "",
-        f"![Entries](https://img.shields.io/badge/entries-{total}-2563eb) "
-        f"![Active VDPs](https://img.shields.io/badge/active_VDPs-{total_vdp}-16a34a) "
-        f"![Explicit Safe Harbor](https://img.shields.io/badge/explicit_safe_harbor-{cnt_explicit}-0d9488) "
-        "[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)",
-        "",
-        "</div>",
-        "",
-        "---",
-        "",
-        "> [!WARNING]",
-        "> **Always read the live official policy before touching any target.**",
-        "",
-        "> [!NOTE]",
-        f"> As of **2026-12-10**, this directory tracks **{fmt_num(total, 'en')} entries** (**{fmt_num(total_vdp, 'en')} active VDPs & bug bounties** and **{fmt_num(total_passive, 'en')} passive reporting channels**). Human review PRs are welcome.",
-        "> **Single Source of Truth:** Structured JSON files in [`data/`](data/) are the single source of truth; all `directory/` pages and READMEs are auto-generated.",
-        "",
-        "## Quick Links",
-        "",
-        "| Purpose | Link |",
-        "|---|---|",
-        "| Learn what labels mean and safe testing rules | [Researcher Guide & Safety Rules](GUIDE.md) |",
-        f"| Avoid prohibited, broken, or high-risk targets ({len(dnt)}) | [Do-Not-Test Warnings](directory/do-not-test.md) |",
-        "| Browse global & open-source targets | [Global & Multi-Country Programs](directory/self-hosted/en/global.md) |",
-        "| Browse automated platform-hosted listings (unverified) | [Platform Programs](directory/platforms/README.md) |",
-        "| Contribute or verify a program via GitHub | [Contribute / Verify a Program](CONTRIBUTING.md) |",
-        "| Export JSON / SQLite / CSV / domains locally | [Dataset & Automation](#dataset--automation) |",
-        "",
-        "## Beginner-Friendly Targets",
-        "",
-        f"All **{len(featured)} programs** below currently pass our stricter checks: **explicit written safe harbor**, **live-reviewed policy terms**, and **verified public recognition**.",
-        "",
-        "| Program | Country | Recognition | Language |",
-        "|---|---|---|---|",
-    ]
-    for p in featured:
-        cc = p["country_code"]
-        cname = cmap[cc]["name_en"] if cc != "GLOBAL" else "Global"
-        dname = clean_display_name(p["name"], cname, cc == "GLOBAL")
-        rec = format_human_recog(p["recognition"], "en") or "Thank-you credit"
-        langs = "/".join(x for x in p["languages"] if x != "unknown") or "-"
-        en.append(f"| [**{dname}**]({p['official_url']}) | [{cname}](directory/self-hosted/en/{cmap[cc]['slug']}.md) | {rec} | {langs} |")
+    active_country_count = sum(1 for c in countries if c["country_code"] != "GLOBAL" and stats["by_country_active"].get(c["country_code"], 0) > 0)
+    passive_country_count = sum(1 for c in countries if c["country_code"] != "GLOBAL" and stats["by_country_active"].get(c["country_code"], 0) == 0 and stats["by_country_passive"].get(c["country_code"], 0) > 0)
 
-    en.extend([
-        "",
-        "## Browse by Country",
-        "",
-        "### Top Hubs",
-        "",
-        "| Country / Scope | Active VDPs & Bounties | Passive Channels |",
-        "|---|---:|---:|",
-        f"| [Global & Multi-Country Programs](directory/self-hosted/en/global.md) | {by_country_vdp['GLOBAL']} | {by_country_passive['GLOBAL']} |",
-    ])
-    for c in top_hubs:
-        cc = c["country_code"]
-        en.append(f"| [{c['name_en']}](directory/self-hosted/en/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
+    for lang in ("en", "id"):
+        is_id = lang == "id"
+        n = lambda v: fmt_num(v, lang)  # noqa: E731
 
-    en.extend([
-        "",
-        f"<details><summary><strong>All countries with active VDPs & bounties ({len(active_countries)})</strong></summary>",
-        "",
-        "| Country | Active VDPs & Bounties | Passive Channels |",
-        "|---|---:|---:|",
-    ])
-    for c in sorted(active_countries, key=lambda x: x["name_en"].lower()):
-        cc = c["country_code"]
-        en.append(f"| [{c['name_en']}](directory/self-hosted/en/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
-    en.extend([
-        "",
-        "</details>",
-        "",
-        f"<details><summary><strong>Countries with passive reporting channels only ({len(passive_countries)} - no testing authorization)</strong></summary>",
-        "",
-        "| Country | Passive Channels |",
-        "|---|---:|",
-    ])
-    for c in sorted(passive_countries, key=lambda x: x["name_en"].lower()):
-        cc = c["country_code"]
-        en.append(f"| [{c['name_en']}](directory/self-hosted/en/{c['slug']}.md) | {by_country_passive[cc]} |")
-    en.extend([
-        "",
-        "</details>",
-        "",
-        "---",
-        "",
-        "## Dataset & Automation",
-        "",
-        "Canonical JSON lives in [`data/`](data/). To export locally to `dist/` (JSON, SQLite, CSV, JSONL, or `domains.txt`, with `all`/`en`/`id` language options), run:",
-        "",
-        "```bash",
-        "python3 scripts/export.py",
-        "```",
-        "",
-        "## Contributing & License",
-        "",
-        "- See [CONTRIBUTING.md](CONTRIBUTING.md) to add or verify a program via GitHub Issues or Pull Requests.",
-        "- Licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).",
-        "",
-        "[![CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)",
-    ])
-    (root / "README.md").write_text("\n".join(en) + "\n", encoding="utf-8")
+        def T(en: str, id_: str) -> str:
+            return id_ if is_id else en
 
-    # Indonesian README
-    id_lines = [
-        '<div align="center">',
-        "",
-        "# VDP Atlas",
-        "",
-        f"**Direktori kurasi Vulnerability Disclosure Program (VDP), bug bounty publik, dan kontak keamanan resmi di {num_countries} negara serta platform global.**",
-        "",
-        "**Bahasa Indonesia** · [English](README.md)",
-        "",
-        f"![Total Entri](https://img.shields.io/badge/entri-{total}-2563eb) "
-        f"![VDP Aktif](https://img.shields.io/badge/VDP_aktif-{total_vdp}-16a34a) "
-        f"![Safe Harbor Eksplisit](https://img.shields.io/badge/safe_harbor_eksplisit-{cnt_explicit}-0d9488) "
-        "[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)",
-        "",
-        "</div>",
-        "",
-        "---",
-        "",
-        "> [!WARNING]",
-        "> **Selalu baca kebijakan resmi di situs target sebelum menguji sistem apa pun.**",
-        "",
-        "> [!NOTE]",
-        f"> Per **2026-12-10**, direktori ini menghimpun **{fmt_num(total, 'id')} entri** (**{fmt_num(total_vdp, 'id')} VDP & bug bounty aktif** dan **{fmt_num(total_passive, 'id')} kontak pelaporan pasif**). PR pembaruan dari manusia sangat diterima.",
-        "> **Sumber Kebenaran Tunggal:** Berkas JSON terstruktur di [`data/`](data/) adalah sumber kebenaran tunggal; seluruh halaman `directory/` dan README dihasilkan secara otomatis.",
-        "",
-        "## Navigasi Cepat",
-        "",
-        "| Kebutuhan | Tautan |",
-        "|---|---|",
-        f"| Mulai dari target aman di Indonesia | [Direktori Indonesia ({by_country_vdp['ID']} VDP, {by_country_passive['ID']} pasif)](directory/self-hosted/id/Indonesia.md) |",
-        "| Pahami arti label & etika pengujian aman | [Panduan Peneliti & Etika Pengujian](GUIDE-id.md) |",
-        f"| Hindari target terlarang atau berisiko tinggi ({len(dnt)}) | [Daftar Do-Not-Test](directory/do-not-test-id.md) |",
-        "| Jelajahi target global & open-source | [Program Global & Lintas Negara](directory/self-hosted/id/global.md) |",
-        "| Jelajahi program dari platform (hasil scraping otomatis) | [Program Platform](directory/platforms/README.md) |",
-        "| Kontribusi atau verifikasi program via GitHub | [Kontribusi / Verifikasi Program](CONTRIBUTING.md) |",
-        "| Ekspor JSON / SQLite / CSV / domain secara lokal | [Dataset & Otomasi](#dataset--otomasi) |",
-        "",
-        "## Target Pilihan untuk Pemula",
-        "",
-        f"Seluruh **{len(featured)} program** di bawah ini memiliki **jaminan *safe harbor* tertulis**, halaman kebijakannya telah diperiksa saat audit QA, serta menawarkan **apresiasi publik yang terverifikasi**.",
-        "",
-        "| Program | Negara | Bentuk Apresiasi | Bahasa |",
-        "|---|---|---|---|",
-    ]
-    for p in featured:
-        cc = p["country_code"]
-        cname = cmap[cc]["name_id"] if cc != "GLOBAL" else "Global"
-        dname = clean_display_name(p["name"], cmap[cc]["name_en"], cc == "GLOBAL")
-        rec = format_human_recog(p["recognition"], "id") or "Ucapan terima kasih"
-        langs = "/".join(x for x in p["languages"] if x != "unknown") or "-"
-        id_lines.append(f"| [**{dname}**]({p['official_url']}) | [{cname}](directory/self-hosted/id/{cmap[cc]['slug']}.md) | {rec} | {langs} |")
+        lines: list[str] = [
+            "# VDP Atlas",
+            "",
+            T(
+                f"An open dataset of vulnerability disclosure programs, bug bounties, and security reporting channels across {n(stats['num_countries'])} countries and global platforms.",
+                f"Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pelaporan keamanan di {n(stats['num_countries'])} negara serta platform global.",
+            ),
+            "",
+            "**English** · [Bahasa Indonesia](README-id.md)" if not is_id else "[English](README.md) · **Bahasa Indonesia**",
+            "",
+            f"![Records](https://img.shields.io/badge/records-{stats['total_raw_records']}-2563eb) "
+            f"![Countries](https://img.shields.io/badge/countries-{stats['num_countries']}-2563eb) "
+            f"![Platforms](https://img.shields.io/badge/platforms-{stats['hosted_platform_count']}-7c3aed) {CIRCLECI_BADGE}",
+            "",
+            '<a id="browse-directory"></a>',
+            "",
+            "## " + T("Directory", "Direktori"),
+            "",
+            "| " + T("Dataset", "Dataset") + " | " + T("Records", "Record") + " |",
+            "|---|---:|",
+            f"| {T('Self-hosted active programs', 'Program aktif self-hosted')} | {n(stats['self_active'])} |",
+            f"| {T('Passive reporting channels', 'Kanal pelaporan pasif')} | {n(stats['self_passive'])} |",
+            f"| {T('Platform-hosted programs', 'Program platform-hosted')} | {n(stats['hosted_total'])} |",
+            f"| {T('External references', 'Referensi eksternal')} | {n(stats['external_total'])} |",
+            f"| **{T('Total', 'Total')}** | **{n(stats['total_raw_records'])}** |",
+            "",
+            " · ".join([
+                f"[{T('Browse by Country', 'Indeks Negara')}](directory/self-hosted/{lang}/README.md)",
+                f"[{T('Global Programs', 'Program Global')}](directory/self-hosted/{lang}/global.md)",
+                f"[{T('Hosted Platforms', 'Platform Hosted')}](directory/platforms/README.md)",
+                f"[{T('External References', 'Referensi Eksternal')}](directory/platforms/README.md#external-directories-unverified-references)",
+            ]),
+            "",
+            T(
+                "Counts represent records, not unique organizations or authorized testing targets. Passive channels and external references do not grant testing authorization.",
+                "Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yang diizinkan. Kanal pasif dan referensi eksternal tidak memberikan izin pengujian.",
+            ),
+            "",
+            '<a id="dataset"></a>',
+            "",
+            "## " + T("Dataset", "Dataset"),
+            "",
+            " · ".join([
+                f"[{T('JSON data', 'Data JSON')}](data/)",
+                f"[{T('Schema', 'Skema')}](schema/)",
+                f"[{T('Export documentation', 'Dokumentasi ekspor')}](data/README.md)",
+            ]),
+            "",
+        ]
+        if latest_sync:
+            lines.extend([
+                T(f"Latest platform sync: `{latest_sync}`", f"Sinkronisasi platform terakhir: `{latest_sync}`"),
+                "",
+            ])
 
-    id_lines.extend([
-        "",
-        "## Jelajahi per Negara",
-        "",
-        "### Sorotan Populer",
-        "",
-        "| Negara / Cakupan | VDP & Bounty Aktif | Kontak Pasif |",
-        "|---|---:|---:|",
-        f"| [Indonesia](directory/self-hosted/id/Indonesia.md) | {by_country_vdp['ID']} | {by_country_passive['ID']} |",
-        f"| [Program Global & Lintas Negara](directory/self-hosted/id/global.md) | {by_country_vdp['GLOBAL']} | {by_country_passive['GLOBAL']} |",
-    ])
-    for c in top_hubs:
-        cc = c["country_code"]
-        if cc == "ID":
-            continue
-        id_lines.append(f"| [{c['name_id']}](directory/self-hosted/id/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
-
-    id_lines.extend([
-        "",
-        f"<details><summary><strong>Semua negara dengan VDP & bounty aktif ({len(active_countries)})</strong></summary>",
-        "",
-        "| Negara | VDP & Bounty Aktif | Kontak Pasif |",
-        "|---|---:|---:|",
-    ])
-    for c in sorted(active_countries, key=lambda x: x["name_id"].lower()):
-        cc = c["country_code"]
-        id_lines.append(f"| [{c['name_id']}](directory/self-hosted/id/{c['slug']}.md) | {by_country_vdp[cc]} | {by_country_passive[cc]} |")
-    id_lines.extend([
-        "",
-        "</details>",
-        "",
-        f"<details><summary><strong>Negara yang baru memiliki kontak pelaporan pasif ({len(passive_countries)} - tanpa izin menguji)</strong></summary>",
-        "",
-        "| Negara | Kontak Pasif |",
-        "|---|---:|",
-    ])
-    for c in sorted(passive_countries, key=lambda x: x["name_id"].lower()):
-        cc = c["country_code"]
-        id_lines.append(f"| [{c['name_id']}](directory/self-hosted/id/{c['slug']}.md) | {by_country_passive[cc]} |")
-    id_lines.extend([
-        "",
-        "</details>",
-        "",
-        "---",
-        "",
-        "## Dataset & Otomasi",
-        "",
-        "Data utama tersimpan di [`data/`](data/). Untuk ekspor lokal ke `dist/` (JSON, SQLite, CSV, JSONL, atau `domains.txt` dengan pilihan bahasa `all`/`en`/`id`), jalankan:",
-        "",
-        "```bash",
-        "python3 scripts/export.py",
-        "```",
-        "",
-        "## Kontribusi & Lisensi",
-        "",
-        "- Baca [CONTRIBUTING.md (EN)](CONTRIBUTING.md) untuk menambah atau memperbarui entri via GitHub Issue maupun Pull Request.",
-        "- Dilisensikan di bawah [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).",
-        "",
-        "[![CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/)",
-    ])
-    (root / "README-id.md").write_text("\n".join(id_lines) + "\n", encoding="utf-8")
+        lines.extend([
+            "## " + T("Resources", "Sumber Daya"),
+            "",
+            " · ".join([
+                f"[{T('Researcher Guide', 'Panduan Peneliti')}]({'GUIDE.md' if not is_id else 'GUIDE-id.md'})",
+                f"[Do-Not-Test]({'directory/do-not-test.md' if not is_id else 'directory/do-not-test-id.md'})",
+                f"[{T('Contributing', 'Kontribusi')}](CONTRIBUTING.md)",
+            ]),
+            "",
+            "> [!CAUTION]",
+            "> " + T(
+                "Being listed here does not grant permission to test. Always read the live official policy, stay within scope, and stop if in doubt.",
+                "Tercantum di sini bukan berarti diizinkan untuk menguji. Selalu baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu.",
+            ),
+            "",
+            "## " + T("License", "Lisensi"),
+            "",
+            "[CC BY-SA 4.0](LICENSE)",
+            "",
+        ])
+        fname = "README-id.md" if is_id else "README.md"
+        (root / fname).write_text("\n".join(lines), encoding="utf-8")
 
 
 def main() -> None:
     root = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(".")
-    data_dir = root / "data"
-    programs = []
-    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
-        programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
-    countries = json.loads((data_dir / "countries.json").read_text(encoding="utf-8"))
-    dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
+    programs = load_self_hosted(root)
+    countries = load_countries(root)
+    dnt = load_do_not_test(root)
+    platform_docs = load_platform_docs(root)
 
     build_directory(root, programs, countries, dnt)
-    build_readmes(root, programs, countries, dnt)
+    build_readmes(root, programs, countries, dnt, platform_docs)
 
-    scripts_dir = str(pathlib.Path(__file__).resolve().parent)
-    if scripts_dir not in sys.path:
-        sys.path.insert(0, scripts_dir)
     from build_platforms import build_platforms
     build_platforms(root)
 
-    print(f"Built {len(countries)*2} country/global listings + do-not-test tables + READMEs for {len(programs)} programs.")
+    stats = compute_stats(programs, platform_docs, countries)
+    print(f"Built {len(countries)*2} country/global listings + do-not-test tables + READMEs: "
+          f"{stats['self_total']} self-hosted, {stats['hosted_total']} platform-hosted, "
+          f"{stats['external_total']} external references.")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,18 @@
 # Moldova
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Moldova.md)
 
-**0 active VDPs/bounties** · **3 passive channels** · [National government (3)](#national-government-3)
+**0 active VDPs/bounties** · **3 passive reporting channels** · [National government (3)](#national-government-3)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## National government (3)
 
@@ -11,9 +21,10 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CERT-GOV-MD / STISC**](https://stisc.gov.md/ro/cert-gov-md) (`incidents@cert.gov.md`, RO) - Governmental CERT operated by the Information Technology and Cyber Security Service (STISC). Incidents can be reported by email to incidents@cert.gov.md or through the reporting form; PGP encryption and an emergency phone line are offered.
-- [**MD-CERT (RENAM)**](https://cert.md/) (EN/RO/RU) - CERT of the Moldovan research and education network (RENAM). Incident reports are accepted through a public web form; the team handles computer-security incidents affecting network resources in Moldova, primarily research and education users.
-- [**NCSC-MD / ASC**](https://asc.gov.md) (`csirt@asc.gov.md`, RO/EN) - National cybersecurity center reporting contact; vulnerability coordination channel; operational security reporting. **Restriction:** registered-researcher route requires registration, certification, and authorized testing only.
+- [CERT-GOV-MD / STISC](https://stisc.gov.md/ro/cert-gov-md) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [MD-CERT (RENAM)](https://cert.md/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [NCSC-MD / ASC](https://asc.gov.md) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
+  - registered-researcher route requires registration, certification, and authorized testing only
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/md.json`](../../../data/self-hosted/md.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

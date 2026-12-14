@@ -3,145 +3,202 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **135 public programs** synced from Intigriti (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.
+> **135 public programs** synced from Intigriti (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
-| Program | Country | Type | Reward | In-scope | State |
-|---|---|---|---|---:|---|
-| [1Password Bug Bounty Program](https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail) | GLOBAL | unknown | up to 30,000 USD | 4 | open |
-| [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 4 | open |
-| [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) | GLOBAL | unknown | up to 3,000 EUR | 1 | open |
-| [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) | NL | unknown | up to 2,200 EUR | 4 | open |
-| [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) | PL | unknown | up to 4,000 EUR | 3 | open |
-| [Altera](https://www.intigriti.com/programs/altera/altera/detail) | GLOBAL | unknown | up to 4,000 USD | 5 | open |
-| [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail) | DE | unknown | VDP | 8 | open |
-| [Arm](https://www.intigriti.com/programs/arm/arm/detail) | GLOBAL | unknown | up to 20,000 USD | 2 | open |
-| [Aspira VDP](https://www.intigriti.com/programs/aspira/aspiravdp/detail) | GLOBAL | unknown | VDP | 30 | open |
-| [Atolls Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/atolls/atollsvdp/detail) | GLOBAL | unknown | VDP | 37 | open |
-| [Attentia VDP](https://www.intigriti.com/programs/attentia/attentiavdp/detail) | BE | unknown | VDP | 5 | open |
-| [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) | DE | unknown | up to 2,500 EUR | 41 | open |
-| [Axel Springer SE Vulnerability Disclosure Program](https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Bitvavo VDP](https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail) | GLOBAL | unknown | VDP | 5 | open |
-| [BMW Group](https://www.intigriti.com/programs/bmw/bmwgroup/detail) | DE | unknown | up to 6,000 EUR | 7 | open |
-| [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) | GLOBAL | unknown | up to 15,000 EUR | 4 | open |
-| [BorgWarner Vulnerability Disclosure Program](https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail) | GLOBAL | unknown | VDP | 32 | open |
-| [Bpost](https://www.intigriti.com/programs/bpost/dummy/detail) | BE | unknown | VDP | 20 | open |
-| [Bühler Group VDP](https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail) | GLOBAL | unknown | VDP | 9 | open |
-| [Canada Post - Responsible Disclosure Program](https://www.intigriti.com/programs/innovapost/innovapost/detail) | CA | unknown | VDP | 8 | open |
-| [Capital.com](https://www.intigriti.com/programs/capitalcom/capitalcom/detail) | GLOBAL | unknown | up to 15,000 EUR | 12 | open |
-| [Citymesh Responsible Vulnerability Disclosure Program](https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 82 | open |
-| [Cloudways by DigitalOcean](https://www.intigriti.com/programs/digitalocean/cloudways/detail) | GLOBAL | unknown | up to 4,000 USD | 7 | open |
-| [CM.com](https://www.intigriti.com/programs/cmcom/cmcom/detail) | GLOBAL | unknown | up to 2,625 EUR | 20 | open |
-| [Coke One North America](https://www.intigriti.com/programs/tccc/cokeonenorthamerica/detail) | GLOBAL | unknown | VDP | 5 | open |
-| [Cross Border Fines](https://www.intigriti.com/programs/bpost/crossborderfines/detail) | BE | unknown | VDP | 1 | open |
-| [Cyber Security Coalition](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail) | BE | unknown | VDP | 4 | open |
-| [Dashlane Vulnerability Disclosure Program](https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 6 | open |
-| [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) | BE | unknown | up to 2,200 EUR | 4 | open |
-| [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) | NL | unknown | up to 2,200 EUR | 4 | open |
-| [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) | BE | unknown | up to 15,000 EUR | 19 | open |
-| [DHL Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail) | DE | unknown | VDP | 7 | open |
-| [DIGI Responsible Disclosure Program](https://www.intigriti.com/programs/digi/digi-vdp/detail) | GLOBAL | unknown | VDP | 7 | open |
-| [DigitalOcean](https://www.intigriti.com/programs/digitalocean/digitalocean/detail) | GLOBAL | unknown | up to 10,000 USD | 16 | open |
-| [Donorbox Vulnerability Disclosure Project](https://www.intigriti.com/programs/donorbox/donorboxvdp/detail) | GLOBAL | unknown | VDP | 7 | open |
-| [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) | GLOBAL | unknown | up to 500 EUR | 3 | open |
-| [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail) | NL | unknown | VDP | 2 | open |
-| [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) | GLOBAL | unknown | up to 10,000 USD | 26 | open |
-| [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) | GLOBAL | unknown | up to 770 EUR | 4 | open |
-| [Dutch Lottery VDP](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail) | NL | unknown | VDP | 9 | open |
-| [e-tracker](https://www.intigriti.com/programs/bpost/e-tracker/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [eHealth Hub VZN KUL](https://www.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul/detail) | BE | unknown | up to 2,000 EUR | 6 | open |
-| [EURid](https://www.intigriti.com/programs/eurid/eurid/detail) | GLOBAL | unknown | up to 1,500 EUR | 7 | open |
-| [European Space Agency (ESA) VDP](https://www.intigriti.com/programs/europeanspaceagency/europeanspaceagencyvdp/detail) | GLOBAL | unknown | VDP | 58 | open |
-| [Exact Vulnerability Disclosure Program](https://www.intigriti.com/programs/exact/exactvulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 16 | open |
-| [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) | GLOBAL | unknown | up to 5,000 EUR | 7 | open |
-| [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) | BE | unknown | up to 5,500 EUR | 3 | open |
-| [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail) | GLOBAL | unknown | VDP | 32 | open |
-| [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) | GLOBAL | unknown | VDP | 2 | open |
-| [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) | BE | unknown | up to 2,200 EUR | 7 | open |
-| [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) | NL | unknown | up to 2,200 EUR | 6 | open |
-| [Hex Vulnerability Disclosure Program](https://www.intigriti.com/programs/hex/hex/detail) | GLOBAL | unknown | VDP | 2 | open |
-| [House of HR Vulnerability Disclosure Program](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Housing Application (huisvestingsapp) Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/huisvesting/detail) | BE | unknown | up to 2,000 EUR | 1 | open |
-| [HRS Group VDP](https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Humo](https://www.intigriti.com/programs/dpgm/humo/detail) | BE | unknown | up to 2,200 EUR | 6 | open |
-| [ICI PARIS XL](https://www.intigriti.com/programs/aswatson/iciparisxl/detail) | NL | unknown | up to 8,500 USD | 37 | open |
-| [ING Responsible Disclosure](https://www.intigriti.com/programs/ing/ing-responsible-disclosure/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [InnoGames](https://www.intigriti.com/programs/innogames/innogames/detail) | GLOBAL | unknown | up to 4,500 EUR | 5 | open |
-| [Intel® Vulnerability Disclosure Program](https://www.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 4 | open |
-| [Intergamma](https://www.intigriti.com/programs/intergamma/intergamma/detail) | NL | unknown | up to 5,500 EUR | 33 | open |
-| [intigriti](https://www.intigriti.com/programs/intigriti/intigriti/detail) | GLOBAL | unknown | up to 13,337 EUR | 5 | open |
-| [Ivo: AI VDP](https://www.intigriti.com/programs/ivoai/ivovulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 4 | open |
-| [KiloCode Vulnerability Disclosure Program](https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 6 | open |
-| [Kiwa Vulnerability Disclosure Program](https://www.intigriti.com/programs/kiwa/kiwavdp/detail) | GLOBAL | unknown | VDP | 6 | open |
-| [Kruidvat](https://www.intigriti.com/programs/aswatson/kruidvat/detail) | NL | unknown | up to 8,500 USD | 50 | open |
-| [KU Leuven Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail) | BE | unknown | VDP | 3 | open |
-| [Libelle](https://www.intigriti.com/programs/dpgm/libelle/detail) | NL | unknown | up to 2,200 EUR | 2 | open |
-| [Liferay VDP](https://www.intigriti.com/programs/liferay/liferay-vdp/detail) | GLOBAL | unknown | VDP | 7 | open |
-| [Lightspark Public Bug Bounty](https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail) | GLOBAL | unknown | up to 5,000 USD | 13 | open |
-| [MAGNIFIC VDP](https://www.intigriti.com/programs/freepik/freepikcompany/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Marionnaud](https://www.intigriti.com/programs/aswatson/marionnaud/detail) | FR | unknown | up to 8,500 USD | 77 | open |
-| [Mateco VDP](https://www.intigriti.com/programs/mateco/matecovdp/detail) | GLOBAL | unknown | VDP | 89 | open |
-| [Mobile Vikings](https://www.intigriti.com/programs/mv/mobilevikings/detail) | BE | unknown | up to 5,000 EUR | 19 | open |
-| [Nestlé VDP](https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) | GLOBAL | unknown | up to 4,800 USD | 18 | open |
-| [Nexuzhealth](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail) | GLOBAL | unknown | up to 2,500 EUR | 8 | open |
-| [Nexuzhealth VDP](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) | BE | unknown | up to 1,000 EUR | 3 | open |
-| [NVIDIA Public Bug Bounty](https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail) | GLOBAL | unknown | up to 15,000 USD | 11 | open |
-| [NVIDIA Vulnerability Disclosure Program](https://www.intigriti.com/programs/nvidia/nvidiavdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [NxtPort VDP](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail) | GLOBAL | unknown | VDP | 3 | open |
-| [Online enrollment for students Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) | BE | unknown | up to 2,000 EUR | 2 | open |
-| [Orbia Responsible Disclosure](https://www.intigriti.com/programs/orbia/orbiavdp/detail) | GLOBAL | unknown | VDP | 31 | open |
-| [OURA Vulnerability Disclosure Program](https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 6 | open |
-| [PeopleCert VDP](https://www.intigriti.com/programs/peoplecert/peoplecert/detail) | GLOBAL | unknown | VDP | 5 | open |
-| [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) | GLOBAL | unknown | up to 4,500 EUR | 49 | open |
-| [Posten Bring Responsible Disclosure](https://www.intigriti.com/programs/postenbringas/vdp/detail) | NO | unknown | VDP | 7 | open |
-| [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) | FI | unknown | up to 2,000 EUR | 50 | open |
-| [Proof.com VDP](https://www.intigriti.com/programs/proof/proofvdp/detail) | GLOBAL | unknown | VDP | 3 | open |
-| [QC VDP](https://www.intigriti.com/programs/quadcode/qcvdp/detail) | GLOBAL | unknown | VDP | 4 | open |
-| [Qualified Responsible Disclosure Program](https://www.intigriti.com/programs/qualified/qualifiedresponsibledisclosureprogram/detail) | GLOBAL | unknown | VDP | 3 | open |
-| [Red Bull](https://www.intigriti.com/programs/redbull/redbull/detail) | GLOBAL | unknown | VDP | 2 | open |
-| [Revolut VDP](https://www.intigriti.com/programs/revolut/revolutvdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [RGF BE - VDP](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail) | BE | unknown | VDP | 7 | open |
-| [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail) | GLOBAL | unknown | up to 2,000 EUR | 10 | open |
-| [Rivian Bug Bounty](https://www.intigriti.com/programs/rivian/rivianbugbounty/detail) | GLOBAL | unknown | up to 5,000 USD | 9 | open |
-| [Rivian Vulnerability Disclosure Program](https://www.intigriti.com/programs/rivian/rivianvdp/detail) | GLOBAL | unknown | VDP | 10 | open |
-| [Salto Vulnerability Disclosure](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail) | GLOBAL | unknown | VDP | 30 | open |
-| [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) | CH | unknown | up to 6,666 EUR | 13 | open |
-| [Signicat Responsible Disclosure](https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail) | GLOBAL | unknown | VDP | 4 | open |
-| [SimScale](https://www.intigriti.com/programs/simscale/simscale/detail) | GLOBAL | unknown | up to 6,000 EUR | 4 | open |
-| [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) | NL | unknown | up to 1,000 EUR | 12 | open |
-| [SolarWinds VDP](https://www.intigriti.com/programs/solarwinds/solarwindsvdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Spacelift VDP](https://www.intigriti.com/programs/spacelift/spaceliftvdp/detail) | GLOBAL | unknown | VDP | 3 | open |
-| [Speakap Responsible Disclosure](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail) | GLOBAL | unknown | VDP | 5 | open |
-| [Sqills](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail) | GLOBAL | unknown | up to 2,500 EUR | 2 | open |
-| [Storebrand Responsible Disclosure](https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail) | SE | unknown | VDP | 40 | open |
-| [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) | GLOBAL | unknown | up to 8,500 USD | 28 | open |
-| [Tekion VDP](https://www.intigriti.com/programs/tekion/tekionvdp/detail) | GLOBAL | unknown | VDP | 17 | open |
-| [The Coca-Cola Company Vulnerability Disclosure Program](https://www.intigriti.com/programs/tccc/coca-cola/detail) | GLOBAL | unknown | VDP | 153 | open |
-| [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) | GLOBAL | unknown | up to 8,500 USD | 10 | open |
-| [The Telegraph VDP](https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail) | GB | unknown | VDP | 3 | open |
-| [Toast VDP](https://www.intigriti.com/programs/toast/toastvdp/detail) | GLOBAL | unknown | VDP | 15 | open |
-| [Tomorrowland](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail) | GLOBAL | unknown | up to 2,500 EUR | 22 | open |
-| [Torfs](https://www.intigriti.com/programs/torfs/torfs/detail) | BE | unknown | up to 6,500 EUR | 7 | open |
-| [Trouw](https://www.intigriti.com/programs/dpgm/trouw/detail) | NL | unknown | up to 2,200 EUR | 6 | open |
-| [TrueLayer VDP](https://www.intigriti.com/programs/truelayer/truelayervdp/detail) | GLOBAL | unknown | VDP | 11 | open |
-| [Tweakers](https://www.intigriti.com/programs/dpgm/tweakers/detail) | GLOBAL | unknown | up to 2,200 EUR | 3 | open |
-| [Ubisoft Responsible Disclosure Program](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail) | GLOBAL | unknown | VDP | 2 | open |
-| [University of Basel VDP](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail) | CH | unknown | VDP | 2 | open |
-| [Universitätsspital Zürich VDP](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail) | CH | unknown | VDP | 2 | open |
-| [UZ Leuven](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail) | BE | unknown | up to 5,000 EUR | 34 | open |
-| [VDP](https://www.intigriti.com/programs/showpad/vdp/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Visma Responsible Disclosure](https://www.intigriti.com/programs/visma/VismaResponsibleDisclosure/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [Vlerick Business School](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail) | GLOBAL | unknown | VDP | 5 | open |
-| [Voi Vulnerability Disclosure Program](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail) | GLOBAL | unknown | VDP | 1 | open |
-| [VRT](https://www.intigriti.com/programs/vrtnv/vrtnv/detail) | BE | unknown | up to 2,000 EUR | 10 | open |
-| [VTM GO](https://www.intigriti.com/programs/dpgm/vtmgo/detail) | BE | unknown | up to 2,200 EUR | 5 | open |
-| [Water-Link VDP](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail) | BE | unknown | VDP | 3 | open |
-| [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) | HK | unknown | up to 8,500 USD | 123 | open |
-| [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail) | GLOBAL | unknown | VDP | 15 | open |
-| [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail) | GLOBAL | unknown | VDP | 2 | open |
-| [Zabka Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail) | PL | unknown | VDP | 10 | open |
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
+
+**Jump to letter:** [#](#letter-other) · [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [Z](#letter-z)
+
+<a id="letter-other"></a>
+
+- [1Password Bug Bounty Program](https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-a"></a>
+
+- [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail)
+- [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Allegro](https://www.intigriti.com/programs/allegro/allegrobugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Altera](https://www.intigriti.com/programs/altera/altera/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)
+- [Arm](https://www.intigriti.com/programs/arm/arm/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Aspira VDP](https://www.intigriti.com/programs/aspira/aspiravdp/detail)
+- [Atolls Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/atolls/atollsvdp/detail)
+- [Attentia VDP](https://www.intigriti.com/programs/attentia/attentiavdp/detail)
+- [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Axel Springer SE Vulnerability Disclosure Program](https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail)
+<a id="letter-b"></a>
+
+- [Bitvavo VDP](https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail)
+- [BMW Group](https://www.intigriti.com/programs/bmw/bmwgroup/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [BorgWarner Vulnerability Disclosure Program](https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail)
+- [Bpost](https://www.intigriti.com/programs/bpost/dummy/detail)
+- [Bühler Group VDP](https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail)
+<a id="letter-c"></a>
+
+- [Canada Post - Responsible Disclosure Program](https://www.intigriti.com/programs/innovapost/innovapost/detail)
+- [Capital.com](https://www.intigriti.com/programs/capitalcom/capitalcom/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Citymesh Responsible Vulnerability Disclosure Program](https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail)
+- [Cloudways by DigitalOcean](https://www.intigriti.com/programs/digitalocean/cloudways/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [CM.com](https://www.intigriti.com/programs/cmcom/cmcom/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Coke One North America](https://www.intigriti.com/programs/tccc/cokeonenorthamerica/detail)
+- [Cross Border Fines](https://www.intigriti.com/programs/bpost/crossborderfines/detail)
+- [Cyber Security Coalition](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)
+<a id="letter-d"></a>
+
+- [Dashlane Vulnerability Disclosure Program](https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail)
+- [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [DHL Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail)
+- [DIGI Responsible Disclosure Program](https://www.intigriti.com/programs/digi/digi-vdp/detail)
+- [DigitalOcean](https://www.intigriti.com/programs/digitalocean/digitalocean/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Donorbox Vulnerability Disclosure Project](https://www.intigriti.com/programs/donorbox/donorboxvdp/detail)
+- [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)
+- [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail)
+- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Dutch Lottery VDP](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)
+<a id="letter-e"></a>
+
+- [e-tracker](https://www.intigriti.com/programs/bpost/e-tracker/detail)
+- [eHealth Hub VZN KUL](https://www.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [EURid](https://www.intigriti.com/programs/eurid/eurid/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [European Space Agency (ESA) VDP](https://www.intigriti.com/programs/europeanspaceagency/europeanspaceagencyvdp/detail)
+- [Exact Vulnerability Disclosure Program](https://www.intigriti.com/programs/exact/exactvulnerabilitydisclosureprogram/detail)
+- [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-f"></a>
+
+- [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail)
+<a id="letter-g"></a>
+
+- [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail)
+<a id="letter-h"></a>
+
+- [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Hex Vulnerability Disclosure Program](https://www.intigriti.com/programs/hex/hex/detail)
+- [House of HR Vulnerability Disclosure Program](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail)
+- [Housing Application (huisvestingsapp) Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/huisvesting/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [HRS Group VDP](https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail)
+- [Humo](https://www.intigriti.com/programs/dpgm/humo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-i"></a>
+
+- [ICI PARIS XL](https://www.intigriti.com/programs/aswatson/iciparisxl/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [ING Responsible Disclosure](https://www.intigriti.com/programs/ing/ing-responsible-disclosure/detail)
+- [InnoGames](https://www.intigriti.com/programs/innogames/innogames/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Intel® Vulnerability Disclosure Program](https://www.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail)
+- [Intergamma](https://www.intigriti.com/programs/intergamma/intergamma/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [intigriti](https://www.intigriti.com/programs/intigriti/intigriti/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Ivo: AI VDP](https://www.intigriti.com/programs/ivoai/ivovulnerabilitydisclosureprogram/detail)
+<a id="letter-k"></a>
+
+- [KiloCode Vulnerability Disclosure Program](https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail)
+- [Kiwa Vulnerability Disclosure Program](https://www.intigriti.com/programs/kiwa/kiwavdp/detail)
+- [Kruidvat](https://www.intigriti.com/programs/aswatson/kruidvat/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [KU Leuven Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail)
+<a id="letter-l"></a>
+
+- [Libelle](https://www.intigriti.com/programs/dpgm/libelle/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Liferay VDP](https://www.intigriti.com/programs/liferay/liferay-vdp/detail)
+- [Lightspark Public Bug Bounty](https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-m"></a>
+
+- [MAGNIFIC VDP](https://www.intigriti.com/programs/freepik/freepikcompany/detail)
+- [Marionnaud](https://www.intigriti.com/programs/aswatson/marionnaud/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Mateco VDP](https://www.intigriti.com/programs/mateco/matecovdp/detail)
+- [Mobile Vikings](https://www.intigriti.com/programs/mv/mobilevikings/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-n"></a>
+
+- [Nestlé VDP](https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail)
+- [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Nexuzhealth](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Nexuzhealth VDP](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail)
+- [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [NVIDIA Public Bug Bounty](https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [NVIDIA Vulnerability Disclosure Program](https://www.intigriti.com/programs/nvidia/nvidiavdp/detail)
+- [NxtPort VDP](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)
+<a id="letter-o"></a>
+
+- [Online enrollment for students Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Orbia Responsible Disclosure](https://www.intigriti.com/programs/orbia/orbiavdp/detail)
+- [OURA Vulnerability Disclosure Program](https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail)
+<a id="letter-p"></a>
+
+- [PeopleCert VDP](https://www.intigriti.com/programs/peoplecert/peoplecert/detail)
+- [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Posten Bring Responsible Disclosure](https://www.intigriti.com/programs/postenbringas/vdp/detail)
+- [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Proof.com VDP](https://www.intigriti.com/programs/proof/proofvdp/detail)
+<a id="letter-q"></a>
+
+- [QC VDP](https://www.intigriti.com/programs/quadcode/qcvdp/detail)
+- [Qualified Responsible Disclosure Program](https://www.intigriti.com/programs/qualified/qualifiedresponsibledisclosureprogram/detail)
+<a id="letter-r"></a>
+
+- [Red Bull](https://www.intigriti.com/programs/redbull/redbull/detail)
+- [Revolut VDP](https://www.intigriti.com/programs/revolut/revolutvdp/detail)
+- [RGF BE - VDP](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail)
+- [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Rivian Bug Bounty](https://www.intigriti.com/programs/rivian/rivianbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Rivian Vulnerability Disclosure Program](https://www.intigriti.com/programs/rivian/rivianvdp/detail)
+<a id="letter-s"></a>
+
+- [Salto Vulnerability Disclosure](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)
+- [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Signicat Responsible Disclosure](https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)
+- [SimScale](https://www.intigriti.com/programs/simscale/simscale/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [SolarWinds VDP](https://www.intigriti.com/programs/solarwinds/solarwindsvdp/detail)
+- [Spacelift VDP](https://www.intigriti.com/programs/spacelift/spaceliftvdp/detail)
+- [Speakap Responsible Disclosure](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail)
+- [Sqills](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Storebrand Responsible Disclosure](https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail)
+- [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-t"></a>
+
+- [Tekion VDP](https://www.intigriti.com/programs/tekion/tekionvdp/detail)
+- [The Coca-Cola Company Vulnerability Disclosure Program](https://www.intigriti.com/programs/tccc/coca-cola/detail)
+- [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [The Telegraph VDP](https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail)
+- [Toast VDP](https://www.intigriti.com/programs/toast/toastvdp/detail)
+- [Tomorrowland](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Torfs](https://www.intigriti.com/programs/torfs/torfs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Trouw](https://www.intigriti.com/programs/dpgm/trouw/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [TrueLayer VDP](https://www.intigriti.com/programs/truelayer/truelayervdp/detail)
+- [Tweakers](https://www.intigriti.com/programs/dpgm/tweakers/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-u"></a>
+
+- [Ubisoft Responsible Disclosure Program](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)
+- [University of Basel VDP](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)
+- [Universitätsspital Zürich VDP](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)
+- [UZ Leuven](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-v"></a>
+
+- [VDP](https://www.intigriti.com/programs/showpad/vdp/detail)
+- [Visma Responsible Disclosure](https://www.intigriti.com/programs/visma/VismaResponsibleDisclosure/detail)
+- [Vlerick Business School](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail)
+- [Voi Vulnerability Disclosure Program](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)
+- [VRT](https://www.intigriti.com/programs/vrtnv/vrtnv/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [VTM GO](https://www.intigriti.com/programs/dpgm/vtmgo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+<a id="letter-w"></a>
+
+- [Water-Link VDP](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail)
+- [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail)
+- [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail)
+<a id="letter-z"></a>
+
+- [Zabka Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)
 
 ---
-*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/intigriti.json`](../../data/platforms/intigriti.json) via `vdp-atlas-scraper`. Do not edit manually.*

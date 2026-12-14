@@ -1,8 +1,19 @@
 # Cameroon
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Cameroon.md)
 
-**0 active VDPs/bounties** · **3 passive channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
+**0 active VDPs/bounties** · **3 passive reporting channels** · [National government (1)](#national-government-1) · [Companies & platforms (2)](#companies--platforms-2)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
+- <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> Restricted or invite-only (see text)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## National government (1)
 
@@ -11,8 +22,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**CIRT/cm - ANTIC**](https://cirt.cm/report-incident/) (`alerts@cirt.cm`, FR/EN) - 24/7; also does digital forensics; passive findings only; report-incident page requires direct browser verification.
-
+- [CIRT/cm - ANTIC](https://cirt.cm/report-incident/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (2)
 
 ### Passive reporting channels (2)
@@ -20,8 +30,9 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [**Grace Technologie**](https://gracetechnologie.com/) (`security@gracetechnologie.com`, EN) - Technology company in Cameroon. Its security page describes a responsible disclosure programme with reports sent to security@gracetechnologie.com. No disclosure policy details, reward amounts or safe harbor statement are published. **Restriction:** The responsible disclosure programme is described as open to accredited security researchers..
-- [**Otopcy**](https://otopcy.com/fr/legal/mentions-legales) (FR) - Thanks to good-faith reporters; ack 2 workdays; confirm exact email live (Cloudflare-masked)
+- [Grace Technologie](https://gracetechnologie.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (passive)
+  - The responsible disclosure programme is described as open to accredited security researchers.
+- [Otopcy](https://otopcy.com/fr/legal/mentions-legales) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/cm.json`](../../../data/self-hosted/cm.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

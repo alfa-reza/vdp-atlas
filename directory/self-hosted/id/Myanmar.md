@@ -1,8 +1,18 @@
 # Myanmar
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Myanmar.md)
 
-**1 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+**1 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
@@ -11,25 +21,17 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Central Equipment Identity Register (CEIR), Myanmar**](https://www.ceir.gov.mm/) (`support@eastwindmyanmar.com.mm`, EN) - Portal pendaftaran IMEI pemerintah. security.txt berlaku hingga 2027-03-06; kontaknya adalah East Wind Myanmar, vendor sistem CEIR, bukan kotak surat ceir.gov.mm. Tidak ada teks kebijakan, safe harbor, atau hadiah yang dipublikasikan.
-- [**mmCERT**](https://www.mmcert.org.mm) (`incident@mmcert.org.mm`) - Temuan pasif saja; pengujian aktif sistem pemerintah Myanmar tidak direkomendasikan; URL resmi perlu diverifikasi langsung di browser.
-
+- [Central Equipment Identity Register (CEIR), Myanmar](https://www.ceir.gov.mm/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [mmCERT](https://www.mmcert.org.mm) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (2)
 
-- [**Wave Mobile Money**](https://www.wave.com/en/security/responsible_disclosure/index.html) · `security@wave.com` · **Safe harbor:** Eksplisit · EN
-  Tanpa Hall of Fame yang dijanjikan; minta pengakuan tertulis; akui ≤3 hari kerja; laporan anonim + PGP diterima; konteks Myanmar; uji ketat di dalam cakupan tertulis, PoC minimal, jangan sentuh sistem pemerintah.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "If you make a good faith effort to comply with this statement during your security research, we will consider your research to be authorized, and Wave agrees not to pursue or support any legal action related to your research."
-
-  </details>
-
+- [Wave Mobile Money](https://www.wave.com/en/security/responsible_disclosure/index.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 ### Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Yoma Bank**](https://www.yomabank.com/) (`security@yomabank.com`, EN) - security.txt mengundang laporan kerentanan ke security@yomabank.com dan menerbitkan kunci PGP; tidak ada teks kebijakan, cakupan, safe harbor, atau hadiah, dan tidak ada kolom Expires (yang diwajibkan RFC 9116)
+- [Yoma Bank](https://www.yomabank.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/mm.json`](../../../data/self-hosted/mm.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

@@ -1,13 +1,21 @@
 # Russia
 
-[Back to Home](../../../README.md) · [Guide](../../../GUIDE.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Russia.md)
 
-**1 active VDPs/bounties** · **0 passive channels** · [Companies & platforms (1)](#companies--platforms-1)
+**1 active VDPs/bounties** · **0 passive reporting channels** · [Companies & platforms (1)](#companies--platforms-1)
+
+<details>
+<summary><strong>Icon legend</strong></summary>
+
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+
+*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
+
+</details>
 
 ## Companies & platforms (1)
 
-- [**Wamba**](http://corp.wamba.com/en/developer/security/#form) · **Safe harbor:** Unknown · **Reward:** Paid bounty
-  Cross-border dating platform with a developer security disclosure form.
+- [Wamba](http://corp.wamba.com/en/developer/security/#form) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/`](../../../data/) and validated against primary sources. See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ru.json`](../../../data/self-hosted/ru.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

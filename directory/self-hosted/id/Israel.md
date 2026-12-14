@@ -1,44 +1,45 @@
 # Israel
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Israel.md)
 
-**4 VDP & bounty aktif** · **3 kontak pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+**4 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (5)](#perusahaan--platform-5)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> Bounty berbayar
+- <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> Hall of Fame
+- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> Kredit publik
+- <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> Kredit CVE
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (2)
 
-- [**INCD CVD/CNA**](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) · **Safe harbor:** Parsial · **Pengakuan:** Kredit CVE · EN/HE
-  Kerangka pelaporan kerentanan National Cyber Directorate; kanal aman untuk pengungkapan terkoordinasi; kontak operasional koordinasi kerentanan.
-
+- [INCD CVD/CNA](https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)" title="Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"> <img src="../../../assets/icons/badge-check.svg" width="16" height="16" alt="Kredit CVE" title="Kredit CVE"> (parsial)
 ### Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Tel Aviv-Yafo & Jerusalem via INCD 119**](https://www.gov.il/he/service/cyber-event-report) (HE) - 24/7; disclosure terkoordinasi via INCD saja; kotamadya tambahan (Haifa, Beersheba, Eilat, dewan regional, …) tanpa VDP mandiri; jalur yang sama; domain .muni.il di luar cakupan domain .gov.il.
-
+- [Tel Aviv-Yafo & Jerusalem via INCD 119](https://www.gov.il/he/service/cyber-event-report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (5)
 
-- [**7IT Solutions**](https://7it.co.il/security/) · **Safe harbor:** Eksplisit · **Pengakuan:** Ucapan terima kasih · EN
-  Terima kasih bernama setelah perbaikan; laporan singkat diterima.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "We will not take legal action against research done in good faith that follows these rules:"
-
-  </details>
-
-- [**SolarEdge**](https://www.solaredge.com/us/cyber-security-policy) · `HWBugBounty@solaredge.com` · **Safe harbor:** Belum diketahui · **Imbalan:** Berbayar
-  Perusahaan teknologi surya Israel dengan kebijakan keamanan siber dan kontak bug bounty perangkat keras.
-
-- [**Walla! Communication**](https://apps.walla.co.il/.well-known/security.txt) · **Safe harbor:** Belum diketahui · **Pengakuan:** Hall of Fame · **Imbalan:** Berbayar · EN/HE
-  File security.txt Walla yang aktif di jalur .well-known yang diperbaiki menyatakan WE PAY BUG BOUNTY, memberikan support@walla.net.il sebagai kontak dengan bahasa pilihan en dan he, dan mencantumkan nama peneliti terdahulu dalam hall of fame, tanpa teks safe harbor.
-
+- [7IT Solutions](https://7it.co.il/security/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
+- [SolarEdge](https://www.solaredge.com/us/cyber-security-policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
+- [Walla! Communication](https://apps.walla.co.il/.well-known/security.txt) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 ### Kontak pelaporan pasif (2)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Fiverr**](https://www.fiverr.com) (`security@fiverr.com`, EN) - security.txt hanya memuat email kontak keamanan; tidak ada kebijakan atau ketentuan program yang dipublikasikan di situs.
-- [**Wix**](https://www.wix.com) (`security-report@wix.com`, EN) - security.txt di akar situs memberikan email pelaporan keamanan dan mengarah ke artikel dukungan Wix tentang pelaporan masalah keamanan.
+- [Fiverr](https://www.fiverr.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [Wix](https://www.wix.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/il.json`](../../../data/self-hosted/il.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

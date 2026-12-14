@@ -1,8 +1,18 @@
 # Rwanda
 
-[Kembali ke Beranda](../../../README-id.md) · [Panduan](../../../GUIDE-id.md)
+[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Rwanda.md)
 
-**1 VDP & bounty aktif** · **2 kontak pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+**1 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
+
+<details>
+<summary><strong>Legenda ikon</strong></summary>
+
+- <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> Safe harbor: eksplisit (terverifikasi)
+- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
+
+*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
+
+</details>
 
 ## Pemerintah pusat (1)
 
@@ -11,24 +21,16 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**Rw-CSIRT**](https://cyber.gov.rw) (`rwcsirt@ncsa.gov.rw`, EN) - RFC 2350 diterbitkan.
-
+- [Rw-CSIRT](https://cyber.gov.rw) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (2)
 
-- [**CMU-Africa**](https://www.cmu.edu/computing/safe/report-concerns/index.html) · `iso-ir@andrew.cmu.edu` · **Safe harbor:** Eksplisit · EN
-  Panduan pengungkapan kerentanan terkoordinasi dengan safe harbor anti pembalasan.
-  <details><summary>Kutipan safe harbor</summary>
-
-  - **Kutipan safe harbor:** "CMU will not pursue legal action against researchers who act in good faith and follow the CVD guidelines."
-
-  </details>
-
+- [CMU-Africa](https://www.cmu.edu/computing/safe/report-concerns/index.html) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 ### Kontak pelaporan pasif (1)
 
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [**MTN Rwanda security.txt**](https://www.mtn.co.rw/.well-known/security.txt) (`InformationSecurity.RW@mtn.com`, EN) - security.txt RFC 9116 di host kanonik MTN Rwanda; kontaknya InformationSecurity.RW@mtn.com dan hubert.kwizera@mtn.com. Program HackerOne MTN Group tercatat terpisah di GLOBAL; entri ini mencatat kanal anak perusahaan Rwanda. Tidak ada kebijakan, safe harbor, atau hadiah.
+- [MTN Rwanda security.txt](https://www.mtn.co.rw/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 
 ---
-*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*
+*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/rw.json`](../../../data/self-hosted/rw.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

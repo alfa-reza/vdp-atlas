@@ -1,9 +1,9 @@
 # Daftar Do-Not-Test & Kebijakan Berisiko Tinggi
 
-[Kembali ke Beranda (ID)](../README-id.md) · [Panduan Peneliti](../GUIDE-id.md)
+[Kembali ke Beranda (ID)](../README-id.md) · [Panduan Peneliti](../GUIDE-id.md) · [English](do-not-test.md)
 
 > [!CAUTION]
-> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik (peninjauan terakhir **2026-12-10**).
+> **Jangan melakukan pengujian aktif terhadap entitas di bawah ini.** Daftar ini merangkum larangan pengujian eksplisit, insiden aktif, kebijakan restriktif tanpa *safe harbor*, atau kanal tertutup yang terverifikasi dari sumber publik. (peninjauan terakhir **2026-12-10**).
 
 ## Insiden Aktif - Dilarang Menguji (3)
 

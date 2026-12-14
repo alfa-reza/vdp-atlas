@@ -1,149 +1,220 @@
 #!/usr/bin/env python3
-"""Builder for the platform dataset pages (directory/platforms/).
+"""Builder for platform pages (directory/platforms/), using the shared renderer.
 
-Reads data/platforms/<platform>.json and writes one Markdown page per
-platform plus an index. Hosted platform listings and external directory
-references are displayed and counted separately.
+Hosted listings and external references stay separate. Any platform
+dataset over SPLIT_THRESHOLD records is split alphabetically: the legacy
+page (e.g. ``hackerone-external.md``) becomes an index linking to
+``<stem>-<letter>.md`` chunks, so old links keep working and no record is
+lost. Smaller pages are never split.
 """
-import json
 import pathlib
+import string
+import sys
 
-PLATFORM_NAMES = {
-    "hackerone-hosted": "HackerOne (Hosted)",
-    "hackerone-external": "HackerOne (External Directory)",
-    "bugcrowd": "Bugcrowd",
-    "intigriti": "Intigriti",
-    "yeswehack": "YesWeHack",
-    "immunefi": "Immunefi",
-    "bugbountych": "Bug Bounty CH (SignalFisher)",
-    "gobugfree": "GoBugFree",
-    "whitehub": "WhiteHub",
-    "bugbase": "Bugbase",
-    "hackenproof": "HackenProof",
-    "bugbop": "Bugbop",
-    "standoff365": "Standoff 365",
-    "issuehunt": "IssueHunt",
-    "redstorm": "RedStorm",
-    "secuna": "Secuna",
-}
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-EXTERNAL_PLATFORMS = {"hackerone-external"}
+from dataset import EXTERNAL_PLATFORMS, PLATFORM_NAMES, load_platform_docs  # noqa: E402,F401
+from render import (  # noqa: E402
+    alpha_anchor,
+    alpha_nav,
+    esc_text,
+    legend,
+    page_icons_hosted,
+    render_external_entry,
+    render_hosted_entry,
+)
+from stats import compute_stats, fmt_num  # noqa: E402
+
+SPLIT_THRESHOLD = 1000
 
 
-def _esc_cell(s: str) -> str:
-    return str(s).replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
+def _chunk_key(name: str) -> str:
+    ch = ((name or "").strip()[:1] or "#").upper()
+    return ch.lower() if ch in string.ascii_uppercase else "other"
 
 
-def _safe_url(u: str) -> str:
-    return str(u).strip().replace("(", "%28").replace(")", "%29")
+def _footer(base: str, stem: str | None = None) -> list[str]:
+    src = f"[`data/platforms/{stem}.json`]({base}data/platforms/{stem}.json)" if stem else f"[`data/platforms/`]({base}data/platforms/)"
+    return [
+        "",
+        "---",
+        f"*Auto-generated from {src} via `vdp-atlas-scraper`. Do not edit manually.*",
+        "",
+    ]
 
 
-def _reward(e: dict) -> str:
-    offers = e.get("offers_bounties")
-    if offers is None:
-        return "Unknown"
-    if not offers:
-        return "VDP"
-    rmax = e.get("reward_max")
-    rmin = e.get("reward_min")
-    cur = e.get("reward_currency") or ""
-    if rmax is not None:
-        return f"up to {rmax:,.0f} {cur}".strip()
-    if rmin is not None:
-        return f"from {rmin:,.0f} {cur}".strip()
-    return "Bounty (unspecified)"
-
-
-def _ext_contact_cell(e: dict) -> str:
-    disc = e.get("disclosure_url")
-    email = e.get("contact_email")
-    parts = []
-    if disc:
-        parts.append(f"[Report]({_safe_url(disc)})")
-    if email:
-        parts.append(f"`{_esc_cell(email)}`")
-    return " · ".join(parts) if parts else "-"
-
-
-def _render_hosted_page(name: str, entries: list, synced_at: str) -> list[str]:
+def _render_hosted_page(name: str, entries: list, synced_at: str, index_stem: str | None = None) -> list[str]:
+    nav = "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)"
+    if index_stem:
+        nav += f" · [All letters]({index_stem}.md)"
     lines = [
         f"# {name} programs",
         "",
-        "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
+        nav,
         "",
-        f"> [!NOTE]\n> **{len(entries)} public programs** synced from {name} (last synced `{synced_at}`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing.",
+        f"> [!NOTE]\n> **{fmt_num(len(entries))} public programs** synced from {esc_text(name)} (last synced `{synced_at}`). "
+        "Entries are automated scraper listings for initial discovery only; verify live scope, rewards, "
+        "eligibility, and safe harbor directly on the platform before testing. Hosted listings are not "
+        "counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor "
+        "icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.",
         "",
-        "| Program | Country | Type | Reward | In-scope | State |",
-        "|---|---|---|---|---:|---|",
     ]
+    # Legend lists only icons this page's entries actually use.
+    lg = legend("en", "../../", page_icons_hosted(entries))
+    if lg:
+        lines.extend([lg, ""])
+    show_alpha = not index_stem and len(entries) >= 100
+    if show_alpha:
+        lines.append(f"**Jump to letter:** {alpha_nav([e.get('name', '') for e in entries])}")
+        lines.append("")
+    # Sort by the stripped display name so stray leading spaces in scraper
+    # data do not strand entries at the top under the wrong letter.
+    entries = sorted(entries, key=lambda e: str(e.get("name", "")).strip().lower())
+    seen: set = set()
     for e in entries:
-        sc_in = e.get("scope_in_count")
-        sc_cell = "-" if sc_in is None else str(sc_in)
-        state = e.get("submission_state") or "unknown"
-        lines.append(
-            f"| [{_esc_cell(e['name'])}]({e['program_url']}) | {_esc_cell(e['country_code'])} | {_esc_cell(e.get('org_type', 'unknown'))} | {_esc_cell(_reward(e))} | {sc_cell} | {_esc_cell(state)} |"
-        )
+        if show_alpha:
+            nm = str(e.get("name", "")).strip()
+            ch = nm[0].upper() if nm and nm[0].isascii() and nm[0].isalpha() else "#"
+            if ch not in seen:
+                seen.add(ch)
+                lines.append(alpha_anchor(nm))
+                lines.append("")
+        lines.append(render_hosted_entry(e, "../../"))
     return lines
 
 
-def _render_external_page(name: str, entries: list, synced_at: str) -> list[str]:
+def _render_external_page(name: str, entries: list, synced_at: str, index_stem: str | None = None) -> list[str]:
+    nav = "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)"
+    if index_stem:
+        nav += f" · [All letters]({index_stem}.md)"
+    lines = [
+        f"# {name}",
+        "",
+        nav,
+        "",
+        f"> [!NOTE]\n> **{fmt_num(len(entries))} external directory references** collected automatically from HackerOne (last synced `{synced_at}`). "
+        "These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are "
+        "**not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or "
+        "other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.",
+        "",
+    ]
+    # No icon legend: external entries carry no icons.
+    lines.extend(render_external_entry(e) for e in entries)
+    return lines
+
+
+def _render_external_index(name: str, chunks: list[tuple[str, int]], total: int, synced_at: str, stem: str = "") -> list[str]:
     lines = [
         f"# {name}",
         "",
         "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
         "",
-        f"> [!NOTE]\n> **{len(entries)} external directory references** collected automatically from HackerOne (last synced `{synced_at}`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.",
+        f"> [!NOTE]\n> **{fmt_num(total)} external directory references** (last synced `{synced_at}`), split alphabetically "
+        "to keep each page readable. These entries are **not hosted by HackerOne**, have **not been verified "
+        "by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records.",
         "",
-        "| Organization / Program | Country | Website | Policy | Disclosure / Contact |",
-        "|---|---|---|---|---|",
     ]
-    for e in entries:
-        web = f"[{_esc_cell(e['website'])}]({_safe_url(e['website'])})" if e.get("website") else "-"
-        pol = f"[Policy]({_safe_url(e['policy_url'])})" if e.get("policy_url") else "-"
-        lines.append(
-            f"| [{_esc_cell(e['name'])}]({_safe_url(e['program_url'])}) | {_esc_cell(e['country_code'])} | {web} | {pol} | {_ext_contact_cell(e)} |"
-        )
+    for key, count in chunks:
+        lines.append(f"- [{key.upper()}]({stem}-{key}.md) ({fmt_num(count)})")
     return lines
 
 
+def _render_hosted_index(name: str, chunks: list[tuple[str, int]], total: int, synced_at: str, stem: str = "") -> list[str]:
+    lines = [
+        f"# {name} programs",
+        "",
+        "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
+        "",
+        f"> [!NOTE]\n> **{fmt_num(total)} public programs** synced from {esc_text(name)} (last synced `{synced_at}`), split alphabetically "
+        "to keep each page readable. Entries are automated scraper listings, unverified by VDP Atlas, and not "
+        "counted as hand-verified self-hosted programs.",
+        "",
+    ]
+    for key, count in chunks:
+        lines.append(f"- [{key.upper()}]({stem}-{key}.md) ({fmt_num(count)})")
+    return lines
+
+
+def _split_chunks(entries: list) -> list[tuple[str, list]]:
+    """Alphabetical chunks (deterministic names, 'other' last).
+
+    Chunk file names depend only on entry initials, so a routine scraper
+    sync does not rename pages unless a letter appears/disappears entirely.
+    """
+    chunks: dict[str, list] = {}
+    for e in entries:
+        chunks.setdefault(_chunk_key(e.get("name", "")), []).append(e)
+    return [
+        (key, sorted(chunks[key], key=lambda e: str(e.get("name", "")).strip().lower()))
+        for key in sorted(chunks, key=lambda k: (k == "other", k))
+    ]
+
+
+def _write_split(out_dir, stem: str, entries: list, active_stems: set, make_page, make_index) -> None:
+    """Write chunk pages plus the legacy stem page as their index."""
+    chunk_rows = []
+    for key, chunk_entries in _split_chunks(entries):
+        chunk_rows.append((key, len(chunk_entries)))
+        lines = make_page(key, chunk_entries)
+        lines.extend(_footer("../../", stem))
+        (out_dir / f"{stem}-{key}.md").write_text("\n".join(lines), encoding="utf-8")
+        active_stems.add(f"{stem}-{key}")
+    lines = make_index(chunk_rows, len(entries))
+    lines.extend(_footer("../../", stem))
+    (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 def build_platforms(root: pathlib.Path) -> int:
-    plat_dir = root / "data" / "platforms"
     out_dir = root / "directory" / "platforms"
     out_dir.mkdir(parents=True, exist_ok=True)
-    hosted_total = 0
-    external_total = 0
-    hosted_rows = []
-    external_rows = []
-    active_stems = set()
+    docs = load_platform_docs(root)
+    try:
+        countries = __import__("dataset").load_countries(root)
+    except Exception:
+        countries = []
+    stats = compute_stats([], docs, countries)
 
-    if plat_dir.is_dir():
-        for pfile in sorted(plat_dir.glob("*.json")):
-            platform = pfile.stem
-            active_stems.add(platform)
-            doc = json.loads(pfile.read_text(encoding="utf-8"))
-            entries = doc.get("programs", [])
-            synced_at = doc.get("synced_at", "-")
-            entries.sort(key=lambda e: e["name"].lower())
-            name = PLATFORM_NAMES.get(platform, platform)
+    active_stems: set[str] = set()
+    hosted_rows: list[str] = []
+    external_rows: list[str] = []
 
-            if platform in EXTERNAL_PLATFORMS:
-                external_total += len(entries)
-                lines = _render_external_page(name, entries, synced_at)
-                external_rows.append(f"| [{name}]({platform}.md) | {len(entries)} | `{synced_at}` |")
+    for doc in docs:
+        stem, name, entries, synced_at = doc["stem"], doc["name"], doc["entries"], doc["synced_at"]
+        active_stems.add(stem)
+        # Remove stale split chunks from previous runs before rewriting.
+        for old_chunk in out_dir.glob(f"{stem}-*.md"):
+            old_chunk.unlink()
+
+        # Pages over SPLIT_THRESHOLD records are split alphabetically into
+        # deterministic chunk files; the legacy stem page becomes the index
+        # so existing URLs keep working. Small pages are never split.
+        if doc["kind"] == "external":
+            external_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
+            if len(entries) > SPLIT_THRESHOLD:
+                def make_external_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at):
+                    lines = _render_external_page(_name, chunk_entries, _synced, index_stem=_stem)
+                    lines[0] = f"# {_name}: {key.upper()} ({fmt_num(len(chunk_entries))})"
+                    return lines
+                _write_split(out_dir, stem, entries, active_stems, make_external_page,
+                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_external_index(_n, rows, total, _s, _stem))
             else:
-                hosted_total += len(entries)
+                lines = _render_external_page(name, entries, synced_at)
+                lines.extend(_footer("../../", stem))
+                (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
+        else:
+            hosted_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
+            if len(entries) > SPLIT_THRESHOLD:
+                def make_hosted_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at):
+                    lines = _render_hosted_page(_name, chunk_entries, _synced, index_stem=_stem)
+                    lines[0] = f"# {_name} programs: {key.upper()} ({fmt_num(len(chunk_entries))})"
+                    return lines
+                _write_split(out_dir, stem, entries, active_stems, make_hosted_page,
+                             lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_hosted_index(_n, rows, total, _s, _stem))
+            else:
                 lines = _render_hosted_page(name, entries, synced_at)
-                hosted_rows.append(f"| [{name}]({platform}.md) | {len(entries)} | `{synced_at}` |")
+                lines.extend(_footer("../../", stem))
+                (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
-            lines.extend([
-                "",
-                "---",
-                "*Auto-generated from [`data/platforms/`](../../data/platforms/) via `vdp-atlas-scraper`. Do not edit manually.*",
-                "",
-            ])
-            (out_dir / f"{platform}.md").write_text("\n".join(lines), encoding="utf-8")
-
-    # Remove stale generated Markdown pages when a platform JSON is migrated or removed.
     for old_md in out_dir.glob("*.md"):
         if old_md.name != "README.md" and old_md.stem not in active_stems:
             old_md.unlink()
@@ -153,7 +224,7 @@ def build_platforms(root: pathlib.Path) -> int:
         "",
         "[Back to Home](../../README.md) · [Researcher Guide](../../GUIDE.md)",
         "",
-        f"> [!NOTE]\n> **{hosted_total} public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md).",
+        f"> [!NOTE]\n> **{fmt_num(stats['hosted_total'])} public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.",
         "",
     ]
     if hosted_rows:
@@ -173,7 +244,7 @@ def build_platforms(root: pathlib.Path) -> int:
             "## External Directories (Unverified References)",
             "",
             "> [!WARNING]",
-            f"> External Directory lists **{external_total} program and security-contact references** collected automatically from third-party directories. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the self-hosted directory or other platforms.",
+            f"> External Directory lists **{fmt_num(stats['external_total'])} program and security-contact references** collected automatically from third-party directories. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the self-hosted directory or other platforms.",
             "",
             "| Directory | Reference entries | Last synced |",
             "|---|---:|---|",
@@ -182,5 +253,5 @@ def build_platforms(root: pathlib.Path) -> int:
         ])
 
     (out_dir / "README.md").write_text("\n".join(index), encoding="utf-8")
-    print(f"Built platform pages for {hosted_total} hosted programs and {external_total} external references.")
-    return hosted_total + external_total
+    print(f"Built platform pages for {stats['hosted_total']} hosted programs and {stats['external_total']} external references.")
+    return stats["hosted_total"] + stats["external_total"]
